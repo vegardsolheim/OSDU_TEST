@@ -182,8 +182,6 @@ class "PPFGDataset" <<work-product-component>>
    "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecifications.UnitOfMeasureID"
    class "WellPlanningWell" <<master-data>>
    "SurveyProgram" --> "1" "WellPlanningWell" : "WellID"
-   "WellPlanningWell" --> "1" "Well" : "[Side-Car relationship via]\nWellID"
-   "WellPlanningWell" --> "1" "GeoPoliticalEntity" : "BlockID"
    class "WellPlanningWellbore" <<master-data>>
    "SurveyProgram" --> "1" "WellPlanningWellbore" : "WellboreID"
    "WellPlanningWellbore" --> "1" "Wellbore" : "[Side-Car relationship via]\nWellboreID"

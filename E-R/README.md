@@ -43,6 +43,7 @@
 * [AbstractSystemProperties.1.0.0](abstract/AbstractSystemProperties.1.0.0.md)
 * [AbstractVectorHeaderMapping.1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md)
 * [AbstractWPCGroupType.1.0.0](abstract/AbstractWPCGroupType.1.0.0.md)
+* [AbstractWellRisk.1.0.0](abstract/AbstractWellRisk.1.0.0.md)
 * [AbstractWellboreDrillingReason.1.0.0](abstract/AbstractWellboreDrillingReason.1.0.0.md)
 * [AbstractWorkProductComponent.1.0.0](abstract/AbstractWorkProductComponent.1.0.0.md)
 ## "data-collection" Schemas
@@ -67,7 +68,6 @@
 * [Agreement.1.0.0](master-data/Agreement.1.0.0.md)
 * [BHARun.1.0.0](master-data/BHARun.1.0.0.md)
 * [Basin.1.0.0](master-data/Basin.1.0.0.md)
-* [CIT.1.0.0](master-data/CIT.1.0.0.md)
 * [CasingDesign.1.0.0](master-data/CasingDesign.1.0.0.md)
 * [Collection.1.0.0](master-data/Collection.1.0.0.md)
 * [EvaluationPlan.1.0.0](master-data/EvaluationPlan.1.0.0.md)
@@ -266,7 +266,6 @@
 ## "type" Schemas
 * [Type.1.0.0](type/Type.1.0.0.md)
 ## "work-product-component" Schemas
-* [AbstractWellRisk.1.0.0](work-product-component/AbstractWellRisk.1.0.0.md)
 * [DataQuality.1.0.0](work-product-component/DataQuality.1.0.0.md)
 * [Document.1.0.0](work-product-component/Document.1.0.0.md)
 * [FaultSystem.1.0.0](work-product-component/FaultSystem.1.0.0.md)

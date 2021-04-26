@@ -182,11 +182,6 @@ class "TubularUmbilical" <<work-product-component>>
    "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecifications.UnitOfMeasureID"
    class "WellPlanningWell" <<master-data>>
    "SurveyProgram" --> "1" "WellPlanningWell" : "WellID"
-   "WellPlanningWell" --> "1" "Well" : "[Side-Car relationship via]\nWellID"
-   class "LicenseAgreement" <<master-data>>
-   "Well" --> "1" "LicenseAgreement" : "LicenseID"
-   "LicenseAgreement" *-- "1" "AbstractMaster" : "allOf"
-   "WellPlanningWell" --> "1" "GeoPoliticalEntity" : "BlockID"
    class "WellPlanningWellbore" <<master-data>>
    "SurveyProgram" --> "1" "WellPlanningWellbore" : "WellboreID"
    "WellPlanningWellbore" --> "1" "Wellbore" : "[Side-Car relationship via]\nWellboreID"
@@ -233,6 +228,9 @@ class "TubularUmbilical" <<work-product-component>>
    "PPFGDataset" *-- "1" "AbstractWPCGroupType" : "allOf"
    "PPFGDataset" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "PPFGDataset" --> "1" "Well" : "WellID"
+   class "LicenseAgreement" <<master-data>>
+   "Well" --> "1" "LicenseAgreement" : "LicenseID"
+   "LicenseAgreement" *-- "1" "AbstractMaster" : "allOf"
    "PPFGDataset" --> "1" "Wellbore" : "WellboreID"
    "Wellbore" --> "1" "WellboreArchitecture" : "WellboreArchitectureID"
    class "BHARun" <<master-data>>

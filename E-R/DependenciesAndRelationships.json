@@ -1078,34 +1078,12 @@
     ]
   },
   "AbstractWellRisk.1.0.0": {
-    "dependencies": [
-      "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
-    ],
+    "dependencies": [],
     "entity_name": "AbstractWellRisk",
-    "group": "work-product-component",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
-        "name": "WorkProductComponent"
-      }
-    ],
-    "kind": "osdu:wks:work-product-component--AbstractWellRisk:1.0.0",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractWellRisk:1.0.0",
     "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractWPCGroupType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractWorkProductComponent.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
       {
         "cardinality": "1",
         "name": "RiskID",
@@ -1307,7 +1285,7 @@
         "cardinality": "*",
         "name": "WellPlanningActivities.RisksIDs",
         "targetEntity": "AbstractWellRisk.1.0.0",
-        "targetGroup": "work-product-component",
+        "targetGroup": "abstract",
         "type": "composition"
       }
     ]
@@ -2012,44 +1990,6 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      }
-    ]
-  },
-  "CIT.1.0.0": {
-    "dependencies": [
-      "AbstractMaster.1.0.0",
-      "AbstractProject.1.0.0"
-    ],
-    "entity_name": "CIT",
-    "group": "master-data",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractProject:1.0.0",
-        "name": "Project"
-      }
-    ],
-    "kind": "osdu:wks:master-data--CIT:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractProject.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "TubularAssemblyID",
-        "targetEntity": "TubularAssembly",
-        "targetGroup": "work-product-component",
-        "type": "relation"
       }
     ]
   },
@@ -8390,7 +8330,7 @@
         "cardinality": "*",
         "name": "RisksIDs",
         "targetEntity": "AbstractWellRisk.1.0.0",
-        "targetGroup": "work-product-component",
+        "targetGroup": "abstract",
         "type": "composition"
       },
       {
@@ -8425,7 +8365,7 @@
         "cardinality": "*",
         "name": "Phases.RiskIDs",
         "targetEntity": "AbstractWellRisk.1.0.0",
-        "targetGroup": "work-product-component",
+        "targetGroup": "abstract",
         "type": "composition"
       },
       {

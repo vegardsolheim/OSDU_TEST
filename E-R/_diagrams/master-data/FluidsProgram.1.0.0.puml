@@ -98,8 +98,10 @@ class "FluidsProgram" <<master-data>>
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
    abstract class "AbstractFeatureCollection" <<abstract>>
    "FluidsProgram" *-- "1" "AbstractMaster" : "allOf"
+   class "WellPlanningWellbore" <<master-data>>
+   "FluidsProgram" --> "1" "WellPlanningWellbore" : "WellboreID"
    class "Wellbore" <<master-data>>
-   "FluidsProgram" --> "1" "Wellbore" : "WellboreID"
+   "WellPlanningWellbore" --> "1" "Wellbore" : "[Side-Car relationship via]\nWellboreID"
    "Wellbore" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractFacility" <<abstract>>
    "Wellbore" *-- "1" "AbstractFacility" : "allOf"
@@ -184,16 +186,12 @@ class "FluidsProgram" <<master-data>>
    "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecifications.UnitOfMeasureID"
    class "WellPlanningWell" <<master-data>>
    "SurveyProgram" --> "1" "WellPlanningWell" : "WellID"
-   "WellPlanningWell" --> "1" "Well" : "[Side-Car relationship via]\nWellID"
-   class "LicenseAgreement" <<master-data>>
-   "Well" --> "1" "LicenseAgreement" : "LicenseID"
-   "LicenseAgreement" *-- "1" "AbstractMaster" : "allOf"
-   "WellPlanningWell" --> "1" "GeoPoliticalEntity" : "BlockID"
-   class "WellPlanningWellbore" <<master-data>>
    "SurveyProgram" --> "1" "WellPlanningWellbore" : "WellboreID"
-   "WellPlanningWellbore" --> "1" "Wellbore" : "[Side-Car relationship via]\nWellboreID"
+   "WellPlanningWellbore" --> "1" "WellPlanningWell" : "WellPlanningWellID"
+   "WellPlanningWellbore" --> "*" "SurveyProgram" : "SurveyProgramIDs"
+   "SurveyProgram" --> "*" "Organisation" : "SurveySections.SurveyCompanyID"
    class "GeometricTargetSet" <<master-data>>
-   "Wellbore" --> "1" "GeometricTargetSet" : "TargetID"
+   "WellPlanningWellbore" --> "1" "GeometricTargetSet" : "TargetID"
    "GeometricTargetSet" *-- "1" "AbstractMaster" : "allOf"
    "GeometricTargetSet" --> "1" "WellPlanningWell" : "WellID"
    "GeometricTargetSet" *-- "*" "AbstractSpatialLocation" : "Targets.Location"
@@ -201,22 +199,19 @@ class "FluidsProgram" <<master-data>>
    "GeometricTargetSet" --> "*" "TargetShape" : "Targets.Geometry.Shape"
    "GeometricTargetSet" *-- "*" "AbstractSpatialLocation" : "Targets.Geometry.GeometrySections.Location"
    class "WellboreMarkerSet" <<work-product-component>>
-   "Wellbore" --> "1" "WellboreMarkerSet" : "WellboreMarkerSetID"
+   "WellPlanningWellbore" --> "1" "WellboreMarkerSet" : "WellboreMarkerSetID"
    "WellboreMarkerSet" *-- "1" "AbstractWPCGroupType" : "allOf"
    "WellboreMarkerSet" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "WellboreMarkerSet" --> "1" "Wellbore" : "WellboreID"
+   "Wellbore" --> "1" "GeometricTargetSet" : "TargetID"
+   "Wellbore" --> "1" "WellboreMarkerSet" : "WellboreMarkerSetID"
+   "WellboreMarkerSet" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    class "PlannedLithology" <<work-product-component>>
    "Wellbore" --> "1" "PlannedLithology" : "PlannedLithologyID"
    "PlannedLithology" *-- "1" "AbstractWPCGroupType" : "allOf"
    "PlannedLithology" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "PlannedLithology" --> "1" "WellPlanningWell" : "WellID"
    "PlannedLithology" --> "1" "WellPlanningWellbore" : "WellboreID"
-   "WellPlanningWellbore" --> "1" "WellPlanningWell" : "WellPlanningWellID"
-   "WellPlanningWellbore" --> "*" "SurveyProgram" : "SurveyProgramIDs"
-   "SurveyProgram" --> "*" "Organisation" : "SurveySections.SurveyCompanyID"
-   "WellPlanningWellbore" --> "1" "GeometricTargetSet" : "TargetID"
-   "WellPlanningWellbore" --> "1" "WellboreMarkerSet" : "WellboreMarkerSetID"
-   "WellboreMarkerSet" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "WellPlanningWellbore" --> "1" "PlannedLithology" : "PlannedLithologyID"
    class "LithoStratigraphy" <<reference-data>>
    "PlannedLithology" --> "*" "LithoStratigraphy" : "GeologyIntervals.LithostratigraphicIDs"
@@ -235,6 +230,9 @@ class "FluidsProgram" <<master-data>>
    "PPFGDataset" *-- "1" "AbstractWPCGroupType" : "allOf"
    "PPFGDataset" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "PPFGDataset" --> "1" "Well" : "WellID"
+   class "LicenseAgreement" <<master-data>>
+   "Well" --> "1" "LicenseAgreement" : "LicenseID"
+   "LicenseAgreement" *-- "1" "AbstractMaster" : "allOf"
    "PPFGDataset" --> "1" "Wellbore" : "WellboreID"
    "Wellbore" --> "1" "WellboreArchitecture" : "WellboreArchitectureID"
    class "BHARun" <<master-data>>

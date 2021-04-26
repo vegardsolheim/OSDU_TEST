@@ -128,11 +128,13 @@ class "WellBarrierElementTest" <<master-data>>
    "WellboreArchitecture" *-- "1" "AbstractMaster" : "allOf"
    class "WellPlanningWell" <<master-data>>
    "WellboreArchitecture" --> "1" "WellPlanningWell" : "WellID"
-   class "Well" <<master-data>>
-   "WellPlanningWell" --> "1" "Well" : "[Side-Car relationship via]\nWellID"
-   "Well" *-- "1" "AbstractMaster" : "allOf"
+   class "WellPlanningWellbore" <<master-data>>
+   "WellboreArchitecture" --> "1" "WellPlanningWellbore" : "WellboreID"
+   class "Wellbore" <<master-data>>
+   "WellPlanningWellbore" --> "1" "Wellbore" : "[Side-Car relationship via]\nWellboreID"
+   "Wellbore" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractFacility" <<abstract>>
-   "Well" *-- "1" "AbstractFacility" : "allOf"
+   "Wellbore" *-- "1" "AbstractFacility" : "allOf"
    abstract class "AbstractFacilityOperator" <<abstract>>
    "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperators"
    "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
@@ -149,6 +151,10 @@ class "WellBarrierElementTest" <<master-data>>
    abstract class "AbstractFacilitySpecification" <<abstract>>
    "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications"
    "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
+   class "Well" <<master-data>>
+   "Wellbore" --> "1" "Well" : "WellID"
+   "Well" *-- "1" "AbstractMaster" : "allOf"
+   "Well" *-- "1" "AbstractFacility" : "allOf"
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Well" *-- "*" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements"
@@ -172,14 +178,7 @@ class "WellBarrierElementTest" <<master-data>>
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts"
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
    "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
-   class "Wellbore" <<master-data>>
    "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
-   "Wellbore" *-- "1" "AbstractMaster" : "allOf"
-   "Wellbore" *-- "1" "AbstractFacility" : "allOf"
-   "Wellbore" --> "1" "Well" : "WellID"
-   class "LicenseAgreement" <<master-data>>
-   "Well" --> "1" "LicenseAgreement" : "LicenseID"
-   "LicenseAgreement" *-- "1" "AbstractMaster" : "allOf"
    "Wellbore" *-- "*" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
@@ -199,12 +198,12 @@ class "WellBarrierElementTest" <<master-data>>
    "SurveyProgram" *-- "1" "AbstractMaster" : "allOf"
    "SurveyProgram" *-- "1" "AbstractProject" : "allOf"
    "SurveyProgram" --> "1" "WellPlanningWell" : "WellID"
-   "WellPlanningWell" --> "1" "GeoPoliticalEntity" : "BlockID"
-   class "WellPlanningWellbore" <<master-data>>
    "SurveyProgram" --> "1" "WellPlanningWellbore" : "WellboreID"
-   "WellPlanningWellbore" --> "1" "Wellbore" : "[Side-Car relationship via]\nWellboreID"
+   "WellPlanningWellbore" --> "1" "WellPlanningWell" : "WellPlanningWellID"
+   "WellPlanningWellbore" --> "*" "SurveyProgram" : "SurveyProgramIDs"
+   "SurveyProgram" --> "*" "Organisation" : "SurveySections.SurveyCompanyID"
    class "GeometricTargetSet" <<master-data>>
-   "Wellbore" --> "1" "GeometricTargetSet" : "TargetID"
+   "WellPlanningWellbore" --> "1" "GeometricTargetSet" : "TargetID"
    "GeometricTargetSet" *-- "1" "AbstractMaster" : "allOf"
    "GeometricTargetSet" --> "1" "WellPlanningWell" : "WellID"
    "GeometricTargetSet" *-- "*" "AbstractSpatialLocation" : "Targets.Location"
@@ -212,22 +211,19 @@ class "WellBarrierElementTest" <<master-data>>
    "GeometricTargetSet" --> "*" "TargetShape" : "Targets.Geometry.Shape"
    "GeometricTargetSet" *-- "*" "AbstractSpatialLocation" : "Targets.Geometry.GeometrySections.Location"
    class "WellboreMarkerSet" <<work-product-component>>
-   "Wellbore" --> "1" "WellboreMarkerSet" : "WellboreMarkerSetID"
+   "WellPlanningWellbore" --> "1" "WellboreMarkerSet" : "WellboreMarkerSetID"
    "WellboreMarkerSet" *-- "1" "AbstractWPCGroupType" : "allOf"
    "WellboreMarkerSet" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "WellboreMarkerSet" --> "1" "Wellbore" : "WellboreID"
+   "Wellbore" --> "1" "GeometricTargetSet" : "TargetID"
+   "Wellbore" --> "1" "WellboreMarkerSet" : "WellboreMarkerSetID"
+   "WellboreMarkerSet" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    class "PlannedLithology" <<work-product-component>>
    "Wellbore" --> "1" "PlannedLithology" : "PlannedLithologyID"
    "PlannedLithology" *-- "1" "AbstractWPCGroupType" : "allOf"
    "PlannedLithology" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "PlannedLithology" --> "1" "WellPlanningWell" : "WellID"
    "PlannedLithology" --> "1" "WellPlanningWellbore" : "WellboreID"
-   "WellPlanningWellbore" --> "1" "WellPlanningWell" : "WellPlanningWellID"
-   "WellPlanningWellbore" --> "*" "SurveyProgram" : "SurveyProgramIDs"
-   "SurveyProgram" --> "*" "Organisation" : "SurveySections.SurveyCompanyID"
-   "WellPlanningWellbore" --> "1" "GeometricTargetSet" : "TargetID"
-   "WellPlanningWellbore" --> "1" "WellboreMarkerSet" : "WellboreMarkerSetID"
-   "WellboreMarkerSet" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "WellPlanningWellbore" --> "1" "PlannedLithology" : "PlannedLithologyID"
    class "LithoStratigraphy" <<reference-data>>
    "PlannedLithology" --> "*" "LithoStratigraphy" : "GeologyIntervals.LithostratigraphicIDs"
@@ -237,22 +233,24 @@ class "WellBarrierElementTest" <<master-data>>
    class "LithologyCode" <<reference-data>>
    "PlannedLithology" --> "*" "LithologyCode" : "GeologyIntervals.LithologyCodeIDs"
    "WellPlanningWellbore" --> "1" "WellboreArchitecture" : "WellboreArchitectureID"
-   "WellboreArchitecture" --> "1" "WellPlanningWellbore" : "WellboreID"
-   class "PPFGDataset" <<work-product-component>>
-   "WellPlanningWellbore" --> "1" "PPFGDataset" : "PPFGDatasetID"
-   "PPFGDataset" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "PPFGDataset" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   "PPFGDataset" --> "1" "Well" : "WellID"
-   "PPFGDataset" --> "1" "Wellbore" : "WellboreID"
-   "Wellbore" --> "1" "WellboreArchitecture" : "WellboreArchitectureID"
    class "BHARun" <<master-data>>
    "WellboreArchitecture" --> "*" "BHARun" : "HoleSections.BHARunIDs"
    "BHARun" *-- "1" "AbstractMaster" : "allOf"
    "BHARun" *-- "1" "AbstractProject" : "allOf"
    "BHARun" --> "1" "WellPlanningWell" : "WellID"
    "BHARun" --> "1" "WellPlanningWellbore" : "WellboreID"
+   class "PPFGDataset" <<work-product-component>>
+   "WellPlanningWellbore" --> "1" "PPFGDataset" : "PPFGDatasetID"
+   "PPFGDataset" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "PPFGDataset" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "PPFGDataset" --> "1" "Well" : "WellID"
+   class "LicenseAgreement" <<master-data>>
+   "Well" --> "1" "LicenseAgreement" : "LicenseID"
+   "LicenseAgreement" *-- "1" "AbstractMaster" : "allOf"
+   "PPFGDataset" --> "1" "Wellbore" : "WellboreID"
+   "Wellbore" --> "1" "WellboreArchitecture" : "WellboreArchitectureID"
    class "TubularAssembly" <<work-product-component>>
-   "BHARun" --> "1" "TubularAssembly" : "TubularID"
+   "WellboreArchitecture" --> "*" "TubularAssembly" : "InstalledTubulars.TubularAssemblyID"
    "TubularAssembly" *-- "1" "AbstractWPCGroupType" : "allOf"
    "TubularAssembly" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "TubularAssembly" --> "1" "Wellbore" : "ParentWellboreID"
@@ -273,6 +271,7 @@ class "WellBarrierElementTest" <<master-data>>
    "TubularAssembly" --> "1" "TubularAssembly" : "ParentAssemblyID"
    class "StringClass" <<reference-data>>
    "TubularAssembly" --> "1" "StringClass" : "StringClassID"
+   "BHARun" --> "1" "TubularAssembly" : "TubularID"
    class "BhaStatus" <<reference-data>>
    "BHARun" --> "1" "BhaStatus" : "StatusBhaID"
    "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans.OperationParameterPlan.TorqueOnBottomGroup.MaximumTorqueOnBottom.Point.ValueUnitID"
@@ -309,7 +308,6 @@ class "WellBarrierElementTest" <<master-data>>
    "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans.OperationParameterPlan.FlowratePumpGroup.MinimumFlowratePump.Point.PointsSources.ValueUnitID"
    "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans.OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point.ValueUnitID"
    "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans.OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point.PointsSources.ValueUnitID"
-   "WellboreArchitecture" --> "*" "TubularAssembly" : "InstalledTubulars.TubularAssemblyID"
    class "Rig" <<master-data>>
    "RigUtilization" --> "1" "Rig" : "RigID"
    "Rig" *-- "1" "AbstractMaster" : "allOf"
@@ -322,10 +320,8 @@ class "WellBarrierElementTest" <<master-data>>
    "WellActivityProgram" *-- "1" "AbstractMaster" : "allOf"
    "WellActivityProgram" *-- "1" "AbstractProject" : "allOf"
    "WellActivityProgram" --> "1" "Rig" : "RigID"
-   abstract class "AbstractWellRisk" <<work-product-component>>
+   abstract class "AbstractWellRisk" <<abstract>>
    "WellActivityProgram" *-- "*" "AbstractWellRisk" : "RisksIDs"
-   "AbstractWellRisk" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "AbstractWellRisk" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "Risk" <<master-data>>
    "AbstractWellRisk" --> "1" "Risk" : "RiskID"
    "Risk" *-- "1" "AbstractMaster" : "allOf"
@@ -349,15 +345,6 @@ class "WellBarrierElementTest" <<master-data>>
    class "Collection" <<master-data>>
    "Risk" --> "1" "Collection" : "RelatedRiskSetID"
    "Collection" *-- "1" "AbstractMaster" : "allOf"
-   class "master-data/AnyObject" <<master-data>>
-   "Collection" --> "*" "master-data/AnyObject" : "MemberIDs"
-   class "reference-data/AnyObject" <<reference-data>>
-   "Collection" --> "*" "reference-data/AnyObject" : "MemberIDs"
-   class "work-product-component/AnyObject" <<work-product-component>>
-   "Collection" --> "*" "work-product-component/AnyObject" : "MemberIDs"
-   class "CollectionPurpose" <<reference-data>>
-   "Collection" --> "1" "CollectionPurpose" : "Purpose"
-   "Collection" --> "1" "Collection" : "ParentCollectionID"
    class "ActivityPlan" <<master-data>>
    "WellActivityProgram" --> "*" "ActivityPlan" : "Phases.WellActivityplanID"
    "ActivityPlan" *-- "1" "AbstractMaster" : "allOf"
@@ -372,8 +359,8 @@ class "WellBarrierElementTest" <<master-data>>
    class "ActivityLevel" <<reference-data>>
    "ActivityPlan" --> "*" "ActivityLevel" : "WellPlanningActivities.ActivityLevel"
    "ActivityPlan" *-- "*" "AbstractWellRisk" : "WellPlanningActivities.RisksIDs"
-   "WellActivityProgram" --> "*" "WellPlanningWell" : "Phases.WellIDs"
-   "WellActivityProgram" --> "*" "WellPlanningWellbore" : "Phases.WellboreIDs"
+   "WellActivityProgram" --> "*" "WellPlanningWell" : "Phases.WellID"
+   "WellActivityProgram" --> "*" "WellPlanningWellbore" : "Phases.WellboreID"
    "WellActivityProgram" *-- "*" "AbstractWellRisk" : "Phases.RiskIDs"
    "WellActivityProgram" --> "*" "BHARun" : "Phases.BHARunIDs"
    "WellActivityProgram" --> "*" "PlannedLithology" : "Phases.PlannedLithologyIDs"

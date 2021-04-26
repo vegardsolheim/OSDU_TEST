@@ -149,7 +149,7 @@
       {
         "Name": "Example Name",
         "Description": "Example Description",
-        "Status": "namespace:reference-data--RiskResponseStatus:SomeUniqueRiskResponseStatusID:",
+        "Status": "namespace:reference-data--RiskResponseStatus:In%20Progress:",
         "Responsibles": [
           ""
         ],
@@ -170,15 +170,15 @@
     "InitialProbability": 12345.6,
     "InitialRiskScore": 12345.6,
     "ResidualRiskScore": 12345.6,
-    "RiskHierarchyLevelID": "namespace:reference-data--RiskHierarchyLevel:SomeUniqueRiskHierarchyLevelID:",
-    "RiskCategoryID": "namespace:reference-data--RiskCategory:SomeUniqueRiskCategoryID:",
-    "RiskSubCategoryID": "namespace:reference-data--RiskSubCategory:SomeUniqueRiskSubCategoryID:",
-    "RiskDisciplineID": "namespace:reference-data--RiskDiscipline:SomeUniqueRiskDisciplineID:",
+    "RiskHierarchyLevelID": "namespace:reference-data--RiskHierarchyLevel:GLOB:",
+    "RiskCategoryID": "namespace:reference-data--RiskCategory:HYD:",
+    "RiskSubCategoryID": "namespace:reference-data--RiskSubCategory:Abnormal%20Tendency%20Changes:",
+    "RiskDisciplineID": "namespace:reference-data--RiskDiscipline:FLUD:",
     "Mitigations": [
       {
         "Name": "Example Name",
         "Description": "Example Description",
-        "Status": "namespace:reference-data--RiskResponseStatus:SomeUniqueRiskResponseStatusID:",
+        "Status": "namespace:reference-data--RiskResponseStatus:In%20Progress:",
         "Responsibles": [
           ""
         ],
@@ -191,7 +191,7 @@
     "Summary": "Example Summary",
     "EffectiveDateTime": "Example Effective Data Time",
     "TerminationDateTime": "Example Termination Date Time",
-    "TypeID": "namespace:reference-data--RiskType:SomeUniqueRiskTypeID:",
+    "TypeID": "namespace:reference-data--RiskType:BP:",
     "AffectedPersonnel": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "RiskResponsibles": [
       {

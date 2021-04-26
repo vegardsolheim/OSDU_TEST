@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions](https://community.opengroup.org/osdu/data/data-definitions)|Data Definitions : 209-indexer-hints</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions](https://community.opengroup.org/osdu/data/data-definitions)|Data Definitions : well-planning-reviewed</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema)|
 |Last updated|2021-04-19 14:38:59+02:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann|_To be updated manually when publishing to the community repository._|
 |Commit SHA|d85ab877101c007e33cc579e4bd679751d38e6c1|_To be updated manually when publishing to the community repository._|
@@ -23,6 +23,7 @@
 |&rarr; [`osdu:wks:AbstractBusinessRule:1.0.0`](abstract/AbstractBusinessRule.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractCommonResources:1.0.0`](abstract/AbstractCommonResources.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractCompressionInfo:1.0.0`](abstract/AbstractCompressionInfo.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractContact:1.0.0`](abstract/AbstractContact.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractCoordinates:1.0.0`](abstract/AbstractCoordinates.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractDataset:1.0.0`](abstract/AbstractDataset.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFacility:1.0.0`](abstract/AbstractFacility.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -52,6 +53,7 @@
 |&rarr; [`osdu:wks:AbstractSpatialLocation:1.0.0`](abstract/AbstractSpatialLocation.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractVectorHeaderMapping:1.0.0`](abstract/AbstractVectorHeaderMapping.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractWPCGroupType:1.0.0`](abstract/AbstractWPCGroupType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractWellRisk:1.0.0`](abstract/AbstractWellRisk.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractWellboreDrillingReason:1.0.0`](abstract/AbstractWellboreDrillingReason.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractWorkProductComponent:1.0.0`](abstract/AbstractWorkProductComponent.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 
@@ -88,26 +90,51 @@
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|&rarr; [`osdu:wks:master-data--ActivityPlan:1.0.0`](master-data/ActivityPlan.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Agreement:1.0.0`](master-data/Agreement.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--BHARun:1.0.0`](master-data/BHARun.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Basin:1.0.0`](master-data/Basin.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--CasingDesign:1.0.0`](master-data/CasingDesign.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--Collection:1.0.0`](master-data/Collection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--EvaluationPlan:1.0.0`](master-data/EvaluationPlan.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Field:1.0.0`](master-data/Field.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--FluidsProgram:1.0.0`](master-data/FluidsProgram.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`](master-data/GeoPoliticalEntity.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--GeometricTargetSet:1.0.0`](master-data/GeometricTargetSet.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--LicenseAgreement:1.0.0`](master-data/LicenseAgreement.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Organisation:1.0.0`](master-data/Organisation.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--PlannedCementJob:1.0.0`](master-data/PlannedCementJob.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Play:1.0.0`](master-data/Play.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Prospect:1.0.0`](master-data/Prospect.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--Rig:1.0.0`](master-data/Rig.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--RigUtilization:1.0.0`](master-data/RigUtilization.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--Risk:1.0.0`](master-data/Risk.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--RunParameterPlan:1.0.0`](master-data/RunParameterPlan.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0`](master-data/Seismic2DInterpretationSet.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0`](master-data/Seismic3DInterpretationSet.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0`](master-data/SeismicAcquisitionSurvey.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--SeismicProcessingProject:1.0.0`](master-data/SeismicProcessingProject.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:master-data--Well:1.0.0`](master-data/Well.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:master-data--Wellbore:1.0.0`](master-data/Wellbore.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--SurveyProgram:1.0.0`](master-data/SurveyProgram.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--Well:1.0.0`](master-data/Well.1.0.0.md)|Changes: Differences in schema Different values for x-osdu-inheriting-from-kind.description; <br />DefaultVerticalMeasurementID.title added to baseline schema; <br />Different values for DefaultVerticalMeasurementID.description; <br />DefaultVerticalCRSID.title added to baseline schema; <br />Different values for DefaultVerticalCRSID.description; <br />VerticalMeasurements.title added to baseline schema; <br />$ref added to baseline schema; <br />allOf removed from current schema; <br />InterestTypeID.title added to baseline schema; <br />TimeZone added to baseline schema; <br />TypeWell added to baseline schema; <br />LicenseID added to baseline schema|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--WellActivityProgram:1.0.0`](master-data/WellActivityProgram.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--WellBarrierElementTest:1.0.0`](master-data/WellBarrierElementTest.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--WellBarrierElementTestPlan:1.0.0`](master-data/WellBarrierElementTestPlan.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--WellPlanningWell:1.0.0`](master-data/WellPlanningWell.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--WellPlanningWell:1.0.1`](master-data/WellPlanningWell.1.0.1.md)|**New schema**; Error: breaking change: WellPlanningWell.1.0.0 &rarr; 1.0.1<br />Breaking change java.lang.AssertionError: Breaking change in allOf element removed<br />|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--WellPlanningWellbore:1.0.0`](master-data/WellPlanningWellbore.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--WellPlanningWellbore:1.0.1`](master-data/WellPlanningWellbore.1.0.1.md)|**New schema**; Error: breaking change: WellPlanningWellbore.1.0.0 &rarr; 1.0.1<br />Breaking change java.lang.AssertionError: Breaking change in allOf element removed<br />|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--Wellbore:1.0.0`](master-data/Wellbore.1.0.0.md)|Changes: Differences in schema WellID.title added to baseline schema; <br />WellID.description added to baseline schema; <br />SequenceNumber.title added to baseline schema; <br />VerticalMeasurements.title added to baseline schema; <br />Different values for VerticalMeasurements.description; <br />$ref added to baseline schema; <br />allOf removed from current schema; <br />DrillingReasons.title added to baseline schema; <br />Different values for DrillingReasons.description; <br />KickOffWellbore.title added to baseline schema; <br />TrajectoryTypeID.title added to baseline schema; <br />Different values for TrajectoryTypeID.description; <br />Different values for TrajectoryTypeID.pattern; <br />Different values for x-osdu-relationship.EntityType; <br />DefinitiveTrajectoryID.title added to baseline schema; <br />Different values for DefinitiveTrajectoryID.description; <br />TargetFormation.title added to baseline schema; <br />PrimaryMaterialID.title added to baseline schema; <br />Different values for PrimaryMaterialID.description; <br />DefaultVerticalMeasurementID.title added to baseline schema; <br />Different values for DefaultVerticalMeasurementID.description; <br />ProjectedBottomHoleLocation.title added to baseline schema; <br />Different values for ProjectedBottomHoleLocation.description; <br />GeographicBottomHoleLocation.title added to baseline schema; <br />Different values for GeographicBottomHoleLocation.description; <br />SurveyProgramIDs added to baseline schema; <br />TargetID added to baseline schema; <br />WellboreMarkerSetID added to baseline schema; <br />PlannedLithologyID added to baseline schema; <br />WellboreArchitectureID added to baseline schema; <br />PPFGDatasetID added to baseline schema|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--WellboreArchitecture:1.0.0`](master-data/WellboreArchitecture.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 
 # `reference-data` Schemas
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|&rarr; [`osdu:wks:reference-data--ActivityCode:1.0.0`](reference-data/ActivityCode.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ActivityLevel:1.0.0`](reference-data/ActivityLevel.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ActivityType:1.0.0`](reference-data/ActivityType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ActualIndicatorType:1.0.0`](reference-data/ActualIndicatorType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--AdditiveType:1.0.0`](reference-data/AdditiveType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--AgreementType:1.0.0`](reference-data/AgreementType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--AliasNameType:1.0.0`](reference-data/AliasNameType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--AliasNameTypeClass:1.0.0`](reference-data/AliasNameTypeClass.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -116,9 +143,16 @@
 |&rarr; [`osdu:wks:reference-data--ArtificialLiftType:1.0.0`](reference-data/ArtificialLiftType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--AzimuthReferenceType:1.0.0`](reference-data/AzimuthReferenceType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--BasinType:1.0.0`](reference-data/BasinType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--BhaStatus:1.0.0`](reference-data/BhaStatus.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--BinGridDefinitionMethodType:1.0.0`](reference-data/BinGridDefinitionMethodType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CalculationMethodType:1.0.0`](reference-data/CalculationMethodType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--CementJobType:1.0.0`](reference-data/CementJobType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ChronoStratigraphy:1.0.0`](reference-data/ChronoStratigraphy.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](reference-data/CollectionPurpose.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--CompressionMethodType:1.0.0`](reference-data/CompressionMethodType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--ConsequenceCategoryType:1.0.0`](reference-data/ConsequenceCategoryType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ConsequenceType:1.0.0`](reference-data/ConsequenceType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ContactRoleType:1.0.0`](reference-data/ContactRoleType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ContractorType:1.0.0`](reference-data/ContractorType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0`](reference-data/CoordinateReferenceSystem.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CoordinateTransformation:1.0.0`](reference-data/CoordinateTransformation.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -129,27 +163,42 @@
 |&rarr; [`osdu:wks:reference-data--DiscretisationSchemeType:1.0.0`](reference-data/DiscretisationSchemeType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--DocumentType:1.0.0`](reference-data/DocumentType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--DrillingReasonType:1.0.0`](reference-data/DrillingReasonType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--ElevCodeEnum:1.0.0`](reference-data/ElevCodeEnum.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--EncodingFormatType:1.0.0`](reference-data/EncodingFormatType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ExistenceKind:1.0.0`](reference-data/ExistenceKind.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FacilityEventType:1.0.0`](reference-data/FacilityEventType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FacilityStateType:1.0.0`](reference-data/FacilityStateType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FacilityType:1.0.0`](reference-data/FacilityType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FeatureType:1.0.0`](reference-data/FeatureType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--FluidFacetPropertyName:1.0.0`](reference-data/FluidFacetPropertyName.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--FluidPropertyFacetName:1.0.0`](reference-data/FluidPropertyFacetName.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--FluidPropertyName:1.0.0`](reference-data/FluidPropertyName.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--FluidRheologicalModelType:1.0.0`](reference-data/FluidRheologicalModelType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--FluidRole:1.0.0`](reference-data/FluidRole.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--FluidType:1.0.0`](reference-data/FluidType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0`](reference-data/GeoPoliticalEntityType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--GeologicalFormation:1.0.0`](reference-data/GeologicalFormation.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--HeaderKeyName:1.0.0`](reference-data/HeaderKeyName.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--InterpolationMethod:1.0.0`](reference-data/InterpolationMethod.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--ItemState:1.0.0`](reference-data/ItemState.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--LegalStatus:1.0.0`](reference-data/LegalStatus.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--LicenseState:1.0.0`](reference-data/LicenseState.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--LineageRelationshipType:1.0.0`](reference-data/LineageRelationshipType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--LinerType:1.0.0`](reference-data/LinerType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--LithoStratigraphy:1.0.0`](reference-data/LithoStratigraphy.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--LithologyCode:1.0.0`](reference-data/LithologyCode.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--LithologySource:1.0.0`](reference-data/LithologySource.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--LithologyType:1.0.0`](reference-data/LithologyType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--LogCurveBusinessValue:1.0.0`](reference-data/LogCurveBusinessValue.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--LogCurveFamily:1.0.0`](reference-data/LogCurveFamily.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--LogCurveMainFamily:1.0.0`](reference-data/LogCurveMainFamily.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--LogCurveType:1.0.0`](reference-data/LogCurveType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--LogType:1.0.0`](reference-data/LogType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--LossCategoryType:1.0.0`](reference-data/LossCategoryType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--MarkerType:1.0.0`](reference-data/MarkerType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--MaterialType:1.0.0`](reference-data/MaterialType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--MudClass:1.0.0`](reference-data/MudClass.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--MudLogParameterType:1.0.0`](reference-data/MudLogParameterType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--OSDUJsonExtensions:1.0.0`](reference-data/OSDUJsonExtensions.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--OSDURegion:1.0.0`](reference-data/OSDURegion.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ObjectiveType:1.0.0`](reference-data/ObjectiveType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -167,6 +216,8 @@
 |&rarr; [`osdu:wks:reference-data--ParameterType:1.0.0`](reference-data/ParameterType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--PetroleumSystemElementType:1.0.0`](reference-data/PetroleumSystemElementType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--PlayType:1.0.0`](reference-data/PlayType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--PlugType:1.0.0`](reference-data/PlugType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--PressureTestType:1.0.0`](reference-data/PressureTestType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ProcessingParameterType:1.0.0`](reference-data/ProcessingParameterType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ProjectRole:1.0.0`](reference-data/ProjectRole.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ProjectStateType:1.0.0`](reference-data/ProjectStateType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -177,9 +228,18 @@
 |&rarr; [`osdu:wks:reference-data--QualityDataRule:1.0.0`](reference-data/QualityDataRule.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--QualityDataRuleSet:1.0.0`](reference-data/QualityDataRuleSet.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](reference-data/QuantitativeAccuracyBand.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--ReasonTripType:1.0.0`](reference-data/ReasonTripType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ResourceCurationStatus:1.0.0`](reference-data/ResourceCurationStatus.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0`](reference-data/ResourceLifecycleStatus.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ResourceSecurityClassification:1.0.0`](reference-data/ResourceSecurityClassification.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--RigType:1.0.0`](reference-data/RigType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--RiskAffectedPersonnel:1.0.0`](reference-data/RiskAffectedPersonnel.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--RiskCategory:1.0.0`](reference-data/RiskCategory.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--RiskDiscipline:1.0.0`](reference-data/RiskDiscipline.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--RiskHierarchyLevel:1.0.0`](reference-data/RiskHierarchyLevel.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--RiskResponseStatus:1.0.0`](reference-data/RiskResponseStatus.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--RiskSubCategory:1.0.0`](reference-data/RiskSubCategory.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--RiskType:1.0.0`](reference-data/RiskType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--SchemaFormatType:1.0.0`](reference-data/SchemaFormatType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--SectionType:1.0.0`](reference-data/SectionType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--SeismicAttributeType:1.0.0`](reference-data/SeismicAttributeType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -200,7 +260,13 @@
 |&rarr; [`osdu:wks:reference-data--SpatialParameterType:1.0.0`](reference-data/SpatialParameterType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--StandardsOrganisation:1.0.0`](reference-data/StandardsOrganisation.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--StringClass:1.0.0`](reference-data/StringClass.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--SurveyToolType:1.0.0`](reference-data/SurveyToolType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--TargetShape:1.0.0`](reference-data/TargetShape.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--TargetType:1.0.0`](reference-data/TargetType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--TectonicSettingType:1.0.0`](reference-data/TectonicSettingType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--TestSubType:1.0.0`](reference-data/TestSubType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--TestType:1.0.0`](reference-data/TestType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--TrajectoryType:1.0.0`](reference-data/TrajectoryType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0`](reference-data/TubularAssemblyStatusType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--TubularAssemblyType:1.0.0`](reference-data/TubularAssemblyType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--TubularComponentConnectionType:1.0.0`](reference-data/TubularComponentConnectionType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -217,8 +283,15 @@
 |&rarr; [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.0`](reference-data/VerticalMeasurementPath.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--VerticalMeasurementSource:1.0.0`](reference-data/VerticalMeasurementSource.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--VerticalMeasurementType:1.0.0`](reference-data/VerticalMeasurementType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--WellActivityPhaseType:1.0.0`](reference-data/WellActivityPhaseType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellActivityProgramType:1.0.0`](reference-data/WellActivityProgramType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellDirection:1.0.0`](reference-data/WellDirection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellFluid:1.0.0`](reference-data/WellFluid.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellInterestType:1.0.0`](reference-data/WellInterestType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--WellPurpose:1.0.0`](reference-data/WellPurpose.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellStatus:1.0.0`](reference-data/WellStatus.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](reference-data/WellboreTrajectoryType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--WellheadType:1.0.0`](reference-data/WellheadType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WordFormatType:1.0.0`](reference-data/WordFormatType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 
 # `type` Schemas
@@ -236,6 +309,7 @@
 |&rarr; [`osdu:wks:work-product-component--FaultSystem:1.0.0`](work-product-component/FaultSystem.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--NotionalSeismicLine:1.0.0`](work-product-component/NotionalSeismicLine.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--PPFGDataset:1.0.0`](work-product-component/PPFGDataset.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:work-product-component--PlannedLithology:1.0.0`](work-product-component/PlannedLithology.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicBinGrid:1.0.0`](work-product-component/SeismicBinGrid.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--SeismicHorizon:1.0.0`](work-product-component/SeismicHorizon.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--SeismicLineGeometry:1.0.0`](work-product-component/SeismicLineGeometry.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -247,9 +321,90 @@
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.0.0`](work-product-component/WellLog.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.0.0`](work-product-component/WellboreMarkerSet.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.0.0`](work-product-component/WellboreTrajectory.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:work-product-component--WorkPackageTemplate:1.0.0`](work-product-component/WorkPackageTemplate.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 
 # `work-product` Schemas
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](work-product/WorkProduct.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+ 
+# Summary of New Schemas (75)
+ 
+|Kind|Status|Status Local|Status Community|
+|----|----|----|----|
+|&rarr; [`osdu:wks:AbstractContact:1.0.0`](abstract/AbstractContact.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractWellRisk:1.0.0`](abstract/AbstractWellRisk.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--ActivityPlan:1.0.0`](master-data/ActivityPlan.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--BHARun:1.0.0`](master-data/BHARun.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--CasingDesign:1.0.0`](master-data/CasingDesign.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--Collection:1.0.0`](master-data/Collection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--EvaluationPlan:1.0.0`](master-data/EvaluationPlan.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--FluidsProgram:1.0.0`](master-data/FluidsProgram.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--GeometricTargetSet:1.0.0`](master-data/GeometricTargetSet.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--LicenseAgreement:1.0.0`](master-data/LicenseAgreement.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--PlannedCementJob:1.0.0`](master-data/PlannedCementJob.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--Rig:1.0.0`](master-data/Rig.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--RigUtilization:1.0.0`](master-data/RigUtilization.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--Risk:1.0.0`](master-data/Risk.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--RunParameterPlan:1.0.0`](master-data/RunParameterPlan.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--SurveyProgram:1.0.0`](master-data/SurveyProgram.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--WellActivityProgram:1.0.0`](master-data/WellActivityProgram.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--WellBarrierElementTest:1.0.0`](master-data/WellBarrierElementTest.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--WellBarrierElementTestPlan:1.0.0`](master-data/WellBarrierElementTestPlan.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--WellPlanningWell:1.0.0`](master-data/WellPlanningWell.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--WellPlanningWell:1.0.1`](master-data/WellPlanningWell.1.0.1.md)|**New schema**; Error: breaking change: WellPlanningWell.1.0.0 &rarr; 1.0.1<br />Breaking change java.lang.AssertionError: Breaking change in allOf element removed<br />|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--WellPlanningWellbore:1.0.0`](master-data/WellPlanningWellbore.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--WellPlanningWellbore:1.0.1`](master-data/WellPlanningWellbore.1.0.1.md)|**New schema**; Error: breaking change: WellPlanningWellbore.1.0.0 &rarr; 1.0.1<br />Breaking change java.lang.AssertionError: Breaking change in allOf element removed<br />|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--WellboreArchitecture:1.0.0`](master-data/WellboreArchitecture.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ActivityCode:1.0.0`](reference-data/ActivityCode.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ActivityLevel:1.0.0`](reference-data/ActivityLevel.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--AdditiveType:1.0.0`](reference-data/AdditiveType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--BhaStatus:1.0.0`](reference-data/BhaStatus.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--CementJobType:1.0.0`](reference-data/CementJobType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ChronoStratigraphy:1.0.0`](reference-data/ChronoStratigraphy.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](reference-data/CollectionPurpose.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ConsequenceCategoryType:1.0.0`](reference-data/ConsequenceCategoryType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ConsequenceType:1.0.0`](reference-data/ConsequenceType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ContactRoleType:1.0.0`](reference-data/ContactRoleType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ElevCodeEnum:1.0.0`](reference-data/ElevCodeEnum.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--FluidFacetPropertyName:1.0.0`](reference-data/FluidFacetPropertyName.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--FluidPropertyFacetName:1.0.0`](reference-data/FluidPropertyFacetName.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--FluidPropertyName:1.0.0`](reference-data/FluidPropertyName.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--FluidRheologicalModelType:1.0.0`](reference-data/FluidRheologicalModelType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--FluidRole:1.0.0`](reference-data/FluidRole.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--FluidType:1.0.0`](reference-data/FluidType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ItemState:1.0.0`](reference-data/ItemState.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--LithoStratigraphy:1.0.0`](reference-data/LithoStratigraphy.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--LithologyCode:1.0.0`](reference-data/LithologyCode.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--LithologySource:1.0.0`](reference-data/LithologySource.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--LithologyType:1.0.0`](reference-data/LithologyType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--LossCategoryType:1.0.0`](reference-data/LossCategoryType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--MudClass:1.0.0`](reference-data/MudClass.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--MudLogParameterType:1.0.0`](reference-data/MudLogParameterType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--PlugType:1.0.0`](reference-data/PlugType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--PressureTestType:1.0.0`](reference-data/PressureTestType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ReasonTripType:1.0.0`](reference-data/ReasonTripType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--RigType:1.0.0`](reference-data/RigType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--RiskAffectedPersonnel:1.0.0`](reference-data/RiskAffectedPersonnel.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--RiskCategory:1.0.0`](reference-data/RiskCategory.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--RiskDiscipline:1.0.0`](reference-data/RiskDiscipline.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--RiskHierarchyLevel:1.0.0`](reference-data/RiskHierarchyLevel.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--RiskResponseStatus:1.0.0`](reference-data/RiskResponseStatus.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--RiskSubCategory:1.0.0`](reference-data/RiskSubCategory.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--RiskType:1.0.0`](reference-data/RiskType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--SurveyToolType:1.0.0`](reference-data/SurveyToolType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--TargetShape:1.0.0`](reference-data/TargetShape.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--TargetType:1.0.0`](reference-data/TargetType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--TestSubType:1.0.0`](reference-data/TestSubType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--TestType:1.0.0`](reference-data/TestType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--TrajectoryType:1.0.0`](reference-data/TrajectoryType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellActivityPhaseType:1.0.0`](reference-data/WellActivityPhaseType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellActivityProgramType:1.0.0`](reference-data/WellActivityProgramType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellDirection:1.0.0`](reference-data/WellDirection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellFluid:1.0.0`](reference-data/WellFluid.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellPurpose:1.0.0`](reference-data/WellPurpose.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellStatus:1.0.0`](reference-data/WellStatus.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellheadType:1.0.0`](reference-data/WellheadType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--PlannedLithology:1.0.0`](work-product-component/PlannedLithology.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--WorkPackageTemplate:1.0.0`](work-product-component/WorkPackageTemplate.1.0.0.md)|**New schema**|DEVELOPMENT|-|
