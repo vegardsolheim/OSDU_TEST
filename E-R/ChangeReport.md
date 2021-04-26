@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions](https://community.opengroup.org/osdu/data/data-definitions)|Data Definitions : 209-indexer-hints</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions](https://community.opengroup.org/osdu/data/data-definitions)|Data Definitions : 19-20-external-data-service-schemas</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema)|
 |Last updated|2021-04-19 14:38:59+02:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann|_To be updated manually when publishing to the community repository._|
 |Commit SHA|d85ab877101c007e33cc579e4bd679751d38e6c1|_To be updated manually when publishing to the community repository._|
@@ -23,6 +23,7 @@
 |&rarr; [`osdu:wks:AbstractBusinessRule:1.0.0`](abstract/AbstractBusinessRule.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractCommonResources:1.0.0`](abstract/AbstractCommonResources.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractCompressionInfo:1.0.0`](abstract/AbstractCompressionInfo.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractContact:1.0.0`](abstract/AbstractContact.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractCoordinates:1.0.0`](abstract/AbstractCoordinates.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractDataset:1.0.0`](abstract/AbstractDataset.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFacility:1.0.0`](abstract/AbstractFacility.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -65,6 +66,7 @@
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|&rarr; [`osdu:wks:dataset--ConnectedSource.Generic:0.2.0`](dataset/ConnectedSource.Generic.0.2.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0`](dataset/File.CompressedVectorHeaders.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:dataset--File.Generic:1.0.0`](dataset/File.Generic.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:dataset--File.WITSML:1.0.0`](dataset/File.WITSML.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -90,6 +92,8 @@
 |----|----|----|----|
 |&rarr; [`osdu:wks:master-data--Agreement:1.0.0`](master-data/Agreement.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Basin:1.0.0`](master-data/Basin.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:0.2.0`](master-data/ConnectedSourceDataJob.0.2.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:0.2.0`](master-data/ConnectedSourceRegistryEntry.0.2.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Field:1.0.0`](master-data/Field.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`](master-data/GeoPoliticalEntity.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Organisation:1.0.0`](master-data/Organisation.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -114,11 +118,14 @@
 |&rarr; [`osdu:wks:reference-data--AnisotropyType:1.0.0`](reference-data/AnisotropyType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ArtefactRole:1.0.0`](reference-data/ArtefactRole.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ArtificialLiftType:1.0.0`](reference-data/ArtificialLiftType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--AuthorizationType:1.0.0`](reference-data/AuthorizationType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--AzimuthReferenceType:1.0.0`](reference-data/AzimuthReferenceType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--BasinType:1.0.0`](reference-data/BasinType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--BinGridDefinitionMethodType:1.0.0`](reference-data/BinGridDefinitionMethodType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CalculationMethodType:1.0.0`](reference-data/CalculationMethodType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CompressionMethodType:1.0.0`](reference-data/CompressionMethodType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--ConnectedDataSourceType:1.0.0`](reference-data/ConnectedDataSourceType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ContactRoleType:1.0.0`](reference-data/ContactRoleType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ContractorType:1.0.0`](reference-data/ContractorType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0`](reference-data/CoordinateReferenceSystem.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CoordinateTransformation:1.0.0`](reference-data/CoordinateTransformation.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -253,3 +260,15 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](work-product/WorkProduct.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+ 
+# Summary of New Schemas (7)
+ 
+|Kind|Status|Status Local|Status Community|
+|----|----|----|----|
+|&rarr; [`osdu:wks:AbstractContact:1.0.0`](abstract/AbstractContact.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:dataset--ConnectedSource.Generic:0.2.0`](dataset/ConnectedSource.Generic.0.2.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:0.2.0`](master-data/ConnectedSourceDataJob.0.2.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:0.2.0`](master-data/ConnectedSourceRegistryEntry.0.2.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--AuthorizationType:1.0.0`](reference-data/AuthorizationType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ConnectedDataSourceType:1.0.0`](reference-data/ConnectedDataSourceType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ContactRoleType:1.0.0`](reference-data/ContactRoleType.1.0.0.md)|**New schema**|DEVELOPMENT|-|

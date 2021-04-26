@@ -4,8 +4,6 @@
  
 # List of Documented Entities
  
-## "E-R" Schemas
-* [ChangeReport](ChangeReport.md)
 ## "abstract" Schemas
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md)
 * [AbstractAliasNames.1.0.0](abstract/AbstractAliasNames.1.0.0.md)
