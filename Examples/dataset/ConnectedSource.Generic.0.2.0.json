@@ -1,6 +1,6 @@
 {
   "id": "namespace:dataset--ConnectedSource.Generic:72e981d6-aa5f-51ea-a76b-f3f2f01eb53a",
-  "kind": "osdu:wks:dataset--ConnectedSource.Generic:1.0.0",
+  "kind": "osdu:wks:dataset--ConnectedSource.Generic:0.2.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -47,8 +47,10 @@
     "SchemaFormatTypeID": "namespace:reference-data--SchemaFormatType:CWLS%20LAS3:",
     "Endian": "BIG",
     "DatasetProperties": {
-      "ConnectedSourceRegistryEntityID": "namespace:master-data--ConnectedSourceRegistryEntry:SomeUniqueConnectedSourceRegistryEntryID:",
-      "ConnectedSourceDataJobID": "namespace:master-data--ConnectedSourceDataJob:SomeUniqueConnectedSourceDataJobID:"
+      "ConnectedSourceRegistryEntryID": "namespace:master-data--ConnectedSourceRegistryEntry:SomeUniqueConnectedSourceRegistryEntryID:",
+      "ConnectedSourceDataJobID": "namespace:master-data--ConnectedSourceDataJob:SomeUniqueConnectedSourceDataJobID:",
+      "SourceDataPartitionID": "Example Connected Source Data Partition ID",
+      "SourceRecordID": "Example Connected Source Record ID"
     },
     "ExtensionProperties": {}
   }

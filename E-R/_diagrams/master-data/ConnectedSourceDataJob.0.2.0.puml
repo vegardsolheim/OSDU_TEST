@@ -15,25 +15,18 @@ skinparam class {
     BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
-package "ConnectedSource.Generic.1.0.0 Entity" <<rectangle>>
+package "ConnectedSourceDataJob.0.2.0 Entity" <<rectangle>>
 {
-abstract class "Abstraction of Dataset" <<Dataset>>
-"Abstraction of Dataset" <|-- "ConnectedSource:Generic"
-class "ConnectedSource:Generic" <<dataset>>
-   note top of "ConnectedSource:Generic" : Class evaluated\nin this E-R diagram
-   abstract class "AbstractDataset" <<abstract>>
-   "ConnectedSource:Generic" *-- "1" "AbstractDataset" : "allOf"
-   class "ConnectedSourceRegistryEntry" <<master-data>>
-   "ConnectedSource:Generic" --> "1" "ConnectedSourceRegistryEntry" : "ConnectedSourceRegistryEntityID"
+class "ConnectedSourceDataJob" <<master-data>>
+   note top of "ConnectedSourceDataJob" : Class evaluated\nin this E-R diagram
    abstract class "AbstractMaster" <<abstract>>
-   "ConnectedSourceRegistryEntry" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractAliasNames" <<abstract>>
-   "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases"
    class "StandardsOrganisation" <<reference-data>>
    "AbstractAliasNames" --> "1" "StandardsOrganisation" : "DefinitionOrganisationID"
    class "Organisation" <<master-data>>
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
    "Organisation" *-- "1" "AbstractMaster" : "allOf"
+   "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases"
    abstract class "AbstractGeoContext" <<abstract>>
    "AbstractMaster" *-- "*" "AbstractGeoContext" : "GeoContexts"
    abstract class "AbstractGeoPoliticalContext" <<abstract>>
@@ -95,9 +88,21 @@ class "ConnectedSource:Generic" <<dataset>>
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases"
-   abstract class "AbstractContact" <<abstract>>
-   "ConnectedSourceRegistryEntry" *-- "*" "AbstractContact" : "Contacts"
-   "AbstractContact" --> "1" "Organisation" : "OrganisationID"
+   abstract class "AbstractGeoContext" <<abstract>>
+   abstract class "AbstractGeoPoliticalContext" <<abstract>>
+   abstract class "AbstractGeoBasinContext" <<abstract>>
+   abstract class "AbstractGeoFieldContext" <<abstract>>
+   abstract class "AbstractGeoPlayContext" <<abstract>>
+   abstract class "AbstractGeoProspectContext" <<abstract>>
+   abstract class "AbstractSpatialLocation" <<abstract>>
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   abstract class "AbstractFeatureCollection" <<abstract>>
+   abstract class "AbstractLegalTags" <<abstract>>
+   abstract class "AbstractAccessControlList" <<abstract>>
+   "ConnectedSourceDataJob" *-- "1" "AbstractMaster" : "allOf"
+   class "ConnectedSourceRegistryEntry" <<master-data>>
+   "ConnectedSourceDataJob" --> "1" "ConnectedSourceRegistryEntry" : "ConnectedSourceRegistryEntryID"
+   "ConnectedSourceRegistryEntry" *-- "1" "AbstractMaster" : "allOf"
    class "Agreement" <<master-data>>
    "ConnectedSourceRegistryEntry" --> "*" "Agreement" : "AgreementIDs"
    "Agreement" *-- "1" "AbstractMaster" : "allOf"
@@ -105,13 +110,7 @@ class "ConnectedSource:Generic" <<dataset>>
    "Agreement" --> "*" "Organisation" : "Counterparties"
    class "any-group-type/AnyObject" <<any-group-type>>
    "Agreement" --> "*" "any-group-type/AnyObject" : "RestrictedResources.ResourceID"
-   class "ConnectedSourceDataJob" <<master-data>>
-   "ConnectedSource:Generic" --> "1" "ConnectedSourceDataJob" : "ConnectedSourceDataJobID"
-   "ConnectedSourceDataJob" *-- "1" "AbstractMaster" : "allOf"
-   "ConnectedSourceDataJob" --> "1" "ConnectedSourceRegistryEntry" : "ConnectedSourceRegistryEntryID"
-   abstract class "AbstractLegalTags" <<abstract>>
    "ConnectedSourceDataJob" *-- "1" "AbstractLegalTags" : "OnIngestionLegalTags"
-   abstract class "AbstractAccessControlList" <<abstract>>
    "ConnectedSourceDataJob" *-- "1" "AbstractAccessControlList" : "OnIngestionAcl"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

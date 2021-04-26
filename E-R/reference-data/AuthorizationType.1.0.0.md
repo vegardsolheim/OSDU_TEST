@@ -70,7 +70,7 @@ Reference value for authorizations pertaining to connected data source service a
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| referred to by | [ConnectedSourceRegistryEntry.1.0.0](../master-data/ConnectedSourceRegistryEntry.1.0.0.md) | ServiceAccounts.AuthorizationTypeID | many (as array) |
+| referred to by | [ConnectedSourceRegistryEntry.0.2.0](../master-data/ConnectedSourceRegistryEntry.0.2.0.md) | ServiceAccounts.AuthorizationTypeID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

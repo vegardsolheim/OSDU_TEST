@@ -6,9 +6,9 @@
 |Reference Information|Value|
 |----|----|
 |Community Repository URL|[https://community.opengroup.org/osdu/data/data-definitions](https://community.opengroup.org/osdu/data/data-definitions)|
-|Last updated|2021-04-01 09:25:44+00:00|
-|Last changed by|Thomas Gehrmann [SLB]|
-|Commit SHA|5b9c5dab7167a40e05372cdf383e229e43b50599|
+|Last updated|2021-04-19 14:38:59+02:00|
+|Last changed by|Thomas Gehrmann|
+|Commit SHA|d85ab877101c007e33cc579e4bd679751d38e6c1|
 
 
 
@@ -66,7 +66,7 @@
 
 |Kind|Status|
 |----|----|
-|`osdu:wks:dataset--ConnectedSource.Generic:1.0.0`|**New schema**|
+|`osdu:wks:dataset--ConnectedSource.Generic:0.2.0`|**New schema**|
 |`osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0`|No Changes|
 |`osdu:wks:dataset--File.Generic:1.0.0`|No Changes|
 |`osdu:wks:dataset--File.WITSML:1.0.0`|No Changes|
@@ -92,8 +92,8 @@
 |----|----|
 |`osdu:wks:master-data--Agreement:1.0.0`|No Changes|
 |`osdu:wks:master-data--Basin:1.0.0`|No Changes|
-|`osdu:wks:master-data--ConnectedSourceDataJob:1.0.0`|**New schema**|
-|`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0`|**New schema**|
+|`osdu:wks:master-data--ConnectedSourceDataJob:0.2.0`|**New schema**|
+|`osdu:wks:master-data--ConnectedSourceRegistryEntry:0.2.0`|**New schema**|
 |`osdu:wks:master-data--Field:1.0.0`|No Changes|
 |`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`|No Changes|
 |`osdu:wks:master-data--Organisation:1.0.0`|No Changes|

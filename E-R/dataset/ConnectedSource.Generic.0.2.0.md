@@ -5,20 +5,20 @@
 
 # ConnectedSource.Generic [Status: Pending]
 The dataset linked to a connected source.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--ConnectedSource.Generic:1.0.0`
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--ConnectedSource.Generic:0.2.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema ConnectedSource.Generic.1.0.0](../../Authoring/dataset/ConnectedSource.Generic.1.0.0.json)
-* Link to &rarr; [Generated Schema ConnectedSource.Generic.1.0.0](../../Generated/dataset/ConnectedSource.Generic.1.0.0.json)
-* Link to &rarr; [Example Record ConnectedSource.Generic.1.0.0](../../Examples/dataset/ConnectedSource.Generic.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema ConnectedSource.Generic.0.2.0](../../Authoring/dataset/ConnectedSource.Generic.0.2.0.json)
+* Link to &rarr; [Generated Schema ConnectedSource.Generic.0.2.0](../../Generated/dataset/ConnectedSource.Generic.0.2.0.json)
+* Link to &rarr; [Example Record ConnectedSource.Generic.0.2.0](../../Examples/dataset/ConnectedSource.Generic.0.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ConnectedSource.Generic System Properties (Version Generic.1.0.0)
+## Table of ConnectedSource.Generic System Properties (Version Generic.0.2.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:dataset\-\-ConnectedSource.Generic:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|namespace:dataset--ConnectedSource.Generic:72e981d6-aa5f-51ea-a76b-f3f2f01eb53a|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|osdu:wks:dataset--ConnectedSource.Generic:1.0.0|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|osdu:wks:dataset--ConnectedSource.Generic:0.2.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(Not skipped for indexing)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
@@ -40,7 +40,7 @@ The dataset linked to a connected source.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ConnectedSource.Generic Data Properties (Version Generic.1.0.0)
+## Table of ConnectedSource.Generic Data Properties (Version Generic.0.2.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Skipped for Indexing|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -54,9 +54,11 @@ The dataset linked to a connected source.
 |data.Endian|[AbstractDataset.1.0.0](../abstract/AbstractDataset.1.0.0.md)|enum string|optional|Endian|Endianness of binary value.  Enumeration: "BIG", "LITTLE".  If absent, applications will need to interpret from context indicators.|<code>BIG&#124;LITTLE</code>|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|BIG|
 |_data.DatasetProperties_|_[AbstractDataset.1.0.0](../abstract/AbstractDataset.1.0.0.md)_|_object_|_required_|_Dataset Properties_|_Placeholder for a specialization._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(Not skipped for indexing)_|_(Not derived)_|_(No natural key)_|_{}_|
 |data.DatasetProperties|[AbstractDataset.1.0.0](../abstract/AbstractDataset.1.0.0.md)|object|required|Dataset Properties|Placeholder for a specialization.|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|{}|
-|_data.DatasetProperties_| |_object_|_optional_|_Dataset Properties_|_Properties specific to a dataset via a connected source._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(Not skipped for indexing)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.DatasetProperties.ConnectedSourceRegistryEntityID &rarr; [ConnectedSourceRegistryEntry](../master-data/ConnectedSourceRegistryEntry.1.0.0.md)| |string|optional|Connected Source Registry Entity ID|The relationship to the OSDU -compliant external, connected data source.|<code>^[\w\-\.]+:master-data\-\-ConnectedSourceRegistryEntry:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ConnectedSourceRegistryEntry](../master-data/ConnectedSourceRegistryEntry.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
-|data.DatasetProperties.ConnectedSourceDataJobID &rarr; [ConnectedSourceDataJob](../master-data/ConnectedSourceDataJob.1.0.0.md)| |string|optional|Connected Source Data Job ID|The relationship to the scheduling, fetch and ingestion configuration.|<code>^[\w\-\.]+:master-data\-\-ConnectedSourceDataJob:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ConnectedSourceDataJob](../master-data/ConnectedSourceDataJob.1.0.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|_data.DatasetProperties_| |_object_|_required_|_Dataset Properties_|_Properties specific to a dataset via a connected source._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(Not skipped for indexing)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.DatasetProperties.ConnectedSourceRegistryEntryID &rarr; [ConnectedSourceRegistryEntry](../master-data/ConnectedSourceRegistryEntry.0.2.0.md)| |string|required|Connected Source Registry Entity ID|The relationship to the OSDU -compliant external, connected data source.|<code>^[\w\-\.]+:master-data\-\-ConnectedSourceRegistryEntry:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ConnectedSourceRegistryEntry](../master-data/ConnectedSourceRegistryEntry.0.2.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|data.DatasetProperties.ConnectedSourceDataJobID &rarr; [ConnectedSourceDataJob](../master-data/ConnectedSourceDataJob.0.2.0.md)| |string|required|Connected Source Data Job ID|The relationship to the scheduling, fetch and ingestion configuration.|<code>^[\w\-\.]+:master-data\-\-ConnectedSourceDataJob:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ConnectedSourceDataJob](../master-data/ConnectedSourceDataJob.0.2.0.md)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|data.DatasetProperties.SourceDataPartitionID| |string|required|Connected Source Data Partition ID|The ID of the external data partition|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
+|data.DatasetProperties.SourceRecordID| |string|required|Connected Source Record ID|The original ID of the dataset record in the external source|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(Not skipped for indexing)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -64,7 +66,7 @@ The dataset linked to a connected source.
  
 # E-R Diagram ConnectedSource.Generic
  
-![ConnectedSource.Generic.1.0.0](../_diagrams/dataset/ConnectedSource.Generic.1.0.0.png)
+![ConnectedSource.Generic.0.2.0](../_diagrams/dataset/ConnectedSource.Generic.0.2.0.png)
  
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

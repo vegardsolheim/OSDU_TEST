@@ -50,7 +50,7 @@
 ## "data-collection" Schemas
 * [DataCollection.1.0.0](data-collection/DataCollection.1.0.0.md)
 ## "dataset" Schemas
-* [ConnectedSource.Generic.1.0.0](dataset/ConnectedSource.Generic.1.0.0.md)
+* [ConnectedSource.Generic.0.2.0](dataset/ConnectedSource.Generic.0.2.0.md)
 * [File.CompressedVectorHeaders.1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md)
 * [File.Generic.1.0.0](dataset/File.Generic.1.0.0.md)
 * [File.WITSML.1.0.0](dataset/File.WITSML.1.0.0.md)
@@ -68,8 +68,8 @@
 ## "master-data" Schemas
 * [Agreement.1.0.0](master-data/Agreement.1.0.0.md)
 * [Basin.1.0.0](master-data/Basin.1.0.0.md)
-* [ConnectedSourceDataJob.1.0.0](master-data/ConnectedSourceDataJob.1.0.0.md)
-* [ConnectedSourceRegistryEntry.1.0.0](master-data/ConnectedSourceRegistryEntry.1.0.0.md)
+* [ConnectedSourceDataJob.0.2.0](master-data/ConnectedSourceDataJob.0.2.0.md)
+* [ConnectedSourceRegistryEntry.0.2.0](master-data/ConnectedSourceRegistryEntry.0.2.0.md)
 * [Field.1.0.0](master-data/Field.1.0.0.md)
 * [GeoPoliticalEntity.1.0.0](master-data/GeoPoliticalEntity.1.0.0.md)
 * [Organisation.1.0.0](master-data/Organisation.1.0.0.md)
@@ -154,7 +154,6 @@
 * [ProspectType.1.0.0](reference-data/ProspectType.1.0.0.md)
 * [QualitativeSpatialAccuracyType.1.0.0](reference-data/QualitativeSpatialAccuracyType.1.0.0.md)
 * [QualityDataRule.1.0.0](reference-data/QualityDataRule.1.0.0.md)
-* [QualityDataRule.1.1.0](reference-data/QualityDataRule.1.1.0.md)
 * [QualityDataRuleSet.1.0.0](reference-data/QualityDataRuleSet.1.0.0.md)
 * [QuantitativeAccuracyBand.1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md)
 * [ResourceCurationStatus.1.0.0](reference-data/ResourceCurationStatus.1.0.0.md)

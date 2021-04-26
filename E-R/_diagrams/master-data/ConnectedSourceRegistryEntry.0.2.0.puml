@@ -15,7 +15,7 @@ skinparam class {
     BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
-package "ConnectedSourceRegistryEntry.1.0.0 Entity" <<rectangle>>
+package "ConnectedSourceRegistryEntry.0.2.0 Entity" <<rectangle>>
 {
 class "ConnectedSourceRegistryEntry" <<master-data>>
    note top of "ConnectedSourceRegistryEntry" : Class evaluated\nin this E-R diagram
@@ -97,10 +97,7 @@ class "ConnectedSourceRegistryEntry" <<master-data>>
    abstract class "AbstractSpatialLocation" <<abstract>>
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
    abstract class "AbstractFeatureCollection" <<abstract>>
-   abstract class "AbstractContact" <<abstract>>
-   "AbstractContact" --> "1" "Organisation" : "OrganisationID"
    "ConnectedSourceRegistryEntry" *-- "1" "AbstractMaster" : "allOf"
-   "ConnectedSourceRegistryEntry" *-- "*" "AbstractContact" : "Contacts"
    class "Agreement" <<master-data>>
    "ConnectedSourceRegistryEntry" --> "*" "Agreement" : "AgreementIDs"
    "Agreement" *-- "1" "AbstractMaster" : "allOf"

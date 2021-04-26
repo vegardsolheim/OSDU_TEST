@@ -1,6 +1,6 @@
 {
-  "id": "namespace:master-data--ConnectedSourceRegistryEntry:0ae7be1c-5df7-5656-98c3-f7c5509a7dfa",
-  "kind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0",
+  "id": "namespace:master-data--ConnectedSourceDataJob:77f02eed-9c3a-5795-8eda-84d91cbb2614",
+  "kind": "osdu:wks:master-data--ConnectedSourceDataJob:0.2.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -145,31 +145,69 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "Name": "TGS",
-    "Description": "Connectivity information for TGS supplier endpoints serving well logs.",
-    "FullOSDUImplementationIndicator": true,
-    "Contacts": [
+    "Name": "TGS Gulf of Mexico Well Logs",
+    "ConnectedSourceRegistryEntryID": "namespace:master-data--ConnectedSourceRegistryEntry:UniqueEntry237342:",
+    "ActiveIndicator": true,
+    "FetchKind": "osdu:wks:master--Wellbore:1.0.0",
+    "Filter": "Curves.CurveType='GR'",
+    "ConnectedSourceDataPartitionID": "osdu",
+    "ScheduleUTC": "0 13 * * 1",
+    "OnIngestionPartitionID": "osdu",
+    "Workflows": [
       {
-        "EmailAddress": "support@company.com",
-        "PhoneNumber": "1-555-281-5555",
-        "RoleTypeID": "namespace:reference-data--ContactRoleType:SomeUniqueContactRoleTypeID:",
-        "Comment": "Example Comment",
-        "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "Name": "Example Name"
+        "WorkflowTag": "FETCH",
+        "WorkflowHandler": "EDS_DAG_fetch_comprehensive",
+        "WorkflowParameters": [
+          {
+            "name": "someparametername",
+            "value": "valueofparameter"
+          },
+          {
+            "name": "someparametername2",
+            "value": "valueofparameter2"
+          }
+        ],
+        "SourceType": "OSDUCore",
+        "Url": "https://www.tgs.com/osdu/indexSearch",
+        "ServiceAccountName": "TGS_Main"
+      },
+      {
+        "WorkflowTag": "INGEST",
+        "WorkflowHandler": "EDS_DAG_ingest_preprocessing",
+        "WorkflowParameters": [
+          {
+            "name": "someparametername",
+            "value": "valueofparameter"
+          },
+          {
+            "name": "someparametername2",
+            "value": "valueofparameter2"
+          }
+        ],
+        "SourceType": "null",
+        "Url": "null",
+        "ServiceAccountName": "null"
       }
     ],
-    "AgreementIDs": [
-      "namespace:master-data--Agreement:SomeUniqueAgreementID:"
-    ],
-    "ServiceAccounts": [
-      {
-        "ServiceAccountName": "TGS account",
-        "AuthorizationTypeID": "namespace:reference-data--AuthorizationType:ActiveDirectory:",
-        "AccountName": "svc_dataprovider",
-        "SecretManagerKey": "svc_dataprovider_key",
-        "TokenURL": "https://login.microsoftonline.com/.../oauth2/v2.0/authorize"
-      }
-    ],
+    "OnIngestionLegalTags": {
+      "legaltags": [
+        "Example legaltags"
+      ],
+      "otherRelevantDataCountries": [
+        "US"
+      ],
+      "status": "compliant"
+    },
+    "OnIngestionAcl": {
+      "owners": [
+        "osdudatamanagers@mycompany.com",
+        "osduadmins@mycompany.com"
+      ],
+      "viewers": [
+        "osdupublic@mmycompany.com"
+      ]
+    },
+    "LastSuccessfulRunDateUTC": "2020-02-01T09:28:56.321-10:00",
     "ExtensionProperties": {}
   }
 }
