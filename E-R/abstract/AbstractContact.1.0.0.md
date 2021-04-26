@@ -24,15 +24,6 @@ An object with properties that describe a specific person or other point-of-cont
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-
-# AbstractContact.1.0.0 Usage
-
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| included by | [ConnectedSourceRegistryEntry.1.0.0](../master-data/ConnectedSourceRegistryEntry.1.0.0.md) | Contacts | many (as array) |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
  
 # E-R Diagram Abstract Contact
  
