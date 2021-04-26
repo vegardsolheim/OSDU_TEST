@@ -75,6 +75,7 @@ class Constants(object):
         'nested',
         'nested-allOf'
     ]
+    SIDE_CAR = 'SideCar'
     NO_SYSTEM_PROPERTIES_GROUP_TYPES = ['abstract', 'manifest', 'data-collection']  # they are NOT group-types!
     GENERIC = 'Generic'
     REFERENCE_DATA_GROUP_TYPE = GROUP_TYPES[3]  # watch that reference-data stays
@@ -138,7 +139,8 @@ class Constants(object):
     OSDU_FOR_TAG = 'x-osdu-frame-of-reference'
     OSDU_RELATIONSHIP = 'x-osdu-relationship'
     OSDU_DERIVED_TAG = 'x-osdu-is-derived'
-    OSDU_SKIP_INDEXING_TAG = 'x-osdu-skip-indexing'
+    OSDU_SKIP_INDEXING_TAG = 'x-osdu-indexing'
+    INDEXER_DEFAULT_HINT = '{"type":"object"}'
     OSDU_REVIEW_STATUS = 'x-osdu-review-status'
     OSDU_ATTRIBUTION_AUTHORITY = 'x-osdu-attribution-authority'
     OSDU_ATTRIBUTION_PUBLICATION = 'x-osdu-attribution-publication'
@@ -150,6 +152,7 @@ class Constants(object):
     X_SCHEMA_SOURCE = 'x-osdu-schema-source'
     X_INHERITING_FROM = 'x-osdu-inheriting-from-kind'
     X_SUPPORTED_FORMATS = 'x-osdu-supported-file-formats'
+    X_SIDE_CAR = 'x-osdu-side-car-type-to'
     ABSTRACTIONS = {'AbstractReferenceType': 'ReferenceType',
                     'AbstractWPCGroupType': 'WorkProductComponent',
                     'AbstractProject': 'Project',
@@ -158,9 +161,16 @@ class Constants(object):
                     'AbstractFile': 'File',
                     'AbstractFileCollection': 'FileCollection'}  # they don't necessarily exist as type
     WORKBOOK_ARRAY_SEPARATOR = '|'
-    SKIP_THIS = 'ProposalTest'
     PROPOSAL_SPECULATIVE_PROPERTY_CREATION = False  # this is not a constant, set by OsduSchemaComposer arguments
     MANIFEST_REF_DATA = 'ReferenceData'
+    SCHEMA_STATUS_PUBLISHED = 'PUBLISHED'
+    SCHEMA_STATUS_DEVELOPMENT = 'DEVELOPMENT'
+
+    @staticmethod
+    def skip_this(entity: str) -> bool:
+        if entity.startswith('ProposalTest') or entity == 'SchemaStatus':
+            return True
+        return False
 
     @staticmethod
     def create_pattern(group_type: str, entity_type: str) -> str:
@@ -453,6 +463,27 @@ class Logger(object):
         exit(-1)
 
 
+class EntityTypeToMarkdown(object):
+    def __init__(self):
+        self.entity_md = dict()
+        for md_file in Utility.find_files(Constants.ER_FOLDER, Constants.SCHEMA_ROOT, '*.md'):
+            name = os.path.basename(md_file).split('.')[0]
+            entity_version = os.path.basename(os.path.splitext(md_file)[0])
+            self.entity_md[entity_version] = md_file
+            if self.entity_md.get(name, md_file) >= md_file:
+                self.entity_md[name] = md_file
+
+    def find_markdown_for_entity(self, entity:str) -> Union[str, None]:
+        return self.entity_md.get(entity)
+
+    def find_markdown_for_kind(self, kind: str) -> Union[str, None]:
+        if isinstance(kind, str) and len(kind.split(':')) == 4:
+            entity_version = kind.split(':')[-2]+'.'+kind.split(':')[-1]
+            entity_version = entity_version.split(Constants.SEPARATOR_UNESCAPED)[-1]
+            return self.entity_md.get(entity_version)
+        return None
+
+
 class EntityInfo(object):
     def __init__(self):
         self.group_type_folder = None
@@ -484,6 +515,28 @@ class EntityInfo(object):
                self.title is not None
 
 
+class LocalRepo(object):
+    def __init__(self):
+        self.repo = Repo()
+        self.branch_name = self.repo.active_branch.name
+        for remote in self.repo.remotes:
+            for url in remote.urls:
+                self.remote_url = url.replace('.git', '')
+
+    def find_files_to_update(self, extension: str) -> list:
+        result = list()
+        for item in self.repo.untracked_files:  # new files
+            if item.endswith(extension):
+                result.append(item)
+        for item in self.repo.index.diff(None):  # inplace changes, normal edits
+            if item.b_path.endswith(extension):
+                result.append(item.b_path)
+        for item in self.repo.index.diff('HEAD'):  # renames
+            if item.b_path.endswith(extension):
+                result.append(item.b_path)
+        return result
+
+
 class CommunityRepo(object):
     def __init__(self):
         self.ok = False
@@ -503,16 +556,21 @@ class CommunityRepo(object):
             self.ok = True
 
     def report(self) -> list:
-        fmt = '|{}|{}|'
         lines = list()
         if self.ok:
+            upd = '_To be updated manually when publishing to the community repository._'
+            fmt = '|{}|{}|{}|'
+            link = '[{}]({})'
             lines.append('\n')
-            lines.append(fmt.format('Reference Information', 'Value'))
-            lines.append(fmt.format('----', '----'))
-            lines.append(fmt.format('Community Repository URL', '[{}]({})'.format(self.url, self.url)))
-            lines.append(fmt.format('Last updated', str(self.commit.committed_datetime)))
-            lines.append(fmt.format('Last changed by', self.commit.author.name))
-            lines.append(fmt.format('Commit SHA', self.commit.hexsha))
+            dd_url = LocalRepo().remote_url
+            community = 'url: {}'.format(link.format(self.url, self.url))
+            local = 'Data Definitions : {}</br>url: {}'.format(LocalRepo().branch_name, link.format(dd_url, dd_url))
+            lines.append(fmt.format('Reference Information', 'Community Repository', 'Branch'))
+            lines.append(fmt.format('----', '----', '----'))
+            lines.append(fmt.format('Repository', community, local))
+            lines.append(fmt.format('Last updated', str(self.commit.committed_datetime), upd))
+            lines.append(fmt.format('Last changed by', self.commit.author.name, upd))
+            lines.append(fmt.format('Commit SHA', self.commit.hexsha, upd))
             lines.append('\n')
         return lines
 
@@ -522,17 +580,26 @@ class ChangeReport(object):
     LOAD_PATH = ['SchemaRegistrationResources', 'shared-schemas', 'osdu']
     LOAD_SEQUENCE = 'load_sequence.1.0.0.json'
     AUTHORITY_VARIABLE = '{{schema-authority}}'
-    REPORT_PATH = [Constants.ER_FOLDER[0], 'ChangeReport.md']
-    TBL_FMT = '|{}|{}|'
+    SCHEMA_STATUS_PATH = [Constants.GENERATED_FOLDER[0], 'SchemaStatus.json']
+    TBL_HEADERS = ['Kind', 'Status', 'Status Local', 'Status Community']
+    TBL_SEP = ['----', '----', '----', '----']
+    TBL_FMT = '|{}|{}|{}|{}|'
     JSON_KEYS = ['description', 'title', 'pattern', 'example']
-    SKIP = ['schema-namespace:source-context:entity-type:0.0.0']
+    SKIP = ['schema-namespace:source-context:entity-type:0.0.0', 'osdu:wks:Proposals--Proposals_Template:1.0.0']
     FIXED = '`{}`'
+
+    @staticmethod
+    def get_change_report_path() -> str:
+        path_parts = [Constants.ER_FOLDER[0], 'ChangeReport.md']
+        return os.path.join(Constants.SCHEMA_ROOT, *path_parts)
 
     def __init__(self):
         self.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
+        self.report_dir = os.path.dirname(self.get_change_report_path())
         self.__count = 0
         self.__parent_key = ''
         self.baseline_schemas = dict()
+        self.schema_status = self.__load_schema_status()
         self.local_schemas = dict()
         self.lines = ['[[_TOC_]]', '', '# Change Report']
         if self.COMMUNITY is not None:
@@ -543,6 +610,7 @@ class ChangeReport(object):
             self.__load_reference_schema_paths()
             self.__load_local_schema_paths()
             self.__save_report()
+            self.__save_schema_status()
 
     def __load_reference_schema_paths(self):
         path = os.path.join(self.COMMUNITY, *self.LOAD_PATH, self.LOAD_SEQUENCE)
@@ -555,28 +623,61 @@ class ChangeReport(object):
 
     def __load_local_schema_paths(self):
         all_files = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)
+        e_to_md = EntityTypeToMarkdown()
         last_gty = ''
         older = ''
+        summary_new = list()
         for file in sorted(all_files):
+            if os.path.basename(os.path.dirname(file)) == Constants.GENERATED_FOLDER[0]:
+                continue
             schema = Utility.load_json(file)
             kind = schema.get(Constants.X_SCHEMA_SOURCE)
             if kind in self.SKIP:
                 continue
+            if kind is not None and kind not in self.schema_status:
+                self.schema_status[kind] = Constants.SCHEMA_STATUS_DEVELOPMENT  # default; status is set manually
+            status_loc = self.schema_status.get(kind, Constants.SCHEMA_STATUS_DEVELOPMENT)
             sem_version_report = self.__check_semantic_version(older, file)
             older = file
             gty = os.path.basename(os.path.dirname(file))
             if gty != last_gty:
-                self.lines.extend(['', '# {}'.format(gty), '',
-                                   self.TBL_FMT.format('Kind', 'Status'), self.TBL_FMT.format('----', '----')])
+                self.lines.extend(['', '# `{}` Schemas'.format(gty), '',
+                                   self.TBL_FMT.format(*self.TBL_HEADERS), self.TBL_FMT.format(*self.TBL_SEP)])
                 last_gty = gty
-            fixed_kind = self.FIXED.format(kind)
+            fixed_kind = self.__hyperlinked_kind(e_to_md, kind)
             if kind in self.baseline_schemas:
-                self.lines.append(self.TBL_FMT.format(fixed_kind, self.__analyse(kind, schema) + sem_version_report))
+                status_cty = self.__get_community_status(kind)
+                self.lines.append(self.TBL_FMT.format(fixed_kind, self.__analyse(kind, schema) + sem_version_report,
+                                                      status_loc, status_cty))
             else:
-                self.lines.append(self.TBL_FMT.format(fixed_kind, '**New schema**' + sem_version_report))
+                status_cty = '-'
+                new_schema = self.TBL_FMT.format(fixed_kind, '**New schema**' + sem_version_report,
+                                                 status_loc, status_cty)
+                self.lines.append(new_schema)
+                summary_new.append(new_schema)
+        if len(summary_new) > 0:
+            self.lines.extend([' ', '# Summary of New Schemas ({})'.format(len(summary_new)), ' ',
+                               self.TBL_FMT.format(*self.TBL_HEADERS), self.TBL_FMT.format(*self.TBL_SEP)])
+            self.lines.extend(summary_new)
+
+    def __hyperlinked_kind(self, e_to_md: EntityTypeToMarkdown, kind: str) -> str:
+        fixed_kind = self.FIXED.format(kind)
+        md = e_to_md.find_markdown_for_kind(kind)
+        if md is not None:
+            relative_md = pathlib.Path(os.path.relpath(md, self.report_dir)).as_posix()
+            fixed_kind = '&rarr; [{}]({})'.format(fixed_kind, relative_md)
+        return fixed_kind
+
+    def __get_community_status(self, kind: str) -> str:
+        status = 'Error'
+        if kind in self.baseline_schemas:
+            bls = Utility.load_json(self.baseline_schemas[kind])
+            if isinstance(bls, dict):
+                status = bls.get('schemaInfo', dict()).get('status', status)
+        return status
 
     @staticmethod
-    def __check_semantic_version(older: str, younger:str)->str:
+    def __check_semantic_version(older: str, younger: str) -> str:
         result = ''
         comparer = SemanticVersionComparison(older, younger)
         if older != '' and comparer.is_versioned():
@@ -593,20 +694,37 @@ class ChangeReport(object):
         return result
 
     def __save_report(self):
-        path = os.path.join(Constants.SCHEMA_ROOT, *self.REPORT_PATH)
+        path = self.get_change_report_path()
         with open(path, "w", encoding='utf-8') as text_file:
             text_file.writelines('\n'.join(self.lines))
 
+    def __load_schema_status(self) -> dict:
+        path = os.path.join(Constants.SCHEMA_ROOT, *self.SCHEMA_STATUS_PATH)
+        if os.path.exists(path):
+            return Utility.load_json(path)
+        else:
+            return dict()
+
+    def __save_schema_status(self):
+        path = os.path.join(Constants.SCHEMA_ROOT, *self.SCHEMA_STATUS_PATH)
+        Utility.save_json(self.schema_status, path, sort_keys=True)
+
     def __analyse(self, kind: str, schema: dict) -> str:
         b_schema = Utility.load_json(self.baseline_schemas[kind])
+        a_as_str = json.dumps(schema)
         b_as_str = json.dumps(b_schema)
         b_as_str = b_as_str.replace(self.AUTHORITY_VARIABLE, Constants.DEFAULT_KIND_AUTHORITY)
         b_schema = json.loads(b_as_str).get('schema')
+        b_as_str = json.dumps(b_schema)
+        str_equal = a_as_str == b_as_str
         report = list()
         self.__count = 0
         self.__recursively_compare(schema, b_schema, report)
-        if len(report) > 0:
-            result = 'Changes: ' + '; <br />'.join(report)
+        if len(report) > 0 or not str_equal:
+            prefix = 'Changes: '
+            if not str_equal:
+                prefix += 'Differences in schema '
+            result = prefix + '; <br />'.join(report)
         else:
             result = 'No Changes'
         return result
@@ -759,16 +877,24 @@ class ExcelProposalParser(object):
     VALIDATION_SHEET = 'Validation'
     PROPOSAL_TEMPLATE = Constants.PROPOSAL_TEMPLATE
 
-    def __init__(self, spell_checker: OsduSpellChecker, parse_all=False):
+    def __init__(self, spell_checker: OsduSpellChecker, parse_all=False, proposal_template=False):
+        self.do_template = proposal_template
         self.spell = spell_checker
         self.parse_all = parse_all
         self.current_workbook = ''
         self.schema = dict()
         self.array_prp = None
         self.rework = dict()
+        self.is_side_car = False
+        self.context = ''
         self.properties = None
         self.pps = None  # proposed property sheet, parsed
-        all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT, search_expression='*.xlsx')
+        if self.parse_all:
+            all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT,
+                                           search_expression='*.xlsx')
+        else:
+            repo = LocalRepo()
+            all_files = repo.find_files_to_update('.xlsx')
         for file in all_files:
             if self.__parse_this_workbook(file):
                 self.__parse_one_proposal_file(file)
@@ -776,25 +902,14 @@ class ExcelProposalParser(object):
         self.spell.export()
 
     def __parse_this_workbook(self, file: str) -> bool:
-        """This is a simplistic optimisation: compare the last modified timestamps, if workbook is younger, re-parse"""
-        parse_it = False
-        if not os.path.basename(file).startswith('~') and self.PROPOSAL_TEMPLATE not in file:
-            base_name = os.path.basename(file).replace(Constants.EXCEL_EXTENSION, Constants.JSON_EXTENSION)
-            target = Utility.get_authoring_path(base_name, False)
-            if self.parse_all:
-                parse_it = True
-            elif target is not None and os.path.isfile(target):
-                lm_js = os.path.getmtime(target)
-                lm_wb = os.path.getmtime(file)
-                parse_it = lm_wb > lm_js
-                if not parse_it:
-                    print('Skipped {} (up to date)'.format(os.path.basename(file)))
-            else:
-                parse_it = True
+        parse_it = not os.path.basename(file).startswith('~') and self.PROPOSAL_TEMPLATE not in file
         return parse_it
 
     def __parse_one_proposal_file(self, file: str):
+        if not os.path.isfile(file):  # moved file
+            return
         self.current_workbook = os.path.basename(file)
+        self.is_side_car = False  # reset
         print('Working with {}'.format(self.current_workbook))
         self.group_type = os.path.basename(os.path.dirname(file))
         wb = openpyxl.load_workbook(filename=file, data_only=True)
@@ -833,6 +948,7 @@ class ExcelProposalParser(object):
         self.major = versions[0]
         self.minor = versions[1]
         self.patch = versions[2]
+        self.context = 'workbook {}; sheet {}'.format(self.current_workbook, self.pps.sheet.title)
         if self.__create_schema():
             Utility.save_json(self.schema, self.pps.authoring)
         else:
@@ -887,15 +1003,35 @@ class ExcelProposalParser(object):
             required = self.__add_properties(obj_prp)
             if len(required) > 0:
                 container[Constants.REQUIRED] = required
+            self.__check_side_car()
             ok = True
         else:
             ok = False
         return ok
 
+    def __check_side_car(self):
+        sc = None
+        if self.is_side_car:
+            for p in self.pps.properties:
+                rfo = p.get(self.HDR_PRP[self.HDR_PRP_RFO])
+                grp = p.get(self.HDR_PRP[self.HDR_PRP_GRP])
+                found = rfo is not None and grp is not None
+                if found:
+                    sc = self.__side_car_from_gty_rfo(grp, rfo)
+                    break
+        if sc is not None:
+            self.schema[Constants.X_SIDE_CAR] = sc
+
+    @staticmethod
+    def __side_car_from_gty_rfo(group_type: str, entity_type: str) -> Union[list, None]:
+        pattern = Constants.create_pattern(group_type, entity_type)
+        result = OsduSchemaComposer.create_relationship_decoration(pattern)
+        return result
+
     def __add_properties(self, prp):
         required = list()
         for p in self.pps.properties:
-            proposal = ProposalRecord(p, self.__validate_inclusion, self.spell)
+            proposal = ProposalRecord(p, self.__validate_inclusion, self.spell, self.context)
             if proposal.is_valid() and p.get('State', 'n/a') != ProposalSheet.REJECTED:
                 schema = dict()
                 required.extend(proposal.set_record(self, schema))
@@ -904,6 +1040,7 @@ class ExcelProposalParser(object):
 
     def import_from_sheet(self, prp_dict: dict, rfo: str, is_all_of: bool):
         if rfo in self.named_objects:
+            self.context = 'workbook {}; sheet {}'.format(self.current_workbook, rfo)
             pps = self.named_objects[rfo]
             title = pps.header_obj_values.get(self.HDR_OBJ[self.HDR_TITLE])
             if title and len(title) > 0 and Constants.TITLE not in prp_dict:
@@ -913,9 +1050,12 @@ class ExcelProposalParser(object):
                 prp_dict[Constants.DESCRIPTION] = description
             if is_all_of:
                 self.__import_all_of_from_sheet(prp_dict, pps)
-            else:
+            elif len(pps.properties) > 0:
                 for p in pps.properties:
                     self.__add_nested_member(p, prp_dict)
+            else:
+                Logger.log_error_or_warning(
+                    'Error: workbook {}; forgot to set review State in sheet {}?'.format(self.current_workbook, rfo))
         else:
             Logger.log_error_or_warning(
                 'Error: {}:{} is not in the list of worksheets: {}'.format(self.current_workbook, rfo,
@@ -923,6 +1063,8 @@ class ExcelProposalParser(object):
 
     def __import_all_of_from_sheet(self, prp_dict, pps):
         d = {Constants.TYPE: Constants.OBJECT}
+        if Constants.ALL_OF not in prp_dict:
+            prp_dict[Constants.ALL_OF] = list()
         prp_dict[Constants.ALL_OF].append(d)
         for p in pps.properties:
             all_of = False
@@ -937,7 +1079,7 @@ class ExcelProposalParser(object):
 
     def __add_nested_member(self, p, prp_dict):
         self.spell.context = self.current_workbook
-        proposal = ProposalRecord(p, self.__validate_inclusion, self.spell)
+        proposal = ProposalRecord(p, self.__validate_inclusion, self.spell, self.context)
         properties = prp_dict.get(Constants.PROPERTIES, dict())
         if proposal.is_valid() and proposal.name:
             self.__create_nested_member(properties, proposal, prp_dict)
@@ -1036,9 +1178,10 @@ class ExcelProposalParser(object):
     def __default_all_of(self, sheet_group_type: str):
         group_type = sheet_group_type.split('/')[0]
         sub_type = sheet_group_type.split('/')[-1]
+        self.is_side_car = sub_type == Constants.SIDE_CAR
         all_of = list()
         if group_type == 'master-data':
-            if self.__must_add_abstract_master(self.current_workbook):
+            if self.__must_add_abstract_master(self.current_workbook, sub_type):
                 all_of.append({Constants.D_REF: '../abstract/AbstractMaster.1.0.0.json'})
             if sub_type == 'Facility':
                 all_of.append({Constants.D_REF: '../abstract/AbstractFacility.1.0.0.json'})
@@ -1059,7 +1202,9 @@ class ExcelProposalParser(object):
         return all_of
 
     @staticmethod
-    def __must_add_abstract_master(entity_name: str) -> bool:
+    def __must_add_abstract_master(entity_name: str, sub_type: str) -> bool:
+        if sub_type == Constants.SIDE_CAR:
+            return False
         for slim in Constants.SLIM_MASTER_TYPES:
             if entity_name.startswith(slim):
                 return False
@@ -1273,7 +1418,7 @@ class ProposalSheet(object):
 
 
 class ProposalRecord(object):
-    def __init__(self, prp: dict, inclusion_validator, spell: OsduSpellChecker):
+    def __init__(self, prp: dict, inclusion_validator, spell: OsduSpellChecker, context: str):
         self.spell = spell
         self.inclusion_validator = inclusion_validator
         self.prp = prp
@@ -1285,6 +1430,8 @@ class ProposalRecord(object):
             else:
                 Logger.error_abort('Error: empty property name.')
         self.type = self.__set_string(ExcelProposalParser.HDR_PRP_TYP, 'none').lower()
+        if self.type == 'none':
+            Logger.log_error_or_warning('Error: {} missing type for property {}'.format(context, self.name))
         self.description = self.__set_string(ExcelProposalParser.HDR_PRP_DSC)
         self.example = self.__set_string(ExcelProposalParser.HDR_PRP_EXP)
         self.pattern = None
@@ -1298,7 +1445,7 @@ class ProposalRecord(object):
         self.constant = self.__set_string(ExcelProposalParser.HDR_PRP_CON)
         self.is_derived = self.__set_string(ExcelProposalParser.HDR_PRP_DRV)
         self.format = self.__set_string(ExcelProposalParser.HDR_PRP_FMT)
-        self.is_indexed = self.__set_boolean(ExcelProposalParser.HDR_PRP_IDX, True)
+        self.indexer_hint = self.__set_string(ExcelProposalParser.HDR_PRP_IDX, Constants.INDEXER_DEFAULT_HINT)
         self.frame_of_reference = self.__set_string(ExcelProposalParser.HDR_PRP_FOR)
         self.attribution_authority = self.__set_string(ExcelProposalParser.HDR_PRP_ATA)
         self.attribution_publication = self.__set_string(ExcelProposalParser.HDR_PRP_ATP)
@@ -1424,8 +1571,12 @@ class ProposalRecord(object):
         derived = self.__is_derived_value_for_schema_definition()
         if derived is not None:
             prp_dict[Constants.OSDU_DERIVED_TAG] = derived
-        if not self.is_indexed:
-            prp_dict[Constants.OSDU_SKIP_INDEXING_TAG] = True
+        if self.indexer_hint != Constants.INDEXER_DEFAULT_HINT:
+            try:
+                js = json.loads(self.indexer_hint)
+                prp_dict[Constants.OSDU_SKIP_INDEXING_TAG] = js
+            except Exception:
+                pass
         if self.frame_of_reference:
             prp_dict[Constants.OSDU_FOR_TAG] = self.frame_of_reference
         if self.attribution_authority:
@@ -1622,16 +1773,23 @@ class OsduSchemaComposer(object):
         parser.add_argument('-force', action='store_true',
                             help='Force the re-parsing of all proposal workbooks, independent of timestamps.',
                             default=False)
+        parser.add_argument('-proposal_template', action='store_true',
+                            help='Force the creation of a dummy schema from the Template_Proposal.xlsx. '
+                                 '(Internal use only!)',
+                            default=False)
         arguments = parser.parse_args()
         # create schema properties independent of review state?
         Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION = arguments.speculative
         self.spell = OsduSpellChecker()
-        ExcelProposalParser(self.spell, arguments.force)
+        ExcelProposalParser(self.spell, arguments.force, arguments.proposal_template)
         self.assert_file_name_uniqueness()
         self.entity_dependencies = dict()
         self.example_matches = self.__get_fixed_example_matches()
         self.license_text = 'Error: License text not loaded'
         # load template and abstract resources
+        self.side_car_targets = None
+        self.side_car_type = ''
+        self.side_car_gty = ''
         self.schema = dict()
         self.type_repo = dict()
         self.type_manifests = list()
@@ -1674,9 +1832,15 @@ class OsduSchemaComposer(object):
                 self.schema[Constants.X_INHERITING_FROM] = inherited
                 status = 'Generated'
                 Utility.save_json(self.schema, target)
-                self.entity_dependencies[self.entity_info.entity_version()][Constants.SYS_KIND] = self.schema[
+                dep_entry = self.entity_dependencies.get(self.entity_info.entity_version(), dict())
+                register = len(dep_entry) > 0
+                sc = self.schema.get(Constants.X_SIDE_CAR)
+                if sc is not None:
+                    dep_entry[Constants.X_SIDE_CAR] = sc
+                dep_entry[Constants.SYS_KIND] = self.schema[
                     Constants.X_SCHEMA_SOURCE]
-                self.__register_type(target)
+                if register:
+                    self.__register_type(target)
             else:
                 status = 'Failed:  '
                 Logger.log_error_or_warning('{} {}'.format(status, Utility.get_relative_path(target)))
@@ -1729,7 +1893,7 @@ class OsduSchemaComposer(object):
         if len(type_version) == 0:
             Logger.error_abort('Error: no Type schema found.')
         for entity, path in self.type_repo.items():
-            if entity.startswith(Constants.SKIP_THIS):
+            if Constants.skip_this(entity):
                 continue
             schema = Utility.load_json(path)
             description = schema.get('description', 'No description provided.')
@@ -1909,10 +2073,12 @@ class OsduSchemaComposer(object):
                                              'group': Constants.ABSTRACT}
 
     def __chase_dependencies(self) -> bool:
-        if self.entity_info.entity_version().startswith(Constants.SKIP_THIS):
+        if Constants.skip_this(self.entity_info.entity_version()) or \
+                self.entity_info.entity_type.startswith(Constants.PROPOSAL_TEMPLATE.split('.')[0]):
             return True
         my_dependencies = list()
         my_relations = list()
+        self.__extract_side_car_info()
         self.__process(self.raw_schema, my_dependencies, my_relations, self.entity_info.entity_type)
         self.entity_dependencies[self.entity_info.entity_version()] = {'dependencies': my_dependencies,
                                                                        'inherited_from': self.inherited_from,
@@ -1925,6 +2091,27 @@ class OsduSchemaComposer(object):
                 Logger.log_error_or_warning('Error: referencing a non existing schema fragment: {}'.format(dep))
                 return False
         return True
+
+    def __extract_side_car_info(self):
+        self.side_car_gty = ''
+        self.side_car_type = ''
+        self.side_car_targets = None
+        sc = self.raw_schema.get(Constants.X_SIDE_CAR)
+        if isinstance(sc, list):
+            self.side_car_targets = sc
+            for sci in self.side_car_targets:
+                if Constants.GROUP_TYPE_LABEL not in sci:
+                    sci[Constants.GROUP_TYPE_LABEL] = Constants.ANY_GROUP
+                if Constants.ENTITY_TYPE_LABEL not in sci:
+                    sci[Constants.ENTITY_TYPE_LABEL] = Constants.ANY_OBJECT
+        elif isinstance(sc, str) and sc.count(':') >= 3:
+            side_car_type = sc.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+            side_car_gty = sc.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+            element = dict()
+            element[Constants.GROUP_TYPE_LABEL] = side_car_gty
+            if side_car_type != Constants.ANY_OBJECT:
+                element[Constants.ENTITY_TYPE_LABEL] = side_car_type
+            self.side_car_targets = [element]
 
     def __process(self, raw, my_dependencies, my_relations, root='root', array=False):
         cardinality = '1'
@@ -1987,9 +2174,17 @@ class OsduSchemaComposer(object):
                 Logger.log_error_or_warning(
                     'Error on entity {}, property {}: target entity {} is not defined as schema.'.format(
                         self.entity_info.entity_type, root, entity))
-            my_relations.append(
-                {'name': root, 'targetGroup': group, 'targetEntity': entity, Constants.TYPE: 'relation',
-                 'cardinality': cardinality})
+            r = {'name': root, 'targetGroup': group, 'targetEntity': entity, Constants.TYPE: 'relation',
+                 'cardinality': cardinality}
+            self.__set_side_car_relation_flag(entity, group, r)
+            my_relations.append(r)
+
+    def __set_side_car_relation_flag(self, entity: str, group_type: str, r: dict):
+        if isinstance(self.side_car_targets, list):
+            for sc in self.side_car_targets:
+                if sc.get(Constants.GROUP_TYPE_LABEL, '') == group_type and \
+                        sc.get(Constants.ENTITY_TYPE_LABEL, '') == entity:
+                    r[Constants.X_SIDE_CAR] = True
 
     def __process_d_ref(self, cardinality, my_dependencies, my_relations, raw, root):
         value = raw[Constants.D_REF]
@@ -2438,7 +2633,7 @@ class OsduSchemaComposer(object):
         return (isinstance(value, dict) and key != Constants.SYS_ID) and Constants.PATTERN in value
 
     @staticmethod
-    def __create_relationship_decoration(pattern: str):
+    def __create_relationship_decoration(pattern: str) -> Union[list, None]:
         decoration = None
         groups, entities = Constants.unpack_pattern(pattern)
         if len(groups) > 0 and len(entities) > 0:
@@ -2453,6 +2648,10 @@ class OsduSchemaComposer(object):
                 if len(element) > 0:
                     decoration.append(copy.deepcopy(element))
         return decoration
+
+    @staticmethod
+    def create_relationship_decoration(pattern: str) -> Union[list, None]:
+        return OsduSchemaComposer.__create_relationship_decoration(pattern)
 
     def __create_authoring_manifest_records(self):
         group_type_names = ['master-data', 'reference-data', 'dataset', 'work-product', 'work-product-component']
