@@ -199,6 +199,7 @@ Status: Published
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalMeasurementUnitOfMeasureID | one |
 | Referred to by | [AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) | unitOfMeasureID | one |
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | ProjectSpecifications.UnitOfMeasureID | many (as array) |
+| Referred to by | [AbstractProperty.1.0.0](../work-product-component/AbstractProperty.1.0.0.md) | UnitOfMeasureID | one |
 | Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping.UoM | many (as array) |
 | Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | HorizontalAxisUnitID | one |
 | Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | VerticalAxisUnitID | one |

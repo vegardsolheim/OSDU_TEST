@@ -75,6 +75,7 @@ class ProposalGenerator(object):
                             default=False)
         arguments = parser.parse_args()
         self.overwrite = arguments.overwrite
+        self.folder = '<group-type>'
         self.entity_prp = None
         self.workbook = None
         self.workbook_path = None
@@ -204,7 +205,7 @@ class ProposalGenerator(object):
                 self.__make_constant(prp, result)
             else:
                 t = ''
-                if Constants.D_REF in prp:
+                if Constants.D_REF in prp or Constants.ALL_OF in prp:
                     t = Constants.OBJECT  # default for $ref is object
                 result[self.REC_TYP] = prp.get(Constants.TYPE, t)
                 t = result[self.REC_TYP]
@@ -245,15 +246,10 @@ class ProposalGenerator(object):
             result[self.REC_IRQ] = 'Y'
         else:
             result[self.REC_IRQ] = 'N'
-        index_hint = prp.get(Constants.OSDU_SKIP_INDEXING_TAG, 'Y')
-        if isinstance(index_hint, dict):
-            if 'type' in index_hint:
-                hint = '{"type":"' + index_hint['type'] + '"}'
-            else:
-                hint = json.dumps(index_hint, sort_keys=True, separators=(',', ':'))
+        if not prp.get(Constants.OSDU_SKIP_INDEXING_TAG, False):
+            result[self.REC_IDX] = 'Y'
         else:
-            hint = str(index_hint)
-        result[self.REC_IDX] = hint
+            result[self.REC_IDX] = 'N'
         derived = prp.get(Constants.OSDU_DERIVED_TAG)
         result[self.REC_IDR] = DerivedPropertiesAndRelationships.json_schema_to_proposal_cell(derived)
 
@@ -342,12 +338,24 @@ class ProposalGenerator(object):
         if result[self.REC_TYP] == Constants.ARRAY:
             result[self.REC_FMT] = Constants.OBJECT
         ref = prp[Constants.D_REF]
-        result[self.REC_RFO] = ref.split('/')[-1].split('.')[0]
-        if '/' not in ref:
-            result[self.REC_RGT] = self.entity_prp[self.HDR_GTY]
+        if ref.startswith('http'):
+            self.__sdu_decode_d_ref(ref, result)
         else:
-            result[self.REC_RGT] = ref.split('/')[1]
-        result[self.REC_ROV] = '.'.join(ref.split('/')[-1].split('.')[1:4])
+            result[self.REC_RFO] = ref.split('/')[-1].split('.')[0]
+            if '/' not in ref:
+                result[self.REC_RGT] = self.entity_prp[self.HDR_GTY]
+            else:
+                result[self.REC_RGT] = ref.split('/')[1]
+            result[self.REC_ROV] = '.'.join(ref.split('/')[-1].split('.')[1:4])
+
+    def __sdu_decode_d_ref(self, ref: str, result: dict):
+        parts = ref.split('/')
+        result[self.REC_RFO] = parts[-2]
+        if result[self.REC_RFO].startswith('Abstract'):
+            result[self.REC_RGT] = 'abstract'
+        else:
+            result[self.REC_RGT] = parts[-3]
+        result[self.REC_ROV] = '1.0.0'
 
     def __make_constant(self, prp: dict, result: dict):
         constant = prp[Constants.CONST]
@@ -366,11 +374,8 @@ class ProposalGenerator(object):
     def __create_workbook_path_and_check(self, source: str) -> str:
         source = self.__adjust_sem_version_number_in_path(source)
         entity = os.path.basename(source).replace(Constants.JSON_EXTENSION, Constants.EXCEL_EXTENSION)
-        folder = os.path.basename(os.path.dirname(source))
-        if entity.startswith(Constants.PROPOSAL_TEMPLATE.split('.')[0]):
-            wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, entity)
-        else:
-            wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, folder, entity)
+        self.folder = os.path.basename(os.path.dirname(source))
+        wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, self.folder, entity)
         if os.path.isfile(wb_path):
             if self.overwrite:
                 print('Warning: overwrite existing {}'.format(wb_path))
@@ -402,21 +407,23 @@ class ProposalGenerator(object):
 
     def __extract_entity_properties(self) -> dict:
         result = dict()
-        kind = self.generated.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:<Group Type>--NoObjectName:NoVersion')
+        default_kind = 'ns:wks:<Group Type>--NoObjectName:NoVersion'
+        kind = self.generated.get(Constants.X_SCHEMA_SOURCE, default_kind)
         side_car = self.generated.get(Constants.X_SIDE_CAR)
         result[self.HDR_VER] = self.__get_sem_version_number(kind)
-        result[self.HDR_NAM] = kind.split(':')[-2].split(Constants.SEPARATOR_UNESCAPED)[-1]
         result[self.HDR_TIT] = self.generated.get(Constants.TITLE, 'No Title')
         result[self.HDR_DSC] = self.generated.get(Constants.DESCRIPTION, 'No Description')
-        result[self.HDR_GTY] = kind.split(':')[-2].split(Constants.SEPARATOR_UNESCAPED)[0]
         result[self.HDR_GOV] = self.generated.get(Constants.X_GOVERNANCE_MODEL, '')
         result[self.HDR_AUT] = self.generated.get(Constants.X_GOVERNANCE_AUTHORITIES, '')
         result[self.HDR_SFT] = '|'.join(self.generated.get(Constants.X_SUPPORTED_FORMATS, []))
+        if kind == default_kind:
+            result[self.HDR_GTY] = self.folder
+            result[self.HDR_NAM] = result[self.HDR_TIT]
+        else:
+            result[self.HDR_NAM] = kind.split(':')[-2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+            result[self.HDR_GTY] = kind.split(':')[-2].split(Constants.SEPARATOR_UNESCAPED)[0]
         if result[self.HDR_GTY] == result[self.HDR_NAM]:  # this is not a real group-type
-            gty = os.path.basename(os.path.dirname(self.workbook_path))  # derive pseudo group-type from path
-            result[self.HDR_GTY] = gty
-        elif result[self.HDR_GTY] == 'Proposals':
-            result[self.HDR_GTY] = '<Group Type>'
+                result[self.HDR_GTY] = self.folder  # derive pseudo group-type from path
         if result[self.HDR_GTY] == 'master-data':
             self.__set_master_sub_type(result, side_car)
         elif result[self.HDR_GTY] == 'work-product-component':

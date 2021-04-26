@@ -662,10 +662,11 @@ class ExampleGenerator(object):
                 schema_fragment[Constants.TYPE] == Constants.ARRAY and \
                 Constants.TYPE in schema_fragment[Constants.ITEMS] and \
                 schema_fragment[Constants.ITEMS][Constants.TYPE] == 'object':
-            if Constants.PROPERTIES not in schema_fragment[Constants.ITEMS]:
-                print('Missing properties dictionary {}'.format(schema_fragment.get(Constants.TITLE, '')))
-                return False
-            return isinstance(schema_fragment[Constants.ITEMS][Constants.PROPERTIES], dict)
+            if Constants.PROPERTIES in schema_fragment[Constants.ITEMS]:
+                return isinstance(schema_fragment[Constants.ITEMS][Constants.PROPERTIES], dict)
+            else:
+                print('Error: missing array item object properties {}'.format(schema_fragment.get(Constants.TITLE,
+                                                                                                  'Untitled property')))
         return False
 
     @staticmethod

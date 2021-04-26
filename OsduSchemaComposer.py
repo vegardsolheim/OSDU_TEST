@@ -463,6 +463,27 @@ class Logger(object):
         exit(-1)
 
 
+class EntityTypeToMarkdown(object):
+    def __init__(self):
+        self.entity_md = dict()
+        for md_file in Utility.find_files(Constants.ER_FOLDER, Constants.SCHEMA_ROOT, '*.md'):
+            name = os.path.basename(md_file).split('.')[0]
+            entity_version = os.path.basename(os.path.splitext(md_file)[0])
+            self.entity_md[entity_version] = md_file
+            if self.entity_md.get(name, md_file) >= md_file:
+                self.entity_md[name] = md_file
+
+    def find_markdown_for_entity(self, entity:str) -> Union[str, None]:
+        return self.entity_md.get(entity)
+
+    def find_markdown_for_kind(self, kind: str) -> Union[str, None]:
+        if isinstance(kind, str) and len(kind.split(':')) == 4:
+            entity_version = kind.split(':')[-2]+'.'+kind.split(':')[-1]
+            entity_version = entity_version.split(Constants.SEPARATOR_UNESCAPED)[-1]
+            return self.entity_md.get(entity_version)
+        return None
+
+
 class EntityInfo(object):
     def __init__(self):
         self.group_type_folder = None
@@ -497,8 +518,12 @@ class EntityInfo(object):
 class LocalRepo(object):
     def __init__(self):
         self.repo = Repo()
+        self.branch_name = self.repo.active_branch.name
+        for remote in self.repo.remotes:
+            for url in remote.urls:
+                self.remote_url = url.replace('.git', '')
 
-    def find_puml_to_update(self, extension: str) -> list:
+    def find_files_to_update(self, extension: str) -> list:
         result = list()
         for item in self.repo.untracked_files:  # new files
             if item.endswith(extension):
@@ -531,16 +556,21 @@ class CommunityRepo(object):
             self.ok = True
 
     def report(self) -> list:
-        fmt = '|{}|{}|'
         lines = list()
         if self.ok:
+            upd = '_To be updated manually when publishing to the community repository._'
+            fmt = '|{}|{}|{}|'
+            link = '[{}]({})'
             lines.append('\n')
-            lines.append(fmt.format('Reference Information', 'Value'))
-            lines.append(fmt.format('----', '----'))
-            lines.append(fmt.format('Community Repository URL', '[{}]({})'.format(self.url, self.url)))
-            lines.append(fmt.format('Last updated', str(self.commit.committed_datetime)))
-            lines.append(fmt.format('Last changed by', self.commit.author.name))
-            lines.append(fmt.format('Commit SHA', self.commit.hexsha))
+            dd_url = LocalRepo().remote_url
+            community = 'url: {}'.format(link.format(self.url, self.url))
+            local = 'Data Definitions : {}</br>url: {}'.format(LocalRepo().branch_name, link.format(dd_url, dd_url))
+            lines.append(fmt.format('Reference Information', 'Community Repository', 'Branch'))
+            lines.append(fmt.format('----', '----', '----'))
+            lines.append(fmt.format('Repository', community, local))
+            lines.append(fmt.format('Last updated', str(self.commit.committed_datetime), upd))
+            lines.append(fmt.format('Last changed by', self.commit.author.name, upd))
+            lines.append(fmt.format('Commit SHA', self.commit.hexsha, upd))
             lines.append('\n')
         return lines
 
@@ -565,6 +595,7 @@ class ChangeReport(object):
 
     def __init__(self):
         self.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
+        self.report_dir = os.path.dirname(self.get_change_report_path())
         self.__count = 0
         self.__parent_key = ''
         self.baseline_schemas = dict()
@@ -592,8 +623,10 @@ class ChangeReport(object):
 
     def __load_local_schema_paths(self):
         all_files = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)
+        e_to_md = EntityTypeToMarkdown()
         last_gty = ''
         older = ''
+        summary_new = list()
         for file in sorted(all_files):
             if os.path.basename(os.path.dirname(file)) == Constants.GENERATED_FOLDER[0]:
                 continue
@@ -608,18 +641,32 @@ class ChangeReport(object):
             older = file
             gty = os.path.basename(os.path.dirname(file))
             if gty != last_gty:
-                self.lines.extend(['', '# `{}` schemas'.format(gty), '',
+                self.lines.extend(['', '# `{}` Schemas'.format(gty), '',
                                    self.TBL_FMT.format(*self.TBL_HEADERS), self.TBL_FMT.format(*self.TBL_SEP)])
                 last_gty = gty
-            fixed_kind = self.FIXED.format(kind)
+            fixed_kind = self.__hyperlinked_kind(e_to_md, kind)
             if kind in self.baseline_schemas:
                 status_cty = self.__get_community_status(kind)
                 self.lines.append(self.TBL_FMT.format(fixed_kind, self.__analyse(kind, schema) + sem_version_report,
                                                       status_loc, status_cty))
             else:
                 status_cty = '-'
-                self.lines.append(self.TBL_FMT.format(fixed_kind, '**New schema**' + sem_version_report,
-                                                      status_loc, status_cty))
+                new_schema = self.TBL_FMT.format(fixed_kind, '**New schema**' + sem_version_report,
+                                                 status_loc, status_cty)
+                self.lines.append(new_schema)
+                summary_new.append(new_schema)
+        if len(summary_new) > 0:
+            self.lines.extend([' ', '# Summary of New Schemas ({})'.format(len(summary_new)), ' ',
+                               self.TBL_FMT.format(*self.TBL_HEADERS), self.TBL_FMT.format(*self.TBL_SEP)])
+            self.lines.extend(summary_new)
+
+    def __hyperlinked_kind(self, e_to_md: EntityTypeToMarkdown, kind: str) -> str:
+        fixed_kind = self.FIXED.format(kind)
+        md = e_to_md.find_markdown_for_kind(kind)
+        if md is not None:
+            relative_md = pathlib.Path(os.path.relpath(md, self.report_dir)).as_posix()
+            fixed_kind = '&rarr; [{}]({})'.format(fixed_kind, relative_md)
+        return fixed_kind
 
     def __get_community_status(self, kind: str) -> str:
         status = 'Error'
@@ -847,7 +894,7 @@ class ExcelProposalParser(object):
                                            search_expression='*.xlsx')
         else:
             repo = LocalRepo()
-            all_files = repo.find_puml_to_update('.xlsx')
+            all_files = repo.find_files_to_update('.xlsx')
         for file in all_files:
             if self.__parse_this_workbook(file):
                 self.__parse_one_proposal_file(file)
@@ -859,6 +906,8 @@ class ExcelProposalParser(object):
         return parse_it
 
     def __parse_one_proposal_file(self, file: str):
+        if not os.path.isfile(file):  # moved file
+            return
         self.current_workbook = os.path.basename(file)
         self.is_side_car = False  # reset
         print('Working with {}'.format(self.current_workbook))
@@ -1001,9 +1050,12 @@ class ExcelProposalParser(object):
                 prp_dict[Constants.DESCRIPTION] = description
             if is_all_of:
                 self.__import_all_of_from_sheet(prp_dict, pps)
-            else:
+            elif len(pps.properties) > 0:
                 for p in pps.properties:
                     self.__add_nested_member(p, prp_dict)
+            else:
+                Logger.log_error_or_warning(
+                    'Error: workbook {}; forgot to set review State in sheet {}?'.format(self.current_workbook, rfo))
         else:
             Logger.log_error_or_warning(
                 'Error: {}:{} is not in the list of worksheets: {}'.format(self.current_workbook, rfo,

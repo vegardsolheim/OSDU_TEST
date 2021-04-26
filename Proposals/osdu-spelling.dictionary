@@ -8,6 +8,7 @@ abcd
 accuracies
 affine
 anisotropy
+annums
 aou
 auth
 autotracked
@@ -18,6 +19,7 @@ bha
 bicubic
 binning
 bioevent
+biostratigraphic
 biostratigraphy
 bipm
 bluware
@@ -28,6 +30,7 @@ cc
 cdpx
 checkshot
 checksum
+chronostratigraphic
 cmp
 cmpx
 cmpy
@@ -49,9 +52,12 @@ cts
 curation
 d
 datasets
+datetime
 datums
+dd
 ddmmyyyy
 deconvolution
+denormalized
 depositional
 deprecated
 discoverability
@@ -71,10 +77,12 @@ ed50
 endian
 endianness
 energistics
+enumerations
 env
 epsg
 esri
 extensible
+facies
 favored
 fiber
 finalization
@@ -101,6 +109,7 @@ iana
 iaxis
 incompliant
 increment
+indexable
 infos
 inline
 inlines
@@ -124,8 +133,10 @@ l
 lb
 lbc
 legaltags
+listric
 lithological
 lithology
+lithostratigraphic
 lithostratigraphy
 lossy
 ls
@@ -142,6 +153,7 @@ monotonic
 monotonically
 msl
 mudline
+mutualizing
 mwd
 n
 nad27
@@ -184,11 +196,15 @@ prestack
 proj
 projjson
 prototyped
+pvt
+pwls
 raster
+ravinement
 regex
 reprojected
 resistivity
 resolvable
+resqml
 rev2
 rms
 rop
@@ -214,6 +230,7 @@ spline
 srn
 ss
 st
+std
 stratigraphic
 stratigraphically
 stratigraphy
@@ -232,6 +249,7 @@ tl
 totco
 tr
 transect
+triangulated
 trilinear
 tti
 tubulars
@@ -240,7 +258,9 @@ tvd
 tvdss
 twt
 uad
+uid
 uint
+unconformable
 underbalance
 unitless
 uo
@@ -281,7 +301,9 @@ wp
 wpc
 www
 x
+x000d
 xline
+yyyy
 z
 z0
 za

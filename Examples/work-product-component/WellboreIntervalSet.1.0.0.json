@@ -265,7 +265,10 @@
         "TopMarkerIndex": 1,
         "BaseMarkerName": "TopOxfordian",
         "BaseMarkerIndex": 2,
-        "StratigraphicUnitIDs": "namespace:work-product-component--StratigraphicUnit:85348741-3433-406B-9189-22B298C3E2D3:",
+        "StratigraphicUnitIDs": [
+          "namespace:master-data--StratigraphicUnit:ICC.Kimmeridgian:",
+          "namespace:master-data--StratigraphicUnit:ICC.Oxfordian:"
+        ],
         "AssociatedWellComponents": [
           {
             "WellComponentType": "Example Well Component Type",
@@ -277,8 +280,8 @@
     "StratigraphicIntervalBoundaries": [
       {
         "MarkerName": "TopBrent",
-        "MarkerSetID": "namespace:work-product-component--WellboreMarkerSet:85348741-3433-406B-9189-22B298C3E2D2",
-        "MarkerIndex": "namespace:work-product-component--WellboreMarker:85348741-3433-406B-9189-22B298C3E2D3",
+        "MarkerSetID": "namespace:work-product-component--WellboreMarkerSet:85348741-3433-406B-9189-22B298C3E2D2:",
+        "MarkerIndex": 4,
         "HorizonInterpretationID": "namespace:work-product-component--HorizonInterpretation:85348741-3433-406B-9189-22B298C3E2D2:"
       }
     ],
