@@ -56,13 +56,13 @@
           "description": "Id of the Reference WellTrajectory used for TVD's calculation"
         },
         "OffsetWellboreIDs": {
-          "description": "IDs of the offset Wellbores included in the context and calculations of this PPFG data set",         
+          "description": "IDs of the offset Wellbores included in the context and calculations of this PPFG data set",
           "type": "array",
           "items": {
             "type": "string",
             "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-            }
-         },
+          }
+        },
         "PrimaryReferenceCurveID": {
           "type": "string",
           "description": "ID of the PPFG curve that is the primary reference or index. Derived from the PPFG curve ID "
@@ -91,6 +91,9 @@
         "Curves": {
           "description": "Array of curve that constitutes the whole PPFG Dataset",
           "type": "array",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
           "items": {
             "type": "object",
             "properties": {
@@ -99,8 +102,8 @@
                 "type": "string"
               },
               "CurveName": {
-              "description": "The original or as supplied PPFG curve name. Intended to hold historical or legacy information",
-              "type": "string"
+                "description": "The original or as supplied PPFG curve name. Intended to hold historical or legacy information",
+                "type": "string"
               },
               "CurveMainFamilyID": {
                 "type": "string",
@@ -126,8 +129,8 @@
                 "description": "IDs of the type and level of processing that has been applied to the curve. An array of curve processing operations that have been applied, for example 'Smoothed', 'Calibrated', etc",
                 "type": "array",
                 "items": {
-                    "type": "string",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGCurveProcessingType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                  "type": "string",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PPFGCurveProcessingType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                 }
               },
               "CurveLithologyID": {
