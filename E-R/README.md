@@ -213,3 +213,7 @@
 * [WorkProduct.1.0.0](work-product/WorkProduct.1.0.0.md)
 ## Supported File Formats
 * [Table of `work-product-component` types with supported bulk file formats](work-product-component/README.md)
+## Indexer Hints Summary
+* [Table of schemas with arrays of objects and hints for the indexer](IndexerHintsReport.md)
+## Changes compared to Community Mirror Site
+* [Table of changes/additions of objects](ChangeReport.md)

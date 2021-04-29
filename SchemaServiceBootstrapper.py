@@ -40,7 +40,7 @@ class SchemaInfo(object):
 class SchemaServiceBootstrapper(object):
     TARGET_FOLDERS = ['SchemaServiceBootstrap', 'shared-schemas', 'osdu']
     OSDU_WKS = 'osdu:wks:'
-    SKIP = ['AbstractSystemProperties.1.0.0.json']
+    SKIP = ['AbstractSystemProperties.1.0.0.json', 'SchemaStatus.json', 'Proposal_Template.1.0.0.json']
 
     def __init__(self):
         parser = argparse.ArgumentParser(
