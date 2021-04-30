@@ -8838,114 +8838,12 @@
       }
     ]
   },
-  "WellPlanningWell.1.0.1": {
-    "dependencies": [],
-    "entity_name": "WellPlanningWell",
-    "group": "master-data",
-    "inherited_from": [],
-    "kind": "osdu:wks:master-data--WellPlanningWell:1.0.1",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "WellID",
-        "targetEntity": "Well",
-        "targetGroup": "master-data",
-        "type": "relation",
-        "x-osdu-side-car-type-to": true
-      },
-      {
-        "cardinality": "1",
-        "name": "BlockID",
-        "targetEntity": "GeoPoliticalEntity",
-        "targetGroup": "master-data",
-        "type": "relation"
-      }
-    ],
-    "x-osdu-side-car-type-to": [
-      {
-        "EntityType": "Well",
-        "GroupType": "master-data"
-      }
-    ]
-  },
   "WellPlanningWellbore.1.0.0": {
     "dependencies": [],
     "entity_name": "WellPlanningWellbore",
     "group": "master-data",
     "inherited_from": [],
     "kind": "osdu:wks:master-data--WellPlanningWellbore:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "WellboreID",
-        "targetEntity": "Wellbore",
-        "targetGroup": "master-data",
-        "type": "relation",
-        "x-osdu-side-car-type-to": true
-      },
-      {
-        "cardinality": "1",
-        "name": "WellPlanningWellID",
-        "targetEntity": "WellPlanningWell",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "SurveyProgramIDs",
-        "targetEntity": "SurveyProgram",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "TargetID",
-        "targetEntity": "GeometricTargetSet",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellboreMarkerSetID",
-        "targetEntity": "WellboreMarkerSet",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "PlannedLithologyID",
-        "targetEntity": "PlannedLithology",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellboreArchitectureID",
-        "targetEntity": "WellboreArchitecture",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "PPFGDatasetID",
-        "targetEntity": "PPFGDataset",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      }
-    ],
-    "x-osdu-side-car-type-to": [
-      {
-        "EntityType": "Wellbore",
-        "GroupType": "master-data"
-      }
-    ]
-  },
-  "WellPlanningWellbore.1.0.1": {
-    "dependencies": [],
-    "entity_name": "WellPlanningWellbore",
-    "group": "master-data",
-    "inherited_from": [],
-    "kind": "osdu:wks:master-data--WellPlanningWellbore:1.0.1",
     "relations": [
       {
         "cardinality": "1",

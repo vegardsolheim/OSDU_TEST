@@ -169,7 +169,7 @@
             },
             "WBETestPlanName": {
               "type": "string",
-              "title": "W.B.E Test Plan Name",
+              "title": "W.B.E. Test Plan Name",
               "description": "The name of the Well Barrier Element Test Plan"
             },
             "TestTypeID": {
@@ -201,7 +201,7 @@
             "TestDescription": {
               "type": "string",
               "title": "Test Description",
-              "description": "Descption / summary text"
+              "description": "Description or summary text."
             },
             "OperationalProcedureDesc": {
               "type": "string",
@@ -227,9 +227,9 @@
                     "title": "Criteria Template Name",
                     "description": "The name of a pass/fail or acceptance criteria template that applies for the step"
                   },
-                  "HighPressureCriterias": {
+                  "HighPressureCriteria": {
                     "type": "array",
-                    "title": "High Pressure Criterias",
+                    "title": "High Pressure Criteria",
                     "description": "Link to the object containing the high pressure criteria.",
                     "items": {
                       "type": "object",
@@ -240,19 +240,19 @@
                           "type": "number",
                           "title": "Target Pressure Min",
                           "description": "A successful positive pressure test requires the pressure to remain above the minimum allowable target test pressure.",
-                          "x-osdu-frame-of-reference": "UOM:Pressure"
+                          "x-osdu-frame-of-reference": "UOM:pressure"
                         },
                         "TargetPressureMax": {
                           "type": "number",
                           "title": "Target Pressure Max",
                           "description": "A successful negative pressure test or inflow test using the shut-in pressure method requires the pressure to remain below the maximum allowable target test pressure.",
-                          "x-osdu-frame-of-reference": "UOM:Pressure"
+                          "x-osdu-frame-of-reference": "UOM:pressure"
                         },
                         "ValidationDuration": {
                           "type": "number",
                           "title": "Validation Duration",
                           "description": "The time duration for which a pressure test must \u201chold\u201d (to a prescribed testing criteria) in order for the test to be validated (typically minutes e.g. 5mins (BOP, 30mins Casing)",
-                          "x-osdu-frame-of-reference": "UOM:Time"
+                          "x-osdu-frame-of-reference": "UOM:time"
                         },
                         "MaxAllowedPercentageDecline": {
                           "type": "number",
@@ -263,13 +263,13 @@
                           "type": "number",
                           "title": "Max Allowed Absolute Decline",
                           "description": "the maximum allowable pressure loss for a pressure decline test (expressed as an absolute value)",
-                          "x-osdu-frame-of-reference": "UOM:Pressure"
+                          "x-osdu-frame-of-reference": "UOM:pressure"
                         },
-                        "MaxAllowedRateofChange": {
+                        "MaxAllowedRateOfChange": {
                           "type": "number",
                           "title": "Max Allowed Rate of Change",
                           "description": "Criteria pressure rate of change for a flat-line test. Averaged over the duration of  the Validation Duration",
-                          "x-osdu-frame-of-reference": "UOM:PressureByTime (To be validated)"
+                          "x-osdu-frame-of-reference": "UOM:pressure per time"
                         },
                         "IsHigh": {
                           "type": "boolean",
@@ -279,9 +279,9 @@
                       }
                     }
                   },
-                  "LowPressureCriterias": {
+                  "LowPressureCriteria": {
                     "type": "array",
-                    "title": "Low Pressure Criterias",
+                    "title": "Low Pressure Criteria",
                     "description": "Link to the object containing the low pressure criteria .",
                     "items": {
                       "type": "object",
@@ -292,19 +292,19 @@
                           "type": "number",
                           "title": "Target Pressure Min",
                           "description": "A successful positive pressure test requires the pressure to remain above the minimum allowable target test pressure.",
-                          "x-osdu-frame-of-reference": "UOM:Pressure"
+                          "x-osdu-frame-of-reference": "UOM:pressure"
                         },
                         "TargetPressureMax": {
                           "type": "number",
                           "title": "Target Pressure Max",
                           "description": "A successful negative pressure test or inflow test using the shut-in pressure method requires the pressure to remain below the maximum allowable target test pressure.",
-                          "x-osdu-frame-of-reference": "UOM:Pressure"
+                          "x-osdu-frame-of-reference": "UOM:pressure"
                         },
                         "ValidationDuration": {
                           "type": "number",
                           "title": "Validation Duration",
                           "description": "The time duration for which a pressure test must \u201chold\u201d (to a prescribed testing criteria) in order for the test to be validated (typically minutes e.g. 5mins (BOP, 30mins Casing)",
-                          "x-osdu-frame-of-reference": "UOM:Time"
+                          "x-osdu-frame-of-reference": "UOM:time"
                         },
                         "MaxAllowedPercentageDecline": {
                           "type": "number",
@@ -315,13 +315,13 @@
                           "type": "number",
                           "title": "Max Allowed Absolute Decline",
                           "description": "the maximum allowable pressure loss for a pressure decline test (expressed as an absolute value)",
-                          "x-osdu-frame-of-reference": "UOM:Pressure"
+                          "x-osdu-frame-of-reference": "UOM:pressure"
                         },
-                        "MaxAllowedRateofChange": {
+                        "MaxAllowedRateOfChange": {
                           "type": "number",
                           "title": "Max Allowed Rate of Change",
                           "description": "Criteria pressure rate of change for a flat-line test. Averaged over the duration of  the Validation Duration",
-                          "x-osdu-frame-of-reference": "UOM:PressureByTime (To be validated)"
+                          "x-osdu-frame-of-reference": "UOM:pressure per time"
                         },
                         "IsHigh": {
                           "type": "boolean",
@@ -365,7 +365,7 @@
                     "type": "number",
                     "title": "Expected Pressure Change Due To Thermal Effects",
                     "description": "The expected pressure change due to thermal effects",
-                    "x-osdu-frame-of-reference": "UOM:Pressure"
+                    "x-osdu-frame-of-reference": "UOM:pressure"
                   },
                   "ExpectedPressureChangeDueToThermalEffectsComments": {
                     "type": "string",
@@ -376,7 +376,7 @@
                     "type": "number",
                     "title": "Total Volume Test System",
                     "description": "The cumulative total volume of the systems lined up for the test",
-                    "x-osdu-frame-of-reference": "UOM:Volume"
+                    "x-osdu-frame-of-reference": "UOM:volume"
                   },
                   "ComponentVolumesTestSystem": {
                     "type": "array",
@@ -396,7 +396,7 @@
                           "type": "number",
                           "title": "System Component Volume",
                           "description": "The volume of the named system",
-                          "x-osdu-frame-of-reference": "UOM:Volume"
+                          "x-osdu-frame-of-reference": "UOM:volume"
                         }
                       },
                       "required": [
@@ -417,7 +417,7 @@
                           "type": "number",
                           "title": "Pressure",
                           "description": "Value for planned pressure",
-                          "x-osdu-frame-of-reference": "UOM:Pressure",
+                          "x-osdu-frame-of-reference": "UOM:pressure",
                           "x-osdu-attribution-authority": "The Open Group",
                           "x-osdu-attribution-publication": "The OSDU Data Platform",
                           "x-osdu-attribution-revision": "evergreen"
@@ -426,7 +426,7 @@
                           "type": "number",
                           "title": "Minimum Cumulative Volume Pumped",
                           "description": "Minimum expected  volume pumped at specified pressure",
-                          "x-osdu-frame-of-reference": "UOM:Volume",
+                          "x-osdu-frame-of-reference": "UOM:volume",
                           "x-osdu-attribution-authority": "The Open Group",
                           "x-osdu-attribution-publication": "The OSDU Data Platform",
                           "x-osdu-attribution-revision": "evergreen"
@@ -435,7 +435,7 @@
                           "type": "number",
                           "title": "Expected Cumulative Volume Pumped",
                           "description": "Expected volume pumped at specified pressure",
-                          "x-osdu-frame-of-reference": "UOM:Volume",
+                          "x-osdu-frame-of-reference": "UOM:volume",
                           "x-osdu-attribution-authority": "The Open Group",
                           "x-osdu-attribution-publication": "The OSDU Data Platform",
                           "x-osdu-attribution-revision": "evergreen"
@@ -444,7 +444,7 @@
                           "type": "number",
                           "title": "Maximum Cumulative Volume Pumped",
                           "description": "Maximum expected volume pumped at specified pressure",
-                          "x-osdu-frame-of-reference": "UOM:Volume",
+                          "x-osdu-frame-of-reference": "UOM:volume",
                           "x-osdu-attribution-authority": "The Open Group",
                           "x-osdu-attribution-publication": "The OSDU Data Platform",
                           "x-osdu-attribution-revision": "evergreen"
@@ -468,7 +468,7 @@
                           "type": "number",
                           "title": "Pressure",
                           "description": "Value for planned pressure",
-                          "x-osdu-frame-of-reference": "UOM:Pressure",
+                          "x-osdu-frame-of-reference": "UOM:pressure",
                           "x-osdu-attribution-authority": "The Open Group",
                           "x-osdu-attribution-publication": "The OSDU Data Platform",
                           "x-osdu-attribution-revision": "evergreen"
@@ -477,7 +477,7 @@
                           "type": "number",
                           "title": "Minimum Cumulative Volume Pumped",
                           "description": "Minimum expected  volume pumped at specified pressure",
-                          "x-osdu-frame-of-reference": "UOM:Volume",
+                          "x-osdu-frame-of-reference": "UOM:volume",
                           "x-osdu-attribution-authority": "The Open Group",
                           "x-osdu-attribution-publication": "The OSDU Data Platform",
                           "x-osdu-attribution-revision": "evergreen"
@@ -486,7 +486,7 @@
                           "type": "number",
                           "title": "Expected Cumulative Volume Pumped",
                           "description": "Expected volume pumped at specified pressure",
-                          "x-osdu-frame-of-reference": "UOM:Volume",
+                          "x-osdu-frame-of-reference": "UOM:volume",
                           "x-osdu-attribution-authority": "The Open Group",
                           "x-osdu-attribution-publication": "The OSDU Data Platform",
                           "x-osdu-attribution-revision": "evergreen"
@@ -495,7 +495,7 @@
                           "type": "number",
                           "title": "Maximum Cumulative Volume Pumped",
                           "description": "Maximum expected volume pumped at specified pressure",
-                          "x-osdu-frame-of-reference": "UOM:Volume",
+                          "x-osdu-frame-of-reference": "UOM:volume",
                           "x-osdu-attribution-authority": "The Open Group",
                           "x-osdu-attribution-publication": "The OSDU Data Platform",
                           "x-osdu-attribution-revision": "evergreen"
@@ -534,7 +534,7 @@
                           "type": "number",
                           "title": "Test Fluid Density",
                           "description": "Density value for the test fluid",
-                          "x-osdu-frame-of-reference": "UOM:Density",
+                          "x-osdu-frame-of-reference": "UOM:density",
                           "x-osdu-attribution-authority": "The Open Group",
                           "x-osdu-attribution-publication": "The OSDU Data Platform",
                           "x-osdu-attribution-revision": "evergreen"
@@ -543,7 +543,7 @@
                           "type": "number",
                           "title": "System Fluid Density",
                           "description": "Density value for the system fluid",
-                          "x-osdu-frame-of-reference": "UOM:Density",
+                          "x-osdu-frame-of-reference": "UOM:density",
                           "x-osdu-attribution-authority": "The Open Group",
                           "x-osdu-attribution-publication": "The OSDU Data Platform",
                           "x-osdu-attribution-revision": "evergreen"
@@ -552,7 +552,7 @@
                           "type": "number",
                           "title": "Ambient Temperature",
                           "description": "Ambient temperate value",
-                          "x-osdu-frame-of-reference": "UOM:Temperature",
+                          "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
                           "x-osdu-attribution-authority": "The Open Group",
                           "x-osdu-attribution-publication": "The OSDU Data Platform",
                           "x-osdu-attribution-revision": "evergreen"
@@ -561,7 +561,7 @@
                           "type": "number",
                           "title": "Downhole Temperature",
                           "description": "Downhole temperature value",
-                          "x-osdu-frame-of-reference": "UOM:Temperature",
+                          "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
                           "x-osdu-attribution-authority": "The Open Group",
                           "x-osdu-attribution-publication": "The OSDU Data Platform",
                           "x-osdu-attribution-revision": "evergreen"
@@ -572,7 +572,7 @@
                 },
                 "required": [
                   "StepNumber",
-                  "HighPressureCriterias",
+                  "HighPressureCriteria",
                   "ExpectedPressureChangeDueToThermalEffects",
                   "TotalVolumeTestSystem"
                 ]
