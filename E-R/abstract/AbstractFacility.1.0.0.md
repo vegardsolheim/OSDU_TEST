@@ -58,10 +58,7 @@
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [Rig.1.0.0](../master-data/Rig.1.0.0.md) | allOf | one |
 | Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | allOf | one |
-| Included by | [WellPlanningWell.1.0.0](../master-data/WellPlanningWell.1.0.0.md) | allOf | one |
-| Included by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | allOf | one |
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | allOf | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

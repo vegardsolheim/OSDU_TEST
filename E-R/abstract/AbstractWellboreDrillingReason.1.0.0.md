@@ -26,7 +26,6 @@ Purpose for drilling a wellbore, which often is an indication of the level of ri
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | DrillingReasons | many (as array) |
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | DrillingReasons | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
