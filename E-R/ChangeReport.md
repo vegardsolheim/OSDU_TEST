@@ -6,9 +6,9 @@
 |Reference Information|Community Repository|Branch|
 |----|----|----|
 |Repository|url: [https://community.opengroup.org/osdu/data/data-definitions](https://community.opengroup.org/osdu/data/data-definitions)|Data Definitions : well-planning-reviewed</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema)|
-|Last updated|2021-04-19 14:38:59+02:00|_To be updated manually when publishing to the community repository._|
+|Last updated|2021-04-30 17:50:08+02:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann|_To be updated manually when publishing to the community repository._|
-|Commit SHA|d85ab877101c007e33cc579e4bd679751d38e6c1|_To be updated manually when publishing to the community repository._|
+|Commit SHA|e81ac13259511ae2a97697792adb418b1bc77035|_To be updated manually when publishing to the community repository._|
 
 
 
@@ -35,7 +35,7 @@
 |&rarr; [`osdu:wks:AbstractFeatureCollection:1.0.0`](abstract/AbstractFeatureCollection.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFile:1.0.0`](abstract/AbstractFile.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFileCollection:1.0.0`](abstract/AbstractFileCollection.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:AbstractFileSourceInfo:1.0.0`](abstract/AbstractFileSourceInfo.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractFileSourceInfo:1.0.0`](abstract/AbstractFileSourceInfo.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractGeoBasinContext:1.0.0`](abstract/AbstractGeoBasinContext.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractGeoContext:1.0.0`](abstract/AbstractGeoContext.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractGeoFieldContext:1.0.0`](abstract/AbstractGeoFieldContext.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -52,7 +52,7 @@
 |&rarr; [`osdu:wks:AbstractReferenceType:1.0.0`](abstract/AbstractReferenceType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractSpatialLocation:1.0.0`](abstract/AbstractSpatialLocation.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractVectorHeaderMapping:1.0.0`](abstract/AbstractVectorHeaderMapping.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:AbstractWPCGroupType:1.0.0`](abstract/AbstractWPCGroupType.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractWPCGroupType:1.0.0`](abstract/AbstractWPCGroupType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractWellRisk:1.0.0`](abstract/AbstractWellRisk.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractWellboreDrillingReason:1.0.0`](abstract/AbstractWellboreDrillingReason.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractWorkProductComponent:1.0.0`](abstract/AbstractWorkProductComponent.1.0.0.md)|Changes: Differences in schema |DEVELOPMENT|DEVELOPMENT|
@@ -120,9 +120,9 @@
 |&rarr; [`osdu:wks:master-data--WellBarrierElementTest:1.0.0`](master-data/WellBarrierElementTest.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellBarrierElementTestPlan:1.0.0`](master-data/WellBarrierElementTestPlan.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellPlanningWell:1.0.0`](master-data/WellPlanningWell.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:master-data--WellPlanningWell:1.0.1`](master-data/WellPlanningWell.1.0.1.md)|**New schema**; Error: breaking change: WellPlanningWell.1.0.0 &rarr; 1.0.1<br />Breaking change java.lang.AssertionError: Breaking change in allOf element removed<br />|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--WellPlanningWell:1.0.1`](master-data/WellPlanningWell.1.0.1.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellPlanningWellbore:1.0.0`](master-data/WellPlanningWellbore.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:master-data--WellPlanningWellbore:1.0.1`](master-data/WellPlanningWellbore.1.0.1.md)|**New schema**; Error: breaking change: WellPlanningWellbore.1.0.0 &rarr; 1.0.1<br />Breaking change java.lang.AssertionError: Breaking change in allOf element removed<br />|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--WellPlanningWellbore:1.0.1`](master-data/WellPlanningWellbore.1.0.1.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Wellbore:1.0.0`](master-data/Wellbore.1.0.0.md)|Changes: Differences in schema WellID.title added to baseline schema; <br />WellID.description added to baseline schema; <br />SequenceNumber.title added to baseline schema; <br />VerticalMeasurements.title added to baseline schema; <br />Different values for VerticalMeasurements.description; <br />$ref added to baseline schema; <br />allOf removed from current schema; <br />DrillingReasons.title added to baseline schema; <br />Different values for DrillingReasons.description; <br />KickOffWellbore.title added to baseline schema; <br />TrajectoryTypeID.title added to baseline schema; <br />Different values for TrajectoryTypeID.description; <br />Different values for TrajectoryTypeID.pattern; <br />Different values for x-osdu-relationship.EntityType; <br />DefinitiveTrajectoryID.title added to baseline schema; <br />Different values for DefinitiveTrajectoryID.description; <br />TargetFormation.title added to baseline schema; <br />PrimaryMaterialID.title added to baseline schema; <br />Different values for PrimaryMaterialID.description; <br />DefaultVerticalMeasurementID.title added to baseline schema; <br />Different values for DefaultVerticalMeasurementID.description; <br />ProjectedBottomHoleLocation.title added to baseline schema; <br />Different values for ProjectedBottomHoleLocation.description; <br />GeographicBottomHoleLocation.title added to baseline schema; <br />Different values for GeographicBottomHoleLocation.description; <br />SurveyProgramIDs added to baseline schema; <br />TargetID added to baseline schema; <br />WellboreMarkerSetID added to baseline schema; <br />PlannedLithologyID added to baseline schema; <br />WellboreArchitectureID added to baseline schema; <br />PPFGDatasetID added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--WellboreArchitecture:1.0.0`](master-data/WellboreArchitecture.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 
@@ -353,9 +353,9 @@
 |&rarr; [`osdu:wks:master-data--WellBarrierElementTest:1.0.0`](master-data/WellBarrierElementTest.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellBarrierElementTestPlan:1.0.0`](master-data/WellBarrierElementTestPlan.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellPlanningWell:1.0.0`](master-data/WellPlanningWell.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:master-data--WellPlanningWell:1.0.1`](master-data/WellPlanningWell.1.0.1.md)|**New schema**; Error: breaking change: WellPlanningWell.1.0.0 &rarr; 1.0.1<br />Breaking change java.lang.AssertionError: Breaking change in allOf element removed<br />|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--WellPlanningWell:1.0.1`](master-data/WellPlanningWell.1.0.1.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellPlanningWellbore:1.0.0`](master-data/WellPlanningWellbore.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:master-data--WellPlanningWellbore:1.0.1`](master-data/WellPlanningWellbore.1.0.1.md)|**New schema**; Error: breaking change: WellPlanningWellbore.1.0.0 &rarr; 1.0.1<br />Breaking change java.lang.AssertionError: Breaking change in allOf element removed<br />|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--WellPlanningWellbore:1.0.1`](master-data/WellPlanningWellbore.1.0.1.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellboreArchitecture:1.0.0`](master-data/WellboreArchitecture.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ActivityCode:1.0.0`](reference-data/ActivityCode.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ActivityLevel:1.0.0`](reference-data/ActivityLevel.1.0.0.md)|**New schema**|DEVELOPMENT|-|

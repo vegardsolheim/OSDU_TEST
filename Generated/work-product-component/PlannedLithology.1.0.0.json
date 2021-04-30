@@ -212,8 +212,7 @@
                   "Description": {
                     "type": "string",
                     "title": "Description",
-                    "description": "Description of item and details.",
-                    "x-osdu-skip-indexing": true
+                    "description": "Description of item and details."
                   },
                   "ReferenceWellboreTrajectoryID": {
                     "type": "string",

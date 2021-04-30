@@ -81,8 +81,7 @@
               "Comments": {
                 "type": "string",
                 "title": "Comments",
-                "description": "Comments and remarks.",
-                "x-osdu-skip-indexing": true
+                "description": "Comments and remarks."
               },
               "FluidsSystem": {
                 "type": "object",

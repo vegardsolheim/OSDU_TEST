@@ -116,8 +116,7 @@
                   "Description": {
                     "type": "string",
                     "title": "Description",
-                    "description": "General description of the response",
-                    "x-osdu-skip-indexing": true
+                    "description": "General description of the response"
                   },
                   "Status": {
                     "type": "string",
@@ -165,8 +164,7 @@
             "Cause": {
               "type": "string",
               "title": "Cause",
-              "description": "A textual description of the cause of this risk",
-              "x-osdu-skip-indexing": true
+              "description": "A textual description of the cause of this risk"
             },
             "Consequence": {
               "type": "string",
@@ -296,8 +294,7 @@
                   "Description": {
                     "type": "string",
                     "title": "Description",
-                    "description": "General description of the response",
-                    "x-osdu-skip-indexing": true
+                    "description": "General description of the response"
                   },
                   "Status": {
                     "type": "string",
@@ -350,14 +347,12 @@
             "Description": {
               "type": "string",
               "title": "Description",
-              "description": "Description of the risk",
-              "x-osdu-skip-indexing": true
+              "description": "Description of the risk"
             },
             "Summary": {
               "type": "string",
               "title": "Summary",
-              "description": "Short description of the risk",
-              "x-osdu-skip-indexing": true
+              "description": "Short description of the risk"
             },
             "EffectiveDateTime": {
               "type": "string",
@@ -426,7 +421,6 @@
               "type": "string",
               "title": "Related RiskSet ID",
               "description": "Identifier of the Related Risks collection",
-              "x-osdu-skip-indexing": true,
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Collection:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {

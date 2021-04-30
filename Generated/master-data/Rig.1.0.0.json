@@ -106,7 +106,6 @@
               "type": "string",
               "title": "Owner ID",
               "description": "The identifier of the company that owns the rig.",
-              "x-osdu-skip-indexing": true,
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
@@ -122,7 +121,6 @@
               "type": "string",
               "title": "Type Rig",
               "description": "The type of rig (e.g., semi-submersible, jack-up, etc.)",
-              "x-osdu-skip-indexing": true,
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
@@ -139,7 +137,6 @@
               "type": "string",
               "title": "Class Rig",
               "description": "Classification of the rig.",
-              "x-osdu-skip-indexing": true,
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen"

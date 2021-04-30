@@ -656,8 +656,7 @@
                   "SqueezeObjective": {
                     "type": "string",
                     "title": "Squeeze Objective",
-                    "description": "Squeeze objective.",
-                    "x-osdu-skip-indexing": true
+                    "description": "Squeeze objective."
                   },
                   "StringMeasuredDepth": {
                     "type": "number",

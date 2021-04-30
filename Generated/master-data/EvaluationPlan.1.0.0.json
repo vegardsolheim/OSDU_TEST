@@ -106,7 +106,6 @@
               "type": "array",
               "title": "Formation Integrity Evaluation",
               "description": "A collection of integrity evaluations made on a formation",
-              "x-osdu-skip-indexing": true,
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
@@ -119,7 +118,6 @@
                     "type": "string",
                     "title": "Type",
                     "description": "The type of pressure test used in the evaluation of the formation",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen",
@@ -136,7 +134,6 @@
                     "type": "number",
                     "title": "Design Kick Tolerance",
                     "description": "The designed maximum gas volume for a given degree of underbalance which the circulation can be performed without exceeding the weakest formation in the wellbore",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -146,7 +143,6 @@
                     "type": "number",
                     "title": "Equivalent Mud Weight Estimated",
                     "description": "The total amount of pressure exerted at a true vertical depth which is denoted in the mud density.",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-frame-of-reference": "UOM:density",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -156,7 +152,6 @@
                     "type": "number",
                     "title": "Measured Depth Casing Shoe",
                     "description": "The measured depth of the Casing Shoe during this evaluation",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -166,7 +161,6 @@
                     "type": "number",
                     "title": "True Vertical Depth Casing Shoe",
                     "description": "The true vertical depth of the Casing Shoe during this evaluation",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -176,7 +170,6 @@
                     "type": "number",
                     "title": "Test Fluid Density",
                     "description": "The density of the fluid measured during the evaluation test",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-frame-of-reference": "UOM:density",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -186,7 +179,6 @@
                     "type": "number",
                     "title": "Test Pressure At Surface",
                     "description": "The pressure observed at the surface during the test.",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-frame-of-reference": "UOM:pressure",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -196,7 +188,6 @@
                     "type": "number",
                     "title": "Maximum Test Pressure At Surface",
                     "description": "The maximum pressure observed at the surface during the test.",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-frame-of-reference": "UOM:pressure",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -206,7 +197,6 @@
                     "type": "number",
                     "title": "Testing Pumping Rate",
                     "description": "The pumping rate used during the integrity test.",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-frame-of-reference": "UOM:flow rate",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -216,7 +206,6 @@
                     "type": "number",
                     "title": "Drilled Interval Before Test",
                     "description": "The depth of the interval drilled before the integrity test.",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -226,7 +215,6 @@
                     "type": "string",
                     "title": "Comments",
                     "description": "Comments associated with the formation integrity test",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -252,7 +240,6 @@
                     "type": "string",
                     "title": "Formation Name",
                     "description": "The name of the formation on which the integrity test has been run.",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -264,7 +251,6 @@
               "type": "array",
               "title": "Formation Evaluation Corings",
               "description": "Information regarding any evaluation made on the formation by analyzing cores",
-              "x-osdu-skip-indexing": true,
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
@@ -277,7 +263,6 @@
                     "type": "string",
                     "title": "Formation Name",
                     "description": "The name of the formation from which the core was extracted",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -286,7 +271,6 @@
                     "type": "string",
                     "title": "Core Number",
                     "description": "An identifier, assigned by the well operator, that uniquely identifies the sample.",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -295,7 +279,6 @@
                     "type": "number",
                     "title": "Measured Depth Top",
                     "description": "The start depth of the interval to which the coring activity refers",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -305,7 +288,6 @@
                     "type": "number",
                     "title": "Length",
                     "description": "A measurement that represents the length of the core that was recovered from the core acquisition activity.",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -315,7 +297,6 @@
                     "type": "number",
                     "title": "Core Diameter",
                     "description": "A measurement that represents the diameter of the recovered core.",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -325,7 +306,6 @@
                     "type": "string",
                     "title": "Comments",
                     "description": "A description of the core",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -334,7 +314,6 @@
                     "type": "number",
                     "title": "Measured Depth Base",
                     "description": "The base depth of the interval to which the coring activity refers",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -347,7 +326,6 @@
               "type": "array",
               "title": "Reservoir Evaluation",
               "description": "Information regarding the evaluation of the reservoir",
-              "x-osdu-skip-indexing": true,
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
@@ -360,7 +338,6 @@
                     "type": "string",
                     "title": "Formation Name",
                     "description": "The name of the formation in which the test was performed.",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -368,7 +345,6 @@
                   "MinimumDepthTestStart": {
                     "type": "number",
                     "title": "Minimum Depth Test Start",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -378,7 +354,6 @@
                     "type": "number",
                     "title": "Maximum Depth Test Start",
                     "description": "The maximum start depth for the drillstem test",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -388,7 +363,6 @@
                     "type": "string",
                     "title": "Comments",
                     "description": "Comments made regarding the Drillstem Test",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -424,7 +398,6 @@
                     "type": "string",
                     "title": "Wellbore Architecture ID",
                     "description": "Identifier of the architecture of the wellbore the DST is running through.",
-                    "x-osdu-skip-indexing": true,
                     "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreArchitecture:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
@@ -436,28 +409,24 @@
                   "WellboreArchitectureHoleSectionName": {
                     "type": "string",
                     "title": "Hole Section Name",
-                    "description": "Name used to identify the Hole Section within the WellboreArchitecture Object",
-                    "x-osdu-skip-indexing": true
+                    "description": "Name used to identify the Hole Section within the WellboreArchitecture Object"
                   },
                   "DepthPerforationBase": {
                     "type": "number",
                     "title": "Depth Perforation Base",
                     "description": "Perforation Base Depth for the DST to run through",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-frame-of-reference": "UOM:length"
                   },
                   "TestTimeDuration": {
                     "type": "number",
                     "title": "Test Time Duration",
                     "description": "Planned test duration",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-frame-of-reference": "UOM:time"
                   },
                   "TestIntervalLength": {
                     "type": "number",
                     "title": "Test Interval Length",
                     "description": "Planned test length",
-                    "x-osdu-skip-indexing": true,
                     "x-osdu-frame-of-reference": "UOM:length"
                   }
                 }

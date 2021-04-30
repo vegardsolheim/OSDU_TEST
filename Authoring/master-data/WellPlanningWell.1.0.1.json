@@ -1,9 +1,0 @@
-{
-  "x-osdu-review-status": "Pending",
-  "$id": "https://schema.osdu.opengroup.org/json/master-data/WellPlanningWell.1.0.1.json",
-  "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "WellPlanningWell",
-  "description": "Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources.",
-  "type": "object",
-  "properties": {}
-}

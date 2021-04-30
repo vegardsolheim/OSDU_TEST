@@ -146,8 +146,7 @@
                   "Comment": {
                     "type": "string",
                     "title": "Comment",
-                    "description": "A comment or description associated with the section",
-                    "x-osdu-skip-indexing": true
+                    "description": "A comment or description associated with the section"
                   },
                   "MeasuredDepthTop": {
                     "type": "number",
@@ -229,6 +228,11 @@
                         "EntityType": "TubularAssembly"
                       }
                     ]
+                  },
+                  "TubularDesignID": {
+                    "type": "string",
+                    "title": "Tubular Design Identifier",
+                    "description": "Identifier of the tubular design"
                   }
                 },
                 "required": [

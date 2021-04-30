@@ -47,8 +47,7 @@
               "Comment": {
                 "type": "string",
                 "title": "Comment",
-                "description": "A comment or description associated with the section",
-                "x-osdu-skip-indexing": true
+                "description": "A comment or description associated with the section"
               },
               "MeasuredDepthTop": {
                 "type": "number",
@@ -118,6 +117,11 @@
                 "title": "Tubular Assembly Identifier",
                 "description": "Identifier of the tubular assembly actually installed or to be installed",
                 "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "TubularDesignID": {
+                "type": "string",
+                "title": "Tubular Design Identifier",
+                "description": "Identifier of the tubular design"
               }
             },
             "required": [
