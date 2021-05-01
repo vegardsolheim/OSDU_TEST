@@ -36,29 +36,53 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "TestSteps[].HighPressureCriterias[].TargetPressureMin",
-        "TestSteps[].HighPressureCriterias[].TargetPressureMax",
-        "TestSteps[].HighPressureCriterias[].ValidationDuration",
-        "TestSteps[].HighPressureCriterias[].MaxAllowedAbsoluteDecline",
-        "TestSteps[].HighPressureCriterias[].MaxAllowedRateofChange",
-        "TestSteps[].LowPressureCriterias[].TargetPressureMin",
-        "TestSteps[].LowPressureCriterias[].TargetPressureMax",
-        "TestSteps[].LowPressureCriterias[].ValidationDuration",
-        "TestSteps[].LowPressureCriterias[].MaxAllowedAbsoluteDecline",
-        "TestSteps[].LowPressureCriterias[].MaxAllowedRateofChange",
+        "TestSteps[].HighPressureCriteria[].TargetPressureMin",
+        "TestSteps[].HighPressureCriteria[].TargetPressureMax",
+        "TestSteps[].HighPressureCriteria[].MaxAllowedAbsoluteDecline",
+        "TestSteps[].HighPressureCriteria[].MaxAllowedRateOfChange",
+        "TestSteps[].LowPressureCriteria[].TargetPressureMin",
+        "TestSteps[].LowPressureCriteria[].TargetPressureMax",
+        "TestSteps[].LowPressureCriteria[].MaxAllowedAbsoluteDecline",
+        "TestSteps[].LowPressureCriteria[].MaxAllowedRateOfChange",
         "TestSteps[].ExpectedPressureChangeDueToThermalEffects",
+        "TestSteps[].ExpectedVolumesPumped[].Pressure",
+        "TestSteps[].ExpectedVolumesBledBack[].Pressure",
+        "TestSteps[].TestFluids[].FluidDensityTest",
+        "TestSteps[].TestFluids[].FluidDensitySystem"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"s\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:s:",
+      "propertyNames": [
+        "TestSteps[].HighPressureCriteria[].ValidationDuration",
+        "TestSteps[].LowPressureCriteria[].ValidationDuration"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "bbl",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.158987294928,\"c\":1.0,\"d\":0.0},\"symbol\":\"bbl\",\"baseMeasurement\":{\"ancestry\":\"L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:bbl:",
+      "propertyNames": [
         "TestSteps[].TotalVolumeTestSystem",
         "TestSteps[].ComponentVolumesTestSystem[].SystemComponentVolume",
-        "TestSteps[].ExpectedVolumesPumped[].Pressure",
         "TestSteps[].ExpectedVolumesPumped[].MinimumVolume",
         "TestSteps[].ExpectedVolumesPumped[].Volume",
         "TestSteps[].ExpectedVolumesPumped[].MaximumVolume",
-        "TestSteps[].ExpectedVolumesBledBack[].Pressure",
         "TestSteps[].ExpectedVolumesBledBack[].MinimumVolume",
         "TestSteps[].ExpectedVolumesBledBack[].Volume",
-        "TestSteps[].ExpectedVolumesBledBack[].MaximumVolume",
-        "TestSteps[].TestFluids[].FluidDensityTest",
-        "TestSteps[].TestFluids[].FluidDensitySystem",
+        "TestSteps[].ExpectedVolumesBledBack[].MaximumVolume"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "K",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"K\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:K:",
+      "propertyNames": [
         "TestSteps[].TestFluids[].AmbientTemperature",
         "TestSteps[].TestFluids[].DownholeTemperature"
       ]
@@ -235,7 +259,7 @@
     "WellActivityProgramID": "namespace:master-data--WellActivityProgram:SomeUniqueWellActivityProgramID:",
     "WellActivityProgramPhaseSequenceNumber": 12345.6,
     "WellboreArchitectureID": "namespace:master-data--WellboreArchitecture:SomeUniqueWellboreArchitectureID:",
-    "WBETestPlanName": "Example W.B.E Test Plan Name",
+    "WBETestPlanName": "Example W.B.E. Test Plan Name",
     "TestTypeID": "BOP, Casing, Coil Tubing, Completion, Deck, Inflow, Pressure Record, Stump, Wellbore",
     "TestSubTypeID": "e.g. Packer/Hanger",
     "TestDescription": "Example Test Description",
@@ -244,25 +268,25 @@
       {
         "StepNumber": 2,
         "CriteriaTemplateName": "Example Criteria Template Name",
-        "HighPressureCriterias": [
+        "HighPressureCriteria": [
           {
             "TargetPressureMin": 12345.6,
             "TargetPressureMax": 12345.6,
             "ValidationDuration": 12345.6,
             "MaxAllowedPercentageDecline": 12345.6,
             "MaxAllowedAbsoluteDecline": 12345.6,
-            "MaxAllowedRateofChange": 12345.6,
+            "MaxAllowedRateOfChange": 12345.6,
             "IsHigh": true
           }
         ],
-        "LowPressureCriterias": [
+        "LowPressureCriteria": [
           {
             "TargetPressureMin": 12345.6,
             "TargetPressureMax": 12345.6,
             "ValidationDuration": 12345.6,
             "MaxAllowedPercentageDecline": 12345.6,
             "MaxAllowedAbsoluteDecline": 12345.6,
-            "MaxAllowedRateofChange": 12345.6,
+            "MaxAllowedRateOfChange": 12345.6,
             "IsHigh": true
           }
         ],

@@ -66,28 +66,11 @@ Missing description for RiskHierarchyLevel
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for RiskHierarchyLevel.1.0.0
-
-
-Status: Authoring
-
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Field|Risks with appliacbility at a Field level|FLD|OSDU|
-|Group/Global|Group wide or Global risks|GLOB|OSDU|
-|Region|Region wide risks|REG|OSDU|
-|Well|Risks associated with a Well|WELL|OSDU|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # RiskHierarchyLevel.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RiskHierarchyLevelID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

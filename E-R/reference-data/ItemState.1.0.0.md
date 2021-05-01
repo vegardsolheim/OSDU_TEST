@@ -65,6 +65,15 @@ Item State enum. Possible values include: actual, model, plan, unknown
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# ItemState.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram ItemState
  

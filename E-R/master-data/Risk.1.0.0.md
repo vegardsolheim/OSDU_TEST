@@ -150,6 +150,7 @@ Possible risk potentially encountered during the run of a drilling program or a 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractWellRisk.1.0.0](../abstract/AbstractWellRisk.1.0.0.md) | RiskID | one |
+| Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [WorkPackageTemplate.1.0.0](../work-product-component/WorkPackageTemplate.1.0.0.md) | RiskID | one |
  

@@ -330,6 +330,7 @@ A single bottom hole assembly run. This represents the period beginning when the
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases.BHARunIDs | many (as array) |
 | Referred to by | [WellboreArchitecture.1.0.0](WellboreArchitecture.1.0.0.md) | HoleSections.BHARunIDs | many (as array) |

@@ -130,11 +130,10 @@ Describes the sequence of expected lithologic intervals for the Wellbore
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [WellActivityProgram.1.0.0](../master-data/WellActivityProgram.1.0.0.md) | Phases.PlannedLithologyIDs | many (as array) |
 | Referred to by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | PlannedLithologyID | one |
-| Referred to by | [WellPlanningWellbore.1.0.1](../master-data/WellPlanningWellbore.1.0.1.md) | PlannedLithologyID | one |
-| Referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | PlannedLithologyID | one |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

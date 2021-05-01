@@ -8286,8 +8286,8 @@
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "VerticalMeasurements",
+        "cardinality": "1",
+        "name": "VerticalMeasurements.allOf",
         "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
@@ -8297,13 +8297,6 @@
         "name": "InterestTypeID",
         "targetEntity": "WellInterestType",
         "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "LicenseID",
-        "targetEntity": "LicenseAgreement",
-        "targetGroup": "master-data",
         "type": "relation"
       }
     ]
@@ -8991,8 +8984,8 @@
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "VerticalMeasurements",
+        "cardinality": "1",
+        "name": "VerticalMeasurements.allOf",
         "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
@@ -9014,7 +9007,7 @@
       {
         "cardinality": "1",
         "name": "TrajectoryTypeID",
-        "targetEntity": "TrajectoryType",
+        "targetEntity": "WellboreTrajectoryType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -9052,48 +9045,6 @@
         "targetEntity": "AbstractSpatialLocation.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "SurveyProgramIDs",
-        "targetEntity": "SurveyProgram",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "TargetID",
-        "targetEntity": "GeometricTargetSet",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellboreMarkerSetID",
-        "targetEntity": "WellboreMarkerSet",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "PlannedLithologyID",
-        "targetEntity": "PlannedLithology",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellboreArchitectureID",
-        "targetEntity": "WellboreArchitecture",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "PPFGDatasetID",
-        "targetEntity": "PPFGDataset",
-        "targetGroup": "work-product-component",
-        "type": "relation"
       }
     ]
   },

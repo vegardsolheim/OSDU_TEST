@@ -65,6 +65,16 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# CollectionPurpose.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | Purpose | one |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram CollectionPurpose
  

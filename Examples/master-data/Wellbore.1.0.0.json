@@ -190,6 +190,7 @@
     "SequenceNumber": 2,
     "VerticalMeasurements": [
       {
+        "VerticalMeasurementID": "Example VerticalMeasurementID",
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "VerticalMeasurement": 12345.6,
         "TerminationDateTime": "2020-02-13T09:13:15.55Z",
@@ -211,11 +212,11 @@
       }
     ],
     "KickOffWellbore": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "TrajectoryTypeID": "namespace:reference-data--TrajectoryType:SomeUniqueTrajectoryTypeID:",
+    "TrajectoryTypeID": "namespace:reference-data--WellboreTrajectoryType:Vertical:",
     "DefinitiveTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "TargetFormation": "namespace:reference-data--GeologicalFormation:Bakken:",
     "PrimaryMaterialID": "namespace:reference-data--MaterialType:Steel:",
-    "DefaultVerticalMeasurementID": "Example Default Vertical Measurement ID",
+    "DefaultVerticalMeasurementID": "Example DefaultVerticalMeasurementID",
     "ProjectedBottomHoleLocation": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
       "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
@@ -394,14 +395,6 @@
       "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
-    "SurveyProgramIDs": [
-      "namespace:master-data--SurveyProgram:SomeUniqueSurveyProgramID:"
-    ],
-    "TargetID": "namespace:master-data--GeometricTargetSet:SomeUniqueGeometricTargetSetID:",
-    "WellboreMarkerSetID": "namespace:work-product-component--WellboreMarkerSet:WellboreMarkerSet-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "PlannedLithologyID": "namespace:work-product-component--PlannedLithology:PlannedLithology-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "WellboreArchitectureID": "namespace:master-data--WellboreArchitecture:SomeUniqueWellboreArchitectureID:",
-    "PPFGDatasetID": "namespace:work-product-component--PPFGDataset:PPFGDataset-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ExtensionProperties": {}
   }
 }

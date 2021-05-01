@@ -65,6 +65,15 @@ The Purpose of the Well. Proposed reference values: appraisal, appraisal -- conf
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# WellPurpose.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram WellPurpose
  

@@ -70,6 +70,7 @@ Missing description for TestSubType
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [WellBarrierElementTest.1.0.0](../master-data/WellBarrierElementTest.1.0.0.md) | TestSubTypeID | one |
 | Referred to by | [WellBarrierElementTestPlan.1.0.0](../master-data/WellBarrierElementTestPlan.1.0.0.md) | TestSubTypeID | one |
  

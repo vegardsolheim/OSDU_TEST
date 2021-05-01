@@ -245,7 +245,6 @@
 |&rarr; [osdu:wks:master-data--Well:1.0.0](master-data/Well.1.0.0.md)|data.FacilityStates[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Well:1.0.0](master-data/Well.1.0.0.md)|data.FacilityEvents[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Well:1.0.0](master-data/Well.1.0.0.md)|data.FacilitySpecifications[]|flattened|-|
-|&rarr; [osdu:wks:master-data--Well:1.0.0](master-data/Well.1.0.0.md)|data.VerticalMeasurements[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--WellActivityProgram:1.0.0](master-data/WellActivityProgram.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellActivityProgram:1.0.0](master-data/WellActivityProgram.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellActivityProgram:1.0.0](master-data/WellActivityProgram.1.0.0.md)|data.ProjectNames[]|object (default)|Deprecated|
@@ -266,8 +265,8 @@
 |&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.0.0](master-data/WellBarrierElementTest.1.0.0.md)|data.ProjectSpecifications[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.0.0](master-data/WellBarrierElementTest.1.0.0.md)|data.ProjectStates[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.0.0](master-data/WellBarrierElementTest.1.0.0.md)|data.TestSteps[]|object (default)|-|
-|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.0.0](master-data/WellBarrierElementTest.1.0.0.md)|data.TestSteps[].HighPressureCriterias[]|object (default)|-|
-|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.0.0](master-data/WellBarrierElementTest.1.0.0.md)|data.TestSteps[].LowPressureCriterias[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.0.0](master-data/WellBarrierElementTest.1.0.0.md)|data.TestSteps[].HighPressureCriteria[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.0.0](master-data/WellBarrierElementTest.1.0.0.md)|data.TestSteps[].LowPressureCriteria[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.0.0](master-data/WellBarrierElementTest.1.0.0.md)|data.TestSteps[].ComponentVolumesTestSystem[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.0.0](master-data/WellBarrierElementTest.1.0.0.md)|data.TestSteps[].ExpectedVolumesPumped[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.0.0](master-data/WellBarrierElementTest.1.0.0.md)|data.TestSteps[].ExpectedVolumesBledBack[]|object (default)|-|
@@ -287,23 +286,6 @@
 |&rarr; [osdu:wks:master-data--WellBarrierElementTestPlan:1.0.0](master-data/WellBarrierElementTestPlan.1.0.0.md)|data.TestSteps[].ExpectedVolumesBledBack[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--WellBarrierElementTestPlan:1.0.0](master-data/WellBarrierElementTestPlan.1.0.0.md)|data.TestSteps[].TestFluids[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--WellBarrierElementTestPlan:1.0.0](master-data/WellBarrierElementTestPlan.1.0.0.md)|data.TestSteps[].LowPressureCriterias[]|object (default)|-|
-|&rarr; [osdu:wks:master-data--WellPlanningWell:1.0.0](master-data/WellPlanningWell.1.0.0.md)|data.NameAliases[]|flattened|-|
-|&rarr; [osdu:wks:master-data--WellPlanningWell:1.0.0](master-data/WellPlanningWell.1.0.0.md)|data.GeoContexts[]|flattened|-|
-|&rarr; [osdu:wks:master-data--WellPlanningWell:1.0.0](master-data/WellPlanningWell.1.0.0.md)|data.FacilityOperators[]|nested|-|
-|&rarr; [osdu:wks:master-data--WellPlanningWell:1.0.0](master-data/WellPlanningWell.1.0.0.md)|data.FacilityNameAliases[]|object (default)|Deprecated|
-|&rarr; [osdu:wks:master-data--WellPlanningWell:1.0.0](master-data/WellPlanningWell.1.0.0.md)|data.FacilityStates[]|flattened|-|
-|&rarr; [osdu:wks:master-data--WellPlanningWell:1.0.0](master-data/WellPlanningWell.1.0.0.md)|data.FacilityEvents[]|flattened|-|
-|&rarr; [osdu:wks:master-data--WellPlanningWell:1.0.0](master-data/WellPlanningWell.1.0.0.md)|data.FacilitySpecifications[]|flattened|-|
-|&rarr; [osdu:wks:master-data--WellPlanningWell:1.0.0](master-data/WellPlanningWell.1.0.0.md)|data.VerticalMeasurements[]|object (default)|-|
-|&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.0.0](master-data/WellPlanningWellbore.1.0.0.md)|data.NameAliases[]|flattened|-|
-|&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.0.0](master-data/WellPlanningWellbore.1.0.0.md)|data.GeoContexts[]|flattened|-|
-|&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.0.0](master-data/WellPlanningWellbore.1.0.0.md)|data.FacilityOperators[]|nested|-|
-|&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.0.0](master-data/WellPlanningWellbore.1.0.0.md)|data.FacilityNameAliases[]|object (default)|Deprecated|
-|&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.0.0](master-data/WellPlanningWellbore.1.0.0.md)|data.FacilityStates[]|flattened|-|
-|&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.0.0](master-data/WellPlanningWellbore.1.0.0.md)|data.FacilityEvents[]|flattened|-|
-|&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.0.0](master-data/WellPlanningWellbore.1.0.0.md)|data.FacilitySpecifications[]|flattened|-|
-|&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.0.0](master-data/WellPlanningWellbore.1.0.0.md)|data.VerticalMeasurements[]|object (default)|-|
-|&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.0.0](master-data/WellPlanningWellbore.1.0.0.md)|data.DrillingReasons[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.FacilityOperators[]|nested|-|
@@ -311,7 +293,6 @@
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.FacilityStates[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.FacilityEvents[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.FacilitySpecifications[]|flattened|-|
-|&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.VerticalMeasurements[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.DrillingReasons[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--WellboreArchitecture:1.0.0](master-data/WellboreArchitecture.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellboreArchitecture:1.0.0](master-data/WellboreArchitecture.1.0.0.md)|data.GeoContexts[]|flattened|-|

@@ -70,6 +70,7 @@ Target Category such as geological target or driller target
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [GeometricTargetSet.1.0.0](../master-data/GeometricTargetSet.1.0.0.md) | Targets.Type | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

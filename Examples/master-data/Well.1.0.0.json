@@ -186,10 +186,11 @@
         "ParameterTypeID": "namespace:reference-data--ParameterType:SlotName:"
       }
     ],
-    "DefaultVerticalMeasurementID": "Example Name",
+    "DefaultVerticalMeasurementID": "Example DefaultVerticalMeasurementID",
     "DefaultVerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031018:",
     "VerticalMeasurements": [
       {
+        "VerticalMeasurementID": "Example VerticalMeasurementID",
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "VerticalMeasurement": 12345.6,
         "TerminationDateTime": "2020-02-13T09:13:15.55Z",
@@ -204,9 +205,6 @@
       }
     ],
     "InterestTypeID": "namespace:reference-data--WellInterestType:Operated:",
-    "TimeZone": "Example Time Zone",
-    "TypeWell": "Example Type Well",
-    "LicenseID": "namespace:master-data--LicenseAgreement:SomeUniqueLicenseAgreementID:",
     "ExtensionProperties": {}
   }
 }

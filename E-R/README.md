@@ -94,9 +94,7 @@
 * [WellBarrierElementTest.1.0.0](master-data/WellBarrierElementTest.1.0.0.md)
 * [WellBarrierElementTestPlan.1.0.0](master-data/WellBarrierElementTestPlan.1.0.0.md)
 * [WellPlanningWell.1.0.0](master-data/WellPlanningWell.1.0.0.md)
-* [WellPlanningWell.1.0.1](master-data/WellPlanningWell.1.0.1.md)
 * [WellPlanningWellbore.1.0.0](master-data/WellPlanningWellbore.1.0.0.md)
-* [WellPlanningWellbore.1.0.1](master-data/WellPlanningWellbore.1.0.1.md)
 * [Wellbore.1.0.0](master-data/Wellbore.1.0.0.md)
 * [WellboreArchitecture.1.0.0](master-data/WellboreArchitecture.1.0.0.md)
 ## "reference-data" Schemas

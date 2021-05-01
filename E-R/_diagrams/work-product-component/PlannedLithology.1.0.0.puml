@@ -110,13 +110,11 @@ class "PlannedLithology" <<work-product-component>>
    "PlannedLithology" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "WellPlanningWell" <<master-data>>
    "PlannedLithology" --> "1" "WellPlanningWell" : "WellID"
-   class "WellPlanningWellbore" <<master-data>>
-   "PlannedLithology" --> "1" "WellPlanningWellbore" : "WellboreID"
-   class "Wellbore" <<master-data>>
-   "WellPlanningWellbore" --> "1" "Wellbore" : "[Side-Car relationship via]\nWellboreID"
-   "Wellbore" *-- "1" "AbstractMaster" : "allOf"
+   class "Well" <<master-data>>
+   "WellPlanningWell" --> "1" "Well" : "[Side-Car relationship via]\nWellID"
+   "Well" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractFacility" <<abstract>>
-   "Wellbore" *-- "1" "AbstractFacility" : "allOf"
+   "Well" *-- "1" "AbstractFacility" : "allOf"
    abstract class "AbstractFacilityOperator" <<abstract>>
    "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperators"
    "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
@@ -133,13 +131,9 @@ class "PlannedLithology" <<work-product-component>>
    abstract class "AbstractFacilitySpecification" <<abstract>>
    "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications"
    "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
-   class "Well" <<master-data>>
-   "Wellbore" --> "1" "Well" : "WellID"
-   "Well" *-- "1" "AbstractMaster" : "allOf"
-   "Well" *-- "1" "AbstractFacility" : "allOf"
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
-   "Well" *-- "*" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements"
+   "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
    class "VerticalMeasurementPath" <<reference-data>>
    "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
    class "VerticalMeasurementSource" <<reference-data>>
@@ -149,8 +143,12 @@ class "PlannedLithology" <<work-product-component>>
    "WellboreTrajectory" *-- "1" "AbstractWPCGroupType" : "allOf"
    "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
+   class "Wellbore" <<master-data>>
    "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
-   "Wellbore" *-- "*" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements"
+   "Wellbore" *-- "1" "AbstractMaster" : "allOf"
+   "Wellbore" *-- "1" "AbstractFacility" : "allOf"
+   "Wellbore" --> "1" "Well" : "WellID"
+   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
@@ -164,8 +162,13 @@ class "PlannedLithology" <<work-product-component>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   "WellPlanningWell" --> "1" "GeoPoliticalEntity" : "BlockID"
+   class "WellPlanningWellbore" <<master-data>>
+   "PlannedLithology" --> "1" "WellPlanningWellbore" : "WellboreID"
+   "WellPlanningWellbore" --> "1" "Wellbore" : "[Side-Car relationship via]\nWellboreID"
+   "WellPlanningWellbore" --> "1" "WellPlanningWell" : "WellPlanningWellID"
    class "SurveyProgram" <<master-data>>
-   "Wellbore" --> "*" "SurveyProgram" : "SurveyProgramIDs"
+   "WellPlanningWellbore" --> "*" "SurveyProgram" : "SurveyProgramIDs"
    "SurveyProgram" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractProject" <<abstract>>
    "SurveyProgram" *-- "1" "AbstractProject" : "allOf"
@@ -186,9 +189,6 @@ class "PlannedLithology" <<work-product-component>>
    "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecifications.UnitOfMeasureID"
    "SurveyProgram" --> "1" "WellPlanningWell" : "WellID"
    "SurveyProgram" --> "1" "WellPlanningWellbore" : "WellboreID"
-   "WellPlanningWellbore" --> "1" "WellPlanningWell" : "WellPlanningWellID"
-   "WellPlanningWellbore" --> "*" "SurveyProgram" : "SurveyProgramIDs"
-   "SurveyProgram" --> "*" "Organisation" : "SurveySections.SurveyCompanyID"
    class "GeometricTargetSet" <<master-data>>
    "WellPlanningWellbore" --> "1" "GeometricTargetSet" : "TargetID"
    "GeometricTargetSet" *-- "1" "AbstractMaster" : "allOf"
@@ -202,11 +202,9 @@ class "PlannedLithology" <<work-product-component>>
    "WellboreMarkerSet" *-- "1" "AbstractWPCGroupType" : "allOf"
    "WellboreMarkerSet" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "WellboreMarkerSet" --> "1" "Wellbore" : "WellboreID"
-   "Wellbore" --> "1" "GeometricTargetSet" : "TargetID"
-   "Wellbore" --> "1" "WellboreMarkerSet" : "WellboreMarkerSetID"
    "WellboreMarkerSet" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    class "PlannedLithology" <<work-product-component>>
-   "Wellbore" --> "1" "PlannedLithology" : "PlannedLithologyID"
+   "WellPlanningWellbore" --> "1" "PlannedLithology" : "PlannedLithologyID"
    class "LithoStratigraphy" <<reference-data>>
    "PlannedLithology" --> "*" "LithoStratigraphy" : "GeologyIntervals.LithostratigraphicIDs"
    class "ChronoStratigraphy" <<reference-data>>
@@ -215,28 +213,16 @@ class "PlannedLithology" <<work-product-component>>
    class "LithologyCode" <<reference-data>>
    "PlannedLithology" --> "*" "LithologyCode" : "GeologyIntervals.LithologyCodeIDs"
    class "WellboreArchitecture" <<master-data>>
-   "Wellbore" --> "1" "WellboreArchitecture" : "WellboreArchitectureID"
+   "WellPlanningWellbore" --> "1" "WellboreArchitecture" : "WellboreArchitectureID"
    "WellboreArchitecture" *-- "1" "AbstractMaster" : "allOf"
    "WellboreArchitecture" --> "1" "WellPlanningWell" : "WellID"
    "WellboreArchitecture" --> "1" "WellPlanningWellbore" : "WellboreID"
-   "WellPlanningWellbore" --> "1" "PlannedLithology" : "PlannedLithologyID"
-   "WellPlanningWellbore" --> "1" "WellboreArchitecture" : "WellboreArchitectureID"
-   class "BHARun" <<master-data>>
-   "WellboreArchitecture" --> "*" "BHARun" : "HoleSections.BHARunIDs"
-   "BHARun" *-- "1" "AbstractMaster" : "allOf"
-   "BHARun" *-- "1" "AbstractProject" : "allOf"
-   "BHARun" --> "1" "WellPlanningWell" : "WellID"
-   "BHARun" --> "1" "WellPlanningWellbore" : "WellboreID"
    class "PPFGDataset" <<work-product-component>>
    "WellPlanningWellbore" --> "1" "PPFGDataset" : "PPFGDatasetID"
    "PPFGDataset" *-- "1" "AbstractWPCGroupType" : "allOf"
    "PPFGDataset" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "PPFGDataset" --> "1" "Well" : "WellID"
-   class "LicenseAgreement" <<master-data>>
-   "Well" --> "1" "LicenseAgreement" : "LicenseID"
-   "LicenseAgreement" *-- "1" "AbstractMaster" : "allOf"
    "PPFGDataset" --> "1" "Wellbore" : "WellboreID"
-   "Wellbore" --> "1" "PPFGDataset" : "PPFGDatasetID"
    "PPFGDataset" --> "1" "Organisation" : "ServiceCompanyID"
    "PPFGDataset" --> "1" "WellboreTrajectory" : "ReferenceWellTrajectoryID"
    "PPFGDataset" --> "*" "Wellbore" : "OffsetWellboreIDs"
@@ -250,6 +236,12 @@ class "PlannedLithology" <<work-product-component>>
    class "PPFGCurveProbability" <<reference-data>>
    "PPFGDataset" --> "*" "PPFGCurveProbability" : "Curves.CurveProbabilityID"
    "PPFGDataset" --> "*" "UnitOfMeasure" : "Curves.CurveUOM"
+   class "BHARun" <<master-data>>
+   "WellboreArchitecture" --> "*" "BHARun" : "HoleSections.BHARunIDs"
+   "BHARun" *-- "1" "AbstractMaster" : "allOf"
+   "BHARun" *-- "1" "AbstractProject" : "allOf"
+   "BHARun" --> "1" "WellPlanningWell" : "WellID"
+   "BHARun" --> "1" "WellPlanningWellbore" : "WellboreID"
    class "TubularAssembly" <<work-product-component>>
    "BHARun" --> "1" "TubularAssembly" : "TubularID"
    "TubularAssembly" *-- "1" "AbstractWPCGroupType" : "allOf"
@@ -295,6 +287,7 @@ class "PlannedLithology" <<work-product-component>>
    "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans.OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point.ValueUnitID"
    "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans.OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point.PointsSources.ValueUnitID"
    "WellboreArchitecture" --> "*" "TubularAssembly" : "InstalledTubulars.TubularAssemblyID"
+   "SurveyProgram" --> "*" "Organisation" : "SurveySections.SurveyCompanyID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

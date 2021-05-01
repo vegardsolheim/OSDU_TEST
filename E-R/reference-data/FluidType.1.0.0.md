@@ -70,6 +70,7 @@ Missing description for FluidType
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals.FluidTypeID | many (as array) |
 | Referred to by | [WellBarrierElementTest.1.0.0](../master-data/WellBarrierElementTest.1.0.0.md) | TestSteps.TestFluids.TestFluidTypeID | many (as array) |
 | Referred to by | [WellBarrierElementTestPlan.1.0.0](../master-data/WellBarrierElementTestPlan.1.0.0.md) | TestSteps.TestFluids.TestFluidTypeID | many (as array) |

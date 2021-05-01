@@ -136,6 +136,7 @@ Describes the non-contextual content of an OSDU Survey Program object.
 |data.SurveySections[].FrequencyMx| |number|optional|Frequency Mx|Maximum allowable depth frequency for survey stations for this survey run.|(No pattern)|(No format)|UOM:frequency|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SurveySections[].SurveySectionExistenceKind| |string|required|Survey Section Existence Kind|The item state for the data object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Actual; Model ; Plan ; Unknown|
 |data.SurveySections[].Comments| |string|optional|Comments|Comments and remarks.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SurveySections[].SurveyCalculationTypeID &rarr; [CalculationMethodType](../reference-data/CalculationMethodType.1.0.0.md)| |string|optional|Survey Calculation Type|The type of Survey - refers to a reference list|<code>^[\w\-\.]+:reference-data\-\-CalculationMethodType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CalculationMethodType](../reference-data/CalculationMethodType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -145,10 +146,9 @@ Describes the non-contextual content of an OSDU Survey Program object.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | SurveyProgramIDs | many (as array) |
-| Referred to by | [WellPlanningWellbore.1.0.1](WellPlanningWellbore.1.0.1.md) | SurveyProgramIDs | many (as array) |
-| Referred to by | [Wellbore.1.0.0](Wellbore.1.0.0.md) | SurveyProgramIDs | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

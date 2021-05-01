@@ -95,6 +95,7 @@ Describes the physical structures for a borehole
 |data.InstalledTubulars[].MeasuredDepthErrorTop| |number|optional|Measured Depth Tubular Top Error|The error associated with the measured depth at the top of the tubular|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InstalledTubulars[].MeasuredDepthErrorBase| |number|optional|Measured Depth Tubular Base Error|The  error associated with the measured depth at the base of the tubular|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InstalledTubulars[].TubularAssemblyID &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.0.0.md)| |string|required|Tubular Assembly Identifier|Identifier of the tubular assembly actually installed or to be installed|<code>^[\w\-\.]+:work-product-component\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.InstalledTubulars[].TubularDesignID| |string|optional|Tubular Design Identifier|Identifier of the tubular design|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -105,6 +106,7 @@ Describes the physical structures for a borehole
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [CasingDesign.1.0.0](CasingDesign.1.0.0.md) | WellboreArchitectureID | one |
+| Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [EvaluationPlan.1.0.0](EvaluationPlan.1.0.0.md) | ReservoirEvaluations.WellboreArchitectureID | many (as array) |
 | Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | FluidIntervals.WellboreArchitectureID | many (as array) |
@@ -113,8 +115,6 @@ Describes the physical structures for a borehole
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases.WellboreArchitectureID | many (as array) |
 | Referred to by | [WellBarrierElementTest.1.0.0](WellBarrierElementTest.1.0.0.md) | WellboreArchitectureID | one |
 | Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | WellboreArchitectureID | one |
-| Referred to by | [WellPlanningWellbore.1.0.1](WellPlanningWellbore.1.0.1.md) | WellboreArchitectureID | one |
-| Referred to by | [Wellbore.1.0.0](Wellbore.1.0.0.md) | WellboreArchitectureID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
