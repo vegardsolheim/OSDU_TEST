@@ -4892,6 +4892,7 @@ fsra
 fsratio
 fsrd
 fsrt
+fss
 fst
 fstat
 fstdq
@@ -4953,6 +4954,7 @@ ftype
 fufd
 fuip
 fuit
+fullbore
 funi
 fusl
 fusm
@@ -7445,6 +7447,7 @@ mmdd
 mmddyyyy
 mmg
 mmk
+mmm
 mmn
 mmof
 mmol
@@ -10740,6 +10743,7 @@ rmll
 rmlo
 rmlu
 rmm
+rmms
 rmn
 rmna
 rmnintpres
@@ -13417,6 +13421,7 @@ txysp
 txyst
 txywv
 tymw
+typelog
 tysg
 tysp
 tyxgn

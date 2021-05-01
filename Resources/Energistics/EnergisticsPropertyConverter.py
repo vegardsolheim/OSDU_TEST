@@ -37,32 +37,41 @@ class LogCurvesConverter(object):
         for key, curve in self.properties.catalog_items.items():
             if key is None:
                 continue
-            in_record = curve[0].record
-            record = dict()
-            company = in_record.get(self.COMPANY_NAME)
-            parts = list()
-            if self.CURVE_DESCRIPTION in in_record:
-                parts.append(in_record[self.CURVE_DESCRIPTION])
-            parts.append('Company: {} ({})'.format(company, in_record.get(self.COMPANY_CODE, '---')))
-            if self.PROPERTY_NAME in in_record:
-                parts.append('PropertyTypeName: {}'.format(in_record[self.PROPERTY_NAME]))
-            if self.UNIT_QUANTITY in in_record:
-                parts.append('UnitQuantity: {}'.format(in_record[self.UNIT_QUANTITY]))
-            the_key = str(key).strip()
-            record[self.NAME] = the_key
-            record[self.CODE] = the_key
-            record[self.DESCRIPTION] = '; '.join(parts)
-            ana = [str(in_record[self.CURVE_MNEMONIC])]
-            ata = ['IndustryCode']
-            doa = [the_key.split(':')[0]]
-            if self.LIS_CODE in in_record:
-                ana.append(str(in_record[self.LIS_CODE]))
-                ata.append('IndustryCode')
-                doa.append('Schlumberger:LIS')  # LIS is a Schlumberger standard from 1979
-            record['AliasName_1'] = '|'.join(ana)
-            record['AliasNameTypeID_1'] = '|'.join(ata)
-            record['DefinitionOrganisationID_1'] = '|'.join(doa)
-            self.properties_catalog[key] = record
+            n = 1
+            append_counter = len(curve) > 1
+            for c in curve:
+                n_key = key
+                if append_counter:
+                    n_key = '{}:{}'.format(key, str(n))
+                    n = n + 1
+                in_record = c.record
+                record = dict()
+                company = in_record.get(self.COMPANY_NAME)
+                parts = list()
+                if self.CURVE_DESCRIPTION in in_record:
+                    parts.append(in_record[self.CURVE_DESCRIPTION])
+                parts.append('Company: {} ({})'.format(company, in_record.get(self.COMPANY_CODE, '---')))
+                if self.PROPERTY_NAME in in_record:
+                    parts.append('PropertyTypeName: {}'.format(in_record[self.PROPERTY_NAME]))
+                if self.UNIT_QUANTITY in in_record:
+                    parts.append('UnitQuantity: {}'.format(in_record[self.UNIT_QUANTITY]))
+                the_key = str(n_key).strip()
+                record[self.NAME] = the_key
+                record[self.CODE] = the_key
+                record[self.DESCRIPTION] = '; '.join(parts)
+                if self.CURVE_MNEMONIC not in in_record:
+                    print('trouble with ' + n_key)
+                ana = [str(in_record.get(self.CURVE_MNEMONIC, 'NoMnemonic'))]
+                ata = ['IndustryCode']
+                doa = [the_key.split(':')[0]]
+                if self.LIS_CODE in in_record:
+                    ana.append(str(in_record[self.LIS_CODE]))
+                    ata.append('IndustryCode')
+                    doa.append('Schlumberger:LIS')  # LIS is a Schlumberger standard from 1979
+                record['AliasName_1'] = '|'.join(ana)
+                record['AliasNameTypeID_1'] = '|'.join(ata)
+                record['DefinitionOrganisationID_1'] = '|'.join(doa)
+                self.properties_catalog[n_key] = record
 
     def read_properties(self) -> Worksheet:
         print('Reading {}'.format(self.LOGS_XLSX))
@@ -85,7 +94,7 @@ class LogCurvesConverter(object):
             'Revision': EnergisticsPropertyConverter.DATE
         }
         root = Utility.get_authoring_root()
-        target = os.path.join(root, 'Authoring', 'LogCurveType.1.0.0.xlsx')
+        target = os.path.join(root, 'Published', 'LogCurveType.1.0.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveType']
@@ -94,6 +103,8 @@ class LogCurvesConverter(object):
                 wb.save(target)
             except PermissionError:
                 print(EnergisticsPropertyConverter.WARN.format(target))
+        else:
+            print('Template workbook {} not pre-created.'.format(target))
 
 
 class EnergisticsPropertyConverter(object):
@@ -418,7 +429,7 @@ class CatalogItem(object):
         self.record = record_dict
 
     def get_key(self):
-        return self.record.get(self.__key, 'None')
+        return self.record.get(self.__key, 'None').strip()
 
 
 class MainFamiliesAndFamilies(object):
