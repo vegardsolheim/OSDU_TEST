@@ -1,0 +1,34 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractAssociatedWellComponent.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractAssociatedWellComponent",
+  "description": "An array element of Well Master components associated with this interval, stream or segment. This is intended for associations with WellboreCompletion, WellboreContactInterval, WellheadStream, and WellReportingStream.",
+  "type": "object",
+  "properties": {
+    "WellComponentTypeID": {
+      "type": "string",
+      "title": "Well Component Type ID",
+      "description": "This represents the type of Well Component that is related to the interval, stream or segment. This is intended for associations with WellboreCompletion, WellboreContactInterval, WellheadStream, and WellReportingStream.",
+      "format": "uri-reference",
+      "x-osdu-attribution-authority": "The Open Group",
+      "x-osdu-attribution-publication": "The OSDU Data Platform",
+      "x-osdu-attribution-revision": "Evergreen",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellComponentType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    },
+    "WellComponentID": {
+      "type": "string",
+      "title": "Well Component ID",
+      "description": "This is the associated ID of the Well Component.",
+      "format": "uri-reference",
+      "x-osdu-attribution-authority": "The Open Group",
+      "x-osdu-attribution-publication": "The OSDU Data Platform",
+      "x-osdu-attribution-revision": "Evergreen",
+      "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-WellboreContactInterval|master-data\\-\\-WellheadStream|master-data\\-\\-WellReportingStream|master-data\\-\\-WellboreCompletion):[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    }
+  },
+  "required": [
+    "WellComponentTypeID",
+    "WellComponentID"
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/FluidWellboreIntervalSet.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Fluid Wellbore Interval Set",
+  "description": "Define the fluid along the wellbore based on markers  (defined in one or several marker sets)",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellboreID": {
+          "type": "string",
+          "title": "WellboreID",
+          "description": "Wellbore ID",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "VerticalMeasurement": {
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+          "title": "VerticalMeasurement",
+          "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all marker measured depths of the WellboreIntervalSet Interval array."
+        },
+        "FluidIntervals": {
+          "type": "array",
+          "title": "FluidIntervals",
+          "description": "Array of Fluid Intervals",
+          "items": {
+            "type": "object",
+            "properties": {
+              "TopMarkerName": {
+                "type": "string",
+                "title": "TopMarkerName",
+                "description": "Denormalization of Name of the Marker",
+                "example": "TopKimmeridgian"
+              },
+              "TopBoundaryIndex": {
+                "type": "integer",
+                "title": "TopBoundaryIndex",
+                "description": "Index of the top boundary in the interval set",
+                "example": 1
+              },
+              "BaseMarkerName": {
+                "type": "string",
+                "title": "BaseMarkerName",
+                "description": "Denormalization of Name of the Marker",
+                "example": "TopOxfordian"
+              },
+              "BaseBoundaryIndex": {
+                "type": "integer",
+                "title": "BaseBoundaryIndex",
+                "description": "Index of the base boundary in the interval set",
+                "example": 2
+              },
+              "InterpretationIDs": {
+                "type": "array",
+                "title": "Interpretation Ids",
+                "description": "An array of stratigraphic unit or geobody interpretation record Ids that references stratigraphic unit interpretations and/or geobody interpretation.",
+                "format": "uri-reference",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[\\w\\-\\.]+:(work-product-component\\-\\-StratigraphicUnitInterpretation|work-product-component\\-\\-GeobodyInterpretation):[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                }
+              },
+              "AssociatedWellComponents": {
+                "type": "array",
+                "title": "AssociatedWellComponent",
+                "description": "An array of Well Master components associated with this WellboreInterval. This is intended for associations with WellboreSection, WellheadStream, and WellReportingStream",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The Open Group",
+                "items": {
+                  "$ref": "../abstract/AbstractAssociatedWellComponent.1.0.0.json"
+                }
+              }
+            }
+          }
+        },
+        "FluidIntervalBoundaries": {
+          "type": "array",
+          "title": "FluidIntervalBoundary",
+          "description": "Array of Fluid Interval Boundaries intervals. Boundaries are inclusive of all tops and bases for each interval defined.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "MarkerName": {
+                "type": "string",
+                "description": "Denormalization of Name of the Marker",
+                "example": "TopBrent"
+              },
+              "MarkerSetID": {
+                "type": "string",
+                "description": "Reference to the WellboreMarkerSet containing the marker",
+                "format": "uri-reference",
+                "example": "namespace:work-product-component--WellboreMarkerSet:85348741-3433-406B-9189-22B298C3E2D2:"
+              },
+              "MarkerID": {
+                "type": "string",
+                "description": "Reference to the marker",
+                "format": "uri-reference"
+              },
+              "FluidBoundaryInterpretationID": {
+                "type": "string",
+                "description": "Interpretation is a geological concept associated to specific representations or measures. This is the relationship defines the interpretation at a Fluid Boundary.",
+                "format": "uri-reference",
+                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-FluidBoundaryInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "Qualifier": {
+                "type": "string",
+                "description": "Description of what the marker represent"
+              }
+            }
+          }
+        }
+      },
+      "required": [
+        "WellboreID"
+      ]
+    }
+  ]
+}

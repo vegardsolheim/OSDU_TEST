@@ -131,6 +131,7 @@ A measured depth range within a Wellbore that is intended to put the Wellbore in
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [AbstractAssociatedWellComponent.1.0.0](../abstract/AbstractAssociatedWellComponent.1.0.0.md) | WellComponentID | one |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -109,6 +109,50 @@
       }
     ]
   },
+  "AbstractAssociatedWellComponent.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractAssociatedWellComponent",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractAssociatedWellComponent:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "WellComponentTypeID",
+        "targetEntity": "WellComponentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellComponentID",
+        "targetEntity": "WellboreContactInterval",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellComponentID",
+        "targetEntity": "WellheadStream",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellComponentID",
+        "targetEntity": "WellReportingStream",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellComponentID",
+        "targetEntity": "WellboreCompletion",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractBinGrid.1.0.0": {
     "dependencies": [
       "AbstractCoordinates.1.0.0",
@@ -2931,6 +2975,81 @@
       }
     ]
   },
+  "FluidWellboreIntervalSet.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0",
+      "AbstractAssociatedWellComponent.1.0.0"
+    ],
+    "entity_name": "FluidWellboreIntervalSet",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--FluidWellboreIntervalSet:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "FluidIntervals.InterpretationIDs",
+        "targetEntity": "StratigraphicUnitInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "FluidIntervals.InterpretationIDs",
+        "targetEntity": "GeobodyInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "FluidIntervals.AssociatedWellComponents",
+        "targetEntity": "AbstractAssociatedWellComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "FluidIntervalBoundaries.FluidBoundaryInterpretationID",
+        "targetEntity": "FluidBoundaryInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ]
+  },
   "GenericDataset.1.0.0": {
     "dependencies": [
       "AbstractAccessControlList.1.0.0",
@@ -3340,6 +3459,44 @@
       {
         "cardinality": "1",
         "name": "FeatureID",
+        "targetEntity": "LocalRockVolumeFeature",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ]
+  },
+  "GeobodyInterpretation.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
+    ],
+    "entity_name": "GeobodyInterpretation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--GeobodyInterpretation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "LocalRockVolumeFeatureID",
         "targetEntity": "LocalRockVolumeFeature",
         "targetGroup": "work-product-component",
         "type": "relation"
@@ -6122,6 +6279,112 @@
       }
     ]
   },
+  "StratigraphicUnitInterpretation.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
+    ],
+    "entity_name": "StratigraphicUnitInterpretation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "LocalRockVolumeFeatureID",
+        "targetEntity": "LocalRockVolumeFeature",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ]
+  },
+  "StratigraphicWellboreIntervalSet.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0",
+      "AbstractAssociatedWellComponent.1.0.0"
+    ],
+    "entity_name": "StratigraphicWellboreIntervalSet",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "StratigraphicIntervals.InterpretationIDs",
+        "targetEntity": "StratigraphicUnitInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "StratigraphicIntervals.InterpretationIDs",
+        "targetEntity": "GeobodyInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "StratigraphicIntervals.AssociatedWellComponents",
+        "targetEntity": "AbstractAssociatedWellComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "StringClass.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -7034,6 +7297,29 @@
       }
     ]
   },
+  "WellComponentType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellComponentType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellComponentType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "WellInterestType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -7400,86 +7686,6 @@
       }
     ]
   },
-  "WellboreIntervalSet.1.0.0": {
-    "dependencies": [
-      "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
-    ],
-    "entity_name": "WellboreIntervalSet",
-    "group": "work-product-component",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
-        "name": "WorkProductComponent"
-      }
-    ],
-    "kind": "osdu:wks:work-product-component--WellboreIntervalSet:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractWPCGroupType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractWorkProductComponent.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellboreID",
-        "targetEntity": "Wellbore",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "Intervals.MarkerSetID",
-        "targetEntity": "WellboreMarkerSet",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "Intervals.StratigraphicUnitIDs",
-        "targetEntity": "StratigraphicUnit",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "StratigraphicIntervalBoundaries.MarkerSetID",
-        "targetEntity": "WellboreMarkerSet",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "StratigraphicIntervalBoundaries.HorizonInterpretationID",
-        "targetEntity": "HorizonInterpretation",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "FluidIntervalBoundaries.MarkerSetID",
-        "targetEntity": "WellboreMarkerSet",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "FluidIntervalBoundaries.FluidBoundaryInterpretationID",
-        "targetEntity": "FluidBoundaryInterpretation",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      }
-    ]
-  },
   "WellboreMarkerSet.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
@@ -7537,6 +7743,32 @@
         "targetEntity": "FeatureType",
         "targetGroup": "reference-data",
         "type": "relation"
+      }
+    ]
+  },
+  "WellboreSegment.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractAssociatedWellComponent.1.0.0"
+    ],
+    "entity_name": "WellboreSegment",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--WellboreSegment:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "AssociatedWellComponent",
+        "targetEntity": "AbstractAssociatedWellComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },

@@ -118,7 +118,7 @@ Geologic knowledge associated to fluid boundary related objects (marker, seismic
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
-| Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | FluidIntervalBoundaries.FluidBoundaryInterpretationID | many (as array) |
+| Referred to by | [FluidWellboreIntervalSet.1.0.0](FluidWellboreIntervalSet.1.0.0.md) | FluidIntervalBoundaries.FluidBoundaryInterpretationID | many (as array) |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

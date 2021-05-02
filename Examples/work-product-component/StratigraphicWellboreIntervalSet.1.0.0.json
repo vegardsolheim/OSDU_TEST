@@ -1,6 +1,6 @@
 {
-  "id": "namespace:work-product-component--WellboreIntervalSet:2828e1de-4bdd-5bfa-a4d0-c7727cd1b587",
-  "kind": "osdu:wks:work-product-component--WellboreIntervalSet:1.0.0",
+  "id": "namespace:work-product-component--StratigraphicWellboreIntervalSet:252e1871-3ee1-57cf-a786-d48ddde295b7",
+  "kind": "osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -256,23 +256,35 @@
       }
     ],
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "OrganizationID": "srn:opendes:work-product-component/StratigraphicColumnRank:85348741-3433-406B-9189-22B298C3E2D1",
-    "IntervalKind": "stratigraphic",
-    "Intervals": [
+    "VerticalMeasurement": {
+      "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+      "VerticalMeasurement": 12345.6,
+      "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
+      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+      "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+      "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031018:",
+      "VerticalReferenceID": "Example VerticalReferenceID",
+      "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
+    },
+    "OrganizationID": "namespace:work-product-component--StratigraphicColumnRank:85348741-3433-406B-9189-22B298C3E2D1:",
+    "StratigraphicIntervals": [
       {
-        "MarkerSetID": "namespace:work-product-component--WellboreMarkerSet:85348741-3433-406B-9189-22B298C3E2D2:",
-        "TopMarkerName": "TopKimmeridgian",
-        "TopMarkerIndex": 1,
-        "BaseMarkerName": "TopOxfordian",
-        "BaseMarkerIndex": 2,
-        "StratigraphicUnitIDs": [
-          "namespace:master-data--StratigraphicUnit:ICC.Kimmeridgian:",
-          "namespace:master-data--StratigraphicUnit:ICC.Oxfordian:"
+        "InterpretationIDs": [
+          "namespace:work-product-component--GeobodyInterpretation:GeobodyInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
         ],
+        "TopMarkerName": "TopKimmeridgian",
+        "BaseMarkerName": "TopOxfordian",
+        "TopBoundaryIndex": 1,
+        "BaseBoundaryIndex": 2,
+        "TopMarkerMD": 12345.6,
+        "BaseMarkerMD": 12345.6,
         "AssociatedWellComponents": [
           {
-            "WellComponentType": "Example Well Component Type",
-            "WellComponentID": "Example Well Component ID"
+            "WellComponentTypeID": "namespace:reference-data--WellComponentType:WellboreCompletion:",
+            "WellComponentID": "namespace:master-data--WellboreCompletion:SomeUniqueWellboreCompletionID:"
           }
         ]
       }
@@ -280,17 +292,9 @@
     "StratigraphicIntervalBoundaries": [
       {
         "MarkerName": "TopBrent",
-        "MarkerSetID": "namespace:work-product-component--WellboreMarkerSet:85348741-3433-406B-9189-22B298C3E2D2:",
-        "MarkerIndex": 4,
-        "HorizonInterpretationID": "namespace:work-product-component--HorizonInterpretation:85348741-3433-406B-9189-22B298C3E2D2:"
-      }
-    ],
-    "FluidIntervalBoundaries": [
-      {
-        "MarkerName": "TopBrent",
-        "MarkerSetID": "namespace:work-product-component--WellboreMarkerSet:85348741-3433-406B-9189-22B298C3E2D2:",
-        "MarkerIndex": 7,
-        "FluidBoundaryInterpretationID": "namespace:work-product-component--FluidBoundaryInterpretation:85348741-3433-406B-9189-22B298C3E2D2:",
+        "MarkerSetID": "namespace:work-product-component/WellboreMarkerSet:85348741-3433-406B-9189-22B298C3E2D2:",
+        "MarkerID": "2020-02-13",
+        "HorizonInterpretationID": "namespace:work-product-component/HorizonInterpretation:85348741-3433-406B-9189-22B298C3E2D2:",
         "Qualifier": "Example Qualifier"
       }
     ],

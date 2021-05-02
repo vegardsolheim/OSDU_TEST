@@ -29,7 +29,27 @@
   "ancestry": {
     "parents": []
   },
-  "meta": [],
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "MaximumFaultThrowValue"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "rad",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad:",
+      "propertyNames": [
+        "MeanAzimuth",
+        "MeanDip"
+      ]
+    }
+  ],
   "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
@@ -255,6 +275,22 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
+    "FaultThrowDescriptions": [
+      {
+        "FaultThrowTypeID": "namespace:reference-data--FaultThrowType:Reverse:",
+        "MinimumAge": 2,
+        "MaximumAge": 2
+      }
+    ],
+    "FaultIsListric": true,
+    "MaximumFaultThrowValue": 12345.6,
+    "MeanAzimuth": 12345.6,
+    "MeanDip": 12345.6,
+    "OlderPossibleAge": 2,
+    "YoungerPossibleAge": 2,
+    "DomainTypeID": "namespace:reference-data--DomainType:Time:",
+    "FeatureID": "namespace:work-product-component--LocalBoundaryFeature:LocalBoundaryFeature-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "FeatureTypeID": "namespace:reference-data--FeatureType:Base:",
     "ExtensionProperties": {}
   }
 }
