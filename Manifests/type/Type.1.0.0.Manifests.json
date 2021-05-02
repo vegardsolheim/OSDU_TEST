@@ -534,7 +534,7 @@
       },
       "data": {
         "Name": "BoundaryFeature",
-        "Description": "Enter a meaningful description for BoundaryFeature.",
+        "Description": "An interface between two geological objects, such as horizons and faults. It is a surface object.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/BoundaryFeature.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--BoundaryFeature:1.0.0",
@@ -1094,6 +1094,38 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellboreContactInterval.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--WellboreContactInterval:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellboreSegment",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellboreSegment",
+        "Description": "A generic section of the Wellbore that can be defined for several purposes as designated by the WellboreSegmentType.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellboreSegment.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--WellboreSegment:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -5720,6 +5752,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:WellComponentType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellComponentType",
+        "Description": "The type of WellComponent, e.g.  WellboreCompletion, WellboreContactInterval, WellheadStream, or WellReportingStream.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellComponentType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellComponentType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:WellInterestType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -6091,6 +6160,38 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:FluidWellboreIntervalSet",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FluidWellboreIntervalSet",
+        "Description": "Define the fluid along the wellbore based on markers  (defined in one or several marker sets)",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FluidWellboreIntervalSet.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--FluidWellboreIntervalSet:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:GeobodyBoundaryInterpretation",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -6147,6 +6248,102 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/HorizonInterpretation.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--HorizonInterpretation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:LocalBoundaryFeature",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LocalBoundaryFeature",
+        "Description": "An interface between two geological objects, such as horizons and faults in the scope of a model. It is a surface object. The scope can be widened by establishing a relationship to a master-data--BoundaryFeature instance.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/LocalBoundaryFeature.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--LocalBoundaryFeature:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:LocalModelFeature",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LocalModelFeature",
+        "Description": "Enter a meaningful description for ModelFeature.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/LocalModelFeature.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--LocalModelFeature:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:LocalRockVolumeFeature",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LocalRockVolumeFeature",
+        "Description": "A volume of rock that is identified based on some specific attribute, like its mineral content or other physical characteristic. It exists typically in the scope of a model, can be associated with a master-data--RockVolumeFeature for regional correlations.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/LocalRockVolumeFeature.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--LocalRockVolumeFeature:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -6347,6 +6544,38 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:StratigraphicWellboreIntervalSet",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "StratigraphicWellboreIntervalSet",
+        "Description": "Define the stratigraphy or fluid along the wellbore based on markers  (defined in one or several marker sets)",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/StratigraphicWellboreIntervalSet.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:TimeSeries",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -6531,38 +6760,6 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellLog.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--WellLog:1.0.0",
-        "GroupType": "work-product-component",
-        "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:WellboreIntervalSet",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "WellboreIntervalSet",
-        "Description": "Define the stratigraphy or fluid along the wellbore based on markers  (defined in one or several MarkerSets)",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreIntervalSet.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreIntervalSet:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
