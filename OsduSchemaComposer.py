@@ -593,7 +593,8 @@ class ChangeReport(object):
         path_parts = [Constants.ER_FOLDER[0], 'ChangeReport.md']
         return os.path.join(Constants.SCHEMA_ROOT, *path_parts)
 
-    def __init__(self):
+    def __init__(self, dependencies: dict):
+        self.dependencies = dependencies
         self.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
         self.report_dir = os.path.dirname(self.get_change_report_path())
         self.__count = 0
@@ -711,6 +712,7 @@ class ChangeReport(object):
 
     def __analyse(self, kind: str, schema: dict) -> str:
         b_schema = Utility.load_json(self.baseline_schemas[kind])
+        self.__swap_file_with_kind_reference(schema)
         a_as_str = json.dumps(schema)
         b_as_str = json.dumps(b_schema)
         b_as_str = b_as_str.replace(self.AUTHORITY_VARIABLE, Constants.DEFAULT_KIND_AUTHORITY)
@@ -728,6 +730,19 @@ class ChangeReport(object):
         else:
             result = 'No Changes'
         return result
+
+    def __swap_file_with_kind_reference(self, schema):
+        if isinstance(schema, dict):
+            for key, val in schema.items():
+                if key == Constants.D_REF:
+                    dep = self.dependencies.get(val.split('/')[-1].replace(Constants.JSON_EXTENSION, ''))
+                    if dep is not None:
+                        schema[key] = dep[Constants.SYS_KIND]
+                elif isinstance(val, list) or isinstance(val, dict):
+                    self.__swap_file_with_kind_reference(val)
+        elif isinstance(schema, list):
+            for item in schema:
+                self.__swap_file_with_kind_reference(item)
 
     def __recursively_compare(self, c_schema: Union[dict, list], b_schema: Union[dict, list], report: list):
         if isinstance(b_schema, dict):
@@ -748,10 +763,6 @@ class ChangeReport(object):
                 else:
                     c = c_schema[key]
                     b = b_schema[key]
-                    if key == Constants.D_REF and not b.startswith('#'):
-                        b = '.'.join(b.split(':')[2:]) + Constants.JSON_EXTENSION
-                        b = b.split('--')[-1]  # Manifests have group-type
-                        c = c.split('/')[-1]  # current uses relative file path
                     if isinstance(b, dict) or isinstance(b, list):
                         self.__parent_key = key
                         self.__recursively_compare(c, b, report)
@@ -1847,7 +1858,7 @@ class OsduSchemaComposer(object):
             print('{} {}'.format(status, Utility.get_relative_path(target)))
         self.__save_dependencies()
         self.__save_type_repo()
-        ChangeReport()
+        ChangeReport(self.entity_dependencies)
         Logger.report()
         self.spell.export()
 
@@ -2015,7 +2026,11 @@ class OsduSchemaComposer(object):
         else:
             path = Utility.find_file(schema_id.split('/')[-1], Constants.GENERATED_FOLDER,
                                      root=Constants.SCHEMA_ROOT)
-            n_schema = Utility.load_json(path)
+            if path is not None:
+                n_schema = Utility.load_json(path)
+            else:
+                Logger.log_error_or_warning('Error: could not resolve schema reference {}'.format(schema_id))
+                return
         self.__extract_natural_keys(n_schema, natural_keys, nested_path)
 
     @staticmethod

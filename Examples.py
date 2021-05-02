@@ -789,6 +789,9 @@ class ExampleGenerator(object):
             elif v_type == Constants.ARRAY and \
                     value.get(Constants.ITEMS, dict()).get(Constants.TYPE, '') == Constants.OBJECT:
                 self.__generate_array(example, k, value)
+            elif v_type == Constants.ARRAY and \
+                    value.get(Constants.ITEMS, dict()).get(Constants.D_REF, '') != '':
+                self.__generate_d_ref(example, k + '[]', value.get(Constants.ITEMS, dict()).get(Constants.D_REF, ''))
             else:
                 val = self.__auto_generate_simple_property(schema_fragment[Constants.ITEMS][Constants.PROPERTIES][p_k],
                                                            k)
