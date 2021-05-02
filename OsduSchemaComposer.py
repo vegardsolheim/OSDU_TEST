@@ -2015,7 +2015,11 @@ class OsduSchemaComposer(object):
         else:
             path = Utility.find_file(schema_id.split('/')[-1], Constants.GENERATED_FOLDER,
                                      root=Constants.SCHEMA_ROOT)
-            n_schema = Utility.load_json(path)
+            if path is not None:
+                n_schema = Utility.load_json(path)
+            else:
+                Logger.log_error_or_warning('Error: could not resolve schema reference {}'.format(schema_id))
+                return
         self.__extract_natural_keys(n_schema, natural_keys, nested_path)
 
     @staticmethod
