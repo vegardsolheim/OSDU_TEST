@@ -36,7 +36,6 @@ A geographic object which can be described by a set of points.
 |-----|-----|-----|-----|
 | Included by | [AbstractBinGrid.1.0.0](AbstractBinGrid.1.0.0.md) | ABCDBinGridSpatialLocation | one |
 | Included by | [AbstractMaster.1.0.0](AbstractMaster.1.0.0.md) | SpatialLocation | one |
-| Included by | [AbstractReferencePoint.1.0.0](AbstractReferencePoint.1.0.0.md) | ReferencePoint | one |
 | Included by | [AbstractWorkProductComponent.1.0.0](AbstractWorkProductComponent.1.0.0.md) | SpatialPoint | one |
 | Included by | [AbstractWorkProductComponent.1.0.0](AbstractWorkProductComponent.1.0.0.md) | SpatialArea | one |
 | Included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | SpatialPoint | one |
@@ -46,8 +45,6 @@ A geographic object which can be described by a set of points.
 | Included by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | LiveTraceOutline | one |
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | ProjectedBottomHoleLocation | one |
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | GeographicBottomHoleLocation | one |
-| Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | ProjectedBottomHoleLocation | one |
-| Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | GeographicBottomHoleLocation | one |
 | Included by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | SpatialPoint | one |
 | Included by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | SpatialArea | one |
  
