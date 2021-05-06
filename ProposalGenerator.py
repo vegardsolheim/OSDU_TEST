@@ -2,8 +2,10 @@ import os
 import argparse
 import json
 import xlsxwriter
+# noinspection PyPep8Naming
 import xlsxwriter.worksheet as WS
 import xlsxwriter.utility as xls_utility
+from typing import Union
 from OsduSchemaComposer import Utility, Constants, Logger, DerivedPropertiesAndRelationships
 
 
@@ -49,8 +51,9 @@ class ProposalGenerator(object):
     ABSTRACTIONS = ['abstract/AbstractFacility.', 'abstract/AbstractProject.', 'abstract/AbstractWorkProductComponent.',
                     'abstract/AbstractWPCGroupType.', 'abstract/AbstractReferenceType.',
                     'abstract/AbstractCommonResources']
-    GROUP_TYPES = ['master-data', 'master-data/Facility', 'master-data/Project',
-                   'reference-data', 'abstract', 'work-product', 'work-product-component',
+    GROUP_TYPES = ['master-data', 'master-data/Facility', 'master-data/Project', 'master-data/SideCar',
+                   'reference-data', 'abstract', 'work-product',
+                   'work-product-component', 'work-product-component/SideCar',
                    'data-collection', 'dataset', 'dataset/File', 'dataset/FileCollection',
                    'type', 'nested', 'nested-allOf', '<Group Type>']
 
@@ -72,6 +75,7 @@ class ProposalGenerator(object):
                             default=False)
         arguments = parser.parse_args()
         self.overwrite = arguments.overwrite
+        self.folder = '<group-type>'
         self.entity_prp = None
         self.workbook = None
         self.workbook_path = None
@@ -141,6 +145,8 @@ class ProposalGenerator(object):
             schema = self.generated
             if self.entity_prp[self.HDR_GTY] not in ['abstract', 'data-collection', 'manifest']:
                 schema = schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA, dict())
+                if len(schema) == 0:  # try SDU
+                    schema = self.generated.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA.title(), dict())
         prp = schema.get(Constants.PROPERTIES)
         if prp is None:
             if 'oneOf' in schema:
@@ -175,7 +181,8 @@ class ProposalGenerator(object):
         if isinstance(schema, dict):
             properties = schema.get(Constants.PROPERTIES, dict())
             e_prp = properties.get('ExtensionProperties', dict())
-            result = schema.get(Constants.TYPE) == Constants.OBJECT and e_prp.get(Constants.TYPE) == Constants.OBJECT
+            result = len(properties) == 1 and \
+                     schema.get(Constants.TYPE) == Constants.OBJECT and e_prp.get(Constants.TYPE) == Constants.OBJECT
         return result
 
     def __make_property_record(self, name: str, prp: dict, required: list) -> dict:
@@ -197,8 +204,11 @@ class ProposalGenerator(object):
             if Constants.CONST in prp:
                 self.__make_constant(prp, result)
             else:
-                t = prp.get(Constants.TYPE, '')
-                result[self.REC_TYP] = t
+                t = ''
+                if Constants.D_REF in prp or Constants.ALL_OF in prp:
+                    t = Constants.OBJECT  # default for $ref is object
+                result[self.REC_TYP] = prp.get(Constants.TYPE, t)
+                t = result[self.REC_TYP]
                 if t == Constants.ARRAY:
                     self.__make_array(prp, result, name)
                 else:
@@ -256,8 +266,12 @@ class ProposalGenerator(object):
         if Constants.D_REF in item:
             self.__make_d_ref(item, result)
 
-    def __set_up_nested_sheet(self, result: dict, item: dict, sheet_name: str, prp_name: str, group_type: str):
-        name = self.__singularise(sheet_name)
+    def __set_up_nested_sheet(self, result: dict, item: dict, sheet_name: str, prp_name: str, group_type: str,
+                              array=True):
+        if array:
+            name = self.__singularise(sheet_name)
+        else:
+            name = sheet_name
         result[self.REC_RFO] = name
         result[self.REC_RGT] = group_type
         info = self.__extract_nested_structure_info(item, name, group_type, prp_name)
@@ -277,7 +291,7 @@ class ProposalGenerator(object):
 
     @staticmethod
     def __singularise(name: str) -> str:
-        if name.endswith('s'):
+        if name.endswith('s') and not name.endswith('Properties'):  # R2 style schemas
             name = name[:-1]
         return name
 
@@ -290,7 +304,7 @@ class ProposalGenerator(object):
         prp_name = result.get(self.REC_NAM)
         sheet_name = self.__create_sheet_name(result)
         if Constants.PROPERTIES in prp:
-            self.__set_up_nested_sheet(result, prp, sheet_name, prp_name, Constants.NESTED)
+            self.__set_up_nested_sheet(result, prp, sheet_name, prp_name, Constants.NESTED, False)
         elif Constants.ALL_OF in prp:
             self.__set_up_nested_sheet(result, prp, sheet_name, prp_name, Constants.NESTED_ALL_OF)
 
@@ -324,12 +338,24 @@ class ProposalGenerator(object):
         if result[self.REC_TYP] == Constants.ARRAY:
             result[self.REC_FMT] = Constants.OBJECT
         ref = prp[Constants.D_REF]
-        result[self.REC_RFO] = ref.split('/')[-1].split('.')[0]
-        if '/' not in ref:
-            result[self.REC_RGT] = self.entity_prp[self.HDR_GTY]
+        if ref.startswith('http'):
+            self.__sdu_decode_d_ref(ref, result)
         else:
-            result[self.REC_RGT] = ref.split('/')[1]
-        result[self.REC_ROV] = '.'.join(ref.split('/')[-1].split('.')[1:4])
+            result[self.REC_RFO] = ref.split('/')[-1].split('.')[0]
+            if '/' not in ref:
+                result[self.REC_RGT] = self.entity_prp[self.HDR_GTY]
+            else:
+                result[self.REC_RGT] = ref.split('/')[1]
+            result[self.REC_ROV] = '.'.join(ref.split('/')[-1].split('.')[1:4])
+
+    def __sdu_decode_d_ref(self, ref: str, result: dict):
+        parts = ref.split('/')
+        result[self.REC_RFO] = parts[-2]
+        if result[self.REC_RFO].startswith('Abstract'):
+            result[self.REC_RGT] = 'abstract'
+        else:
+            result[self.REC_RGT] = parts[-3]
+        result[self.REC_ROV] = '1.0.0'
 
     def __make_constant(self, prp: dict, result: dict):
         constant = prp[Constants.CONST]
@@ -348,8 +374,8 @@ class ProposalGenerator(object):
     def __create_workbook_path_and_check(self, source: str) -> str:
         source = self.__adjust_sem_version_number_in_path(source)
         entity = os.path.basename(source).replace(Constants.JSON_EXTENSION, Constants.EXCEL_EXTENSION)
-        folder = os.path.basename(os.path.dirname(source))
-        wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, folder, entity)
+        self.folder = os.path.basename(os.path.dirname(source))
+        wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, self.folder, entity)
         if os.path.isfile(wb_path):
             if self.overwrite:
                 print('Warning: overwrite existing {}'.format(wb_path))
@@ -381,28 +407,47 @@ class ProposalGenerator(object):
 
     def __extract_entity_properties(self) -> dict:
         result = dict()
-        kind = self.generated.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:<Group Type>--NoObjectName:NoVersion')
+        default_kind = 'ns:wks:<Group Type>--NoObjectName:NoVersion'
+        kind = self.generated.get(Constants.X_SCHEMA_SOURCE, default_kind)
+        side_car = self.generated.get(Constants.X_SIDE_CAR)
         result[self.HDR_VER] = self.__get_sem_version_number(kind)
-        result[self.HDR_NAM] = kind.split(':')[-2].split(Constants.SEPARATOR_UNESCAPED)[-1]
         result[self.HDR_TIT] = self.generated.get(Constants.TITLE, 'No Title')
         result[self.HDR_DSC] = self.generated.get(Constants.DESCRIPTION, 'No Description')
-        result[self.HDR_GTY] = kind.split(':')[-2].split(Constants.SEPARATOR_UNESCAPED)[0]
         result[self.HDR_GOV] = self.generated.get(Constants.X_GOVERNANCE_MODEL, '')
         result[self.HDR_AUT] = self.generated.get(Constants.X_GOVERNANCE_AUTHORITIES, '')
         result[self.HDR_SFT] = '|'.join(self.generated.get(Constants.X_SUPPORTED_FORMATS, []))
+        if kind == default_kind:
+            result[self.HDR_GTY] = self.folder
+            result[self.HDR_NAM] = result[self.HDR_TIT]
+        else:
+            result[self.HDR_NAM] = kind.split(':')[-2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+            result[self.HDR_GTY] = kind.split(':')[-2].split(Constants.SEPARATOR_UNESCAPED)[0]
         if result[self.HDR_GTY] == result[self.HDR_NAM]:  # this is not a real group-type
-            gty = os.path.basename(os.path.dirname(self.workbook_path))  # derive pseudo group-type from path
-            result[self.HDR_GTY] = gty
+                result[self.HDR_GTY] = self.folder  # derive pseudo group-type from path
         if result[self.HDR_GTY] == 'master-data':
-            prp = self.generated.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA, dict()).get(Constants.ALL_OF,
-                                                                                                       dict())
+            self.__set_master_sub_type(result, side_car)
+        elif result[self.HDR_GTY] == 'work-product-component':
+            self.__set_wpc_sub_type(result, side_car)
+        return result
+
+    def __set_master_sub_type(self, result: dict, side_car: Union[list, None]):
+        if side_car is not None:
+            result[self.HDR_GTY] = 'master-data/SideCar'
+        else:
+            prp = self.generated.get(Constants.PROPERTIES,
+                                     dict()).get(Constants.SYS_DATA, dict()).get(Constants.ALL_OF, dict())
             for one in prp:
                 d_ref = one.get(Constants.D_REF, '')
                 if 'AbstractProject' in d_ref:
                     result[self.HDR_GTY] = 'master-data/Project'
                 elif 'AbstractFacility' in d_ref:
                     result[self.HDR_GTY] = 'master-data/Facility'
-        return result
+
+    def __set_wpc_sub_type(self, result: dict, side_car: Union[list, None]):
+        if side_car is not None:
+            result[self.HDR_GTY] = 'work-product-component/SideCar'
+        else:
+            result[self.HDR_GTY] = 'work-product-component'
 
     def __get_sem_version_number(self, kind: str) -> str:
         if self.sem_version is not None:
@@ -425,8 +470,11 @@ class ProposalGenerator(object):
         if self.sem_version is not None:
             sm = self.sem_version.split('.')
             ps = path.replace(Constants.JSON_EXTENSION, '').split('.')
-            for i in range(-3, 0):
-                ps[i] = sm[i]
+            if len(ps) >= 3:
+                for i in range(-3, 0):
+                    ps[i] = sm[i]
+            else:
+                ps.extend(sm)
             path = '.'.join(ps) + Constants.JSON_EXTENSION
         return path
 
@@ -621,13 +669,17 @@ class OsduTemplate(object):
                                                                     'indicating the source property holding the '
                                                                     'which-relationID to the target object to extract '
                                                                     'the which-property name.',
-                                                   'error_message': 'N or Y:which-entity:which-property to derive from'})
-        col = self.__look_up_record_column_no('Is Indexed?')
-        ws.data_validation(sr, col, sr + nr, col, {'validate': 'list',
-                                                   'input_title': 'Is property indexed?',
-                                                   'source': ['Y', 'N'],
-                                                   'error_title': self.INVALID_CHOICE,
-                                                   'error_message': self.SELECT_Y_N})
+                                                   'error_message': 'N or Y:which-entity:which-property to derive from'}
+                           )
+        for i in range(sr, sr + nr + 1):
+            formula = '=IF(E{}="array",IndexerHints,YesNo)'.format(i + 1)
+            cell = 'S{}'.format(i + 1)
+            ws.data_validation(cell, {'validate': 'list',
+                                      'input_title': 'Is property indexed?',
+                                      'source': formula,
+                                      'error_type': 'warning',
+                                      'error_title': 'Unexpected, please check',
+                                      'error_message': 'Unexpected choice'})
         for i in range(sr, sr + nr + 1):
             formula = '=IF(E{}="string",Format,IF(E{}="array",Type,))'.format(i + 1, i + 1)
             cell = 'F{}'.format(i + 1)
@@ -718,11 +770,15 @@ class OsduTemplate(object):
                                    'relative-json-pointer', 'regex'], 'column': 11},
             'ROGroupType': {'options': ['nested', 'abstract', 'master-data', 'reference-data',
                                         'work-product-component', 'nested-allOf', 'reference-data|master-data',
-                                        'master-data|work-product-component', '*'],
+                                        'master-data|work-product-component',
+                                        'master-data|work-product|work-product-component', '*'],
                             'column': 13},
             'FoR': {'options': ['UOM', 'UOM:<UnitQuantity>', 'UOM_via_property:<PropertyName>', 'CRS', 'DateTime',
                                 'AzimuthReference'], 'column': 15},
-            'Governance': {'options': ['Fixed', 'Open', 'Local'], 'column': 17}
+            'Governance': {'options': ['Fixed', 'Open', 'Local'], 'column': 17},
+            'IndexerHints': {'options': ['Y', '{"type":"object"}', '{"type":"nested"}', '{"type":"flattened"}'],
+                             'column': 19},
+            'YesNo': {'options': ['Y'], 'column': 21}
         }
         for name, definition in named_ranges.items():
             col = definition.get('column', 0)

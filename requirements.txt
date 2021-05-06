@@ -3,3 +3,4 @@ openpyxl
 pyspellchecker
 parse
 XlsxWriter
+GitPython
