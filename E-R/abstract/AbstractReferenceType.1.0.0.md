@@ -53,6 +53,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ContractorType.1.0.0](../reference-data/ContractorType.1.0.0.md) | allOf | one |
 | Included by | [CoordinateReferenceSystem.1.0.0](../reference-data/CoordinateReferenceSystem.1.0.0.md) | allOf | one |
 | Included by | [CoordinateTransformation.1.0.0](../reference-data/CoordinateTransformation.1.0.0.md) | allOf | one |
+| Included by | [CoreAnalysisType.1.0.0](../reference-data/CoreAnalysisType.1.0.0.md) | allOf | one |
+| Included by | [CorePlugType.1.0.0](../reference-data/CorePlugType.1.0.0.md) | allOf | one |
+| Included by | [CoreSampleType.1.0.0](../reference-data/CoreSampleType.1.0.0.md) | allOf | one |
 | Included by | [Currency.1.0.0](../reference-data/Currency.1.0.0.md) | allOf | one |
 | Included by | [CurveIndexDimensionType.1.0.0](../reference-data/CurveIndexDimensionType.1.0.0.md) | allOf | one |
 | Included by | [DataRulePurposeType.1.0.0](../reference-data/DataRulePurposeType.1.0.0.md) | allOf | one |

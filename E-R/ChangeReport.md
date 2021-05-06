@@ -5,10 +5,10 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions](https://community.opengroup.org/osdu/data/data-definitions)|Data Definitions : 212-add-links-to-indexer-hints</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema)|
-|Last updated|2021-04-30 17:50:08+02:00|_To be updated manually when publishing to the community repository._|
-|Last changed by|Thomas Gehrmann|_To be updated manually when publishing to the community repository._|
-|Commit SHA|e81ac13259511ae2a97697792adb418b1bc77035|_To be updated manually when publishing to the community repository._|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions](https://community.opengroup.org/osdu/data/data-definitions)|Data Definitions : 186-core-analysis</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema)|
+|Last updated|2021-04-29 17:39:59+00:00|_To be updated manually when publishing to the community repository._|
+|Last changed by|Thomas Gehrmann [SLB]|_To be updated manually when publishing to the community repository._|
+|Commit SHA|36b59345cf785f5caca6cc0cd63007f2c809673a|_To be updated manually when publishing to the community repository._|
 
 
 
@@ -90,6 +90,8 @@
 |----|----|----|----|
 |&rarr; [`osdu:wks:master-data--Agreement:1.0.0`](master-data/Agreement.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Basin:1.0.0`](master-data/Basin.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--CoreInterval:1.0.0`](master-data/CoreInterval.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--CoreSample:1.0.0`](master-data/CoreSample.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Field:1.0.0`](master-data/Field.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`](master-data/GeoPoliticalEntity.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Organisation:1.0.0`](master-data/Organisation.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -122,6 +124,9 @@
 |&rarr; [`osdu:wks:reference-data--ContractorType:1.0.0`](reference-data/ContractorType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0`](reference-data/CoordinateReferenceSystem.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CoordinateTransformation:1.0.0`](reference-data/CoordinateTransformation.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--CoreAnalysisType:1.0.0`](reference-data/CoreAnalysisType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--CorePlugType:1.0.0`](reference-data/CorePlugType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--CoreSampleType:1.0.0`](reference-data/CoreSampleType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--Currency:1.0.0`](reference-data/Currency.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CurveIndexDimensionType:1.0.0`](reference-data/CurveIndexDimensionType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--DataRulePurposeType:1.0.0`](reference-data/DataRulePurposeType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -231,6 +236,7 @@
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|&rarr; [`osdu:wks:work-product-component--CoreAnalysis:1.0.0`](work-product-component/CoreAnalysis.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--DataQuality:1.0.0`](work-product-component/DataQuality.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--Document:1.0.0`](work-product-component/Document.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--FaultSystem:1.0.0`](work-product-component/FaultSystem.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -253,3 +259,15 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](work-product/WorkProduct.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+ 
+# Summary of New Schemas
+**Number of new Schemas: 6**
+ 
+|Kind|Status|Status Local|Status Community|
+|----|----|----|----|
+|&rarr; [`osdu:wks:master-data--CoreInterval:1.0.0`](master-data/CoreInterval.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--CoreSample:1.0.0`](master-data/CoreSample.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--CoreAnalysisType:1.0.0`](reference-data/CoreAnalysisType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--CorePlugType:1.0.0`](reference-data/CorePlugType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--CoreSampleType:1.0.0`](reference-data/CoreSampleType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--CoreAnalysis:1.0.0`](work-product-component/CoreAnalysis.1.0.0.md)|**New schema**|DEVELOPMENT|-|

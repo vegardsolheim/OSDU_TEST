@@ -240,6 +240,9 @@
               "type": "array",
               "title": "Measurements",
               "description": "Lab measurement of the sample collected from a wellbore",
+              "x-osdu-indexing": {
+                "type": "nested"
+              },
               "items": {
                 "type": "object",
                 "title": "Measurement",
