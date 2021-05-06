@@ -521,7 +521,17 @@ class IndexerHintsReport(object):
 
     @staticmethod
     def report() -> list:
-        lines = ['### Table of Contents', ' ', '[[_TOC_]]', ' ', '# Indexer Hints per Kind', ' ']
+        lines = ['### Table of Contents', ' ', '[[_TOC_]]', ' ',
+                 '# About Indexer Hints ', ' ',
+                 'OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) indexer. The hints '
+                 'refer to Elastic terminology. Further documentation is available via the following links:',
+                 '* **object** (which is also the default), see [Elastic documentation for `object`]'
+                 '(https://www.elastic.co/guide/en/elasticsearch/reference/master/object.html#object)',
+                 '* **flattened**, see [Elastic documentation for `flattened`]'
+                 '(https://www.elastic.co/guide/en/elasticsearch/reference/master/flattened.html#flattened)',
+                 '* **nested**, see [Elastic documentation for `nested`]'
+                 '(https://www.elastic.co/guide/en/elasticsearch/reference/master/nested.html#nested)', ' ',
+                 '# Indexer Hints per Kind', ' ']
         last_gt = ''
         et_to_md = Report.ENTITY_TYPE_TO_MD
         e_r_path = os.path.dirname(IndexerHintsReport.path())
