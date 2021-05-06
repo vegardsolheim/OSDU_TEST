@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions](https://community.opengroup.org/osdu/data/data-definitions)|Data Definitions : master</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions](https://community.opengroup.org/osdu/data/data-definitions)|Data Definitions : 212-add-links-to-indexer-hints</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema)|
 |Last updated|2021-04-30 17:50:08+02:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann|_To be updated manually when publishing to the community repository._|
 |Commit SHA|e81ac13259511ae2a97697792adb418b1bc77035|_To be updated manually when publishing to the community repository._|
