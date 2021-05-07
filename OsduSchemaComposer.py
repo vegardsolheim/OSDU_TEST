@@ -657,7 +657,10 @@ class ChangeReport(object):
                 self.lines.append(new_schema)
                 summary_new.append(new_schema)
         if len(summary_new) > 0:
-            self.lines.extend([' ', '# Summary of New Schemas ({})'.format(len(summary_new)), ' ',
+
+            self.lines.extend([' ',
+                               '# Summary of New Schemas',
+                               '**Number of new Schemas: {}**'.format(len(summary_new)), ' ',
                                self.TBL_FMT.format(*self.TBL_HEADERS), self.TBL_FMT.format(*self.TBL_SEP)])
             self.lines.extend(summary_new)
 
