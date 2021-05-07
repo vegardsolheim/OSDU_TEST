@@ -6,9 +6,9 @@
 |Reference Information|Community Repository|Branch|
 |----|----|----|
 |Repository|url: [https://community.opengroup.org/osdu/data/data-definitions](https://community.opengroup.org/osdu/data/data-definitions)|Data Definitions : wiaw-wiac</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema)|
-|Last updated|2021-04-29 17:39:59+00:00|_To be updated manually when publishing to the community repository._|
-|Last changed by|Thomas Gehrmann [SLB]|_To be updated manually when publishing to the community repository._|
-|Commit SHA|36b59345cf785f5caca6cc0cd63007f2c809673a|_To be updated manually when publishing to the community repository._|
+|Last updated|2021-04-30 17:50:08+02:00|_To be updated manually when publishing to the community repository._|
+|Last changed by|Thomas Gehrmann|_To be updated manually when publishing to the community repository._|
+|Commit SHA|e81ac13259511ae2a97697792adb418b1bc77035|_To be updated manually when publishing to the community repository._|
 
 
 
@@ -293,7 +293,8 @@
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](work-product/WorkProduct.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
  
-# Summary of New Schemas (39)
+# Summary of New Schemas
+**Number of new Schemas: 39**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|

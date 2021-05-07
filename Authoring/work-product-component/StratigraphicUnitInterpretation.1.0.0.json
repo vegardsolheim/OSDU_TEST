@@ -1,5 +1,8 @@
 {
   "x-osdu-review-status": "Pending",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/StratigraphicUnitInterpretation.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "StratigraphicUnitInterpretation",

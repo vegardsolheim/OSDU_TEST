@@ -134,6 +134,9 @@
   ],
   "additionalProperties": false,
   "x-osdu-review-status": "Pending",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
   "x-osdu-inheriting-from-kind": [
     {
       "name": "WorkProductComponent",
