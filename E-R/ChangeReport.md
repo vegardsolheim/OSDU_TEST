@@ -42,7 +42,7 @@
 |&rarr; [`osdu:wks:AbstractGeoPlayContext:1.0.0`](abstract/AbstractGeoPlayContext.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractGeoPoliticalContext:1.0.0`](abstract/AbstractGeoPoliticalContext.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractGeoProspectContext:1.0.0`](abstract/AbstractGeoProspectContext.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|`osdu:wks:AbstractGeologicUnitInterpretation:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractGeologicUnitInterpretation:1.0.0`](abstract/AbstractGeologicUnitInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractLegalParentList:1.0.0`](abstract/AbstractLegalParentList.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractLegalTags:1.0.0`](abstract/AbstractLegalTags.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractMaster:1.0.0`](abstract/AbstractMaster.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -138,7 +138,7 @@
 |&rarr; [`osdu:wks:reference-data--Currency:1.0.0`](reference-data/Currency.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CurveIndexDimensionType:1.0.0`](reference-data/CurveIndexDimensionType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--DataRulePurposeType:1.0.0`](reference-data/DataRulePurposeType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|`osdu:wks:reference-data--DepositionType:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--DepositionType:1.0.0`](reference-data/DepositionType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--DimensionType:1.0.0`](reference-data/DimensionType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--DiscretisationSchemeType:1.0.0`](reference-data/DiscretisationSchemeType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--DocumentType:1.0.0`](reference-data/DocumentType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -154,9 +154,9 @@
 |&rarr; [`osdu:wks:reference-data--FaultThrowType:1.0.0`](reference-data/FaultThrowType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FeatureType:1.0.0`](reference-data/FeatureType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FluidContactType:1.0.0`](reference-data/FluidContactType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--FluidPhaseType:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--FluidPhaseType:1.0.0`](reference-data/FluidPhaseType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0`](reference-data/GeoPoliticalEntityType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|`osdu:wks:reference-data--GeologicUnitShapeType:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--GeologicUnitShapeType:1.0.0`](reference-data/GeologicUnitShapeType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--GeologicalFormation:1.0.0`](reference-data/GeologicalFormation.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--HeaderKeyName:1.0.0`](reference-data/HeaderKeyName.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--HorizonStratigraphicRoleType:1.0.0`](reference-data/HorizonStratigraphicRoleType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -167,7 +167,7 @@
 |&rarr; [`osdu:wks:reference-data--LicenseState:1.0.0`](reference-data/LicenseState.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--LineageRelationshipType:1.0.0`](reference-data/LineageRelationshipType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--LinerType:1.0.0`](reference-data/LinerType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|`osdu:wks:reference-data--LithologyType:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--LithologyType:1.0.0`](reference-data/LithologyType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--LogCurveBusinessValue:1.0.0`](reference-data/LogCurveBusinessValue.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--LogCurveFamily:1.0.0`](reference-data/LogCurveFamily.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--LogCurveMainFamily:1.0.0`](reference-data/LogCurveMainFamily.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -228,7 +228,7 @@
 |&rarr; [`osdu:wks:reference-data--SpatialGeometryType:1.0.0`](reference-data/SpatialGeometryType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--SpatialParameterType:1.0.0`](reference-data/SpatialParameterType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--StandardsOrganisation:1.0.0`](reference-data/StandardsOrganisation.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|`osdu:wks:reference-data--StratigraphicUnitType:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--StratigraphicUnitType:1.0.0`](reference-data/StratigraphicUnitType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--StringClass:1.0.0`](reference-data/StringClass.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--TectonicSettingType:1.0.0`](reference-data/TectonicSettingType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0`](reference-data/TubularAssemblyStatusType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -278,7 +278,7 @@
 |&rarr; [`osdu:wks:work-product-component--LocalRockVolumeFeature:1.0.0`](work-product-component/LocalRockVolumeFeature.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--NotionalSeismicLine:1.0.0`](work-product-component/NotionalSeismicLine.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--PPFGDataset:1.0.0`](work-product-component/PPFGDataset.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|`osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0`](work-product-component/RockFluidUnitInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicBinGrid:1.0.0`](work-product-component/SeismicBinGrid.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--SeismicHorizon:1.0.0`](work-product-component/SeismicHorizon.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--SeismicLineGeometry:1.0.0`](work-product-component/SeismicLineGeometry.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -306,7 +306,7 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractAssociatedWellComponent:1.0.0`](abstract/AbstractAssociatedWellComponent.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:AbstractGeologicUnitInterpretation:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractGeologicUnitInterpretation:1.0.0`](abstract/AbstractGeologicUnitInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractPoint:1.0.0`](abstract/AbstractPoint.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--BoundaryFeature:1.0.0`](master-data/BoundaryFeature.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--ModelFeature:1.0.0`](master-data/ModelFeature.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -318,23 +318,23 @@
 |&rarr; [`osdu:wks:master-data--WellboreSegment:1.0.0`](master-data/WellboreSegment.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellheadStream:1.0.0`](master-data/WellheadStream.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--BoundaryRelationType:1.0.0`](reference-data/BoundaryRelationType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--DepositionType:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--DepositionType:1.0.0`](reference-data/DepositionType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--DomainType:1.0.0`](reference-data/DomainType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FacetRole:1.0.0`](reference-data/FacetRole.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FacetType:1.0.0`](reference-data/FacetType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FaultThrowType:1.0.0`](reference-data/FaultThrowType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FluidContactType:1.0.0`](reference-data/FluidContactType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--FluidPhaseType:1.0.0`|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--GeologicUnitShapeType:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--FluidPhaseType:1.0.0`](reference-data/FluidPhaseType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--GeologicUnitShapeType:1.0.0`](reference-data/GeologicUnitShapeType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--HorizonStratigraphicRoleType:1.0.0`](reference-data/HorizonStratigraphicRoleType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--IndexableElement:1.0.0`](reference-data/IndexableElement.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--InterpretationType:1.0.0`](reference-data/InterpretationType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--LithologyType:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--LithologyType:1.0.0`](reference-data/LithologyType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--PropertyCategory:1.0.0`](reference-data/PropertyCategory.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--PropertyTableLookupType:1.0.0`](reference-data/PropertyTableLookupType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--PropertyType:1.0.0`](reference-data/PropertyType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0`](reference-data/SequenceStratigraphySurfaceType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--StratigraphicUnitType:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--StratigraphicUnitType:1.0.0`](reference-data/StratigraphicUnitType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellComponentType:1.0.0`](reference-data/WellComponentType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--AbstractProperty:1.0.0`](work-product-component/AbstractProperty.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--ClassificationTable:1.0.0`](work-product-component/ClassificationTable.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -347,7 +347,7 @@
 |&rarr; [`osdu:wks:work-product-component--LocalBoundaryFeature:1.0.0`](work-product-component/LocalBoundaryFeature.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--LocalModelFeature:1.0.0`](work-product-component/LocalModelFeature.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--LocalRockVolumeFeature:1.0.0`](work-product-component/LocalRockVolumeFeature.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0`](work-product-component/RockFluidUnitInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.0.0`](work-product-component/StratigraphicUnitInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0`](work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--TimeSeries:1.0.0`](work-product-component/TimeSeries.1.0.0.md)|**New schema**|DEVELOPMENT|-|
