@@ -1,0 +1,5081 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:alkali%20feldspar%20rhyolite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "alkali feldspar rhyolite",
+        "NameAlias": [
+          {
+            "AliasName": "alkali feldspar rhyolite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "alkali%20feldspar%20rhyolite",
+        "Code": "alkali feldspar rhyolite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:alkali%20olivine%20basalt",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "alkali olivine basalt",
+        "NameAlias": [
+          {
+            "AliasName": "alkali olivine basalt",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "alkali%20olivine%20basalt",
+        "Code": "alkali olivine basalt",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:amphibolite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "amphibolite",
+        "NameAlias": [
+          {
+            "AliasName": "amphibolite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "amphibolite",
+        "Code": "amphibolite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:andesite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "andesite",
+        "NameAlias": [
+          {
+            "AliasName": "andesite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "andesite",
+        "Code": "andesite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:anhydrite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "anhydrite",
+        "NameAlias": [
+          {
+            "AliasName": "anhydrite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "anhydrite",
+        "Code": "anhydrite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:anorthositic%20rock",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "anorthositic rock",
+        "NameAlias": [
+          {
+            "AliasName": "anorthositic rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "anorthositic%20rock",
+        "Code": "anorthositic rock",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:anthracite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "anthracite",
+        "NameAlias": [
+          {
+            "AliasName": "anthracite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "anthracite",
+        "Code": "anthracite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:aplite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "aplite",
+        "NameAlias": [
+          {
+            "AliasName": "aplite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "aplite",
+        "Code": "aplite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:arenite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "arenite",
+        "NameAlias": [
+          {
+            "AliasName": "arenite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "arenite",
+        "Code": "arenite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:argillaceous",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "argillaceous",
+        "NameAlias": [
+          {
+            "AliasName": "argillaceous",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "argillaceous",
+        "Code": "argillaceous",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:arkose",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "arkose",
+        "NameAlias": [
+          {
+            "AliasName": "arkose",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "arkose",
+        "Code": "arkose",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:basalt",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "basalt",
+        "NameAlias": [
+          {
+            "AliasName": "basalt",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "basalt",
+        "Code": "basalt",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:basanite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "basanite",
+        "NameAlias": [
+          {
+            "AliasName": "basanite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "basanite",
+        "Code": "basanite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:bauxite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "bauxite",
+        "NameAlias": [
+          {
+            "AliasName": "bauxite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "bauxite",
+        "Code": "bauxite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:bituminous%20coal",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "bituminous coal",
+        "NameAlias": [
+          {
+            "AliasName": "bituminous coal",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "bituminous%20coal",
+        "Code": "bituminous coal",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:blueschist%20metamorphic%20rock",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "blueschist metamorphic rock",
+        "NameAlias": [
+          {
+            "AliasName": "blueschist metamorphic rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "blueschist%20metamorphic%20rock",
+        "Code": "blueschist metamorphic rock",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:boninite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "boninite",
+        "NameAlias": [
+          {
+            "AliasName": "boninite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "boninite",
+        "Code": "boninite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:breccia",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "breccia",
+        "NameAlias": [
+          {
+            "AliasName": "breccia",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "breccia",
+        "Code": "breccia",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:carbonate%20ooze",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "carbonate ooze",
+        "NameAlias": [
+          {
+            "AliasName": "carbonate ooze",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "carbonate%20ooze",
+        "Code": "carbonate ooze",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:carbonatite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "carbonatite",
+        "NameAlias": [
+          {
+            "AliasName": "carbonatite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "carbonatite",
+        "Code": "carbonatite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:chalk",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "chalk",
+        "NameAlias": [
+          {
+            "AliasName": "chalk",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "chalk",
+        "Code": "chalk",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:chert",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "chert",
+        "NameAlias": [
+          {
+            "AliasName": "chert",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "chert",
+        "Code": "chert",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:clay",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "clay",
+        "NameAlias": [
+          {
+            "AliasName": "clay",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "clay",
+        "Code": "clay",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:claystone",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "claystone",
+        "NameAlias": [
+          {
+            "AliasName": "claystone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "claystone",
+        "Code": "claystone",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:coal",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "coal",
+        "NameAlias": [
+          {
+            "AliasName": "coal",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "coal",
+        "Code": "coal",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:conglomerate",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "conglomerate",
+        "NameAlias": [
+          {
+            "AliasName": "conglomerate",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "conglomerate",
+        "Code": "conglomerate",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:dacite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "dacite",
+        "NameAlias": [
+          {
+            "AliasName": "dacite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "dacite",
+        "Code": "dacite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:diabase",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "diabase",
+        "NameAlias": [
+          {
+            "AliasName": "diabase",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "diabase",
+        "Code": "diabase",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:diamictite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "diamictite",
+        "NameAlias": [
+          {
+            "AliasName": "diamictite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "diamictite",
+        "Code": "diamictite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:diorite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "diorite",
+        "NameAlias": [
+          {
+            "AliasName": "diorite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "diorite",
+        "Code": "diorite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:dioritoid",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "dioritoid",
+        "NameAlias": [
+          {
+            "AliasName": "dioritoid",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "dioritoid",
+        "Code": "dioritoid",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:doleritic%20rock",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "doleritic rock",
+        "NameAlias": [
+          {
+            "AliasName": "doleritic rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "doleritic%20rock",
+        "Code": "doleritic rock",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:dolomite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "dolomite",
+        "NameAlias": [
+          {
+            "AliasName": "dolomite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "dolomite",
+        "Code": "dolomite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:dolomitic",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "dolomitic",
+        "NameAlias": [
+          {
+            "AliasName": "dolomitic",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "dolomitic",
+        "Code": "dolomitic",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:eclogite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "eclogite",
+        "NameAlias": [
+          {
+            "AliasName": "eclogite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "eclogite",
+        "Code": "eclogite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:exotic%20alkaline%20rock",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "exotic alkaline rock",
+        "NameAlias": [
+          {
+            "AliasName": "exotic alkaline rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "exotic%20alkaline%20rock",
+        "Code": "exotic alkaline rock",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:feldspar",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "feldspar",
+        "NameAlias": [
+          {
+            "AliasName": "feldspar",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "feldspar",
+        "Code": "feldspar",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:feldspathic%20arenite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "feldspathic arenite",
+        "NameAlias": [
+          {
+            "AliasName": "feldspathic arenite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "feldspathic%20arenite",
+        "Code": "feldspathic arenite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:fine%20grained%20igneous%20rock",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "fine grained igneous rock",
+        "NameAlias": [
+          {
+            "AliasName": "fine grained igneous rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "fine%20grained%20igneous%20rock",
+        "Code": "fine grained igneous rock",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:foid%20dioritoid",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "foid dioritoid",
+        "NameAlias": [
+          {
+            "AliasName": "foid dioritoid",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "foid%20dioritoid",
+        "Code": "foid dioritoid",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:foid%20gabbroid",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "foid gabbroid",
+        "NameAlias": [
+          {
+            "AliasName": "foid gabbroid",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "foid%20gabbroid",
+        "Code": "foid gabbroid",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:foid%20syenitoid",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "foid syenitoid",
+        "NameAlias": [
+          {
+            "AliasName": "foid syenitoid",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "foid%20syenitoid",
+        "Code": "foid syenitoid",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:foidite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "foidite",
+        "NameAlias": [
+          {
+            "AliasName": "foidite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "foidite",
+        "Code": "foidite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:foiditoid",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "foiditoid",
+        "NameAlias": [
+          {
+            "AliasName": "foiditoid",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "foiditoid",
+        "Code": "foiditoid",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:foidolite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "foidolite",
+        "NameAlias": [
+          {
+            "AliasName": "foidolite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "foidolite",
+        "Code": "foidolite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:foliated%20metamorphic%20rock",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "foliated metamorphic rock",
+        "NameAlias": [
+          {
+            "AliasName": "foliated metamorphic rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "foliated%20metamorphic%20rock",
+        "Code": "foliated metamorphic rock",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:fragmental%20igneous%20rock",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "fragmental igneous rock",
+        "NameAlias": [
+          {
+            "AliasName": "fragmental igneous rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "fragmental%20igneous%20rock",
+        "Code": "fragmental igneous rock",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:gabbro",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "gabbro",
+        "NameAlias": [
+          {
+            "AliasName": "gabbro",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "gabbro",
+        "Code": "gabbro",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:gabbroic%20rock",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "gabbroic rock",
+        "NameAlias": [
+          {
+            "AliasName": "gabbroic rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "gabbroic%20rock",
+        "Code": "gabbroic rock",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:gabbroid",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "gabbroid",
+        "NameAlias": [
+          {
+            "AliasName": "gabbroid",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "gabbroid",
+        "Code": "gabbroid",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:glauconite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "glauconite",
+        "NameAlias": [
+          {
+            "AliasName": "glauconite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "glauconite",
+        "Code": "glauconite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:gneiss",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "gneiss",
+        "NameAlias": [
+          {
+            "AliasName": "gneiss",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "gneiss",
+        "Code": "gneiss",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:granite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "granite",
+        "NameAlias": [
+          {
+            "AliasName": "granite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "granite",
+        "Code": "granite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:granodiorite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "granodiorite",
+        "NameAlias": [
+          {
+            "AliasName": "granodiorite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "granodiorite",
+        "Code": "granodiorite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:granofels",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "granofels",
+        "NameAlias": [
+          {
+            "AliasName": "granofels",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "granofels",
+        "Code": "granofels",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:granulite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "granulite",
+        "NameAlias": [
+          {
+            "AliasName": "granulite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "granulite",
+        "Code": "granulite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:gravel",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "gravel",
+        "NameAlias": [
+          {
+            "AliasName": "gravel",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "gravel",
+        "Code": "gravel",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:greenstone",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "greenstone",
+        "NameAlias": [
+          {
+            "AliasName": "greenstone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "greenstone",
+        "Code": "greenstone",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:gumbo",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "gumbo",
+        "NameAlias": [
+          {
+            "AliasName": "gumbo",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "gumbo",
+        "Code": "gumbo",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:gypsum",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "gypsum",
+        "NameAlias": [
+          {
+            "AliasName": "gypsum",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "gypsum",
+        "Code": "gypsum",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:halite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "halite",
+        "NameAlias": [
+          {
+            "AliasName": "halite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "halite",
+        "Code": "halite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:hornfels",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "hornfels",
+        "NameAlias": [
+          {
+            "AliasName": "hornfels",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "hornfels",
+        "Code": "hornfels",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:igneous%20rock",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "igneous rock",
+        "NameAlias": [
+          {
+            "AliasName": "igneous rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "igneous%20rock",
+        "Code": "igneous rock",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:impact%20generated%20material",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "impact generated material",
+        "NameAlias": [
+          {
+            "AliasName": "impact generated material",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "impact%20generated%20material",
+        "Code": "impact generated material",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:impure%20dolomite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "impure dolomite",
+        "NameAlias": [
+          {
+            "AliasName": "impure dolomite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "impure%20dolomite",
+        "Code": "impure dolomite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:impure%20limestone",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "impure limestone",
+        "NameAlias": [
+          {
+            "AliasName": "impure limestone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "impure%20limestone",
+        "Code": "impure limestone",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:intrusive%20rock%20%28plutonic%29",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "intrusive rock (plutonic)",
+        "NameAlias": [
+          {
+            "AliasName": "intrusive rock (plutonic)",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "intrusive%20rock%20%28plutonic%29",
+        "Code": "intrusive rock (plutonic)",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:iron%20rich%20sedimentary%20rock",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "iron rich sedimentary rock",
+        "NameAlias": [
+          {
+            "AliasName": "iron rich sedimentary rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "iron%20rich%20sedimentary%20rock",
+        "Code": "iron rich sedimentary rock",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:kalsilitic%20and%20melilitic%20rocks",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "kalsilitic and melilitic rocks",
+        "NameAlias": [
+          {
+            "AliasName": "kalsilitic and melilitic rocks",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "kalsilitic%20and%20melilitic%20rocks",
+        "Code": "kalsilitic and melilitic rocks",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:komatiitic%20rock",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "komatiitic rock",
+        "NameAlias": [
+          {
+            "AliasName": "komatiitic rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "komatiitic%20rock",
+        "Code": "komatiitic rock",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:latitic%20rock",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "latitic rock",
+        "NameAlias": [
+          {
+            "AliasName": "latitic rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "latitic%20rock",
+        "Code": "latitic rock",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:lignite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "lignite",
+        "NameAlias": [
+          {
+            "AliasName": "lignite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "lignite",
+        "Code": "lignite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:lime%20boundstone",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "lime boundstone",
+        "NameAlias": [
+          {
+            "AliasName": "lime boundstone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "lime%20boundstone",
+        "Code": "lime boundstone",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:lime%20framestone",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "lime framestone",
+        "NameAlias": [
+          {
+            "AliasName": "lime framestone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "lime%20framestone",
+        "Code": "lime framestone",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:lime%20grainstone",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "lime grainstone",
+        "NameAlias": [
+          {
+            "AliasName": "lime grainstone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "lime%20grainstone",
+        "Code": "lime grainstone",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:lime%20mudstone",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "lime mudstone",
+        "NameAlias": [
+          {
+            "AliasName": "lime mudstone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "lime%20mudstone",
+        "Code": "lime mudstone",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:lime%20packstone",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "lime packstone",
+        "NameAlias": [
+          {
+            "AliasName": "lime packstone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "lime%20packstone",
+        "Code": "lime packstone",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:lime%20wackestone",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "lime wackestone",
+        "NameAlias": [
+          {
+            "AliasName": "lime wackestone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "lime%20wackestone",
+        "Code": "lime wackestone",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:limestone",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "limestone",
+        "NameAlias": [
+          {
+            "AliasName": "limestone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "limestone",
+        "Code": "limestone",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:marble",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "marble",
+        "NameAlias": [
+          {
+            "AliasName": "marble",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "marble",
+        "Code": "marble",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:marl",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "marl",
+        "NameAlias": [
+          {
+            "AliasName": "marl",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "marl",
+        "Code": "marl",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:metamorphic%20rock",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "metamorphic rock",
+        "NameAlias": [
+          {
+            "AliasName": "metamorphic rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "metamorphic%20rock",
+        "Code": "metamorphic rock",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:mica%20schist",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "mica schist",
+        "NameAlias": [
+          {
+            "AliasName": "mica schist",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "mica%20schist",
+        "Code": "mica schist",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:migmatite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "migmatite",
+        "NameAlias": [
+          {
+            "AliasName": "migmatite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "migmatite",
+        "Code": "migmatite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:monzogabbro",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "monzogabbro",
+        "NameAlias": [
+          {
+            "AliasName": "monzogabbro",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "monzogabbro",
+        "Code": "monzogabbro",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:mud",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "mud",
+        "NameAlias": [
+          {
+            "AliasName": "mud",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "mud",
+        "Code": "mud",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:mudstone",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "mudstone",
+        "NameAlias": [
+          {
+            "AliasName": "mudstone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "mudstone",
+        "Code": "mudstone",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:mylonitic%20rock",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "mylonitic rock",
+        "NameAlias": [
+          {
+            "AliasName": "mylonitic rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "mylonitic%20rock",
+        "Code": "mylonitic rock",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:no%20description",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "no description",
+        "NameAlias": [
+          {
+            "AliasName": "no description",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "no%20description",
+        "Code": "no description",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:no%20sample",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "no sample",
+        "NameAlias": [
+          {
+            "AliasName": "no sample",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "no%20sample",
+        "Code": "no sample",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:ooze",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ooze",
+        "NameAlias": [
+          {
+            "AliasName": "ooze",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "ooze",
+        "Code": "ooze",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:ophiolite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ophiolite",
+        "NameAlias": [
+          {
+            "AliasName": "ophiolite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "ophiolite",
+        "Code": "ophiolite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:organic%20bearing%20mudstone",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "organic bearing mudstone",
+        "NameAlias": [
+          {
+            "AliasName": "organic bearing mudstone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "organic%20bearing%20mudstone",
+        "Code": "organic bearing mudstone",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:peat",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "peat",
+        "NameAlias": [
+          {
+            "AliasName": "peat",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "peat",
+        "Code": "peat",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:pegmatite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "pegmatite",
+        "NameAlias": [
+          {
+            "AliasName": "pegmatite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "pegmatite",
+        "Code": "pegmatite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:peridotite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "peridotite",
+        "NameAlias": [
+          {
+            "AliasName": "peridotite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "peridotite",
+        "Code": "peridotite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:phaneritic%20igneous%20rock",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "phaneritic igneous rock",
+        "NameAlias": [
+          {
+            "AliasName": "phaneritic igneous rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "phaneritic%20igneous%20rock",
+        "Code": "phaneritic igneous rock",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:phonolite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "phonolite",
+        "NameAlias": [
+          {
+            "AliasName": "phonolite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "phonolite",
+        "Code": "phonolite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:phonolitoid",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "phonolitoid",
+        "NameAlias": [
+          {
+            "AliasName": "phonolitoid",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "phonolitoid",
+        "Code": "phonolitoid",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:phosphate",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "phosphate",
+        "NameAlias": [
+          {
+            "AliasName": "phosphate",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "phosphate",
+        "Code": "phosphate",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:phosphate%20rock",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "phosphate rock",
+        "NameAlias": [
+          {
+            "AliasName": "phosphate rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "phosphate%20rock",
+        "Code": "phosphate rock",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:phyllite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "phyllite",
+        "NameAlias": [
+          {
+            "AliasName": "phyllite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "phyllite",
+        "Code": "phyllite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:porphyry",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "porphyry",
+        "NameAlias": [
+          {
+            "AliasName": "porphyry",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "porphyry",
+        "Code": "porphyry",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:potassium%20and%20magnesium%20salts",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "potassium and magnesium salts",
+        "NameAlias": [
+          {
+            "AliasName": "potassium and magnesium salts",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "potassium%20and%20magnesium%20salts",
+        "Code": "potassium and magnesium salts",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:pyroclastic%20breccia",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "pyroclastic breccia",
+        "NameAlias": [
+          {
+            "AliasName": "pyroclastic breccia",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "pyroclastic%20breccia",
+        "Code": "pyroclastic breccia",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:pyroclastic%20rock",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "pyroclastic rock",
+        "NameAlias": [
+          {
+            "AliasName": "pyroclastic rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "pyroclastic%20rock",
+        "Code": "pyroclastic rock",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:pyroxenite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "pyroxenite",
+        "NameAlias": [
+          {
+            "AliasName": "pyroxenite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "pyroxenite",
+        "Code": "pyroxenite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:quartz%20arenite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "quartz arenite",
+        "NameAlias": [
+          {
+            "AliasName": "quartz arenite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "quartz%20arenite",
+        "Code": "quartz arenite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:quartzite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "quartzite",
+        "NameAlias": [
+          {
+            "AliasName": "quartzite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "quartzite",
+        "Code": "quartzite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:rhyolite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "rhyolite",
+        "NameAlias": [
+          {
+            "AliasName": "rhyolite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "rhyolite",
+        "Code": "rhyolite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:rock%20salt",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "rock salt",
+        "NameAlias": [
+          {
+            "AliasName": "rock salt",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "rock%20salt",
+        "Code": "rock salt",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:sand",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "sand",
+        "NameAlias": [
+          {
+            "AliasName": "sand",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "sand",
+        "Code": "sand",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:sandstone",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "sandstone",
+        "NameAlias": [
+          {
+            "AliasName": "sandstone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "sandstone",
+        "Code": "sandstone",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:sandy",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "sandy",
+        "NameAlias": [
+          {
+            "AliasName": "sandy",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "sandy",
+        "Code": "sandy",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:sapropel",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "sapropel",
+        "NameAlias": [
+          {
+            "AliasName": "sapropel",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "sapropel",
+        "Code": "sapropel",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:schist",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "schist",
+        "NameAlias": [
+          {
+            "AliasName": "schist",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "schist",
+        "Code": "schist",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:serpentinite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "serpentinite",
+        "NameAlias": [
+          {
+            "AliasName": "serpentinite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "serpentinite",
+        "Code": "serpentinite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:shale",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "shale",
+        "NameAlias": [
+          {
+            "AliasName": "shale",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "shale",
+        "Code": "shale",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:siliceous%20ooze",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "siliceous ooze",
+        "NameAlias": [
+          {
+            "AliasName": "siliceous ooze",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "siliceous%20ooze",
+        "Code": "siliceous ooze",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:silt",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "silt",
+        "NameAlias": [
+          {
+            "AliasName": "silt",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "silt",
+        "Code": "silt",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:siltstone",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "siltstone",
+        "NameAlias": [
+          {
+            "AliasName": "siltstone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "siltstone",
+        "Code": "siltstone",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:skarn",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "skarn",
+        "NameAlias": [
+          {
+            "AliasName": "skarn",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "skarn",
+        "Code": "skarn",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:slate",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "slate",
+        "NameAlias": [
+          {
+            "AliasName": "slate",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "slate",
+        "Code": "slate",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:spilite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "spilite",
+        "NameAlias": [
+          {
+            "AliasName": "spilite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "spilite",
+        "Code": "spilite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:syenite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "syenite",
+        "NameAlias": [
+          {
+            "AliasName": "syenite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "syenite",
+        "Code": "syenite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:syenitoid",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "syenitoid",
+        "NameAlias": [
+          {
+            "AliasName": "syenitoid",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "syenitoid",
+        "Code": "syenitoid",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:sylvite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "sylvite",
+        "NameAlias": [
+          {
+            "AliasName": "sylvite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "sylvite",
+        "Code": "sylvite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:tephrite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "tephrite",
+        "NameAlias": [
+          {
+            "AliasName": "tephrite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "tephrite",
+        "Code": "tephrite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:tephritoid",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "tephritoid",
+        "NameAlias": [
+          {
+            "AliasName": "tephritoid",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "tephritoid",
+        "Code": "tephritoid",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:tholeiitic%20basalt",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "tholeiitic basalt",
+        "NameAlias": [
+          {
+            "AliasName": "tholeiitic basalt",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "tholeiitic%20basalt",
+        "Code": "tholeiitic basalt",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:tonalite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "tonalite",
+        "NameAlias": [
+          {
+            "AliasName": "tonalite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "tonalite",
+        "Code": "tonalite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:trachyte",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "trachyte",
+        "NameAlias": [
+          {
+            "AliasName": "trachyte",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "trachyte",
+        "Code": "trachyte",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:trachytic%20rock",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "trachytic rock",
+        "NameAlias": [
+          {
+            "AliasName": "trachytic rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "trachytic%20rock",
+        "Code": "trachytic rock",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:trachytoid",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "trachytoid",
+        "NameAlias": [
+          {
+            "AliasName": "trachytoid",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "trachytoid",
+        "Code": "trachytoid",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:travertine",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "travertine",
+        "NameAlias": [
+          {
+            "AliasName": "travertine",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "travertine",
+        "Code": "travertine",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:tuff",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "tuff",
+        "NameAlias": [
+          {
+            "AliasName": "tuff",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "tuff",
+        "Code": "tuff",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:tuffite",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "tuffite",
+        "NameAlias": [
+          {
+            "AliasName": "tuffite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "tuffite",
+        "Code": "tuffite",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:ultrabasic",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ultrabasic",
+        "NameAlias": [
+          {
+            "AliasName": "ultrabasic",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "ultrabasic",
+        "Code": "ultrabasic",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:undifferentiated",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "undifferentiated",
+        "NameAlias": [
+          {
+            "AliasName": "undifferentiated",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "undifferentiated",
+        "Code": "undifferentiated",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:unknown",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "unknown",
+        "NameAlias": [
+          {
+            "AliasName": "unknown",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "unknown",
+        "Code": "unknown",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:wacke",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "wacke",
+        "NameAlias": [
+          {
+            "AliasName": "wacke",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "wacke",
+        "Code": "wacke",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    }
+  ]
+}

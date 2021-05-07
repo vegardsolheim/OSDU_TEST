@@ -1,0 +1,365 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--GeologicUnitShapeType:Sheet",
+      "kind": "osdu:wks:reference-data--GeologicUnitShapeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sheet",
+        "NameAlias": [
+          {
+            "AliasName": "sheet",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "Sheet",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "Sheet",
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GeologicUnitShapeType:Dyke",
+      "kind": "osdu:wks:reference-data--GeologicUnitShapeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dyke",
+        "NameAlias": [
+          {
+            "AliasName": "dyke",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "Dyke",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "Dyke",
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GeologicUnitShapeType:Dome",
+      "kind": "osdu:wks:reference-data--GeologicUnitShapeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dome",
+        "NameAlias": [
+          {
+            "AliasName": "dome",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "Dome",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "Dome",
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GeologicUnitShapeType:Mushroom",
+      "kind": "osdu:wks:reference-data--GeologicUnitShapeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mushroom",
+        "NameAlias": [
+          {
+            "AliasName": "mushroom",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "Mushroom",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "Mushroom",
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GeologicUnitShapeType:Channel",
+      "kind": "osdu:wks:reference-data--GeologicUnitShapeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Channel",
+        "NameAlias": [
+          {
+            "AliasName": "channel",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "Channel",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "Channel",
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GeologicUnitShapeType:Delta",
+      "kind": "osdu:wks:reference-data--GeologicUnitShapeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Delta",
+        "NameAlias": [
+          {
+            "AliasName": "delta",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "Delta",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "Delta",
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GeologicUnitShapeType:Dune",
+      "kind": "osdu:wks:reference-data--GeologicUnitShapeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dune",
+        "NameAlias": [
+          {
+            "AliasName": "dune",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "Dune",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "Dune",
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GeologicUnitShapeType:Fan",
+      "kind": "osdu:wks:reference-data--GeologicUnitShapeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fan",
+        "NameAlias": [
+          {
+            "AliasName": "fan",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "Fan",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "Fan",
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GeologicUnitShapeType:Reef",
+      "kind": "osdu:wks:reference-data--GeologicUnitShapeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Reef",
+        "NameAlias": [
+          {
+            "AliasName": "reef",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "Reef",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "Reef",
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GeologicUnitShapeType:Wedge",
+      "kind": "osdu:wks:reference-data--GeologicUnitShapeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wedge",
+        "NameAlias": [
+          {
+            "AliasName": "wedge",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "Wedge",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "Wedge",
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    }
+  ]
+}

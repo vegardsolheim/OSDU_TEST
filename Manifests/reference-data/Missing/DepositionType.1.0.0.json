@@ -1,0 +1,149 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--DepositionType:ProportionalBetweenTopAndBottom",
+      "kind": "osdu:wks:reference-data--DepositionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Proportional between Top and Bottom",
+        "NameAlias": [
+          {
+            "AliasName": "proportional between top and bottom",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "ProportionalBetweenTopAndBottom",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "ProportionalBetweenTopAndBottom",
+        "Source": "Workbook Authoring/DepositionType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DepositionType:ParallelToBottom",
+      "kind": "osdu:wks:reference-data--DepositionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Parallel to Bottom",
+        "NameAlias": [
+          {
+            "AliasName": "parallel to bottom",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "ParallelToBottom",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "ParallelToBottom",
+        "Source": "Workbook Authoring/DepositionType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DepositionType:ParallelToTop",
+      "kind": "osdu:wks:reference-data--DepositionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Parallel to Top",
+        "NameAlias": [
+          {
+            "AliasName": "parallel to top",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "ParallelToTop",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "ParallelToTop",
+        "Source": "Workbook Authoring/DepositionType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DepositionType:ParallelToAnotherBoundary",
+      "kind": "osdu:wks:reference-data--DepositionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Parallel to another Boundary",
+        "NameAlias": [
+          {
+            "AliasName": "parallel to another boundary",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "ParallelToAnotherBoundary",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "ParallelToAnotherBoundary",
+        "Source": "Workbook Authoring/DepositionType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    }
+  ]
+}

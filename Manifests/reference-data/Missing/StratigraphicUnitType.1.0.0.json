@@ -1,0 +1,113 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicUnitType:Chronostratigraphic",
+      "kind": "osdu:wks:reference-data--StratigraphicUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Chronostratigraphic",
+        "NameAlias": [
+          {
+            "AliasName": "chronostratigraphic",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "Chronostratigraphic",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "Chronostratigraphic",
+        "Source": "Workbook Authoring/StratigraphicUnitType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicUnitType:Lithostratigraphic",
+      "kind": "osdu:wks:reference-data--StratigraphicUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lithostratigraphic",
+        "NameAlias": [
+          {
+            "AliasName": "lithostratigraphic",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "Lithostratigraphic",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "Lithostratigraphic",
+        "Source": "Workbook Authoring/StratigraphicUnitType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicUnitType:Biostratigraphic",
+      "kind": "osdu:wks:reference-data--StratigraphicUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Biostratigraphic",
+        "NameAlias": [
+          {
+            "AliasName": "biostratigraphic",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "Biostratigraphic",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "Biostratigraphic",
+        "Source": "Workbook Authoring/StratigraphicUnitType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    }
+  ]
+}

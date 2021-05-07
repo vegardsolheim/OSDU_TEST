@@ -1,0 +1,149 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPhaseType:Aquifer",
+      "kind": "osdu:wks:reference-data--FluidPhaseType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Aquifer",
+        "NameAlias": [
+          {
+            "AliasName": "aquifer",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "Aquifer",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "Aquifer",
+        "Source": "Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPhaseType:GasCap",
+      "kind": "osdu:wks:reference-data--FluidPhaseType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Cap",
+        "NameAlias": [
+          {
+            "AliasName": "gas cap",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "GasCap",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "GasCap",
+        "Source": "Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPhaseType:OilColumn",
+      "kind": "osdu:wks:reference-data--FluidPhaseType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Oil Column",
+        "NameAlias": [
+          {
+            "AliasName": "oil column",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "OilColumn",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "OilColumn",
+        "Source": "Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPhaseType:Seal",
+      "kind": "osdu:wks:reference-data--FluidPhaseType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Seal",
+        "NameAlias": [
+          {
+            "AliasName": "seal",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Code": "Seal",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": 2,
+        "ID": "Seal",
+        "Source": "Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f."
+      }
+    }
+  ]
+}
