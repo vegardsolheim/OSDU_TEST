@@ -1,0 +1,80 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/WellboreSegment.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Wellbore Segment",
+  "description": "A generic section of the Wellbore that can be defined for several puposes as designated by the WellboreSegmentType.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellID": {
+          "type": "string",
+          "title": "Well ID",
+          "description": "Identifier of the planned Well",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore ID",
+          "description": "Identifier of the planned Wellbore",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "Human recognizable context for the segment."
+        },
+        "Size": {
+          "type": "number",
+          "title": "Size",
+          "description": "The nominal diameter of the segment.",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "Comment": {
+          "type": "string",
+          "title": "Comment",
+          "description": "A comment or description associated with the segment"
+        },
+        "MeasuredDepthTop": {
+          "type": "number",
+          "title": "Measured Depth Start",
+          "description": "The Measured depth at the top of the hole segment",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "MeasuredDepthBase": {
+          "type": "number",
+          "title": "Measured Depth End",
+          "description": "The Measured depth at the base of the hole segment",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "WellboreSegmentType": {
+          "type": "string",
+          "title": "Wellbore segment Type",
+          "description": "The type of Wellbore segment. (Ex: GravelPack set, IsolatedInterval)",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellboreSegmentType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ParentWellboreSegmentID": {
+          "type": "string",
+          "title": "Parent Wellbore Segment ID",
+          "description": "Identifier of the parent wellbore segment",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellboreSegmentType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      },
+      "required": [
+        "WellID",
+        "WellboreID",
+        "Name",
+        "Size",
+        "MeasuredDepthTop",
+        "MeasuredDepthBase",
+        "WellboreSegmentType",
+        "ParentWellboreSegmentID"
+      ]
+    }
+  ]
+}

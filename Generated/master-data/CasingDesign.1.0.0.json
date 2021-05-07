@@ -99,25 +99,17 @@
         {
           "type": "object",
           "properties": {
-            "WellboreArchitectureID": {
+            "WellboreSegmentID": {
               "type": "string",
-              "title": "Wellbore Architecture ID",
-              "description": "A reference to the Wellbore Architecture records that are associated with this Casing Design",
-              "x-osdu-attribution-authority": "The Open Group",
-              "x-osdu-attribution-publication": "The OSDU Data Platform",
-              "x-osdu-attribution-revision": "evergreen",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreArchitecture:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "title": "Wellbore Segment ID",
+              "description": "Description of the Hole Section to which this FluidsProgram belongs",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreSegment:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
-                  "EntityType": "WellboreArchitecture"
+                  "EntityType": "WellboreSegment"
                 }
               ]
-            },
-            "WellboreArchitectureHoleSectionName": {
-              "type": "string",
-              "title": "Wellbore Architecture HoleSection Name",
-              "description": "Name of the specific HoleSection from the WellboreArchitecture to be part of this CasingDesign"
             },
             "TubularID": {
               "type": "string",
@@ -160,8 +152,7 @@
             }
           },
           "required": [
-            "WellboreArchitectureID",
-            "WellboreArchitectureHoleSectionName",
+            "WellboreSegmentID",
             "TubularID"
           ]
         },

@@ -16,7 +16,7 @@
           "type": "string",
           "title": "Wellbore ID",
           "description": "Identifier of the planned Wellbore",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "FluidIntervals": {
           "type": "array",
@@ -44,16 +44,11 @@
                 "description": "The bottom measured depth of the interval in which the fluid will be used (in many cases, this Measured Depth will be the same than the one provided by WellboreArchitecture.HoleSection content)",
                 "x-osdu-frame-of-reference": "UOM:Depth"
               },
-              "WellboreArchitectureID": {
+              "WellboreSegmentID": {
                 "type": "string",
-                "title": "Wellbore Architecture ID",
-                "description": "The identifier of the Wellbore Architecture that holds the hole section in which the fluid will be used (for cunstructing the section)",
-                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreArchitecture:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-              },
-              "WellboreArchitectureHoleSectionName": {
-                "type": "string",
-                "title": "Wellbore Architecture Hole Section Name",
-                "description": "the name of the hole section in which the fluid will be used (for cunstructing the section)"
+                "title": "Wellbore Segment ID",
+                "description": "Description of the Wellbore Segment for this Fluids Program",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreSegment:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "InstalledTubularAssemblyID": {
                 "type": "string",

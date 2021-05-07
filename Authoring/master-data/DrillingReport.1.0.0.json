@@ -1,0 +1,17 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/DrillingReport.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Drilling Report",
+  "description": "Information about a series of drilling activities.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {}
+    }
+  ]
+}

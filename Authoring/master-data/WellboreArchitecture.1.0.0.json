@@ -16,67 +16,21 @@
           "type": "string",
           "title": "Well ID",
           "description": "A reference to the well that is the subject of this activity plan",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWell:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "WellboreID": {
           "type": "string",
           "title": "Wellbore ID",
           "description": "A reference to the wellbore that is the subject of this activity plan",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "HoleSections": {
+        "WellboreSegmentIDs": {
           "type": "array",
-          "title": "Hole Sections",
-          "description": "Description of the Hole Sections from this architecture",
+          "title": "Wellbore Segment IDs",
+          "description": "Description of the Wellbore Segments for this architecture",
           "items": {
-            "type": "object",
-            "title": "Hole Section",
-            "description": "Geometrical Description of the hole section from the Wellbore Architecture",
-            "properties": {
-              "Name": {
-                "type": "string",
-                "title": "Name",
-                "description": "Human recognizable context for the section."
-              },
-              "Size": {
-                "type": "number",
-                "title": "Size",
-                "description": "The nominal diameter of the section",
-                "x-osdu-frame-of-reference": "UOM:length"
-              },
-              "Comment": {
-                "type": "string",
-                "title": "Comment",
-                "description": "A comment or description associated with the section"
-              },
-              "MeasuredDepthTop": {
-                "type": "number",
-                "title": "Measured Depth Start",
-                "description": "The Measured depth at the top of the hole section",
-                "x-osdu-frame-of-reference": "UOM:length"
-              },
-              "MeasuredDepthBase": {
-                "type": "number",
-                "title": "Measured Depth End",
-                "description": "The Measured depth at the base of the hole section",
-                "x-osdu-frame-of-reference": "UOM:length"
-              },
-              "BHARunIDs": {
-                "type": "array",
-                "title": "BHA Run IDs",
-                "description": "The BHA Runs plans for this hole sections",
-                "items": {
-                  "type": "string",
-                  "pattern": "^[\\w\\-\\.]+:master-data\\-\\-BHARun:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-                }
-              }
-            },
-            "required": [
-              "Name",
-              "Size",
-              "MeasuredDepthTop",
-              "MeasuredDepthBase"
-            ]
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreSegment:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
         "InstalledTubulars": {
@@ -117,11 +71,6 @@
                 "title": "Tubular Assembly Identifier",
                 "description": "Identifier of the tubular assembly actually installed or to be installed",
                 "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-              },
-              "TubularDesignID": {
-                "type": "string",
-                "title": "Tubular Design Identifier",
-                "description": "Identifier of the tubular design"
               }
             },
             "required": [
@@ -133,7 +82,7 @@
       "required": [
         "WellID",
         "WellboreID",
-        "HoleSections",
+        "WellboreSegmentIDs",
         "InstalledTubulars"
       ]
     }

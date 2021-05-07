@@ -102,10 +102,10 @@
         {
           "type": "object",
           "properties": {
-            "WellboreArchitectureID": {
+            "WelboreSegmentId": {
               "type": "string",
               "title": "Wellbore Architecture ID",
-              "description": "Identifier of the wellbore architecture that holds the hole section that is being drilled",
+              "description": "Identifier of the wellbore segment that is being drilled",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreArchitecture:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -113,11 +113,6 @@
                   "EntityType": "WellboreArchitecture"
                 }
               ]
-            },
-            "WellboreArchitectureHoleSectionName": {
-              "type": "string",
-              "title": "Hole Section Name",
-              "description": "Name that identifies, within the WellboreArchiteture object, the Hole section that is being drilled"
             },
             "RigID": {
               "type": "string",

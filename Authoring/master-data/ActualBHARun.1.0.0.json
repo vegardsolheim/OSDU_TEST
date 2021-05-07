@@ -1,0 +1,767 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/ActualBHARun.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Actual BHA Run",
+  "description": "Execution data associated with a BHARun",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "ActivityStartDateTime": {
+          "type": "string",
+          "title": "Activity Start Date Time",
+          "description": "Date and time that activities for this run started.",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen"
+        },
+        "ActivityStopDateTime": {
+          "type": "string",
+          "title": "Activity Stop Date Time",
+          "description": "Date and time that activities for this run stopped.",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen"
+        },
+        "DrillingStartDateTime": {
+          "type": "string",
+          "title": "Drilling Start Date Time",
+          "description": "Start on bottom: date and time.",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen"
+        },
+        "DrillingStopDateTime": {
+          "type": "string",
+          "title": "Drilling Stop Date Time",
+          "description": "Stop off bottom: date and time.",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen"
+        },
+        "PlannedDogleg": {
+          "type": "number",
+          "title": "Planned Dogleg",
+          "description": "Planned dogleg severity.",
+          "x-osdu-frame-of-reference": "UOM:anglePerLength",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen"
+        },
+        "ActualDogleg": {
+          "type": "number",
+          "title": "Actual Dogleg",
+          "description": "Actual dogleg severity.",
+          "x-osdu-frame-of-reference": "UOM:anglePerLength",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen"
+        },
+        "MaximumActualDogleg": {
+          "type": "number",
+          "title": "Maximum Actual Dogleg",
+          "description": "Actual dogleg severity: maximum.",
+          "x-osdu-frame-of-reference": "UOM:anglePerLength",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen"
+        },
+        "StatusBhaID": {
+          "type": "string",
+          "title": "Status Bha ID",
+          "description": "Bottomhole assembly status.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BhaStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "BitRunNumber": {
+          "type": "number",
+          "title": "Bit Run Number",
+          "description": "Bit run number.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen"
+        },
+        "StringRunNumber": {
+          "type": "number",
+          "title": "String Run Number",
+          "description": "The BHA (drilling string) run number.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen"
+        },
+        "TripReasonID": {
+          "type": "string",
+          "title": "Trip Reason I D",
+          "description": "Reason for a trip.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen"
+        },
+        "ObjectiveBha": {
+          "type": "string",
+          "title": "Objective Bha",
+          "description": "Objective of the bottomhole assembly.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen"
+        },
+        "DrillingParameters": {
+          "type": "array",
+          "title": "Drilling Parameters",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen",
+          "items": {
+            "type": "object",
+            "title": "Drilling Params",
+            "description": "The bottomhole assembly drilling parameters schema, which contains statistical and calculated operations data for the run, related to depths, activities, temperature, pressure, flow rates, torque, etc.",
+            "properties": {
+              "BitRunTIme": {
+                "type": "string",
+                "title": "E Operating Time Bit",
+                "description": "Operating time spent by bit for run.\n\nBUSINESS RULE: When reporting an actual as opposed to design, this is required.",
+                "format": "date-time",
+                "x-osdu-frame-of-reference": "DateTime",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "RunStartHoleMeasuredDepth": {
+                "type": "number",
+                "title": "Measured Depth Hole Start",
+                "description": "Measured depth at start of the run.",
+                "x-osdu-frame-of-reference": "UOM:length",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "RunEndtHoleMeasuredDepth": {
+                "type": "number",
+                "title": "Measured Depth Hole Stop",
+                "description": "Measured depth at the end of the run.",
+                "x-osdu-frame-of-reference": "UOM:length",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "TubularId": {
+                "type": "string",
+                "title": "Tubular Id",
+                "description": "A pointer to the tubular assembly used during the BHARun",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "RotatingHookload": {
+                "type": "number",
+                "title": "Rotating Hookload",
+                "description": "Hookload: rotating.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "OverPull": {
+                "type": "number",
+                "title": "Over Pull",
+                "description": "Overpull = HkldUp - HkldRot",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "SlackOff": {
+                "type": "number",
+                "title": "Slack Off",
+                "description": "Slackoff = HkldRot  - HkdDown.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "HookloadUp": {
+                "type": "number",
+                "title": "Hookload Up",
+                "description": "Hookload when the string is moving up.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "HookloadDown": {
+                "type": "number",
+                "title": "Hookload Down",
+                "description": "Hookload when the string is moving down.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageTorqueOnBottom": {
+                "type": "number",
+                "title": "Average Torque On Bottom",
+                "description": "Average Torque: on bottom.",
+                "x-osdu-frame-of-reference": "UOM:momentOfForce",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MaximumTorqueOnBottom": {
+                "type": "number",
+                "title": "Maximum Torque On Bottom",
+                "description": "Maximum torque: on bottom.",
+                "x-osdu-frame-of-reference": "UOM:momentOfForce",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MinimumTorqueOnBottom": {
+                "type": "number",
+                "title": "Minimum Torque On Bottom",
+                "description": "Minimum torque: on bottom.",
+                "x-osdu-frame-of-reference": "UOM:momentOfForce",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageTorqueOffBottom": {
+                "type": "number",
+                "title": "Average Torque Off Bottom",
+                "description": "Average torque: off bottom.",
+                "x-osdu-frame-of-reference": "UOM:momentOfForce",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageTorqueDownhole": {
+                "type": "number",
+                "title": "Average Torque Downhole",
+                "description": "Average torque: downhole.",
+                "x-osdu-frame-of-reference": "UOM:momentOfForce",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "WeightAboveJar": {
+                "type": "number",
+                "title": "Weight Above Jar",
+                "description": "Weight of the string above the jars.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "WeightBelowJar": {
+                "type": "number",
+                "title": "Weight Below Jar",
+                "description": "Weight  of the string below the jars.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "WeightMud": {
+                "type": "number",
+                "title": "Weight Mud",
+                "description": "Drilling fluid density.",
+                "x-osdu-frame-of-reference": "UOM:massPerVolume",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageFlowratePump": {
+                "type": "number",
+                "title": "Average Flowrate Pump",
+                "description": "Average mud pump flow rate.",
+                "x-osdu-frame-of-reference": "UOM:volumePerTime",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MaximumFlowratePump": {
+                "type": "number",
+                "title": "Maximum Flowrate Pump",
+                "description": "Maximum mud pump flow rate.",
+                "x-osdu-frame-of-reference": "UOM:volumePerTime",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MinimumFlowratePump": {
+                "type": "number",
+                "title": "Minimum Flowrate Pump",
+                "description": "Minimum mud pump flow rate.",
+                "x-osdu-frame-of-reference": "UOM:volumePerTime",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageVelocityBitNozzle": {
+                "type": "number",
+                "title": "Average Velocity Nozzle",
+                "description": "Bit nozzle average velocity.",
+                "x-osdu-frame-of-reference": "UOM:lengthPerTime",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "PowBit": {
+                "type": "number",
+                "title": "Pow Bit",
+                "description": "Bit hydraulic.",
+                "x-osdu-frame-of-reference": "UOM:power",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "PressureDropBit": {
+                "type": "number",
+                "title": "Pressure Drop Bit",
+                "description": "Pressure drop in bit.",
+                "x-osdu-frame-of-reference": "UOM:pressure",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "TimeHolding": {
+                "type": "number",
+                "title": "C Time Hold",
+                "description": "Time spent on hold from start of bit run.",
+                "x-osdu-frame-of-reference": "UOM:time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "TimeSteering": {
+                "type": "number",
+                "title": "C Time Steering",
+                "description": "Time spent steering from start of bit run.",
+                "x-osdu-frame-of-reference": "UOM:time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "TimeDrillingRotating": {
+                "type": "number",
+                "title": "C Time Drill Rot",
+                "description": "Time spent rotary drilling from start of bit run.",
+                "x-osdu-frame-of-reference": "UOM:time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "TimeDrillingSliding": {
+                "type": "number",
+                "title": "C Time Drill Slid",
+                "description": "Time spent slide drilling from start of bit run.",
+                "x-osdu-frame-of-reference": "UOM:time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "TimeCirculating": {
+                "type": "number",
+                "title": "C Time Circulating",
+                "description": "Time spent circulating from start of bit run.",
+                "x-osdu-frame-of-reference": "UOM:time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "TimeReaming": {
+                "type": "number",
+                "title": "C Time Ream",
+                "description": "Time spent reaming from start of bit run.",
+                "x-osdu-frame-of-reference": "UOM:time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "DistanceDrilledRotating": {
+                "type": "number",
+                "title": "Distance Drill Rotating",
+                "description": "Distance drilled - rotating.",
+                "x-osdu-frame-of-reference": "UOM:length",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "DistanceDrilledSliding": {
+                "type": "number",
+                "title": "Distance Drill Sliding",
+                "description": "Distance drilled - sliding",
+                "x-osdu-frame-of-reference": "UOM:length",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "DistanceReamed": {
+                "type": "number",
+                "title": "Distance Ream",
+                "description": "Distance reamed.",
+                "x-osdu-frame-of-reference": "UOM:length",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "DistanceHolding": {
+                "type": "number",
+                "title": "Distance Hold",
+                "description": "Distance covered while holding angle with a steerable drilling assembly.",
+                "x-osdu-frame-of-reference": "UOM:length",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "DistanceSteering": {
+                "type": "number",
+                "title": "Distance Steering",
+                "description": "Distance covered while actively steering with a steerable drilling assembly.",
+                "x-osdu-frame-of-reference": "UOM:length",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageRpm": {
+                "type": "number",
+                "title": "Rpm Average",
+                "description": "Average turn rate (commonly in rpm) through Interval.",
+                "x-osdu-frame-of-reference": "UOM:angularVelocity",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MaximumRpm": {
+                "type": "number",
+                "title": "Rpm Max",
+                "description": "Maximum turn rate (commonly in rpm).",
+                "x-osdu-frame-of-reference": "UOM:angularVelocity",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MinimumRpm": {
+                "type": "number",
+                "title": "Rpm Min",
+                "description": "Minimum turn rate (commonly in rpm).",
+                "x-osdu-frame-of-reference": "UOM:angularVelocity",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageRpmDownhole": {
+                "type": "number",
+                "title": "Rpm Average Downhole",
+                "description": "Average turn rate (commonly in rpm) downhole.",
+                "x-osdu-frame-of-reference": "UOM:angularVelocity",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageROP": {
+                "type": "number",
+                "title": "Rop Average",
+                "description": "Average rate of penetration through Interval.",
+                "x-osdu-frame-of-reference": "UOM:angularVelocity",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MaximumROP": {
+                "type": "number",
+                "title": "Rop Max",
+                "description": "Maximum rate of penetration through Interval.",
+                "x-osdu-frame-of-reference": "UOM:angularVelocity",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MinimumROP": {
+                "type": "number",
+                "title": "Rop Min",
+                "description": "Minimum rate of penetration through Interval.",
+                "x-osdu-frame-of-reference": "UOM:angularVelocity",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageWOB": {
+                "type": "number",
+                "title": "Wob Average",
+                "description": "Surface weight on bit - average through interval.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MaximumWOB": {
+                "type": "number",
+                "title": "Wob Max",
+                "description": "Weight on bit - maximum.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MinimumWOB": {
+                "type": "number",
+                "title": "Wob Min",
+                "description": "Weight on bit - minimum.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageWOBDownhole": {
+                "type": "number",
+                "title": "Wob Average Dh",
+                "description": "Weight on bit - average downhole.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "ReasonTrip": {
+                "type": "string",
+                "title": "Reason Trip",
+                "description": "Reason for trip.",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "ObjectiveBha": {
+                "type": "string",
+                "title": "Objective Bha",
+                "description": "Objective of bottom hole assembly.",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AzimuthTop": {
+                "type": "number",
+                "title": "Azimuth Top",
+                "description": "Azimuth at start measured depth.",
+                "x-osdu-frame-of-reference": "UOM:planeAngle",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AzimuthBottom": {
+                "type": "number",
+                "title": "Azimuth Bottom",
+                "description": "Azimuth at stop measured depth.",
+                "x-osdu-frame-of-reference": "UOM:planeAngle",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "InclinationStart": {
+                "type": "number",
+                "title": "Inclination Start",
+                "description": "Inclination at start measured depth.",
+                "x-osdu-frame-of-reference": "UOM:planeAngle",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MaximumInclination": {
+                "type": "number",
+                "title": "Inclination Max",
+                "description": "Maximum inclination.",
+                "x-osdu-frame-of-reference": "UOM:planeAngle",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MinimumInclination": {
+                "type": "number",
+                "title": "Inclination Min",
+                "description": "Minimum inclination.",
+                "x-osdu-frame-of-reference": "UOM:planeAngle",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "InclinationStop": {
+                "type": "number",
+                "title": "Inclination Stop",
+                "description": "Inclination at stop measured depth.",
+                "x-osdu-frame-of-reference": "UOM:planeAngle",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MaximumMudTemperatureDownhole": {
+                "type": "number",
+                "title": "Temperature Mud Dh Mx",
+                "description": "Maximum mud temperature downhole during run.",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AveragePumpPressure": {
+                "type": "number",
+                "title": "Pressure Pump Av",
+                "description": "Average pump pressure.",
+                "x-osdu-frame-of-reference": "UOM:pressure",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "BitFlowrate": {
+                "type": "number",
+                "title": "Flowrate Bit",
+                "description": "Flow rate at bit.",
+                "x-osdu-frame-of-reference": "UOM:volumePerTime",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MudClass": {
+                "type": "string",
+                "title": "Mud Class",
+                "description": "The class of the drilling fluid.",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-MudClass:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "MudSubClass": {
+                "type": "string",
+                "title": "Mud Sub Class",
+                "description": "Mud Subtype at event occurrence.",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-MudSubClass:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "Comments": {
+                "type": "string",
+                "title": "Comments",
+                "description": "Comments and remarks.",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "ExtensionNameValue": {
+                "type": "array",
+                "title": "Extension Name Value",
+                "description": "Extensions to the schema based on a name-value construct.",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen",
+                "items": {
+                  "type": "object",
+                  "title": "Extension Name Value",
+                  "description": "Details of extension data",
+                  "properties": {
+                    "Name": {
+                      "type": "string",
+                      "title": "Name",
+                      "description": "The name of the extension.\nEach standard name should document the expected measure class.\nEach standard name should document the expected maximum size. \nFor numeric values the size should be in terms of xsd types\nsuch as int, long, short, byte, float or double.\nFor strings, the maximum length should be defined in number of characters.\nLocal extensions to the list of standard names are allowed but it is strongly\nrecommended that the names and definitions be approved by the \nrespective SIG Technical Team before use.",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen"
+                    },
+                    "Value": {
+                      "type": "string",
+                      "title": "Value",
+                      "description": "The value of the extension. This may also include a uom attribute. The content should conform to constraints defined by the data type.",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen"
+                    },
+                    "MeasureClass": {
+                      "type": "string",
+                      "title": "Measure Class",
+                      "description": "The kind of the measure. For example, \"length\".\nThis should be specified if the value requires a unit of measure.",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen"
+                    },
+                    "DateTime": {
+                      "type": "string",
+                      "title": "Date Time",
+                      "description": "The date-time associated with the value.",
+                      "format": "date-time",
+                      "x-osdu-frame-of-reference": "DateTime",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen"
+                    },
+                    "Index": {
+                      "type": "integer",
+                      "title": "Index",
+                      "description": "Indexes things with the same name. \nThat is, 1 indicates the first one, 2 indicates the second one, etc.",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen"
+                    },
+                    "Description": {
+                      "type": "string",
+                      "title": "Description",
+                      "description": "A textual description of the extension.",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "evergreen"
+                    }
+                  },
+                  "required": [
+                    "Name",
+                    "Value"
+                  ]
+                }
+              }
+            },
+            "required": [
+              "RunEndtHoleMeasuredDepth"
+            ]
+          }
+        },
+        "WellboreId": {
+          "type": "string",
+          "title": "Wellbore Id",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "TubularId": {
+          "type": "string",
+          "title": "Tubular Id",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "HoleSectionId": {
+          "type": "string",
+          "title": "Hole Section Id",
+          "description": "The hole section that was the target of this BHARun",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreSegment:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      },
+      "required": [
+        "WellboreId"
+      ]
+    }
+  ]
+}

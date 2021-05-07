@@ -394,22 +394,17 @@
                     "description": "Perforation Top Depth for the DST to run through",
                     "x-osdu-frame-of-reference": "UOM:length"
                   },
-                  "WellboreArchitectureID": {
+                  "WellboreSegmentID": {
                     "type": "string",
-                    "title": "Wellbore Architecture ID",
-                    "description": "Identifier of the architecture of the wellbore the DST is running through.",
-                    "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreArchitecture:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "title": "Wellbore Segment ID",
+                    "description": "Description of the Wellbore Segment in which the evaluation will be performed",
+                    "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreSegment:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
                         "GroupType": "master-data",
-                        "EntityType": "WellboreArchitecture"
+                        "EntityType": "WellboreSegment"
                       }
                     ]
-                  },
-                  "WellboreArchitectureHoleSectionName": {
-                    "type": "string",
-                    "title": "Hole Section Name",
-                    "description": "Name used to identify the Hole Section within the WellboreArchitecture Object"
                   },
                   "DepthPerforationBase": {
                     "type": "number",
