@@ -1,5 +1,8 @@
 {
   "x-osdu-review-status": "Pending",
+  "x-osdu-supported-file-formats": [
+    "RESQML"
+  ],
   "x-osdu-governance-authorities": [
     "OSDU"
   ],
@@ -14,6 +17,9 @@
     },
     {
       "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractGeologicUnitInterpretation.1.0.0.json"
     },
     {
       "type": "object",

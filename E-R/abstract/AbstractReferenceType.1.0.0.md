@@ -57,6 +57,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [Currency.1.0.0](../reference-data/Currency.1.0.0.md) | allOf | one |
 | Included by | [CurveIndexDimensionType.1.0.0](../reference-data/CurveIndexDimensionType.1.0.0.md) | allOf | one |
 | Included by | [DataRulePurposeType.1.0.0](../reference-data/DataRulePurposeType.1.0.0.md) | allOf | one |
+| Included by | [DepositionType.1.0.0](../reference-data/DepositionType.1.0.0.md) | allOf | one |
 | Included by | [DimensionType.1.0.0](../reference-data/DimensionType.1.0.0.md) | allOf | one |
 | Included by | [DiscretisationSchemeType.1.0.0](../reference-data/DiscretisationSchemeType.1.0.0.md) | allOf | one |
 | Included by | [DocumentType.1.0.0](../reference-data/DocumentType.1.0.0.md) | allOf | one |
@@ -72,7 +73,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [FaultThrowType.1.0.0](../reference-data/FaultThrowType.1.0.0.md) | allOf | one |
 | Included by | [FeatureType.1.0.0](../reference-data/FeatureType.1.0.0.md) | allOf | one |
 | Included by | [FluidContactType.1.0.0](../reference-data/FluidContactType.1.0.0.md) | allOf | one |
+| Included by | [FluidPhaseType.1.0.0](../reference-data/FluidPhaseType.1.0.0.md) | allOf | one |
 | Included by | [GeoPoliticalEntityType.1.0.0](../reference-data/GeoPoliticalEntityType.1.0.0.md) | allOf | one |
+| Included by | [GeologicUnitShapeType.1.0.0](../reference-data/GeologicUnitShapeType.1.0.0.md) | allOf | one |
 | Included by | [GeologicalFormation.1.0.0](../reference-data/GeologicalFormation.1.0.0.md) | allOf | one |
 | Included by | [HeaderKeyName.1.0.0](../reference-data/HeaderKeyName.1.0.0.md) | allOf | one |
 | Included by | [HorizonStratigraphicRoleType.1.0.0](../reference-data/HorizonStratigraphicRoleType.1.0.0.md) | allOf | one |
@@ -83,6 +86,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [LicenseState.1.0.0](../reference-data/LicenseState.1.0.0.md) | allOf | one |
 | Included by | [LineageRelationshipType.1.0.0](../reference-data/LineageRelationshipType.1.0.0.md) | allOf | one |
 | Included by | [LinerType.1.0.0](../reference-data/LinerType.1.0.0.md) | allOf | one |
+| Included by | [LithologyType.1.0.0](../reference-data/LithologyType.1.0.0.md) | allOf | one |
 | Included by | [LogCurveBusinessValue.1.0.0](../reference-data/LogCurveBusinessValue.1.0.0.md) | allOf | one |
 | Included by | [LogCurveFamily.1.0.0](../reference-data/LogCurveFamily.1.0.0.md) | allOf | one |
 | Included by | [LogCurveMainFamily.1.0.0](../reference-data/LogCurveMainFamily.1.0.0.md) | allOf | one |
@@ -142,6 +146,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SpatialGeometryType.1.0.0](../reference-data/SpatialGeometryType.1.0.0.md) | allOf | one |
 | Included by | [SpatialParameterType.1.0.0](../reference-data/SpatialParameterType.1.0.0.md) | allOf | one |
 | Included by | [StandardsOrganisation.1.0.0](../reference-data/StandardsOrganisation.1.0.0.md) | allOf | one |
+| Included by | [StratigraphicUnitType.1.0.0](../reference-data/StratigraphicUnitType.1.0.0.md) | allOf | one |
 | Included by | [StringClass.1.0.0](../reference-data/StringClass.1.0.0.md) | allOf | one |
 | Included by | [TectonicSettingType.1.0.0](../reference-data/TectonicSettingType.1.0.0.md) | allOf | one |
 | Included by | [TubularAssemblyStatusType.1.0.0](../reference-data/TubularAssemblyStatusType.1.0.0.md) | allOf | one |

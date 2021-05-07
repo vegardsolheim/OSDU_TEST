@@ -29,7 +29,18 @@
   "ancestry": {
     "parents": []
   },
-  "meta": [],
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "MinimumThickness",
+        "MaximumThickness"
+      ]
+    }
+  ],
   "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
@@ -255,7 +266,14 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
+    "LithologyTypeID": "namespace:reference-data--LithologyType:SomeUniqueLithologyTypeID:",
+    "IsIntrusive": true,
+    "GeologicUnitShapeTypeID": "namespace:reference-data--GeologicUnitShapeType:SomeUniqueGeologicUnitShapeTypeID:",
     "LocalRockVolumeFeatureID": "namespace:work-product-component--LocalRockVolumeFeature:LocalRockVolumeFeature-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "DepositionTypeID": "namespace:reference-data--DepositionType:SomeUniqueDepositionTypeID:",
+    "StratigraphicUnitTypeID": "namespace:reference-data--StratigraphicUnitType:SomeUniqueStratigraphicUnitTypeID:",
+    "MinimumThickness": 12345.6,
+    "MaximumThickness": 12345.6,
     "ExtensionProperties": {}
   }
 }

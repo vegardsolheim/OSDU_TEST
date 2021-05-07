@@ -280,7 +280,7 @@
         ],
         "AssociatedWellComponents": [
           {
-            "WellComponentTypeID": "namespace:reference-data--WellComponentType:WellboreCompletion:",
+            "WellComponentTypeID": "namespace:reference-data--WellComponentType:SomeUniqueWellComponentTypeID:",
             "WellComponentID": "namespace:master-data--WellboreCompletion:SomeUniqueWellboreCompletionID:"
           }
         ]

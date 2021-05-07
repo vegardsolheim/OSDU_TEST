@@ -195,6 +195,8 @@ class "StratigraphicWellboreIntervalSet" <<work-product-component>>
    "StratigraphicWellboreIntervalSet" --> "*" "StratigraphicUnitInterpretation" : "StratigraphicIntervals.InterpretationIDs"
    "StratigraphicUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "StratigraphicUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   abstract class "AbstractGeologicUnitInterpretation" <<abstract>>
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
    class "LocalRockVolumeFeature" <<work-product-component>>
    "StratigraphicUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "LocalRockVolumeFeatureID"
    "LocalRockVolumeFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
@@ -206,6 +208,7 @@ class "StratigraphicWellboreIntervalSet" <<work-product-component>>
    "StratigraphicWellboreIntervalSet" --> "*" "GeobodyInterpretation" : "StratigraphicIntervals.InterpretationIDs"
    "GeobodyInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "GeobodyInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "GeobodyInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
    "GeobodyInterpretation" --> "1" "LocalRockVolumeFeature" : "LocalRockVolumeFeatureID"
    "StratigraphicWellboreIntervalSet" *-- "*" "AbstractAssociatedWellComponent" : "StratigraphicIntervals.AssociatedWellComponents"
 }
