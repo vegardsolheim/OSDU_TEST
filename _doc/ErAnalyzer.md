@@ -14,6 +14,11 @@ Dot executable is D:\Program Files\Graphviz\bin\dot.exe
 Dot version: dot - graphviz version 2.39.20160612.1140 (20090106.0545)
 Installation seems OK. File generation OK
 ``` 
+# Environment Variables
+
+Environment Variable Name | Description
+------------|-----------
+REFERENCE_VALUES_REPO | path to a local copy of the [OSDU reference value repo](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values). 
 
 # `ErAnalyzer.py`
 With the output of the [OsduSchemaComposer](OsduSchemaComposer.md)'s 
@@ -60,3 +65,4 @@ Error loading JSON  {path}: {error}. | The schema file contains in valid JSON sy
 Error no file for entity with name {path} found. | A file is expected but missing. The path is given in the error message.
 Warning: entity {entity-name} not found as target definition. | There is an incorrect pattern definition; no schema exists for the entity name.
 Warning: Environment setting "REFERENCE_VALUES_REPO" to connect to the reference-data repository is missing. | Please clone the [reference-data repository](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/tree/master) and set the "REFERENCE_VALUES_REPO" environment variable to the cloned location.
+Warning: md-file for {kind} does not yet exist. Re-run.|Please re-run the ErAnalyzer, the md-file path referenced wasn't loaded into the cache.
