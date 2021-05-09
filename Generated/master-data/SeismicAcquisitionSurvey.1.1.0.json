@@ -224,6 +224,9 @@
             "SourceConfigurations": {
               "type": "array",
               "description": "The seismic source configurations used for this acquisition project.",
+              "x-osdu-indexing": {
+                "type": "nested"
+              },
               "items": {
                 "type": "object",
                 "title": "SeismicSourceConfiguration",
@@ -304,6 +307,9 @@
             "ReceiverConfigurations": {
               "type": "array",
               "description": "The seismic receiver configurations used for this acquisition project.",
+              "x-osdu-indexing": {
+                "type": "nested"
+              },
               "items": {
                 "type": "object",
                 "title": "SeismicReceiverConfiguration",
