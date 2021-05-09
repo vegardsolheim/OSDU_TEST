@@ -132,6 +132,7 @@ A seismic processing project is a type of business project which manages the cre
 |-----|-----|-----|-----|
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | ProcessingProjectID | one |
+| Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | ProcessingProjectID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

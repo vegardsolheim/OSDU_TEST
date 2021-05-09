@@ -150,6 +150,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 | Referred to by | [Seismic2DInterpretationSet.1.0.0](../master-data/Seismic2DInterpretationSet.1.0.0.md) | SeismicLineGeometries.SeismicLineGeometryID | many (as array) |
 | Referred to by | [SeismicHorizon.1.0.0](SeismicHorizon.1.0.0.md) | SeismicLineGeometryIDs | many (as array) |
 | Referred to by | [SeismicTraceData.1.0.0](SeismicTraceData.1.0.0.md) | SeismicLineGeometryID | one |
+| Referred to by | [SeismicTraceData.1.1.0](SeismicTraceData.1.1.0.md) | SeismicLineGeometryID | one |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

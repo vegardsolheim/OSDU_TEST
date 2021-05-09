@@ -99,6 +99,7 @@ Status: Published
 |-----|-----|-----|-----|
 | Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping.WordFormat | many (as array) |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | WordFormat | one |
+| Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | WordFormat | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

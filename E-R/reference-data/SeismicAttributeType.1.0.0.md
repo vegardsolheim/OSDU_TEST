@@ -139,6 +139,7 @@ Status: Published
 |-----|-----|-----|-----|
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicAttributes.SeismicAttributeTypeID | many (as array) |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | SeismicAttributeTypeID | one |
+| Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicAttributeTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
