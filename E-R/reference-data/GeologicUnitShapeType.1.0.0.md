@@ -6,6 +6,8 @@
 # GeologicUnitShapeType [Status: Pending]
 GeologicUnitShapeType holds the values for 3D shape classifications corresponding to the Energistics Shape3dExt.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GeologicUnitShapeType:1.0.0`
+* Governance Authorities: OSDU, Energistics
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema GeologicUnitShapeType.1.0.0](../../Authoring/reference-data/GeologicUnitShapeType.1.0.0.json)
 * Link to &rarr; [Generated Schema GeologicUnitShapeType.1.0.0](../../Generated/reference-data/GeologicUnitShapeType.1.0.0.json)
 * Link to &rarr; [Example Record GeologicUnitShapeType.1.0.0](../../Examples/reference-data/GeologicUnitShapeType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

@@ -138,7 +138,7 @@
 |&rarr; [`osdu:wks:reference-data--Currency:1.0.0`](reference-data/Currency.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CurveIndexDimensionType:1.0.0`](reference-data/CurveIndexDimensionType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--DataRulePurposeType:1.0.0`](reference-data/DataRulePurposeType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--DepositionType:1.0.0`](reference-data/DepositionType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--DepositionGeometryType:1.0.0`](reference-data/DepositionGeometryType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--DimensionType:1.0.0`](reference-data/DimensionType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--DiscretisationSchemeType:1.0.0`](reference-data/DiscretisationSchemeType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--DocumentType:1.0.0`](reference-data/DocumentType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -318,7 +318,7 @@
 |&rarr; [`osdu:wks:master-data--WellboreSegment:1.0.0`](master-data/WellboreSegment.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellheadStream:1.0.0`](master-data/WellheadStream.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--BoundaryRelationType:1.0.0`](reference-data/BoundaryRelationType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--DepositionType:1.0.0`](reference-data/DepositionType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--DepositionGeometryType:1.0.0`](reference-data/DepositionGeometryType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--DomainType:1.0.0`](reference-data/DomainType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FacetRole:1.0.0`](reference-data/FacetRole.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FacetType:1.0.0`](reference-data/FacetType.1.0.0.md)|**New schema**|DEVELOPMENT|-|

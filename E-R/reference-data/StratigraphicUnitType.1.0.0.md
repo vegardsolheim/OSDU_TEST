@@ -6,6 +6,8 @@
 # StratigraphicUnitType [Status: Pending]
 Classification values for stratigraphic units, e.g. chronostratigraphic, lithostratigraphic, biostratigraphic.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--StratigraphicUnitType:1.0.0`
+* Governance Authorities: OSDU, Energistics
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema StratigraphicUnitType.1.0.0](../../Authoring/reference-data/StratigraphicUnitType.1.0.0.json)
 * Link to &rarr; [Generated Schema StratigraphicUnitType.1.0.0](../../Generated/reference-data/StratigraphicUnitType.1.0.0.json)
 * Link to &rarr; [Example Record StratigraphicUnitType.1.0.0](../../Examples/reference-data/StratigraphicUnitType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

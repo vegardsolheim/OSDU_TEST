@@ -15,12 +15,12 @@ skinparam class {
     BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
-package "DepositionType.1.0.0 Entity" <<rectangle>>
+package "DepositionGeometryType.1.0.0 Entity" <<rectangle>>
 {
 abstract class "Abstraction of ReferenceType" <<ReferenceType>>
-"Abstraction of ReferenceType" <|-- "DepositionType"
-class "DepositionType" <<reference-data>>
-   note top of "DepositionType" : Class evaluated\nin this E-R diagram
+"Abstraction of ReferenceType" <|-- "DepositionGeometryType"
+class "DepositionGeometryType" <<reference-data>>
+   note top of "DepositionGeometryType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
    class "StandardsOrganisation" <<reference-data>>
@@ -98,7 +98,7 @@ class "DepositionType" <<reference-data>>
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases"
-   "DepositionType" *-- "1" "AbstractReferenceType" : "allOf"
+   "DepositionGeometryType" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

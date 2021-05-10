@@ -93,6 +93,7 @@
   "osdu:wks:reference-data--Currency:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--CurveIndexDimensionType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--DataRulePurposeType:1.0.0": "DEVELOPMENT",
+  "osdu:wks:reference-data--DepositionGeometryType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--DepositionType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--DimensionType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--DiscretisationSchemeType:1.0.0": "DEVELOPMENT",

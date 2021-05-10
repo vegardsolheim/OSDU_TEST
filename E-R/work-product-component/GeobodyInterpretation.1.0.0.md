@@ -6,6 +6,7 @@
 # GeobodyInterpretation [Status: Pending]
 One of potentially many geobody interpretations as a single consistent description of a local rock volume feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--GeobodyInterpretation:1.0.0`
+* Governance Authorities: OSDU
 * Supported formats: `RESQML`
 * Link to &rarr; [Authoring Schema GeobodyInterpretation.1.0.0](../../Authoring/work-product-component/GeobodyInterpretation.1.0.0.json)
 * Link to &rarr; [Generated Schema GeobodyInterpretation.1.0.0](../../Generated/work-product-component/GeobodyInterpretation.1.0.0.json)

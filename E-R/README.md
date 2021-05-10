@@ -108,7 +108,7 @@
 * [Currency.1.0.0](reference-data/Currency.1.0.0.md)
 * [CurveIndexDimensionType.1.0.0](reference-data/CurveIndexDimensionType.1.0.0.md)
 * [DataRulePurposeType.1.0.0](reference-data/DataRulePurposeType.1.0.0.md)
-* [DepositionType.1.0.0](reference-data/DepositionType.1.0.0.md)
+* [DepositionGeometryType.1.0.0](reference-data/DepositionGeometryType.1.0.0.md)
 * [DimensionType.1.0.0](reference-data/DimensionType.1.0.0.md)
 * [DiscretisationSchemeType.1.0.0](reference-data/DiscretisationSchemeType.1.0.0.md)
 * [DocumentType.1.0.0](reference-data/DocumentType.1.0.0.md)
