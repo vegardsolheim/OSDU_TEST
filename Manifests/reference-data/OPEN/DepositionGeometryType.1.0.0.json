@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--DepositionType:ProportionalBetweenTopAndBottom",
-      "kind": "osdu:wks:reference-data--DepositionType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DepositionGeometryType:ProportionalBetweenTopAndBottom",
+      "kind": "osdu:wks:reference-data--DepositionGeometryType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -34,12 +34,12 @@
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
         "ID": "ProportionalBetweenTopAndBottom",
-        "Source": "Workbook Authoring/DepositionType.1.0.0.xlsx; commit SHA b679877f."
+        "Source": "Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA 00862106."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--DepositionType:ParallelToBottom",
-      "kind": "osdu:wks:reference-data--DepositionType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DepositionGeometryType:ParallelToBottom",
+      "kind": "osdu:wks:reference-data--DepositionGeometryType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -70,12 +70,12 @@
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
         "ID": "ParallelToBottom",
-        "Source": "Workbook Authoring/DepositionType.1.0.0.xlsx; commit SHA b679877f."
+        "Source": "Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA 00862106."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--DepositionType:ParallelToTop",
-      "kind": "osdu:wks:reference-data--DepositionType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DepositionGeometryType:ParallelToTop",
+      "kind": "osdu:wks:reference-data--DepositionGeometryType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -106,12 +106,12 @@
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
         "ID": "ParallelToTop",
-        "Source": "Workbook Authoring/DepositionType.1.0.0.xlsx; commit SHA b679877f."
+        "Source": "Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA 00862106."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--DepositionType:ParallelToAnotherBoundary",
-      "kind": "osdu:wks:reference-data--DepositionType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DepositionGeometryType:ParallelToAnotherBoundary",
+      "kind": "osdu:wks:reference-data--DepositionGeometryType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -142,7 +142,7 @@
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
         "ID": "ParallelToAnotherBoundary",
-        "Source": "Workbook Authoring/DepositionType.1.0.0.xlsx; commit SHA b679877f."
+        "Source": "Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA 00862106."
       }
     }
   ]
