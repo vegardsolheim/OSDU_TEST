@@ -109,11 +109,11 @@
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWell:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
-                  "EntityType": "WellPlanningWell"
+                  "EntityType": "Well"
                 }
               ]
             },
@@ -124,11 +124,11 @@
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
-                  "EntityType": "WellPlanningWellbore"
+                  "EntityType": "Wellbore"
                 }
               ]
             },
@@ -203,18 +203,14 @@
                     "description": "The preceeding activity in the plan"
                   },
                   "ProductiveTimeDuration": {
-                    "type": "string",
+                    "type": "number",
                     "title": "Productive Time Duration",
-                    "description": "The expected productive time of the activity - if \"clean time probability\" distribution is populated then this should be the expected value of the distribution",
-                    "format": "date-time",
-                    "x-osdu-frame-of-reference": "UOM:time"
+                    "description": "The expected productive time of the activity - if \"clean time probability\" distribution is populated then this should be the expected value of the distribution"
                   },
                   "NonProductiveTimeDuration": {
-                    "type": "string",
+                    "type": "number",
                     "title": "Non Productive Time Duration",
-                    "description": "The expected duration of the non productive time of the activity",
-                    "format": "date-time",
-                    "x-osdu-frame-of-reference": "UOM:time"
+                    "description": "The expected duration of the non productive time of the activity"
                   },
                   "ProductiveTimeStatistics": {
                     "type": "array",
