@@ -256,22 +256,22 @@
       }
     ],
     "PropertyTopologyID": "Example PropertyTopologyID",
-    "IndexableElementID": "namespace:reference-data--IndexableElement:SomeUniqueIndexableElementID:",
-    "CategoryID": "namespace:reference-data--PropertyCategory:SomeUniquePropertyCategoryID:",
+    "IndexableElementID": "namespace:reference-data--IndexableElement:cells:",
+    "CategoryID": "namespace:reference-data--PropertyCategory:Discrete:",
     "MaxValue": 12345.6,
     "MeanValue": 12345.6,
     "MinValue": 12345.6,
     "StdDeviation": 12345.6,
     "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
     "ClassificationTableID": "namespace:work-product-component--ClassificationTable:ClassificationTable-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "PropertyTypeID": "namespace:reference-data--PropertyType:SomeUniquePropertyTypeID:",
+    "PropertyTypeID": "namespace:reference-data--PropertyType:a48c9c25-1e3a-43c8-be6a-044224cc69cb:",
     "RealizationIndices": [
       12345.6
     ],
     "FacetIDs": [
       {
-        "FacetTypeID": "namespace:reference-data--FacetType:SomeUniqueFacetTypeID:",
-        "FacetRoleID": "namespace:reference-data--FacetRole:SomeUniqueFacetRoleID:"
+        "FacetTypeID": "namespace:reference-data--FacetType:conditions:",
+        "FacetRoleID": "namespace:reference-data--FacetRole:I:"
       }
     ],
     "TimeValues": [

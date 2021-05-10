@@ -1,6 +1,6 @@
 {
-  "id": "namespace:reference-data--DepositionType:1f1277a7-6daa-50ca-bf7e-bcbbb7a79a2e",
-  "kind": "osdu:wks:reference-data--DepositionType:1.0.0",
+  "id": "namespace:reference-data--DepositionGeometryType:3f7f04fa-f1c6-59e2-a413-ac06cd999a85",
+  "kind": "osdu:wks:reference-data--DepositionGeometryType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
