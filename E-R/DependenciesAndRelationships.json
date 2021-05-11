@@ -9787,8 +9787,8 @@
       {
         "cardinality": "1",
         "name": "ParentWellboreSegmentID",
-        "targetEntity": "WellboreSegmentType",
-        "targetGroup": "reference-data",
+        "targetEntity": "WellboreSegment",
+        "targetGroup": "master-data",
         "type": "relation"
       }
     ]

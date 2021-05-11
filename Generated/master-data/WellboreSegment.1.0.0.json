@@ -167,11 +167,11 @@
               "type": "string",
               "title": "Parent Wellbore Segment ID",
               "description": "Identifier of the parent wellbore segment",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellboreSegmentType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreSegment:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
-                  "GroupType": "reference-data",
-                  "EntityType": "WellboreSegmentType"
+                  "GroupType": "master-data",
+                  "EntityType": "WellboreSegment"
                 }
               ]
             }
@@ -183,8 +183,7 @@
             "Size",
             "MeasuredDepthTop",
             "MeasuredDepthBase",
-            "WellboreSegmentType",
-            "ParentWellboreSegmentID"
+            "WellboreSegmentType"
           ]
         },
         {
