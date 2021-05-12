@@ -130,6 +130,9 @@
               "type": "array",
               "title": "Interval",
               "description": "Array of Stratigraphic intervals.",
+              "x-osdu-indexing": {
+                "type": "nested"
+              },
               "items": {
                 "type": "object",
                 "title": "Stratigraphic Interval",
@@ -191,6 +194,9 @@
                     "type": "array",
                     "title": "AssociatedWellComponent",
                     "description": "An array of Well Master components associated with this WellboreInterval. This is intended for associations with WellboreSection, WellheadStream, and WellReportingStream",
+                    "x-osdu-indexing": {
+                      "type": "flattened"
+                    },
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The Open Group",
                     "items": {
@@ -204,6 +210,9 @@
               "type": "array",
               "title": "StratigraphicIntervalBoundary",
               "description": "Array of Stratigraphic interval boundaries.",
+              "x-osdu-indexing": {
+                "type": "nested"
+              },
               "items": {
                 "type": "object",
                 "properties": {

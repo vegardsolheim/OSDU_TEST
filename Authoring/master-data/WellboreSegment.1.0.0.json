@@ -49,6 +49,9 @@
           "type": "array",
           "title": "Associated Well Component",
           "description": "An array of Well Master components associated with this WellboreInterval. This is intended for associations with WellboreSegments, Interpreted WellboreIntervals, and Production Reporting entities.",
+          "x-osdu-indexing": {
+            "type": "flattened"
+          },
           "items": {
             "$ref": "../abstract/AbstractAssociatedWellComponent.1.0.0.json"
           }

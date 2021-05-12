@@ -171,7 +171,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--WellboreContactInterval:1.0.0](master-data/WellboreContactInterval.1.0.0.md)|data.FacilitySpecifications[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellboreSegment:1.0.0](master-data/WellboreSegment.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellboreSegment:1.0.0](master-data/WellboreSegment.1.0.0.md)|data.GeoContexts[]|flattened|-|
-|&rarr; [osdu:wks:master-data--WellboreSegment:1.0.0](master-data/WellboreSegment.1.0.0.md)|data.AssociatedWellComponent[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--WellboreSegment:1.0.0](master-data/WellboreSegment.1.0.0.md)|data.AssociatedWellComponent[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellheadStream:1.0.0](master-data/WellheadStream.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellheadStream:1.0.0](master-data/WellheadStream.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellheadStream:1.0.0](master-data/WellheadStream.1.0.0.md)|data.FacilityOperators[]|nested|-|
@@ -361,9 +361,9 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--FluidWellboreIntervalSet:1.0.0](work-product-component/FluidWellboreIntervalSet.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--FluidWellboreIntervalSet:1.0.0](work-product-component/FluidWellboreIntervalSet.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--FluidWellboreIntervalSet:1.0.0](work-product-component/FluidWellboreIntervalSet.1.0.0.md)|data.LineageAssertions[]|flattened|-|
-|&rarr; [osdu:wks:work-product-component--FluidWellboreIntervalSet:1.0.0](work-product-component/FluidWellboreIntervalSet.1.0.0.md)|data.FluidIntervals[]|object (default)|-|
-|&rarr; [osdu:wks:work-product-component--FluidWellboreIntervalSet:1.0.0](work-product-component/FluidWellboreIntervalSet.1.0.0.md)|data.FluidIntervals[].AssociatedWellComponents[]|object (default)|-|
-|&rarr; [osdu:wks:work-product-component--FluidWellboreIntervalSet:1.0.0](work-product-component/FluidWellboreIntervalSet.1.0.0.md)|data.FluidIntervalBoundaries[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--FluidWellboreIntervalSet:1.0.0](work-product-component/FluidWellboreIntervalSet.1.0.0.md)|data.FluidIntervals[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--FluidWellboreIntervalSet:1.0.0](work-product-component/FluidWellboreIntervalSet.1.0.0.md)|data.FluidIntervals[].AssociatedWellComponents[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--FluidWellboreIntervalSet:1.0.0](work-product-component/FluidWellboreIntervalSet.1.0.0.md)|data.FluidIntervalBoundaries[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0](manifest/GenericWorkProductComponent.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--GeobodyBoundaryInterpretation:1.0.0](work-product-component/GeobodyBoundaryInterpretation.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--GeobodyBoundaryInterpretation:1.0.0](work-product-component/GeobodyBoundaryInterpretation.1.0.0.md)|data.GeoContexts[]|flattened|-|
@@ -414,9 +414,9 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0](work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0](work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0](work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md)|data.LineageAssertions[]|flattened|-|
-|&rarr; [osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0](work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md)|data.StratigraphicIntervals[]|object (default)|-|
-|&rarr; [osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0](work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md)|data.StratigraphicIntervals[].AssociatedWellComponents[]|object (default)|-|
-|&rarr; [osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0](work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md)|data.StratigraphicIntervalBoundaries[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0](work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md)|data.StratigraphicIntervals[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0](work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md)|data.StratigraphicIntervals[].AssociatedWellComponents[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0](work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md)|data.StratigraphicIntervalBoundaries[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--TimeSeries:1.0.0](work-product-component/TimeSeries.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--TimeSeries:1.0.0](work-product-component/TimeSeries.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--TimeSeries:1.0.0](work-product-component/TimeSeries.1.0.0.md)|data.LineageAssertions[]|flattened|-|
