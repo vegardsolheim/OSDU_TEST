@@ -8663,8 +8663,8 @@
       },
       {
         "cardinality": "*",
-        "name": "Phases.WellboreArchitectureID",
-        "targetEntity": "WellboreArchitecture",
+        "name": "Phases.WellboreSegmentID",
+        "targetEntity": "WellboreSegment",
         "targetGroup": "master-data",
         "type": "relation"
       },

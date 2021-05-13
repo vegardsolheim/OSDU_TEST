@@ -58,12 +58,6 @@
                 "title": "Sequence Number",
                 "description": "The order that these phases will be executed (is this needed?)"
               },
-              "WellID": {
-                "type": "string",
-                "title": "Well ID",
-                "description": "A reference to the object that holds the information about the well",
-                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWell:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-              },
               "WellboreID": {
                 "type": "string",
                 "title": "Wellbore ID",
@@ -86,7 +80,7 @@
               "BHARunIDs": {
                 "type": "array",
                 "title": "BHA Run IDS",
-                "description": "Reference to the dfferent BHA runs",
+                "description": "Reference to the different BHA runs",
                 "items": {
                   "type": "string",
                   "pattern": "^[\\w\\-\\.]+:master-data\\-\\-BHARun:[\\w\\-\\.\\:\\%]+:[0-9]*$"
@@ -139,17 +133,6 @@
                 "title": "Well Barrier Element Test ID",
                 "description": "Identifier of the description from the Well Barrier Element Test to be run",
                 "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellBarrierElementTest:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-              },
-              "HoleSectionName": {
-                "type": "string",
-                "title": "Hole Section Name",
-                "description": "The name of the hole section within the WellboreArchitecture that this phase refers to"
-              },
-              "HoleSectionSize": {
-                "type": "number",
-                "title": "Hole Section Size",
-                "description": "The Size of the hole section within the WellboreArchitecture that this phase refers to",
-                "x-osdu-frame-of-reference": "UOM:length"
               }
             },
             "required": [
