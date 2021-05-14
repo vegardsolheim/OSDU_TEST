@@ -246,7 +246,7 @@ class ProposalGenerator(object):
             result[self.REC_IRQ] = 'Y'
         else:
             result[self.REC_IRQ] = 'N'
-        if not prp.get(Constants.OSDU_SKIP_INDEXING_TAG, False):
+        if not prp.get(Constants.OSDU_INDEXING_TAG, False):
             result[self.REC_IDX] = 'Y'
         else:
             result[self.REC_IDX] = 'N'

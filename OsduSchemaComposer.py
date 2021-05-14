@@ -139,7 +139,7 @@ class Constants(object):
     OSDU_FOR_TAG = 'x-osdu-frame-of-reference'
     OSDU_RELATIONSHIP = 'x-osdu-relationship'
     OSDU_DERIVED_TAG = 'x-osdu-is-derived'
-    OSDU_SKIP_INDEXING_TAG = 'x-osdu-indexing'
+    OSDU_INDEXING_TAG = 'x-osdu-indexing'
     INDEXER_DEFAULT_HINT = '{"type":"object"}'
     OSDU_REVIEW_STATUS = 'x-osdu-review-status'
     OSDU_ATTRIBUTION_AUTHORITY = 'x-osdu-attribution-authority'
@@ -1588,7 +1588,7 @@ class ProposalRecord(object):
         if self.indexer_hint != Constants.INDEXER_DEFAULT_HINT:
             try:
                 js = json.loads(self.indexer_hint)
-                prp_dict[Constants.OSDU_SKIP_INDEXING_TAG] = js
+                prp_dict[Constants.OSDU_INDEXING_TAG] = js
             except Exception:
                 pass
         if self.frame_of_reference:
