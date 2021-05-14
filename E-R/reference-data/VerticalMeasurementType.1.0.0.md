@@ -54,7 +54,7 @@ Used to describe the type of vertical measurements.
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].EffectiveDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].TerminationDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Id|Surrogate key to uniquely identify an instance in a domain list.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|~~data.ID~~|~~[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)~~|~~string~~|~~optional~~|~~Id~~|~~DEPRECATED: replaced by system property 'id'. Previously: Surrogate key to uniquely identify an instance in a domain list.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 |data.InactiveIndicator|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|boolean|optional|Inactive Indicator|By default reference values are considered as 'active'. An absent 'InactiveIndicator' property value means the reference value is in active use. When 'InactiveIndicator' is set true the reverence value is no longer in use and should no longer be offered as a choice.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Description|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Description|The text which describes a NAME TYPE in detail.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Code|The abbreviation or mnemonic for a reference type if defined. Example: WELL and WLBR.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|0|(No example)|
@@ -72,24 +72,26 @@ Used to describe the type of vertical measurements.
 Status: Published
 
 
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Arbitrary Point|Position measured from an arbitrary point |AP|OSDU|
-|Casing Flange|Position on along wellbore corresponding to well head&#x27;s casing flange.|CF|OSDU|
-|Crown Valve|Also known as a swab valve. This is the uppermost valve on the vertical bore of the christmas tree above the flowing outlet, and is sometimes used as a reference point for wellbore measurements.|CV|OSDU|
-|Drill Floor|Position on along wellbore corresponding to rig&#x27;s drill floor.|DF|OSDU|
-|Ellipsoid Surface|Position on along wellbore corresponding to geodetic vertical origin.|ES|OSDU|
-|Fluid Contact Surface|Position on along wellbore corresponding to top of fluid in wellbore.|FCS|OSDU|
-|Ground Level|Position on along wellbore corresponding to onshore surface of ground.|GR|OSDU|
-|Kelly Bushing|Position on along wellbore corresponding to rig&#x27;s kelly bushing.|KB|OSDU|
-|Kick Off Point|Position on along wellbore corresponding to intersection with parent wellbore.|KOP|OSDU|
-|Lowest Astronomical Tide|Position on along wellbore corresponding to average low tide sea level.|LAT|OSDU|
-|Mean Sea Level|Position on along wellbore corresponding to mean local sea level.|MSL|OSDU|
-|Mudline|Position on along wellbore corresponding to seabed.|MLS|OSDU|
-|Plug Back Depth|The depth of the point the well was plugged back to when setting the casing or completing the well. [Source:PPDM]|PBD|OSDU|
-|Rotary Table|Position on along wellbore corresponding to rig&#x27;s rotary table.|RT|OSDU|
-|Total Depth|Total Depth|TD|OSDU|
-|Tubing Head|Position on along wellbore corresponding to well head&#x27;s tubing flange.|TH|OSDU|
+|Name|AliasName|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|-----|
+|Arbitrary Point|-|Position measured from an arbitrary point |AP|OSDU|
+|Casing Flange|-|Position on along wellbore corresponding to well head&#x27;s casing flange.|CF|OSDU|
+|Crown Valve|-|Also known as a swab valve. This is the uppermost valve on the vertical bore of the christmas tree above the flowing outlet, and is sometimes used as a reference point for wellbore measurements.|CV|OSDU|
+|Drill Floor|-|Position on along wellbore corresponding to rig&#x27;s drill floor.|DF|OSDU|
+|Ellipsoid Surface|-|Position on along wellbore corresponding to geodetic vertical origin.|ES|OSDU|
+|Fluid Contact Surface|-|Position on along wellbore corresponding to top of fluid in wellbore.|FCS|OSDU|
+|Ground Level|-|Position on along wellbore corresponding to onshore surface of ground.|GR|OSDU|
+|Kelly Bushing|-|Position on along wellbore corresponding to rig&#x27;s kelly bushing.|KB|OSDU|
+|Kick Off Point|-|Position on along wellbore corresponding to intersection with parent wellbore.|KOP|OSDU|
+|Lowest Astronomical Tide|-|Position on along wellbore corresponding to average low tide sea level.|LAT|OSDU|
+|Mean Sea Level|-|Position on along wellbore corresponding to mean local sea level.|MSL|OSDU|
+|Mudline|-|Position on along wellbore corresponding to seabed.|MLS|OSDU|
+|Plug Back Depth|-|The depth of the point the well was plugged back to when setting the casing or completing the well. [Source:PPDM]|PBD|OSDU|
+|Rotary Table|-|Position on along wellbore corresponding to rig&#x27;s rotary table.|RT|OSDU|
+|Seismic Reference Datum|-|The elevation where seismic travel time zero is located. Usually a planar surface to which corrections are made and on which sources and receivers are assumed to lie to minimize the effects of topography and near-surface zones of low velocity.|SRD|OSDU|
+|Total Depth|-|Total Depth|TD|OSDU|
+|Tubing Head|-|Position on along wellbore corresponding to well head&#x27;s tubing flange.|TH|OSDU|
+|Zero Depth Point|Survey Datum, Well Reference Point, WRP|The reference for along hole distance and local depth, where they equal zero (measured depth, as well as other types of (corrected) along hole distance). Vertical error propagation starts at the ZDP. Examples are Drill Floor (DF), Kelly Bushing (KB). ZDP is rig-dependent. Also known as Survey Datum in Wells community and Well Reference Point in the Data Management community.|ZDP|OSDU|
 
 
  
