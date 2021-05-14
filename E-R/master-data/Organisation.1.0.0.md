@@ -117,6 +117,8 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | ManufacturerID | one |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | SupplierID | one |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | ServiceCompanyID | one |
+| Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | ServiceCompanyID | one |
+| Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | CompanyID | one |
 | Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | ServiceCompanyID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
