@@ -188,6 +188,7 @@
 * [VerticalMeasurementSource.1.0.0](reference-data/VerticalMeasurementSource.1.0.0.md)
 * [VerticalMeasurementType.1.0.0](reference-data/VerticalMeasurementType.1.0.0.md)
 * [WellInterestType.1.0.0](reference-data/WellInterestType.1.0.0.md)
+* [WellLogSamplingDomainType.1.0.0](reference-data/WellLogSamplingDomainType.1.0.0.md)
 * [WellboreTrajectoryType.1.0.0](reference-data/WellboreTrajectoryType.1.0.0.md)
 * [WordFormatType.1.0.0](reference-data/WordFormatType.1.0.0.md)
 ## "type" Schemas
@@ -207,6 +208,7 @@
 * [TubularUmbilical.1.0.0](work-product-component/TubularUmbilical.1.0.0.md)
 * [VelocityModeling.1.0.0](work-product-component/VelocityModeling.1.0.0.md)
 * [WellLog.1.0.0](work-product-component/WellLog.1.0.0.md)
+* [WellLog.1.1.0](work-product-component/WellLog.1.1.0.md)
 * [WellboreMarkerSet.1.0.0](work-product-component/WellboreMarkerSet.1.0.0.md)
 * [WellboreTrajectory.1.0.0](work-product-component/WellboreTrajectory.1.0.0.md)
 ## "work-product" Schemas

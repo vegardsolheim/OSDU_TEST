@@ -218,6 +218,8 @@ Status: Published
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | SeismicDomainUOM | one |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves.DepthUnit | many (as array) |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves.CurveUnit | many (as array) |
+| Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | Curves.DepthUnit | many (as array) |
+| Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | Curves.CurveUnit | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
