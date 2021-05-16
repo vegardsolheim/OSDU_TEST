@@ -132,6 +132,8 @@
     },
     "EffectiveDateTime": "Example Effective Date Time",
     "TerminationDateTime": "Example Termination Date Time",
+    "RadiusOfUncertainty": 0.05,
+    "VerticalUncertainty": 0.1,
     "Name": "SW Template Corner",
     "Description": "Example Description",
     "ExtensionProperties": {}

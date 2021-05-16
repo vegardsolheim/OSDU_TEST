@@ -75,6 +75,13 @@
           "title": "Vertical Measurement UnitOfMeasure ID",
           "description": "The unit of measure for the vertical measurement. If a unit of measure and a vertical CRS are provided, the unit of measure provided is taken over the unit of measure from the CRS.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "VerticalUncertainty": {
+          "type": "number",
+          "title": "Vertical Uncertainty",
+          "description": "The positional uncertainty in the vertical direction.",
+          "example": 0.3,
+          "x-osdu-frame-of-reference": "UOM_via_property:VerticalMeasurementUnitOfMeasureID"
         }
       }
     },
@@ -108,6 +115,20 @@
           "description": "The date and time at which a vertical measurement instance is no longer in effect.",
           "format": "date-time",
           "x-osdu-frame-of-reference": "DateTime"
+        },
+        "RadiusOfUncertainty": {
+          "type": "number",
+          "title": "Radius of Uncertainty",
+          "description": "The initial, horizontal positional uncertainty. In 3D this is combined with the VerticalUncertainty. The property is a length - also in case the reference point's CRS is a geographic or geodetic CRS.",
+          "example": 0.05,
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "VerticalUncertainty": {
+          "type": "number",
+          "title": "Vertical Uncertainty",
+          "description": "The positional uncertainty in the vertical direction.",
+          "example": 0.1,
+          "x-osdu-frame-of-reference": "UOM:length"
         }
       }
     }
