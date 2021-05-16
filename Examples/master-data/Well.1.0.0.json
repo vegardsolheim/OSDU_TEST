@@ -146,7 +146,6 @@
     },
     "VersionCreationReason": "Example VersionCreationReason",
     "FacilityID": "Example FacilityID",
-    "FacilityTypeID": "namespace:reference-data--FacilityType:Well:",
     "FacilityOperators": [
       {
         "FacilityOperatorID": "Example Facility Operator ID",

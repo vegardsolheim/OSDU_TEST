@@ -194,6 +194,7 @@
 * [VerticalMeasurementSource.1.0.0](reference-data/VerticalMeasurementSource.1.0.0.md)
 * [VerticalMeasurementType.1.0.0](reference-data/VerticalMeasurementType.1.0.0.md)
 * [WellInterestType.1.0.0](reference-data/WellInterestType.1.0.0.md)
+* [WellLogSamplingDomainType.1.0.0](reference-data/WellLogSamplingDomainType.1.0.0.md)
 * [WellboreTrajectoryType.1.0.0](reference-data/WellboreTrajectoryType.1.0.0.md)
 * [WordFormatType.1.0.0](reference-data/WordFormatType.1.0.0.md)
 ## "type" Schemas

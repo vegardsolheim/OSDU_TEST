@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-supported-file-formats": [
     "WITSML",
     "DLIS",
@@ -36,18 +36,18 @@
         "TopMeasuredDepth": {
           "type": "number",
           "title": "Top Measured Depth",
-          "description": "OSDU Native Top Measured Depth of the Well Log.",
+          "description": "OSDU Native Top Measured Depth of the Well Log. For non-depth sampling please use SamplingStart instead.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "BottomMeasuredDepth": {
           "type": "number",
           "title": "Bottom Measured Depth",
-          "description": "OSDU Native Bottom Measured Depth of the Well Log.",
+          "description": "OSDU Native Bottom Measured Depth of the Well Log. For non-depth sampling please use SamplingStop instead.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "ServiceCompanyID": {
           "type": "string",
-          "description": "Service Company ID",
+          "description": "The relationship to a Service Company, typically the producer or logging contractor.",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "LogSource": {
@@ -111,14 +111,17 @@
         },
         "VerticalMeasurementID": {
           "type": "string",
-          "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all curve measured depths. Either VerticalMeasurementID or VerticalMeasurement are populated."
+          "description": "DEPRECATED: Use data.VerticalMeasurement.VerticalReferenceID instead. References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all curve measured depths. Either VerticalMeasurementID or VerticalMeasurement are populated."
         },
         "VerticalMeasurement": {
-          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.1.0.json",
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
           "description": "The vertical measurement reference for the log curves, which defines the vertical reference datum for the logged depths. Either VerticalMeasurement or VerticalMeasurementID are populated."
         },
         "Curves": {
           "type": "array",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
           "items": {
             "type": "object",
             "properties": {
@@ -154,7 +157,7 @@
               },
               "DepthCoding": {
                 "type": "string",
-                "description": "The Coding of the depth.",
+                "description": "DEPRECATED: Replaced by boolean data.IsRegular. The Coding of the depth.",
                 "pattern": "^REGULAR|DISCRETE$"
               },
               "Interpolate": {
@@ -163,17 +166,17 @@
               },
               "TopDepth": {
                 "type": "number",
-                "description": "Top Depth",
+                "description": "DEPRECATED: use data.TopDepth instead. Top Depth",
                 "x-osdu-frame-of-reference": "UOM_via_property:DepthUnit"
               },
               "BaseDepth": {
                 "type": "number",
-                "description": "Base Depth",
+                "description": "DEPRECATED: use data.BaseDepth instead. Base Depth",
                 "x-osdu-frame-of-reference": "UOM_via_property:DepthUnit"
               },
               "DepthUnit": {
                 "type": "string",
-                "description": "Unit of Measure for Top and Base depth",
+                "description": "DEPRECATED: use data.ReferenceUnitID instead. Unit of Measure for Top and Base depth",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "CurveUnit": {
@@ -187,26 +190,100 @@
               },
               "LogCurveTypeID": {
                 "type": "string",
-                "description": "The SRN of the Log Curve Type - which is the standard mnemonic chosen by the company - OSDU provides an initial list",
+                "description": "The related record id of the Log Curve Type - which is the standard mnemonic chosen by the company - OSDU provides an initial list",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LogCurveType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "LogCurveBusinessValueID": {
                 "type": "string",
-                "description": "The SRN of the Log Curve Business Value Type.",
+                "description": "The related record id of the Log Curve Business Value Type.",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LogCurveBusinessValue:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "LogCurveMainFamilyID": {
                 "type": "string",
-                "description": "The SRN of the Log Curve Main Family Type - which is the Geological Physical Quantity measured - such as porosity.",
+                "description": "The related record id of the Log Curve Main Family Type - which is the Geological Physical Quantity measured - such as porosity.",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LogCurveMainFamily:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "LogCurveFamilyID": {
                 "type": "string",
-                "description": "The SRN of the Log Curve Family - which is the detailed Geological Physical Quantity Measured - such as neutron porosity",
+                "description": "The related record id of the Log Curve Family - which is the detailed Geological Physical Quantity Measured - such as neutron porosity",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LogCurveFamily:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "NumberOfColumns": {
+                "type": "integer",
+                "title": "Number Of Columns",
+                "description": "The number of columns present in this Curve for a single reference value. For simple logs this is typically 1; for image logs this holds the number of image traces or property series. Further information about the columns can be obtained via the respective log or curve APIs of the Domain Data Management Service.",
+                "example": 192
               }
             }
           }
+        },
+        "FrameIdentifier": {
+          "type": "string",
+          "title": "Frame Identifier",
+          "description": "For multi-frame or multi-section files, this identifier defines the source frame in the file. If the identifier is an index number the index starts with zero and is converted to a string for this property.",
+          "example": 0
+        },
+        "SamplingInterval": {
+          "type": "number",
+          "title": "Sampling Interval",
+          "description": "For regularly sampled curves this property holds the sampling interval. For non regular sampling rate this property is not set. The IsRegular flag indicates whether SamplingInterval is required.",
+          "example": 0.0254,
+          "x-osdu-frame-of-reference": "UOM"
+        },
+        "ReferenceCurveID": {
+          "type": "string",
+          "title": "Reference Curve ID",
+          "description": "The data.Curves[].CurveID, which holds the primary index (reference) values.",
+          "example": "MD"
+        },
+        "SamplingStart": {
+          "type": "number",
+          "title": "Sampling Start",
+          "description": "The start value/first value of the ReferenceCurveID, typically the start depth of the logging.",
+          "example": 2500.0,
+          "x-osdu-frame-of-reference": "UOM"
+        },
+        "SamplingStop": {
+          "type": "number",
+          "title": "Sampling Stop",
+          "description": "The stop value/last value of the ReferenceCurveID, typically the end depth of the logging.",
+          "example": 7500.0,
+          "x-osdu-frame-of-reference": "UOM"
+        },
+        "SamplingDomainTypeID": {
+          "type": "string",
+          "title": "Sampling Domain Type ID",
+          "description": "The sampling domain, e.g. measured depth, true vertical, travel-time, calendar-time.",
+          "example": "namespace:reference-data--WellLogSamplingDomainType:Depth:",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogSamplingDomainType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "CompanyID": {
+          "type": "string",
+          "title": "Company ID",
+          "description": "The relationship to company who engaged the service company (ServiceCompanyID) to perform the logging.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "CandidateReferenceCurveIDs": {
+          "type": "array",
+          "description": "Secondary index curves, which are alternative candidates to act as ReferenceCurveID. Generally not populated, except in the cases where multiple reference curves are present, e.g. measured depth and time.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "ZeroTime": {
+          "type": "string",
+          "description": "Optional time reference for (calender) time logs. The ISO date time string representing zero time. Not to be confused with seismic travel time zero. The latter is defined by SeismicReferenceDatum.",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime"
+        },
+        "SeismicReferenceElevation": {
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+          "description": "Populated only if the WellLog represents time-depth relationships or checkshots. It is expressed via the standard AbstractFacilityVerticalMeasurement. The following properties are expected to be present: VerticalMeasurementPathID (typically elevation), VerticalMeasurementTypeID as SeismicReferenceDatum, VerticalMeasurement holding the offset to either the VerticalCRSID or the chained VerticalReferenceID in the parent Wellbore."
+        },
+        "IsRegular": {
+          "type": "boolean",
+          "title": "Is Regular Flag",
+          "description": "Boolean property indicating the sampling mode of the ReferenceCurveID. True means all reference curve values are regularly spaced (see SamplingInterval); false means irregular or discrete sample spacing."
         }
       }
     }

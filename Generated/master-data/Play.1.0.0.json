@@ -102,7 +102,7 @@
             "PlayID": {
               "type": "string",
               "title": "Play ID",
-              "description": "System generated unique identifier for a Play."
+              "description": "DEPRECATED: replaced by system property 'id'. System generated unique identifier for a Play."
             },
             "PlayName": {
               "type": "string",

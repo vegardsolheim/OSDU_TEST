@@ -515,6 +515,15 @@ class IndexerHintsReport(object):
         IndexerHintsReport.HINTS[kind].append(record)
 
     @staticmethod
+    def hint_per_kind_and_cumulative(kind: str, cumulative: str) -> str:
+        if kind in IndexerHintsReport.HINTS:
+            for item in IndexerHintsReport.HINTS[kind]:
+                parts = item.split('|')
+                if parts[2].startswith(cumulative):
+                    return parts[3]
+        return ''
+
+    @staticmethod
     def __header() -> list:
         return [IndexerHintsReport.__FMT.format('|'.join(['Kind', 'Cumulative Name', 'Indexer Hint', 'Comment'])),
                 IndexerHintsReport.__FMT.format('|'.join(['----', '----', '----', '----']))]
@@ -592,7 +601,7 @@ class Report(object):
     EXAMPLE = 11
     COLUMNS = ['cumulativeName', 'parentType', Constants.TYPE, 'required', 'title', 'description',
                Constants.PATTERN, 'format',
-               Constants.OSDU_FOR_TAG, Constants.OSDU_SKIP_INDEXING_TAG, Constants.OSDU_DERIVED_TAG,
+               Constants.OSDU_FOR_TAG, Constants.OSDU_INDEXING_TAG, Constants.OSDU_DERIVED_TAG,
                Constants.X_NATURAL_KEY, Constants.EXAMPLE]
     COLUMN_HS = ['Cumulative Name', 'Parent Type', 'Value Type', 'Required?', 'Title', 'Description',
                  'Pattern',
@@ -876,9 +885,9 @@ class Report(object):
 
     def __process_schema(self, schema, cumulative_name, all_properties, parent_type, parent_schema=None, required=None):
         if isinstance(schema, dict):
+            self.__record_indexer_hints(cumulative_name, parent_schema)
             self.__add_object_description(schema, cumulative_name, all_properties, parent_type, parent_schema, required)
             if 'properties' in schema:
-                self.__record_indexer_hints(cumulative_name, parent_schema)
                 self.__process_schema_properties(all_properties, cumulative_name, parent_type, schema)
             elif Constants.TYPE in schema or 'const' in schema:
                 self.__watch_deprecation(cumulative_name, schema)
@@ -889,7 +898,6 @@ class Report(object):
             elif 'allOf' in schema or 'oneOf' in schema or 'anyOf' in schema:
                 self.__process_schema_of(all_properties, cumulative_name, parent_type, required, schema)
             elif '$ref' in schema:
-                self.__record_indexer_hints(cumulative_name, parent_schema)
                 self.__watch_deprecation(cumulative_name, schema)
                 ref_schema = self.__get_referenced_schema(schema['$ref'])
                 if ref_schema is not None:
@@ -898,15 +906,17 @@ class Report(object):
 
     def __record_indexer_hints(self, cumulative_name: str, parent_schema):
         if isinstance(parent_schema, dict) and parent_schema.get(Constants.TYPE, '') == Constants.ARRAY:
-            hint = parent_schema.get(Constants.OSDU_SKIP_INDEXING_TAG)
-            comments = list()
-            if self.is_deprecated:
-                comments.append('Deprecated')
-            if 'FeatureCollection' in self.entity:
-                comments.append('FeatureCollection-like structure indexed as GeoJSON')
-            if 'Manifest' in self.entity:
-                comments.append('Not persisted, thus not indexed')
-            IndexerHintsReport.add_indexer_hint(self.kind, cumulative_name, hint, ', '.join(comments))
+            items = parent_schema.get(Constants.ITEMS, dict())
+            if items.get(Constants.TYPE, '') == Constants.OBJECT or items.get(Constants.D_REF) is not None:
+                hint = parent_schema.get(Constants.OSDU_INDEXING_TAG)
+                comments = list()
+                if self.is_deprecated:
+                    comments.append('Deprecated')
+                if 'FeatureCollection' in self.entity:
+                    comments.append('FeatureCollection-like structure indexed as GeoJSON')
+                if 'Manifest' in self.entity:
+                    comments.append('Not persisted, thus not indexed')
+                IndexerHintsReport.add_indexer_hint(self.kind, cumulative_name, hint, ', '.join(comments))
 
     def __watch_deprecation(self, cumulative_name, schema):
         description = schema.get(Constants.DESCRIPTION, '')
@@ -1081,7 +1091,7 @@ class Report(object):
         parts.append('n/a')  # Existing standard
         parts.append(self.__boolean_to_y_n(self.__is_required(required, name)))  # is required
         parts.append(self.__boolean_to_y_n(schema.get(Constants.OSDU_DERIVED_TAG, False)))  # is derived
-        parts.append(self.__boolean_to_y_n(not schema.get(Constants.OSDU_SKIP_INDEXING_TAG, False)))  # indexing
+        parts.append(self.__boolean_to_y_n(not schema.get(Constants.OSDU_INDEXING_TAG, False)))  # indexing
         parts.append('No Change')  # Proposal action
         parts.append('High')  # Priority
         parts.append('')  # Proposal
@@ -1107,8 +1117,11 @@ class Report(object):
             info[Report.COLUMNS[Report.REQUIRED]] = 'required'
         else:
             info[Report.COLUMNS[Report.REQUIRED]] = 'optional'
+        self.__set_indexing_info(info, cumulative_name)
         for i in range(2, len(Report.COLUMNS)):
             pp = Report.COLUMNS[i]
+            if pp == Constants.OSDU_INDEXING_TAG:  # this was evaluated already by self.__set_indexing_info
+                continue
             if pp in schema:
                 self.__set_info(info, pp, schema)
             elif parent_schema and pp in parent_schema:
@@ -1123,6 +1136,12 @@ class Report(object):
             self.__post_process_info_column(i, info, pp)
         self.__make_links(info, schema.get(Constants.PATTERN))
         return info
+
+    def __set_indexing_info(self, info: dict, cumulative_name: str):
+        hint = IndexerHintsReport.hint_per_kind_and_cumulative(self.kind, cumulative_name)
+        if len(hint) == 0:
+            hint = Report.__there_is_nothing_here(Constants.OSDU_INDEXING_TAG, self.SKIP_IDX)
+        info[Constants.OSDU_INDEXING_TAG] = hint
 
     @staticmethod
     def __there_is_nothing_here(pp: str, i: int) -> str:

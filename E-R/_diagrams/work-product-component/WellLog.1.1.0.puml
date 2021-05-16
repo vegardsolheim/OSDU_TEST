@@ -107,18 +107,12 @@ class "WellLog" <<work-product-component>>
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
-   abstract class "AbstractChainedReferencePoint" <<abstract>>
-   class "ReferencePoint" <<master-data>>
-   "AbstractChainedReferencePoint" --> "1" "ReferencePoint" : "ReferencePointID"
-   abstract class "AbstractReferencePoint" <<abstract>>
-   "ReferencePoint" *-- "1" "AbstractReferencePoint" : "allOf"
-   "AbstractReferencePoint" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    class "VerticalMeasurementPath" <<reference-data>>
-   "AbstractReferencePoint" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
    class "VerticalMeasurementSource" <<reference-data>>
-   "AbstractReferencePoint" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
    class "WellboreTrajectory" <<work-product-component>>
-   "AbstractReferencePoint" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
    "WellboreTrajectory" *-- "1" "AbstractWPCGroupType" : "allOf"
    "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
@@ -149,29 +143,20 @@ class "WellLog" <<work-product-component>>
    "Well" *-- "1" "AbstractFacility" : "allOf"
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
    "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
-   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
-   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
-   "AbstractFacilityVerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
-   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
-   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
-   "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
-   "AbstractFacilityVerticalMeasurement" *-- "1" "AbstractChainedReferencePoint" : "ReferencePoint"
-   class "ChainedReferencePoint" <<master-data>>
-   "AbstractChainedReferencePoint" --> "1" "ChainedReferencePoint" : "ReferencePointID"
-   "ChainedReferencePoint" *-- "1" "AbstractChainedReferencePoint" : "Point"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons"
    "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
    "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
+   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
+   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
+   "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    class "GeologicalFormation" <<reference-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
-   "AbstractReferencePoint" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
-   "AbstractReferencePoint" *-- "1" "AbstractSpatialLocation" : "ReferencePoint"
    "WellLog" *-- "1" "AbstractWPCGroupType" : "allOf"
    "WellLog" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "WellLog" --> "1" "Wellbore" : "WellboreID"
@@ -185,6 +170,8 @@ class "WellLog" <<work-product-component>>
    "WellLog" --> "*" "LogCurveMainFamily" : "Curves.LogCurveMainFamilyID"
    class "LogCurveFamily" <<reference-data>>
    "WellLog" --> "*" "LogCurveFamily" : "Curves.LogCurveFamilyID"
+   "WellLog" --> "1" "Organisation" : "CompanyID"
+   "WellLog" *-- "1" "AbstractFacilityVerticalMeasurement" : "SeismicReferenceElevation"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

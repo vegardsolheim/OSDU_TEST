@@ -286,7 +286,6 @@
     "ActivityType": "Example ActivityType",
     "DrillingFluidProperty": "Example DrillingFluidProperty",
     "HoleTypeLogging": "OPENHOLE",
-    "VerticalMeasurementID": "Example VerticalMeasurementID",
     "VerticalMeasurement": {
       "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
       "VerticalMeasurement": 12345.6,
@@ -298,14 +297,7 @@
       "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031018:",
       "VerticalReferenceID": "Example VerticalReferenceID",
-      "VerticalMeasurementDescription": "Example VerticalMeasurementDescription",
-      "ReferencePoint": {
-        "ReferencePointID": "namespace:master-data--ChainedReferencePoint:SomeUniqueChainedReferencePointID:",
-        "OffsetX": 12345.6,
-        "OffsetY": 12345.6,
-        "OffsetZ": 12345.6,
-        "Type": "Chained3DimensionalReference"
-      }
+      "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
     },
     "Curves": [
       {
@@ -326,9 +318,35 @@
         "LogCurveTypeID": "namespace:reference-data--LogCurveType:BakerHughesInteq:A08A:",
         "LogCurveBusinessValueID": "namespace:reference-data--LogCurveBusinessValue:High:",
         "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Acoustic:",
-        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Acoustic%20Amplitude:"
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Acoustic%20Amplitude:",
+        "NumberOfColumns": 192
       }
     ],
+    "FrameIdentifier": "0",
+    "SamplingInterval": 0.0254,
+    "ReferenceCurveID": "MD",
+    "SamplingStart": 2500.0,
+    "SamplingStop": 7500.0,
+    "SamplingDomainTypeID": "namespace:reference-data--WellLogSamplingDomainType:Depth:",
+    "CompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+    "CandidateReferenceCurveIDs": [
+      "Example CandidateReferenceCurveIDs"
+    ],
+    "ZeroTime": "2020-02-13T09:13:15.55Z",
+    "SeismicReferenceElevation": {
+      "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+      "VerticalMeasurement": 12345.6,
+      "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
+      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+      "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+      "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031018:",
+      "VerticalReferenceID": "Example VerticalReferenceID",
+      "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
+    },
+    "IsRegular": true,
     "ExtensionProperties": {}
   }
 }
