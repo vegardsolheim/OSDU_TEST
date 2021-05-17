@@ -1,6 +1,6 @@
 {
-  "id": "partition-id:work-product-component--WellboreMarker:offshore-wellbore-referencing",
-  "kind": "osdu:wks:master-data--WellboreMarker:1.0.0",
+  "id": "partition-id:work-product-component--WellboreMarkerSet:offshore-wellbore-referencing",
+  "kind": "osdu:wks:master-data--WellboreMarkerSet:1.0.0",
   "data": {
     "WellboreID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
     "VerticalMeasurement": {

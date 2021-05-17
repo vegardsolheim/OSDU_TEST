@@ -76,7 +76,7 @@ Courtesy Bert Kampes.
    describing Mean Sea 
   Level Height reference surface.
 * [Wellbore](Records/WellboreOffshore.json)
-  contains a list of vertical depths, some of the reusable by work-product-components.
+  contains a list of vertical depths, some of them reusable by work-product-components.
   1. The root element is 
      [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10), 
      which represents the Mean Sea Level height reference.
@@ -121,7 +121,7 @@ The following chains are constructed:
   the figure above). <br> `GL 984.3 ft` is defining the well's reference point WRP. This reference 
   is also expressed as absolute reference.
 * [Wellbore](Records/WellboreOffshore.json)
-  contains a list of vertical depths, some of the reusable by work-product-components.
+  contains a list of vertical depths, some of them reusable by work-product-components.
   1. The root element is [`NAVD88 EPSG:5703`](Records/WellboreOnshore.json#L11), 
      which represents the NADV88 height reference as 
      in the parent well (VRS in the figure above).

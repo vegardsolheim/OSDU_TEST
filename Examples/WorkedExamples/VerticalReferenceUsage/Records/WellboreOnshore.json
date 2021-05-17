@@ -17,7 +17,7 @@
       {
         "VerticalMeasurementID": "GL 300 m",
         "VerticalMeasurement": 300.0,
-        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Energistics:m:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:GL:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5703:"
@@ -25,7 +25,7 @@
       {
         "VerticalMeasurementID": "RT 10 m",
         "VerticalMeasurement": 10.0,
-        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Energistics:m:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RT:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalReferenceID": "GL 300 m"
@@ -33,7 +33,7 @@
       {
         "VerticalMeasurementID": "TD TVDVRS",
         "VerticalMeasurement": 1200.0,
-        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Energistics:m:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
         "VerticalReferenceID": "NAVD88 EPSG:5703"
@@ -41,7 +41,7 @@
       {
         "VerticalMeasurementID": "TD TVDZDP",
         "VerticalMeasurement": 1510.0,
-        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Energistics:m:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
         "VerticalReferenceID": "RT 10 m"
