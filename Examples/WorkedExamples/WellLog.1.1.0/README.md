@@ -1,11 +1,11 @@
-# `work-product-component--WellLog:1.1.0`
+# Usage of `work-product-component--WellLog:1.1.0`
 
 The example data sets are inspired by a TNO WellLog manifest content taken from 
 [here](https://gitlab.opengroup.org/osdu/r3-data-loading/-/blob/master/4-instances/TNO/work-products/well%20logs/load_log_1013_akm11_1978_comp_las.json).
 the list of curves has been augmented by hypothetical elapsed time and seismic travel time
 channels to demonstrate the new capabilities in WellLog:1.1.0.
 
-# Changes
+# Changes compared to `work-product-component--WellLog:1.0.0`
 
 The purpose of the changes were
 1. Clarify dataset versus frame, and the relationship to a WellLog record.

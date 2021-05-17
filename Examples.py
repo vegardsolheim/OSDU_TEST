@@ -4,6 +4,7 @@ import fnmatch
 import json
 import jsonschema
 import copy
+import pathlib
 from typing import Union, Tuple
 from OsduSchemaComposer import Constants, Utility
 
@@ -965,14 +966,15 @@ class WorkedExamples(object):
     README = 'README.md'
     RECORDS = 'records'
     READMES = 'readmes'
+    INVENTORY = None
+    INVENTORY_PATH = os.path.join(*Constants.WORKED_EXAMPLES_FOLDER, INVENTORY_JSON)
 
     def __init__(self):
         self.kinds = dict()
         self.mds = list()
         self.__get_all_mds()
         self.__get_all_json()
-        Utility.save_json(self.kinds, os.path.join(*Constants.WORKED_EXAMPLES_FOLDER, self.INVENTORY_JSON),
-                          sort_keys=True)
+        Utility.save_json(self.kinds, self.INVENTORY_PATH, sort_keys=True)
 
     def __get_all_mds(self):
         files = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT, self.README)  # all README
@@ -1010,6 +1012,31 @@ class WorkedExamples(object):
         for k, v in self.kinds.items():
             result.extend(v[self.RECORDS])
         return result
+
+    @staticmethod
+    def get_worked_examples(kind: str, ref_path: str) -> list:
+        result = list()
+        if WorkedExamples.INVENTORY is None:
+            if not os.path.isfile(WorkedExamples.INVENTORY_PATH):
+                WorkedExamples()
+            WorkedExamples.INVENTORY = Utility.load_json(WorkedExamples.INVENTORY_PATH)
+        if kind in WorkedExamples.INVENTORY:
+            readmes = WorkedExamples.INVENTORY[kind].get(WorkedExamples.READMES)
+            for r in readmes:
+                title = WorkedExamples.__get_readme_title(r)
+                to_wex = pathlib.Path(os.path.relpath(r, os.path.dirname(ref_path))).as_posix()
+                l = '* Link to worked examples in context &rarr; [Topic: {}]({})'.format(title, to_wex)
+                result.append(l)
+        return result
+
+    @staticmethod
+    def __get_readme_title(md_path: str) -> str:
+        with open(md_path) as f:
+            content = f.readlines()
+        for line in content:
+            if line.startswith('#'):
+                return line[1:].strip()
+        return ''
 
 
 class ExampleValidator(object):
