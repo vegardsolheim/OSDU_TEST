@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-#  Reference Points
+#  Standalone Reference Points
 
 ## Goals
 We want to be able to:

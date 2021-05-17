@@ -206,7 +206,9 @@
           "OffsetX": 12345.6,
           "OffsetY": 12345.6,
           "OffsetZ": 12345.6,
-          "Type": "Chained3DimensionalReference"
+          "Type": "Chained3DimensionalReference",
+          "RadiusOfUncertainty": 0.05,
+          "VerticalUncertainty": 0.1
         }
       }
     ],

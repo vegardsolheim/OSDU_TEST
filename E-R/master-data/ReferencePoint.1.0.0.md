@@ -10,6 +10,7 @@ A reference point in 1D (vertical) or 2D or 3D.
 * Link to &rarr; [Authoring Schema ReferencePoint.1.0.0](../../Authoring/master-data/ReferencePoint.1.0.0.json)
 * Link to &rarr; [Generated Schema ReferencePoint.1.0.0](../../Generated/master-data/ReferencePoint.1.0.0.json)
 * Link to &rarr; [Example Record ReferencePoint.1.0.0](../../Examples/master-data/ReferencePoint.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Standalone Reference Points](../../Examples/WorkedExamples/ReferencePoint/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -41,6 +41,13 @@
           "enum": [
             "ChainedVerticalReference"
           ]
+        },
+        "VerticalUncertainty": {
+          "type": "number",
+          "title": "Vertical Uncertainty",
+          "description": "The positional uncertainty in the vertical direction.",
+          "example": 0.3,
+          "x-osdu-frame-of-reference": "UOM:length"
         }
       }
     },
@@ -86,6 +93,20 @@
           "enum": [
             "Chained3DimensionalReference"
           ]
+        },
+        "RadiusOfUncertainty": {
+          "type": "number",
+          "title": "Radius of Uncertainty",
+          "description": "The initial, horizontal positional uncertainty. In 3D this is combined with the VerticalUncertainty. The property is a length - also in case the reference point's CRS is a geographic or geodetic CRS.",
+          "example": 0.05,
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "VerticalUncertainty": {
+          "type": "number",
+          "title": "Vertical Uncertainty",
+          "description": "The positional uncertainty in the vertical direction.",
+          "example": 0.1,
+          "x-osdu-frame-of-reference": "UOM:length"
         }
       }
     }
