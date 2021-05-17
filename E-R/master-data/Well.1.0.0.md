@@ -10,6 +10,7 @@ The origin of a set of wellbores.
 * Link to &rarr; [Authoring Schema Well.1.0.0](../../Authoring/master-data/Well.1.0.0.json)
 * Link to &rarr; [Generated Schema Well.1.0.0](../../Generated/master-data/Well.1.0.0.json)
 * Link to &rarr; [Example Record Well.1.0.0](../../Examples/master-data/Well.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

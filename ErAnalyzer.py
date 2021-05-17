@@ -12,6 +12,7 @@ import parse
 import openpyxl
 from openpyxl.styles import NamedStyle, Font, Border, Side
 from OsduSchemaComposer import Constants, Utility, Logger, ChangeReport, EntityTypeToMarkdown
+from Examples import WorkedExamples
 
 
 class ErAnalyzer(object):
@@ -662,10 +663,10 @@ class Report(object):
         if 'description' in schema:
             lines.append(schema['description'])
         self.__report_side_car_info(schema, lines)
-        lines.append('* Source `kind` (`{}`): `{}`'.format(Constants.X_SCHEMA_SOURCE,
-                                                           schema.get(Constants.X_SCHEMA_SOURCE, 'Not defined')))
+        kind = schema.get(Constants.X_SCHEMA_SOURCE, 'Not defined')
+        lines.append('* Source `kind` (`{}`): `{}`'.format(Constants.X_SCHEMA_SOURCE, kind))
         lines.extend(self.__report_type_meta(schema))
-        self.__links_to_json_schemas(entity, path, md_path, lines)
+        self.__links_to_json_schemas(kind, entity, path, md_path, lines)
         self.__back_to_overview(lines)
         lines.append(
             '## Table of {}{} Properties (Version {})'.format(title, self.__system_or_not_system_properties(schema),
@@ -1293,7 +1294,7 @@ class Report(object):
         lines.append(' ')
 
     @staticmethod
-    def __links_to_json_schemas(entity, path, md_path, lines):
+    def __links_to_json_schemas(kind: str, entity: str, path: str, md_path: str, lines: list):
         authoring = Report.__get_authoring_schema(path, md_path)
         generated = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
         example_p = Report.__get_example_record_path(path, md_path)
@@ -1302,6 +1303,8 @@ class Report(object):
         if example_p is not None:
             lines.append('* Link to &rarr; [Example Record {}]({}) **Note:** this is auto-generated and '
                          'not intended to be meaningful from a domain perspective.'.format(entity, example_p))
+        wex = WorkedExamples.get_worked_examples(kind, md_path)
+        lines.extend(wex)
 
     def __find_relations_by_cumulative(self, cumulative):
         dependencies = list()
