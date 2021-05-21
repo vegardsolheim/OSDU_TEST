@@ -1,5 +1,5 @@
 {
-  "id": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
+  "id": "partition-id:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
   "kind": "osdu:wks:work-product-component--WellLog:1.1.0",
   "version": 1562066009929332,
   "acl": {
@@ -34,7 +34,7 @@
       "kind": "Unit",
       "name": "m",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "TopMeasuredDepth",
         "BottomMeasuredDepth"
@@ -44,7 +44,7 @@
       "kind": "Unit",
       "name": "ms",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"ms\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ms:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ms:",
       "propertyNames": [
         "SamplingInterval",
         "SamplingStart",
@@ -53,34 +53,34 @@
     }
   ],
   "data": {
-    "WellLogTypeID": "namespace:reference-data--LogType:Raw:",
-    "WellboreID": "osdu:master-data--Wellbore:1013:",
+    "WellLogTypeID": "partition-id:reference-data--LogType:Raw:",
+    "WellboreID": "partition-id:master-data--Wellbore:1013:",
     "Name": "1013_akm11_1978_comp.las",
     "Description": "Inspired by https://gitlab.opengroup.org/osdu/r3-data-loading/-/blob/master/4-instances/TNO/work-products/well%20logs/load_log_1013_akm11_1978_comp_las.json",
-    "ServiceCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+    "ServiceCompanyID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
     "HoleTypeLogging": "OPENHOLE",
     "Datasets": [
-      "namespace:dataset--File.LAS2:1013_akm11_1978_comp.las:"
+      "partition-id:dataset--File.LAS2:1013_akm11_1978_comp.las:"
     ],
     "VerticalMeasurement": {
       "VerticalMeasurement": 11.5,
-      "VerticalMeasurementTypeID": "osdu:reference-data--VerticalMeasurementType:RT:",
-      "VerticalMeasurementPathID": "osdu:reference-data--VerticalMeasurementPath:ELEV:",
-      "VerticalMeasurementUnitOfMeasureID": "osdu:reference-data--UnitOfMeasure:m:",
-      "VerticalCRSID": "osdu:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5709:",
-      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:LOG:",
+      "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RT:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+      "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5709:",
+      "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
       "VerticalMeasurementDescription": "Example for an absolute reference 11.5 m above Normaal Amsterdams Peil, EPSG 5709."
     },
     "SeismicReferenceElevation": {
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:SRD:",
-      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:ELEV:",
-      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:LOG:",
-      "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5709:",
+      "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:SRD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
+      "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+      "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5709:",
       "VerticalMeasurementDescription": "Example for an absolute reference at Normaal Amsterdams Peil, EPSG 5709."
     },
-    "ResourceSecurityClassification": "osdu:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "TopMeasuredDepth": 2182.0,
     "BottomMeasuredDepth": 2481.0088,
     "FrameIdentifier": "0",
@@ -88,8 +88,8 @@
     "SamplingInterval": 0.1,
     "SamplingStart": 2213.5,
     "SamplingStop": 2471.4,
-    "SamplingDomainTypeID": "namespace:reference-data--WellLogSamplingDomainType:SeismicTwoWayTravelTime:",
-    "CompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+    "SamplingDomainTypeID": "partition-id:reference-data--WellLogSamplingDomainType:SeismicTwoWayTravelTime:",
+    "CompanyID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
     "CandidateReferenceCurveIDs": [
       "DEPT",
       "ETIM",
@@ -100,43 +100,43 @@
     "Curves": [
       {
         "Mnemonic": "DEPT",
-        "CurveUnit": "osdu:reference-data--UnitOfMeasure:m:",
-        "LogCurveTypeID": "namespace:reference-data--LogCurveType:Schlumberger:DEPT:"
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:m:",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:DEPT:"
       },
       {
         "Mnemonic": "GR",
-        "CurveUnit": "osdu:reference-data--UnitOfMeasure:GAPI:",
-        "LogCurveTypeID": "namespace:reference-data--LogCurveType:Schlumberger:GR:"
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:GAPI:",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:GR:"
       },
       {
         "Mnemonic": "DT",
-        "CurveUnit": "osdu:reference-data--UnitOfMeasure:us%2Fft:",
-        "LogCurveTypeID": "namespace:reference-data--LogCurveType:Schlumberger:DT:"
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:us%2Fft:",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:DT:"
       },
       {
         "Mnemonic": "RHOB",
-        "CurveUnit": "osdu:reference-data--UnitOfMeasure:g%2Fcm3:",
-        "LogCurveTypeID": "namespace:reference-data--LogCurveType:Schlumberger:RHOB:"
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:g%2Fcm3:",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:RHOB:"
       },
       {
         "Mnemonic": "DRHO",
-        "CurveUnit": "osdu:reference-data--UnitOfMeasure:g%2Fcm3:",
-        "LogCurveTypeID": "namespace:reference-data--LogCurveType:Schlumberger:DRHO:"
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:g%2Fcm3:",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:DRHO:"
       },
       {
         "Mnemonic": "NPHI",
-        "CurveUnit": "osdu:reference-data--UnitOfMeasure:m3%2Fm3:",
-        "LogCurveTypeID": "namespace:reference-data--LogCurveType:Schlumberger:NPHI:"
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:m3%2Fm3:",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:NPHI:"
       },
       {
         "Mnemonic": "ETIM",
-        "LogCurveTypeID": "namespace:reference-data--LogCurveType:Schlumberger:ETIM:",
-        "CurveUnit": "osdu:reference-data--UnitOfMeasure:us:"
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:ETIM:",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:us:"
       },
       {
         "Mnemonic": "TIME",
-        "LogCurveTypeID": "namespace:reference-data--LogCurveType:Schlumberger:TIME:",
-        "CurveUnit": "osdu:reference-data--UnitOfMeasure:ms:"
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:TIME:",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:ms:"
       }
     ],
     "ExtensionProperties": {}

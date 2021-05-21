@@ -11,6 +11,7 @@ The dataset representation for optimized seismic access using the OpenVDS (Open 
 * Link to &rarr; [Authoring Schema FileCollection.Bluware.OpenVDS.1.0.0](../../Authoring/dataset/FileCollection.Bluware.OpenVDS.1.0.0.json)
 * Link to &rarr; [Generated Schema FileCollection.Bluware.OpenVDS.1.0.0](../../Generated/dataset/FileCollection.Bluware.OpenVDS.1.0.0.json)
 * Link to &rarr; [Example Record FileCollection.Bluware.OpenVDS.1.0.0](../../Examples/dataset/FileCollection.Bluware.OpenVDS.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
