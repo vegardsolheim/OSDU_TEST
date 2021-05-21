@@ -25,8 +25,10 @@
         "Description": "The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).",
         "Code": "RegulatoryIdentifier ",
         "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": true,
+        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:StandardIdentifier:",
         "ID": "RegulatoryIdentifier",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 3a3aa0e8."
       }
     },
     {
@@ -53,8 +55,9 @@
         "Description": "A common name by which a person, company, or other entity is known.",
         "Code": "CommonName",
         "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": false,
         "ID": "CommonName",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 3a3aa0e8."
       }
     },
     {
@@ -81,8 +84,9 @@
         "Description": "Well name supplied by subscription organisation. ",
         "Code": "SubscriptionWellName",
         "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": false,
         "ID": "SubscriptionWellName",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 3a3aa0e8."
       }
     },
     {
@@ -109,8 +113,9 @@
         "Description": "A name usually associated with the lease or block, the leaseholder, or other entity associated with the lease.",
         "Code": "LeaseIdentifier",
         "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": false,
         "ID": "LeaseIdentifier",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 3a3aa0e8."
       }
     },
     {
@@ -137,8 +142,9 @@
         "Description": "An alias name in local language.",
         "Code": "LocalLanguageName",
         "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": false,
         "ID": "LocalLanguageName",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 3a3aa0e8."
       }
     },
     {
@@ -165,8 +171,9 @@
         "Description": "Preferred name assigned by the firm. ",
         "Code": "PreferredName",
         "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": false,
         "ID": "PreferredName",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 3a3aa0e8."
       }
     },
     {
@@ -193,8 +200,9 @@
         "Description": "The name assigned and used by the regulatory agency that permitted the facility (e.g. well).",
         "Code": "RegulatoryName",
         "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": false,
         "ID": "RegulatoryName",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 3a3aa0e8."
       }
     },
     {
@@ -221,8 +229,9 @@
         "Description": "A short name or abbreviated name.",
         "Code": "ShortName",
         "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": false,
         "ID": "ShortName",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 3a3aa0e8."
       }
     },
     {
@@ -249,8 +258,10 @@
         "Description": "Unique company identifier tagged to an object throughout it's lifecycle. (e.g. well, wellbore) ",
         "Code": "UniqueIdentifier",
         "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": true,
+        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:",
         "ID": "UniqueIdentifier",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 3a3aa0e8."
       }
     },
     {
@@ -277,8 +288,10 @@
         "Description": "This is the number by which a project is known.",
         "Code": "ProjectNumber",
         "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": true,
+        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:",
         "ID": "ProjectNumber",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 3a3aa0e8."
       }
     },
     {
@@ -305,8 +318,10 @@
         "Description": "A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.",
         "Code": "WellboreNumber",
         "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": true,
+        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:",
         "ID": "WellboreNumber",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 3a3aa0e8."
       }
     },
     {
@@ -333,8 +348,9 @@
         "Description": "Name from industry standard register. ",
         "Code": "IndustryName",
         "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": false,
         "ID": "IndustryName",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 3a3aa0e8."
       }
     },
     {
@@ -361,8 +377,69 @@
         "Description": "Short identifier from industry standard register",
         "Code": "IndustryCode",
         "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": false,
         "ID": "IndustryCode",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 3a3aa0e8."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation",
+      "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Abbreviation",
+        "Description": "A shortened form of a word or phrase.",
+        "Code": "Abbreviation",
+        "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": false,
+        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:Abbreviation:",
+        "ID": "Abbreviation",
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 3a3aa0e8."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AliasNameType:Acronym",
+      "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Acronym",
+        "Description": "An abbreviation formed from the initial letters of the full name and pronounced as a word.",
+        "Code": "Acronym",
+        "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": false,
+        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:Acronym:",
+        "ID": "Acronym",
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 3a3aa0e8."
       }
     }
   ]
