@@ -11,6 +11,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 * Link to &rarr; [Authoring Schema WellboreMarkerSet.1.0.0](../../Authoring/work-product-component/WellboreMarkerSet.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreMarkerSet.1.0.0](../../Generated/work-product-component/WellboreMarkerSet.1.0.0.json)
 * Link to &rarr; [Example Record WellboreMarkerSet.1.0.0](../../Examples/work-product-component/WellboreMarkerSet.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
