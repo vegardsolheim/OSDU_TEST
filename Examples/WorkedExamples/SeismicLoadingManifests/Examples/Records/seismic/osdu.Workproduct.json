@@ -1,9 +1,23 @@
 {
   "id": "partition-id:work-product--WorkProduct:SeismicManifestBasedLoading-230dc77a-7e0b-4080-903e-58053b6a652a",
-  "kind": "osdu:wks:work-product.WorkProduct:1.0.0",
-  "groupType": "work-product",
-  "acl": {},
-  "legal": {},
+  "kind": "osdu:wks:work-product--WorkProduct:1.0.0",
+  "acl": {
+    "owners": [
+      "someone@company.com"
+    ],
+    "viewers": [
+      "someone@company.com"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  },
   "meta": [],
   "data": {
     "Source": "Volve Demo",

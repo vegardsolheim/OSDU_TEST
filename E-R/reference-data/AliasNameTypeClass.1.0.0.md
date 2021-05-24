@@ -74,6 +74,7 @@ Status: Published
 
 |Name|ID|Description|Code|AttributionAuthority|
 |-----|-----|-----|-----|-----|
+|Abbreviation|Abbreviation|A shortened form of a word or phrase.|-|OSDU|
 |Acronym|Acronym|An abbreviation formed from the initial letters of the full name and pronounced as a word.|-|OSDU|
 |Moniker|Moniker|A nickname or an informal label, often drawing attention to a particular attribute.|-|OSDU|
 |Standard Identifier|StandardIdentifier|General purpose type for standard identifier.|StandardIdentifier|OSDU|
