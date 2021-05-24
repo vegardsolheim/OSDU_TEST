@@ -1,4 +1,11 @@
 {
+  "*Activity*": {
+    "dependencies": [],
+    "entity_name": "Activity",
+    "group": "abstract",
+    "inherited_from": [],
+    "relations": []
+  },
   "*Dataset*": {
     "dependencies": [],
     "entity_name": "Dataset",
