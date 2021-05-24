@@ -19,8 +19,7 @@ by internal references to included schema fragments in the `definitions` section
 Self-contained schemas can be useful to predict the behavior of the schemas 
 delivered by Schema service queries. Storage location _SelfContainedSchemas_.
 
-The _Examples_ and _SelfContainedSchemas_ folders 
-are excluded from GitLab.
+The _SelfContainedSchemas_ folder is excluded from GitLab.
 
 Usage:
 ```

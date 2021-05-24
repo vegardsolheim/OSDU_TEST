@@ -53,6 +53,7 @@ optional arguments:
   -proposal_template  Force the creation of a dummy schema from the
                       Template_Proposal.xlsx. (Internal use only!)
 ```
+TODO: Update -proposal_template
 
 # Environment Variables
 
