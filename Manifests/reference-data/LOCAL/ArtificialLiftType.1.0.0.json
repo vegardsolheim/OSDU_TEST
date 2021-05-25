@@ -26,7 +26,7 @@
         "Code": "NoArtificialLift",
         "AttributionAuthority": "OSDU",
         "ID": "NoArtificialLift",
-        "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA df8ab7b3."
+        "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -54,7 +54,7 @@
         "Code": "OtherLiftType",
         "AttributionAuthority": "OSDU",
         "ID": "OtherLiftType",
-        "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA df8ab7b3."
+        "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -82,7 +82,7 @@
         "Code": "GasLift",
         "AttributionAuthority": "OSDU",
         "ID": "GasLift",
-        "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA df8ab7b3."
+        "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -117,7 +117,7 @@
         "AttributionAuthority": "OSDU",
         "Comment": "Acronym -> Abbreviation",
         "ID": "ElectricalSubmersiblePump",
-        "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA df8ab7b3."
+        "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -150,7 +150,7 @@
         "Code": "BeamPump",
         "AttributionAuthority": "OSDU",
         "ID": "BeamPump",
-        "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA df8ab7b3."
+        "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -185,7 +185,7 @@
         "AttributionAuthority": "OSDU",
         "Comment": "Acronym -> Abbreviation",
         "ID": "ProgressiveCavityPump",
-        "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA df8ab7b3."
+        "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b."
       }
     }
   ]
