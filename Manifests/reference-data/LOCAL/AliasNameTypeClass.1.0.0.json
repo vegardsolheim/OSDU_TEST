@@ -26,7 +26,7 @@
         "Description": "General purpose type for standard identifier.",
         "Code": "StandardIdentifier",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA 24572078."
+        "Source": "Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -54,7 +54,7 @@
         "Description": "General purpose type for System Identifier.",
         "Code": "SystemIdentifier",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA 24572078."
+        "Source": "Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -82,7 +82,7 @@
         "Description": "A nickname or an informal label, often drawing attention to a particular attribute.",
         "AttributionAuthority": "OSDU",
         "Code": "Moniker",
-        "Source": "Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA 24572078."
+        "Source": "Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -110,7 +110,7 @@
         "Description": "An abbreviation formed from the initial letters of the full name and pronounced as a word.",
         "AttributionAuthority": "OSDU",
         "Code": "Acronym",
-        "Source": "Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA 24572078."
+        "Source": "Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -138,7 +138,7 @@
         "Description": "A shortened form of a word or phrase.",
         "AttributionAuthority": "OSDU",
         "Code": "Abbreviation",
-        "Source": "Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA 24572078."
+        "Source": "Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b."
       }
     }
   ]
