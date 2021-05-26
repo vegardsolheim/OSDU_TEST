@@ -65,6 +65,24 @@ A classification of the interpretation target.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# Reference Values for InterpretationType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|AttributionPublication|
+|-----|-----|-----|-----|-----|
+|Fault|The interpretation represents a fault (normal, reverse, strike etc.).|Fault|Energistics|From RESQML 2.2 Data Exchange format|
+|Fluid Boundary|The interpretation represents a fluid boundary, like oil-water contact.|FluidBoundary|Energistics|From RESQML 2.2 Data Exchange format|
+|Geobody Boundary|The interpretation represents the boundary of a geobody.|GeobodyBoundary|Energistics|From RESQML 2.2 Data Exchange format|
+|Horizon |The interpretation represents a stratigraphic boundary: stratigraphic horizon, stratigraphic unconformity (erosion, baselap, stratigraphic hiatus).|Horizon |Energistics|From RESQML 2.2 Data Exchange format|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram InterpretationType
  

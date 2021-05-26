@@ -66,6 +66,24 @@ The Deposition Geometry classification (corresponding to Energistics RESQML Depo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for DepositionGeometryType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|AliasName|AliasNameTypeID|DefinitionOrganisationID|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Parallel to Bottom|parallel to bottom|IndustryCode|Energistics RESQML 201|ParallelToBottom|Energistics|RESQML|2|
+|Parallel to Top|parallel to top|IndustryCode|Energistics RESQML 201|ParallelToTop|Energistics|RESQML|2|
+|Parallel to another Boundary|parallel to another boundary|IndustryCode|Energistics RESQML 201|ParallelToAnotherBoundary|Energistics|RESQML|2|
+|Proportional between Top and Bottom|proportional between top and bottom|IndustryCode|Energistics RESQML 201|ProportionalBetweenTopAndBottom|Energistics|RESQML|2|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # DepositionGeometryType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

@@ -66,6 +66,47 @@ IndexableElement follows the RESQML pattern. IndexableElement is used to 1) cont
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for IndexableElement.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|AttributionPublication|
+|-----|-----|-----|-----|-----|
+|I0 edges|Allows to select representation&#x27;s I0 edges|I0 edges|Energistics|From RESQML 2.0.1 Data Exchange format|
+|I0|Allows to select representation&#x27;s I0|I0|Energistics|From RESQML 2.0.1 Data Exchange format|
+|J0 edges|Allows to select representation&#x27;s J0 edges|J0 edges|Energistics|From RESQML 2.0.1 Data Exchange format|
+|J0|Allows to select representation&#x27;s J0|J0|Energistics|From RESQML 2.0.1 Data Exchange format|
+|cells|Allows to select representation&#x27;s cells|cells|Energistics|From RESQML 2.0.1 Data Exchange format|
+|column edges|Allows to select representation&#x27;s column edges|column edges|Energistics|From RESQML 2.0.1 Data Exchange format|
+|columns|Allows to select representation&#x27;s columns|columns|Energistics|From RESQML 2.0.1 Data Exchange format|
+|contacts|Allows to select representation&#x27;s contacts|contacts|Energistics|From RESQML 2.0.1 Data Exchange format|
+|coordinate lines|Allows to select representation&#x27;s coordinate lines|coordinate lines|Energistics|From RESQML 2.0.1 Data Exchange format|
+|edges per column|Allows to select representation&#x27;s edges per column|edges per column|Energistics|From RESQML 2.0.1 Data Exchange format|
+|edges|Allows to select representation&#x27;s edges|edges|Energistics|From RESQML 2.0.1 Data Exchange format|
+|enumerated elements|Allows to select representation&#x27;s enumerated elements|enumerated elements|Energistics|From RESQML 2.0.1 Data Exchange format|
+|faces per cell|Allows to select representation&#x27;s faces per cell|faces per cell|Energistics|From RESQML 2.0.1 Data Exchange format|
+|faces|Allows to select representation&#x27;s faces|faces|Energistics|From RESQML 2.0.1 Data Exchange format|
+|interval edges|Allows to select representation&#x27;s interval edges|interval edges|Energistics|From RESQML 2.0.1 Data Exchange format|
+|intervals|Allows to select representation&#x27;s intervals|intervals|Energistics|From RESQML 2.0.1 Data Exchange format|
+|layers|Allows to select representation&#x27;s layers|layers|Energistics|From RESQML 2.0.1 Data Exchange format|
+|nodes per cell|Allows to select representation&#x27;s nodes per cell|nodes per cell|Energistics|From RESQML 2.0.1 Data Exchange format|
+|nodes per edge|Allows to select representation&#x27;s nodes per edge|nodes per edge|Energistics|From RESQML 2.0.1 Data Exchange format|
+|nodes per face|Allows to select representation&#x27;s nodes per face|nodes per face|Energistics|From RESQML 2.0.1 Data Exchange format|
+|nodes|Allows to select representation&#x27;s nodes|nodes|Energistics|From RESQML 2.0.1 Data Exchange format|
+|patches|Allows to select representation&#x27;s patches|patches|Energistics|From RESQML 2.0.1 Data Exchange format|
+|pillars|Allows to select representation&#x27;s pillars|pillars|Energistics|From RESQML 2.0.1 Data Exchange format|
+|regions|Allows to select representation&#x27;s regions|regions|Energistics|From RESQML 2.0.1 Data Exchange format|
+|representation|Allows to select representation&#x27;s representation|representation|Energistics|From RESQML 2.0.1 Data Exchange format|
+|subnodes|Allows to select representation&#x27;s subnodes|subnodes|Energistics|From RESQML 2.0.1 Data Exchange format|
+|triangles|Allows to select representation&#x27;s triangles|triangles|Energistics|From RESQML 2.0.1 Data Exchange format|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # IndexableElement.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

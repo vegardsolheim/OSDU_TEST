@@ -66,6 +66,22 @@ Description missing!
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PropertyTableLookupType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Double Table Lookup|A Double lookup table, used to associated key value pairs|DoubleTableLookup|OSDU|
+|String Table Lookup|A String to Integer Lookup table, used to associate a integer to a string value, commonly used in Facies property description.|StringTableLookup|OSDU|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PropertyTableLookupType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

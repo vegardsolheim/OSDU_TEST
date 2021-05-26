@@ -26,7 +26,7 @@
 |&rarr; [`osdu:wks:AbstractCompressionInfo:1.0.0`](abstract/AbstractCompressionInfo.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractCoordinates:1.0.0`](abstract/AbstractCoordinates.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractDataset:1.0.0`](abstract/AbstractDataset.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:AbstractFacility:1.0.0`](abstract/AbstractFacility.1.0.0.md)|Changes: Differences: Different values for FacilityTypeID.description|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractFacility:1.0.0`](abstract/AbstractFacility.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFacilityEvent:1.0.0`](abstract/AbstractFacilityEvent.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFacilityOperator:1.0.0`](abstract/AbstractFacilityOperator.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFacilitySpecification:1.0.0`](abstract/AbstractFacilitySpecification.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -96,8 +96,8 @@
 |&rarr; [`osdu:wks:master-data--BoundaryFeature:1.0.0`](master-data/BoundaryFeature.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Field:1.0.0`](master-data/Field.1.0.0.md)|Changes: Differences: Different values for FieldID.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`](master-data/GeoPoliticalEntity.1.0.0.md)|Changes: Differences: Different values for GeoPoliticalEntityID.description|DEVELOPMENT|DEVELOPMENT|
-|`osdu:wks:master-data--InstalledTubular:1.0.0`|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:master-data--IsolatedInterval:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--InstalledTubular:1.0.0`](master-data/InstalledTubular.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--IsolatedInterval:1.0.0`](master-data/IsolatedInterval.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--ModelFeature:1.0.0`](master-data/ModelFeature.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Organisation:1.0.0`](master-data/Organisation.1.0.0.md)|Changes: Differences: Different values for OrganisationID.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Play:1.0.0`](master-data/Play.1.0.0.md)|Changes: Differences: Different values for PlayID.description|DEVELOPMENT|DEVELOPMENT|
@@ -252,7 +252,7 @@
 |&rarr; [`osdu:wks:reference-data--WellComponentType:1.0.0`](reference-data/WellComponentType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellInterestType:1.0.0`](reference-data/WellInterestType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](reference-data/WellLogSamplingDomainType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--WellboreSegmentType:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellboreSegmentType:1.0.0`](reference-data/WellboreSegmentType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](reference-data/WellboreTrajectoryType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WordFormatType:1.0.0`](reference-data/WordFormatType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 
@@ -306,11 +306,10 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](work-product/WorkProduct.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of Changed Schemas
-**Number of changed Schemas: 10**
+**Number of changed Schemas: 9**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
-|&rarr; [`osdu:wks:AbstractFacility:1.0.0`](abstract/AbstractFacility.1.0.0.md)|Changes: Differences: Different values for FacilityTypeID.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractProject:1.0.0`](abstract/AbstractProject.1.0.0.md)|Changes: Differences: Different values for ProjectID.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractReferenceType:1.0.0`](abstract/AbstractReferenceType.1.0.0.md)|Changes: Differences: Different values for ID.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Basin:1.0.0`](master-data/Basin.1.0.0.md)|Changes: Differences: Different values for BasinID.description|DEVELOPMENT|DEVELOPMENT|
@@ -330,8 +329,8 @@
 |&rarr; [`osdu:wks:AbstractGeologicUnitInterpretation:1.0.0`](abstract/AbstractGeologicUnitInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractPoint:1.0.0`](abstract/AbstractPoint.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--BoundaryFeature:1.0.0`](master-data/BoundaryFeature.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:master-data--InstalledTubular:1.0.0`|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:master-data--IsolatedInterval:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--InstalledTubular:1.0.0`](master-data/InstalledTubular.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--IsolatedInterval:1.0.0`](master-data/IsolatedInterval.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--ModelFeature:1.0.0`](master-data/ModelFeature.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--RockVolumeFeature:1.0.0`](master-data/RockVolumeFeature.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--StratigraphicUnit:1.0.0`](master-data/StratigraphicUnit.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -360,7 +359,7 @@
 |&rarr; [`osdu:wks:reference-data--StratigraphicUnitType:1.0.0`](reference-data/StratigraphicUnitType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellComponentType:1.0.0`](reference-data/WellComponentType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](reference-data/WellLogSamplingDomainType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--WellboreSegmentType:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellboreSegmentType:1.0.0`](reference-data/WellboreSegmentType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--AbstractProperty:1.0.0`](work-product-component/AbstractProperty.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--ClassificationTable:1.0.0`](work-product-component/ClassificationTable.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--FaultInterpretation:1.0.0`](work-product-component/FaultInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|

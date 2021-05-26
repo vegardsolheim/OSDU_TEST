@@ -66,6 +66,24 @@ Describes the horizon sequence stratigraphic information (flooding, ravinement, 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for SequenceStratigraphySurfaceType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Code|
+|-----|-----|
+|Flooding|Flooding|
+|Maximum Flooding|MaximumFlooding|
+|Ravinement|Ravinement|
+|Transgressive|Transgressive|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # SequenceStratigraphySurfaceType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

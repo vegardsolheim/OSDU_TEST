@@ -66,6 +66,26 @@ Description missing!
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for FacetType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|AttributionPublication|Comment (COMPANY: insert comment)|
+|-----|-----|-----|-----|-----|-----|
+|conditions|Indicates condition of how the property was acquired, e.g., distinguishing surface condition of a fluid compared to reservoir conditions.|conditions|Energistics|From RESQML 2.0.1 Data Exchange format|There is a business rule: facet role might be be linked to a facet type |
+|direction|Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.|direction|Energistics|From RESQML 2.0.1 Data Exchange format|There is a business rule: facet role might be be linked to a facet type |
+|netgross|Indicates that the property is of kind net or gross, i.e., indicates that the spatial support of a property is averaged only over the net rock or all of the rock. rock or all of the rock.|netgross|Energistics|From RESQML 2.0.1 Data Exchange format|There is a business rule: facet role might be be linked to a facet type |
+|qualifier|Used to capture any other context not covered by the other facet types listed here.|qualifier|Energistics|From RESQML 2.0.1 Data Exchange format|There is a business rule: facet role might be be linked to a facet type |
+|statistics|Indicates values such as minimum, maximum, average, etc.|statistics|Energistics|From RESQML 2.0.1 Data Exchange format|There is a business rule: facet role might be be linked to a facet type |
+|what|Indicates the element that is measured, for example, the concentration of a mineral.|what|Energistics|From RESQML 2.0.1 Data Exchange format|There is a business rule: facet role might be be linked to a facet type |
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # FacetType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
