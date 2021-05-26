@@ -271,3 +271,5 @@
 |&rarr; [`osdu:wks:reference-data--SeismicReceiverType:1.0.0`](reference-data/SeismicReceiverType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0`](reference-data/SeismicTraceSortOrder.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.1.0`](work-product-component/SeismicTraceData.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+# Snapshot 2021-04-29
+Detailed report [2021-04-29](./_ChangeReports/ChangeReport-2021-04-29.md).

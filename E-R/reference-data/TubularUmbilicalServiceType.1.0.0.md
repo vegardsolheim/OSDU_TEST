@@ -72,19 +72,19 @@ Used to describe the service the umbilical is designed for (such as "Standard", 
 Status: Published
 
 
-|Name|Code|
-|-----|-----|
-|CO2 Service|CO2Service|
-|CO2 Service|CO2Service|
-|E1|E1|
-|E2|E2|
-|E3|E3|
-|E4|E4|
-|E5|E5|
-|H2S Sour Service|H2SSourService|
-|H2S Sour|H2SSour|
-|Special Service|SpecialService|
-|Standard Service|StandardService|
+|Name|Code|(COMPANY: insert comment)|Action|
+|-----|-----|-----|-----|
+|CO2 Service|CO2Service|-|-|
+|CO2 Service|CO2Service|SLB-tg: duplicate|Skip|
+|E1|E1|-|-|
+|E2|E2|-|-|
+|E3|E3|-|-|
+|E4|E4|-|-|
+|E5|E5|-|-|
+|H2S Sour Service|H2SSourService|-|-|
+|H2S Sour|H2SSour|-|-|
+|Special Service|SpecialService|-|-|
+|Standard Service|StandardService|-|-|
 
 
  
