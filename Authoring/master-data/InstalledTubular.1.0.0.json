@@ -1,0 +1,78 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/InstalledTubular.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Installed Tubular",
+  "description": "Geometrical Description of tubular assembly as installed in the wellbore",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractFacility.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore ID",
+          "description": "Identifier of the Wellbore",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "MeasuredDepthTop": {
+          "type": "number",
+          "title": "Measured Depth Tubular Top",
+          "description": "The measured depth at the top of the tubular",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "MeasuredDepthBase": {
+          "type": "number",
+          "title": "Measured Depth Tubular Base",
+          "description": "The measured depth at the base of the tubular",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "MeasuredDepthErrorTop": {
+          "type": "number",
+          "title": "Measured Depth Tubular Top Error",
+          "description": "The error associated with the measured depth at the top of the tubular",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "MeasuredDepthErrorBase": {
+          "type": "number",
+          "title": "Measured Depth Tubular Base Error",
+          "description": "The  error associated with the measured depth at the base of the tubular",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "TubularAssemblyID": {
+          "type": "string",
+          "title": "Tubular Assembly Identifier",
+          "description": "Identifier of the tubular assembly actually installed or to be installed",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "TubularDesignID": {
+          "type": "string",
+          "title": "Tubular Design Identifier",
+          "description": "Identifier of the tubular design"
+        },
+        "AssociatedWellComponent": {
+          "type": "array",
+          "title": "Associated Well Component",
+          "description": "An array of Well Master components associated with this WellboreInterval. This is intended for associations with WellboreSegments, Interpreted WellboreIntervals, and Production Reporting entities.",
+          "x-osdu-indexing": {
+            "type": "flattened"
+          },
+          "items": {
+            "$ref": "../abstract/AbstractAssociatedWellComponent.1.0.0.json"
+          }
+        }
+      },
+      "required": [
+        "WellboreID",
+        "TubularAssemblyID",
+        "AssociatedWellComponent"
+      ]
+    }
+  ]
+}

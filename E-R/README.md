@@ -70,6 +70,8 @@
 * [BoundaryFeature.1.0.0](master-data/BoundaryFeature.1.0.0.md)
 * [Field.1.0.0](master-data/Field.1.0.0.md)
 * [GeoPoliticalEntity.1.0.0](master-data/GeoPoliticalEntity.1.0.0.md)
+* [InstalledTubular.1.0.0](master-data/InstalledTubular.1.0.0.md)
+* [IsolatedInterval.1.0.0](master-data/IsolatedInterval.1.0.0.md)
 * [ModelFeature.1.0.0](master-data/ModelFeature.1.0.0.md)
 * [Organisation.1.0.0](master-data/Organisation.1.0.0.md)
 * [Play.1.0.0](master-data/Play.1.0.0.md)
@@ -220,6 +222,7 @@
 * [WellComponentType.1.0.0](reference-data/WellComponentType.1.0.0.md)
 * [WellInterestType.1.0.0](reference-data/WellInterestType.1.0.0.md)
 * [WellLogSamplingDomainType.1.0.0](reference-data/WellLogSamplingDomainType.1.0.0.md)
+* [WellboreSegmentType.1.0.0](reference-data/WellboreSegmentType.1.0.0.md)
 * [WellboreTrajectoryType.1.0.0](reference-data/WellboreTrajectoryType.1.0.0.md)
 * [WordFormatType.1.0.0](reference-data/WordFormatType.1.0.0.md)
 ## "type" Schemas

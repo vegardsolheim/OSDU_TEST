@@ -106,7 +106,6 @@
               "type": "string",
               "title": "WellReportingStreamID",
               "description": "Business natural key or code of the WellReportingStream",
-              "x-osdu-skip-indexing": true,
               "x-osdu-attribution-authority": "PPDM",
               "x-osdu-attribution-publication": "PPDM WIAW",
               "x-osdu-attribution-revision": 2.4
@@ -115,7 +114,6 @@
               "type": "string",
               "title": "WellID",
               "description": "Business natural key or code of the Well to which this record belongs",
-              "x-osdu-skip-indexing": true,
               "x-osdu-attribution-authority": "OSDU",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [

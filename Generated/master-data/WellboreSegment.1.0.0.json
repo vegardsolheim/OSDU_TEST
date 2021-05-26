@@ -99,16 +99,16 @@
         {
           "type": "object",
           "properties": {
-            "Name": {
-              "type": "string",
-              "title": "Name",
-              "description": "Human recognizable context for the segment."
-            },
             "Size": {
               "type": "number",
               "title": "Size",
               "description": "The nominal diameter of the segment.",
               "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "Human recognizable context for the segment."
             },
             "Comment": {
               "type": "string",
@@ -145,8 +145,8 @@
             }
           },
           "required": [
-            "Name",
             "Size",
+            "Name",
             "MeasuredDepthTop",
             "MeasuredDepthBase",
             "WellboreSegmentType",

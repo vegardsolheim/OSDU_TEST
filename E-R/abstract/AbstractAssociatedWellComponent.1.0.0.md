@@ -26,6 +26,7 @@ An array element of Well Master components associated with this interval, stream
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Included by | [FluidWellboreIntervalSet.1.0.0](../work-product-component/FluidWellboreIntervalSet.1.0.0.md) | FluidIntervals.AssociatedWellComponents | many (as array) |
+| Included by | [InstalledTubular.1.0.0](../master-data/InstalledTubular.1.0.0.md) | AssociatedWellComponent | many (as array) |
 | Included by | [StratigraphicWellboreIntervalSet.1.0.0](../work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md) | StratigraphicIntervals.AssociatedWellComponents | many (as array) |
 | Included by | [WellboreSegment.1.0.0](../master-data/WellboreSegment.1.0.0.md) | AssociatedWellComponent | many (as array) |
  
