@@ -157,8 +157,8 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "Name": "Example Name",
     "Size": 12345.6,
+    "Name": "Example Name",
     "Comment": "Example Comment",
     "MeasuredDepthTop": 12345.6,
     "MeasuredDepthBase": 12345.6,
