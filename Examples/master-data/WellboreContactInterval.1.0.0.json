@@ -198,7 +198,7 @@
     ],
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "WellboreCompletionID": [
-      "namespace:master-data--WellboreCompletion:SomeUniqueWellboreCompletionID:"
+      "namespace:master-data--IsolatedInterval:SomeUniqueIsolatedIntervalID:"
     ],
     "VerticalMeasurementID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "FeatureID (Placeholder)": 12345.6,

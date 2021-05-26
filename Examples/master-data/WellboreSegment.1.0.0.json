@@ -166,7 +166,7 @@
     "AssociatedWellComponent": [
       {
         "WellComponentTypeID": "namespace:reference-data--WellComponentType:WellboreCompletion:",
-        "WellComponentID": "namespace:master-data--WellboreCompletion:SomeUniqueWellboreCompletionID:"
+        "WellComponentID": "namespace:master-data--IsolatedInterval:SomeUniqueIsolatedIntervalID:"
       }
     ],
     "ExtensionProperties": {}

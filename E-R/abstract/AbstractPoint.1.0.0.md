@@ -44,16 +44,6 @@ A specific marker designating the entry to (top), or exit from (bottom) the feat
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-
-# AbstractPoint.1.0.0 Usage
-
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [WellboreCompletion.1.0.0](../master-data/WellboreCompletion.1.0.0.md) | WellboreCompletionTopPoint | one |
-| Included by | [WellboreCompletion.1.0.0](../master-data/WellboreCompletion.1.0.0.md) | WellboreCompletionBottomPoint | one |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
  
 # E-R Diagram AbstractPoint
  

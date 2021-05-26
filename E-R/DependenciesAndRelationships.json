@@ -154,7 +154,7 @@
       {
         "cardinality": "1",
         "name": "WellComponentID",
-        "targetEntity": "WellboreCompletion",
+        "targetEntity": "IsolatedInterval",
         "targetGroup": "master-data",
         "type": "relation"
       }
@@ -8046,68 +8046,6 @@
       }
     ]
   },
-  "WellboreCompletion.1.0.0": {
-    "dependencies": [
-      "AbstractMaster.1.0.0",
-      "AbstractFacility.1.0.0",
-      "AbstractPoint.1.0.0"
-    ],
-    "entity_name": "WellboreCompletion",
-    "group": "master-data",
-    "inherited_from": [],
-    "kind": "osdu:wks:master-data--WellboreCompletion:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractFacility.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellboreCompletionID",
-        "targetEntity": "Wellbore",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellboreID",
-        "targetEntity": "Wellbore",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "VerticalMeasurementID",
-        "targetEntity": "Wellbore",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellboreCompletionTopPoint",
-        "targetEntity": "AbstractPoint.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellboreCompletionBottomPoint",
-        "targetEntity": "AbstractPoint.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
   "WellboreContactInterval.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.0.0",
@@ -8142,7 +8080,7 @@
       {
         "cardinality": "*",
         "name": "WellboreCompletionID",
-        "targetEntity": "WellboreCompletion",
+        "targetEntity": "IsolatedInterval",
         "targetGroup": "master-data",
         "type": "relation"
       },

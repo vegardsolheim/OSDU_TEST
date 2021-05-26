@@ -170,13 +170,6 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.FacilityEvents[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.FacilitySpecifications[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.DrillingReasons[]|object (default)|-|
-|&rarr; [osdu:wks:master-data--WellboreCompletion:1.0.0](master-data/WellboreCompletion.1.0.0.md)|data.NameAliases[]|flattened|-|
-|&rarr; [osdu:wks:master-data--WellboreCompletion:1.0.0](master-data/WellboreCompletion.1.0.0.md)|data.GeoContexts[]|flattened|-|
-|&rarr; [osdu:wks:master-data--WellboreCompletion:1.0.0](master-data/WellboreCompletion.1.0.0.md)|data.FacilityOperators[]|nested|-|
-|&rarr; [osdu:wks:master-data--WellboreCompletion:1.0.0](master-data/WellboreCompletion.1.0.0.md)|data.FacilityNameAliases[]|object (default)|Deprecated|
-|&rarr; [osdu:wks:master-data--WellboreCompletion:1.0.0](master-data/WellboreCompletion.1.0.0.md)|data.FacilityStates[]|flattened|-|
-|&rarr; [osdu:wks:master-data--WellboreCompletion:1.0.0](master-data/WellboreCompletion.1.0.0.md)|data.FacilityEvents[]|flattened|-|
-|&rarr; [osdu:wks:master-data--WellboreCompletion:1.0.0](master-data/WellboreCompletion.1.0.0.md)|data.FacilitySpecifications[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellboreContactInterval:1.0.0](master-data/WellboreContactInterval.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellboreContactInterval:1.0.0](master-data/WellboreContactInterval.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellboreContactInterval:1.0.0](master-data/WellboreContactInterval.1.0.0.md)|data.FacilityOperators[]|nested|-|

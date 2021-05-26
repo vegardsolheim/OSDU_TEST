@@ -111,7 +111,6 @@
 |&rarr; [`osdu:wks:master-data--Well:1.0.0`](master-data/Well.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--WellReportingStream:1.0.0`](master-data/WellReportingStream.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Wellbore:1.0.0`](master-data/Wellbore.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:master-data--WellboreCompletion:1.0.0`](master-data/WellboreCompletion.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellboreContactInterval:1.0.0`](master-data/WellboreContactInterval.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellboreSegment:1.0.0`](master-data/WellboreSegment.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellheadStream:1.0.0`](master-data/WellheadStream.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -321,7 +320,7 @@
 |&rarr; [`osdu:wks:work-product-component--TubularUmbilical:1.0.0`](work-product-component/TubularUmbilical.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 51**
+**Number of new Schemas: 50**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -335,7 +334,6 @@
 |&rarr; [`osdu:wks:master-data--RockVolumeFeature:1.0.0`](master-data/RockVolumeFeature.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--StratigraphicUnit:1.0.0`](master-data/StratigraphicUnit.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellReportingStream:1.0.0`](master-data/WellReportingStream.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:master-data--WellboreCompletion:1.0.0`](master-data/WellboreCompletion.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellboreContactInterval:1.0.0`](master-data/WellboreContactInterval.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellboreSegment:1.0.0`](master-data/WellboreSegment.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellheadStream:1.0.0`](master-data/WellheadStream.1.0.0.md)|**New schema**|DEVELOPMENT|-|

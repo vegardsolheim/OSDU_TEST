@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # AbstractAssociatedWellComponent [Status: Pending]
-An array element of Well Master components associated with this interval, stream or segment. This is intended for associations with WellboreCompletion, WellboreContactInterval, WellheadStream, and WellReportingStream.
+An array element of Well Master components associated with this interval, stream or segment. This is intended for associations with IsolatedInterval, WellboreContactInterval, WellheadStream, and WellReportingStream.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractAssociatedWellComponent:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractAssociatedWellComponent.1.0.0](../../Authoring/abstract/AbstractAssociatedWellComponent.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractAssociatedWellComponent.1.0.0](../../Generated/abstract/AbstractAssociatedWellComponent.1.0.0.json)
@@ -15,8 +15,8 @@ An array element of Well Master components associated with this interval, stream
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|WellComponentTypeID &rarr; [WellComponentType](../reference-data/WellComponentType.1.0.0.md)| |string|required|Well Component Type ID|This represents the type of Well Component that is related to the interval, stream or segment. This is intended for associations with WellboreCompletion, WellboreContactInterval, WellheadStream, and WellReportingStream.|<code>^[\w\-\.]+:reference-data\-\-WellComponentType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellComponentType](../reference-data/WellComponentType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|WellComponentID &rarr; [WellboreContactInterval](../master-data/WellboreContactInterval.1.0.0.md) &rarr; [WellheadStream](../master-data/WellheadStream.1.0.0.md) &rarr; [WellReportingStream](../master-data/WellReportingStream.1.0.0.md) &rarr; [WellboreCompletion](../master-data/WellboreCompletion.1.0.0.md)| |string|required|Well Component ID|This is the associated ID of the Well Component.|<code>^[\w\-\.]+:(master-data\-\-WellboreContactInterval&#124;master-data\-\-WellheadStream&#124;master-data\-\-WellReportingStream&#124;master-data\-\-WellboreCompletion):[\w\-\.\:\%]+:[0-9]*$</code>|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|WellComponentTypeID &rarr; [WellComponentType](../reference-data/WellComponentType.1.0.0.md)| |string|required|Well Component Type ID|This represents the type of Well Component that is related to the interval, stream or segment. This is intended for associations with IsolatedInterval, WellboreContactInterval, WellheadStream, and WellReportingStream.|<code>^[\w\-\.]+:reference-data\-\-WellComponentType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellComponentType](../reference-data/WellComponentType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|WellComponentID &rarr; [WellboreContactInterval](../master-data/WellboreContactInterval.1.0.0.md) &rarr; [WellheadStream](../master-data/WellheadStream.1.0.0.md) &rarr; [WellReportingStream](../master-data/WellReportingStream.1.0.0.md) &rarr; [IsolatedInterval](../master-data/IsolatedInterval.1.0.0.md)| |string|required|Well Component ID|This is the associated ID of the Well Component.|<code>^[\w\-\.]+:(master-data\-\-WellboreContactInterval&#124;master-data\-\-WellheadStream&#124;master-data\-\-WellReportingStream&#124;master-data\-\-IsolatedInterval):[\w\-\.\:\%]+:[0-9]*$</code>|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

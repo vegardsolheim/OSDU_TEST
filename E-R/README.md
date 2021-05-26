@@ -85,7 +85,6 @@
 * [Well.1.0.0](master-data/Well.1.0.0.md)
 * [WellReportingStream.1.0.0](master-data/WellReportingStream.1.0.0.md)
 * [Wellbore.1.0.0](master-data/Wellbore.1.0.0.md)
-* [WellboreCompletion.1.0.0](master-data/WellboreCompletion.1.0.0.md)
 * [WellboreContactInterval.1.0.0](master-data/WellboreContactInterval.1.0.0.md)
 * [WellboreSegment.1.0.0](master-data/WellboreSegment.1.0.0.md)
 * [WellheadStream.1.0.0](master-data/WellheadStream.1.0.0.md)

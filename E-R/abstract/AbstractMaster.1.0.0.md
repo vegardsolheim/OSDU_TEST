@@ -77,7 +77,6 @@ Properties shared with all master-data schema instances.
 | Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | allOf | one |
 | Included by | [WellReportingStream.1.0.0](../master-data/WellReportingStream.1.0.0.md) | allOf | one |
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | allOf | one |
-| Included by | [WellboreCompletion.1.0.0](../master-data/WellboreCompletion.1.0.0.md) | allOf | one |
 | Included by | [WellboreContactInterval.1.0.0](../master-data/WellboreContactInterval.1.0.0.md) | allOf | one |
 | Included by | [WellboreSegment.1.0.0](../master-data/WellboreSegment.1.0.0.md) | allOf | one |
 | Included by | [WellheadStream.1.0.0](../master-data/WellheadStream.1.0.0.md) | allOf | one |
