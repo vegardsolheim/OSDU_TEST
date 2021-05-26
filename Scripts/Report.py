@@ -56,7 +56,7 @@ class Report(object):
         self.definitions = None
         self.is_deprecated = False
         self.is_deprecated_prefix = 'None'
-        self.description_in_context = None
+        self.description_in_context = list()
         all_properties = list()
         path = Utility.get_generated_path(entity)
         self.md_path = Utility.make_md_path(path)
@@ -310,22 +310,38 @@ class Report(object):
         if isinstance(schema, dict):
             self.__record_indexer_hints(cumulative_name, parent_schema)
             self.__add_object_description(schema, cumulative_name, all_properties, parent_type, parent_schema, required)
-            if 'properties' in schema:
+            if Constants.PROPERTIES in schema:
                 self.__process_schema_properties(all_properties, cumulative_name, parent_type, schema)
             elif Constants.TYPE in schema or 'const' in schema:
                 self.__watch_deprecation(cumulative_name, schema)
                 self.__process_schema_type(all_properties, cumulative_name, parent_schema, parent_type, required,
                                            schema)
-                self.description_in_context = None  # reset
+                self.__description_in_context_pop()  # reset
                 self.is_deprecated = False  # reset
             elif 'allOf' in schema or 'oneOf' in schema or 'anyOf' in schema:
                 self.__process_schema_of(all_properties, cumulative_name, parent_type, required, schema)
-            elif '$ref' in schema:
+            elif Constants.D_REF in schema:
                 self.__watch_deprecation(cumulative_name, schema)
-                ref_schema = self.__get_referenced_schema(schema['$ref'])
+                ref_schema = self.__get_referenced_schema(schema[Constants.D_REF])
                 if ref_schema is not None:
                     self.__process_referenced_schema_fragment(all_properties, cumulative_name, ref_schema,
                                                               parent_type, required, schema)
+
+    def __description_in_context_pop(self):
+        if len(self.description_in_context) > 0:
+            self.description_in_context.pop()
+        else:
+            self.description_in_context.clear()
+
+    def __description_in_context_push(self, description: str):
+        self.description_in_context.append(description)
+
+    def __description_in_context_cleaned(self) -> list:
+        non_blanks = list()
+        for d in self.description_in_context:
+            if len(d) > 0:
+                non_blanks.append(d)
+        return non_blanks
 
     def __record_indexer_hints(self, cumulative_name: str, parent_schema):
         if isinstance(parent_schema, dict) and parent_schema.get(Constants.TYPE, '') == Constants.ARRAY:
@@ -343,8 +359,7 @@ class Report(object):
 
     def __watch_deprecation(self, cumulative_name, schema):
         description = schema.get(Constants.DESCRIPTION, '')
-        if 'DEPRECATED' in description or \
-                (self.description_in_context is not None and 'DEPRECATED' in self.description_in_context):
+        if 'DEPRECATED' in description or 'DEPRECATED' in '; '.join(self.description_in_context):
             self.is_deprecated = cumulative_name
             self.is_deprecated_prefix = cumulative_name
         self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix)
@@ -352,30 +367,31 @@ class Report(object):
     def __add_object_description(self, schema: dict, cumulative_name: str, all_properties: list, parent_type,
                                  parent_schema, required):
         typ = schema.get(Constants.TYPE, 'None')
-        parts = list()
-        if self.description_in_context is not None and self.description_in_context != '':
-            parts.append(self.description_in_context)
-        description = schema.get(Constants.DESCRIPTION)
-        if description is not None:
-            parts.append(description)
-        if len(parts) > 0:
-            description = ' Fragment Description: '.join(parts)
-            self.description_in_context = description
-        title = schema.get(Constants.TITLE)
-        worth_it = description is not None or title is not None
-        if cumulative_name != ' ' and typ == Constants.OBJECT and worth_it:  # and description is not None:
+        description = schema.get(Constants.DESCRIPTION, '')
+        self.__description_in_context_push(description)
+        worth_it = self.__is_worth_it(schema)
+        if cumulative_name != ' ' and typ == Constants.OBJECT and worth_it:
             self.__add_property_info(all_properties, cumulative_name, parent_schema, parent_type, required, schema,
                                      is_italic=True)
 
+    def __is_worth_it(self, schema: dict) -> bool:
+        title = schema.get(Constants.TITLE)
+        description = schema.get(Constants.DESCRIPTION, '')
+        # -------description not empty----- title not empty ------------- description in context not empty
+        worth_it = len(description) > 0 or title is not None or len(self.__description_in_context_cleaned()) > 0
+        return worth_it
+
     def __process_referenced_schema_fragment(self, all_properties: list, cumulative_name: str, ref_schema: dict,
                                              p_type, required, schema: dict):
-        parent_type = '{} {}'.format(p_type, self.__get_referenced_entity(schema['$ref'])).strip()
+        parent_type = '{} {}'.format(p_type, self.__get_referenced_entity(schema[Constants.D_REF])).strip()
         if self.__should_be_suppressed(parent_type):
             parent_type = '{} (nested structure, follow link for details)'.format(parent_type)
+            self.__description_in_context_push(ref_schema.get(Constants.DESCRIPTION, ''))
             self.__add_property_info(all_properties, cumulative_name, parent_type, parent_type, required, ref_schema,
                                      is_italic=True)
         else:
             self.__process_schema(ref_schema, cumulative_name, all_properties, parent_type, required=required)
+        self.__description_in_context_pop()
 
     def __process_schema_of(self, all_properties, cumulative_name, parent_type, required, schema):
         for what_of in ['allOf', 'anyOf', 'oneOf']:
@@ -423,25 +439,26 @@ class Report(object):
 
     def __process_schema_properties(self, all_properties, cumulative_name, parent_type, schema):
         required = schema.get('required', None)
-        self.description_in_context = None  # reset, this is a new object
-        for key, value in schema['properties'].items():
+        self.description_in_context = list()  # reset, this is a new object
+        for key, value in schema[Constants.PROPERTIES].items():
             p_name = self.__make_cumulative_name(cumulative_name, key)
             self.__process_schema(value, p_name, all_properties, parent_type, required=required)
+            self.__description_in_context_pop()
 
     def __process_schema_proposal(self, schema, cumulative_name, parent_type, parent_schema=None,
                                   required=None, counter=0):
         if isinstance(schema, dict):
-            if 'properties' in schema:
+            if Constants.PROPERTIES in schema:
                 self.__process_schema_proposal_properties(cumulative_name, schema)
             elif Constants.TYPE in schema or 'const' in schema:
                 self.__process_schema_proposal_type(cumulative_name, parent_schema, parent_type,
                                                     required, schema, counter)
             elif 'allOf' in schema or 'oneOf' in schema or 'anyOf' in schema:
                 self.__process_schema_proposal_of(cumulative_name, parent_type, required, schema)
-            elif '$ref' in schema:
-                ref_schema = self.__get_referenced_schema(schema['$ref'])
+            elif Constants.D_REF in schema:
+                ref_schema = self.__get_referenced_schema(schema[Constants.D_REF])
                 if ref_schema is not None:
-                    parent_type = self.__get_referenced_entity(schema['$ref'])
+                    parent_type = self.__get_referenced_entity(schema[Constants.D_REF])
                     self.__add_proposal_row(counter, cumulative_name, parent_schema, parent_type, required, schema)
 
     def __process_schema_proposal_of(self, cumulative_name, parent_type, required, schema):
@@ -484,7 +501,7 @@ class Report(object):
             parent_type = self.CONTEXT
         else:
             parent_type = parts[-1].replace('[]', '')
-        for key, value in schema['properties'].items():
+        for key, value in schema[Constants.PROPERTIES].items():
             p_name = self.__make_cumulative_name(cumulative_name, key)
             counter += 1
             self.__process_schema_proposal(value, p_name, parent_type,
@@ -631,8 +648,8 @@ class Report(object):
             info[pp] = json.dumps(schema[pp])
         elif pp == Constants.TYPE and 'enum' in schema:
             Report.__set_info_enum(info, schema)
-        elif pp == Constants.DESCRIPTION and self.description_in_context is not None:
-            info[pp] = self.description_in_context
+        elif pp == Constants.DESCRIPTION:  # and len(self.description_in_context) > 0:
+            info[pp] = ' Fragment Description: '.join(self.__description_in_context_cleaned())
         else:
             info[pp] = schema[pp]
 
