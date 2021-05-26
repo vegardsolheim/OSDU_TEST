@@ -12,7 +12,7 @@
       "type": "object",
       "properties": {
         "BasinID": {
-          "description": "A system generated unique identifier.",
+          "description": "DEPRECATED: replaced by system property 'id'. A system generated unique identifier.",
           "type": "string"
         },
         "BasinName": {

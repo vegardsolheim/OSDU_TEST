@@ -179,6 +179,7 @@
   "osdu:wks:reference-data--VerticalMeasurementSource:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--VerticalMeasurementType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--WellInterestType:1.0.0": "DEVELOPMENT",
+  "osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--WordFormatType:1.0.0": "DEVELOPMENT",
   "osdu:wks:type--Type:1.0.0": "DEVELOPMENT",
@@ -200,6 +201,7 @@
   "osdu:wks:work-product-component--TubularUmbilical:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--VelocityModeling:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellLog:1.0.0": "DEVELOPMENT",
+  "osdu:wks:work-product-component--WellLog:1.1.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": "DEVELOPMENT",
   "schema-namespace:source-context:entity-type:0.0.0": "DEVELOPMENT"

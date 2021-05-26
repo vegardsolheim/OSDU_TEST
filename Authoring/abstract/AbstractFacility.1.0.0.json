@@ -10,7 +10,7 @@
       "type": "string"
     },
     "FacilityTypeID": {
-      "description": "The definition of a kind of capability to perform a business function or a service.",
+      "description": "DEPRECATED: replaced by system property 'id'. The definition of a kind of capability to perform a business function or a service.",
       "type": "string",
       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FacilityType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
