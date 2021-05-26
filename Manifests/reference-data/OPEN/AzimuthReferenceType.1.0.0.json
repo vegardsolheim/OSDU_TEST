@@ -25,17 +25,17 @@
         "NameAlias": [
           {
             "AliasName": "Geographic North",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:StandardIdentifier:"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:CommonName:"
           },
           {
             "AliasName": "TN",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Acronym:"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
           }
         ],
         "Description": "True North (also called geodetic north) is the direction along Earth's surface towards the geographic North Pole or True North Pole.",
         "Code": "TrueNorth",
         "ID": "TrueNorth",
-        "Source": "Workbook Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -62,17 +62,17 @@
         "NameAlias": [
           {
             "AliasName": "Map North",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:StandardIdentifier:"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:CommonName:"
           },
           {
             "AliasName": "GN",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Acronym:"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
           }
         ],
         "Description": "Grid north (GN) is a navigational term referring to the direction northwards along the grid lines of a map projection.",
         "Code": "GridNorth",
         "ID": "GridNorth",
-        "Source": "Workbook Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -99,17 +99,17 @@
         "NameAlias": [
           {
             "AliasName": "MagN",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Acronym:"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
           },
           {
             "AliasName": "MagNorth",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Acronym:"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
           }
         ],
         "Description": "Magnetic North depends on location and time. North is aligned with the direction in which the compass needle points.",
         "Code": "MagneticNorth",
         "ID": "MagneticNorth",
-        "Source": "Workbook Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA a087c15b."
       }
     }
   ]

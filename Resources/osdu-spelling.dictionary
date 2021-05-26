@@ -459,6 +459,7 @@ anatase
 anch
 anco
 andergauge
+anderdrift
 andorra
 anec
 anelasticity
@@ -1127,10 +1128,12 @@ bfv
 bfvt
 bg
 bgas
+bggm
 bgic
 bgis
 bgn
 bgr
+bgt
 bgtx
 bh
 bha
@@ -1865,6 +1868,7 @@ cgg
 cghph
 cgn
 cgr
+cgrf
 cgrs
 cgs
 cgsa
@@ -4447,6 +4451,7 @@ fep
 ferc
 ferd
 ferr
+ferranti
 ferrq
 feti
 fetr
@@ -5034,6 +5039,7 @@ gasr
 gasrho
 gatc
 gatm
+gb
 gbad
 gbfd
 gbnd
@@ -5174,6 +5180,7 @@ gmlon
 gmod
 gmodyx
 gmodzx
+gms
 gmsg
 gmsp
 gmt
@@ -5365,6 +5372,7 @@ gsmp
 gsodgt
 gsodimg
 gspp
+gss
 gssb
 gssn
 gst
@@ -5422,6 +5430,7 @@ gx
 gxpl
 gyd
 gyps
+gyrocompass
 gyy
 gz
 h
@@ -5494,6 +5503,7 @@ hdc
 hdcn
 hdeb
 hdev
+hdgm
 hdi
 hdia
 hdif
@@ -5799,6 +5809,7 @@ hrdd
 hrdu
 hreu
 hrf
+hrgm
 hrhl
 hrho
 hri
@@ -6096,6 +6107,7 @@ ighs
 igls
 igmt
 igne
+igrf
 igrh
 igrs
 igsumlist
@@ -6110,6 +6122,7 @@ iiax
 iibc
 iid
 iidx
+iifr
 iir
 iird
 iirm
@@ -6353,6 +6366,7 @@ isbd
 isbn
 isbs
 isbsw
+iscwsa
 isdc
 isdg
 isf
@@ -6965,7 +6979,9 @@ lrat
 lrbpres
 lrco
 lrd
+lrg
 lrgb
+lrgm
 lrop
 lrqi
 lrt
@@ -7453,6 +7469,7 @@ mmof
 mmol
 mmrk
 mmrpm
+mms
 mmt
 mmth
 mmtt
@@ -7658,6 +7675,7 @@ mspf
 mspi
 mspp
 msps
+mss
 mssp
 mssw
 mst
@@ -7762,6 +7780,7 @@ mvdol
 mvel
 mvelc
 mvf
+mvhd
 mvlvsta
 mvoc
 mvot
@@ -7769,6 +7788,7 @@ mvp
 mvr
 mvrpm
 mvs
+mvsd
 mw
 mwat
 mwc
@@ -8096,6 +8116,7 @@ nltv
 nm
 nmca
 nmcb
+nmdc
 nmix
 nml
 nmlc
@@ -8474,6 +8495,7 @@ ordinal
 ordinally
 orho
 orig
+orit
 oritentation
 ormn
 orms
@@ -8538,6 +8560,7 @@ ovpr
 ovrb
 ovrl
 ovrs
+owsg
 oxf
 oxrf
 oxrl
@@ -12237,6 +12260,7 @@ srf
 srfa
 srfp
 srft
+srgm
 srgr
 srhb
 srhigh
@@ -12763,6 +12787,7 @@ tdtm
 tdtp
 tedt
 telc
+teledrift
 tempa
 temparature
 tempavg
@@ -12895,6 +12920,7 @@ theorical
 thermochemical
 thfl
 thfpm
+thh
 thinbed
 thk
 thkd
@@ -13080,6 +13106,7 @@ tortuosity
 torvib
 tosl
 totc
+totco
 totg
 totgas
 toth
@@ -14142,6 +14169,7 @@ wdsp
 wellbore
 wellbores
 welleye
+wellpath
 wellset
 wellsite
 wetea
@@ -14240,6 +14268,7 @@ wmg
 wmgt
 wmh
 wml
+wmm
 wmn
 wmon
 wmscr
@@ -14623,6 +14652,7 @@ yy
 yyai
 yyar
 yymmdd
+yyyy
 yz
 yzai
 yzar
