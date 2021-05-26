@@ -58,10 +58,13 @@ class ProposalSheet(object):
                     if cell.value in ProposalConstants.HDR_PRP:
                         self.headers_prp[cell.value] = cell.column
             elif row_no > ProposalConstants.HDR_PRP_ROW:
-                self.approval_state = self.sheet.cell(ProposalConstants.HDR_OBJ_ROW + 1, self.headers_prp[
-                    ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_STS]]).value
-                if not self.approval_state:
-                    self.approval_state = self.NO_STATE
+                if len(self.headers_prp) > 0:
+                    self.approval_state = self.sheet.cell(ProposalConstants.HDR_OBJ_ROW + 1, self.headers_prp[
+                        ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_STS]]).value
+                    if not self.approval_state:
+                        self.approval_state = self.NO_STATE
+                else:
+                    Logger.log_error_or_warning('Error: Proposal workbook does not follow the template.')
                 return
 
     def __read_entity_properties(self):
