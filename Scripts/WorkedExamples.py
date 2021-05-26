@@ -78,9 +78,10 @@ class WorkedExamples(object):
 
     @staticmethod
     def __get_readme_title(md_path: str) -> str:
-        with open(md_path) as f:
-            content = f.readlines()
-        for line in content:
-            if line.startswith('#'):
-                return line[1:].strip()
+        if os.path.isfile(md_path):
+            with open(md_path) as f:
+                content = f.readlines()
+            for line in content:
+                if line.startswith('#'):
+                    return line[1:].strip()
         return ''
