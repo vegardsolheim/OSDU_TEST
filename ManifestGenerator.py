@@ -5,7 +5,7 @@ import openpyxl
 import re
 import pathlib
 import urllib
-from typing import Union
+from typing import Union, Tuple
 from git import Repo
 # noinspection PyPackageRequirements
 from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
@@ -224,11 +224,11 @@ class TypeCatalog(object):
 class WorkbookReader(object):
     DEFAULT_HDR = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1',
                    'EffectiveDateTime_1', 'TerminationDateTime_1', 'ID',
-                   'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication', 'Revision']
+                   'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication', 'Revision', 'Action']
     DEFAULT_PRP = ['Name', 'AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID',
                    'EffectiveDateTime', 'TerminationDateTime', 'ID',
                    'InactiveIndicator', 'Description', 'Code', 'AttributionAuthority', 'AttributionPublication',
-                   'AttributionRevision']
+                   'AttributionRevision', 'Action']
     CODE = 9
     ID = 6
     NAME = 0
@@ -328,19 +328,27 @@ class ManifestGenerator(object):
 
     def __create_manifest_records(self, reader: WorkbookReader, file_path: str, sha: str):
         records = list()
+        ids = list()
         n = 2
         for row in reader.table:
             identity = self.__make_id(reader, row, n)
             if identity is not None:
                 n += 1
-            data = self.__create_data_block(row, identity)
-            records.append(self.__create_manifest_record(reader.entity, identity, data, reader.path, sha))
+            if identity is not None:
+                data, add_me = self.__create_data_block(row, identity)
+                if add_me:
+                    records.append(self.__create_manifest_record(reader.entity, identity, data, reader.path, sha))
+                    if identity in ids:
+                        Logger.log_error_or_warning('Error: duplicate id: {}'.format(identity))
+                    else:
+                        ids.append(identity)
         records = self.__swap_placeholders(records)
         self.__save_json(file_path, {'kind': self.MANIFEST_KIND, 'ReferenceData': records})
 
     @staticmethod
-    def __create_data_block(row: dict, identity: str) -> dict:
+    def __create_data_block(row: dict, identity: str) -> Tuple[dict, bool]:
         result = dict()
+        add_me = True
         for key, value in row.items():
             if key not in Constants.EXCLUDED_COLUMNS:
                 if Constants.ARRAY in key:
@@ -351,9 +359,11 @@ class ManifestGenerator(object):
                     result[ManifestGenerator.NAME_ALIAS] = aliases
                 else:
                     ManifestGenerator.__add_nested_value(result, key, value)
+            elif key == Constants.EXCLUDED_COLUMNS[0] and value == 'Skip':
+                add_me = False
         ManifestGenerator.__consolidate(result, identity)
         ManifestGenerator.__check_spelling(result)
-        return result
+        return result, add_me
 
     @staticmethod
     def __add_nested_value(result: dict, key: str, value):
