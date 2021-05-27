@@ -56,7 +56,7 @@
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
-    "ParentPropertyTypeID": "namespace:reference-data--PropertyType:a48c9c25-1e3a-43c8-be6a-044224cc69cb:",
+    "ParentPropertyTypeID": "namespace:reference-data--PropertyType:SomeUniquePropertyTypeID:",
     "ParentName": "Example Parent Name",
     "UnitQuantityID": "namespace:reference-data--UnitQuantity:1:",
     "ExtensionProperties": {}

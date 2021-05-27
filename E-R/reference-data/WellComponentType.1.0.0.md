@@ -66,24 +66,6 @@ The type of WellComponent, e.g.  WellboreCompletion, WellboreContactInterval, We
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for WellComponentType.1.0.0
-
-
-Status: Authoring
-
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|WellReportingStream|This represents a segmented  stream of fluids to support the allocation and aggregation of volumes.|WellReportingStream|OSDU|
-|WellboreCompletion|An isolated interval in the Wellbore that functions to produce or inject fluids. A Wellbore Completion must be capable of isolating a fluid flow for continuous measurement.|WellboreCompletion|OSDU|
-|WellboreContactInterval|A measured depth range within a Wellbore that is intended to put the Wellbore in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreContactIntervals ranges are always stratigraphically aligned, regardless of type.|WellboreContactInterval|OSDU|
-|WellheadStream|This object represents a flow of fluids through a conduit determined by an installed wellhead configuration.|WellheadStream|OSDU|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # WellComponentType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

@@ -66,23 +66,6 @@ The type of the vertical domain of models, interpretations and representations.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for DomainType.1.0.0
-
-
-Status: Authoring
-
-
-|Name|Description|Code|AttributionAuthority|AttributionPublication|
-|-----|-----|-----|-----|-----|
-|Depth|Indicated that the interpretation contains representations in depth domain - the CRS will define whether data is defined in elevation or depth|Depth|Energistics|From RESQML 2.2 Data Exchange format|
-|Mixed|Indicates that the interpretation can contain representations in both time and depth|Mixed|Energistics|From RESQML 2.2 Data Exchange format|
-|Time|Indicated that the interpretation contains representations in time domain|Time|Energistics|From RESQML 2.2 Data Exchange format|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # DomainType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

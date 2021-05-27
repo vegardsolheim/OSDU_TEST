@@ -66,25 +66,6 @@ Classification of the fluid contact type (free water contact, gas oil contact, g
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for FluidContactType.1.0.0
-
-
-Status: Authoring
-
-
-|Name|Description|Code|AttributionAuthority|AttributionPublication|
-|-----|-----|-----|-----|-----|
-|Free Water Contact|Indicates that the fluid boundary contact is a free water contact.|FreeWaterContact|Energistics|From RESQML 2.2 Data Exchange format|
-|Gas Oil Contact|Indicates that the fluid boundary contact is a gas oil contact.|GasOilContact|Energistics|From RESQML 2.2 Data Exchange format|
-|Gas Water Contact|Indicates that the fluid boundary contact is a gas water contact.|GasWaterContact|Energistics|From RESQML 2.2 Data Exchange format|
-|Oil Water Contact|Indicates that the fluid boundary contact is a oil water contact.|OilWaterContact|Energistics|From RESQML 2.2 Data Exchange format|
-|Seal|Indicates that the fluid boundary contact is a reservoir seal.|Seal|Energistics|From RESQML 2.2 Data Exchange format|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # FluidContactType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

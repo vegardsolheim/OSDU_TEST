@@ -277,7 +277,7 @@
     ],
     "FaultThrowDescriptions": [
       {
-        "FaultThrowTypeID": "namespace:reference-data--FaultThrowType:Reverse:",
+        "FaultThrowTypeID": "namespace:reference-data--FaultThrowType:SomeUniqueFaultThrowTypeID:",
         "MinimumAge": 2,
         "MaximumAge": 2
       }
@@ -288,7 +288,7 @@
     "MeanDip": 12345.6,
     "OlderPossibleAge": 2,
     "YoungerPossibleAge": 2,
-    "DomainTypeID": "namespace:reference-data--DomainType:Time:",
+    "DomainTypeID": "namespace:reference-data--DomainType:SomeUniqueDomainTypeID:",
     "FeatureID": "namespace:work-product-component--LocalBoundaryFeature:LocalBoundaryFeature-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "FeatureTypeID": "namespace:reference-data--FeatureType:Base:",
     "ExtensionProperties": {}

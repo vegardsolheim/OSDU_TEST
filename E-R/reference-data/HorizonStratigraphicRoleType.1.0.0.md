@@ -66,23 +66,6 @@ Describes the horizon stratigraphic role (chronostratigraphic, lithostratigraphi
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for HorizonStratigraphicRoleType.1.0.0
-
-
-Status: Authoring
-
-
-|Name|Code|
-|-----|-----|
-|Biostratigraphic|Biostratigraphic|
-|Chronostratigraphic|Chronostratigraphic|
-|Lithostratigraphic|Lithostratigraphic|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # HorizonStratigraphicRoleType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

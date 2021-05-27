@@ -158,7 +158,6 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "FacilityID": "Example FacilityID",
     "FacilityTypeID": "namespace:reference-data--FacilityType:Well:",
     "FacilityOperators": [
       {
@@ -208,7 +207,7 @@
     "TubularDesignID": "Example Tubular Design Identifier",
     "AssociatedWellComponent": [
       {
-        "WellComponentTypeID": "namespace:reference-data--WellComponentType:WellboreCompletion:",
+        "WellComponentTypeID": "namespace:reference-data--WellComponentType:SomeUniqueWellComponentTypeID:",
         "WellComponentID": "namespace:master-data--IsolatedInterval:SomeUniqueIsolatedIntervalID:"
       }
     ],
