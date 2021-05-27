@@ -40,6 +40,7 @@ class ChangeReport(object):
         self.dependencies = dependencies
         self.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
         self.report_dir = os.path.dirname(self.get_change_report_path())
+        self.report_dir_w_date = os.path.dirname(self.__get_change_report_path_with_date())
         self.__count = 0
         self.__parent_key = ''
         self.baseline_schemas = dict()
@@ -124,7 +125,7 @@ class ChangeReport(object):
         fixed_kind = self.FIXED.format(kind)
         md = e_to_md.find_markdown_for_kind(kind)
         if md is not None:
-            relative_md = pathlib.Path(os.path.relpath(md, self.report_dir)).as_posix()
+            relative_md = pathlib.Path(os.path.relpath(md, self.report_dir_w_date)).as_posix()
             fixed_kind = '&rarr; [{}]({})'.format(fixed_kind, relative_md)
         return fixed_kind
 
