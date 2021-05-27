@@ -15,7 +15,7 @@
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|FacilityID| |string|optional|Facility Id|A system-specified unique identifier of a Facility.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|~~FacilityID~~| |~~string~~|~~optional~~|~~Facility Id~~|~~DEPRECATED: replaced by system property 'id'. A system-specified unique identifier of a Facility.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 |FacilityTypeID &rarr; [FacilityType](../reference-data/FacilityType.1.0.0.md)| |string|optional|Facility Type Id|The definition of a kind of capability to perform a business function or a service.|<code>^[\w\-\.]+:reference-data\-\-FacilityType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FacilityType](../reference-data/FacilityType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_FacilityOperators[]_|_[AbstractFacilityOperator.1.0.0](AbstractFacilityOperator.1.0.0.md)_|_object_|_optional_|_AbstractFacilityOperator_|_The history of operator organizations of the facility. Fragment Description: The organisation that was responsible for a facility at some point in time._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |FacilityOperators[].FacilityOperatorID|[AbstractFacilityOperator.1.0.0](AbstractFacilityOperator.1.0.0.md)|string|optional|Facility Operator ID|Internal, unique identifier for an item 'AbstractFacilityOperator'. This identifier is used by 'AbstractFacility.CurrentOperatorID' and 'AbstractFacility.InitialOperatorID'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -58,13 +58,8 @@
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [InstalledTubular.1.0.0](../master-data/InstalledTubular.1.0.0.md) | allOf | one |
-| Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | allOf | one |
 | Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | allOf | one |
-| Included by | [WellReportingStream.1.0.0](../master-data/WellReportingStream.1.0.0.md) | allOf | one |
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | allOf | one |
-| Included by | [WellboreContactInterval.1.0.0](../master-data/WellboreContactInterval.1.0.0.md) | allOf | one |
-| Included by | [WellheadStream.1.0.0](../master-data/WellheadStream.1.0.0.md) | allOf | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
