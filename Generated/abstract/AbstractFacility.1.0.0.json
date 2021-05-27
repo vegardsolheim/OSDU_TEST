@@ -8,11 +8,11 @@
   "type": "object",
   "properties": {
     "FacilityID": {
-      "description": "A system-specified unique identifier of a Facility.",
+      "description": "DEPRECATED: replaced by system property 'id'. A system-specified unique identifier of a Facility.",
       "type": "string"
     },
     "FacilityTypeID": {
-      "description": "DEPRECATED: replaced by system property 'id'. The definition of a kind of capability to perform a business function or a service.",
+      "description": "The definition of a kind of capability to perform a business function or a service.",
       "type": "string",
       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FacilityType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
