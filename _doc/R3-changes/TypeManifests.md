@@ -58,7 +58,7 @@ are achieved by tagging the authoring schemas with custom extension properties:
 At top-level schema, for example
 ```json
   "x-osdu-governance-authorities": [
-    "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
+    "{{NAMESPACE}}:reference-data--OrganisationType:osdu"
   ],
   "x-osdu-governance-model": "FIXED"
 ```

@@ -1,0 +1,213 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [],
+  "MasterData": [],
+  "Data": {
+    "WorkProduct": {
+      "kind": "osdu:wks:work-product--WorkProduct:1.0.0",
+      "acl": {
+        "owners": [
+          "someone@company.com"
+        ],
+        "viewers": [
+          "someone@company.com"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "Example legaltags"
+        ],
+        "otherRelevantDataCountries": [
+          "US"
+        ]
+      },
+      "meta": [],
+      "data": {
+        "Source": "Equinor",
+        "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+        "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
+        "Components": [
+          "surrogate-key:wpc-1"
+        ],
+        "Name": "ST0202R08-PS_PSDM_FULL_OFFSET_DEPTH",
+        "Description": "ST0202R08-PS_PSDM_FULL_OFFSET_DEPTH.MIG_FIN.POST_STACK.3D.JS-017534.segy"
+      }
+    },
+    "WorkProductComponents": [
+      {
+        "id": "surrogate-key:wpc-1",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.0.0",
+        "acl": {
+          "owners": [
+            "someone@company.com"
+          ],
+          "viewers": [
+            "someone@company.com"
+          ]
+        },
+        "legal": {
+          "legaltags": [
+            "Example legaltags"
+          ],
+          "otherRelevantDataCountries": [
+            "US"
+          ]
+        },
+        "meta": [
+          {
+            "kind": "Unit",
+            "name": "m",
+            "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"USO\"}",
+            "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:m:",
+            "propertyNames": [
+              "StartDepth",
+              "EndDepth",
+              "TraceLength"
+            ]
+          },
+          {
+            "kind": "Unit",
+            "name": "ms",
+            "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"ms\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+            "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:ms:",
+            "propertyNames": [
+              "StartTime",
+              "EndTime"
+            ]
+          },
+          {
+            "kind": "Unit",
+            "name": "m--s",
+            "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"USO\"}",
+            "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:m%2Fs:",
+            "propertyNames": [
+              "ReplacementVelocity"
+            ]
+          }
+        ],
+        "data": {
+          "Source": "Example Data Source",
+          "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
+          "Datasets": [
+            "surrogate-key:file-1"
+          ],
+          "BinGridID": "partition-id:work-product-component--SeismicBinGrid:ExampleSeismicBinGrid-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+          "HorizontalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:BoundCRS:SLB:23031:1613:",
+          "Preferred3DInterpretationSurveyID": "partition-id:master-data--Seismic3DInterpretationSurvey:ExampleSeismic3DInterpretationSurvey:",
+          "Preferred2DInterpretationSurveyID": "partition-id:master-data--Seismic2DInterpretationSurvey:ExampleSeismic2DInterpretationSurvey:",
+          "SeismicAttributeTypeID": "partition-id:reference-data--SeismicAttributeType:ExampleSeismicAttributeType:",
+          "SeismicProcessingStageTypeID": "partition-id:reference-data--SeismicProcessingStageType:ExampleSeismicProcessingStageType:",
+          "PrincipalAcquisitionProjectID": "partition-id:master-data--SeismicAcquisitionSurvey:ST0202R08:",
+          "ProcessingProjectID": "partition-id:master-data--SeismicProcessingProject:ST0202R08:",
+          "PreferredInterpretationProjectID": "partition-id:master-data--SeismicInterpretationProject:ST0202R08:",
+          "SeismicTraceDataDimensionalityTypeID": "partition-id:reference-data--SeismicTraceDataDimensionalityType:3D:",
+          "SeismicMigrationTypeID": "partition-id:reference-data--SeismicMigrationType:PSDM-Kirch:",
+          "SeismicStackingTypeID": "partition-id:reference-data--SeismicStackingType:Full:",
+          "SeismicFilteringTypeID": "partition-id:reference-data--SeismicFilteringType:Taup:",
+          "Phase": "0",
+          "Polarity": "Normal",
+          "Difference": false,
+          "StartTime": 0.0,
+          "EndTime": 10200.0,
+          "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DepthMigratedDepth:",
+          "ReplacementVelocity": 12345.6,
+          "ShiftApplied": 12345.6,
+          "Precision": {
+            "WordFormat": "partition-id:reference-data--WordFormatType:IEEE_FLOAT:",
+            "WordWidth": 4
+          },
+          "ProcessingParameters": [
+            {
+              "ProcessingParameterTypeID": "partition-id:reference-data--ProcessingParameterType:ExampleProcessingParameterType:",
+              "ProcessingParameterValue": "Example ProcessingParameterValue"
+            }
+          ],
+          "SeismicWaveTypeID": "partition-id:reference-data--SeismicWaveType:ExampleSeismicWaveType:",
+          "ExtensionProperties": {}
+        }
+      }
+    ],
+    "Datasets": [
+      {
+        "id": "surrogate-key:file-1",
+        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.0.0",
+        "acl": {
+          "owners": [
+            "someone@company.com"
+          ],
+          "viewers": [
+            "someone@company.com"
+          ]
+        },
+        "legal": {
+          "legaltags": [
+            "Example legaltags"
+          ],
+          "otherRelevantDataCountries": [
+            "US"
+          ]
+        },
+        "data": {
+          "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
+          "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
+          "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
+          "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+          "Source": "Example Data Source",
+          "Name": "Dataset X221/15",
+          "Description": "As originally delivered by ACME.com.",
+          "TotalSize": "13245217273",
+          "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:SEG.SEG-Y.Rev0:",
+          "Endian": "BIG",
+          "DatasetProperties": {
+            "FileCollectionPath": "s3://default_bucket/opendes/data/vds-dataset/",
+            "IndexFilePath": "s3://default_bucket/opendes/data/vds-dataset/vds-dataset.index",
+            "FileSourceInfos": [
+              {
+                "FileSource": "s3://default_bucket/opendes/data/vds-dataset/vds-file-1",
+                "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/vds-file-1",
+                "Name": "vds-file-1",
+                "FileSize": "439452464"
+              },
+              {
+                "FileSource": "s3://default_bucket/opendes/data/vds-dataset/vds-file-2",
+                "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/vds-file-2",
+                "Name": "vds-file-2",
+                "FileSize": "433645463"
+              }
+            ],
+            "Checksum": "d41d8cd98f00b204e9800998ecf8427e"
+          },
+          "VectorHeaderMapping": [
+            {
+              "KeyName": "partition-id:reference-data--HeaderKeyName:INLINE:",
+              "WordFormat": "partition-id:reference-data--WordFormatType:INT32:",
+              "WordWidth": 4,
+              "Position": 189,
+              "ScalarIndicator": "NOSCALE"
+            },
+            {
+              "KeyName": "partition-id:reference-data--HeaderKeyName:XLINE:",
+              "WordFormat": "partition-id:reference-data--WordFormatType:INT32:",
+              "WordWidth": 4,
+              "Position": 193,
+              "ScalarIndicator": "NOSCALE"
+            },
+            {
+              "KeyName": "partition-id:reference-data--HeaderKeyName:CDPY:",
+              "WordFormat": "partition-id:reference-data--WordFormatType:UINT:",
+              "WordWidth": 4,
+              "Position": 181
+            },
+            {
+              "KeyName": "partition-id:reference-data--HeaderKeyName:CDPX:",
+              "WordFormat": "partition-id:reference-data--WordFormatType:UINT:",
+              "WordWidth": 4,
+              "Position": 185
+            }
+          ],
+          "ExtensionProperties": {}
+        }
+      }
+    ]
+  }
+}

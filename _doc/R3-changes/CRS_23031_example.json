@@ -1,6 +1,6 @@
 [
   {
-    "id": "namespace:reference-data/CoordinateReferenceSystem:ProjectedCRS.EPSG.23031:",
+    "id": "namespace:reference-data--CoordinateReferenceSystem:ProjectedCRS.EPSG.23031:",
     "data": {
       "NameSpace": "EPSG",
       "CoordinateReferenceSystemType": "ProjectedCRS",
@@ -19,7 +19,7 @@
           "Code": 4230
         },
         "Name": "ED50",
-        "BaseCRSID": "namespace:reference-data/CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:"
+        "BaseCRSID": "namespace:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:"
       },
       "Projection": {
         "AuthorityCode": {
@@ -82,7 +82,7 @@
           "Code": 4400
         },
         "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.",
-        "HorizontalAxisUnitID": "namespace:reference-data/UnitOfMeasure::m"
+        "HorizontalAxisUnitID": "namespace:reference-data--UnitOfMeasure:m:"
       },
       "NameAlias": [
         {

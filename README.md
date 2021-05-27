@@ -33,29 +33,10 @@ The sequence follows the typical workflow or activity sequence.
 1. **[Templates](./Templates)** contain schema fragments, which are used to
    generate schemas. 
  
- ## Scripts
-1. [ProposalGenerator.py](./_doc/ProposalGenerator.md) to create new entity schemas 
-   proposal workbooks for the base types.
-1. [OsduSchemaComposer.py](./_doc/OsduSchemaComposer.md) processed the authored schema fragments 
-   to final consumable schemas in the [Generated](./Generated) folder. It also produces 
-   * a record of the internal dependencies and relationships in
-     [DependenciesAndRelationships](E-R/DependenciesAndRelationships.json).
-   * a [Change Report](E-R/ChangeReport.md), provided there is a local git clone of the [Community 
-     schema repository](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master) 
-     acting as the reference for the 'current production version'. The environment 
-     `COMMUNITY_SCHEMA_REPO` must refer to this local path for the Change Report to be generated.
-1. [Examples.py](./_doc/Examples.md) creates auto-generated example records. 
-   If the environment `REFERENCE_VALUES_REPO` points to a local git clone of the [reference value 
-   repository](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/tree/master) 
-   reference values defined in the manifests will be used (typically the first record `id`).
-   the example records, as well as the reference value manifests are subjected to schema validation.
-1. [ErAnalyzer.py](./_doc/ErAnalyzer.md) generates E-R diagrams and human-readable documentation 
-   (markdown) based on the [DependenciesAndRelationships](E-R/DependenciesAndRelationships.json) 
-   and on the generated schemas. The table of [documented entities is here](./E-R/README.md).
-   If the environment `REFERENCE_VALUES_REPO` points to a local git clone of the [reference value 
-   repository](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/tree/master) 
-   the values are reported (up to 100 items) with the reference data.
+## Scripts
+For the set-up of a development environment and documentation of the scripts, 
+please refer to the [README.md](./_doc/README.md) .
  
- ## Documentation
- The list of all known entities can be found in this [README](./E-R/README.md).
- The entities are hyperlinked individual markdown documentations and E-R diagrams.
+## Schema Documentation
+The list of all known entities can be found in this [README](./E-R/README.md).
+The entities are hyperlinked individual markdown documentations and E-R diagrams.
