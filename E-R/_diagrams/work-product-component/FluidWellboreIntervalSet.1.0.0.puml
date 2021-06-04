@@ -6,6 +6,7 @@ skinparam class {
     BackgroundColor<<reference-data>> Turquoise
     BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
     BackgroundColor<<ReferenceType>> LightSkyBlue
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
@@ -163,18 +164,13 @@ class "FluidWellboreIntervalSet" <<work-product-component>>
    "WellboreContactInterval" *-- "1" "AbstractMaster" : "allOf"
    "WellboreContactInterval" *-- "1" "AbstractFacility" : "allOf"
    "WellboreContactInterval" --> "1" "Wellbore" : "WellboreID"
-   class "WellboreCompletion" <<master-data>>
-   "WellboreContactInterval" --> "*" "WellboreCompletion" : "WellboreCompletionID"
-   "WellboreCompletion" *-- "1" "AbstractMaster" : "allOf"
-   "WellboreCompletion" *-- "1" "AbstractFacility" : "allOf"
-   "WellboreCompletion" --> "1" "Wellbore" : "WellboreCompletionID"
-   "WellboreCompletion" --> "1" "Wellbore" : "WellboreID"
-   "WellboreCompletion" --> "1" "Wellbore" : "VerticalMeasurementID"
-   abstract class "AbstractPoint" <<abstract>>
-   "WellboreCompletion" *-- "1" "AbstractPoint" : "WellboreCompletionTopPoint"
-   "AbstractPoint" *-- "1" "AbstractSpatialLocation" : "GeographicPointLocation"
-   "AbstractPoint" *-- "1" "AbstractSpatialLocation" : "ProjectedPointLocation"
-   "WellboreCompletion" *-- "1" "AbstractPoint" : "WellboreCompletionBottomPoint"
+   class "IsolatedInterval" <<master-data>>
+   "WellboreContactInterval" --> "*" "IsolatedInterval" : "WellboreCompletionID"
+   "IsolatedInterval" *-- "1" "AbstractMaster" : "allOf"
+   "IsolatedInterval" *-- "1" "AbstractFacility" : "allOf"
+   "IsolatedInterval" --> "1" "Wellbore" : "IsolatedIntervalID"
+   "IsolatedInterval" --> "1" "Wellbore" : "WellboreID"
+   "IsolatedInterval" --> "1" "Wellbore" : "VerticalMeasurementID"
    "WellboreContactInterval" --> "1" "Wellbore" : "VerticalMeasurementID"
    class "WellheadStream" <<master-data>>
    "AbstractAssociatedWellComponent" --> "1" "WellheadStream" : "WellComponentID"
@@ -186,7 +182,7 @@ class "FluidWellboreIntervalSet" <<work-product-component>>
    "WellReportingStream" *-- "1" "AbstractMaster" : "allOf"
    "WellReportingStream" *-- "1" "AbstractFacility" : "allOf"
    "WellReportingStream" --> "1" "Well" : "WellID"
-   "AbstractAssociatedWellComponent" --> "1" "WellboreCompletion" : "WellComponentID"
+   "AbstractAssociatedWellComponent" --> "1" "IsolatedInterval" : "WellComponentID"
    "FluidWellboreIntervalSet" *-- "1" "AbstractWPCGroupType" : "allOf"
    "FluidWellboreIntervalSet" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "FluidWellboreIntervalSet" --> "1" "Wellbore" : "WellboreID"

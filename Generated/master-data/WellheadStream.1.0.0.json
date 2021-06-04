@@ -106,7 +106,6 @@
               "type": "string",
               "title": "WellheadStreamID",
               "description": "Business natural key or code of the Wellheadstream",
-              "x-osdu-skip-indexing": true,
               "x-osdu-attribution-authority": "PPDM",
               "x-osdu-attribution-publication": "PPDM WIAW",
               "x-osdu-attribution-revision": 2.4
@@ -115,7 +114,6 @@
               "type": "string",
               "title": "WellID",
               "description": "Business natural key or code of the Well to which this record belongs",
-              "x-osdu-skip-indexing": true,
               "x-osdu-attribution-authority": "OSDU",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
@@ -129,7 +127,6 @@
               "type": "string",
               "title": "ConduitType",
               "description": "The type of installed equipment channel through which this stream flows.",
-              "x-osdu-skip-indexing": true,
               "x-osdu-attribution-authority": "PPDM",
               "x-osdu-attribution-publication": "PPDM WIAW",
               "x-osdu-attribution-revision": 2.4
@@ -138,7 +135,6 @@
               "type": "string",
               "title": "ExistenceKind",
               "description": "A reference value that describes the state of existence in the lifecycle of the entity. For example: Planned, Predicted, Required, Simulated, and Actual.",
-              "x-osdu-skip-indexing": true,
               "x-osdu-attribution-authority": "PPDM",
               "x-osdu-attribution-publication": "PPDM WIAW",
               "x-osdu-attribution-revision": 2.4
@@ -147,7 +143,6 @@
               "type": "string",
               "title": "StreamFunction",
               "description": "Indicates the utilization of the flow string in the transmission of fluids in and out of the subsurface, as \"Producer\", \"Injector\", \"Producer/Injector\", \"Observation\"",
-              "x-osdu-skip-indexing": true,
               "x-osdu-attribution-authority": "PPDM",
               "x-osdu-attribution-publication": "PPDM WIAW",
               "x-osdu-attribution-revision": 2.4
@@ -156,7 +151,6 @@
               "type": "string",
               "title": "StreamType",
               "description": "Indicates the specific fluid type conveyed by the Stream Function; e.g. OP for Oil Producer, WI for Water Injector",
-              "x-osdu-skip-indexing": true,
               "x-osdu-attribution-authority": "PPDM",
               "x-osdu-attribution-publication": "PPDM WIAW",
               "x-osdu-attribution-revision": 2.4
@@ -165,7 +159,6 @@
               "type": "string",
               "title": "OperationMethod",
               "description": "Refers to the lift method installed to produce hydrocarbons and water from this flow string.",
-              "x-osdu-skip-indexing": true,
               "x-osdu-attribution-authority": "PPDM",
               "x-osdu-attribution-publication": "PPDM WIAW",
               "x-osdu-attribution-revision": 2.4
@@ -174,7 +167,6 @@
               "type": "string",
               "title": "PumpType",
               "description": "refers to a specific kind of apparatus installed above or below the surface, to propel the extraction of fluids (hydrocarbons and water) from Producing Wells.",
-              "x-osdu-skip-indexing": true,
               "x-osdu-attribution-authority": "PPDM",
               "x-osdu-attribution-publication": "PPDM WIAW",
               "x-osdu-attribution-revision": 2.4

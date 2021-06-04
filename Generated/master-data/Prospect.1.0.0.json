@@ -102,7 +102,7 @@
             "ProspectID": {
               "type": "string",
               "title": "Prospect ID",
-              "description": "System generated unique identifier for a Prospect."
+              "description": "DEPRECATED: replaced by system property 'id'.  System generated unique identifier for a Prospect."
             },
             "ProspectName": {
               "type": "string",

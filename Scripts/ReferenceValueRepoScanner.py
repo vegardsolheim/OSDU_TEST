@@ -1,0 +1,68 @@
+import os
+import copy
+
+from Scripts.Constants import Constants
+from Scripts.Utility import Utility
+from Scripts.Logger import Logger
+
+
+class ReferenceValueRepoScanner(object):
+    def __init__(self, priority_list: list):
+        self.books = dict()
+        self.type_catalog = dict()
+        if Constants.REFERENCE_VALUES_REPO is not None:
+            self.type_catalog = self.__load_type_catalog()
+            folders = list()
+            for item in priority_list:
+                folders.append([item.strip()])
+            for folder in reversed(folders):
+                files = Utility.find_files(folder, Constants.REFERENCE_VALUES_REPO,
+                                           search_expression='*' + Constants.EXCEL_EXTENSION)
+                for file in files:
+                    entity = os.path.splitext(os.path.basename(file))[0]
+                    self.books[entity] = file
+        else:
+            Logger.log_error_or_warning('Warning: Environment setting "REFERENCE_VALUES_REPO" to connect to the '
+                                        'reference-data repository is missing ')
+
+    @staticmethod
+    def __load_type_catalog() -> dict:
+        folders = copy.deepcopy(Constants.MANIFESTS_FOLDER)
+        folders.append(Constants.TYPE)
+        search = Constants.TYPE_MANIFESTS.format('Type*')
+        result = Utility.find_files(Constants.MANIFESTS_FOLDER, Constants.REFERENCE_VALUES_REPO, search)
+        catalog = dict()
+        if len(result) > 0:
+            path = list(reversed(result))[0]
+            catalog = dict()
+            raw_catalog = Utility.load_json(path)
+            for item in raw_catalog.get(Constants.MANIFEST_REF_DATA):
+                data = item.get(Constants.SYS_DATA, dict())
+                name = data.get('Name', '')
+                if Constants.skip_this(name):
+                    continue
+                key = data.get('SchemaKind', None)
+                if key:
+                    g_a = data.get('GovernanceAuthorities', [])
+                    for i, aut in enumerate(g_a):
+                        g_a[i] = aut.replace(Constants.MANIFEST_SRN_NAMESPACE,
+                                             Constants.DEFAULT_SRN_NAMESPACE)
+                    catalog[key] = data
+        return catalog
+
+    def find_reference_value_workbook(self, entity: str) -> str:
+        if entity in self.books:
+            return self.books[entity]
+        return ''
+
+    def find_type_catalog_entry(self, kind: str) -> dict:
+        if kind == 'ns:wks:None:0.0.0':
+            return dict()
+        catalog_item = self.type_catalog.get(kind)
+        if catalog_item is not None:
+            return catalog_item
+        search = ':'.join(kind.split(':')[:3])
+        for k, item in self.type_catalog.items():
+            if k.startswith(search):
+                return item
+        return dict()

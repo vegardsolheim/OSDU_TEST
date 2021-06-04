@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0",
   "title": "StratigraphicWellboreIntervalSet",
-  "description": "Define the stratigraphy or fluid along the wellbore based on markers  (defined in one or several marker sets)",
+  "description": "Define the stratigraphy along the wellbore based on markers  (defined in one or several marker sets)",
   "type": "object",
   "properties": {
     "id": {

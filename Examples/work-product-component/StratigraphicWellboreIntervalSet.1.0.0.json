@@ -283,8 +283,8 @@
         "BaseMarkerMD": 12345.6,
         "AssociatedWellComponents": [
           {
-            "WellComponentTypeID": "namespace:reference-data--WellComponentType:WellboreCompletion:",
-            "WellComponentID": "namespace:master-data--WellboreCompletion:SomeUniqueWellboreCompletionID:"
+            "WellComponentTypeID": "namespace:reference-data--WellComponentType:SomeUniqueWellComponentTypeID:",
+            "WellComponentID": "namespace:master-data--IsolatedInterval:SomeUniqueIsolatedIntervalID:"
           }
         ]
       }

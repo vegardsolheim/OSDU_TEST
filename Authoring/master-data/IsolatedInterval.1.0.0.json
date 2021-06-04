@@ -1,10 +1,10 @@
 {
   "x-osdu-review-status": "NOT APPROVED!",
   "x-osdu-governance-model": "LOCAL",
-  "$id": "https://schema.osdu.opengroup.org/json/master-data/WellboreCompletion.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/IsolatedInterval.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "WellboreCompletion",
-  "description": "An isolated interval in the Wellbore that functions to produce or inject fluids. A Wellbore Completion must be capable of isolating a fluid flow for continuous measurement.",
+  "title": "Isolated Interval",
+  "description": "An isolated interval in the Wellbore that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement.",
   "type": "object",
   "allOf": [
     {
@@ -16,10 +16,10 @@
     {
       "type": "object",
       "properties": {
-        "WellboreCompletionID": {
+        "IsolatedIntervalID": {
           "type": "string",
-          "title": "WellboreCompletionID",
-          "description": "Business natural key or code of the WellboreCompletion to which this record belongs",
+          "title": "IsolatedIntervalID",
+          "description": "Business natural key or code of the IsolatedInterval to which this record belongs",
           "format": "uri",
           "x-osdu-attribution-authority": "OSDU",
           "x-osdu-attribution-revision": "1.0.0",
@@ -36,8 +36,7 @@
         "VerticalMeasurementID": {
           "type": "string",
           "title": "VerticalMeasurementID",
-          "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all marker measured depths of the wellbore intersections set array.",
-          "x-osdu-skip-indexing": true,
+          "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all marker measured depths of the wellbore isolated interval top and bottom md.",
           "x-osdu-attribution-authority": "OSDU",
           "x-osdu-attribution-revision": "evergreen",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
@@ -45,28 +44,27 @@
         "SequenceNumber": {
           "type": "number",
           "title": "SequenceNumber",
-          "description": "The sequential number assigned to a Wellbore Completion in the order it is created in the Wellbore.",
-          "x-osdu-skip-indexing": true
+          "description": "The sequential number assigned to a Isolated Interval in the order it is created in the Wellbore."
         },
-        "WellboreCompletionTopPoint": {
-          "$ref": "../abstract/AbstractPoint.1.0.0.json",
-          "title": "WellboreCompletionTopPoint",
-          "description": "This is the location of the top of the completion through an abstract spatial location.",
+        "TopMD": {
+          "type": "null",
+          "title": "TopMD",
+          "description": "This is the top MD of the top isolated part of the interval",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "Evergreen"
         },
-        "WellboreCompletionBottomPoint": {
-          "$ref": "../abstract/AbstractPoint.1.0.0.json",
-          "title": "WellboreCompletionBottomPoint",
-          "description": "This is the location of the bottom of the completion through an abstract spatial location.",
+        "BaseMD": {
+          "type": "null",
+          "title": "BaseMD",
+          "description": "This is the bottom MD of the top isolated part of the interval",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "Evergreen"
         }
       },
       "required": [
-        "WellboreCompletionID",
+        "IsolatedIntervalID",
         "WellboreID",
         "VerticalMeasurementID"
       ]

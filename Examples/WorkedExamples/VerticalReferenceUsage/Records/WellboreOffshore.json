@@ -1,0 +1,66 @@
+{
+  "id": "partition-id:master-data--Wellbore:WellboreOffshore-1",
+  "kind": "osdu:wks:master-data--Wellbore:1.0.0",
+  "data": {
+    "FacilityTypeID": "partition-id:reference-data--FacilityType:Wellbore:",
+    "WellID": "partition-id:master-data--Well:WellOffshore-1:",
+    "SequenceNumber": 1,
+    "VerticalMeasurements": [
+      {
+        "VerticalMeasurementID": "MSL EPSG:5714",
+        "VerticalMeasurement": 0,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
+      },
+      {
+        "VerticalMeasurementID": "DF 25 m",
+        "VerticalMeasurement": 25.0,
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DL:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalReferenceID": "MSL EPSG:5714"
+      },
+      {
+        "VerticalMeasurementID": "SF 76.5 m",
+        "VerticalMeasurement": 76.5,
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MLS:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalReferenceID": "MSL EPSG:5714"
+      },
+      {
+        "VerticalMeasurementID": "TD TVDVRS",
+        "VerticalMeasurement": 1300.0,
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalReferenceID": "MSL EPSG:5714"
+      },
+      {
+        "VerticalMeasurementID": "TD TVDZDP",
+        "VerticalMeasurement": 1325.0,
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalReferenceID": "DF 25 m"
+      }
+    ]
+  },
+  "acl": {
+    "owners": [
+      "someone@company.com"
+    ],
+    "viewers": [
+      "someone@company.com"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ]
+  }
+}
