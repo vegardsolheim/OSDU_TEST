@@ -179,12 +179,16 @@ class ProposalGenerator(object):
         relations = prp.get(Constants.OSDU_RELATIONSHIP)
         if relations is None:  # this is not a relationship, pattern needs to be merged with example
             pattern = prp.get(Constants.PATTERN)
-            if pattern is not None and example != '':
-                example = {Constants.PATTERN: pattern,
-                           Constants.EXAMPLE: example}
-            elif pattern is not None:
-                example = {Constants.PATTERN: pattern}
-
+            default = prp.get(Constants.DEFAULT)
+            ex = dict()
+            if pattern is not None:
+                ex[Constants.PATTERN] = pattern
+            if default is not None:
+                ex[Constants.DEFAULT] = default
+            if len(ex) > 0:
+                if example != '':
+                    ex[Constants.EXAMPLE] = example
+                example = ex
         if isinstance(example, dict) or isinstance(example, list):
             example = json.dumps(example)
         return example
@@ -208,7 +212,7 @@ class ProposalGenerator(object):
             result[Pgc.REC_IRQ] = 'N'
         indexing_hint = prp.get(Constants.OSDU_INDEXING_TAG)
         if indexing_hint is None:
-            result[Pgc.REC_IDX] = 'N'
+            result[Pgc.REC_IDX] = 'Y'  # default is Yes
         else:
             result[Pgc.REC_IDX] = json.dumps(indexing_hint, separators=(",", ":"))
         derived = prp.get(Constants.OSDU_DERIVED_TAG)
