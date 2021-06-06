@@ -66,7 +66,7 @@ Identify Master and Reference data entities as well as transaction data types (i
 The following matrix shows how the definition of done criteria are completed across the contributing teams within the Data Definitions & Modelling Subcommittee:
 
 ![DDM_organization_matrix_2020-Feb-12](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/wikis/uploads/de9b8d28f6db1c659fc67e9022732ee8/DDM_organization_matrix_2020-Feb-12.png)
-![DDM_organization_matrix_2020-Feb-12](./DDM_organization_matrix_2020-Feb-12.png)
+![DDM_organization_matrix_2020-Feb-12](../../tree/master/.gitlab/issue_templates/DDM_organization_matrix_2020-Feb-12.png)
 
 ### DoD Source Document(s)
 Source document as of 2020-Feb-12:
