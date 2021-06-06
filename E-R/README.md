@@ -37,7 +37,6 @@
 * [AbstractMaster.1.0.0](abstract/AbstractMaster.1.0.0.md)
 * [AbstractMetaItem.1.0.0](abstract/AbstractMetaItem.1.0.0.md)
 * [AbstractPersistableReference.1.0.0](abstract/AbstractPersistableReference.1.0.0.md)
-* [AbstractPoint.1.0.0](abstract/AbstractPoint.1.0.0.md)
 * [AbstractProject.1.0.0](abstract/AbstractProject.1.0.0.md)
 * [AbstractQualityMetric.1.0.0](abstract/AbstractQualityMetric.1.0.0.md)
 * [AbstractReferenceType.1.0.0](abstract/AbstractReferenceType.1.0.0.md)

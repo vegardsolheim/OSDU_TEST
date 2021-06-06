@@ -66,6 +66,25 @@ Description Missing!
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PropertyCategory.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|AttributionPublication|
+|-----|-----|-----|-----|-----|
+|Boolean|Contains boolean values. Seach properties are used to capture a choice between 2 and only 2 possible values/States for each indexable element of a data object. For exemple identifing active indexable elements. A zero value means False everything else means True|Boolean|Energistics|From RESQML 2.0.1 Data Exchange format|
+|Categorical|Contains discrete integer. This type of property is associated either as: an internally stored index to a string through a lookup mapping.|Categorical|Energistics|From RESQML 2.0.1 Data Exchange format|
+|Comment|Contains strings of character. Used to capture comments or annotations associated with a given element type in a data object, for example, including comments on specific location on a well path. |Comment|Energistics|From RESQML 2.0.1 Data Exchange format|
+|Continuous|Contains floating point values; most common type of property used for storing rock or fluid attributes. |Continuous|Energistics|From RESQML 2.0.1 Data Exchange format|
+|Discrete|Contains discrete integer values; typically used to store any type of index. |Discrete|Energistics|From RESQML 2.0.1 Data Exchange format|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PropertyCategory.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

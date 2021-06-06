@@ -66,6 +66,24 @@ The fluid phase present in a geological unit's pore space. Examples: aquifer, ga
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for FluidPhaseType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|AliasName|AliasNameTypeID|DefinitionOrganisationID|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Aquifer|aquifer|IndustryCode|Energistics RESQML 201|Aquifer|Energistics|RESQML|2|
+|Gas Cap|gas cap|IndustryCode|Energistics RESQML 201|GasCap|Energistics|RESQML|2|
+|Oil Column|oil column|IndustryCode|Energistics RESQML 201|OilColumn|Energistics|RESQML|2|
+|Seal|seal|IndustryCode|Energistics RESQML 201|Seal|Energistics|RESQML|2|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # FluidPhaseType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
