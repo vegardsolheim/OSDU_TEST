@@ -395,6 +395,8 @@ class ExampleGenerator(object):
             self.__generate_simple_array(example, key, schema_fragment, [dict()])
             return
         for p_k, value in schema_fragment[Constants.ITEMS][Constants.PROPERTIES].items():
+            if self.__is_deprecated(value):
+                continue
             v_type = self.__get_value_type_format(value)
             k = '{}[].{}'.format(key, p_k)
             if v_type == '':
