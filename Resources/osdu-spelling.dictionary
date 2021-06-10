@@ -76,6 +76,7 @@ absc
 absor
 absoravg
 absorbance
+absorptivity
 absp
 abspf
 abtf
@@ -112,6 +113,7 @@ acfa
 acfc
 acgr
 achiv
+acidizing
 aclzfilt
 acmc
 aco
@@ -185,6 +187,8 @@ adsa
 adsafm
 adsam
 adsax
+adsorbed
+adsorption
 adst
 adstck
 adt
@@ -215,6 +219,7 @@ afec
 afed
 afeo
 affd
+affine
 afid
 afio
 aflg
@@ -367,7 +372,9 @@ alhi
 alhix
 alhiy
 alkalinity
+alkhalifah
 alph
+alphacode
 alpi
 alql
 alqu
@@ -402,6 +409,7 @@ amna
 amnc
 amnth
 amnv
+amott
 ampavg
 ampb
 ampc
@@ -413,6 +421,7 @@ ampl
 amplitudes
 ampmax
 ampmin
+ampmod
 ampn
 ampo
 ampr
@@ -436,8 +445,10 @@ anatase
 anch
 anco
 anderdrift
+andergauge
 andorra
 anec
+anelasticity
 anellipticity
 aneo
 anga
@@ -473,6 +484,7 @@ anp
 anpr
 anr
 ansa
+ansi
 anso
 antennna
 anticline
@@ -590,6 +602,7 @@ arop
 arpm
 arpt
 arra
+arrhenius
 arshlmaxm
 arshlmaxx
 arshltam
@@ -699,6 +712,7 @@ atava
 atavr
 atavs
 atavsh
+atbrad
 atca
 atcav
 atcb
@@ -761,6 +775,7 @@ atnsoc
 atnsor
 atnt
 atod
+atomization
 atoo
 atpe
 atpr
@@ -790,6 +805,7 @@ attmin
 attn
 attogram
 attojoule
+attr
 atts
 atuc
 atup
@@ -963,8 +979,10 @@ barite
 barthélemy
 barycenter
 barytine
+baselap
 baseplate
 baserho
+basicity
 basp
 bata
 batb
@@ -1053,9 +1071,11 @@ bdti
 bdtm
 bdua
 beac
+beachrock
 beaf
 beb
 becquerel
+beggs
 bermudian
 bestfit
 bf
@@ -1079,6 +1099,7 @@ bftl
 bftu
 bfv
 bfvt
+bg
 bgas
 bggm
 bgic
@@ -1102,6 +1123,7 @@ bhcn
 bhcorc
 bhcori
 bhcr
+bhct
 bhcx
 bhcy
 bhd
@@ -1129,6 +1151,7 @@ bhrm
 bhs
 bhsc
 bhsp
+bhst
 bhstr
 bht
 bhta
@@ -1145,7 +1168,9 @@ bicubic
 bidimensional
 bif
 bimodal
+binset
 biot
+bioturbation
 biotx
 bioty
 birr
@@ -1157,6 +1182,7 @@ bitdep
 biteff
 bitres
 bitrun
+bitsaver
 bitsize
 bitwise
 bk
@@ -1169,6 +1195,7 @@ bkrg
 bks
 bkx
 bkz
+bladeface
 blds
 bldt
 blk
@@ -1267,6 +1294,7 @@ brcr
 brcrf
 brd
 breakover
+breccia
 brf
 brh
 brho
@@ -1333,6 +1361,7 @@ bucker
 buffusage
 bufi
 bujqc
+bulkley
 bullnose
 bupr
 buqc
@@ -1381,6 +1410,7 @@ bzd
 c
 caaa
 cablehead
+cacl
 caep
 cagr
 caicos
@@ -1393,9 +1423,11 @@ caldispl
 calds
 caledonia
 calib
+calibrator
 califlag
 callf
 calmu
+calorific
 calpdc
 calpdx
 calpdy
@@ -1421,11 +1453,13 @@ capc
 capla
 caplacanada
 carbonates
+cardinality
 caseid
 caseod
 casethink
 casp
 caspr
+casson
 castf
 casthk
 castpulsewidth
@@ -1618,6 +1652,7 @@ cdmo
 cdn
 cdni
 cdno
+cdp
 cdpd
 cdpf
 cdpi
@@ -1679,10 +1714,12 @@ celp
 cem
 cemc
 cementation
+cementitious
 cemm
 cemo
 cemr
 cemt
+cenelec
 cenfrq
 centang
 centesimal
@@ -1711,6 +1748,7 @@ centiweber
 centoff
 centralising
 centralizer
+centralizers
 centsta
 ceql
 cerex
@@ -1812,15 +1850,18 @@ chcopo
 chcr
 chcu
 chdp
+checkshot
 checksum
 chert
 chf
+chichimeq
 chir
 chisq
 chk
 chke
 chkp
 chlo
+chlorides
 chlorite
 chloroapatite
 chlr
@@ -1832,6 +1873,7 @@ chpo
 chr
 chra
 chrex
+chromiumnickel
 chrp
 chrs
 chsc
@@ -1902,6 +1944,7 @@ ckvk
 ckvl
 cl
 clamper
+clastic
 clausius
 clayey
 clb
@@ -2028,6 +2071,7 @@ cnratio
 cnratios
 cns
 cnt
+cnta
 cntavg
 cntc
 cntcol
@@ -2045,6 +2089,7 @@ cny
 cnz
 coalbed
 coars
+coarsening
 cobi
 cobtm
 cocf
@@ -2053,6 +2098,7 @@ codata
 codc
 codsc
 coef
+coeff
 coeffiecient
 coefs
 cofrac
@@ -2078,6 +2124,7 @@ comoros
 compenent
 compg
 compresibility
+compressibilities
 compressibility
 compressional
 comr
@@ -2088,15 +2135,19 @@ conc
 concatenated
 concentr
 concessionagreement
+concordance
 conductivities
 configurable
+conicity
 conll
 connate
 const
 contbi
 controlmode
 conul
+convolve
 convolved
+convolving
 coord
 copecdr
 copecdx
@@ -2140,6 +2191,7 @@ coryt
 cosr
 coth
 coulomb
+coulombs
 counterion
 counterions
 countrate
@@ -2164,6 +2216,7 @@ cpesuf
 cpfac
 cpfr
 cpgain
+cphi
 cphu
 cpj
 cpji
@@ -2288,12 +2341,14 @@ crni
 crofrac
 crossconveyed
 crosscorrelation
+crossflow
 crossline
 crossplot
 crossvariance
 crpm
 crra
 crs
+crsid
 crss
 crsx
 crth
@@ -2425,6 +2480,7 @@ ctyp
 cuc
 cudc
 cudt
+cullender
 cumcirctime
 cumm
 cumminv
@@ -2559,6 +2615,7 @@ datasource
 datn
 datumelevrec
 datumelevsrc
+datums
 davg
 davgs
 daz
@@ -2727,6 +2784,7 @@ ddy
 deacf
 deadtime
 deba
+debias
 debonding
 decc
 decca
@@ -2761,6 +2819,7 @@ decoloring
 decomissioned
 decomissioning
 deconvolution
+deconvolve
 deconvolved
 decrement
 decs
@@ -2799,11 +2858,13 @@ depa
 depassivation
 depc
 depint
+depositional
 deprecated
 deps
 depthl
 depthlog
 depthlwc
+depthpoint
 depx
 deqf
 derc
@@ -2847,6 +2908,7 @@ dewt
 dexb
 dexp
 dexponent
+dextral
 df
 dfa
 dfac
@@ -2934,6 +2996,7 @@ diagnstic
 diam
 diametral
 diapir
+diastem
 diau
 dickite
 dier
@@ -2957,18 +3020,21 @@ diou
 dioxyde
 dipcolor
 diph
+diploes
 diplog
 dipmeter
 dipq
 dipr
 dipshape
 diptype
+disconformity
 discretisation
 discretized
 discrim
 dismax
 disp
 dispddmob
+dispersivity
 dispffl
 dispfflerr
 dispformprpnt
@@ -2977,12 +3043,15 @@ dispgraderr
 disphyda
 disphydb
 displ
+displaceable
 dispsfmob
 disptemp
+distensive
 distrubution
 dite
 ditr
 divr
+dj
 djf
 djibouti
 dk
@@ -2993,6 +3062,7 @@ dl
 dlbh
 dlg
 dlim
+dlis
 dlk
 dlld
 dlls
@@ -3071,8 +3141,11 @@ doli
 dolomitization
 donm
 dopk
+dowell
 downgoing
 downhole
+downlap
+downthrown
 dows
 doxe
 doz
@@ -3207,6 +3280,8 @@ dril
 drillable
 drillingmanual
 drillpipe
+drillships
+drillstem
 drillstring
 drim
 drit
@@ -3711,6 +3786,7 @@ eigval
 eigvec
 eimp
 einv
+eiu
 eko
 ekob
 ekoc
@@ -3724,6 +3800,7 @@ electromotive
 electronvolt
 elev
 ellipsoid
+ellipticity
 elma
 elmb
 elmc
@@ -3737,6 +3814,7 @@ elth
 ema
 emag
 emb
+embedment
 emc
 emcf
 emcp
@@ -3792,6 +3870,7 @@ enrp
 enrs
 ensi
 entex
+enthalpy
 entp
 enum
 env
@@ -3860,6 +3939,7 @@ epwa
 eqlz
 eqmw
 equalising
+equilibration
 equivalentmeasurement
 erav
 erb
@@ -3874,6 +3954,7 @@ erdrtf
 erdtim
 erea
 erec
+erf
 erfa
 ergs
 erho
@@ -3885,6 +3966,7 @@ ermx
 ernf
 erno
 erom
+erosional
 eroz
 erpo
 errata
@@ -4007,6 +4089,7 @@ eustatius
 eut
 evaltpmpvol
 evap
+evaporitic
 eventd
 eventu
 evlv
@@ -4400,6 +4483,8 @@ fipg
 fird
 firint
 firmwarep
+firoozabadi
+fishneck
 fisp
 fitm
 fitni
@@ -4428,6 +4513,7 @@ fldr
 fldravg
 fldravgbsmp
 flen
+flexhose
 flexural
 flg
 flgf
@@ -4540,6 +4626,7 @@ fomento
 footcandle
 footwall
 forc
+forcheimer
 forearc
 foreland
 forex
@@ -4919,6 +5006,7 @@ gdtmp
 gdts
 gdv
 genv
+geochronologic
 geochronological
 geodesy
 geodip
@@ -4931,6 +5019,7 @@ geomechanical
 geomechanics
 geomechnanics
 geoshare
+geostress
 gete
 gf
 gfbm
@@ -4963,6 +5052,7 @@ ghs
 ghtcps
 ghva
 giax
+giff
 gigaampere
 gigabecquerel
 gigacoulomb
@@ -4987,6 +5077,7 @@ gincl
 gip
 gj
 gl
+glaso
 glau
 glauconite
 glit
@@ -5028,6 +5119,7 @@ goci
 goetite
 gohm
 golu
+gooseneck
 goravg
 goravgbsmp
 gorg
@@ -5041,6 +5133,7 @@ governorate
 gowb
 gp
 gpco
+gpd
 gpit
 gpitf
 gpls
@@ -5052,6 +5145,7 @@ gppt
 gprs
 gps
 gpvr
+gqi
 gr
 graden
 gradfm
@@ -5068,6 +5162,8 @@ gralfm
 gralm
 gralx
 grantor
+granulometric
+granulometry
 graq
 grar
 grarfm
@@ -5075,10 +5171,12 @@ grarm
 grarx
 grasm
 grasx
+graticule
 graufm
 graum
 graux
 gravelpack
+gravimeter
 grax
 grba
 grbc
@@ -5294,6 +5392,7 @@ hcft
 hcgf
 hcgr
 hch
+hcl
 hcmm
 hcmr
 hcmsf
@@ -5362,8 +5461,10 @@ hectosecond
 hend
 henrys
 heptane
+herschel
 herzegovina
 heterogeneity
+hevi
 hexar
 hexarbsmp
 hexdip
@@ -5445,6 +5546,7 @@ hiifc
 hiiff
 hiimr
 hiipo
+hilbert
 himc
 himf
 himfv
@@ -5486,6 +5588,7 @@ hitshi
 hitswi
 hitt
 hitvm
+hj
 hjls
 hkd
 hkl
@@ -5783,8 +5886,10 @@ hydpco
 hydpflcor
 hydpksrc
 hydpres
+hydril
 hydrocarb
 hydrolog
+hydrophilic
 hydroxylapatite
 hydrpres
 hydtelbtemp
@@ -5808,8 +5913,10 @@ hz
 hzmd
 iaab
 iact
+iadc
 iamp
 ians
+iata
 iatt
 iavg
 iavgbsmp
@@ -5892,6 +5999,7 @@ ieeefloat
 ieno
 ienp
 iesd
+iesx
 ietf
 iexpplt
 ifax
@@ -6064,12 +6172,17 @@ insp
 instace
 insulance
 inteq
+interbedded
+intercrystal
 interfacial
+interfault
 intergranular
+interoperability
 interpolated
 interporosity
 interpretaton
 interprofessional
+interwell
 intflorate
 intg
 intid
@@ -6087,6 +6200,7 @@ inverr
 inverrd
 invertibility
 investopedia
+invflat
 invl
 invt
 iod
@@ -6104,6 +6218,7 @@ iphe
 ipip
 ipl
 ipls
+ipr
 iprs
 ipsd
 ipsg
@@ -6179,6 +6294,7 @@ isonic
 isopentane
 isostatic
 isothermal
+isothermally
 isotropy
 ispectplt
 isph
@@ -6314,6 +6430,7 @@ kaol
 kaolinite
 kapi
 kapic
+kappaj
 kapt
 karhunen
 kb
@@ -6418,6 +6535,8 @@ kr
 krad
 krco
 krd
+krg
+kro
 kroc
 krw
 krx
@@ -6427,6 +6546,7 @@ ksdr
 ksea
 ksi
 ksig
+ksph
 kspt
 kt
 ktau
@@ -6441,6 +6561,7 @@ ktra
 kuf
 kuna
 kup
+kurtosis
 kuwaiti
 kv
 kwacha
@@ -6471,6 +6592,7 @@ lagtime
 lak
 laminations
 lamode
+langmuir
 lapath
 lapcur
 lapguid
@@ -6499,6 +6621,7 @@ lbora
 lborm
 lbors
 lbp
+lbs
 lc
 lcal
 lcap
@@ -6549,6 +6672,7 @@ ldt
 ldtl
 ldts
 ldum
+leakoff
 ledn
 lempel
 lempira
@@ -6586,6 +6710,7 @@ lg
 lgain
 lgaok
 lgr
+lgs
 lhch
 lhew
 lhff
@@ -6614,9 +6739,11 @@ lithocolumn
 lithof
 lithofacies
 litholog
+lithologic
 lithology
 lithorop
 lithoset
+lithostratigraphic
 lithostratigraphy
 lithosubset
 lithot
@@ -6831,6 +6958,7 @@ ltemp
 ltempli
 lthk
 ltin
+ltlp
 ltov
 ltrpm
 lts
@@ -6862,6 +6990,7 @@ maer
 magb
 magc
 magd
+magnetization
 magq
 magr
 magtemp
@@ -7143,6 +7272,7 @@ midn
 midpad
 midpoints
 midshore
+mif
 mife
 milimetre
 milliampere
@@ -7306,11 +7436,15 @@ mol
 molarity
 moldova
 moldovan
+molodensky
 monazite
 monel
 monobore
+monophasic
 monople
 monosensor
+monotonic
+monotonically
 monpole
 montenegro
 montmorillonite
@@ -7320,6 +7454,7 @@ mopf
 mossotti
 motorâ
 motv
+mouting
 moveout
 mozambique
 mp
@@ -7339,6 +7474,7 @@ mphs
 mphsa
 mpl
 mpms
+mpoi
 mppd
 mpq
 mpr
@@ -7544,6 +7680,7 @@ murata
 murm
 musc
 musmr
+mutliplier
 mux
 muxfrq
 muxq
@@ -7796,6 +7933,7 @@ negf
 nensum
 neof
 neopentane
+nephelometric
 nerb
 neru
 nesg
@@ -7805,6 +7943,8 @@ neumn
 neumx
 neut
 nevis
+newx
+newz
 nf
 nfbm
 nfc
@@ -7826,6 +7966,7 @@ nfms
 nfmx
 nfp
 nfpi
+nfs
 nfsm
 nfst
 nft
@@ -7924,6 +8065,7 @@ nohm
 nois
 noiser
 noiz
+nolte
 nomthk
 noninvaded
 nonmagnetic
@@ -8000,6 +8142,7 @@ nrejn
 nreser
 nrhb
 nrho
+nrm
 nrng
 nrob
 nrom
@@ -8063,6 +8206,7 @@ ntnp
 ntpu
 nts
 ntsi
+ntu
 nuca
 nuclide
 nulc
@@ -8127,6 +8271,7 @@ ocli
 oclr
 ocol
 ocq
+ocs
 octant
 oddiff
 oddiffcol
@@ -8213,6 +8358,7 @@ olf
 olty
 omani
 omdh
+omegaj
 omf
 omic
 omir
@@ -8224,7 +8370,10 @@ onc
 oncr
 onepetro
 onesb
+onlap
+onlapping
 onv
+onver
 onvo
 opb
 openxmlformats
@@ -8263,7 +8412,9 @@ orpf
 orsn
 orthoclase
 orthorhombic
+ortogonal
 osc
+osdd
 osdu
 osdv
 osf
@@ -8303,10 +8454,13 @@ ovdr
 ovds
 ovel
 ovelc
+overbalance
+overbalanced
 overcut
 overlain
 overpull
 overpulls
+overthrust
 ovf
 ovho
 ovis
@@ -8334,6 +8488,7 @@ paardenkracht
 pab
 pabp
 packerless
+packoff
 pacp
 padb
 padc
@@ -8357,6 +8512,7 @@ paiv
 paivo
 palau
 palcp
+paleozoic
 pamb
 pamc
 pamh
@@ -8467,6 +8623,7 @@ pd
 pdav
 pdazim
 pdazimlo
+pdc
 pdcdl
 pdcls
 pdcss
@@ -8543,10 +8700,13 @@ pept
 peq
 peqe
 perb
+perflength
 perfs
 perh
 perimetral
 permability
+permeabilities
+permeance
 permittee
 permittivity
 permittor
@@ -8560,6 +8720,7 @@ pesi
 petcom
 petrophysical
 petrowiki
+pettijohn
 peue
 peuh
 pex
@@ -8621,6 +8782,7 @@ pgw
 ph
 phab
 phac
+phasings
 phasor
 phc
 phdi
@@ -8656,6 +8818,7 @@ phnl
 phnr
 phop
 phor
+photoactive
 php
 phs
 phsf
@@ -8860,12 +9023,14 @@ poef
 pofr
 pohm
 pohp
+pointbar
 poir
 poirq
 poirx
 poiry
 polyline
 polylines
+polyol
 pomc
 popr
 popv
@@ -9082,12 +9247,15 @@ preamplifier
 preb
 precnum
 predte
+prepensity
 prer
 prerc
 preregulated
+prescale
 presssure
 pressue
 prestack
+pretensioned
 pretest
 pretests
 previsional
@@ -9109,6 +9277,7 @@ primem
 principe
 prinrcpt
 prinrcpterr
+prj
 prls
 prm
 prmb
@@ -9126,6 +9295,7 @@ projcs
 pron
 pronys
 propeff
+proportioning
 proppant
 prototyped
 prou
@@ -9159,6 +9329,7 @@ psdm
 psdn
 psdo
 pseudocritical
+pseudosteady
 psf
 psfl
 psgp
@@ -9550,7 +9721,9 @@ qemme
 qemse
 qemt
 qemu
+qend
 qf
+qfactor
 qfbf
 qfbhc
 qfbi
@@ -9617,6 +9790,7 @@ qhd
 qhdh
 qhdl
 qhp
+qhse
 qia
 qidd
 qild
@@ -9808,6 +9982,7 @@ quadrature
 quadrupole
 quaf
 qualaity
+quantitatively
 quar
 quarrtzdyne
 quartile
@@ -9816,6 +9991,7 @@ quc
 qud
 quetzal
 quicklook
+quiescent
 qul
 qura
 quu
@@ -9871,6 +10047,7 @@ racvsh
 racvsl
 radcen
 radi
+radially
 radians
 radionuclide
 radmon
@@ -9937,6 +10114,7 @@ raygpk
 raygst
 raygw
 raygws
+rayleigh
 raymer
 rayod
 raypath
@@ -10158,6 +10336,8 @@ rdte
 rdv
 rdvp
 rdzr
+reamer
+reamers
 rean
 receivedâ
 receiverd
@@ -10178,14 +10358,17 @@ refcu
 refe
 refl
 reflectance
+reflectivity
 refr
 refri
 refrig
 regex
 regr
 reim
+relaxivity
 releaseâ
 relperm
+remachined
 remu
 renormalized
 repeatability
@@ -10195,6 +10378,7 @@ replinisher
 repn
 rept
 reri
+resampling
 resanis
 resb
 resbase
@@ -10230,6 +10414,7 @@ resv
 resx
 resy
 resz
+retarder
 reti
 retm
 retp
@@ -10309,7 +10494,10 @@ rhba
 rhch
 rhd
 rhdt
+rheogram
+rheological
 rheology
+rheometer
 rhet
 rhf
 rhft
@@ -10387,6 +10575,7 @@ ricxc
 ricxr
 riel
 righeave
+rih
 rild
 rilm
 rils
@@ -10577,6 +10766,7 @@ robr
 robt
 robu
 robx
+rockback
 rodconf
 roddoor
 roddqual
@@ -10966,6 +11156,7 @@ rwes
 rwf
 rwfd
 rwi
+rwp
 rwsp
 rwtp
 rwts
@@ -11057,8 +11248,10 @@ samp
 sampint
 samps
 samx
+sandface
 sandreg
 sandres
+sandstones
 sandtrap
 sanltim
 sanp
@@ -11152,6 +11345,7 @@ sbx
 sby
 sbz
 sc
+scal
 scandium
 scap
 scau
@@ -11170,6 +11364,7 @@ schemas
 schi
 schl
 schlumberger
+schoenberg
 schv
 scl
 scm
@@ -11260,6 +11455,7 @@ sedt
 segam
 segm
 seismogram
+seismostratigraphic
 seld
 semb
 sembalance
@@ -11270,6 +11466,7 @@ sembstep
 sembstrt
 sembtr
 semd
+semisubmersible
 senst
 seq
 seqno
@@ -11444,6 +11641,7 @@ sglo
 sglu
 sgm
 sgma
+sgml
 sgnl
 sgnt
 sgnu
@@ -11521,6 +11719,7 @@ shorthop
 shos
 shotdata
 shotpoint
+shotsequence
 shp
 shpd
 shpf
@@ -11585,6 +11784,7 @@ sili
 silu
 silv
 sincl
+sinusoidal
 sisa
 sitc
 siv
@@ -11594,6 +11794,7 @@ sk
 ske
 skewness
 sklv
+skno
 skx
 sl
 slackoff
@@ -11744,6 +11945,7 @@ solbv
 solmode
 solsenbmcmtemp
 solstate
+solutes
 solv
 somc
 somoni
@@ -11755,6 +11957,8 @@ sonl
 sonr
 sopc
 sorl
+sorm
+sorption
 soundspeed
 soxb
 soxl
@@ -11812,14 +12016,17 @@ spekk
 spep
 sper
 spextrpres
+spf
 spfd
 spff
 spfv
 spgp
+sph
 spha
 sphase
 sphd
 spher
+sphericity
 sphh
 sphi
 sphl
@@ -12184,6 +12391,7 @@ stof
 stoh
 stoneley
 stonely
+storativity
 stotyp
 stov
 stp
@@ -12232,11 +12440,14 @@ stx
 subarray
 subband
 subchf
+subclass
 subcycle
 subdatum
 subducting
 subframe
 subframes
+subgenus
+submodel
 subn
 subns
 subsalt
@@ -12251,6 +12462,7 @@ sumrecsrc
 supercompress
 supercompressibility
 superflow
+supertype
 supv
 surelock
 surfback
@@ -12303,6 +12515,7 @@ swg
 swgp
 swgt
 swld
+swm
 swmfl
 swmfln
 swmfm
@@ -12405,6 +12618,7 @@ tazn
 tb
 tbco
 tbd
+tbg
 tbif
 tbio
 tbit
@@ -12509,6 +12723,7 @@ tengt
 tengx
 tenpk
 tensb
+tensioned
 tensionmeter
 tensity
 tenslower
@@ -12651,6 +12866,7 @@ timv
 tisc
 tist
 tite
+titration
 tiv
 tj
 tjs
@@ -12763,6 +12979,7 @@ tnuu
 tnv
 tnwv
 tobago
+tobin
 todepth
 tofb
 tofd
@@ -12781,6 +12998,7 @@ toolpath
 topd
 topdep
 topdrive
+toplap
 toptvd
 torcr
 torcx
@@ -12864,6 +13082,7 @@ trads
 tradw
 traj
 trak
+transmissibility
 transmittal
 transmittance
 transpressional
@@ -13052,6 +13271,7 @@ ttx
 ttyp
 tubc
 tubext
+tubulars
 tuc
 tucc
 tuffaciousness
@@ -13065,6 +13285,7 @@ tumu
 tuneq
 tura
 turbidite
+turbidity
 turkmenistan
 turt
 turv
@@ -13171,6 +13392,7 @@ uay
 uaz
 ubar
 ubd
+ubho
 ubrb
 ubrw
 ubsk
@@ -13293,6 +13515,7 @@ unaveraged
 unbinned
 uncal
 uncalibrated
+uncemented
 uncert
 unclamped
 unco
@@ -13304,6 +13527,9 @@ uncor
 uncorr
 undelayed
 underbal
+underbalanced
+underflow
+underreamer
 undiscriminated
 undistd
 undl
@@ -13311,6 +13537,7 @@ undn
 undx
 unflagged
 unfr
+unfractured
 ungi
 ungn
 ungx
@@ -13371,6 +13598,7 @@ uprs
 upsd
 upsi
 upsx
+upthrown
 upuf
 urac
 urad
@@ -13430,6 +13658,7 @@ uwat
 uwav
 uwf
 uwfd
+uwi
 uwvf
 uxpl
 uyi
@@ -13443,6 +13672,7 @@ vaamp
 vafv
 valb
 vali
+vallourec
 valt
 valv
 vang
@@ -13566,11 +13796,13 @@ vinjrb
 vinjrc
 vinjrd
 visc
+viscometer
 viscosibility
 viscosities
 vitr
 vitrinite
 vkao
+vl
 vlct
 vlim
 vlrt
@@ -13597,6 +13829,7 @@ vnmo
 vnv
 voigt
 voivodeship
+volcaniclastic
 volpmp
 volpmpbanl
 voltotgt
@@ -13676,6 +13909,7 @@ vsnu
 vsol
 vsp
 vspc
+vsplib
 vspn
 vsps
 vsq
@@ -13706,6 +13940,7 @@ vuds
 vufw
 vug
 vuga
+vuggy
 vugs
 vuhy
 vuiw
@@ -13773,6 +14008,7 @@ wangen
 wanh
 wano
 waqtm
+wardt
 waterbreak
 watergun
 watf
@@ -13786,6 +14022,7 @@ wavef
 waveformm
 wavelenght
 wavenumber
+wavetrain
 waxman
 wb
 wbfit
@@ -13836,6 +14073,7 @@ wellbores
 welleye
 wellpath
 wellset
+wellsite
 wetea
 weti
 wettability
@@ -14104,6 +14342,7 @@ xbora
 xborm
 xbors
 xbwa
+xbx
 xc
 xcali
 xcd
@@ -14251,6 +14490,7 @@ xz
 xzai
 xzar
 yatt
+yby
 yca
 ycho
 ycl
