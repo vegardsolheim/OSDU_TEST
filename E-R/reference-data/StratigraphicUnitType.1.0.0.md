@@ -66,6 +66,23 @@ Classification values for stratigraphic units, e.g. chronostratigraphic, lithost
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for StratigraphicUnitType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|AliasName|AliasNameTypeID|DefinitionOrganisationID|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Biostratigraphic|biostratigraphic|IndustryCode|Energistics RESQML 201|Biostratigraphic|Energistics|RESQML|2|
+|Chronostratigraphic|chronostratigraphic|IndustryCode|Energistics RESQML 201|Chronostratigraphic|Energistics|RESQML|2|
+|Lithostratigraphic|lithostratigraphic|IndustryCode|Energistics RESQML 201|Lithostratigraphic|Energistics|RESQML|2|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # StratigraphicUnitType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

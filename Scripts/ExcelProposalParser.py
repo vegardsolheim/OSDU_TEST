@@ -426,6 +426,7 @@ class ExcelProposalParser(object):
 class ProposalRecord(object):
     def __init__(self, prp: dict, inclusion_validator, spell: OsduSpellChecker, context: str):
         self.spell = spell
+        self.default = None
         self.inclusion_validator = inclusion_validator
         self.prp = prp
         self.title = self.__set_string(ProposalConstants.HDR_PRP_TIT)
@@ -473,7 +474,8 @@ class ProposalRecord(object):
                 js = json.loads(self.example)
                 if isinstance(js, dict):
                     self.pattern = js.get(Constants.PATTERN)
-                    if self.pattern is not None:  # only then change example
+                    self.default = js.get(Constants.DEFAULT)
+                    if self.pattern is not None or self.default is not None:  # only then change example
                         self.example = js.get(Constants.EXAMPLE)
                     else:
                         self.example = js
@@ -574,6 +576,8 @@ class ProposalRecord(object):
             self.__example_or_enum(prp_dict)
         if self.pattern is not None:
             prp_dict[Constants.PATTERN] = self.pattern
+        if self.default is not None:
+            prp_dict[Constants.DEFAULT] = self.default
         derived = self.__is_derived_value_for_schema_definition()
         if derived is not None:
             prp_dict[Constants.OSDU_DERIVED_TAG] = derived

@@ -858,31 +858,6 @@
     "kind": "osdu:wks:AbstractPersistableReference:1.0.0",
     "relations": []
   },
-  "AbstractPoint.1.0.0": {
-    "dependencies": [
-      "AbstractSpatialLocation.1.0.0"
-    ],
-    "entity_name": "AbstractPoint",
-    "group": "abstract",
-    "inherited_from": [],
-    "kind": "osdu:wks:AbstractPoint:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "GeographicPointLocation",
-        "targetEntity": "AbstractSpatialLocation.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "ProjectedPointLocation",
-        "targetEntity": "AbstractSpatialLocation.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
   "AbstractProject.1.0.0": {
     "dependencies": [
       "AbstractAliasNames.1.0.0"

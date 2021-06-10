@@ -66,6 +66,30 @@ GeologicUnitShapeType holds the values for 3D shape classifications correspondin
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for GeologicUnitShapeType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|AliasName|AliasNameTypeID|DefinitionOrganisationID|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Channel|channel|IndustryCode|Energistics RESQML 201|Channel|Energistics|RESQML|2|
+|Delta|delta|IndustryCode|Energistics RESQML 201|Delta|Energistics|RESQML|2|
+|Dome|dome|IndustryCode|Energistics RESQML 201|Dome|Energistics|RESQML|2|
+|Dune|dune|IndustryCode|Energistics RESQML 201|Dune|Energistics|RESQML|2|
+|Dyke|dyke|IndustryCode|Energistics RESQML 201|Dyke|Energistics|RESQML|2|
+|Fan|fan|IndustryCode|Energistics RESQML 201|Fan|Energistics|RESQML|2|
+|Mushroom|mushroom|IndustryCode|Energistics RESQML 201|Mushroom|Energistics|RESQML|2|
+|Reef|reef|IndustryCode|Energistics RESQML 201|Reef|Energistics|RESQML|2|
+|Sheet|sheet|IndustryCode|Energistics RESQML 201|Sheet|Energistics|RESQML|2|
+|Wedge|wedge|IndustryCode|Energistics RESQML 201|Wedge|Energistics|RESQML|2|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # GeologicUnitShapeType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

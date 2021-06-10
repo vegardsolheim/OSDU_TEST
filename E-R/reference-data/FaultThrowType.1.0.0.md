@@ -66,6 +66,26 @@ Classification of the fault throw type, e.g. reverse, normal etc.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for FaultThrowType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|AttributionPublication|
+|-----|-----|-----|-----|-----|
+|Normal|Indicates that the fault has a normal throw.|Normal|Energistics|From RESQML 2.2 Data Exchange format|
+|Reverse|Indicates that the fault has a reverse throw.|Reverse|Energistics|From RESQML 2.2 Data Exchange format|
+|Scissor|Indicates that the fault is a scissor fault.|Scissor|Energistics|From RESQML 2.2 Data Exchange format|
+|Strike-Slip|Indicates that the fault is a strike-slip fault.|StrikeSlip|Energistics|From RESQML 2.2 Data Exchange format|
+|Thrust|Indicates that the fault is a thrust fault.|Thrust|Energistics|From RESQML 2.2 Data Exchange format|
+|Variable|Indicates that the fault throw has a variable fault throw type.|Variable|Energistics|From RESQML 2.2 Data Exchange format|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # FaultThrowType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
