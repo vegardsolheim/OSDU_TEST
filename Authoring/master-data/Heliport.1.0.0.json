@@ -1,0 +1,27 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/Heliport.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Heliport",
+  "description": "A designated landing and take-off place for helicopters.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractFacility.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "ICAOCode": {
+          "type": "string",
+          "title": "ICAO Code",
+          "description": "The ICAO code assigned to the heliport by the  International Civil Aviation Organization or pseudo code. \"ZZZZ\" is used for aerodromes, which have no ICAO code assigned. An example code for \"Statfjord A\" is \"ENSF\".",
+          "example": "ENSF"
+        }
+      }
+    }
+  ]
+}

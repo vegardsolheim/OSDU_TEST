@@ -1,0 +1,40 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/HelicopterResourceSchedule.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HelicopterResourceSchedule",
+  "description": "Specification of a schedule that contains all that is required as a basis for execution, and that specifies start and end dates for component activities",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "SenderID": {
+          "type": "string",
+          "description": "\"Record Id\" of Owner & Operator sending the schedule.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "OriginHeliport": {
+          "type": "string",
+          "description": "Official name \"Record Id\" of the heliport or platform  helicopters are flying from.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Heliport:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "DestinationHeliport": {
+          "type": "string",
+          "description": "Official name \"Record Id\" of the heliport or platform helicopters are flying to.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Heliport:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "SchedulingSoftware": {
+          "type": "string",
+          "description": "Which software was the schedule exported from."
+        }
+      }
+    }
+  ]
+}

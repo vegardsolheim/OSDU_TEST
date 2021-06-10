@@ -61,6 +61,7 @@ Properties shared with all master-data schema instances.
 | Included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | allOf | one |
 | Included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | allOf | one |
 | Included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | allOf | one |
+| Included by | [Heliport.1.0.0](../master-data/Heliport.1.0.0.md) | allOf | one |
 | Included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | allOf | one |
 | Included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | allOf | one |
 | Included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | allOf | one |

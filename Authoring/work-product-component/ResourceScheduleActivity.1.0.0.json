@@ -1,0 +1,90 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/ResourceScheduleActivity.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ResourceScheduleActivity",
+  "description": "According to ISO \"Individual that is something happening or changing\".",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "ExternalActivityIdentifier": {
+          "type": "string",
+          "description": "Unique activity identifier in (an external) scheduling tool.",
+          "example": "SAP WO 23171297-0010"
+        },
+        "AllocatedHours": {
+          "type": "number",
+          "description": "Number of hours allocated for this particular scheduled activity",
+          "x-osdu-attribution-authority": "ISO 8601"
+        },
+        "BusinessFunction": {
+          "type": "string",
+          "description": "Classification of the scheduled activity to identify categories of stakeholders, such as: \"Operation\", \"maintenance\", \"project\", \"other\""
+        },
+        "IsApproved": {
+          "type": "boolean",
+          "title": "Is Approved",
+          "description": "Status: Approved (true), not approved (false). Decided by operation to be executed"
+        },
+        "SchedulePattern": {
+          "type": "string",
+          "title": "Schedule Pattern",
+          "description": "Pattern of working days and shifts that are available for scheduled activities - describes the number of working hours per day / days per week / days per year.",
+          "example": "12/7/365",
+          "x-osdu-attribution-authority": "ISO 15926-13"
+        },
+        "ParentScheduleID": {
+          "type": "string",
+          "title": "Parent Schedule ID",
+          "description": "ID to which this activity belongs.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-HelicopterResourceSchedule:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "EarlyFinishDateTime": {
+          "type": "string",
+          "title": "Early Finish",
+          "description": "Earliest possible point in time when the uncompleted portions of the activity can finish based on the schedule",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime",
+          "x-osdu-attribution-authority": "ISO 15926-13"
+        },
+        "EarlyStartDateTime": {
+          "type": "string",
+          "title": "Early Start",
+          "description": "Earliest possible point in time when the uncompleted portions of the activity can start based on the schedule",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime",
+          "x-osdu-attribution-authority": "ISO 15926-13"
+        },
+        "Resource": {
+          "type": "string",
+          "title": "Resource",
+          "description": "Individual that is used to perform an activity."
+        },
+        "LateStartDateTime": {
+          "type": "string",
+          "title": "Late Start",
+          "description": "Latest possible point in time when the uncompleted portions of the activity can finish based on the schedule",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime",
+          "x-osdu-attribution-authority": "ISO 15926-13"
+        },
+        "LateFinishDateTime": {
+          "type": "string",
+          "title": "LateFinish",
+          "description": "Latest possible point in time when the uncompleted portions of the activity can start based on the schedule",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime",
+          "x-osdu-attribution-authority": "ISO 15926-13"
+        }
+      }
+    }
+  ]
+}

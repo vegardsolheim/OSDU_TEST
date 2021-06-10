@@ -72,6 +72,7 @@ ed50
 endian
 endianness
 energistics
+ensf
 env
 epsg
 esri
@@ -99,6 +100,7 @@ hti
 https
 iana
 iaxis
+icao
 incompliant
 increment
 infos
@@ -214,6 +216,7 @@ spline
 srn
 ss
 st
+statfjord
 stratigraphic
 stringified
 submitter
@@ -283,4 +286,5 @@ z
 z0
 za
 zgy
+zzzz
 θ
