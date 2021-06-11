@@ -13,6 +13,7 @@ class SupportedFormatsReport(object):
     def __init__(self):
         self.generated = sorted(Utility.find_files(self.GENERATED_WPC, Constants.SCHEMA_ROOT))
         self.report_path = self.SUPPORTED_FORMATS_REPORT_PATH
+        self.report_dir = os.path.dirname(self.report_path)
         self.lines = ['# Supported Bulk Standards']
         self.__link_to_overview_md()
         self.lines.extend([
@@ -37,13 +38,13 @@ class SupportedFormatsReport(object):
 
     def __link_to_md(self, kind: str, path: str) -> str:
         lnk = Utility.make_md_path(path)
-        ref = pathlib.Path(os.path.relpath(self.report_path, lnk)).as_posix()
+        ref = pathlib.Path(os.path.relpath(lnk, self.report_dir)).as_posix()
         result = '&rarr; [{}]({})'.format(kind, ref)
         return result
 
     def __link_to_overview_md(self):
         self.overview = Constants.get_overview_readme_path()
-        ref = pathlib.Path(os.path.relpath(self.overview, self.report_path)).as_posix()
+        ref = pathlib.Path(os.path.relpath(self.overview, self.report_dir)).as_posix()
         self.lines.append(' ')
         self.lines.append('[Back to Overview README]({})'.format(ref))
         self.lines.append(' ')
