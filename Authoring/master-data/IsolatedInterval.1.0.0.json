@@ -16,19 +16,19 @@
     {
       "type": "object",
       "properties": {
+        "WellboreID": {
+          "type": "string",
+          "title": "WellboreID",
+          "description": "Business natural key or code of the Wellbore to which this record belongs",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-revision": "1.0.0",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
         "IsolatedIntervalID": {
           "type": "string",
           "title": "IsolatedIntervalID",
           "description": "Business natural key or code of the IsolatedInterval to which this record belongs",
           "format": "uri",
-          "x-osdu-attribution-authority": "OSDU",
-          "x-osdu-attribution-revision": "1.0.0",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
-        "WellboreID": {
-          "type": "string",
-          "title": "WellboreID",
-          "description": "Business natural key or code of the Wellbore to which this record belongs",
           "x-osdu-attribution-authority": "OSDU",
           "x-osdu-attribution-revision": "1.0.0",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
@@ -47,26 +47,38 @@
           "description": "The sequential number assigned to a Isolated Interval in the order it is created in the Wellbore."
         },
         "TopMD": {
-          "type": "null",
+          "type": "number",
           "title": "TopMD",
-          "description": "This is the top MD of the top isolated part of the interval",
+          "description": "This is the top MD of the interval",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "Evergreen"
         },
         "BaseMD": {
-          "type": "null",
+          "type": "number",
           "title": "BaseMD",
-          "description": "This is the bottom MD of the top isolated part of the interval",
+          "description": "This is the bottom MD of the interval",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "Evergreen"
+        },
+        "AssociatedWellComponents": {
+          "type": "array",
+          "title": "Associated Well Components",
+          "description": "An array of Well  components associated with this entity. This is intended to create associations between geology, drilling, and production operations data types.",
+          "x-osdu-indexing": {
+            "type": "flattened"
+          },
+          "items": {
+            "$ref": "../abstract/AbstractAssociatedWellComponent.1.0.0.json"
+          }
         }
       },
       "required": [
-        "IsolatedIntervalID",
         "WellboreID",
-        "VerticalMeasurementID"
+        "IsolatedIntervalID",
+        "VerticalMeasurementID",
+        "AssociatedWellComponents"
       ]
     }
   ]

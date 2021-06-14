@@ -111,7 +111,7 @@ Status: Authoring
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [AbstractProperty.1.0.0](../work-product-component/AbstractProperty.1.0.0.md) | IndexableElementID | one |
+| Referred to by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | IndexableElementID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

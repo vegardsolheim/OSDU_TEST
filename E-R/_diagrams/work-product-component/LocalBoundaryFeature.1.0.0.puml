@@ -109,9 +109,6 @@ class "LocalBoundaryFeature" <<work-product-component>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
    "LocalBoundaryFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
    "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "BoundaryFeature" <<master-data>>
-   "LocalBoundaryFeature" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
-   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

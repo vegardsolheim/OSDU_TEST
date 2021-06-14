@@ -181,15 +181,6 @@ Status: Authoring
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-
-# LithologyType.1.0.0 Usage
-
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md) | LithologyTypeID | one |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
  
 # E-R Diagram LithologyType
  

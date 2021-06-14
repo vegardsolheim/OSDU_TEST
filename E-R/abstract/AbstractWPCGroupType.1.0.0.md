@@ -30,7 +30,6 @@ Generic reference object containing the universal group-type properties of a Wor
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [AbstractProperty.1.0.0](../work-product-component/AbstractProperty.1.0.0.md) | allOf | one |
 | Included by | [ClassificationTable.1.0.0](../work-product-component/ClassificationTable.1.0.0.md) | allOf | one |
 | Included by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | allOf | one |
 | Included by | [Document.1.0.0](../work-product-component/Document.1.0.0.md) | allOf | one |
@@ -38,6 +37,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | allOf | one |
 | Included by | [FluidBoundaryInterpretation.1.0.0](../work-product-component/FluidBoundaryInterpretation.1.0.0.md) | allOf | one |
 | Included by | [FluidWellboreIntervalSet.1.0.0](../work-product-component/FluidWellboreIntervalSet.1.0.0.md) | allOf | one |
+| Included by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | allOf | one |
 | Included by | [GeobodyBoundaryInterpretation.1.0.0](../work-product-component/GeobodyBoundaryInterpretation.1.0.0.md) | allOf | one |
 | Included by | [GeobodyInterpretation.1.0.0](../work-product-component/GeobodyInterpretation.1.0.0.md) | allOf | one |
 | Included by | [HorizonInterpretation.1.0.0](../work-product-component/HorizonInterpretation.1.0.0.md) | allOf | one |

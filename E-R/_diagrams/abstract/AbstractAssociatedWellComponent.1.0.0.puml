@@ -20,10 +20,10 @@ package "AbstractAssociatedWellComponent.1.0.0 Entity" <<rectangle>>
 {
 abstract class "AbstractAssociatedWellComponent" <<abstract>>
    note top of "AbstractAssociatedWellComponent" : Class evaluated\nin this E-R diagram
-   class "WellboreContactInterval" <<master-data>>
-   "AbstractAssociatedWellComponent" --> "1" "WellboreContactInterval" : "WellComponentID"
+   class "WellboreOpeningInterval" <<master-data>>
+   "AbstractAssociatedWellComponent" --> "1" "WellboreOpeningInterval" : "WellComponentID"
    abstract class "AbstractMaster" <<abstract>>
-   "WellboreContactInterval" *-- "1" "AbstractMaster" : "allOf"
+   "WellboreOpeningInterval" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractAliasNames" <<abstract>>
    "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases"
    class "StandardsOrganisation" <<reference-data>>
@@ -93,7 +93,7 @@ abstract class "AbstractAssociatedWellComponent" <<abstract>>
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases"
    abstract class "AbstractFacility" <<abstract>>
-   "WellboreContactInterval" *-- "1" "AbstractFacility" : "allOf"
+   "WellboreOpeningInterval" *-- "1" "AbstractFacility" : "allOf"
    abstract class "AbstractFacilityOperator" <<abstract>>
    "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperators"
    "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
@@ -111,7 +111,7 @@ abstract class "AbstractAssociatedWellComponent" <<abstract>>
    "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications"
    "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
    class "Wellbore" <<master-data>>
-   "WellboreContactInterval" --> "1" "Wellbore" : "WellboreID"
+   "WellboreOpeningInterval" --> "1" "Wellbore" : "WellboreID"
    "Wellbore" *-- "1" "AbstractMaster" : "allOf"
    "Wellbore" *-- "1" "AbstractFacility" : "allOf"
    class "Well" <<master-data>>
@@ -157,25 +157,20 @@ abstract class "AbstractAssociatedWellComponent" <<abstract>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   "WellboreOpeningInterval" --> "1" "Wellbore" : "VerticalMeasurementID"
+   class "ModelFeature" <<master-data>>
+   "WellboreOpeningInterval" --> "1" "ModelFeature" : "ModelFeatureID"
+   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractAssociatedWellComponent" <<abstract>>
+   "WellboreOpeningInterval" *-- "*" "AbstractAssociatedWellComponent" : "AssociatedWellComponents"
    class "IsolatedInterval" <<master-data>>
-   "WellboreContactInterval" --> "*" "IsolatedInterval" : "WellboreCompletionID"
+   "AbstractAssociatedWellComponent" --> "1" "IsolatedInterval" : "WellComponentID"
    "IsolatedInterval" *-- "1" "AbstractMaster" : "allOf"
    "IsolatedInterval" *-- "1" "AbstractFacility" : "allOf"
-   "IsolatedInterval" --> "1" "Wellbore" : "IsolatedIntervalID"
    "IsolatedInterval" --> "1" "Wellbore" : "WellboreID"
+   "IsolatedInterval" --> "1" "Wellbore" : "IsolatedIntervalID"
    "IsolatedInterval" --> "1" "Wellbore" : "VerticalMeasurementID"
-   "WellboreContactInterval" --> "1" "Wellbore" : "VerticalMeasurementID"
-   class "WellheadStream" <<master-data>>
-   "AbstractAssociatedWellComponent" --> "1" "WellheadStream" : "WellComponentID"
-   "WellheadStream" *-- "1" "AbstractMaster" : "allOf"
-   "WellheadStream" *-- "1" "AbstractFacility" : "allOf"
-   "WellheadStream" --> "1" "Well" : "WellID"
-   class "WellReportingStream" <<master-data>>
-   "AbstractAssociatedWellComponent" --> "1" "WellReportingStream" : "WellComponentID"
-   "WellReportingStream" *-- "1" "AbstractMaster" : "allOf"
-   "WellReportingStream" *-- "1" "AbstractFacility" : "allOf"
-   "WellReportingStream" --> "1" "Well" : "WellID"
-   "AbstractAssociatedWellComponent" --> "1" "IsolatedInterval" : "WellComponentID"
+   "IsolatedInterval" *-- "*" "AbstractAssociatedWellComponent" : "AssociatedWellComponents"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

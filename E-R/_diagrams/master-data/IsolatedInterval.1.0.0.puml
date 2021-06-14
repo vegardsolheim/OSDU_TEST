@@ -116,10 +116,13 @@ class "IsolatedInterval" <<master-data>>
    "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityStates"
    "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvents"
    "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications"
-   "IsolatedInterval" *-- "1" "AbstractMaster" : "allOf"
-   "IsolatedInterval" *-- "1" "AbstractFacility" : "allOf"
+   abstract class "AbstractAssociatedWellComponent" <<abstract>>
+   class "WellboreOpeningInterval" <<master-data>>
+   "AbstractAssociatedWellComponent" --> "1" "WellboreOpeningInterval" : "WellComponentID"
+   "WellboreOpeningInterval" *-- "1" "AbstractMaster" : "allOf"
+   "WellboreOpeningInterval" *-- "1" "AbstractFacility" : "allOf"
    class "Wellbore" <<master-data>>
-   "IsolatedInterval" --> "1" "Wellbore" : "IsolatedIntervalID"
+   "WellboreOpeningInterval" --> "1" "Wellbore" : "WellboreID"
    "Wellbore" *-- "1" "AbstractMaster" : "allOf"
    "Wellbore" *-- "1" "AbstractFacility" : "allOf"
    class "Well" <<master-data>>
@@ -165,8 +168,19 @@ class "IsolatedInterval" <<master-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   "WellboreOpeningInterval" --> "1" "Wellbore" : "VerticalMeasurementID"
+   class "ModelFeature" <<master-data>>
+   "WellboreOpeningInterval" --> "1" "ModelFeature" : "ModelFeatureID"
+   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
+   "WellboreOpeningInterval" *-- "*" "AbstractAssociatedWellComponent" : "AssociatedWellComponents"
+   class "IsolatedInterval" <<master-data>>
+   "AbstractAssociatedWellComponent" --> "1" "IsolatedInterval" : "WellComponentID"
+   "IsolatedInterval" *-- "1" "AbstractMaster" : "allOf"
+   "IsolatedInterval" *-- "1" "AbstractFacility" : "allOf"
    "IsolatedInterval" --> "1" "Wellbore" : "WellboreID"
+   "IsolatedInterval" --> "1" "Wellbore" : "IsolatedIntervalID"
    "IsolatedInterval" --> "1" "Wellbore" : "VerticalMeasurementID"
+   "IsolatedInterval" *-- "*" "AbstractAssociatedWellComponent" : "AssociatedWellComponents"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

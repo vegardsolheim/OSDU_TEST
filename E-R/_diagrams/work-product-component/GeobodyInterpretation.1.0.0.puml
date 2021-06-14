@@ -107,17 +107,8 @@ class "GeobodyInterpretation" <<work-product-component>>
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts"
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
-   abstract class "AbstractGeologicUnitInterpretation" <<abstract>>
    "GeobodyInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "GeobodyInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   "GeobodyInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
-   class "LocalRockVolumeFeature" <<work-product-component>>
-   "GeobodyInterpretation" --> "1" "LocalRockVolumeFeature" : "LocalRockVolumeFeatureID"
-   "LocalRockVolumeFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "LocalRockVolumeFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "RockVolumeFeature" <<master-data>>
-   "LocalRockVolumeFeature" --> "1" "RockVolumeFeature" : "RockVolumeFeatureID"
-   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

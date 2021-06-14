@@ -90,7 +90,7 @@ Status: Authoring
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [AbstractProperty.1.0.0](../work-product-component/AbstractProperty.1.0.0.md) | FacetIDs.FacetTypeID | many (as array) |
+| Referred to by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | FacetIDs.FacetTypeID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

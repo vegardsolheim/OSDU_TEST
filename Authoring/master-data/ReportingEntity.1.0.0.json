@@ -1,0 +1,66 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-governance-model": "LOCAL",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/ReportingEntity.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ReportingEntity",
+  "description": "This represents a segmented  stream of fluids to support the allocation and aggregation of volumes.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractFacility.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "ReportingEntityID": {
+          "type": "string",
+          "title": "ReportingEntityID",
+          "description": "Business natural key or code of the ReportingEntity",
+          "x-osdu-attribution-authority": "PPDM",
+          "x-osdu-attribution-publication": "PPDM WIAW",
+          "x-osdu-attribution-revision": 2.4
+        },
+        "EntityType": {
+          "type": "string",
+          "title": "EntityType",
+          "description": "The specific component level to which the stream volumes are to be reported (e.g. Area Entity, Facility Entity, Equipment Entity)",
+          "x-osdu-attribution-authority": "PPDM",
+          "x-osdu-attribution-publication": "PPDM WIAW",
+          "x-osdu-attribution-revision": 2.4
+        },
+        "EntityID": {
+          "type": "string",
+          "title": "EntityID",
+          "description": "The alias preferred or favored by a Business Unit or Function to uniquely identify the Entity to which the stream volumes are to be reported.",
+          "x-osdu-attribution-authority": "PPDM",
+          "x-osdu-attribution-publication": "PPDM WIAW",
+          "x-osdu-attribution-revision": 2.4
+        },
+        "ParentEntityType": {
+          "type": "string",
+          "title": "ParentEntityType",
+          "description": "The specific type of Component Entity from which stream volumes are being allocated to the Entity. Note that this may be a higher order  entity, such as in the case of a Wellhead Stream allocating to the subsurface at a Wellbore Contact Interval level, or a non-well entity, such as in the case of a Facility volume being allocated to a Well.",
+          "x-osdu-attribution-authority": "PPDM",
+          "x-osdu-attribution-publication": "PPDM WIAW",
+          "x-osdu-attribution-revision": 2.4
+        },
+        "ParentEntityID": {
+          "type": "string",
+          "title": "ParentEntityID",
+          "description": "The alias preferred or favored by a Business Unit or Function to uniquely identify the parent entity in the case that stream volumes are being allocated to a well component from a higher order entity. (i.e.: Wellhead Stream)",
+          "x-osdu-attribution-authority": "PPDM",
+          "x-osdu-attribution-publication": "PPDM WIAW",
+          "x-osdu-attribution-revision": 2.4
+        }
+      },
+      "required": [
+        "ReportingEntityID",
+        "EntityType"
+      ]
+    }
+  ]
+}

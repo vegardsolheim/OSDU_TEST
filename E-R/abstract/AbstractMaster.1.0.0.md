@@ -62,12 +62,12 @@ Properties shared with all master-data schema instances.
 | Included by | [BoundaryFeature.1.0.0](../master-data/BoundaryFeature.1.0.0.md) | allOf | one |
 | Included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | allOf | one |
 | Included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | allOf | one |
-| Included by | [InstalledTubular.1.0.0](../master-data/InstalledTubular.1.0.0.md) | allOf | one |
 | Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | allOf | one |
 | Included by | [ModelFeature.1.0.0](../master-data/ModelFeature.1.0.0.md) | allOf | one |
 | Included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | allOf | one |
 | Included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | allOf | one |
 | Included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | allOf | one |
+| Included by | [ReportingEntity.1.0.0](../master-data/ReportingEntity.1.0.0.md) | allOf | one |
 | Included by | [RockVolumeFeature.1.0.0](../master-data/RockVolumeFeature.1.0.0.md) | allOf | one |
 | Included by | [Seismic2DInterpretationSet.1.0.0](../master-data/Seismic2DInterpretationSet.1.0.0.md) | allOf | one |
 | Included by | [Seismic3DInterpretationSet.1.0.0](../master-data/Seismic3DInterpretationSet.1.0.0.md) | allOf | one |
@@ -77,9 +77,8 @@ Properties shared with all master-data schema instances.
 | Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | allOf | one |
 | Included by | [WellReportingStream.1.0.0](../master-data/WellReportingStream.1.0.0.md) | allOf | one |
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | allOf | one |
-| Included by | [WellboreContactInterval.1.0.0](../master-data/WellboreContactInterval.1.0.0.md) | allOf | one |
+| Included by | [WellboreOpeningInterval.1.0.0](../master-data/WellboreOpeningInterval.1.0.0.md) | allOf | one |
 | Included by | [WellboreSegment.1.0.0](../master-data/WellboreSegment.1.0.0.md) | allOf | one |
-| Included by | [WellheadStream.1.0.0](../master-data/WellheadStream.1.0.0.md) | allOf | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

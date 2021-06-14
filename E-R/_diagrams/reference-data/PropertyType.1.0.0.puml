@@ -100,7 +100,6 @@ class "PropertyType" <<reference-data>>
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases"
    "PropertyType" *-- "1" "AbstractReferenceType" : "allOf"
-   "PropertyType" --> "1" "UnitQuantity" : "UnitQuantityID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

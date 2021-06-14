@@ -207,7 +207,7 @@
     "TubularDesignID": "Example Tubular Design Identifier",
     "AssociatedWellComponent": [
       {
-        "WellComponentTypeID": "namespace:reference-data--WellComponentType:SomeUniqueWellComponentTypeID:",
+        "WellComponentTypeID": "namespace:reference-data--WellComponentType:WellboreCompletion:",
         "WellComponentID": "namespace:master-data--IsolatedInterval:SomeUniqueIsolatedIntervalID:"
       }
     ],

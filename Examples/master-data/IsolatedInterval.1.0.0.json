@@ -185,10 +185,18 @@
         "ParameterTypeID": "namespace:reference-data--ParameterType:SlotName:"
       }
     ],
-    "IsolatedIntervalID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
+    "IsolatedIntervalID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "VerticalMeasurementID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "SequenceNumber": 12345.6,
+    "TopMD": 12345.6,
+    "BaseMD": 12345.6,
+    "AssociatedWellComponents": [
+      {
+        "WellComponentTypeID": "namespace:reference-data--WellComponentType:WellboreCompletion:",
+        "WellComponentID": "namespace:master-data--IsolatedInterval:SomeUniqueIsolatedIntervalID:"
+      }
+    ],
     "ExtensionProperties": {}
   }
 }

@@ -58,13 +58,12 @@
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [InstalledTubular.1.0.0](../master-data/InstalledTubular.1.0.0.md) | allOf | one |
 | Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | allOf | one |
+| Included by | [ReportingEntity.1.0.0](../master-data/ReportingEntity.1.0.0.md) | allOf | one |
 | Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | allOf | one |
 | Included by | [WellReportingStream.1.0.0](../master-data/WellReportingStream.1.0.0.md) | allOf | one |
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | allOf | one |
-| Included by | [WellboreContactInterval.1.0.0](../master-data/WellboreContactInterval.1.0.0.md) | allOf | one |
-| Included by | [WellheadStream.1.0.0](../master-data/WellheadStream.1.0.0.md) | allOf | one |
+| Included by | [WellboreOpeningInterval.1.0.0](../master-data/WellboreOpeningInterval.1.0.0.md) | allOf | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

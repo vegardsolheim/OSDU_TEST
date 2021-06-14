@@ -90,7 +90,7 @@ Enter a meaningful description for ModelFeature.
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
-| Referred to by | [LocalModelFeature.1.0.0](../work-product-component/LocalModelFeature.1.0.0.md) | ModelFeatureID | one |
+| Referred to by | [WellboreOpeningInterval.1.0.0](WellboreOpeningInterval.1.0.0.md) | ModelFeatureID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
