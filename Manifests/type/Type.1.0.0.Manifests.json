@@ -610,6 +610,38 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:IsolatedInterval",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "IsolatedInterval",
+        "Description": "An isolated interval in the Wellbore that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/IsolatedInterval.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--IsolatedInterval:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:ModelFeature",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -730,6 +762,38 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Prospect.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--Prospect:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ReportingEntity",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ReportingEntity",
+        "Description": "This represents a segmented  stream of fluids to support the allocation and aggregation of volumes.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ReportingEntity.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--ReportingEntity:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1038,7 +1102,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:WellboreCompletion",
+      "id": "{{NAMESPACE}}:type--Type:WellboreOpeningInterval",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -1057,43 +1121,11 @@
         ]
       },
       "data": {
-        "Name": "WellboreCompletion",
-        "Description": "An isolated interval in the Wellbore that functions to produce or inject fluids. A Wellbore Completion must be capable of isolating a fluid flow for continuous measurement.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellboreCompletion.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--WellboreCompletion:1.0.0",
-        "GroupType": "master-data",
-        "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:WellboreContactInterval",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "WellboreContactInterval",
+        "Name": "WellboreOpeningInterval",
         "Description": "A measured depth range within a Wellbore that is intended to put the Wellbore in contact with one or more stratigraphic zones for the purpose of injection, production or service.\u00a0WellboreContactIntervals ranges are always stratigraphically aligned, regardless of type.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellboreContactInterval.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--WellboreContactInterval:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellboreOpeningInterval.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--WellboreOpeningInterval:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1126,38 +1158,6 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellboreSegment.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--WellboreSegment:1.0.0",
-        "GroupType": "master-data",
-        "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:WellheadStream",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "WellheadStream",
-        "Description": "This object represents a flow of fluids through a conduit determined by an installed wellhead configuration.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellheadStream.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--WellheadStream:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1667,7 +1667,7 @@
       },
       "data": {
         "Name": "CellShapeType",
-        "Description": "Describes the various shapes of cells in an unstructured grid",
+        "Description": "Describes the various shapes of cells in an unstructured grid.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CellShapeType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--CellShapeType:1.0.0",
@@ -1704,7 +1704,7 @@
       },
       "data": {
         "Name": "ColumnShapeType",
-        "Description": "Describes the various shapes of columns in an unstructured column layer grid",
+        "Description": "Describes the various shapes of columns in an unstructured column layer grid.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ColumnShapeType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--ColumnShapeType:1.0.0",
@@ -2931,7 +2931,7 @@
       },
       "data": {
         "Name": "KDirectionType",
-        "Description": "Describes the K direction in a column layer grid",
+        "Description": "Describes the K direction in a column layer grid.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/KDirectionType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--KDirectionType:1.0.0",
@@ -4005,7 +4005,7 @@
       },
       "data": {
         "Name": "PillarShapeType",
-        "Description": "Describes the pillar shape of a column layer grid",
+        "Description": "Describes the pillar shape of a column layer grid.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PillarShapeType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--PillarShapeType:1.0.0",
@@ -5386,43 +5386,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:SurveyToolType",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "StandardsOrganisation",
-        "Description": "",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SurveyToolType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SurveyToolType:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "OPEN"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:type--Type:StratigraphicUnitType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -6221,7 +6184,7 @@
       },
       "data": {
         "Name": "WellLogSamplingDomainType",
-        "Description": "The reference type for the well log, e.g. the domain of the reference curve. The most common value is MeasuredDepth but it can also be DrillingTime or SeismicTwoWayTravelTime.",
+        "Description": "The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellLogSamplingDomainType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0",
@@ -6235,6 +6198,43 @@
           "data.Name"
         ],
         "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellboreSegmentType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellboreSegmentType",
+        "Description": "The reference data that stores the types of Wellbore Segments.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellboreSegmentType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellboreSegmentType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
       }
     },
     {
@@ -6345,38 +6345,6 @@
           "data.Name"
         ],
         "GovernanceModel": "OPEN"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:AbstractProperty",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "AbstractProperty",
-        "Description": "The reservoir property representation record, derived from the RESQML AbstractProperty. In RESQML, all subsurface or surface values tied to specific topological locations (or IndexableElements) in a model are carried by any concrete data object that derives from abstract property (contained in the properties package) attached to one or more representations. A representation can have several properties and provides the indexable elements for these lists of values (for more information see IndexableElement).",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/AbstractProperty.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--AbstractProperty:1.0.0",
-        "GroupType": "work-product-component",
-        "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
       }
     },
     {
@@ -6596,6 +6564,38 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FluidWellboreIntervalSet.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--FluidWellboreIntervalSet:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GenericProperty",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GenericProperty",
+        "Description": "The reservoir property representation record, derived from the RESQML AbstractProperty. In RESQML, all subsurface or surface values tied to specific topological locations (or IndexableElements) in a model are carried by any concrete data object that derives from abstract property (contained in the properties package) attached to one or more representations. A representation can have several properties and provides the indexable elements for these lists of values (for more information see IndexableElement).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GenericProperty.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GenericProperty:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -7073,7 +7073,7 @@
       },
       "data": {
         "Name": "StratigraphicWellboreIntervalSet",
-        "Description": "Define the stratigraphy or fluid along the wellbore based on markers  (defined in one or several marker sets)",
+        "Description": "Define the stratigraphy along the wellbore based on markers  (defined in one or several marker sets)",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/StratigraphicWellboreIntervalSet.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0",

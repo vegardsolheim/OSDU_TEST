@@ -417,6 +417,7 @@ ampcb
 ampe
 ampf
 ampgate
+amphibolite
 ampl
 amplitudes
 ampmax
@@ -478,6 +479,7 @@ anlcrsrc
 annulus
 anor
 anorthite
+anorthositic
 anot
 anov
 anp
@@ -533,6 +535,7 @@ apidensity
 apin
 apl
 aplc
+aplite
 aplu
 aplw
 apportionment
@@ -584,12 +587,15 @@ arb
 arbsmp
 arctan
 ardr
+arenite
 aresacqtm
 arev
 argentime
+argillaceous
 arhf
 ariary
 arip
+arkose
 arllall
 arllallm
 arllallx
@@ -979,6 +985,7 @@ barite
 barthélemy
 barycenter
 barytine
+basanite
 baselap
 baseplate
 baserho
@@ -1169,6 +1176,7 @@ bidimensional
 bif
 bimodal
 binset
+biostratigraphic
 biot
 bioturbation
 biotx
@@ -1208,6 +1216,7 @@ blockucomp
 blpr
 blrt
 blsh
+blueschist
 bm
 bmaf
 bmav
@@ -1244,6 +1253,7 @@ bomford
 bonaire
 bonb
 bondix
+boninite
 boof
 boolean
 boph
@@ -1254,6 +1264,7 @@ botdep
 botswana
 bottomhole
 bottvd
+boundstone
 bourdet
 bouvet
 bp
@@ -1453,6 +1464,7 @@ capc
 capla
 caplacanada
 carbonates
+carbonatite
 cardinality
 caseid
 caseod
@@ -1874,6 +1886,7 @@ chr
 chra
 chrex
 chromiumnickel
+chronostratigraphic
 chrp
 chrs
 chsc
@@ -1947,6 +1960,7 @@ clamper
 clastic
 clausius
 clayey
+claystone
 clb
 clbm
 clc
@@ -2486,6 +2500,7 @@ cumm
 cumminv
 cumminw
 cummulative
+cumulated
 cumulatively
 cumv
 cumvol
@@ -2596,6 +2611,7 @@ côte
 d
 dabsp
 dac
+dacite
 dadca
 dadepth
 daf
@@ -2990,11 +3006,13 @@ dhtn
 dhtnlo
 dhtnup
 dhtp
+diabase
 diag
 diagenetic
 diagnstic
 diam
 diametral
+diamictite
 diapir
 diastem
 diau
@@ -3016,6 +3034,7 @@ diin
 dimater
 dimensionless
 diof
+dioritoid
 diou
 dioxyde
 dipcolor
@@ -3137,7 +3156,9 @@ dogt
 dogx
 dohd
 dohm
+doleritic
 doli
+dolomitic
 dolomitization
 donm
 dopk
@@ -3673,6 +3694,7 @@ ecid
 ecip
 ecl
 ecla
+eclogite
 eclp
 eclpc
 ecma
@@ -4345,6 +4367,7 @@ fedo
 feedpipe
 fef
 fegf
+feldspathic
 feml
 femtoampere
 femtocalorie
@@ -4622,6 +4645,11 @@ foff
 fofok
 fofst
 fohm
+foid
+foidite
+foiditoid
+foidolite
+foliated
 fomento
 footcandle
 footwall
@@ -4725,6 +4753,8 @@ fq
 fr
 frac
 frad
+fragmental
+framestone
 fratioml
 fratioul
 fratioum
@@ -4930,6 +4960,9 @@ fzls
 fzpv
 fzss
 g
+gabbro
+gabbroic
+gabbroid
 gabon
 gacc
 gacl
@@ -5006,6 +5039,7 @@ gdtmp
 gdts
 gdv
 genv
+geobody
 geochronologic
 geochronological
 geodesy
@@ -5106,6 +5140,7 @@ gncb
 gncbf
 gncbn
 gncr
+gneiss
 gnf
 gnmn
 gnmx
@@ -5157,11 +5192,15 @@ gradm
 gradmode
 gradx
 grafm
+grainstone
 gral
 gralfm
 gralm
 gralx
+granodiorite
+granofels
 grantor
+granulite
 granulometric
 granulometry
 graq
@@ -5465,6 +5504,7 @@ herschel
 herzegovina
 heterogeneity
 hevi
+hexahedral
 hexar
 hexarbsmp
 hexdip
@@ -5673,6 +5713,7 @@ hord
 hori
 horiz
 horner
+hornfels
 horr
 hosana
 hp
@@ -5959,6 +6000,7 @@ iddr
 idds
 iddv
 ideb
+identifing
 ider
 idfr
 idma
@@ -6130,6 +6172,7 @@ inct
 incx
 incy
 indb
+indexable
 indexadas
 indexer
 indic
@@ -6425,6 +6468,7 @@ jst
 jtps
 jv
 k
+kalsilitic
 kams
 kaol
 kaolinite
@@ -6523,6 +6567,7 @@ knv
 knvo
 kohm
 koil
+komatiitic
 kop
 koruna
 kppm
@@ -6602,6 +6647,7 @@ lari
 larmor
 laterolog
 lati
+latitic
 latm
 latr
 latrm
@@ -6721,6 +6767,7 @@ liax
 liberia
 liechtenstein
 lightintqlty
+lignite
 lilangeni
 lild
 limfb
@@ -7160,6 +7207,7 @@ megasiemens
 megavolt
 megaweber
 megohm
+melilitic
 melke
 mems
 meno
@@ -7274,6 +7322,7 @@ midpoints
 midshore
 mif
 mife
+migmatite
 milimetre
 milliampere
 millicoulomb
@@ -7449,6 +7498,7 @@ monpole
 montenegro
 montmorillonite
 montserrat
+monzogabbro
 moog
 mopf
 mossotti
@@ -7662,6 +7712,7 @@ mudlogging
 mudmotor
 mudpump
 mudrock
+mudstone
 mudw
 mudwgt
 mue
@@ -7765,6 +7816,7 @@ mxw
 mxwl
 mxz
 mxzd
+mylonitic
 myr
 mzn
 mzp
@@ -7939,6 +7991,7 @@ neru
 nesg
 netc
 netdna
+netgross
 neumn
 neumx
 neut
@@ -8380,6 +8433,7 @@ openxmlformats
 opg
 opgi
 opgo
+ophiolite
 opmi
 opmo
 opn
@@ -8489,6 +8543,7 @@ pab
 pabp
 packerless
 packoff
+packstone
 pacp
 padb
 padc
@@ -8679,6 +8734,7 @@ pefs
 pefsa
 pefz
 pege
+pegmatite
 peim
 peiq
 pelc
@@ -8703,6 +8759,7 @@ perb
 perflength
 perfs
 perh
+peridotite
 perimetral
 permability
 permeabilities
@@ -8782,6 +8839,7 @@ pgw
 ph
 phab
 phac
+phaneritic
 phasings
 phasor
 phc
@@ -8816,6 +8874,8 @@ phnd
 phnh
 phnl
 phnr
+phonolite
+phonolitoid
 phop
 phor
 photoactive
@@ -8831,6 +8891,7 @@ phun
 phur
 phwa
 phyd
+phyllite
 picerr
 pici
 picoampere
@@ -9515,6 +9576,7 @@ pxte
 pxx
 pyg
 pyri
+pyroxenite
 pyw
 pzcdl
 pzcls
@@ -9979,6 +10041,7 @@ qtsc
 qtss
 qttfit
 quadrature
+quadrilaterals
 quadrupole
 quaf
 qualaity
@@ -9987,6 +10050,7 @@ quar
 quarrtzdyne
 quartile
 quartzdyne
+quartzite
 quc
 qud
 quetzal
@@ -10082,6 +10146,7 @@ ratos
 ratrot
 ratsd
 raux
+ravinement
 rawdevi
 rawgtf
 rawhazi
@@ -11263,6 +11328,7 @@ sappco
 sappflcor
 sappres
 saprddv
+sapropel
 saprpres
 sapsmdpres
 sapsmpres
@@ -11471,6 +11537,7 @@ senst
 seq
 seqno
 sernum
+serpentinite
 sesk
 sest
 setid
@@ -11781,6 +11848,7 @@ siha
 sii
 siir
 sili
+siltstone
 silu
 silv
 sincl
@@ -11791,6 +11859,7 @@ siv
 siw
 siwa
 sk
+skarn
 ske
 skewness
 sklv
@@ -12036,6 +12105,7 @@ sphw
 spif
 spika
 spikiness
+spilite
 spim
 spir
 spj
@@ -12413,6 +12483,7 @@ stqfct
 str
 strai
 stratigraphic
+stratigraphically
 stratigraphy
 strc
 stren
@@ -12449,6 +12520,7 @@ subframes
 subgenus
 submodel
 subn
+subnodes
 subns
 subsalt
 subsea
@@ -12578,8 +12650,10 @@ sxrt
 sxsf
 sxur
 sxwi
+syenitoid
 sylv
 sylvinite
+sylvite
 symmetrized
 synorogenic
 synthethic
@@ -12727,10 +12801,13 @@ tensioned
 tensionmeter
 tensity
 tenslower
+tensorial
 tenst
 tensupper
 tenw
 tenws
+tephrite
+tephritoid
 teqi
 teraampere
 terabecquerel
@@ -12835,6 +12912,7 @@ thmt
 thmx
 thno
 thoc
+tholeiitic
 thomsen
 thomsens
 thomson
@@ -12988,6 +13066,7 @@ tofs
 tohm
 toj
 tokelau
+tonalite
 tonf
 toolb
 toolbyz
@@ -13078,6 +13157,9 @@ tqst
 tqwv
 tr
 traa
+trachyte
+trachytic
+trachytoid
 trads
 tradw
 traj
@@ -13275,6 +13357,7 @@ tubulars
 tuc
 tucc
 tuffaciousness
+tuffite
 tugrik
 tul
 tulc
@@ -13505,6 +13588,7 @@ ulsq
 ulsw
 ult
 ultr
+ultrabasic
 umol
 umsd
 umt
@@ -13521,6 +13605,7 @@ unclamped
 unco
 uncompensated
 unconfined
+unconformable
 unconformity
 unconsolidated
 uncor
@@ -14000,6 +14085,8 @@ vxsf
 vxwa
 vz
 w
+wacke
+wackestone
 wagm
 wagn
 walb
