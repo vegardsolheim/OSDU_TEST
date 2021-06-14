@@ -1,4 +1,3 @@
-import html
 import os
 import openpyxl
 import json
@@ -6,6 +5,7 @@ from openpyxl.worksheet.worksheet import Worksheet
 from openpyxl.utils.cell import coordinate_from_string
 import urllib
 from typing import Tuple
+import argparse
 
 
 class LogCurvesConverter(object):
@@ -109,17 +109,20 @@ class LogCurvesConverter(object):
 
 
 class EnergisticsPropertyConverter(object):
-    SAVE_PROPERTY = True
     PROPERTIES_XLSX = 'PWLS v3.0 Properties.xlsx'
     PROPERTY_KEY = 'Property GUID'
     PROPERTY_NAME = 'PWLS 3 property'
     PARENT = 'Parent PWLS 3 Property'
+    PARENT_GUID = 'Parent Property GUID'
     PRIMARY_QTY_CLASS = 'Primary QuantityClass'
+    DIMENSION = 'Dimension'
+    UNIT_QUANTITY = 'UnitQuantity'
     SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
     DATE = '2021-02-25T12:00:00Z'
     WARN = 'Error: no permission to write {} - file opened in Excel?'
-    UNITLESS = 'unitless'
-    DIMENSIONLESS = 'dimensionless'
+    NON_DIM = ['address', 'code', 'type', 'count', 'data mask', 'description',
+               'formula', 'geometry', 'grade', 'identifier', 'flag', 'explicit index', 'name', 'ordinal number',
+               'direction', 'remarks', 'response equation', 'source']
 
     def __init__(self):
         self.unit_quantities_not_found = dict()
@@ -127,20 +130,11 @@ class EnergisticsPropertyConverter(object):
         self.ws_property = self.read_properties()
         self.title = self.ws_property.cell(row=1, column=1).value
         self.uom = UnitOfMeasure()
-        self.unitless = self.__unit_quantity_by_name(self.DIMENSIONLESS)
         self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
         self.properties_catalog = dict()
         self.__augment_properties_catalog()
+        self.__unitless_treatment()
         self.__add_aliases()
-        if len(self.unit_quantities_not_found) > 0:
-            print('Warning: The following properties and unit quantities could not be associated '
-                  'with a formal UnitQuantity')
-            n = 0
-            for k, v in self.unit_quantities_not_found.items():
-                n += 1
-                print('{:4d} "{}", references {} times'.format(n, k, v))
-        if not self.SAVE_PROPERTY:
-            return
         self.__save_to_workbook()
 
     def read_properties(self) -> Worksheet:
@@ -148,14 +142,38 @@ class EnergisticsPropertyConverter(object):
         wb = openpyxl.load_workbook(filename=path, data_only=True)
         return wb['Properties']
 
+    def __unitless_treatment(self):
+        for k, prp in self.properties_catalog.items():
+            qty = prp.get(self.PRIMARY_QTY_CLASS)
+            if qty is not None and qty == 'unitless':
+                parent_names = self.__get_ancestries(prp)
+                for p in parent_names:
+                    if p in self.NON_DIM:
+                        prp[self.PRIMARY_QTY_CLASS] = 'non-dimensional'
+                        self.properties_catalog[k][self.DIMENSION] = 'non-dimensional'
+                        self.properties_catalog[k][self.UNIT_QUANTITY] = 'non-dimensional'
+                        break
+                    else:
+                        prp[self.PRIMARY_QTY_CLASS] = 'dimensionless'
+                        self.properties_catalog[k][self.DIMENSION] = 'dimensionless'
+                        self.properties_catalog[k][self.UNIT_QUANTITY] = 'dimensionless'
+
+    def __get_ancestries(self, prp: dict) -> list:
+        result = [prp.get(self.PROPERTY_NAME)]
+        code = ''
+        while code != 'N/A' and code != 'property':
+            guid = prp.get(self.PARENT_GUID)
+            prp = self.properties_catalog.get(guid)
+            code = prp.get(self.PROPERTY_NAME)
+            result.append(code)
+        return result
+
     def __add_aliases(self):
         for key, prp in self.properties_catalog.items():
-            if len(prp) == 0:
-                continue
             nam = prp.get('Name')
-            ana = [prp['Property GUID']]
-            ata = ['UniqueIdentifier']
-            doa = ['Energistics PWLS 3']
+            ana = list()
+            ata = list()
+            doa = list()
             for k, v in prp.items():
                 if v is not None and 'Matching' in k:
                     pk = k.replace('Matching ', '').replace(' Property', '')
@@ -175,58 +193,19 @@ class EnergisticsPropertyConverter(object):
                 one_property = self.properties_catalog.get(key, dict())
                 self.__set_initial_record(one_property, catalog_item)
                 self.__augment_unit_quantity(one_property)
-                self.__create_unique_id(one_property)
                 if 'UnitQuantity' in one_property:
                     n += 1
-                self.properties_catalog[key] = one_property
-
-        # last_n = 0
-        # print('Populated {} out of {} records with unit quantity information.'.format(n, all_n))
-        # while last_n < n != all_n:
-        #     last_n = n
-        #     n = self.__scan_parents_for_unit_quantity()
-        #     print('Populated {} out of {} records with unit quantity information.'.format(n, all_n))
-
-    @staticmethod
-    def __create_unique_id( one_property: dict):
-        name = one_property.get('PWLS 3 property')
-        if name is not None:
-            one_property['UniqueID'] = urllib.parse.quote(name)
-
-    # def __scan_parents_for_unit_quantity(self):
-    #     n = 0
-    #     for one_property in self.properties_catalog.values():
-    #         if isinstance(one_property, dict) and 'UnitQuantity' not in one_property:
-    #             parent = self.__search_record_by_parent(one_property)
-    #             if parent:
-    #                 one_property['UnitQuantity'] = parent.get('UnitQuantity')
-    #         if 'UnitQuantity' in one_property:
-    #             n += 1
-    #     return n
-
-    # @staticmethod
-    # def __no_unit_exceptions() -> list:
-    #     return ['address']
-
-    # def __search_record_by_parent(self, one_property: dict):
-    #     parent = one_property.get(self.PARENT)
-    #     name = one_property.get(self.PROPERTY_NAME)
-    #     if parent == 'property' and name in self.__no_unit_exceptions():  # unreliable root
-    #         qty = self.uom.look_up.get('non-dimensional')
-    #         self.__fill_qty(one_property, qty)
-    #         return None
-    #     elif parent == 'property':
-    #         qty = self.uom.look_up.get('dimensionless')
-    #         self.__fill_qty(one_property, qty)
-    #         return None
-    #
-    #     for item in self.properties_catalog.values():
-    #         if isinstance(item, dict) and item.get(self.PARENT) == parent:
-    #             return item
-    #     return None
+                    self.properties_catalog[key] = one_property
+                else:
+                    print('"{}" dropped because UnitQuantity "{}" reference found not be resolved'.format(
+                        one_property.get(self.PROPERTY_NAME, '--'), one_property.get(self.PRIMARY_QTY_CLASS, '--')))
+        print('Populated {} out of {} records with unit quantity information.'.format(n, all_n))
 
     def __augment_unit_quantity(self, one_property):
         qty = self.__unit_quantity_by_name(one_property.get(self.PRIMARY_QTY_CLASS))
+        if qty is None and one_property.get(self.PRIMARY_QTY_CLASS) == 'unitless':
+            self.__fill_qty(one_property, 'unitless')
+            return
         if qty is not None:
             self.__fill_qty(one_property, qty)
         else:
@@ -251,8 +230,6 @@ class EnergisticsPropertyConverter(object):
             else:
                 result = self.uom.look_up.get(name)
                 if result is None:
-                    if name == self.UNITLESS:
-                        return self.unitless
                     n = self.unit_quantities_not_found.get(name, 0) + 1
                     self.unit_quantities_not_found[name] = n
         return result
@@ -302,39 +279,25 @@ class ReferenceDataWorkBook(object):
         #   'Revision', ParentName	ParentPropertyTypeID	UnitQuantityID 'Action', 'Comment',
         #   '(COMPANY: insert comment)', 'State']
         look_up = ReferenceDataWorkBook.__get_workbook_look_up(ws)
-        unique_names = list()
         row = 2
         for code, item in catalog.items():
-            one_value_at_least = False
-            name = item.get('PWLS 3 property')
-            if name is not None and name not in unique_names:
-                unique_names.append(item['PWLS 3 property'])
-            elif name is not None:
-                print('Error: duplicate name {} {}'.format(item['Hierarchy Sort Order'], item['PWLS 3 property']))
-                item['UnitQuantity'] = None
-            uq = item.get('UnitQuantity')
-            if uq is not None:  # only let values with UnitQuantity relationship pass
-                for k, v in item.items():
-                    key = translate.get(k, '')
-                    column = look_up.get(key)
-                    final_value = ReferenceDataWorkBook.__handle_relationships(key, v, item, catalog)
-                    if column is not None:
-                        one_value_at_least = True
-                        ws.cell(row, column, final_value)
-            if one_value_at_least:
-                for k, v in fixed.items():
-                    column = look_up.get(k)
-                    if column is not None:
-                        ws.cell(row, column, v)
-                row += 1
+            for k, v in item.items():
+                key = translate.get(k, '')
+                column = look_up.get(key)
+                final_value = ReferenceDataWorkBook.__handle_relationships(key, v)
+                if column is not None:
+                    ws.cell(row, column, final_value)
+            for k, v in fixed.items():
+                column = look_up.get(k)
+                if column is not None:
+                    ws.cell(row, column, v)
+            row += 1
 
     @staticmethod
-    def __handle_relationships(column_name: str, raw_value: str, item: dict, catalog: dict) -> str:
+    def __handle_relationships(column_name: str, raw_value: str) -> str:
         if column_name == 'ParentPropertyTypeID':
-            parent = catalog.get(raw_value, dict())
-            identity = parent.get('UniqueID', 'Error')
             value = '{}:reference-data--PropertyType:{}:'.format(EnergisticsPropertyConverter.SRN_NAMESPACE_PREFIX,
-                                                                 identity)
+                                                                 raw_value)
         elif column_name == 'UnitQuantityID':
             if raw_value is None:
                 value = 'non-dimensional'
@@ -342,8 +305,6 @@ class ReferenceDataWorkBook(object):
                 value = urllib.parse.quote(raw_value, safe=':')
             value = '{}:reference-data--UnitQuantity:{}:'.format(EnergisticsPropertyConverter.SRN_NAMESPACE_PREFIX,
                                                                  value)
-        elif column_name == 'ID':
-            value = item.get('UniqueID')
         else:
             value = raw_value
         return value
@@ -594,7 +555,31 @@ class MainFamiliesAndFamilies(object):
         return dml_pty, dml_des, dml_guid, dml_qty, dml_dim
 
 
+class GeneratorOptions(object):
+    def __init__(self):
+        parser = argparse.ArgumentParser(
+            description="Convert Energistics resources into OSDU reference-value workbooks.")
+        parser.add_argument('-c',
+                            help='LogCurveType parsing (PWLS 3), default false',
+                            action='store_true', default=False)
+        parser.add_argument('-f', help='MainFamilies and Families',
+                            action='store_true', default=False)
+        parser.add_argument('-p', help='PropertyType parsing (PWLS 3)',
+                            action='store_true', default=False)
+        parser.add_argument('-workbook', help='Transfer definitions to the workbook, default False.',
+                            action='store_true', default=False)
+        arguments = parser.parse_args()
+        self.property_type = arguments.p
+        self.families = arguments.f
+        self.curve_type = arguments.c
+
+
 if __name__ == '__main__':
-    pc = EnergisticsPropertyConverter()
-    # MainFamiliesAndFamilies(pc)
-    # LogCurvesConverter()
+    options = GeneratorOptions()
+    pc = None
+    if options.property_type or options.families:
+        pc = EnergisticsPropertyConverter()
+    if options.families:
+        MainFamiliesAndFamilies(pc)
+    if options.curve_type:
+        LogCurvesConverter()
