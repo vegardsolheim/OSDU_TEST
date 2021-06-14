@@ -90,6 +90,7 @@ Enter a meaningful description for RockVolumeFeature.
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Referred to by | [LocalRockVolumeFeature.1.0.0](../work-product-component/LocalRockVolumeFeature.1.0.0.md) | RockVolumeFeatureID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

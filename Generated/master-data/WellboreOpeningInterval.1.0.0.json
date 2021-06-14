@@ -142,10 +142,10 @@
                 }
               ]
             },
-            "WellboreOpeningIntervalType": {
+            "Type": {
               "type": "string",
-              "title": "WellboreOpeningIntervalType",
-              "description": "Denotes any special sub-divisions of the stratigraphic contact interval based on Wellbore Configuration. Reference Values: \"Stratigraphic \", \"Wellbore Opening\" ,\"Isolated Interval\".",
+              "title": "Type",
+              "description": "Denotes any special sub-divisions of the stratigraphic contact interval based on Wellbore Configuration. Reference Values: \"Stratigraphic \", \"Perforated\" ,\"IsolatedInterval\".",
               "x-osdu-attribution-authority": "PPDM",
               "x-osdu-attribution-publication": "PPDM WIAW",
               "x-osdu-attribution-revision": 2.4
@@ -183,7 +183,7 @@
           "required": [
             "WellboreID",
             "ModelFeatureID",
-            "WellboreOpeningIntervalType",
+            "Type",
             "AssociatedWellComponents"
           ]
         },
@@ -204,7 +204,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "NOT APPROVED!",
   "x-osdu-governance-model": "LOCAL",
   "x-osdu-inheriting-from-kind": []
 }

@@ -167,9 +167,8 @@ abstract class "AbstractAssociatedWellComponent" <<abstract>>
    "AbstractAssociatedWellComponent" --> "1" "IsolatedInterval" : "WellComponentID"
    "IsolatedInterval" *-- "1" "AbstractMaster" : "allOf"
    "IsolatedInterval" *-- "1" "AbstractFacility" : "allOf"
-   "IsolatedInterval" --> "1" "Wellbore" : "WellboreID"
-   "IsolatedInterval" --> "1" "Wellbore" : "IsolatedIntervalID"
    "IsolatedInterval" --> "1" "Wellbore" : "VerticalMeasurementID"
+   "IsolatedInterval" --> "1" "Wellbore" : "IsolatedIntervalID"
    "IsolatedInterval" *-- "*" "AbstractAssociatedWellComponent" : "AssociatedWellComponents"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

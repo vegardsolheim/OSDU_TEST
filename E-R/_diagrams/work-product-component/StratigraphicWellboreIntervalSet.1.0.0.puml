@@ -107,8 +107,99 @@ class "StratigraphicWellboreIntervalSet" <<work-product-component>>
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts"
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
+   abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
+   class "VerticalMeasurementPath" <<reference-data>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
+   class "VerticalMeasurementSource" <<reference-data>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
+   class "WellboreTrajectory" <<work-product-component>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+   "WellboreTrajectory" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
+   class "Wellbore" <<master-data>>
+   "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
+   "Wellbore" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractFacility" <<abstract>>
+   "Wellbore" *-- "1" "AbstractFacility" : "allOf"
+   abstract class "AbstractFacilityOperator" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperators"
+   "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
+   "AbstractFacility" --> "1" "Organisation" : "InitialOperatorID"
+   "AbstractFacility" --> "1" "Organisation" : "CurrentOperatorID"
+   "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
+   class "OperatingEnvironment" <<reference-data>>
+   "AbstractFacility" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
+   "AbstractFacility" *-- "*" "AbstractAliasNames" : "FacilityNameAliases"
+   abstract class "AbstractFacilityState" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityStates"
+   abstract class "AbstractFacilityEvent" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvents"
+   abstract class "AbstractFacilitySpecification" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications"
+   "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
+   class "Well" <<master-data>>
+   "Wellbore" --> "1" "Well" : "WellID"
+   "Well" *-- "1" "AbstractMaster" : "allOf"
+   "Well" *-- "1" "AbstractFacility" : "allOf"
+   "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
+   "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
+   "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
+   abstract class "AbstractWellboreDrillingReason" <<abstract>>
+   "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons"
+   "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
+   "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
+   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
+   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
+   "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   class "GeologicalFormation" <<reference-data>>
+   "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
+   "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
+   "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   abstract class "AbstractAssociatedWellComponent" <<abstract>>
+   class "WellboreOpeningInterval" <<master-data>>
+   "AbstractAssociatedWellComponent" --> "1" "WellboreOpeningInterval" : "WellComponentID"
+   "WellboreOpeningInterval" *-- "1" "AbstractMaster" : "allOf"
+   "WellboreOpeningInterval" *-- "1" "AbstractFacility" : "allOf"
+   "WellboreOpeningInterval" --> "1" "Wellbore" : "WellboreID"
+   "WellboreOpeningInterval" --> "1" "Wellbore" : "VerticalMeasurementID"
+   class "ModelFeature" <<master-data>>
+   "WellboreOpeningInterval" --> "1" "ModelFeature" : "ModelFeatureID"
+   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
+   "WellboreOpeningInterval" *-- "*" "AbstractAssociatedWellComponent" : "AssociatedWellComponents"
+   class "IsolatedInterval" <<master-data>>
+   "AbstractAssociatedWellComponent" --> "1" "IsolatedInterval" : "WellComponentID"
+   "IsolatedInterval" *-- "1" "AbstractMaster" : "allOf"
+   "IsolatedInterval" *-- "1" "AbstractFacility" : "allOf"
+   "IsolatedInterval" --> "1" "Wellbore" : "VerticalMeasurementID"
+   "IsolatedInterval" --> "1" "Wellbore" : "IsolatedIntervalID"
+   "IsolatedInterval" *-- "*" "AbstractAssociatedWellComponent" : "AssociatedWellComponents"
    "StratigraphicWellboreIntervalSet" *-- "1" "AbstractWPCGroupType" : "allOf"
    "StratigraphicWellboreIntervalSet" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "StratigraphicWellboreIntervalSet" --> "1" "Wellbore" : "WellboreID"
+   "StratigraphicWellboreIntervalSet" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   class "StratigraphicUnitInterpretation" <<work-product-component>>
+   "StratigraphicWellboreIntervalSet" --> "*" "StratigraphicUnitInterpretation" : "StratigraphicIntervals.InterpretationIDs"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   abstract class "AbstractGeologicUnitInterpretation" <<abstract>>
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
+   class "LocalRockVolumeFeature" <<work-product-component>>
+   "StratigraphicUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "LocalRockVolumeFeatureID"
+   "LocalRockVolumeFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalRockVolumeFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "RockVolumeFeature" <<master-data>>
+   "LocalRockVolumeFeature" --> "1" "RockVolumeFeature" : "RockVolumeFeatureID"
+   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "GeobodyInterpretation" <<work-product-component>>
+   "StratigraphicWellboreIntervalSet" --> "*" "GeobodyInterpretation" : "StratigraphicIntervals.InterpretationIDs"
+   "GeobodyInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "GeobodyInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "GeobodyInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
+   "GeobodyInterpretation" --> "1" "LocalRockVolumeFeature" : "LocalRockVolumeFeatureID"
+   "StratigraphicWellboreIntervalSet" *-- "*" "AbstractAssociatedWellComponent" : "StratigraphicIntervals.AssociatedWellComponents"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

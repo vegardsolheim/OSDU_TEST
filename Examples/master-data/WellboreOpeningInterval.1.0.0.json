@@ -199,7 +199,7 @@
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "VerticalMeasurementID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "ModelFeatureID": "namespace:master-data--ModelFeature:SomeUniqueModelFeatureID:",
-    "WellboreOpeningIntervalType": "Example WellboreOpeningIntervalType",
+    "Type": "Example Type",
     "TotalOpeningLength": 12345.6,
     "ActiveOpeningLength": 12345.6,
     "AssociatedWellComponents": [

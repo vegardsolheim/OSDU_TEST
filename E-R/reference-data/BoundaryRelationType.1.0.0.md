@@ -81,6 +81,15 @@ Status: Authoring
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# BoundaryRelationType.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| Referred to by | [GeobodyBoundaryInterpretation.1.0.0](../work-product-component/GeobodyBoundaryInterpretation.1.0.0.md) | BoundaryRelationTypeID | one |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram BoundaryRelationType
  

@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "NOT APPROVED!",
   "x-osdu-governance-model": "LOCAL",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/WellboreOpeningInterval.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
@@ -38,10 +38,10 @@
           "description": "Business natural key or code of the ModelFeature (ie Reservoir) entity to which this record belongs.",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-ModelFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "WellboreOpeningIntervalType": {
+        "Type": {
           "type": "string",
-          "title": "WellboreOpeningIntervalType",
-          "description": "Denotes any special sub-divisions of the stratigraphic contact interval based on Wellbore Configuration. Reference Values: \"Stratigraphic \", \"Wellbore Opening\" ,\"Isolated Interval\".",
+          "title": "Type",
+          "description": "Denotes any special sub-divisions of the stratigraphic contact interval based on Wellbore Configuration. Reference Values: \"Stratigraphic \", \"Perforated\" ,\"IsolatedInterval\".",
           "x-osdu-attribution-authority": "PPDM",
           "x-osdu-attribution-publication": "PPDM WIAW",
           "x-osdu-attribution-revision": 2.4
@@ -79,7 +79,7 @@
       "required": [
         "WellboreID",
         "ModelFeatureID",
-        "WellboreOpeningIntervalType",
+        "Type",
         "AssociatedWellComponents"
       ]
     }

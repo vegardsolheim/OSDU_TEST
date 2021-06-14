@@ -354,6 +354,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--FaultInterpretation:1.0.0](work-product-component/FaultInterpretation.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--FaultInterpretation:1.0.0](work-product-component/FaultInterpretation.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--FaultInterpretation:1.0.0](work-product-component/FaultInterpretation.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--FaultInterpretation:1.0.0](work-product-component/FaultInterpretation.1.0.0.md)|data.FaultThrowDescriptions[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--FaultSystem:1.0.0](work-product-component/FaultSystem.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--FaultSystem:1.0.0](work-product-component/FaultSystem.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--FaultSystem:1.0.0](work-product-component/FaultSystem.1.0.0.md)|data.LineageAssertions[]|flattened|-|
@@ -364,6 +365,9 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--FluidWellboreIntervalSet:1.0.0](work-product-component/FluidWellboreIntervalSet.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--FluidWellboreIntervalSet:1.0.0](work-product-component/FluidWellboreIntervalSet.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--FluidWellboreIntervalSet:1.0.0](work-product-component/FluidWellboreIntervalSet.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--FluidWellboreIntervalSet:1.0.0](work-product-component/FluidWellboreIntervalSet.1.0.0.md)|data.FluidIntervals[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--FluidWellboreIntervalSet:1.0.0](work-product-component/FluidWellboreIntervalSet.1.0.0.md)|data.FluidIntervals[].AssociatedWellComponents[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--FluidWellboreIntervalSet:1.0.0](work-product-component/FluidWellboreIntervalSet.1.0.0.md)|data.FluidIntervalBoundaries[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--GenericProperty:1.0.0](work-product-component/GenericProperty.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--GenericProperty:1.0.0](work-product-component/GenericProperty.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--GenericProperty:1.0.0](work-product-component/GenericProperty.1.0.0.md)|data.LineageAssertions[]|flattened|-|
@@ -418,6 +422,9 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0](work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0](work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0](work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0](work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md)|data.StratigraphicIntervals[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0](work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md)|data.StratigraphicIntervals[].AssociatedWellComponents[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0](work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md)|data.StratigraphicIntervalBoundaries[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--TimeSeries:1.0.0](work-product-component/TimeSeries.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--TimeSeries:1.0.0](work-product-component/TimeSeries.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--TimeSeries:1.0.0](work-product-component/TimeSeries.1.0.0.md)|data.LineageAssertions[]|flattened|-|

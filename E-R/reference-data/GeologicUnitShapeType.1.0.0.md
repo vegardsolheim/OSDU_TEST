@@ -89,6 +89,15 @@ Status: Authoring
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# GeologicUnitShapeType.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| Referred to by | [AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md) | GeologicUnitShapeTypeID | one |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram GeologicUnitShapeType
  

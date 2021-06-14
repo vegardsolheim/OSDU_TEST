@@ -3841,7 +3841,7 @@
       },
       {
         "cardinality": "1",
-        "name": "WellboreID",
+        "name": "VerticalMeasurementID",
         "targetEntity": "Wellbore",
         "targetGroup": "master-data",
         "type": "relation"
@@ -3849,13 +3849,6 @@
       {
         "cardinality": "1",
         "name": "IsolatedIntervalID",
-        "targetEntity": "Wellbore",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "VerticalMeasurementID",
         "targetEntity": "Wellbore",
         "targetGroup": "master-data",
         "type": "relation"

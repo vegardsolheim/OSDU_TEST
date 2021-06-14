@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--IsolatedInterval:1.0.0",
   "title": "IsolatedInterval",
-  "description": "An isolated interval in the Wellbore that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement.",
+  "description": "An isolated interval in the Well or Wellbore that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement.",
   "type": "object",
   "properties": {
     "id": {
@@ -102,12 +102,12 @@
         {
           "type": "object",
           "properties": {
-            "WellboreID": {
+            "VerticalMeasurementID": {
               "type": "string",
-              "title": "WellboreID",
-              "description": "Business natural key or code of the Wellbore to which this record belongs",
+              "title": "VerticalMeasurementID",
+              "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all marker measured depths of the WellboreContactIntervals array.",
               "x-osdu-attribution-authority": "OSDU",
-              "x-osdu-attribution-revision": "1.0.0",
+              "x-osdu-attribution-revision": "evergreen",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -119,24 +119,10 @@
             "IsolatedIntervalID": {
               "type": "string",
               "title": "IsolatedIntervalID",
-              "description": "Business natural key or code of the IsolatedInterval to which this record belongs",
+              "description": "SRN of the IsolatedInterval to which this record belongs",
               "format": "uri",
               "x-osdu-attribution-authority": "OSDU",
               "x-osdu-attribution-revision": "1.0.0",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "master-data",
-                  "EntityType": "Wellbore"
-                }
-              ]
-            },
-            "VerticalMeasurementID": {
-              "type": "string",
-              "title": "VerticalMeasurementID",
-              "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all marker measured depths of the wellbore isolated interval top and bottom md.",
-              "x-osdu-attribution-authority": "OSDU",
-              "x-osdu-attribution-revision": "evergreen",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -150,6 +136,15 @@
               "title": "SequenceNumber",
               "description": "The sequential number assigned to a Isolated Interval in the order it is created in the Wellbore."
             },
+            "Type": {
+              "type": "string",
+              "title": "Type",
+              "description": "Denotes the category or type of the Isolated Interval. Reference Values: \"Open hole\"  or \"Cased Hole\"",
+              "x-osdu-is-derived": {
+                "RelationshipPropertyName": "Y",
+                "TargetPropertyName": "Y"
+              }
+            },
             "TopMD": {
               "type": "number",
               "title": "TopMD",
@@ -161,7 +156,7 @@
             "BaseMD": {
               "type": "number",
               "title": "BaseMD",
-              "description": "This is the bottom MD of the interval",
+              "description": "This is the bottom MD of the interval (Move to WellboreIsolatedBaseArray)",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "Evergreen"
@@ -179,9 +174,8 @@
             }
           },
           "required": [
-            "WellboreID",
             "IsolatedIntervalID",
-            "VerticalMeasurementID",
+            "Type",
             "AssociatedWellComponents"
           ]
         },
