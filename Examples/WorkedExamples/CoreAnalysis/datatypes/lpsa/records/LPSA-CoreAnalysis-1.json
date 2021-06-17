@@ -1,5 +1,5 @@
 {
-  "id": "namespace:work-product-component--CoreAnalysis:a5f1cdb0-0a1c-4421-8e09-bfe4f1600b9a",
+  "id": "namespace:work-product-component--CoreAnalysis:6df0b4d1-bbb0-443d-8f05-f5cfeb2c2bce",
   "kind": "osdu:wks:work-product-component--CoreAnalysis:1.0.0",
   "version": 1562066009929332,
   "acl": {
@@ -54,11 +54,41 @@
     },
     {
       "kind": "Unit",
+      "name": "phi",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"phi\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:phi:",
+      "propertyNames": [
+        "Measurements[4].Min",
+        "Measurements[4].Max",
+        "Measurements[4].Avg"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "mm",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"mm\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:mm:",
+      "propertyNames": [
+        "Measurements[5].Min",
+        "Measurements[5].Max",
+        "Measurements[5].Avg"
+      ]
+    },
+    {
+      "kind": "Unit",
       "name": "lbm",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.45359237,\"c\":1.0,\"d\":0.0},\"symbol\":\"lbm\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:lbm:",
       "propertyNames": [
         "Sample.MeasuredWeight"
+      ]
+    },
+    {
+      "kind": "DateTime",
+      "name": "Date",
+      "persistableReference": "{\"format\":\"dd-MM-yyyy\",\"type\":\"DAT\"}",
+      "propertyNames": [
+        "Sample.DateOfCollection"
       ]
     }
   ],
@@ -82,7 +112,7 @@
         "ResourceID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
       }
     ],
-    "IsExtendedLoad": true,
+    "IsExtendedLoad": false,
     "IsDiscoverable": true,
     "Name": "Example LPSA",
     "Description": "Example LPSA",
@@ -119,8 +149,6 @@
       }
     ],
     "WellboreID": "namespace:master-data--Wellbore:HQ3000:",
-    "CoreIntervalID": "namespace:master-data--CoreInterval:SomeUniqueCoreIntervalID:",
-    "CoreSampleID": "namespace:master-data--CoreSample:SomeUniqueCoreSampleID:",
     "CoreAnalysisTypeID": "namespace:reference-data--CoreAnalysisType:LPSA:",
     "MinGeologicalAge": "Example MinGeologicalAge",
     "MaxGeologicalAge": "Example MaxGeologicalAge",
@@ -136,105 +164,79 @@
       "MeasuredDiameter": 0.6,
       "MeasuredLength": 0.3,
       "MeasuredWeight": 0.02,
-      "TopMeasuredDepth": 10000.00,
-      "BottomMeasuredDepth": 10500.00,
+      "TopMeasuredDepth": 10471.00,
+      "BottomMeasuredDepth": 10739.00,
       "ServiceCompanyID": "namespace:master-data--Organisation:Service%20Company:"
     },
     "Measurements": [
       {
-        "LabTestName": "RCA",
-        "Mnemonic": "SampleNumber",
-        "TopDepth": 10000.00,
-        "BaseDepth": 10030.00,
+        "LabTestName": "LPSA",
+        "Mnemonic": "Sample Number",
+        "TopDepth": 10471.00,
+        "BaseDepth": 10739.00,
         "DepthUnitID": "namespace:reference-data--UnitOfMeasure:ft:",
-        "FirstSampleId": "",
-        "LastSampleId": "",
+        "FirstSampleId": "1-19",
+        "LastSampleId": "1-86",
         "MeasurementQualityIndex": "3"
       },
       {
-        "LabTestName": "RCA",
-        "Mnemonic": "Net ConfiningStress(psig)",
-        "TopDepth": 10000.00,
-        "BaseDepth": 10030.00,
+        "LabTestName": "LPSA",
+        "Mnemonic": "Percentile5Percent",
+        "TopDepth": 10471.00,
+        "BaseDepth": 10739.00,
         "DepthUnitID": "namespace:reference-data--UnitOfMeasure:ft:",
-        "MeasurementUnitID": "namespace:reference-data--UnitOfMeasure:psi:",
-        "FirstSampleID": "",
-        "LastSampleID": "",
-        "Min": 0,
-        "Max": 0,
-        "Avg": 0
+        "MeasurementUnitID": "namespace:reference-data--UnitOfMeasure:um:",
+        "Min": 60.563,
+        "Max": 373.757,
+        "Avg": 228.6,
+        "MeasurementQualityIndex": "3"
       },
       {
-        "LabTestName": "RCA",
-        "Mnemonic": "Porosity(%)",
-        "TopDepth": 10205.40,
-        "BaseDepth": 10500.00,
+        "LabTestName": "LPSA",
+        "Mnemonic": "Percentile10Percent",
+        "TopDepth": 10471.00,
+        "BaseDepth": 10739.00,
         "DepthUnitID": "namespace:reference-data--UnitOfMeasure:ft:",
-        "MeasurementUnitID": "namespace:reference-data--UnitOfMeasure:%25:",
-        "FirstSampleID": "",
-        "LastSampleID": "",
-        "Min": 17.81,
-        "Max": 33.50,
-        "Avg": 29.31
+        "MeasurementUnitID": "namespace:reference-data--UnitOfMeasure:um:",
+        "Min": 49.905,
+        "Max": 294.183,
+        "Avg": 185.73,
+        "MeasurementQualityIndex": "3"
       },
       {
-        "LabTestName": "RCA",
-        "Mnemonic": "PermeabilityKlinkenberg(md)",
-        "TopDepth": 10205.40,
-        "BaseDepth": 10500.00,
+        "LabTestName": "LPSA",
+        "Mnemonic": "Percentile[16-95]Percent",
+        "TopDepth": 10471.00,
+        "BaseDepth": 10739.00,
         "DepthUnitID": "namespace:reference-data--UnitOfMeasure:ft:",
-        "MeasurementUnitID": "namespace:reference-data--UnitOfMeasure:mD:",
-        "FirstSampleID": "",
-        "LastSampleID": ""
+        "MeasurementUnitID": "namespace:reference-data--UnitOfMeasure:um:",
+        "Min": 41.879,
+        "Max": 258.571,
+        "Avg": 155.50,
+        "MeasurementQualityIndex": "4"
       },
       {
-        "LabTestName": "RCA",
-        "Mnemonic": "PermeabilityKair(md)",
-        "TopDepth": 10205.40,
-        "BaseDepth": 10500.00,
+        "LabTestName": "LPSA",
+        "Mnemonic": "MedianPhiUnits",
+        "TopDepth": 10471.00,
+        "BaseDepth": 10739.00,
         "DepthUnitID": "namespace:reference-data--UnitOfMeasure:ft:",
-        "MeasurementUnitID": "namespace:reference-data--UnitOfMeasure:mD:",
-        "FirstSampleID": "",
-        "LastSampleID": "",
-        "Min": 1.10,
-        "Max": 210.00,
-        "Avg": 105.207
+        "MeasurementUnitID": "namespace:reference-data--UnitOfMeasure:osdu::phi:",
+        "Min": 2.957,
+        "Max": 6.331,
+        "Avg": 3.885,
+        "MeasurementQualityIndex": "3"
       },
       {
-        "LabTestName": "RCA",
-        "Mnemonic": "SaturationOil% Pore Volume",
-        "TopDepth": 10205.40,
-        "BaseDepth": 10500.00,
+        "LabTestName": "LPSA",
+        "Mnemonic": "MedianMMUnits",
+        "TopDepth": 10471.00,
+        "BaseDepth": 10739.00,
         "DepthUnitID": "namespace:reference-data--UnitOfMeasure:ft:",
-        "MeasurementUnitID": "namespace:reference-data--UnitOfMeasure:%25:",
-        "FirstSampleID": "",
-        "LastSampleID": "",
+        "MeasurementUnitID": "namespace:reference-data--UnitOfMeasure:mm:",
         "Min": 11.5,
         "Max": 43.00,
         "Avg": 35.00
-      },
-      {
-        "LabTestName": "RCA",
-        "Mnemonic": "SaturationWater% Pore Volume",
-        "TopDepth": 10205.40,
-        "BaseDepth": 10500.00,
-        "DepthUnitID": "namespace:reference-data--UnitOfMeasure:ft:",
-        "MeasurementUnitID": "namespace:reference-data--UnitOfMeasure:%25:",
-        "FirstSampleID": "",
-        "LastSampleID": "",
-        "Min": 39.40,
-        "Max": 73.60,
-        "Avg": 50.5
-      },
-      {
-        "LabTestName": "RCA",
-        "Mnemonic": "GrainDensity(g/cm3)",
-        "TopDepth": 10205.40,
-        "BaseDepth": 10500.00,
-        "DepthUnitID": "namespace:reference-data--UnitOfMeasure:ft:",
-        "MeasurementUnitID": "namespace:reference-data--UnitOfMeasure:g%2Fcm3:",
-        "FirstSampleID": "",
-        "LastSampleID": ""
       }
     ]
   }
