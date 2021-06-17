@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# ResourceScheduleActivity [Status: Pending]
+# ResourceScheduleActivity [Status: Accepted]
 According to ISO "Individual that is something happening or changing".
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--ResourceScheduleActivity:1.0.0`
 * Governance Authorities: OSDU
