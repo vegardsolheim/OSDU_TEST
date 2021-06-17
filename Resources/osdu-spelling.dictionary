@@ -3028,6 +3028,7 @@ dipq
 dipr
 dipshape
 diptype
+disaggregated
 disconformity
 discretisation
 discretized
@@ -6874,6 +6875,7 @@ lppo
 lpr
 lprli
 lps
+lpsa
 lpsg
 lpuf
 lpws
