@@ -83,14 +83,13 @@ Status: Authoring
 |Geochemistry|Core analysis category Geochemistry.|Geochemistry|-|
 |Geology|Core analysis category Geology.|Geology|-|
 |Geomechanics|Core analysis category Geomechanics.|Geomechanics|-|
-|LPSA|Laser Particle Size Analysis|LPSA|-|
 |Mineralogical Analysis - Mineralog (FTIR)|-|Mineralogy:MineralogicalAnalysis-Mineralog-FTIR|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
 |Mineralogy|Core analysis category Mineralogy.|Mineralogy|-|
 |Organic Petrography and UV Fluorescence|-|Petrology:OrganicPetrographyAndUVFluorescence|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
 |PVT|Core analysis category PVT.|PVT|-|
 |Petrology|Core analysis category Petrology.|Petrology|-|
 |Petrophysics|Core analysis category Petrophysics.|Petrophysics|-|
-|RCA|Routine Core Analysis|RCA|-|
+|RCA|Core analysis category RCA.|RCA|-|
 |Rock catalog - SEM image - Pore cast|-|Petrology:RockCatalog-SEM-Image-PoreCast|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
 |Rock catalog - SEM image|-|Petrology:RockCatalog-SEM image|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
 |Rock catalog - Thin section image|-|Petrology:RockCatalog-ThinSectionImage|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
