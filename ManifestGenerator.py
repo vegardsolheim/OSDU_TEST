@@ -5,6 +5,7 @@ import openpyxl
 import re
 import pathlib
 import urllib
+import fnmatch
 from typing import Union, Tuple
 from git import Repo
 # noinspection PyPackageRequirements
@@ -141,9 +142,11 @@ class Logger(object):
 
 class OsduSpellChecker(object):
     SYMBOLS = [',', '.', ';', '[', ']', '{', '}', '(', ')', '-', '_', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
-               "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '–']
+               "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '–', '~', '^']
+    GUID = '[a-fA-F0-9]{8}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{12}'
 
     def __init__(self):
+        self.is_guid_f = re.compile(self.GUID)
         for i in range(0, 10):
             self.SYMBOLS.append(str(i))
         self.context = ''
@@ -164,6 +167,8 @@ class OsduSpellChecker(object):
     def check_text(self, text):
         errors = set()
         if isinstance(text, str):
+            if self.__is_guid(text):
+                return errors
             text = self.__remove_symbols(text)
             words = text.split()
             split_words = list()
@@ -172,6 +177,9 @@ class OsduSpellChecker(object):
             errors = self.spell.unknown(split_words)
             self.word_list.update(errors)
         return errors
+
+    def __is_guid(self, text: str) -> bool:
+        return self.is_guid_f.search(str(text)) is not None
 
     def __remove_symbols(self, text):
         return re.sub(self.rx, ' ', text)
@@ -288,6 +296,68 @@ class WorkbookReader(object):
                 look_up[cell.column] = value
 
 
+class ReferenceCatalogs(object):
+    FILES = dict()
+    OTHER_CATALOGS = dict()
+    IGNORE_PS = ['ID', 'AliasNameTypeID']
+
+    def __init__(self):
+        all_files = self.find_files(['Manifests', 'reference-data'])
+        for one in reversed(all_files):
+            t = '.'.join(os.path.basename(one).replace(Constants.JSON, '').split('.')[:-3])
+            if t not in self.FILES:
+                self.FILES[t] = one
+
+    @staticmethod
+    def look_up(catalog: str, value: str) -> str:
+        result = value
+        if catalog not in ReferenceCatalogs.IGNORE_PS and catalog.endswith('ID') and '|' not in value:
+            ct = catalog.split('.')[-1][:-2]
+            if ct in ReferenceCatalogs.FILES:
+                if ct not in ReferenceCatalogs.OTHER_CATALOGS:
+                    ReferenceCatalogs.OTHER_CATALOGS[ct] = ReferenceCatalogs.__load_manifest(
+                        ReferenceCatalogs.FILES[ct])
+                identity = ReferenceCatalogs.__look_up(ReferenceCatalogs.OTHER_CATALOGS[ct], value)
+                if identity != '':
+                    result = identity
+        return result
+
+    @staticmethod
+    def __look_up(records: list, value: str) -> str:
+        result = ''
+        for item in records:
+            the_id = item.get('data', dict()).get('ID', '')
+            if the_id == value:
+                return item.get('id', '')
+        return result
+
+    @staticmethod
+    def __load_manifest(path: str):
+        if os.path.isfile(path):
+            try:
+                with open(path, "r", encoding=Constants.UTF8) as text_file:
+                    j_obj = json.load(text_file)
+                records = j_obj.get('ReferenceData')
+                return records
+            except json.decoder.JSONDecodeError as err:
+                print('Error loading JSON {}: {}.'.format(path, str(err)))
+        return []
+
+    @staticmethod
+    def find_files(directory_parts=None, root=os.path.dirname(os.path.abspath(__file__)), search_expression='*.json'):
+        """Find all JSON files in optional sub-path components and root"""
+        found = list()
+        if directory_parts is None:
+            directory_parts = []
+        path = os.path.abspath(root)
+        for part in directory_parts:
+            path = os.path.join(path, part)
+        for root, dirs, files in os.walk(path):
+            for one_file in fnmatch.filter(files, search_expression):
+                found.append(os.path.join(root, one_file))
+        return found
+
+
 class ManifestGenerator(object):
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'  # the schema version of the Manifest
     ALIAS_PRP = ['AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID', 'EffectiveDateTime', 'TerminationDateTime']
@@ -295,6 +365,7 @@ class ManifestGenerator(object):
 
     def __init__(self):
         Constants()  # initialize constants using the environment
+        ReferenceCatalogs()
         self.entity = None
         self.scanner = GitScanner()
         self.data = self.scanner.data
@@ -351,6 +422,7 @@ class ManifestGenerator(object):
         add_me = True
         for key, value in row.items():
             if key not in Constants.EXCLUDED_COLUMNS:
+                value = ReferenceCatalogs.look_up(key, value)
                 if Constants.ARRAY in key:
                     elements = ManifestGenerator.__extract_array_elements(value)
                     ManifestGenerator.__add_array_structure(result, key, elements)
@@ -392,7 +464,7 @@ class ManifestGenerator(object):
             if part not in result:
                 result[part] = list()
         if len(result[part]) != len(values):
-            for val in values:
+            for _ in values:
                 result[part].append(dict())
         for i, val in enumerate(values):
             ManifestGenerator.__add_nested_value(result[part][i], part1, val)
@@ -486,7 +558,7 @@ class ManifestGenerator(object):
             id_candidate = row.get(reader.DEFAULT_PRP[reader.CODE],  # priority Code
                                    row.get(reader.DEFAULT_PRP[reader.NAME], None))  # take Name
         if id_candidate is None:
-            print('Error: workbook # {} row did not yield an id: {}'.format(n, reader.entity))
+            print('Warning: workbook # {} row did not yield an id: {}'.format(n, reader.entity))
             return None
         else:
             proposed = id_candidate
@@ -573,7 +645,7 @@ class ManifestGenerator(object):
 
     @staticmethod
     def __kind_fragment_from_file_name(file_name: str) -> str:
-        name = file_name.replace('.xlsx', '').replace('.json', '')
+        name = file_name.replace('.xlsx', '').replace(Constants.JSON, '')
         parts = name.split('.')
         if len(parts) > 3:
             version = '.'.join(parts[-3:])
@@ -650,8 +722,11 @@ class GitScanner(object):
                     data[folder][Constants.DATE] = datetime.datetime.fromtimestamp(commit.committed_date)
                     sha = self.repo.git.rev_parse(commit_id, short=8)
                     data[folder][Constants.SHA] = sha
-                    data[folder][Constants.PATH] = _path
-                    self.data[workbook] = data
+                else:  # new or renamed
+                    data[folder][Constants.DATE] = '-'
+                    data[folder][Constants.SHA] = 'No SHA yet'
+                data[folder][Constants.PATH] = _path
+                self.data[workbook] = data
         print('\nFinished scanning the repository.\n')
 
     @staticmethod
