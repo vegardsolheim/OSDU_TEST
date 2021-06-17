@@ -83,13 +83,14 @@ Status: Authoring
 |Geochemistry|Core analysis category Geochemistry.|Geochemistry|-|
 |Geology|Core analysis category Geology.|Geology|-|
 |Geomechanics|Core analysis category Geomechanics.|Geomechanics|-|
+|LPSA|Laser Particle Size Analysis|LPSA|-|
 |Mineralogical Analysis - Mineralog (FTIR)|-|Mineralogy:MineralogicalAnalysis-Mineralog-FTIR|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
 |Mineralogy|Core analysis category Mineralogy.|Mineralogy|-|
 |Organic Petrography and UV Fluorescence|-|Petrology:OrganicPetrographyAndUVFluorescence|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
 |PVT|Core analysis category PVT.|PVT|-|
 |Petrology|Core analysis category Petrology.|Petrology|-|
 |Petrophysics|Core analysis category Petrophysics.|Petrophysics|-|
-|RCA|Core analysis category RCA.|RCA|-|
+|RCA|Routine Core Analysis|RCA|-|
 |Rock catalog - SEM image - Pore cast|-|Petrology:RockCatalog-SEM-Image-PoreCast|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
 |Rock catalog - SEM image|-|Petrology:RockCatalog-SEM image|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
 |Rock catalog - Thin section image|-|Petrology:RockCatalog-ThinSectionImage|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
@@ -109,6 +110,16 @@ Status: Authoring
 |X-ray diffraction - QXRD|-|Mineralogy:X-RayDiffraction-QXRD|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
 
 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# CoreAnalysisType.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| Referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | CoreAnalysisTypeID | one |
+| Referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | CoreAnalysisTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

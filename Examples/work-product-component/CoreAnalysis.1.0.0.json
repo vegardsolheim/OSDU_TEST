@@ -36,10 +36,10 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "MeasuredDiameter",
-        "MeasuredLength",
-        "TopMeasuredDepth",
-        "BottomMeasuredDepth",
+        "Sample.MeasuredDiameter",
+        "Sample.MeasuredLength",
+        "Sample.TopMeasuredDepth",
+        "Sample.BottomMeasuredDepth",
         "Measurements[].TopDepth",
         "Measurements[].BaseDepth"
       ]
@@ -50,7 +50,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.0002,\"c\":1.0,\"d\":0.0},\"symbol\":\"ct\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ct:",
       "propertyNames": [
-        "MeasuredWeight"
+        "Sample.MeasuredWeight"
       ]
     }
   ],
@@ -280,30 +280,33 @@
       }
     ],
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "CoreIntervalID": "namespace:master-data--CoreInterval:SomeUniqueCoreIntervalID:",
-    "CoreSampleID": "namespace:master-data--CoreSample:SomeUniqueCoreSampleID:",
-    "CoreAnalysisTypeID": "Example Core Analysis Type ID",
+    "CoreAnalysisTypeID": "namespace:reference-data--CoreAnalysisType:Petrophysics:",
     "MinGeologicalAge": "Example MinGeologicalAge",
     "MaxGeologicalAge": "Example MaxGeologicalAge",
-    "DateOfCollection": "Example DateOfCollection",
-    "SampleType": "namespace:reference-data--CoreSampleType:Barrel:",
-    "TypeOfPlug": "namespace:reference-data--CorePlugType:RSWC:",
-    "Orientation": "Example Orientation",
-    "LabTest": "Example LabTest",
-    "MeasuredDiameter": 12345.6,
-    "MeasuredLength": 12345.6,
-    "MeasuredWeight": 12345.6,
-    "TopMeasuredDepth": 12345.6,
-    "BottomMeasuredDepth": 12345.6,
-    "ServiceCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+    "Sample": {
+      "CoreSampleID": "namespace:master-data--CoreSample:SomeUniqueCoreSampleID:",
+      "CoreIntervalID": "namespace:master-data--CoreInterval:SomeUniqueCoreIntervalID:",
+      "CoreAnalysisTypeID": "namespace:reference-data--CoreAnalysisType:Petrophysics:",
+      "DateOfCollection": "Example DateOfCollection",
+      "SampleType": "namespace:reference-data--CoreSampleType:Barrel:",
+      "TypeOfPlug": "namespace:reference-data--CorePlugType:RSWC:",
+      "Orientation": "Example Orientation",
+      "LabTest": "Example LabTest",
+      "MeasuredDiameter": 12345.6,
+      "MeasuredLength": 12345.6,
+      "MeasuredWeight": 12345.6,
+      "TopMeasuredDepth": 12345.6,
+      "BottomMeasuredDepth": 12345.6,
+      "ServiceCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:"
+    },
     "Measurements": [
       {
         "LabTestName": "Example Lab Test Name",
         "Mnemonic": "Example Mnemonic",
         "TopDepth": 12345.6,
         "BaseDepth": 12345.6,
-        "DepthUnit": "namespace:reference-data--UnitOfMeasure:m:",
-        "MeasurementUnit": "namespace:reference-data--UnitOfMeasure:m:",
+        "DepthUnitID": "namespace:reference-data--UnitOfMeasure:m:",
+        "MeasurementUnitID": "namespace:reference-data--UnitOfMeasure:m:",
         "FirstSampleID": "Example First Sample ID",
         "LastSampleID": "Example Last Sample ID",
         "Min": 12345.6,

@@ -114,34 +114,17 @@
                 }
               ]
             },
-            "CoreIntervalID": {
-              "type": "string",
-              "title": "Core Interval ID",
-              "description": "The relationship to the CoreInterval to which this core analysis belongs.",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-CoreInterval:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "master-data",
-                  "EntityType": "CoreInterval"
-                }
-              ]
-            },
-            "CoreSampleID": {
-              "type": "string",
-              "title": "Core Sample ID",
-              "description": "The relationship to the CoreSample to which this core analysis belongs.",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-CoreSample:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "master-data",
-                  "EntityType": "CoreSample"
-                }
-              ]
-            },
             "CoreAnalysisTypeID": {
               "type": "string",
               "title": "Core Analysis Type ID",
-              "description": "The classification of this core analysis."
+              "description": "The classification of this core analysis.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoreAnalysisType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "CoreAnalysisType"
+                }
+              ]
             },
             "MinGeologicalAge": {
               "type": "string",
@@ -153,88 +136,131 @@
               "title": "MaxGeologicalAge",
               "description": "Maximum Geological Age. Example: Cretaceous, Early | Ecoene | Paleocene"
             },
-            "DateOfCollection": {
-              "type": "string",
-              "title": "DateOfCollection",
-              "description": "Date on which Sample was collected",
-              "format": "date",
-              "x-osdu-frame-of-reference": "DateTime"
-            },
-            "SampleType": {
-              "type": "string",
-              "title": "SampleType",
-              "description": "Describes the type of sample. Example: Whole Core | Plug | Cuttings",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoreSampleType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "CoreSampleType"
+            "Sample": {
+              "type": "object",
+              "title": "Sample Information",
+              "description": "A group of properties specific to the core sample used in the analysis.",
+              "properties": {
+                "CoreSampleID": {
+                  "type": "string",
+                  "title": "Core Sample ID",
+                  "description": "The relationship to the CoreSample to which this core analysis belongs.",
+                  "pattern": "^[\\w\\-\\.]+:master-data\\-\\-CoreSample:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                  "x-osdu-relationship": [
+                    {
+                      "GroupType": "master-data",
+                      "EntityType": "CoreSample"
+                    }
+                  ]
+                },
+                "CoreIntervalID": {
+                  "type": "string",
+                  "title": "Core Interval ID",
+                  "description": "The relationship to the CoreInterval to which this core analysis belongs.",
+                  "pattern": "^[\\w\\-\\.]+:master-data\\-\\-CoreInterval:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                  "x-osdu-relationship": [
+                    {
+                      "GroupType": "master-data",
+                      "EntityType": "CoreInterval"
+                    }
+                  ]
+                },
+                "CoreAnalysisTypeID": {
+                  "type": "string",
+                  "title": "Core Analysis Type ID",
+                  "description": "The classification of this core analysis.",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoreAnalysisType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                  "x-osdu-relationship": [
+                    {
+                      "GroupType": "reference-data",
+                      "EntityType": "CoreAnalysisType"
+                    }
+                  ]
+                },
+                "DateOfCollection": {
+                  "type": "string",
+                  "title": "DateOfCollection",
+                  "description": "Date on which Sample was collected",
+                  "format": "date",
+                  "x-osdu-frame-of-reference": "DateTime"
+                },
+                "SampleType": {
+                  "type": "string",
+                  "title": "SampleType",
+                  "description": "Describes the type of sample. Example: Whole Core | Plug | Cuttings",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoreSampleType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                  "x-osdu-relationship": [
+                    {
+                      "GroupType": "reference-data",
+                      "EntityType": "CoreSampleType"
+                    }
+                  ]
+                },
+                "TypeOfPlug": {
+                  "type": "string",
+                  "title": "TypeOfPlug",
+                  "description": "Describes the type of plug. Example: RSWC | PSWC",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CorePlugType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                  "x-osdu-relationship": [
+                    {
+                      "GroupType": "reference-data",
+                      "EntityType": "CorePlugType"
+                    }
+                  ]
+                },
+                "Orientation": {
+                  "type": "string",
+                  "title": "Orientation",
+                  "description": "Describes the Orientation. Example: Horizontal or Vertical"
+                },
+                "LabTest": {
+                  "type": "string",
+                  "title": "LabTest",
+                  "description": "Describes the name of the Lab test"
+                },
+                "MeasuredDiameter": {
+                  "type": "number",
+                  "title": "MeasuredDiameter",
+                  "description": "Measured Diameter of the Core Sample",
+                  "x-osdu-frame-of-reference": "UOM:length"
+                },
+                "MeasuredLength": {
+                  "type": "number",
+                  "title": "MeasuredLength",
+                  "description": "Measured Length of the Core Sample",
+                  "x-osdu-frame-of-reference": "UOM:length"
+                },
+                "MeasuredWeight": {
+                  "type": "number",
+                  "title": "MeasuredWeight",
+                  "description": "Measured weight of the Core Sample",
+                  "x-osdu-frame-of-reference": "UOM:mass"
+                },
+                "TopMeasuredDepth": {
+                  "type": "number",
+                  "title": "Top Measured Depth",
+                  "description": "The top measured depth of the interval associated to the sample.",
+                  "x-osdu-frame-of-reference": "UOM:length"
+                },
+                "BottomMeasuredDepth": {
+                  "type": "number",
+                  "title": "Bottom Measured Depth",
+                  "description": "The bottom measured depth of the interval associated to the sample.",
+                  "x-osdu-frame-of-reference": "UOM:length"
+                },
+                "ServiceCompanyID": {
+                  "type": "string",
+                  "title": "ServiceCompanyID",
+                  "description": "Service Company ID",
+                  "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                  "x-osdu-relationship": [
+                    {
+                      "GroupType": "master-data",
+                      "EntityType": "Organisation"
+                    }
+                  ]
                 }
-              ]
-            },
-            "TypeOfPlug": {
-              "type": "string",
-              "title": "TypeOfPlug",
-              "description": "Describes the type of plug. Example: RSWC | PSWC",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CorePlugType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "CorePlugType"
-                }
-              ]
-            },
-            "Orientation": {
-              "type": "string",
-              "title": "Orientation",
-              "description": "Describes the Orientation. Example: Horizontal or Vertical"
-            },
-            "LabTest": {
-              "type": "string",
-              "title": "LabTest",
-              "description": "Describes the name of the Lab test"
-            },
-            "MeasuredDiameter": {
-              "type": "number",
-              "title": "MeasuredDiameter",
-              "description": "Measured Diameter of the Core Sample",
-              "x-osdu-frame-of-reference": "UOM:length"
-            },
-            "MeasuredLength": {
-              "type": "number",
-              "title": "MeasuredLength",
-              "description": "Measured Length of the Core Sample",
-              "x-osdu-frame-of-reference": "UOM:length"
-            },
-            "MeasuredWeight": {
-              "type": "number",
-              "title": "MeasuredWeight",
-              "description": "Measured weight of the Core Sample",
-              "x-osdu-frame-of-reference": "UOM:mass"
-            },
-            "TopMeasuredDepth": {
-              "type": "number",
-              "title": "TopMeasuredDepth",
-              "description": "OSDU Native Top Measured Depth of the Core Sample",
-              "x-osdu-frame-of-reference": "UOM:length"
-            },
-            "BottomMeasuredDepth": {
-              "type": "number",
-              "title": "BottomMeasuredDepth",
-              "description": "OSDU Native Bottom Measured Depth of the Core Sample",
-              "x-osdu-frame-of-reference": "UOM:length"
-            },
-            "ServiceCompanyID": {
-              "type": "string",
-              "title": "ServiceCompanyID",
-              "description": "Service Company ID",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "master-data",
-                  "EntityType": "Organisation"
-                }
-              ]
+              }
             },
             "Measurements": {
               "type": "array",
@@ -270,9 +296,9 @@
                     "description": "Base Depth",
                     "x-osdu-frame-of-reference": "UOM:length"
                   },
-                  "DepthUnit": {
+                  "DepthUnitID": {
                     "type": "string",
-                    "title": "DepthUnit",
+                    "title": "Depth Unit ID",
                     "description": "Unit of Measure for Top and Base depth",
                     "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
@@ -282,9 +308,9 @@
                       }
                     ]
                   },
-                  "MeasurementUnit": {
+                  "MeasurementUnitID": {
                     "type": "string",
-                    "title": "Measurement Unit",
+                    "title": "Measurement Unit ID",
                     "description": "Unit of Measure for the Mnemonic md, % etc.,",
                     "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [

@@ -1707,9 +1707,9 @@
       },
       {
         "cardinality": "1",
-        "name": "CoreIntervalID",
-        "targetEntity": "CoreInterval",
-        "targetGroup": "master-data",
+        "name": "CoreAnalysisTypeID",
+        "targetEntity": "CoreAnalysisType",
+        "targetGroup": "reference-data",
         "type": "relation"
       },
       {
@@ -1717,6 +1717,20 @@
         "name": "CoreSampleID",
         "targetEntity": "CoreSample",
         "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CoreIntervalID",
+        "targetEntity": "CoreInterval",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CoreAnalysisTypeID",
+        "targetEntity": "CoreAnalysisType",
+        "targetGroup": "reference-data",
         "type": "relation"
       },
       {
@@ -1742,14 +1756,14 @@
       },
       {
         "cardinality": "*",
-        "name": "Measurements.DepthUnit",
+        "name": "Measurements.DepthUnitID",
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "Measurements.MeasurementUnit",
+        "name": "Measurements.MeasurementUnitID",
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
