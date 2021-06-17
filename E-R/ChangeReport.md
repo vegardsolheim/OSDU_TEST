@@ -43,3 +43,11 @@ Detailed report [2021-04-29](./_ChangeReports/ChangeReport-2021-04-29.md).
    1. [`osdu:wks:master-data--ActivityTemplate:1.0.0`](../E-R/master-data/ActivityTemplate.1.0.0.md) for workflows, and
    1. [`osdu:wks:master-data--ActivityTemplateArc:1.0.0`](../E-R/master-data/ActivityTemplateArc.1.0.0.md) to control
       the sequence of activity templates.
+1. **Helicopter Resources Coordination** <br>
+   This operator led initiative created the following new types:
+   1. [`osdu:wks:master-data--Heliport:1.0.0`](./master-data/Heliport.1.0.0.md) 
+      _A designated landing and take-off place for helicopters._
+   1. [`osdu:wks:work-product-component--HelicopterResourceSchedule:1.0.0`](./work-product-component/HelicopterResourceSchedule.1.0.0.md)
+      _Specification of a schedule that contains all that is required as a basis for execution, and that specifies start and end dates for component activities_
+   1. [`osdu:wks:work-product-component--ResourceScheduleActivity:1.0.0`](./work-product-component/ResourceScheduleActivity.1.0.0.md)|   
+      _According to ISO "Individual that is something happening or changing"_

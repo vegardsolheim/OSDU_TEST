@@ -258,7 +258,7 @@
     "SenderID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "OriginHeliport": "namespace:master-data--Heliport:SomeUniqueHeliportID:",
     "DestinationHeliport": "namespace:master-data--Heliport:SomeUniqueHeliportID:",
-    "SchedulingSoftware": "Example SchedulingSoftware",
+    "SchedulingSoftware": "Example Scheduling Software",
     "ExtensionProperties": {}
   }
 }

@@ -104,6 +104,7 @@
           "properties": {
             "SenderID": {
               "type": "string",
+              "title": "Sender ID",
               "description": "\"Record Id\" of Owner & Operator sending the schedule.",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
@@ -115,7 +116,8 @@
             },
             "OriginHeliport": {
               "type": "string",
-              "description": "Official name \"Record Id\" of the heliport or platform  helicopters are flying from.",
+              "title": "Origin Heliport ID",
+              "description": "\"Record Id\" of the heliport or platform  helicopters are flying from.",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Heliport:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -126,7 +128,8 @@
             },
             "DestinationHeliport": {
               "type": "string",
-              "description": "Official name \"Record Id\" of the heliport or platform helicopters are flying to.",
+              "title": "Destination Heliport ID",
+              "description": "\"Record Id\" of the heliport or platform helicopters are flying to.",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Heliport:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -137,6 +140,7 @@
             },
             "SchedulingSoftware": {
               "type": "string",
+              "title": "Scheduling Software",
               "description": "Which software was the schedule exported from."
             }
           }
