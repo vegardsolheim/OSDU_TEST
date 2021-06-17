@@ -257,7 +257,7 @@ class EnergisticsPropertyConverter(object):
             'Revision': EnergisticsPropertyConverter.DATE
         }
         root = Utility.get_authoring_root()
-        target = os.path.join(root, 'Authoring', 'PropertyType.1.0.0.xlsx')
+        target = os.path.join(root, 'Published', 'PropertyType.1.0.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['PropertyType']
