@@ -22,9 +22,24 @@ Detailed report [2021-04-01](./_ChangeReports/ChangeReport-2021-04-01.md).
 
 # Snapshot 2021-04-29
 Detailed report [2021-04-29](./_ChangeReports/ChangeReport-2021-04-29.md).
-1. Added `osdu:wks:work-product-component--WellLog:1.1.0`, which enables WellLogs to support
-   sampling other than measured depth.
-1. Added `osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`, classifying the 
-   WellLog sampling type.
-1. Correcting the `osdu:wks:work-product-component--TubularUmbilical:1.0.0` review status to 
-   Accepted.
+1. Added [`osdu:wks:work-product-component--WellLog:1.1.0`](../E-R/work-product-component/WellLog.1.1.0.md), 
+   which enables WellLogs to support sampling other than measured depth.
+1. Added [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md), 
+   classifying the WellLog sampling type.
+1. Correcting the 
+   [`osdu:wks:work-product-component--TubularUmbilical:1.0.0`](../E-R/work-product-component/TubularUmbilical.1.0.0.md) 
+   review status to Accepted.
+1. Added [`osdu:wks:reference-data--PropertyType:1.0.0`](../E-R/reference-data/PropertyType.1.0.0.md) 
+   representing the OPEN Energistics PWLS 3 property types. These reference data records are 
+   identified by UUIDs. To increase usability
+   via search, [`osdu:wks:AbstractPropertyType:1.0.0`](../E-R/abstract/AbstractPropertyType.1.0.0.md) 
+   was added, which combines the `id` with the derived `Name` of the referenced record.
+1. **Activity Model** <br>
+   Major data model contribution informed by Energistics and extended to support workflows.
+   The capabilities are best understood via the [WorkedExamples](../Examples/WorkedExamples/Activity/README.md).
+   The main schemas are:
+   1. [`osdu:wks:work-product-component--Activity:1.0.0`](../E-R/work-product-component/Activity.1.0.0.md) for 
+      normal software processing activities,
+   1. [`osdu:wks:master-data--ActivityTemplate:1.0.0`](../E-R/master-data/ActivityTemplate.1.0.0.md) for workflows, and
+   1. [`osdu:wks:master-data--ActivityTemplateArc:1.0.0`](../E-R/master-data/ActivityTemplateArc.1.0.0.md) to control
+      the sequence of activity templates.
