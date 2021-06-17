@@ -6,6 +6,7 @@ from typing import Tuple, Union
 class Constants(object):
     # JSON schema keywords
     PATTERN = 'pattern'
+    DEFAULT = 'default'
     D_REF = '$ref'
     D_ID = '$id'
     D_SCHEMA = '$schema'
