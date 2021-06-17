@@ -57,6 +57,8 @@ Properties shared with all master-data schema instances.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Included by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | allOf | one |
+| Included by | [ActivityTemplateArc.1.0.0](../master-data/ActivityTemplateArc.1.0.0.md) | allOf | one |
 | Included by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | allOf | one |
 | Included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | allOf | one |
 | Included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | allOf | one |

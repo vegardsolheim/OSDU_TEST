@@ -195,6 +195,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [AbstractActivityParameter.1.0.0](../abstract/AbstractActivityParameter.1.0.0.md) | DataQuantityParameterUOMID | one |
 | Referred to by | [AbstractFacilitySpecification.1.0.0](../abstract/AbstractFacilitySpecification.1.0.0.md) | UnitOfMeasureID | one |
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalMeasurementUnitOfMeasureID | one |
 | Referred to by | [AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) | unitOfMeasureID | one |

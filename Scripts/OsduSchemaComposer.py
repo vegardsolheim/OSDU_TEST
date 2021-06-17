@@ -640,6 +640,12 @@ class OsduSchemaComposer(object):
     @staticmethod
     def __create_property_list(schema: Any, cumulative_key: str, prp_list: dict):
         if isinstance(schema, dict):
+            if Constants.D_REF in schema:
+                trg = schema[Constants.D_REF].split('/')[-1]
+                paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, trg)
+                if len(paths) > 0:
+                    schema = Utility.load_json(paths[0])
+
             p_type = schema.get(Constants.TYPE)
             for key, fragment in schema.items():
                 k = OsduSchemaComposer.__filter_json_artefacts(schema, cumulative_key, key)
@@ -654,8 +660,11 @@ class OsduSchemaComposer(object):
     def __filter_json_artefacts(schema: Any, cumulative_key: str, key: str) -> str:
         if isinstance(schema, dict) and \
                 schema.get(Constants.TYPE, '') == Constants.OBJECT and key == Constants.PROPERTIES or \
-                key == 'allOf' or key == 'oneOf':
+                key == Constants.ALL_OF or key == Constants.ONE_OF or key == Constants.D_REF:
             result = cumulative_key
+        elif isinstance(schema, dict) and \
+                schema.get(Constants.TYPE, '') == Constants.ARRAY and key == Constants.ITEMS:
+            result = cumulative_key + '[]'
         else:
             result = cumulative_key + '.' + key
         return result
