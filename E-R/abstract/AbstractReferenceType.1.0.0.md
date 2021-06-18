@@ -49,6 +49,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [BasinType.1.0.0](../reference-data/BasinType.1.0.0.md) | allOf | one |
 | Included by | [BinGridDefinitionMethodType.1.0.0](../reference-data/BinGridDefinitionMethodType.1.0.0.md) | allOf | one |
 | Included by | [CalculationMethodType.1.0.0](../reference-data/CalculationMethodType.1.0.0.md) | allOf | one |
+| Included by | [CollectionPurpose.1.0.0](../reference-data/CollectionPurpose.1.0.0.md) | allOf | one |
 | Included by | [CompressionMethodType.1.0.0](../reference-data/CompressionMethodType.1.0.0.md) | allOf | one |
 | Included by | [ContractorType.1.0.0](../reference-data/ContractorType.1.0.0.md) | allOf | one |
 | Included by | [CoordinateReferenceSystem.1.0.0](../reference-data/CoordinateReferenceSystem.1.0.0.md) | allOf | one |
@@ -62,14 +63,20 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DrillingReasonType.1.0.0](../reference-data/DrillingReasonType.1.0.0.md) | allOf | one |
 | Included by | [EncodingFormatType.1.0.0](../reference-data/EncodingFormatType.1.0.0.md) | allOf | one |
 | Included by | [ExistenceKind.1.0.0](../reference-data/ExistenceKind.1.0.0.md) | allOf | one |
+| Included by | [FacetRole.1.0.0](../reference-data/FacetRole.1.0.0.md) | allOf | one |
+| Included by | [FacetType.1.0.0](../reference-data/FacetType.1.0.0.md) | allOf | one |
 | Included by | [FacilityEventType.1.0.0](../reference-data/FacilityEventType.1.0.0.md) | allOf | one |
 | Included by | [FacilityStateType.1.0.0](../reference-data/FacilityStateType.1.0.0.md) | allOf | one |
 | Included by | [FacilityType.1.0.0](../reference-data/FacilityType.1.0.0.md) | allOf | one |
+| Included by | [FaultThrowType.1.0.0](../reference-data/FaultThrowType.1.0.0.md) | allOf | one |
 | Included by | [FeatureType.1.0.0](../reference-data/FeatureType.1.0.0.md) | allOf | one |
+| Included by | [FluidContactType.1.0.0](../reference-data/FluidContactType.1.0.0.md) | allOf | one |
 | Included by | [GeoPoliticalEntityType.1.0.0](../reference-data/GeoPoliticalEntityType.1.0.0.md) | allOf | one |
 | Included by | [GeologicalFormation.1.0.0](../reference-data/GeologicalFormation.1.0.0.md) | allOf | one |
 | Included by | [HeaderKeyName.1.0.0](../reference-data/HeaderKeyName.1.0.0.md) | allOf | one |
+| Included by | [IndexableElement.1.0.0](../reference-data/IndexableElement.1.0.0.md) | allOf | one |
 | Included by | [InterpolationMethod.1.0.0](../reference-data/InterpolationMethod.1.0.0.md) | allOf | one |
+| Included by | [InterpretationType.1.0.0](../reference-data/InterpretationType.1.0.0.md) | allOf | one |
 | Included by | [LegalStatus.1.0.0](../reference-data/LegalStatus.1.0.0.md) | allOf | one |
 | Included by | [LicenseState.1.0.0](../reference-data/LicenseState.1.0.0.md) | allOf | one |
 | Included by | [LineageRelationshipType.1.0.0](../reference-data/LineageRelationshipType.1.0.0.md) | allOf | one |
@@ -103,6 +110,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ProcessingParameterType.1.0.0](../reference-data/ProcessingParameterType.1.0.0.md) | allOf | one |
 | Included by | [ProjectRole.1.0.0](../reference-data/ProjectRole.1.0.0.md) | allOf | one |
 | Included by | [ProjectStateType.1.0.0](../reference-data/ProjectStateType.1.0.0.md) | allOf | one |
+| Included by | [PropertyCategory.1.0.0](../reference-data/PropertyCategory.1.0.0.md) | allOf | one |
 | Included by | [PropertyFieldRepresentationType.1.0.0](../reference-data/PropertyFieldRepresentationType.1.0.0.md) | allOf | one |
 | Included by | [PropertyNameType.1.0.0](../reference-data/PropertyNameType.1.0.0.md) | allOf | one |
 | Included by | [PropertyType.1.0.0](../reference-data/PropertyType.1.0.0.md) | allOf | one |

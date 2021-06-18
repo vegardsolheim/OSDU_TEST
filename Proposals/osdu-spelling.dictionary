@@ -72,6 +72,7 @@ ed50
 endian
 endianness
 energistics
+enumerations
 env
 epsg
 esri
@@ -101,6 +102,7 @@ iana
 iaxis
 incompliant
 increment
+indexable
 infos
 inline
 inlines
@@ -190,6 +192,7 @@ regex
 reprojected
 resistivity
 resolvable
+resqml
 rev2
 rms
 rop
