@@ -450,6 +450,70 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:ActivityTemplate",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ActivityTemplate",
+        "Description": "Description of one type of activity.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ActivityTemplate.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--ActivityTemplate:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ActivityTemplateArc",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ActivityTemplateArc",
+        "Description": "An 'arc' establishing a link between ActivityTemplate input and output parameters.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ActivityTemplateArc.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--ActivityTemplateArc:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:Agreement",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -3911,6 +3975,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:ParameterKind",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ParameterKind",
+        "Description": "ParameterKind describes the value type of the parameter. Known values are integer, double, string, timestamp, subActivity, dataObject.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ParameterKind.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ParameterKind:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "Energistics"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ParameterRole",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ParameterRole",
+        "Description": "Reference value type describing how an activity  parameter was used by an activity, such as input, output, control, constraint, agent, predecessor activity, successor activity.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ParameterRole.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ParameterRole:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:ParameterType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -5424,43 +5562,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:StringClass",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "StringClass",
-        "Description": "Used to describe the string classes.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/StringClass.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--StringClass:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "None"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "LOCAL"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:type--Type:TectonicSettingType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -6348,7 +6449,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:ClassificationTable",
+      "id": "{{NAMESPACE}}:type--Type:Activity",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -6367,11 +6468,11 @@
         ]
       },
       "data": {
-        "Name": "ClassificationTable",
-        "Description": "Missing Description!",
+        "Name": "Activity",
+        "Description": "Instance of a given activity",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ClassificationTable.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ClassificationTable:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/Activity.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--Activity:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
