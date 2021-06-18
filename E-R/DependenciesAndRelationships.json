@@ -1670,6 +1670,54 @@
       }
     ]
   },
+  "ConnectedSourceDataJob.0.3.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractLegalTags.1.0.0",
+      "AbstractAccessControlList.1.0.0"
+    ],
+    "entity_name": "ConnectedSourceDataJob",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--ConnectedSourceDataJob:0.3.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConnectedSourceRegistryEntryID",
+        "targetEntity": "ConnectedSourceRegistryEntry",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Workflows.SourceTypeID",
+        "targetEntity": "ConnectedDataSourceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OnIngestionLegalTags",
+        "targetEntity": "AbstractLegalTags.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "OnIngestionAcl",
+        "targetEntity": "AbstractAccessControlList.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "ConnectedSourceRegistryEntry.0.2.0": {
     "dependencies": [
       "AbstractMaster.1.0.0"
@@ -1697,6 +1745,45 @@
         "cardinality": "*",
         "name": "ServiceAccounts.AuthorizationTypeID",
         "targetEntity": "AuthorizationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "ConnectedSourceRegistryEntry.0.3.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0"
+    ],
+    "entity_name": "ConnectedSourceRegistryEntry",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:0.3.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "AgreementIDs",
+        "targetEntity": "Agreement",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SecuritySchemes.Type",
+        "targetEntity": "SecuritySchemeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SecuritySchemes.Flow",
+        "targetEntity": "OAuth2FlowType",
         "targetGroup": "reference-data",
         "type": "relation"
       }
@@ -3489,6 +3576,29 @@
       }
     ]
   },
+  "OAuth2FlowType.0.1.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "OAuth2FlowType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--OAuth2FlowType:0.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "OSDUJsonExtensions.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -4472,6 +4582,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--SectionType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "SecuritySchemeType.0.1.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SecuritySchemeType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SecuritySchemeType:0.1.0",
     "relations": [
       {
         "cardinality": "1",

@@ -1,0 +1,206 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceRegistryEntry.0.3.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Connected Source Registry Entry",
+  "description": "System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "Descriptive label given to the data source. This could be the name of an organisation and/or the name of a specific database or system.",
+          "example": "TGS",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "Description": {
+          "type": "string",
+          "title": "Description",
+          "description": "Additional information/description about the data source",
+          "example": "Connectivity information for TGS supplier endpoints serving well logs.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "FullOSDUImplementationIndicator": {
+          "type": "boolean",
+          "title": "OSDU Implementation Type",
+          "description": "Flag that determines whether the external source has a full OSDU implementation (true) or a wrapper facade over proprietary APIs (false)",
+          "example": true,
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "AgreementIDs": {
+          "type": "array",
+          "title": "Agreement IDs",
+          "description": "References to applicable agreements governing the use of the data source",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Agreement:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "SecuritySchemes": {
+          "type": "array",
+          "title": "List of security schemes",
+          "description": "List of security schemes available for use in authorizing against OSDU-compliant APIs of a connected data source.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "items": {
+            "type": "object",
+            "title": "SecurtyScheme",
+            "description": "Metadata used to retrieve or generate credentials needed for authorization.",
+            "properties": {
+              "Name": {
+                "type": "string",
+                "title": "Security scheme name",
+                "description": "Unique name given to a security scheme",
+                "example": "TGS account",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "Type": {
+                "type": "string",
+                "title": "Scheme type",
+                "description": "Type of security schema",
+                "example": "OAuth2",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SecuritySchemeType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "Flow": {
+                "type": "string",
+                "title": "OAuth2 flow type",
+                "description": "OAuth2 flow, or grant type",
+                "example": "client_credentials",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-OAuth2FlowType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "CallbackUrl": {
+                "type": "string",
+                "title": "Callback Url",
+                "description": "Url the identity provider will send the token to in OAuth2 authorization code flows",
+                "example": "https://my.osdu.com/auth/signin-oidc",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "AuthorizationUrl": {
+                "type": "string",
+                "title": "Authorization Url",
+                "description": "Authorization endpoint of the identity provider used in OAuth2 flows",
+                "example": "https://login.microsoftonline.com/.../oauth2/v2.0/authorize",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "TokenUrl": {
+                "type": "string",
+                "title": "Token Url",
+                "description": "Token endpoint of the identity provider used in OAuth2 flows",
+                "example": "https://login.microsoftonline.com/.../oauth2/v2.0/token",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "ScopesKey": {
+                "type": "string",
+                "title": "Secret key for Scopes",
+                "description": "Key for obtaining the space-delimited scopes list for use in OAuth2 flows from the secret repository",
+                "example": "tgs_account_scopes",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "ClientID": {
+                "type": "string",
+                "title": "Client ID",
+                "description": "Client ID",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "ClientSecretKey": {
+                "type": "string",
+                "title": "Client Secret",
+                "description": "Key for obtaining the client secret for use in OAuth2 flows from the secret repository",
+                "example": "tgs_account_client_secret",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "Audience": {
+                "type": "string",
+                "title": "Audience",
+                "description": "Audience used in OAuth2 flows",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "RefreshTokenKey": {
+                "type": "string",
+                "title": "Secret key for Refresh token",
+                "description": "Key for obtaining a refresh token from the secret repository",
+                "example": "tgs_account_refresh_token",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "AccessTokenKey": {
+                "type": "string",
+                "title": "Secret key for Access token",
+                "description": "Key for obtaining an access token from the secret repository",
+                "example": "tgs_account_access_token",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "APIKey": {
+                "type": "string",
+                "title": "Secret key for API key",
+                "description": "Key for obtaining an API key from the secret repository",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "SecretRepoUrl": {
+                "type": "string",
+                "title": "Secret repository Url",
+                "description": "Url of the secret repository containing secrets for this security scheme",
+                "example": "https://myvault.vault.azure.net/secrets/",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              }
+            },
+            "required": [
+              "Name",
+              "Type",
+              "SecretRepoUrl"
+            ]
+          }
+        }
+      },
+      "required": [
+        "Name",
+        "SecuritySchemes"
+      ]
+    }
+  ]
+}
