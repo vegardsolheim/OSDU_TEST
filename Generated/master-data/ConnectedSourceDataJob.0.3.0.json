@@ -199,7 +199,7 @@
                   ],
                   "SourceType": "OSDUCore",
                   "Url": "https://www.tgs.com/osdu/indexSearch",
-                  "ServiceAccountName": "TGS_Main"
+                  "SecuritySchemaName": "TGS_Main"
                 },
                 {
                   "WorkflowTag": "INGEST",
@@ -216,7 +216,7 @@
                   ],
                   "SourceType": "null",
                   "Url": "null",
-                  "ServiceAccountName": "null"
+                  "SecuritySchemaName": "null"
                 }
               ],
               "x-osdu-attribution-authority": "The Open Group",
@@ -299,7 +299,7 @@
                   },
                   "SecuritySchemeName": {
                     "type": "string",
-                    "title": "Service account Name",
+                    "title": "Security Scheme Name",
                     "description": "Reference name for the security scheme in the ConnectedSourceRegistryEntry document this scheduled job belongs to.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
