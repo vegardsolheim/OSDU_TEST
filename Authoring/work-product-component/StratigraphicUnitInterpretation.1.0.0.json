@@ -1,0 +1,60 @@
+{
+  "x-osdu-review-status": "Pending",
+  "x-osdu-supported-file-formats": [
+    "RESQML"
+  ],
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/StratigraphicUnitInterpretation.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "StratigraphicUnitInterpretation",
+  "description": "One of potentially many boundary interpretations as a single consistent description of a local boundary feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractGeologicUnitInterpretation.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "LocalRockVolumeFeatureID": {
+          "type": "string",
+          "title": "Local Rock Volume Feature ID",
+          "description": "The reference to a local rock volume feature, wto which this interpretation is associated.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalRockVolumeFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "DepositionGeometryTypeID": {
+          "type": "string",
+          "title": "Deposition Geometry Type ID",
+          "description": "The reference to the deposition geometry type (Energistics RESQML DepositionMode) of this StratigraphicUnitInterpretation. RESQML BUSINESS RULE: The deposition mode for a geological unit MUST be consistent with the boundary relations of a genetic boundary. If it is not, then the boundary relation declaration is retained.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DepositionGeometryType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "StratigraphicUnitTypeID": {
+          "type": "string",
+          "title": "Stratigraphic Unit Type ID",
+          "description": "The reference to the stratigraphic unit type (Energistics RESQML StratigraphicUnitKind) for this StratigraphicUnitInterpretation.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-StratigraphicUnitType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "MinimumThickness": {
+          "type": "number",
+          "title": "Minimum Thickness",
+          "description": "The minimum thickness of the StratigraphicUnitInterpretation.",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "MaximumThickness": {
+          "type": "number",
+          "title": "MaximumThickness",
+          "description": "The maximum thickness of the StratigraphicUnitInterpretation.",
+          "x-osdu-frame-of-reference": "UOM:length"
+        }
+      }
+    }
+  ]
+}

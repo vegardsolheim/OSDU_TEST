@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # TimeSeries [Status: Pending]
-Description missing!
+Stores an ordered list of times, for example used for time-dependent properties (saturation) or geometries (varying reservoir geometry through time).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--TimeSeries:1.0.0`
 * Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema TimeSeries.1.0.0](../../Authoring/work-product-component/TimeSeries.1.0.0.json)

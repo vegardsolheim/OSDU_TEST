@@ -115,6 +115,10 @@ A volume of rock that is identified based on some specific attribute, like its m
 |-----|-----|-----|-----|
 | Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Referred to by | [GeobodyBoundaryInterpretation.1.0.0](GeobodyBoundaryInterpretation.1.0.0.md) | FeatureID | one |
+| Referred to by | [GeobodyInterpretation.1.0.0](GeobodyInterpretation.1.0.0.md) | LocalRockVolumeFeatureID | one |
+| Referred to by | [RockFluidUnitInterpretation.1.0.0](RockFluidUnitInterpretation.1.0.0.md) | LocalRockVolumeFeatureID | one |
+| Referred to by | [StratigraphicUnitInterpretation.1.0.0](StratigraphicUnitInterpretation.1.0.0.md) | LocalRockVolumeFeatureID | one |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -19,6 +19,7 @@ bha
 bicubic
 binning
 bioevent
+biostratigraphic
 biostratigraphy
 bipm
 bluware
@@ -30,6 +31,7 @@ cdpx
 checkshot
 checkshots
 checksum
+chronostratigraphic
 cmp
 cmpx
 cmpy
@@ -88,6 +90,7 @@ finalization
 freetext
 g
 geobodies
+geobody
 geochronological
 geoco
 geodetic
@@ -132,8 +135,10 @@ l
 lb
 lbc
 legaltags
+listric
 lithological
 lithology
+lithostratigraphic
 lithostratigraphy
 lossy
 ls
@@ -196,6 +201,7 @@ prototyped
 pvt
 pwls
 raster
+ravinement
 regex
 reprojected
 resistivity
@@ -229,6 +235,7 @@ ss
 st
 std
 stratigraphic
+stratigraphy
 stringified
 submitter
 subsea
@@ -254,6 +261,7 @@ tvdss
 twt
 uad
 uint
+unconformable
 underbalance
 unitless
 uo
