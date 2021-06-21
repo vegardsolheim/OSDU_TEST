@@ -297,10 +297,10 @@
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "Evergreen"
                   },
-                  "ServiceAccountName": {
+                  "SecuritySchemeName": {
                     "type": "string",
                     "title": "Service account Name",
-                    "description": "Reference ID for the service account in the data source document this scheduled job belongs to.",
+                    "description": "Reference name for the security scheme in the ConnectedSourceRegistryEntry document this scheduled job belongs to.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "Evergreen"
