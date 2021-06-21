@@ -473,7 +473,7 @@
       }
     ],
     "SortOrderID": "namespace:reference-data--SeismicTraceSortOrder:CMP.Offset:",
-    "GatherTypeID": "namespace:reference-data--SeismicGatherType:Offset:",
+    "GatherTypeID": "namespace:reference-data--SeismicGatherType:CommonShot:",
     "ExtensionProperties": {}
   }
 }
