@@ -36,6 +36,16 @@ The activity abstraction for projects and surveys (master-data).
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# AbstractProjectActivity.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| Included by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | allOf | one |
+| Included by | [SeismicProcessingProject.1.1.0](../master-data/SeismicProcessingProject.1.1.0.md) | allOf | one |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram AbstractProjectActivity
  

@@ -76,10 +76,13 @@
 * [Play.1.0.0](master-data/Play.1.0.0.md)
 * [Prospect.1.0.0](master-data/Prospect.1.0.0.md)
 * [Seismic2DInterpretationSet.1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)
+* [Seismic2DInterpretationSet.1.1.0](master-data/Seismic2DInterpretationSet.1.1.0.md)
 * [Seismic3DInterpretationSet.1.0.0](master-data/Seismic3DInterpretationSet.1.0.0.md)
+* [Seismic3DInterpretationSet.1.1.0](master-data/Seismic3DInterpretationSet.1.1.0.md)
 * [SeismicAcquisitionSurvey.1.0.0](master-data/SeismicAcquisitionSurvey.1.0.0.md)
 * [SeismicAcquisitionSurvey.1.1.0](master-data/SeismicAcquisitionSurvey.1.1.0.md)
 * [SeismicProcessingProject.1.0.0](master-data/SeismicProcessingProject.1.0.0.md)
+* [SeismicProcessingProject.1.1.0](master-data/SeismicProcessingProject.1.1.0.md)
 * [Well.1.0.0](master-data/Well.1.0.0.md)
 * [Wellbore.1.0.0](master-data/Wellbore.1.0.0.md)
 ## "reference-data" Schemas

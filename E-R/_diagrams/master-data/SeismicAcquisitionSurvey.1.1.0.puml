@@ -20,6 +20,8 @@ package "SeismicAcquisitionSurvey.1.1.0 Entity" <<rectangle>>
 {
 abstract class "Abstraction of Project" <<Project>>
 "Abstraction of Project" <|-- "SeismicAcquisitionSurvey"
+abstract class "Abstraction of Activity" <<Activity>>
+"Abstraction of Activity" <|-- "SeismicAcquisitionSurvey"
 class "SeismicAcquisitionSurvey" <<master-data>>
    note top of "SeismicAcquisitionSurvey" : Class evaluated\nin this E-R diagram
    abstract class "AbstractMaster" <<abstract>>
@@ -118,8 +120,29 @@ class "SeismicAcquisitionSurvey" <<master-data>>
    class "ProjectRole" <<reference-data>>
    "AbstractProject" --> "*" "ProjectRole" : "Personnel.ProjectRoleID"
    "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecifications.UnitOfMeasureID"
+   abstract class "AbstractProjectActivity" <<abstract>>
+   abstract class "AbstractActivityParameter" <<abstract>>
+   "AbstractActivityParameter" --> "*" "any-group-type/AnyObject" : "Keys.ObjectParameterKey"
+   "AbstractActivityParameter" --> "1" "any-group-type/AnyObject" : "DataObjectParameter"
+   class "ParameterKind" <<reference-data>>
+   "AbstractActivityParameter" --> "1" "ParameterKind" : "ParameterKindID"
+   class "ParameterRole" <<reference-data>>
+   "AbstractActivityParameter" --> "1" "ParameterRole" : "ParameterRoleID"
+   "AbstractActivityParameter" --> "1" "UnitOfMeasure" : "DataQuantityParameterUOMID"
+   class "ActivityTemplate" <<master-data>>
+   "AbstractProjectActivity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
+   "ActivityTemplate" *-- "1" "AbstractMaster" : "allOf"
+   "ActivityTemplate" --> "*" "ParameterKind" : "Parameters.AllowedParameterKind"
+   "ActivityTemplate" *-- "*" "AbstractActivityParameter" : "Parameters.DefaultValue"
+   "ActivityTemplate" --> "*" "UnitQuantity" : "Parameters.UnitQuantityID"
+   class "*Project*" <<master-data>>
+   "AbstractProjectActivity" --> "1" "*Project*" : "ParentProjectID"
+   class "*Survey*" <<master-data>>
+   "AbstractProjectActivity" --> "1" "*Survey*" : "ParentProjectID"
+   "AbstractProjectActivity" *-- "*" "AbstractActivityParameter" : "Parameters"
    "SeismicAcquisitionSurvey" *-- "1" "AbstractMaster" : "allOf"
    "SeismicAcquisitionSurvey" *-- "1" "AbstractProject" : "allOf"
+   "SeismicAcquisitionSurvey" *-- "1" "AbstractProjectActivity" : "allOf"
    class "OperatingEnvironment" <<reference-data>>
    "SeismicAcquisitionSurvey" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
 }

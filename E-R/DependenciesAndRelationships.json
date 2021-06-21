@@ -4690,6 +4690,56 @@
       }
     ]
   },
+  "Seismic2DInterpretationSet.1.1.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.0.0"
+    ],
+    "entity_name": "Seismic2DInterpretationSet",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.0.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "SeismicLineGeometries.SeismicLineGeometryID",
+        "targetEntity": "SeismicLineGeometry",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ]
+  },
   "Seismic3DInterpretationSet.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.0.0",
@@ -4716,6 +4766,56 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicBinGridID",
+        "targetEntity": "SeismicBinGrid",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ]
+  },
+  "Seismic3DInterpretationSet.1.1.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.0.0"
+    ],
+    "entity_name": "Seismic3DInterpretationSet",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.0.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -4783,7 +4883,8 @@
   "SeismicAcquisitionSurvey.1.1.0": {
     "dependencies": [
       "AbstractMaster.1.0.0",
-      "AbstractProject.1.0.0"
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.0.0"
     ],
     "entity_name": "SeismicAcquisitionSurvey",
     "group": "master-data",
@@ -4791,6 +4892,10 @@
       {
         "kind": "osdu:wks:AbstractProject:1.0.0",
         "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.0.0",
+        "name": "Activity"
       }
     ],
     "kind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0",
@@ -4806,6 +4911,13 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -5397,6 +5509,56 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "SeismicAcquisitionSurveys",
+        "targetEntity": "SeismicAcquisitionSurvey",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "SeismicProcessingProject.1.1.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.0.0"
+    ],
+    "entity_name": "SeismicProcessingProject",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.0.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--SeismicProcessingProject:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
