@@ -29,43 +29,23 @@
   "ancestry": {
     "parents": []
   },
-  "meta": [
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-      "propertyNames": [
-        "SuspensionPointMD",
-        "TubularAssemblyNominalSize",
-        "TubularAssemblyTotalLength",
-        "DriftDiameter",
-        "MinimumInnerDiameter",
-        "PilotHoleSize",
-        "SeaFloorPenetrationLength",
-        "AssemblyTopMD",
-        "AssemblyBaseMD",
-        "AssemblyTopReportedTVD",
-        "AssemblyBaseReportedTVD"
-      ]
-    }
-  ],
+  "meta": [],
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:AWSEastUSA:"
+      "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
     ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:SomeUniqueResourceCurationStatusID:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:SomeUniqueResourceLifecycleStatusID:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:SomeUniqueResourceSecurityClassificationID:",
     "Source": "Example Data Source",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:SomeUniqueExistenceKindID:",
     "Datasets": [
       "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
     ],
     "Artefacts": [
       {
-        "RoleID": "namespace:reference-data--ArtefactRole:ConvertedContent:",
+        "RoleID": "namespace:reference-data--ArtefactRole:SomeUniqueArtefactRoleID:",
         "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
         "ResourceID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
       }
@@ -80,8 +60,8 @@
     ],
     "SpatialPoint": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
+      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:SomeUniqueQuantitativeAccuracyBandID:",
+      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:SomeUniqueQualitativeSpatialAccuracyTypeID:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
       "CoordinateQualityCheckRemarks": [
@@ -164,13 +144,13 @@
         "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",
         "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"
       ],
-      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
-      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
+      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:SomeUniqueSpatialParameterTypeID:",
+      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:SomeUniqueSpatialGeometryTypeID:"
     },
     "SpatialArea": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
+      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:SomeUniqueQuantitativeAccuracyBandID:",
+      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:SomeUniqueQualitativeSpatialAccuracyTypeID:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
       "CoordinateQualityCheckRemarks": [
@@ -253,13 +233,13 @@
         "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",
         "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"
       ],
-      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
-      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
+      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:SomeUniqueSpatialParameterTypeID:",
+      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:SomeUniqueSpatialGeometryTypeID:"
     },
     "GeoContexts": [
       {
         "BasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
-        "GeoTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:"
+        "GeoTypeID": "namespace:reference-data--BasinType:SomeUniqueBasinTypeID:"
       }
     ],
     "SubmitterName": "Example SubmitterName",
@@ -272,24 +252,24 @@
     "LineageAssertions": [
       {
         "ID": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
-        "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
+        "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:SomeUniqueLineageRelationshipTypeID:"
       }
     ],
     "ParentWellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "ParentAssemblyID": "namespace:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "TubularAssemblyStatus": {
-      "StatusTypeID": "namespace:reference-data--TubularAssemblyStatusType:CapillaryString:",
+      "StatusTypeID": "namespace:reference-data--TubularAssemblyStatusType:SomeUniqueTubularAssemblyStatusTypeID:",
       "Description": "Example Description",
       "Date": "2020-02-13T09:13:15.55Z"
     },
     "SuspensionPointMD": 12345.6,
     "TubularAssemblyNumber": 2,
-    "TubularAssemblyTypeID": "namespace:reference-data--TubularAssemblyType:CapillaryString:",
-    "StringClassID": "namespace:reference-data--StringClass:Drilling:",
-    "ActivityTypeID": "namespace:reference-data--ActivityType:RunTubular:",
+    "TubularAssemblyTypeID": "namespace:reference-data--TubularAssemblyType:SomeUniqueTubularAssemblyTypeID:",
+    "StringClassID": "namespace:reference-data--StringClass:SomeUniqueStringClassID:",
+    "ActivityTypeID": "namespace:reference-data--ActivityType:SomeUniqueActivityTypeID:",
     "ActivityTypeReasonDescription": "Example ActivityTypeReasonDescription",
-    "ArtificialLiftTypeID": "namespace:reference-data--ArtificialLiftType:NoArtificialLift:",
-    "LinerTypeID": "namespace:reference-data--LinerType:Slotted:",
+    "ArtificialLiftTypeID": "namespace:reference-data--ArtificialLiftType:SomeUniqueArtificialLiftTypeID:",
+    "LinerTypeID": "namespace:reference-data--LinerType:SomeUniqueLinerTypeID:",
     "MixedStringIndicator": "YES",
     "ActiveIndicator": true,
     "TubularDirection": "TOPDOWN",

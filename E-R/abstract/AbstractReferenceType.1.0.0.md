@@ -113,6 +113,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [PropertyCategory.1.0.0](../reference-data/PropertyCategory.1.0.0.md) | allOf | one |
 | Included by | [PropertyFieldRepresentationType.1.0.0](../reference-data/PropertyFieldRepresentationType.1.0.0.md) | allOf | one |
 | Included by | [PropertyNameType.1.0.0](../reference-data/PropertyNameType.1.0.0.md) | allOf | one |
+| Included by | [PropertyTableLookupType.1.0.0](../reference-data/PropertyTableLookupType.1.0.0.md) | allOf | one |
 | Included by | [PropertyType.1.0.0](../reference-data/PropertyType.1.0.0.md) | allOf | one |
 | Included by | [ProspectType.1.0.0](../reference-data/ProspectType.1.0.0.md) | allOf | one |
 | Included by | [QualitativeSpatialAccuracyType.1.0.0](../reference-data/QualitativeSpatialAccuracyType.1.0.0.md) | allOf | one |

@@ -31,15 +31,18 @@ Generic reference object containing the universal group-type properties of a Wor
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Included by | [Activity.1.0.0](../work-product-component/Activity.1.0.0.md) | allOf | one |
+| Included by | [ClassificationTable.1.0.0](../work-product-component/ClassificationTable.1.0.0.md) | allOf | one |
 | Included by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | allOf | one |
 | Included by | [Document.1.0.0](../work-product-component/Document.1.0.0.md) | allOf | one |
 | Included by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | allOf | one |
+| Included by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | allOf | one |
 | Included by | [NotionalSeismicLine.1.0.0](../work-product-component/NotionalSeismicLine.1.0.0.md) | allOf | one |
 | Included by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | allOf | one |
 | Included by | [SeismicBinGrid.1.0.0](../work-product-component/SeismicBinGrid.1.0.0.md) | allOf | one |
 | Included by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | allOf | one |
 | Included by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | allOf | one |
 | Included by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | allOf | one |
+| Included by | [TimeSeries.1.0.0](../work-product-component/TimeSeries.1.0.0.md) | allOf | one |
 | Included by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | allOf | one |
 | Included by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | allOf | one |
 | Included by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | allOf | one |

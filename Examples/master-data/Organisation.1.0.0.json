@@ -31,19 +31,19 @@
   },
   "meta": [],
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:AWSEastUSA:"
+      "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
     ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:SomeUniqueResourceCurationStatusID:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:SomeUniqueResourceLifecycleStatusID:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:SomeUniqueResourceSecurityClassificationID:",
     "Source": "Example Data Source",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:SomeUniqueExistenceKindID:",
     "NameAliases": [
       {
         "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
+        "AliasNameTypeID": "namespace:reference-data--AliasNameType:SomeUniqueAliasNameTypeID:",
         "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "TerminationDateTime": "2020-02-13T09:13:15.55Z"
@@ -52,13 +52,13 @@
     "GeoContexts": [
       {
         "BasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
-        "GeoTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:"
+        "GeoTypeID": "namespace:reference-data--BasinType:SomeUniqueBasinTypeID:"
       }
     ],
     "SpatialLocation": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
+      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:SomeUniqueQuantitativeAccuracyBandID:",
+      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:SomeUniqueQualitativeSpatialAccuracyTypeID:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
       "CoordinateQualityCheckRemarks": [
@@ -141,8 +141,8 @@
         "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",
         "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"
       ],
-      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
-      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
+      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:SomeUniqueSpatialParameterTypeID:",
+      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:SomeUniqueSpatialGeometryTypeID:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
     "OrganisationName": "Example OrganisationName",
@@ -151,7 +151,7 @@
     "OrganisationDescription": "Example OrganisationDescription",
     "EffectiveDate": "2020-02-13T09:13:15.55Z",
     "TerminationDate": "2020-02-13T09:13:15.55Z",
-    "OrganisationTypeID": "namespace:reference-data--OrganisationType:OrganisationUnit:",
+    "OrganisationTypeID": "namespace:reference-data--OrganisationType:SomeUniqueOrganisationTypeID:",
     "ExtensionProperties": {}
   }
 }

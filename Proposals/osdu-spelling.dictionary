@@ -8,6 +8,7 @@ abcd
 accuracies
 affine
 anisotropy
+annums
 aou
 auth
 autotracked
@@ -50,9 +51,12 @@ cts
 curation
 d
 datasets
+datetime
 datums
+dd
 ddmmyyyy
 deconvolution
+denormalized
 depositional
 deprecated
 discoverability
@@ -77,11 +81,13 @@ env
 epsg
 esri
 extensible
+facies
 favored
 fiber
 finalization
 freetext
 g
+geobodies
 geochronological
 geoco
 geodetic
@@ -144,6 +150,7 @@ monotonic
 monotonically
 msl
 mudline
+mutualizing
 mwd
 n
 nad27
@@ -186,6 +193,7 @@ prestack
 proj
 projjson
 prototyped
+pvt
 pwls
 raster
 regex
@@ -219,6 +227,7 @@ spline
 srn
 ss
 st
+std
 stratigraphic
 stringified
 submitter
@@ -287,6 +296,7 @@ wpc
 www
 x
 xline
+yyyy
 z
 z0
 za

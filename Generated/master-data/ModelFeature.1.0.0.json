@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--ModelFeature:1.0.0",
   "title": "ModelFeature",
-  "description": "Enter a meaningful description for ModelFeature.",
+  "description": "A ModelFeature is an explicit description of the relationships between geologic features such as rock volume features (e.g. stratigraphic units, geobodies, phase unit) and boundary features (e.g., genetic, tectonic, and fluid boundaries).",
   "type": "object",
   "properties": {
     "id": {
@@ -117,6 +117,6 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-inheriting-from-kind": []
 }
