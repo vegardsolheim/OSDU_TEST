@@ -428,7 +428,7 @@ class OsduSchemaComposer(object):
             Logger.log_error_or_warning('Error: missing or non-string type for entity {}, relation property {}.'.format(
                 self.entity_info.entity_type, root))
         groups, entities = Constants.unpack_pattern(raw[Constants.PATTERN])
-        if len(groups) == 0 and len(entities) == 0:
+        if len(groups) == 0 and len(entities) == 0 and raw[Constants.PATTERN] != Constants.ANY_KIND_PATTERN_OPT_SEMVER:
             Logger.log_error_or_warning(
                 'Error: relationship pattern for {} does not resolve: {}'.format(root, raw[Constants.PATTERN]))
         for i in range(0, len(entities)):
@@ -640,6 +640,12 @@ class OsduSchemaComposer(object):
     @staticmethod
     def __create_property_list(schema: Any, cumulative_key: str, prp_list: dict):
         if isinstance(schema, dict):
+            if Constants.D_REF in schema:
+                trg = schema[Constants.D_REF].split('/')[-1]
+                paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, trg)
+                if len(paths) > 0:
+                    schema = Utility.load_json(paths[0])
+
             p_type = schema.get(Constants.TYPE)
             for key, fragment in schema.items():
                 k = OsduSchemaComposer.__filter_json_artefacts(schema, cumulative_key, key)
@@ -654,8 +660,11 @@ class OsduSchemaComposer(object):
     def __filter_json_artefacts(schema: Any, cumulative_key: str, key: str) -> str:
         if isinstance(schema, dict) and \
                 schema.get(Constants.TYPE, '') == Constants.OBJECT and key == Constants.PROPERTIES or \
-                key == 'allOf' or key == 'oneOf':
+                key == Constants.ALL_OF or key == Constants.ONE_OF or key == Constants.D_REF:
             result = cumulative_key
+        elif isinstance(schema, dict) and \
+                schema.get(Constants.TYPE, '') == Constants.ARRAY and key == Constants.ITEMS:
+            result = cumulative_key + '[]'
         else:
             result = cumulative_key + '.' + key
         return result
