@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# PropertyCategory [Status: Pending]
-Description Missing!
+# PropertyCategory [Status: Accepted]
+The category the property belongs to. A GenericProperty can either be discrete, categorical, continuous, comment or boolean.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PropertyCategory:1.0.0`
 * Governance Authorities: Energistics
 * Reference value type, governance model: FIXED
@@ -90,6 +90,14 @@ Status: Authoring
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram PropertyCategory
+ 
+![PropertyCategory.1.0.0](../_diagrams/reference-data/PropertyCategory.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

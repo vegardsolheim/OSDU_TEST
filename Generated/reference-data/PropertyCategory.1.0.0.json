@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--PropertyCategory:1.0.0",
   "title": "PropertyCategory",
-  "description": "Description Missing!",
+  "description": "The category the property belongs to. A GenericProperty can either be discrete, categorical, continuous, comment or boolean.",
   "type": "object",
   "properties": {
     "id": {
@@ -117,7 +117,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "FIXED",
   "x-osdu-governance-authorities": [
     "Energistics"
