@@ -156,6 +156,14 @@ A seismic 3D interpretation survey is a collection of trace datasets with a comm
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
+# E-R Diagram Seismic3DInterpretationSet
+ 
+![Seismic3DInterpretationSet.1.1.0](../_diagrams/master-data/Seismic3DInterpretationSet.1.1.0.png)
+ 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
 # About the Report
  
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:

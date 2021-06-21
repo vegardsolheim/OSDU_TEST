@@ -149,6 +149,7 @@ A representation of the surface positions for each subsurface node in a set of p
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [FaultSystem.1.0.0](FaultSystem.1.0.0.md) | BinGridID | one |
 | Referred to by | [Seismic3DInterpretationSet.1.0.0](../master-data/Seismic3DInterpretationSet.1.0.0.md) | SeismicBinGridID | one |
+| Referred to by | [Seismic3DInterpretationSet.1.1.0](../master-data/Seismic3DInterpretationSet.1.1.0.md) | SeismicBinGridID | one |
 | Referred to by | [SeismicHorizon.1.0.0](SeismicHorizon.1.0.0.md) | BinGridID | one |
 | Referred to by | [SeismicTraceData.1.0.0](SeismicTraceData.1.0.0.md) | BinGridID | one |
 | Referred to by | [SeismicTraceData.1.1.0](SeismicTraceData.1.1.0.md) | BinGridID | one |
