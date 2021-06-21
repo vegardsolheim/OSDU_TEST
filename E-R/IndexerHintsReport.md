@@ -335,6 +335,9 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--GenericProperty:1.0.0](work-product-component/GenericProperty.1.0.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--GenericProperty:1.0.0](work-product-component/GenericProperty.1.0.0.md)|data.FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0](manifest/GenericWorkProductComponent.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--LocalModelFeature:1.0.0](work-product-component/LocalModelFeature.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--LocalModelFeature:1.0.0](work-product-component/LocalModelFeature.1.0.0.md)|data.GeoContexts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--LocalModelFeature:1.0.0](work-product-component/LocalModelFeature.1.0.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--NotionalSeismicLine:1.0.0](work-product-component/NotionalSeismicLine.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--NotionalSeismicLine:1.0.0](work-product-component/NotionalSeismicLine.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--NotionalSeismicLine:1.0.0](work-product-component/NotionalSeismicLine.1.0.0.md)|data.LineageAssertions[]|flattened|-|

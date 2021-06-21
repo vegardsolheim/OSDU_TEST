@@ -31,20 +31,20 @@
   },
   "meta": [],
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:SomeUniqueResourceCurationStatusID:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:SomeUniqueResourceLifecycleStatusID:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:SomeUniqueResourceSecurityClassificationID:",
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:SomeUniqueExistenceKindID:",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Name": "Example Name",
     "NameAlias": [
       {
         "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data--AliasNameType:SomeUniqueAliasNameTypeID:",
+        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
         "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "TerminationDateTime": "2020-02-13T09:13:15.55Z"
@@ -164,8 +164,8 @@
         "Code": 4400
       },
       "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.",
-      "HorizontalAxisUnitID": "namespace:reference-data--UnitOfMeasure:SomeUniqueUnitOfMeasureID:",
-      "VerticalAxisUnitID": "namespace:reference-data--UnitOfMeasure:SomeUniqueUnitOfMeasureID:"
+      "HorizontalAxisUnitID": "namespace:reference-data--UnitOfMeasure:m:",
+      "VerticalAxisUnitID": "namespace:reference-data--UnitOfMeasure:m:"
     },
     "PreferredUsage": {
       "AuthorityCode": {

@@ -31,21 +31,21 @@
   },
   "meta": [],
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:SomeUniqueResourceCurationStatusID:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:SomeUniqueResourceLifecycleStatusID:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:SomeUniqueResourceSecurityClassificationID:",
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:SomeUniqueExistenceKindID:",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Name": "Example Name",
     "Description": "Example Description",
     "DataRules": [
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:SomeUniqueQualityDataRuleID:",
-        "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:SomeUniqueDataRulePurposeTypeID:"
+        "DataRuleID": "namespace:reference-data--QualityDataRule:If%20the%20well%20status%20indicates%20production%2C%20the%20on-production%20date%20must%20not%20be%20null:",
+        "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Error:"
       }
     ],
     "ExtensionProperties": {}

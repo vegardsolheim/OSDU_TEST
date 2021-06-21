@@ -31,21 +31,21 @@
   },
   "meta": [],
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:SomeUniqueResourceCurationStatusID:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:SomeUniqueResourceLifecycleStatusID:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:SomeUniqueResourceSecurityClassificationID:",
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:SomeUniqueExistenceKindID:",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Datasets": [
       "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
     ],
     "Artefacts": [
       {
-        "RoleID": "namespace:reference-data--ArtefactRole:SomeUniqueArtefactRoleID:",
+        "RoleID": "namespace:reference-data--ArtefactRole:ConvertedContent:",
         "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
         "ResourceID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
       }
@@ -60,8 +60,8 @@
     ],
     "SpatialPoint": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:SomeUniqueQuantitativeAccuracyBandID:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:SomeUniqueQualitativeSpatialAccuracyTypeID:",
+      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
+      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
       "CoordinateQualityCheckRemarks": [
@@ -144,13 +144,13 @@
         "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",
         "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"
       ],
-      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:SomeUniqueSpatialParameterTypeID:",
-      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:SomeUniqueSpatialGeometryTypeID:"
+      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
+      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "SpatialArea": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:SomeUniqueQuantitativeAccuracyBandID:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:SomeUniqueQualitativeSpatialAccuracyTypeID:",
+      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
+      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
       "CoordinateQualityCheckRemarks": [
@@ -233,13 +233,13 @@
         "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",
         "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"
       ],
-      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:SomeUniqueSpatialParameterTypeID:",
-      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:SomeUniqueSpatialGeometryTypeID:"
+      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
+      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "GeoContexts": [
       {
         "BasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
-        "GeoTypeID": "namespace:reference-data--BasinType:SomeUniqueBasinTypeID:"
+        "GeoTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:"
       }
     ],
     "SubmitterName": "Example SubmitterName",
@@ -252,26 +252,26 @@
     "LineageAssertions": [
       {
         "ID": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
-        "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:SomeUniqueLineageRelationshipTypeID:"
+        "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
     "PropertyTopologyID": "Example PropertyTopologyID",
-    "IndexableElementID": "namespace:reference-data--IndexableElement:SomeUniqueIndexableElementID:",
-    "CategoryID": "namespace:reference-data--PropertyCategory:SomeUniquePropertyCategoryID:",
+    "IndexableElementID": "namespace:reference-data--IndexableElement:cells:",
+    "CategoryID": "namespace:reference-data--PropertyCategory:Discrete:",
     "MaxValue": 12345.6,
     "MeanValue": 12345.6,
     "MinValue": 12345.6,
     "StdDeviation": 12345.6,
-    "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:SomeUniqueUnitOfMeasureID:",
+    "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
     "ClassificationTableID": "namespace:work-product-component--ClassificationTable:ClassificationTable-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "PropertyTypeID": "namespace:reference-data--PropertyType:SomeUniquePropertyTypeID:",
+    "PropertyTypeID": "namespace:reference-data--PropertyType:a48c9c25-1e3a-43c8-be6a-044224cc69cb:",
     "RealizationIndices": [
       12345.6
     ],
     "FacetIDs": [
       {
-        "FacetTypeID": "namespace:reference-data--FacetType:SomeUniqueFacetTypeID:",
-        "FacetRoleID": "namespace:reference-data--FacetRole:SomeUniqueFacetRoleID:"
+        "FacetTypeID": "namespace:reference-data--FacetType:conditions:",
+        "FacetRoleID": "namespace:reference-data--FacetRole:I:"
       }
     ],
     "TimeValues": [

@@ -31,15 +31,15 @@
   },
   "meta": [],
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:",
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:SomeUniqueOSDURegionID:"
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:SomeUniqueResourceCurationStatusID:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:SomeUniqueResourceLifecycleStatusID:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:SomeUniqueResourceSecurityClassificationID:",
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:SomeUniqueExistenceKindID:",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Name": "Dataset X221/15",
     "Description": "As originally delivered by ACME.com.",
     "TotalSize": "13245217273",
@@ -63,15 +63,15 @@
     },
     "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
     "LossyCompressionIndicator": true,
-    "CompressionMethodTypeID": "namespace:reference-data--CompressionMethodType:SomeUniqueCompressionMethodTypeID:",
+    "CompressionMethodTypeID": "namespace:reference-data--CompressionMethodType:Lossy.AdvancedVideoCoding:",
     "CompressionLevel": 12345.6,
     "VectorHeaderMapping": [
       {
-        "KeyName": "namespace:reference-data--HeaderKeyName:SomeUniqueHeaderKeyNameID:",
-        "WordFormat": "namespace:reference-data--WordFormatType:SomeUniqueWordFormatTypeID:",
+        "KeyName": "namespace:reference-data--HeaderKeyName:CMPX:",
+        "WordFormat": "namespace:reference-data--WordFormatType:INT:",
         "WordWidth": 2,
         "Position": 2,
-        "UoM": "namespace:reference-data--UnitOfMeasure:SomeUniqueUnitOfMeasureID:",
+        "UoM": "namespace:reference-data--UnitOfMeasure:m:",
         "ScalarIndicator": "STANDARD",
         "ScalarOverride": 12345.6
       }
