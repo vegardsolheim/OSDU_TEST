@@ -3691,6 +3691,44 @@
       }
     ]
   },
+  "LocalBoundaryFeature.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
+    ],
+    "entity_name": "LocalBoundaryFeature",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--LocalBoundaryFeature:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "BoundaryFeatureID",
+        "targetEntity": "BoundaryFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
   "LocalModelFeature.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
@@ -3724,6 +3762,44 @@
         "cardinality": "1",
         "name": "ModelFeatureID",
         "targetEntity": "ModelFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "LocalRockVolumeFeature.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
+    ],
+    "entity_name": "LocalRockVolumeFeature",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--LocalRockVolumeFeature:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "RockVolumeFeatureID",
+        "targetEntity": "RockVolumeFeature",
         "targetGroup": "master-data",
         "type": "relation"
       }
