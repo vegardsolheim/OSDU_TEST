@@ -986,6 +986,31 @@
     "kind": "osdu:wks:AbstractQualityMetric:1.0.0",
     "relations": []
   },
+  "AbstractReferencePropertyType.1.0.0": {
+    "dependencies": [
+      "AbstractPropertyType.1.0.0"
+    ],
+    "entity_name": "AbstractReferencePropertyType",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractReferencePropertyType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "UnitQuantityID",
+        "targetEntity": "UnitQuantity",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PropertyType",
+        "targetEntity": "AbstractPropertyType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "AbstractReferenceType.1.0.0": {
     "dependencies": [
       "AbstractAliasNames.1.0.0"
@@ -5653,6 +5678,29 @@
       }
     ]
   },
+  "SurveyToolType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SurveyToolType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SurveyToolType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "TectonicSettingType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -5671,6 +5719,37 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "TrajectoryStationPropertyType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0",
+      "AbstractReferencePropertyType.1.0.0"
+    ],
+    "entity_name": "TrajectoryStationPropertyType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferencePropertyType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -7019,6 +7098,115 @@
         "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "WellboreTrajectory.1.1.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "WellboreTrajectory",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--WellboreTrajectory:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ServiceCompanyID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AzimuthReferenceType",
+        "targetEntity": "AzimuthReferenceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CalculationMethodType",
+        "targetEntity": "CalculationMethodType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ProjectedCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GeographicCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SurveyToolTypeID",
+        "targetEntity": "SurveyToolType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "AvailableTrajectoryStationProperties.TrajectoryStationPropertyTypeID",
+        "targetEntity": "TrajectoryStationPropertyType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AvailableTrajectoryStationProperties.StationPropertyUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CompanyID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ]
   },

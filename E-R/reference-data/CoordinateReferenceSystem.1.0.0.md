@@ -11,6 +11,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 * Link to &rarr; [Authoring Schema CoordinateReferenceSystem.1.0.0](../../Authoring/reference-data/CoordinateReferenceSystem.1.0.0.json)
 * Link to &rarr; [Generated Schema CoordinateReferenceSystem.1.0.0](../../Generated/reference-data/CoordinateReferenceSystem.1.0.0.json)
 * Link to &rarr; [Example Record CoordinateReferenceSystem.1.0.0](../../Examples/reference-data/CoordinateReferenceSystem.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -214,6 +215,8 @@ Status: Published
 | Referred to by | [Well.1.0.0](../master-data/Well.1.0.0.md) | DefaultVerticalCRSID | one |
 | Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | ProjectedCRSID | one |
 | Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | GeographicCRSID | one |
+| Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | ProjectedCRSID | one |
+| Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | GeographicCRSID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

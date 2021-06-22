@@ -22,14 +22,16 @@ Detailed report [2021-04-01](./_ChangeReports/ChangeReport-2021-04-01.md).
 
 # Snapshot 2021-04-29
 Detailed report [2021-04-29](./_ChangeReports/ChangeReport-2021-04-29.md).
-1. Added [`osdu:wks:work-product-component--WellLog:1.1.0`](../E-R/work-product-component/WellLog.1.1.0.md), 
+1. **WellLog** <br>
+   Added [`osdu:wks:work-product-component--WellLog:1.1.0`](../E-R/work-product-component/WellLog.1.1.0.md), 
    which enables WellLogs to support sampling other than measured depth.
-1. Added [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md), 
-   classifying the WellLog sampling type.
+   1. Added [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md), 
+      classifying the WellLog sampling type.
 1. Correcting the 
    [`osdu:wks:work-product-component--TubularUmbilical:1.0.0`](../E-R/work-product-component/TubularUmbilical.1.0.0.md) 
    review status to Accepted.
-1. Added [`osdu:wks:reference-data--PropertyType:1.0.0`](../E-R/reference-data/PropertyType.1.0.0.md) 
+1. **PWLS 3** <br>
+   Added [`osdu:wks:reference-data--PropertyType:1.0.0`](../E-R/reference-data/PropertyType.1.0.0.md) 
    representing the OPEN Energistics PWLS 3 property types. These reference data records are 
    identified by UUIDs. To increase usability
    via search, [`osdu:wks:AbstractPropertyType:1.0.0`](../E-R/abstract/AbstractPropertyType.1.0.0.md) 
@@ -43,3 +45,19 @@ Detailed report [2021-04-29](./_ChangeReports/ChangeReport-2021-04-29.md).
    1. [`osdu:wks:master-data--ActivityTemplate:1.0.0`](../E-R/master-data/ActivityTemplate.1.0.0.md) for workflows, and
    1. [`osdu:wks:master-data--ActivityTemplateArc:1.0.0`](../E-R/master-data/ActivityTemplateArc.1.0.0.md) to control
       the sequence of activity templates.
+1. **WellboreTrajectory** <br>
+   Added [`osdu:wks:work-product-component--WellboreTrajectory:1.1.0`](../E-R/work-product-component/WellboreTrajectory.1.1.0.md)
+   to support better discoverability about what a trajectory can contribute. 
+   This is achieved by an additional array of `AvailableTrajectoryStationProperties`. 
+   <br>**User Story "Trajectory Ingestion and Enrichment"** with detailed instructions 
+   on how to use the system services to create spatially correct trajectories from raw data:
+   [Worked Example for WellboreTrajectory:1.1.0](../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md). <br>
+   The string property `SurveyToolTypeID` is changed to become a relationship 
+   to the reference values SurveyToolType populated by the _ISCWSA Set of Generic Tool Codes_. 
+   Here the supporting schemas in detail:
+   1. Schema fragment  [`osdu:wks:AbstractReferencePropertyType:1.0.0`](../E-R/abstract/AbstractReferencePropertyType.1.0.0.md)
+      supporting 'columnar' property descriptors, like:
+   1.  [`osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0`](../E-R/reference-data/TrajectoryStationPropertyType.1.0.0.md),
+       which is referred to by WellboreTrajectory's `data.AvailableTrajectoryStationProperties`
+   1. [`osdu:wks:reference-data--SurveyToolType:1.0.0`](../E-R/reference-data/SurveyToolType.1.0.0.md) 
+      holding the schema for SurveyToolType reference values.

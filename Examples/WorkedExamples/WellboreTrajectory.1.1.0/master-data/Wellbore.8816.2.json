@@ -1,0 +1,146 @@
+{
+  "id": "partition-id:master-data--Wellbore:8816",
+  "kind": "osdu:wks:master-data--Wellbore:1.0.0",
+  "version": 1621149020029332,
+  "acl": {
+    "owners": [
+      "ownergroup@testcompany.com"
+    ],
+    "viewers": [
+      "viewgroup@testcompany.com"
+    ]
+  },
+  "data": {
+    "NameAliases": [
+      {
+        "AliasName": "8816",
+        "AliasNameTypeID": "partition_id:reference-data--AliasNameType:UWI:"
+      },
+      {
+        "AliasName": "L15-FA-103",
+        "AliasNameTypeID": "partition_id:reference-data--AliasNameType:Borehole%20Code:"
+      },
+      {
+        "AliasName": "L15-FA-103",
+        "AliasNameTypeID": "partition_id:reference-data--AliasNameType:Borehole:"
+      }
+    ],
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition_id:master-data--GeoPoliticalEntity:L15:",
+        "GeoTypeID": "partition_id:reference-data--GeoPoliticalEntityType:BlockID:"
+      },
+      {
+        "FieldID": "partition_id:master-data--Field:L15b-A:",
+        "GeoTypeID": "Field"
+      }
+    ],
+    "InitialOperatorID": "partition_id:master-data--Organisation:NAM:",
+    "CurrentOperatorID": "partition_id:master-data--Organisation:Neptune%20Energy%20Netherlands%20B.V.:",
+    "OperatingEnvironmentID": "partition_id:reference-data--OperatingEnvironment:OFF:",
+    "FacilityStates": [
+      {
+        "FacilityStateTypeID": "partition_id:reference-data--FacilityStateType:Technisch%20mislukt%20en%20sidetracked:"
+      }
+    ],
+    "FacilityEvents": [
+      {
+        "FacilityEventTypeID": "partition_id:reference-data--FacilityEventType:Drilling%20Start:",
+        "EffectiveDateTime": "1992-04-10T00:00:00"
+      },
+      {
+        "FacilityEventTypeID": "partition_id:reference-data--FacilityEventType:Drilling%20Finish:",
+        "EffectiveDateTime": "1992-06-11T00:00:00"
+      }
+    ],
+    "WellID": "partition_id:master-data--Well:8816:",
+    "FacilityTypeID": "partition_id:reference-data--FacilityType:Wellbore:",
+    "SequenceNumber": 1,
+    "VerticalMeasurements": [
+      {
+        "VerticalMeasurementID": "TD-Original",
+        "VerticalMeasurement": 2790.0,
+        "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:MD:",
+        "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
+        "VerticalReferenceID": "Measured_From"
+      },
+      {
+        "VerticalMeasurementID": "TVD",
+        "VerticalMeasurement": 2543.27,
+        "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
+        "VerticalReferenceID": "Measured_From"
+      },
+      {
+        "VerticalMeasurementID": "Measured_From",
+        "VerticalMeasurement": 42.51,
+        "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:RT:",
+        "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
+      }
+    ],
+    "DefaultVerticalMeasurementID": "Measured_From",
+    "DrillingReasons": [
+      {
+        "DrillingReasonTypeID": "partition_id:reference-data--DrillingReasonType:DEV-HC:"
+      },
+      {
+        "DrillingReasonTypeID": "partition_id:reference-data--DrillingReasonType:Ontwikkeling%20koolwaterstof:"
+      }
+    ],
+    "TrajectoryTypeID": "partition_id:reference-data--WellboreTrajectoryType:Gedevieerd:",
+    "PrimaryMaterialID": "partition_id:reference-data--MaterialType:FLR:",
+    "ProjectedBottomHoleLocation": {
+      "AsIngestedCoordinates": {
+        "type": "AnyCrsFeatureCollection",
+        "CoordinateReferenceSystemID": "partition_id:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
+        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 / UTM zone 31N * DMA-mean [23031,1133]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1133\"},\"name\":\"ED_1950_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-87.0],PARAMETER[\\\"Y_Axis_Translation\\\",-98.0],PARAMETER[\\\"Z_Axis_Translation\\\",-121.0],AUTHORITY[\\\"EPSG\\\",1133]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
+        "features": [
+          {
+            "type": "AnyCrsFeature",
+            "geometry": {
+              "type": "AnyCrsPoint",
+              "coordinates": [
+                622814.1397135333,
+                5910169.953753791,
+                -2500.7606121688996
+              ]
+            },
+            "properties": {}
+          }
+        ]
+      },
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.84256724021784,
+                53.32455542464951,
+                -2500.7606121688996
+              ]
+            },
+            "properties": {}
+          }
+        ]
+      },
+      "OperationsApplied": [
+        "conversion from ED_1950_TM_5_NE to GCS_European_1950; 1 points converted",
+        "conversion from GCS_European_1950 to ED_1950_UTM_Zone_31N; 1 points converted",
+        "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",
+        "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_1; 1 points successfully transformed"
+      ]
+    },
+    "DefinitiveTrajectoryID": "partition_id:work-product-component--WellboreTrajectory:0362ff79-26c2-440f-98a7-7aad2305022b:"
+  },
+  "legal": {
+    "legaltags": [],
+    "otherRelevantDataCountries": []
+  }
+}
