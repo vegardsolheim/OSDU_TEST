@@ -171,7 +171,7 @@
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "Evergreen"
               },
-              "APIKey": {
+              "APIKeyKey": {
                 "type": "string",
                 "title": "Secret key for API key",
                 "description": "Key for obtaining an API key from the secret repository",
