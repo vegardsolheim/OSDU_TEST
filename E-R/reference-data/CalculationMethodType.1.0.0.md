@@ -91,6 +91,7 @@ Status: Published
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | CalculationMethodType | one |
+| Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | CalculationMethodType | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

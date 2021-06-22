@@ -34,6 +34,7 @@
   "osdu:wks:AbstractProjectActivity:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractPropertyType:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractQualityMetric:1.0.0": "DEVELOPMENT",
+  "osdu:wks:AbstractReferencePropertyType:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractReferenceType:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractSpatialLocation:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractVectorHeaderMapping:1.0.0": "DEVELOPMENT",
@@ -165,7 +166,9 @@
   "osdu:wks:reference-data--SpatialParameterType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--StandardsOrganisation:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--StringClass:1.0.0": "DEVELOPMENT",
+  "osdu:wks:reference-data--SurveyToolType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--TectonicSettingType:1.0.0": "DEVELOPMENT",
+  "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--TubularAssemblyType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--TubularComponentConnectionType:1.0.0": "DEVELOPMENT",
@@ -208,5 +211,6 @@
   "osdu:wks:work-product-component--WellLog:1.1.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": "DEVELOPMENT",
+  "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": "DEVELOPMENT",
   "schema-namespace:source-context:entity-type:0.0.0": "DEVELOPMENT"
 }

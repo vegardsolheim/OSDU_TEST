@@ -1,0 +1,101 @@
+{
+  "id": "partition-id:master-data--Wellbore:8816",
+  "kind": "osdu:wks:master-data--Wellbore:1.0.0",
+  "version": 1621059020029332,
+  "acl": {
+    "owners": [
+      "ownergroup@testcompany.com"
+    ],
+    "viewers": [
+      "viewgroup@testcompany.com"
+    ]
+  },
+  "data": {
+    "NameAliases": [
+      {
+        "AliasName": "8816",
+        "AliasNameTypeID": "partition_id:reference-data--AliasNameType:UWI:"
+      },
+      {
+        "AliasName": "L15-FA-103",
+        "AliasNameTypeID": "partition_id:reference-data--AliasNameType:Borehole%20Code:"
+      },
+      {
+        "AliasName": "L15-FA-103",
+        "AliasNameTypeID": "partition_id:reference-data--AliasNameType:Borehole:"
+      }
+    ],
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition_id:master-data--GeoPoliticalEntity:L15:",
+        "GeoTypeID": "partition_id:reference-data--GeoPoliticalEntityType:BlockID:"
+      },
+      {
+        "FieldID": "partition_id:master-data--Field:L15b-A:",
+        "GeoTypeID": "Field"
+      }
+    ],
+    "InitialOperatorID": "partition_id:master-data--Organisation:NAM:",
+    "CurrentOperatorID": "partition_id:master-data--Organisation:Neptune%20Energy%20Netherlands%20B.V.:",
+    "OperatingEnvironmentID": "partition_id:reference-data--OperatingEnvironment:OFF:",
+    "FacilityStates": [
+      {
+        "FacilityStateTypeID": "partition_id:reference-data--FacilityStateType:Technisch%20mislukt%20en%20sidetracked:"
+      }
+    ],
+    "FacilityEvents": [
+      {
+        "FacilityEventTypeID": "partition_id:reference-data--FacilityEventType:Drilling%20Start:",
+        "EffectiveDateTime": "1992-04-10T00:00:00"
+      },
+      {
+        "FacilityEventTypeID": "partition_id:reference-data--FacilityEventType:Drilling%20Finish:",
+        "EffectiveDateTime": "1992-06-11T00:00:00"
+      }
+    ],
+    "WellID": "partition_id:master-data--Well:8816:",
+    "FacilityTypeID": "partition_id:reference-data--FacilityType:Wellbore:",
+    "SequenceNumber": 1,
+    "VerticalMeasurements": [
+      {
+        "VerticalMeasurementID": "TD-Original",
+        "VerticalMeasurement": 2790.0,
+        "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:MD:",
+        "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
+        "VerticalReferenceID": "Measured_From"
+      },
+      {
+        "VerticalMeasurementID": "TVD",
+        "VerticalMeasurement": 2543.27,
+        "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
+        "VerticalReferenceID": "Measured_From"
+      },
+      {
+        "VerticalMeasurementID": "Measured_From",
+        "VerticalMeasurement": 42.51,
+        "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:RT:",
+        "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
+      }
+    ],
+    "DefaultVerticalMeasurementID": "Measured_From",
+    "DrillingReasons": [
+      {
+        "DrillingReasonTypeID": "partition_id:reference-data--DrillingReasonType:DEV-HC:"
+      },
+      {
+        "DrillingReasonTypeID": "partition_id:reference-data--DrillingReasonType:Ontwikkeling%20koolwaterstof:"
+      }
+    ],
+    "TrajectoryTypeID": "partition_id:reference-data--WellboreTrajectoryType:Gedevieerd:",
+    "PrimaryMaterialID": "partition_id:reference-data--MaterialType:FLR:"
+  },
+  "legal": {
+    "legaltags": [],
+    "otherRelevantDataCountries": []
+  }
+}
