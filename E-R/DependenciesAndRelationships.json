@@ -1718,6 +1718,54 @@
       }
     ]
   },
+  "ConnectedSourceDataJob.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractLegalTags.1.0.0",
+      "AbstractAccessControlList.1.0.0"
+    ],
+    "entity_name": "ConnectedSourceDataJob",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConnectedSourceRegistryEntryID",
+        "targetEntity": "ConnectedSourceRegistryEntry",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Workflows.SourceTypeID",
+        "targetEntity": "ConnectedDataSourceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OnIngestionLegalTags",
+        "targetEntity": "AbstractLegalTags.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "OnIngestionAcl",
+        "targetEntity": "AbstractAccessControlList.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "ConnectedSourceRegistryEntry.0.2.0": {
     "dependencies": [
       "AbstractMaster.1.0.0"
@@ -1758,6 +1806,45 @@
     "group": "master-data",
     "inherited_from": [],
     "kind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:0.3.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "AgreementIDs",
+        "targetEntity": "Agreement",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SecuritySchemes.Type",
+        "targetEntity": "SecuritySchemeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SecuritySchemes.Flow",
+        "targetEntity": "OAuth2FlowType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "ConnectedSourceRegistryEntry.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0"
+    ],
+    "entity_name": "ConnectedSourceRegistryEntry",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0",
     "relations": [
       {
         "cardinality": "1",
