@@ -223,6 +223,38 @@
       }
     ]
   },
+  "AbstractColumnLayerGridRepresentation.1.0.0": {
+    "dependencies": [
+      "AbstractGridRepresentation.1.0.0"
+    ],
+    "entity_name": "AbstractColumnLayerGridRepresentation",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractColumnLayerGridRepresentation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractGridRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "KDirectionID",
+        "targetEntity": "KDirectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PillarShapeID",
+        "targetEntity": "PillarShapeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractCommonResources.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractCommonResources",
@@ -769,6 +801,84 @@
       }
     ]
   },
+  "AbstractGridRepresentation.1.0.0": {
+    "dependencies": [
+      "AbstractRepresentation.1.0.0"
+    ],
+    "entity_name": "AbstractGridRepresentation",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractGridRepresentation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentGridID",
+        "targetEntity": "GpGridRepresentation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentGridID",
+        "targetEntity": "IjkGridRepresentation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentGridID",
+        "targetEntity": "UnstructuredColumnLayerGridRepresentation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentGridID",
+        "targetEntity": "UnstructuredGridRepresentation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicOrganizationInterpretationID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "RockFluidOrganizationInterpretationIDS",
+        "targetEntity": "RockFluidOrganizationInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ]
+  },
+  "AbstractIjkGridRepresentation.1.0.0": {
+    "dependencies": [
+      "AbstractColumnLayerGridRepresentation.1.0.0"
+    ],
+    "entity_name": "AbstractIjkGridRepresentation",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractIjkGridRepresentation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractColumnLayerGridRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "AbstractLegalParentList.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractLegalParentList",
@@ -1027,6 +1137,36 @@
       }
     ]
   },
+  "AbstractRepresentation.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractRepresentation",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractRepresentation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "InterpretationID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TimeSeriesID",
+        "targetEntity": "TimeSeries",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicSupport",
+        "targetEntity": "SeismicTraceData",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractSpatialLocation.1.0.0": {
     "dependencies": [
       "AbstractAnyCrsFeatureCollection.1.0.0",
@@ -1120,6 +1260,56 @@
         "targetEntity": "AbstractMetaItem.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "AbstractUnstructuredColumnLayerGridRepresentation.1.0.0": {
+    "dependencies": [
+      "AbstractColumnLayerGridRepresentation.1.0.0"
+    ],
+    "entity_name": "AbstractUnstructuredColumnLayerGridRepresentation",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractUnstructuredColumnLayerGridRepresentation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractColumnLayerGridRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ColumnShapeID",
+        "targetEntity": "ColumnShapeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "AbstractUnstructuredGridRepresentation.1.0.0": {
+    "dependencies": [
+      "AbstractGridRepresentation.1.0.0"
+    ],
+    "entity_name": "AbstractUnstructuredGridRepresentation",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractUnstructuredGridRepresentation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractGridRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "CellShapeID",
+        "targetEntity": "CellShapeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
@@ -1853,6 +2043,29 @@
       }
     ]
   },
+  "CellShapeType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "CellShapeType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--CellShapeType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "ClassificationTable.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
@@ -1957,6 +2170,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--CollectionPurpose:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "ColumnShapeType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ColumnShapeType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ColumnShapeType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -3802,6 +4038,143 @@
       }
     ]
   },
+  "GpGridRepresentation.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractGridRepresentation.1.0.0",
+      "AbstractIjkGridRepresentation.1.0.0",
+      "AbstractUnstructuredColumnLayerGridRepresentation.1.0.0",
+      "AbstractUnstructuredGridRepresentation.1.0.0"
+    ],
+    "entity_name": "GpGridRepresentation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--GpGridRepresentation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractGridRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "IjkGridPatches",
+        "targetEntity": "AbstractIjkGridRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnstructuredColumnLayerGridPatches",
+        "targetEntity": "AbstractUnstructuredColumnLayerGridRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnstructuredGridPatches",
+        "targetEntity": "AbstractUnstructuredGridRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "GridConnectionSetRepresentation.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractRepresentation.1.0.0"
+    ],
+    "entity_name": "GridConnectionSetRepresentation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--GridConnectionSetRepresentation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "GridRepresentationIDs",
+        "targetEntity": "GpGridRepresentation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "GridRepresentationIDs",
+        "targetEntity": "IjkGridRepresentation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "GridRepresentationIDs",
+        "targetEntity": "UnstructuredColumnLayerGridRepresentation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "GridRepresentationIDs",
+        "targetEntity": "UnstructuredGridRepresentation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationIDs",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ]
+  },
   "HeaderKeyName.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -3907,6 +4280,45 @@
       }
     ]
   },
+  "IjkGridRepresentation.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractIjkGridRepresentation.1.0.0"
+    ],
+    "entity_name": "IjkGridRepresentation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--IjkGridRepresentation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractIjkGridRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "IndexableElement.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -3966,6 +4378,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--InterpretationType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "KDirectionType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "KDirectionType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--KDirectionType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -5070,6 +5505,29 @@
       }
     ]
   },
+  "PillarShapeType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "PillarShapeType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--PillarShapeType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "Play.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.0.0",
@@ -5538,6 +5996,65 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "RockFluidOrganizationInterpretation.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
+    ],
+    "entity_name": "RockFluidOrganizationInterpretation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "MemberIDs",
+        "targetEntity": "AnyObject",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "MemberIDs",
+        "targetEntity": "AnyObject",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "MemberIDs",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "LocalModelFeature",
+        "targetGroup": "work-product-component",
+        "type": "relation"
       }
     ]
   },
@@ -6765,6 +7282,66 @@
       }
     ]
   },
+  "SubRepresentation.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractRepresentation.1.0.0"
+    ],
+    "entity_name": "SubRepresentation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--SubRepresentation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "IndexableElementID",
+        "targetEntity": "IndexableElement",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NestedIndexableElementID",
+        "targetEntity": "IndexableElement",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SupportingRepresentationIDs",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ]
+  },
   "TectonicSettingType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -7320,6 +7897,84 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "UnstructuredColumnLayerGridRepresentation.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractUnstructuredColumnLayerGridRepresentation.1.0.0"
+    ],
+    "entity_name": "UnstructuredColumnLayerGridRepresentation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractUnstructuredColumnLayerGridRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "UnstructuredGridRepresentation.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractUnstructuredGridRepresentation.1.0.0"
+    ],
+    "entity_name": "UnstructuredGridRepresentation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--UnstructuredGridRepresentation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractUnstructuredGridRepresentation.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }

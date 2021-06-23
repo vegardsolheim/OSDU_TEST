@@ -1,0 +1,107 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractGridRepresentation.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractGridRepresentation",
+  "description": "The group of elements which all different kind of grids contain",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractRepresentation.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "CellCount": {
+          "type": "integer",
+          "title": "Total count of all cells (active or not)",
+          "description": "Total count of all cells (active or not) in the grid",
+          "example": 1000000
+        },
+        "ActiveCellCount": {
+          "type": "integer",
+          "title": "Total count of active cells",
+          "description": "Total count of active cells in the grid",
+          "example": 800000
+        },
+        "HasNaNGeometry": {
+          "type": "boolean",
+          "title": "Has NaN Geometry",
+          "description": "Indicate that at least on coordinate of one node of the grid is NaN. It is different than a dead cell which may have a geometry while it is disabled.",
+          "example": "False"
+        },
+        "ParentGridID": {
+          "type": "string",
+          "title": "Parent Grid ID",
+          "description": "Reference to the parent grid. If present, it means that this grid is a Local GridRefinement.",
+          "format": "uri-reference",
+          "example": "srn:opendes:work-product-component/IjkGridRepresentation:85348741-3433-406B-9189-22B298C3E2D2",
+          "pattern": "^[\\w\\-\\.]+:(work-product-component\\-\\-GpGridRepresentation|work-product-component\\-\\-IjkGridRepresentation|work-product-component\\-\\-UnstructuredColumnLayerGridRepresentation|work-product-component\\-\\-UnstructuredGridRepresentation):[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "StratigraphicUnits": {
+          "type": "object",
+          "title": "Stratigraphic Units",
+          "description": "Allow to link the K layers (or the \"geologic k\" property for example in case of K expansion or unstructured grid) of this grid with some stratigraphic units of a stratigraphic organization.",
+          "properties": {
+            "StratigraphicUnitsIndices": {
+              "type": "array",
+              "title": "StratigraphicUnitsIndices",
+              "description": "For each K layer, indicate the corresponding stratigraphic unit indices within the associated Stratigraphic Organization. A negative value means that a K layer is not related to any stratigraphic unit (salt for example)",
+              "example": [
+                [
+                  0,
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  5
+                ]
+              ],
+              "items": {
+                "type": "array"
+              }
+            },
+            "StratigraphicOrganizationInterpretationID": {
+              "type": "string",
+              "title": "StratigraphicOrganizationInterpretationID",
+              "description": "Reference to the stratigraphic organization interpretation (generally a Stratigraphic Column Rank but can also be a StratigraphicOccurrenceInterpretation) which this grid is derived from.",
+              "format": "uri-reference",
+              "example": "srn:opendes:work-product-component/StratigraphicColumnRankInterpretation:85348741-3433-406B-9189-22B298C3E2D2",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            }
+          },
+          "required": [
+            "StratigraphicUnitsIndices",
+            "StratigraphicOrganizationInterpretationID"
+          ]
+        },
+        "RockFluidOrganizationInterpretationIDS": {
+          "type": "array",
+          "title": "Array of references to RockFluidOrganizationInterpretation",
+          "description": "References to the RockFluid organization interpretations which this grid relates to.",
+          "example": "[srn:opendes:work-product-component/RockFluidOrganizationInterpretation:85348741-3433-406B-9189-22B298C3E2D2]",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-RockFluidOrganizationInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "HasFiniteElementSubnodes": {
+          "type": "boolean",
+          "title": "Has Finite Element Subnodes",
+          "description": "Indicate if the grid has got some finite element subnodes for defining higher order grid geometry and properties. This is mainly used in geomechanical context.",
+          "example": "False"
+        },
+        "HasNoGeometry": {
+          "type": "boolean",
+          "title": "Has no geometry",
+          "description": "Indicate that the grid has no geometry. It is common when one wants a grid only as a collection of cell connections (i.e. pipe network).",
+          "example": "False"
+        }
+      }
+    }
+  ]
+}

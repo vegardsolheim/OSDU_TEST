@@ -96,12 +96,16 @@ geoco
 geodetic
 geoid
 geojson
+geomechanical
+gp
 grav
 greencyn
 grouptype
 gyroscopic
 h
 h2s
+hexahedra
+hexahedral
 hh
 hh24
 horz
@@ -109,6 +113,7 @@ hti
 https
 iana
 iaxis
+ijk
 incompliant
 increment
 indexable
@@ -162,6 +167,9 @@ nad27
 namespace
 nats
 nda
+ni
+nj
+nk
 nmo
 nondisclosure
 northing
@@ -186,6 +194,7 @@ pk
 placeholder
 plugback
 pm
+polyhedra
 polyline
 poststack
 pp
@@ -238,6 +247,8 @@ stratigraphic
 stratigraphy
 stringified
 submitter
+subnodes
+subrepresentation
 subsea
 superclass
 sv
@@ -248,11 +259,13 @@ tfm
 thr
 timestamp
 tl
+topologically
 totco
 tr
 traceability
 transect
 trilinear
+truncations
 tti
 tubulars
 tuple

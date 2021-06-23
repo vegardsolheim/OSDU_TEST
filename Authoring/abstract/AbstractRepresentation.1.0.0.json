@@ -1,0 +1,55 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractRepresentation.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractRepresentation",
+  "description": "The group of elements which all different kind of representations contain",
+  "type": "object",
+  "properties": {
+    "InterpretationID": {
+      "type": "string",
+      "title": "ID of the interpretation",
+      "description": "Allow to link an interpretation with this representation",
+      "format": "uri-reference",
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    },
+    "TimeSeries": {
+      "type": "object",
+      "title": "Time Series",
+      "description": "Allow to link the geometry of the representation to a particular index of a time series. This is particularly useful for IJK grids used in geomechanical or basin context where the topology and geometry varies against the time.",
+      "properties": {
+        "TimeIndex": {
+          "type": "integer",
+          "title": "TimeIndices",
+          "description": "Index of the timestamp of the representation in the associated TimeSeries",
+          "example": 3
+        },
+        "TimeSeriesID": {
+          "type": "string",
+          "title": "TimeSeriesID",
+          "description": "Time series the representation is associated to",
+          "format": "uri-reference",
+          "example": "srn:opendes:work-product-component/TimeSeries:85348741-3433-406B-9189-22B298C3E2D2",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TimeSeries:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      },
+      "required": [
+        "TimeIndex",
+        "TimeSeriesID"
+      ]
+    },
+    "RealizationIndex": {
+      "type": "integer",
+      "title": "Realization Index",
+      "description": "The index of the realization of this representation",
+      "example": 10
+    },
+    "SeismicSupport": {
+      "type": "string",
+      "title": "Seismic support",
+      "description": "Indicates that this representation has some (inline, crossline, sampleline) coordinates given in the context of a particular seismic support",
+      "format": "uri-reference",
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicTraceData:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    }
+  }
+}
