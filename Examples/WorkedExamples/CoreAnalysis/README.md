@@ -39,7 +39,8 @@ and curation process.
    1. [Sample Report (Summary)](./datatypes/lpsa/LPSA_Sample_File_2.summary.xls.pdf), and 
       [full xlsx workbook](./datatypes/lpsa/LPSA%20Sample%20File%202.xls)
    1. [Curated standard CSV data](./datatypes/lpsa/LPSA Sample File 2.csv)
-   1. LPSA Core Analysis record - missing?
+   1. [LPSA Core Analysis record](./datatypes/lpsa/records/LPSA-CoreAnalysis-2.json), 
+      for reference [R2-style manifest](./datatypes/lpsa/CoreAnalysisLPSASample.json)
 
 
 # Appendix
