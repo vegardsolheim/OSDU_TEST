@@ -6,8 +6,6 @@
 # SeismicFilteringType 
 Class of final applied filters, for ex. high cut, low cut, spiking deconvolution, multiple elimination.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicFilteringType:1.0.0`
-* Governance Authorities: None
-* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema SeismicFilteringType.1.0.0](../../Authoring/reference-data/SeismicFilteringType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicFilteringType.1.0.0](../../Generated/reference-data/SeismicFilteringType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicFilteringType.1.0.0](../../Examples/reference-data/SeismicFilteringType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -62,33 +60,6 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for SeismicFilteringType.1.0.0
-
-
-Status: Published
-
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Bandpass|Lower and upper frequencies filtered out.|Bandpass|
-|F-K|Signal removal in frequency-wavenumber space.|FK|
-|High Cut|Upper frequencies filtered out (aka Low pass)|HighCut|
-|K-L|Karhunen–Loève filter.|KL|
-|Low Cut|Lower frequencies filtered out (aka High pass)|LowCut|
-|Maximum Entropy|Signal prediction with maximum uncertainty using burg method.|MaxEntropy|
-|Minimum Entropy|Signal prediction maximizing spikiness.|MinEntropy|
-|Multiple Elimination|General class of multiple removal.|Demultiple|
-|Notch|Specific, narrow band of frequencies filtered out.|Notch|
-|Predictive Deconvolution|Time domain, least squares prediction and removal of time shifted signal.|PredDecon|
-|Spiking Deconvolution|Time-domain, least squares prediction of flat spectrum..|Decon|
-|Tau-P|Signal removal in ray parameter-intercept time space.|TauP|
-|Wiener|General class least-squares filtering using wiener-levinson method.|Wiener|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

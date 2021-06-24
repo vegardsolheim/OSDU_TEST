@@ -6,8 +6,6 @@
 # ObjectiveType 
 Purpose or intended use of a work product component, such as Stacking, Depth Migration, Time Migration, Time-depth Conversion.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ObjectiveType:1.0.0`
-* Governance Authorities: OSDU
-* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema ObjectiveType.1.0.0](../../Authoring/reference-data/ObjectiveType.1.0.0.json)
 * Link to &rarr; [Generated Schema ObjectiveType.1.0.0](../../Generated/reference-data/ObjectiveType.1.0.0.json)
 * Link to &rarr; [Example Record ObjectiveType.1.0.0](../../Examples/reference-data/ObjectiveType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -62,24 +60,6 @@ Purpose or intended use of a work product component, such as Stacking, Depth Mig
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for ObjectiveType.1.0.0
-
-
-Status: Published
-
-
-|Name|Code|
-|-----|-----|
-|Depth Migration|DepthMigration|
-|Stacking|Stacking|
-|Time Depth Conversion|TimeDepthConversion|
-|Time Migration|TimeMigration|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

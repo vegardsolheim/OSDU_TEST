@@ -6,8 +6,6 @@
 # WellDirection [Status: NOT APPROVED!]
 The Direction of flow of the Well. Proposed reference values: huff-n-puff, injector, producer, uncertain, unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellDirection:1.0.0`
-* Governance Authorities: osdu
-* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema WellDirection.1.0.0](../../Authoring/reference-data/WellDirection.1.0.0.json)
 * Link to &rarr; [Generated Schema WellDirection.1.0.0](../../Generated/reference-data/WellDirection.1.0.0.json)
 * Link to &rarr; [Example Record WellDirection.1.0.0](../../Examples/reference-data/WellDirection.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

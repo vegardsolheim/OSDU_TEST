@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/SurveyProgram.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Survey Program",
@@ -15,17 +15,11 @@
     {
       "type": "object",
       "properties": {
-        "WellID": {
-          "type": "string",
-          "title": "Well I D",
-          "description": "Reference to the Well",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWell:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
         "WellboreID": {
           "type": "string",
           "title": "Wellbore I D",
           "description": "Reference to the Wellbore",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "Engineer": {
           "type": "string",
@@ -66,7 +60,7 @@
               "SurveyCompanyID": {
                 "type": "string",
                 "title": "Survey Company ID",
-                "description": "Company who will run / has run sruvey tool.",
+                "description": "Company who will run / has run survey tool.",
                 "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "SurveyToolName": {
@@ -106,12 +100,6 @@
                 "type": "string",
                 "title": "Comments",
                 "description": "Comments and remarks."
-              },
-              "SurveyCalculationTypeID": {
-                "type": "string",
-                "title": "Survey Calculation Type",
-                "description": "The type of Survey - refers to a reference list",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CalculationMethodType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               }
             },
             "required": [

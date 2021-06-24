@@ -6,8 +6,6 @@
 # LinerType 
 This reference table describes the type of liner used in the borehole. For example, slotted, gravel packed or pre-perforated etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LinerType:1.0.0`
-* Governance Authorities: None
-* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema LinerType.1.0.0](../../Authoring/reference-data/LinerType.1.0.0.json)
 * Link to &rarr; [Generated Schema LinerType.1.0.0](../../Generated/reference-data/LinerType.1.0.0.json)
 * Link to &rarr; [Example Record LinerType.1.0.0](../../Examples/reference-data/LinerType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -62,23 +60,6 @@ This reference table describes the type of liner used in the borehole. For examp
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for LinerType.1.0.0
-
-
-Status: Published
-
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Gravel Packed|Gravel Packed Liner|GravelPacked|
-|Pre-Perforated|Pre-Perforated Liner|PrePerforated|
-|Slotted|Slotted Liner|Slotted|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

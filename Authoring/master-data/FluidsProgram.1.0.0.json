@@ -44,11 +44,11 @@
                 "description": "The bottom measured depth of the interval in which the fluid will be used (in many cases, this Measured Depth will be the same than the one provided by WellboreArchitecture.HoleSection content)",
                 "x-osdu-frame-of-reference": "UOM:Depth"
               },
-              "WellboreSegmentID": {
+              "HoleSectionID": {
                 "type": "string",
-                "title": "Wellbore Segment ID",
-                "description": "Description of the Wellbore Segment for this Fluids Program",
-                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreSegment:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                "title": "Hole Section ID",
+                "description": "Description of the Hole Section for this Fluids Program",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-HoleSection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "InstalledTubularAssemblyID": {
                 "type": "string",

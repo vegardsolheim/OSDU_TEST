@@ -52,6 +52,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [BasinType.1.0.0](../reference-data/BasinType.1.0.0.md) | allOf | one |
 | Included by | [BhaStatus.1.0.0](../reference-data/BhaStatus.1.0.0.md) | allOf | one |
 | Included by | [BinGridDefinitionMethodType.1.0.0](../reference-data/BinGridDefinitionMethodType.1.0.0.md) | allOf | one |
+| Included by | [BitDullCode.1.0.0](../reference-data/BitDullCode.1.0.0.md) | allOf | one |
+| Included by | [BitReasonPulled.1.0.0](../reference-data/BitReasonPulled.1.0.0.md) | allOf | one |
+| Included by | [BitType.1.0.0](../reference-data/BitType.1.0.0.md) | allOf | one |
 | Included by | [CalculationMethodType.1.0.0](../reference-data/CalculationMethodType.1.0.0.md) | allOf | one |
 | Included by | [CementJobType.1.0.0](../reference-data/CementJobType.1.0.0.md) | allOf | one |
 | Included by | [ChronoStratigraphy.1.0.0](../reference-data/ChronoStratigraphy.1.0.0.md) | allOf | one |
@@ -69,6 +72,8 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DimensionType.1.0.0](../reference-data/DimensionType.1.0.0.md) | allOf | one |
 | Included by | [DiscretisationSchemeType.1.0.0](../reference-data/DiscretisationSchemeType.1.0.0.md) | allOf | one |
 | Included by | [DocumentType.1.0.0](../reference-data/DocumentType.1.0.0.md) | allOf | one |
+| Included by | [DrillingActivityClassType.1.0.0](../reference-data/DrillingActivityClassType.1.0.0.md) | allOf | one |
+| Included by | [DrillingActivityCode.1.0.0](../reference-data/DrillingActivityCode.1.0.0.md) | allOf | one |
 | Included by | [DrillingReasonType.1.0.0](../reference-data/DrillingReasonType.1.0.0.md) | allOf | one |
 | Included by | [ElevCodeEnum.1.0.0](../reference-data/ElevCodeEnum.1.0.0.md) | allOf | one |
 | Included by | [EncodingFormatType.1.0.0](../reference-data/EncodingFormatType.1.0.0.md) | allOf | one |
@@ -83,9 +88,11 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [FluidRheologicalModelType.1.0.0](../reference-data/FluidRheologicalModelType.1.0.0.md) | allOf | one |
 | Included by | [FluidRole.1.0.0](../reference-data/FluidRole.1.0.0.md) | allOf | one |
 | Included by | [FluidType.1.0.0](../reference-data/FluidType.1.0.0.md) | allOf | one |
+| Included by | [GasPeakType.1.0.0](../reference-data/GasPeakType.1.0.0.md) | allOf | one |
 | Included by | [GeoPoliticalEntityType.1.0.0](../reference-data/GeoPoliticalEntityType.1.0.0.md) | allOf | one |
 | Included by | [GeologicalFormation.1.0.0](../reference-data/GeologicalFormation.1.0.0.md) | allOf | one |
 | Included by | [HeaderKeyName.1.0.0](../reference-data/HeaderKeyName.1.0.0.md) | allOf | one |
+| Included by | [InnerBarrelType.1.0.0](../reference-data/InnerBarrelType.1.0.0.md) | allOf | one |
 | Included by | [InterpolationMethod.1.0.0](../reference-data/InterpolationMethod.1.0.0.md) | allOf | one |
 | Included by | [ItemState.1.0.0](../reference-data/ItemState.1.0.0.md) | allOf | one |
 | Included by | [LegalStatus.1.0.0](../reference-data/LegalStatus.1.0.0.md) | allOf | one |
@@ -106,6 +113,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [MaterialType.1.0.0](../reference-data/MaterialType.1.0.0.md) | allOf | one |
 | Included by | [MudClass.1.0.0](../reference-data/MudClass.1.0.0.md) | allOf | one |
 | Included by | [MudLogParameterType.1.0.0](../reference-data/MudLogParameterType.1.0.0.md) | allOf | one |
+| Included by | [MudSubClass.1.0.0](../reference-data/MudSubClass.1.0.0.md) | allOf | one |
 | Included by | [OSDUJsonExtensions.1.0.0](../reference-data/OSDUJsonExtensions.1.0.0.md) | allOf | one |
 | Included by | [OSDURegion.1.0.0](../reference-data/OSDURegion.1.0.0.md) | allOf | one |
 | Included by | [ObjectiveType.1.0.0](../reference-data/ObjectiveType.1.0.0.md) | allOf | one |
@@ -134,6 +142,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [QualitativeSpatialAccuracyType.1.0.0](../reference-data/QualitativeSpatialAccuracyType.1.0.0.md) | allOf | one |
 | Included by | [QualityDataRule.1.0.0](../reference-data/QualityDataRule.1.0.0.md) | allOf | one |
 | Included by | [QuantitativeAccuracyBand.1.0.0](../reference-data/QuantitativeAccuracyBand.1.0.0.md) | allOf | one |
+| Included by | [ReadingKind.1.0.0](../reference-data/ReadingKind.1.0.0.md) | allOf | one |
 | Included by | [ReasonTripType.1.0.0](../reference-data/ReasonTripType.1.0.0.md) | allOf | one |
 | Included by | [ResourceCurationStatus.1.0.0](../reference-data/ResourceCurationStatus.1.0.0.md) | allOf | one |
 | Included by | [ResourceLifecycleStatus.1.0.0](../reference-data/ResourceLifecycleStatus.1.0.0.md) | allOf | one |
@@ -165,6 +174,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SpatialGeometryType.1.0.0](../reference-data/SpatialGeometryType.1.0.0.md) | allOf | one |
 | Included by | [SpatialParameterType.1.0.0](../reference-data/SpatialParameterType.1.0.0.md) | allOf | one |
 | Included by | [StandardsOrganisation.1.0.0](../reference-data/StandardsOrganisation.1.0.0.md) | allOf | one |
+| Included by | [StateDetailActivity.1.0.0](../reference-data/StateDetailActivity.1.0.0.md) | allOf | one |
 | Included by | [StringClass.1.0.0](../reference-data/StringClass.1.0.0.md) | allOf | one |
 | Included by | [SurveyToolType.1.0.0](../reference-data/SurveyToolType.1.0.0.md) | allOf | one |
 | Included by | [TargetShape.1.0.0](../reference-data/TargetShape.1.0.0.md) | allOf | one |
@@ -191,12 +201,17 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [VerticalMeasurementType.1.0.0](../reference-data/VerticalMeasurementType.1.0.0.md) | allOf | one |
 | Included by | [WellActivityPhaseType.1.0.0](../reference-data/WellActivityPhaseType.1.0.0.md) | allOf | one |
 | Included by | [WellActivityProgramType.1.0.0](../reference-data/WellActivityProgramType.1.0.0.md) | allOf | one |
+| Included by | [WellControlIncidentType.1.0.0](../reference-data/WellControlIncidentType.1.0.0.md) | allOf | one |
 | Included by | [WellDirection.1.0.0](../reference-data/WellDirection.1.0.0.md) | allOf | one |
 | Included by | [WellFluid.1.0.0](../reference-data/WellFluid.1.0.0.md) | allOf | one |
 | Included by | [WellInterestType.1.0.0](../reference-data/WellInterestType.1.0.0.md) | allOf | one |
+| Included by | [WellKillingProcedureType.1.0.0](../reference-data/WellKillingProcedureType.1.0.0.md) | allOf | one |
 | Included by | [WellPurpose.1.0.0](../reference-data/WellPurpose.1.0.0.md) | allOf | one |
 | Included by | [WellStatus.1.0.0](../reference-data/WellStatus.1.0.0.md) | allOf | one |
+| Included by | [WellTestType.1.0.0](../reference-data/WellTestType.1.0.0.md) | allOf | one |
+| Included by | [WellboreSegmentType.1.0.0](../reference-data/WellboreSegmentType.1.0.0.md) | allOf | one |
 | Included by | [WellboreTrajectoryType.1.0.0](../reference-data/WellboreTrajectoryType.1.0.0.md) | allOf | one |
+| Included by | [WellboreType.1.0.0](../reference-data/WellboreType.1.0.0.md) | allOf | one |
 | Included by | [WellheadType.1.0.0](../reference-data/WellheadType.1.0.0.md) | allOf | one |
 | Included by | [WordFormatType.1.0.0](../reference-data/WordFormatType.1.0.0.md) | allOf | one |
  

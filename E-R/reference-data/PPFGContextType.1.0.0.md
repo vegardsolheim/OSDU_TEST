@@ -6,8 +6,6 @@
 # PPFGContextType 
 Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PPFGContextType:1.0.0`
-* Governance Authorities: None
-* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGContextType.1.0.0](../../Authoring/reference-data/PPFGContextType.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGContextType.1.0.0](../../Generated/reference-data/PPFGContextType.1.0.0.json)
 * Link to &rarr; [Example Record PPFGContextType.1.0.0](../../Examples/reference-data/PPFGContextType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -62,28 +60,6 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for PPFGContextType.1.0.0
-
-
-Status: Published
-
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Basin Model|Dataset resulting from a general basin modeling|BasinModel|OSDU|
-|Estimated|Dataset built as an estimation from other datasource|Estimated|OSDU|
-|Inferred|Dataset deducted from a parent data|Inferred|OSDU|
-|Interpretation- PostDrill|Dataset resulting from a PostDrill Interpretation|InterpretationPostDrill|OSDU|
-|Interpretation- PreDrill|Dataset resulting from a PreDrill Interpretation|InterpretationPreDrill|OSDU|
-|Measured|Dataset resulting from raw measurement on site|Measured|OSDU|
-|RealTime|Raw dataset resulting from a real time acquisition|RealTime|OSDU|
-|Transform|Dataset resulting from a transformation|Transform|OSDU|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

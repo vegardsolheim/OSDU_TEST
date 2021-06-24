@@ -394,15 +394,15 @@
                     "description": "Perforation Top Depth for the DST to run through",
                     "x-osdu-frame-of-reference": "UOM:length"
                   },
-                  "WellboreSegmentID": {
+                  "HoleSectionID": {
                     "type": "string",
-                    "title": "Wellbore Segment ID",
-                    "description": "Description of the Wellbore Segment in which the evaluation will be performed",
-                    "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreSegment:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "title": "Hole Section ID",
+                    "description": "Description of the Hole Section in which the evaluation will be performed",
+                    "pattern": "^[\\w\\-\\.]+:master-data\\-\\-HoleSection:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
                         "GroupType": "master-data",
-                        "EntityType": "WellboreSegment"
+                        "EntityType": "HoleSection"
                       }
                     ]
                   },

@@ -6,7 +6,6 @@
 # Rig [Status: NOT APPROVED!]
 Definition of a drilling rig.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Rig:1.0.0`
-* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema Rig.1.0.0](../../Authoring/master-data/Rig.1.0.0.json)
 * Link to &rarr; [Generated Schema Rig.1.0.0](../../Generated/master-data/Rig.1.0.0.json)
 * Link to &rarr; [Example Record Rig.1.0.0](../../Examples/master-data/Rig.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

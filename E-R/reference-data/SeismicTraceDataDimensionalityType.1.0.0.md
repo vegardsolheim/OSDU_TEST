@@ -6,8 +6,6 @@
 # SeismicTraceDataDimensionalityType 
 The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.0`
-* Governance Authorities: OSDU
-* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema SeismicTraceDataDimensionalityType.1.0.0](../../Authoring/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceDataDimensionalityType.1.0.0](../../Generated/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicTraceDataDimensionalityType.1.0.0](../../Examples/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -62,24 +60,6 @@ The dimensionality of trace data sets (not as acquired but as in the dataset), s
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for SeismicTraceDataDimensionalityType.1.0.0
-
-
-Status: Published
-
-
-|Name|Description|Code|
-|-----|-----|-----|
-|1D|Trace dataset represents a single depth point (e.g. seismogram)|1D|
-|2D|Trace dataset represents depth points along a line (e.g. section)|2D|
-|3D|Trace dataset represents  depth points across a plane (e.g. volume)|3D|
-|4D|Trace dataset represents depth points with time lapse|4D|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

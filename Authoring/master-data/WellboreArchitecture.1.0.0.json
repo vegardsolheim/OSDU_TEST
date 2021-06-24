@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/WellboreArchitecture.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Wellbore Architecture",
@@ -12,25 +12,19 @@
     {
       "type": "object",
       "properties": {
-        "WellID": {
-          "type": "string",
-          "title": "Well ID",
-          "description": "A reference to the well that is the subject of this activity plan",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
         "WellboreID": {
           "type": "string",
           "title": "Wellbore ID",
           "description": "A reference to the wellbore that is the subject of this activity plan",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "WellboreSegmentIDs": {
+        "HoleSectionIDs": {
           "type": "array",
-          "title": "Wellbore Segment IDs",
-          "description": "Description of the Wellbore Segments for this architecture",
+          "title": "Hole Section IDs",
+          "description": "Description of the Hole Sections for this architecture",
           "items": {
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreSegment:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-HoleSection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
         "InstalledTubulars": {
@@ -80,9 +74,8 @@
         }
       },
       "required": [
-        "WellID",
         "WellboreID",
-        "WellboreSegmentIDs",
+        "HoleSectionIDs",
         "InstalledTubulars"
       ]
     }

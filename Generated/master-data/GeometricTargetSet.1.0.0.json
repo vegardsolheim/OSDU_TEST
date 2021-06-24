@@ -99,18 +99,6 @@
         {
           "type": "object",
           "properties": {
-            "WellID": {
-              "type": "string",
-              "title": "Well ID",
-              "description": "Identifier of the Well",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWell:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "master-data",
-                  "EntityType": "WellPlanningWell"
-                }
-              ]
-            },
             "WellboreName": {
               "type": "string",
               "title": "Wellbore Name",
@@ -309,7 +297,6 @@
             }
           },
           "required": [
-            "WellID",
             "Targets"
           ]
         },
@@ -330,6 +317,6 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-inheriting-from-kind": []
 }

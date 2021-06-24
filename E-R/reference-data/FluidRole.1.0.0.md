@@ -6,8 +6,6 @@
 # FluidRole [Status: NOT APPROVED!]
 Missing description for FluidRole
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidRole:1.0.0`
-* Governance Authorities: osdu
-* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema FluidRole.1.0.0](../../Authoring/reference-data/FluidRole.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidRole.1.0.0](../../Generated/reference-data/FluidRole.1.0.0.json)
 * Link to &rarr; [Example Record FluidRole.1.0.0](../../Examples/reference-data/FluidRole.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

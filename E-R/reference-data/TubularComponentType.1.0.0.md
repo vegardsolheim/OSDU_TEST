@@ -6,8 +6,6 @@
 # TubularComponentType 
 Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularComponentType:1.0.0`
-* Governance Authorities: None
-* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularComponentType.1.0.0](../../Authoring/reference-data/TubularComponentType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularComponentType.1.0.0](../../Generated/reference-data/TubularComponentType.1.0.0.json)
 * Link to &rarr; [Example Record TubularComponentType.1.0.0](../../Examples/reference-data/TubularComponentType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -62,122 +60,6 @@ Specifies the types of components that can be used in a tubular string. These ar
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for TubularComponentType.1.0.0
-
-
-Status: Published
-
-
-|Name|Code|(COMPANY: insert comment)|Action|
-|-----|-----|-----|-----|
-|Annular Safety Valve Packer|-|-|-|
-|Annulus Barrier|-|-|-|
-|Blind Pipe|-|-|-|
-|Boll Weevil|-|-|-|
-|Casing Collar|-|-|-|
-|Casing External Packer|-|-|-|
-|Casing Head Housing|-|-|-|
-|Casing MLS Hanger|-|-|-|
-|Casing MLS Running Tool|-|-|-|
-|Casing Patch|-|-|-|
-|Casing Scraper|-|-|-|
-|Casing Swivel|-|-|-|
-|Casing|-|-|-|
-|Casing|-|SLB-tg: duplicate|Skip|
-|Circulating Sleeve|-|-|-|
-|Circulating String|-|-|-|
-|Conductor. Stove Pipe|-|-|-|
-|Connector. Collar. Coupling|-|-|-|
-|Crossover (diameter change) down|-|-|-|
-|Crossover (diameter change) up|-|-|-|
-|Crossover (thread change)|-|-|-|
-|Debra Seal Packer|-|-|-|
-|Dual Pack Off Tubing Hanger|-|-|-|
-|Dual Packer|-|-|-|
-|Dual Tubing|-|-|-|
-|ESP Packer|-|-|-|
-|Exit Sub|-|-|-|
-|Expandable Solid Casing|-|-|-|
-|Extenda|-|-|-|
-|Extended neck|-|-|-|
-|External casing Patch|-|-|-|
-|Extra Long Tubing Seal Receptacle|-|-|-|
-|Flag Joint|-|-|-|
-|Flex Lock Tubing Hanger|-|-|-|
-|Float Collar|-|-|-|
-|Gravel Packer|-|-|-|
-|Holed Casing|-|-|-|
-|Hot Oil Circulating String|-|-|-|
-|Hydraulic Packer|-|-|-|
-|Inflatable Packer|-|-|-|
-|Inject through Packer|-|-|-|
-|Landing Collar|-|-|-|
-|Lateral Window|-|-|-|
-|Launcher|-|-|-|
-|Liner (WWS)|-|-|-|
-|Liner Ball catcher Sub|-|-|-|
-|Liner Bullnose|-|-|-|
-|Liner Collar|-|-|-|
-|Liner Drop-off Tool|-|-|-|
-|Liner Flapper Valve|-|-|-|
-|Liner Funnel|-|-|-|
-|Liner Hanger Packer|-|-|-|
-|Liner Hanger/Nipple Sub-Assy|-|-|-|
-|Liner Hanger|-|-|-|
-|Liner Non Return Valve|-|-|-|
-|Liner Overshot|-|-|-|
-|Liner Packer|-|-|-|
-|Liner Plug Bushing Holder|-|-|-|
-|Liner Reverse Plug Cutter|-|-|-|
-|Liner Setting Sleeve|-|-|-|
-|Liner Shear Sub|-|-|-|
-|Liner Slotted Telltale|-|-|-|
-|Liner Swivel|-|-|-|
-|Liner Tie Back Packer|-|-|-|
-|Liner Tie Back Seal|-|-|-|
-|Liner Tieback Receptacle|-|-|-|
-|Liner Tieback Seal Assembly|-|-|-|
-|Liner Tieback Sleeve|-|-|-|
-|Liner WWS Telltale|-|-|-|
-|Liner X/O Bushing|-|-|-|
-|Mandrel Insert|-|-|-|
-|Mechanical Packer|-|-|-|
-|Milled Window|-|-|-|
-|Mud Line Suspension Cap|-|-|-|
-|Mud-Line Tubing Hanger|-|-|-|
-|Open Hole Packer|-|-|-|
-|PBR Female|-|-|-|
-|PBR Traveller|-|-|-|
-|PBR With Seal Stem|-|-|-|
-|Pack Off Tubing Hanger|-|-|-|
-|Packer|-|-|-|
-|Perforated Joint(s)|-|-|-|
-|Permanent Packer|-|-|-|
-|Polished Bore Receptacles|-|-|-|
-|Pup Joint With Centralizer|-|-|-|
-|Pup Joint|-|-|-|
-|Retrievable Packer|-|-|-|
-|Slip and Seal|-|-|-|
-|Slotted Casing|-|-|-|
-|Split|-|-|-|
-|Squeeze Packer|-|-|-|
-|Stage Collar|-|-|-|
-|Straddle Packer|-|-|-|
-|Swelling Packer|-|-|-|
-|Tail End (For Pipe w/o shoe)|-|-|-|
-|Tail Joint|-|-|-|
-|Tubing Drain|-|-|-|
-|Tubing Hanger (bowl weevil)|-|-|-|
-|Tubing Hanger (tension)|-|-|-|
-|Tubing Hanger|-|-|-|
-|Unknown|-|-|-|
-
-**_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

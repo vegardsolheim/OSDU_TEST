@@ -6,8 +6,6 @@
 # WellFluid [Status: NOT APPROVED!]
 The principal fuild of the Well. Proposed reference values: non HC gas -- CO2, oil, oil-gas, oil-water, steam, water, water -- brine, water -- fresh water
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellFluid:1.0.0`
-* Governance Authorities: osdu
-* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema WellFluid.1.0.0](../../Authoring/reference-data/WellFluid.1.0.0.json)
 * Link to &rarr; [Generated Schema WellFluid.1.0.0](../../Generated/reference-data/WellFluid.1.0.0.json)
 * Link to &rarr; [Example Record WellFluid.1.0.0](../../Examples/reference-data/WellFluid.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

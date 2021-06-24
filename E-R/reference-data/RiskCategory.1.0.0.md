@@ -6,8 +6,6 @@
 # RiskCategory [Status: NOT APPROVED!]
 Proposed reference values: hydraulics, mechanical, time related, wellbore stability, directional drilling, bit, equipment failure, completion, casing, other, HSE, unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskCategory:1.0.0`
-* Governance Authorities: osdu
-* Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema RiskCategory.1.0.0](../../Authoring/reference-data/RiskCategory.1.0.0.json)
 * Link to &rarr; [Generated Schema RiskCategory.1.0.0](../../Generated/reference-data/RiskCategory.1.0.0.json)
 * Link to &rarr; [Example Record RiskCategory.1.0.0](../../Examples/reference-data/RiskCategory.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

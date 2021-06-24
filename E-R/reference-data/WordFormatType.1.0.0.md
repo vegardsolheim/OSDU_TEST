@@ -6,8 +6,6 @@
 # WordFormatType 
 Reference data for primitive data format types which describe the computer interpretation of a storage word, such as Integer, Float.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WordFormatType:1.0.0`
-* Governance Authorities: OSDU
-* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema WordFormatType.1.0.0](../../Authoring/reference-data/WordFormatType.1.0.0.json)
 * Link to &rarr; [Generated Schema WordFormatType.1.0.0](../../Generated/reference-data/WordFormatType.1.0.0.json)
 * Link to &rarr; [Example Record WordFormatType.1.0.0](../../Examples/reference-data/WordFormatType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -62,33 +60,6 @@ Reference data for primitive data format types which describe the computer inter
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for WordFormatType.1.0.0
-
-
-Status: Published
-
-
-|Name|Description|Code|
-|-----|-----|-----|
-|ASCII|ASCII character (only - cannot represent additional unicodes)|ASCII|
-|EBCDIC|EBCDIC character|EBCDIC|
-|FIXED_POINT_GAIN|Fixed point using one byte to hold binary gain values.|FIXEDPOINTGAIN|
-|FIXED_POINT|Signed integer using a sign bit|FIXEDPOINT|
-|IBM_FLOAT|IBM Floating point|IBMFLOAT|
-|IEEE_FLOAT|IEEE Floating point|IEEEFLOAT|
-|INT|Signed two&#x27;s complement integer|INT|
-|NATIVE|Word format is non-standard but follows the rules of the file&#x27;s format specification and is deduced from context|NATIVE|
-|UCS-2|Universal character of 2 bytes|UCS2|
-|UINT|Unsigned integer|UINT|
-|UTF-16|Unicode character of 2 or 4 bytes|UTF16|
-|UTF-32|Unicode character of 4 bytes|UTF32|
-|UTF-8|Unicode character of 1-4 bytes|UTF8|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

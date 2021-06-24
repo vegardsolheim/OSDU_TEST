@@ -1,25 +1,25 @@
 {
   "x-osdu-license": "Copyright 2021, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
-  "$id": "https://schema.osdu.opengroup.org/json/master-data/WellPlanningWellbore.1.0.1.json",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/HoleSection.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "x-osdu-schema-source": "osdu:wks:master-data--WellPlanningWellbore:1.0.1",
-  "title": "WellPlanningWellbore",
-  "description": "A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.",
+  "x-osdu-schema-source": "osdu:wks:master-data--HoleSection:1.0.0",
+  "title": "HoleSection",
+  "description": "A section of a wellbore of a constant diameter",
   "type": "object",
   "properties": {
     "id": {
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWellbore:[\\w\\-\\.\\:\\%]+$",
-      "example": "namespace:master-data--WellPlanningWellbore:27ba08ea-5c4e-5859-bd7e-d04b3c34a0bc"
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-HoleSection:[\\w\\-\\.\\:\\%]+$",
+      "example": "namespace:master-data--HoleSection:9616795e-1fc1-50a2-b40f-e509668b514f"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "osdu:wks:master-data--WellPlanningWellbore:1.0.1"
+      "example": "osdu:wks:master-data--HoleSection:1.0.0"
     },
     "version": {
       "description": "The version number of this OSDU resource; set by the framework.",
@@ -94,15 +94,15 @@
           "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
         },
         {
+          "$ref": "../abstract/AbstractMaster.1.0.0.json"
+        },
+        {
           "type": "object",
           "properties": {
             "WellboreID": {
               "type": "string",
               "title": "Wellbore ID",
-              "description": "Identifier of the parent wellbore.",
-              "x-osdu-attribution-authority": "The Open Group",
-              "x-osdu-attribution-publication": "The OSDU Data Platform",
-              "x-osdu-attribution-revision": "evergreen",
+              "description": "Identifier of the planned Wellbore",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -111,97 +111,42 @@
                 }
               ]
             },
-            "WellPlanningWellID": {
+            "Name": {
               "type": "string",
-              "title": "Well Planning Well ID",
-              "description": "Identifier of the parent well side-car for the well planning domain.",
-              "x-osdu-attribution-authority": "The Open Group",
-              "x-osdu-attribution-publication": "The OSDU Data Platform",
-              "x-osdu-attribution-revision": "evergreen",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWell:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "master-data",
-                  "EntityType": "WellPlanningWell"
-                }
-              ]
+              "title": "Name",
+              "description": "Human recognizable context for the section."
             },
-            "SurveyProgramIDs": {
-              "type": "array",
-              "title": "Survey Program Ids",
-              "description": "A reference to the objects that holds the information about the definitive version of the different survey programs associated with the wellbore",
-              "items": {
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SurveyProgram:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                "x-osdu-relationship": [
-                  {
-                    "GroupType": "master-data",
-                    "EntityType": "SurveyProgram"
-                  }
-                ]
-              }
+            "Size": {
+              "type": "number",
+              "title": "Size",
+              "description": "The nominal diameter of the section.",
+              "x-osdu-frame-of-reference": "UOM:length"
             },
-            "TargetID": {
+            "Comment": {
               "type": "string",
-              "title": "Target ID",
-              "description": "The drill targets associated with this definitive Drilling Program",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-GeometricTargetSet:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "master-data",
-                  "EntityType": "GeometricTargetSet"
-                }
-              ]
+              "title": "Comment",
+              "description": "A comment or description associated with the section"
             },
-            "WellboreMarkerSetID": {
-              "type": "string",
-              "title": "Wellbore MarkerSet ID",
-              "description": "The formation markers associated with the definitive Drilling Program",
-              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellboreMarkerSet:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "work-product-component",
-                  "EntityType": "WellboreMarkerSet"
-                }
-              ]
+            "MeasuredDepthTop": {
+              "type": "number",
+              "title": "Measured Depth Start",
+              "description": "The Measured depth at the top of the hole section",
+              "x-osdu-frame-of-reference": "UOM:length"
             },
-            "PlannedLithologyID": {
-              "type": "string",
-              "title": "Planned Lithology ID",
-              "description": "A reference to the descriptive object that holds the information about the planned lithology associated with the wellbore",
-              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PlannedLithology:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "work-product-component",
-                  "EntityType": "PlannedLithology"
-                }
-              ]
-            },
-            "WellboreSegmentID": {
-              "type": "string",
-              "title": "Wellbore Segment ID",
-              "description": "The definitive description of the sections associated with this wellbore",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreSegment:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "master-data",
-                  "EntityType": "WellboreSegment"
-                }
-              ]
-            },
-            "PPFGDatasetID": {
-              "type": "string",
-              "title": "PPFG Dataset ID",
-              "description": "A reference to the PPFGDataset that holds the information about the pore pressure associated with the definitive drilling program",
-              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PPFGDataset:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "work-product-component",
-                  "EntityType": "PPFGDataset"
-                }
-              ]
+            "MeasuredDepthBase": {
+              "type": "number",
+              "title": "Measured Depth End",
+              "description": "The Measured depth at the base of the hole section",
+              "x-osdu-frame-of-reference": "UOM:length"
             }
-          }
+          },
+          "required": [
+            "WellboreID",
+            "Name",
+            "Size",
+            "MeasuredDepthTop",
+            "MeasuredDepthBase"
+          ]
         },
         {
           "type": "object",
@@ -220,12 +165,6 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
-  "x-osdu-side-car-type-to": [
-    {
-      "GroupType": "master-data",
-      "EntityType": "Wellbore"
-    }
-  ],
+  "x-osdu-review-status": "Accepted",
   "x-osdu-inheriting-from-kind": []
 }

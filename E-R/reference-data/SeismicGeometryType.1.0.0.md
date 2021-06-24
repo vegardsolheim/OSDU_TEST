@@ -6,8 +6,6 @@
 # SeismicGeometryType 
 Standard values for the general geometrical layout of the seismic acquisition survey.  This is an hierarchical value.  The top value is like 2D, 3D, 4D, Borehole, Passive.  The second value is like NATS, WATS, Brick, Crosswell.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicGeometryType:1.0.0`
-* Governance Authorities: OSDU
-* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema SeismicGeometryType.1.0.0](../../Authoring/reference-data/SeismicGeometryType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicGeometryType.1.0.0](../../Generated/reference-data/SeismicGeometryType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicGeometryType.1.0.0](../../Examples/reference-data/SeismicGeometryType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -63,24 +61,6 @@ Standard values for the general geometrical layout of the seismic acquisition su
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ParentID &rarr; [SeismicGeometryType](SeismicGeometryType.1.0.0.md)| |string|optional|Parent Id|Resource ID of the parent geometry type in a two-level hierarchy (only one deep permitted).|<code>^[\w\-\.]+:reference-data\-\-SeismicGeometryType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicGeometryType](SeismicGeometryType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for SeismicGeometryType.1.0.0
-
-
-Status: Published
-
-
-|Name|Description|Code|
-|-----|-----|-----|
-|2D|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface.|2D|
-|3D|Receivers and energy source distributed spatially near Earth&#x27;s surface.|3D|
-|4D|Recorded intentionally with time lapse.|4D|
-|Borehole|Receivers and/or energy sources in wellbore(s).|Borehole|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

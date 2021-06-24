@@ -74,7 +74,7 @@
 |&rarr; [osdu:wks:master-data--ActivityPlan:1.0.0](master-data/ActivityPlan.1.0.0.md)|data.WellPlanningActivities[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--ActivityPlan:1.0.0](master-data/ActivityPlan.1.0.0.md)|data.WellPlanningActivities[].ProductiveTimeStatistics[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--ActivityPlan:1.0.0](master-data/ActivityPlan.1.0.0.md)|data.WellPlanningActivities[].NonProductiveTimeStatistics[]|object (default)|-|
-|&rarr; [osdu:wks:master-data--ActivityPlan:1.0.0](master-data/ActivityPlan.1.0.0.md)|data.WellPlanningActivities[].RateOfPenetrationStatiscs[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--ActivityPlan:1.0.0](master-data/ActivityPlan.1.0.0.md)|data.WellPlanningActivities[].RateOfPenetrationStatistics[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--ActivityPlan:1.0.0](master-data/ActivityPlan.1.0.0.md)|data.WellPlanningActivities[].RisksIDs[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Agreement:1.0.0](master-data/Agreement.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Agreement:1.0.0](master-data/Agreement.1.0.0.md)|data.GeoContexts[]|flattened|-|
@@ -156,6 +156,8 @@
 |&rarr; [osdu:wks:master-data--GeometricTargetSet:1.0.0](master-data/GeometricTargetSet.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--GeometricTargetSet:1.0.0](master-data/GeometricTargetSet.1.0.0.md)|data.Targets[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--GeometricTargetSet:1.0.0](master-data/GeometricTargetSet.1.0.0.md)|data.Targets[].Geometry.GeometrySections[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--HoleSection:1.0.0](master-data/HoleSection.1.0.0.md)|data.NameAliases[]|flattened|-|
+|&rarr; [osdu:wks:master-data--HoleSection:1.0.0](master-data/HoleSection.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--LicenseAgreement:1.0.0](master-data/LicenseAgreement.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--LicenseAgreement:1.0.0](master-data/LicenseAgreement.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Organisation:1.0.0](master-data/Organisation.1.0.0.md)|data.NameAliases[]|flattened|-|
@@ -163,8 +165,8 @@
 |&rarr; [osdu:wks:master-data--Organisation:1.0.0](master-data/Organisation.1.0.0.md)|data.OrganisationNameAliases[]|object (default)|Deprecated|
 |&rarr; [osdu:wks:master-data--PlannedCementJob:1.0.0](master-data/PlannedCementJob.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--PlannedCementJob:1.0.0](master-data/PlannedCementJob.1.0.0.md)|data.GeoContexts[]|flattened|-|
-|&rarr; [osdu:wks:master-data--PlannedCementJob:1.0.0](master-data/PlannedCementJob.1.0.0.md)|data.CementStage[]|object (default)|-|
-|&rarr; [osdu:wks:master-data--PlannedCementJob:1.0.0](master-data/PlannedCementJob.1.0.0.md)|data.CementStage[].CementingFluid.CementAdditives[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--PlannedCementJob:1.0.0](master-data/PlannedCementJob.1.0.0.md)|data.CementStages[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--PlannedCementJob:1.0.0](master-data/PlannedCementJob.1.0.0.md)|data.CementStages[].CementingFluid.CementAdditives[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Play:1.0.0](master-data/Play.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Play:1.0.0](master-data/Play.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Play:1.0.0](master-data/Play.1.0.0.md)|data.PlayNameAliases[]|object (default)|Deprecated|
@@ -296,7 +298,6 @@
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.DrillingReasons[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--WellboreArchitecture:1.0.0](master-data/WellboreArchitecture.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellboreArchitecture:1.0.0](master-data/WellboreArchitecture.1.0.0.md)|data.GeoContexts[]|flattened|-|
-|&rarr; [osdu:wks:master-data--WellboreArchitecture:1.0.0](master-data/WellboreArchitecture.1.0.0.md)|data.HoleSections[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--WellboreArchitecture:1.0.0](master-data/WellboreArchitecture.1.0.0.md)|data.InstalledTubulars[]|object (default)|-|
 
 
@@ -318,6 +319,9 @@
 |&rarr; [osdu:wks:reference-data--BasinType:1.0.0](reference-data/BasinType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--BhaStatus:1.0.0](reference-data/BhaStatus.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--BinGridDefinitionMethodType:1.0.0](reference-data/BinGridDefinitionMethodType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--BitDullCode:1.0.0](reference-data/BitDullCode.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--BitReasonPulled:1.0.0](reference-data/BitReasonPulled.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--BitType:1.0.0](reference-data/BitType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--CalculationMethodType:1.0.0](reference-data/CalculationMethodType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--CementJobType:1.0.0](reference-data/CementJobType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--ChronoStratigraphy:1.0.0](reference-data/ChronoStratigraphy.1.0.0.md)|data.NameAlias[]|flattened|-|
@@ -338,6 +342,8 @@
 |&rarr; [osdu:wks:reference-data--DimensionType:1.0.0](reference-data/DimensionType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--DiscretisationSchemeType:1.0.0](reference-data/DiscretisationSchemeType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--DocumentType:1.0.0](reference-data/DocumentType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--DrillingActivityClassType:1.0.0](reference-data/DrillingActivityClassType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--DrillingActivityCode:1.0.0](reference-data/DrillingActivityCode.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--DrillingReasonType:1.0.0](reference-data/DrillingReasonType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--ElevCodeEnum:1.0.0](reference-data/ElevCodeEnum.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--EncodingFormatType:1.0.0](reference-data/EncodingFormatType.1.0.0.md)|data.NameAlias[]|flattened|-|
@@ -352,9 +358,11 @@
 |&rarr; [osdu:wks:reference-data--FluidRheologicalModelType:1.0.0](reference-data/FluidRheologicalModelType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--FluidRole:1.0.0](reference-data/FluidRole.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--FluidType:1.0.0](reference-data/FluidType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--GasPeakType:1.0.0](reference-data/GasPeakType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0](reference-data/GeoPoliticalEntityType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--GeologicalFormation:1.0.0](reference-data/GeologicalFormation.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--HeaderKeyName:1.0.0](reference-data/HeaderKeyName.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--InnerBarrelType:1.0.0](reference-data/InnerBarrelType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--InterpolationMethod:1.0.0](reference-data/InterpolationMethod.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--ItemState:1.0.0](reference-data/ItemState.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--LegalStatus:1.0.0](reference-data/LegalStatus.1.0.0.md)|data.NameAlias[]|flattened|-|
@@ -375,6 +383,7 @@
 |&rarr; [osdu:wks:reference-data--MaterialType:1.0.0](reference-data/MaterialType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--MudClass:1.0.0](reference-data/MudClass.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--MudLogParameterType:1.0.0](reference-data/MudLogParameterType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--MudSubClass:1.0.0](reference-data/MudSubClass.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--OSDUJsonExtensions:1.0.0](reference-data/OSDUJsonExtensions.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--OSDURegion:1.0.0](reference-data/OSDURegion.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--ObjectiveType:1.0.0](reference-data/ObjectiveType.1.0.0.md)|data.NameAlias[]|flattened|-|
@@ -404,6 +413,7 @@
 |&rarr; [osdu:wks:reference-data--QualityDataRule:1.0.0](reference-data/QualityDataRule.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--QualityDataRuleSet:1.0.0](reference-data/QualityDataRuleSet.1.0.0.md)|data.DataRules[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--ReadingKind:1.0.0](reference-data/ReadingKind.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--ReasonTripType:1.0.0](reference-data/ReasonTripType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--ResourceCurationStatus:1.0.0](reference-data/ResourceCurationStatus.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0](reference-data/ResourceLifecycleStatus.1.0.0.md)|data.NameAlias[]|flattened|-|
@@ -435,6 +445,7 @@
 |&rarr; [osdu:wks:reference-data--SpatialGeometryType:1.0.0](reference-data/SpatialGeometryType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--SpatialParameterType:1.0.0](reference-data/SpatialParameterType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--StandardsOrganisation:1.0.0](reference-data/StandardsOrganisation.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--StateDetailActivity:1.0.0](reference-data/StateDetailActivity.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--StringClass:1.0.0](reference-data/StringClass.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--SurveyToolType:1.0.0](reference-data/SurveyToolType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--TargetShape:1.0.0](reference-data/TargetShape.1.0.0.md)|data.NameAlias[]|flattened|-|
@@ -461,12 +472,17 @@
 |&rarr; [osdu:wks:reference-data--VerticalMeasurementType:1.0.0](reference-data/VerticalMeasurementType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--WellActivityPhaseType:1.0.0](reference-data/WellActivityPhaseType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--WellActivityProgramType:1.0.0](reference-data/WellActivityProgramType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--WellControlIncidentType:1.0.0](reference-data/WellControlIncidentType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--WellDirection:1.0.0](reference-data/WellDirection.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--WellFluid:1.0.0](reference-data/WellFluid.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--WellInterestType:1.0.0](reference-data/WellInterestType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--WellKillingProcedureType:1.0.0](reference-data/WellKillingProcedureType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--WellPurpose:1.0.0](reference-data/WellPurpose.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--WellStatus:1.0.0](reference-data/WellStatus.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--WellTestType:1.0.0](reference-data/WellTestType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--WellboreSegmentType:1.0.0](reference-data/WellboreSegmentType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--WellboreTrajectoryType:1.0.0](reference-data/WellboreTrajectoryType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--WellboreType:1.0.0](reference-data/WellboreType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--WellheadType:1.0.0](reference-data/WellheadType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--WordFormatType:1.0.0](reference-data/WordFormatType.1.0.0.md)|data.NameAlias[]|flattened|-|
 

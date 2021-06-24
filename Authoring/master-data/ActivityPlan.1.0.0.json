@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/ActivityPlan.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Activity Plan",
@@ -15,15 +15,6 @@
     {
       "type": "object",
       "properties": {
-        "WellID": {
-          "type": "string",
-          "title": "Well ID",
-          "description": "A reference to the well that is the subject of this activity plan",
-          "x-osdu-attribution-authority": "The Open Group",
-          "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "x-osdu-attribution-revision": "evergreen",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
         "WellboreID": {
           "type": "string",
           "title": "Wellbore ID",
@@ -83,7 +74,7 @@
               },
               "ParentID": {
                 "type": "string",
-                "title": "Parent I D",
+                "title": "Parent ID",
                 "description": "The parent activity to this activity"
               },
               "ActivityCodeID": {
@@ -94,8 +85,8 @@
               },
               "PredecessorsID": {
                 "type": "string",
-                "title": "Predecessors I D",
-                "description": "The preceeding activity in the plan"
+                "title": "Predecessors ID",
+                "description": "The preceding activity in the plan"
               },
               "ProductiveTimeDuration": {
                 "type": "number",
@@ -163,9 +154,9 @@
                   ]
                 }
               },
-              "RateOfPenetrationStatiscs": {
+              "RateOfPenetrationStatistics": {
                 "type": "array",
-                "title": "Rate Of Penetration Statiscs",
+                "title": "Rate Of Penetration Statistics",
                 "description": "Statistics that define the rate of penetration of this activity",
                 "items": {
                   "type": "object",
@@ -196,9 +187,9 @@
                 "title": "Comment",
                 "description": "Free form comments associated with this activity"
               },
-              "ObjectReferencesIDs": {
+              "ObjectReferenceIDs": {
                 "type": "array",
-                "title": "Object References IDs",
+                "title": "Object Reference IDs",
                 "description": "Reference to objects that is defined within the context of a wellbore. The WITSML 1.4.1 standard has only one objectreference, but a risk may related with multiple objects.",
                 "items": {
                   "type": "string"
@@ -236,7 +227,7 @@
                 "format": "date-time",
                 "x-osdu-frame-of-reference": "UOM:time"
               },
-              "RisksIDs": {
+              "RiskIDs": {
                 "type": "array",
                 "title": "Risk Identifiers",
                 "description": "A reference to the object that holds the information about the risks that apply to the activity",
@@ -254,7 +245,6 @@
         }
       },
       "required": [
-        "WellID",
         "WellPlanningActivities"
       ]
     }

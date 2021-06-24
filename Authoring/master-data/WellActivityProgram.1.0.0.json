@@ -62,7 +62,7 @@
                 "type": "string",
                 "title": "Wellbore ID",
                 "description": "The wellbore to which this drilling program phase refers",
-                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "RiskIDs": {
                 "type": "array",

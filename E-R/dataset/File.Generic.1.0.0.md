@@ -6,7 +6,6 @@
 # File.Generic [Status: Accepted]
 The Generic File template.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Generic:1.0.0`
-* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema File.Generic.1.0.0](../../Authoring/dataset/File.Generic.1.0.0.json)
 * Link to &rarr; [Generated Schema File.Generic.1.0.0](../../Generated/dataset/File.Generic.1.0.0.json)
 * Link to &rarr; [Example Record File.Generic.1.0.0](../../Examples/dataset/File.Generic.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

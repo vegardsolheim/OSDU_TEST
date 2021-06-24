@@ -6,8 +6,6 @@
 # PPFGCurveProbability 
 The PPFG Curve Family reflects the level of probability associated to the Curve - defined by any company - could be 'Most Likely', 'Min Case',...
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PPFGCurveProbability:1.0.0`
-* Governance Authorities: None
-* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGCurveProbability.1.0.0](../../Authoring/reference-data/PPFGCurveProbability.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGCurveProbability.1.0.0](../../Generated/reference-data/PPFGCurveProbability.1.0.0.json)
 * Link to &rarr; [Example Record PPFGCurveProbability.1.0.0](../../Examples/reference-data/PPFGCurveProbability.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -66,37 +64,13 @@ The PPFG Curve Family reflects the level of probability associated to the Curve 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for PPFGCurveProbability.1.0.0
-
-
-Status: Published
-
-
-|Name|Description|AttributionAuthority|
-|-----|-----|-----|
-|High|Maximum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
-|Low|Lowest scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
-|Maximum|Maximum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
-|Mean|Mean scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
-|Mid|Average scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
-|Minimum|Minimum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
-|Most Likely|Most Likely scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
-|P10|Curve estimated with a 10% probability of occurrence (Monte Carlo Analysis)|OSDU|
-|P50|Curve estimated with a 50% probability of occurrence (Monte Carlo Analysis)|OSDU|
-|P90|Curve estimated with a 90% probability of occurrence (Monte Carlo Analysis)|OSDU|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # PPFGCurveProbability.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [ActivityPlan.1.0.0](../master-data/ActivityPlan.1.0.0.md) | WellPlanningActivities.ProductiveTimeStatistics.ProbabilityTypeID | many (as array) |
 | Referred to by | [ActivityPlan.1.0.0](../master-data/ActivityPlan.1.0.0.md) | WellPlanningActivities.NonProductiveTimeStatistics.ProbabilityTypeID | many (as array) |
-| Referred to by | [ActivityPlan.1.0.0](../master-data/ActivityPlan.1.0.0.md) | WellPlanningActivities.RateOfPenetrationStatiscs.ProbabilityTypeID | many (as array) |
+| Referred to by | [ActivityPlan.1.0.0](../master-data/ActivityPlan.1.0.0.md) | WellPlanningActivities.RateOfPenetrationStatistics.ProbabilityTypeID | many (as array) |
 | Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves.CurveProbabilityID | many (as array) |
  

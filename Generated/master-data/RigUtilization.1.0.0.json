@@ -102,15 +102,15 @@
         {
           "type": "object",
           "properties": {
-            "WelboreSegmentId": {
+            "HoleSectionId": {
               "type": "string",
-              "title": "Wellbore Architecture ID",
-              "description": "Identifier of the wellbore segment that is being drilled",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreArchitecture:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "title": "Hole Section ID",
+              "description": "Identifier of the Hole Section that is being drilled",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-HoleSection:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
-                  "EntityType": "WellboreArchitecture"
+                  "EntityType": "HoleSection"
                 }
               ]
             },
@@ -155,7 +155,7 @@
             "RequiredHoistingCapacity": {
               "type": "number",
               "title": "Required Hoisting Capacity",
-              "description": "Requird hoisting capacity based on derrick / drawworks",
+              "description": "Required hoisting capacity based on derrick / drawworks",
               "x-osdu-frame-of-reference": "UOM:Weight (pounds, short tons)"
             },
             "RequiredStandpipePressure": {
@@ -271,7 +271,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-inheriting-from-kind": [
     {
       "name": "Project",

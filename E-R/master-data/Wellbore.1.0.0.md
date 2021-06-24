@@ -6,7 +6,6 @@
 # Wellbore 
 A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Wellbore:1.0.0`
-* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema Wellbore.1.0.0](../../Authoring/master-data/Wellbore.1.0.0.json)
 * Link to &rarr; [Generated Schema Wellbore.1.0.0](../../Generated/master-data/Wellbore.1.0.0.json)
 * Link to &rarr; [Example Record Wellbore.1.0.0](../../Examples/master-data/Wellbore.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -175,15 +174,22 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [ActivityPlan.1.0.0](ActivityPlan.1.0.0.md) | WellboreID | one |
+| Referred to by | [BHARun.1.0.0](BHARun.1.0.0.md) | WellboreID | one |
 | Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | WellboreID | one |
+| Referred to by | [HoleSection.1.0.0](HoleSection.1.0.0.md) | WellboreID | one |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | WellboreID | one |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | OffsetWellboreIDs | many (as array) |
+| Referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | WellboreID | one |
 | Referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | ParentWellboreID | one |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | ParentWellboreID | one |
 | Referred to by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | ParentWellboreID | one |
+| Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases.WellboreID | many (as array) |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | WellboreID | one |
 | Side-Car extension | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | WellboreID | one |
+| Referred to by | [WellboreArchitecture.1.0.0](WellboreArchitecture.1.0.0.md) | WellboreID | one |
 | Referred to by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | WellboreID | one |
 | Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | WellboreID | one |
  

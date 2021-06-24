@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/GeometricTargetSet.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Geometric Target Set",
@@ -12,12 +12,6 @@
     {
       "type": "object",
       "properties": {
-        "WellID": {
-          "type": "string",
-          "title": "Well ID",
-          "description": "Identifier of the Well",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPlanningWell:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
         "WellboreName": {
           "type": "string",
           "title": "Wellbore Name",
@@ -204,7 +198,6 @@
         }
       },
       "required": [
-        "WellID",
         "Targets"
       ]
     }

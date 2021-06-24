@@ -6,8 +6,6 @@
 # LineageRelationshipType 
 Used by LineageAssertion to describe the nature of the line of descent of a work product component from a prior Resource, such as DIRECT, INDIRECT, REFERENCE.  It is not for proximity (number of nodes away), it is not to cover all the relationships in a full ontology or graph, and it is not to describe the type of activity that created the asserting Work Product or Work Product Component.  LineageAssertion does not encompass a full provenance, process history, or activity model.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LineageRelationshipType:1.0.0`
-* Governance Authorities: OSDU
-* Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema LineageRelationshipType.1.0.0](../../Authoring/reference-data/LineageRelationshipType.1.0.0.json)
 * Link to &rarr; [Generated Schema LineageRelationshipType.1.0.0](../../Generated/reference-data/LineageRelationshipType.1.0.0.json)
 * Link to &rarr; [Example Record LineageRelationshipType.1.0.0](../../Examples/reference-data/LineageRelationshipType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -62,23 +60,6 @@ Used by LineageAssertion to describe the nature of the line of descent of a work
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for LineageRelationshipType.1.0.0
-
-
-Status: Published
-
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Direct|A resource which was used to derive the asserting work product component through a set of processes and transformations.  The prior data type is usually the same as the derived data type.  For example, the input well log used in creating a new log curve. [Was Predecessor]|Direct|
-|Indirect|A resource which was used during the derivation of the asserting work product component to control the process, but is not directly transformed.  The prior data type is usually different from the derived data type.  For example, the velocity model used in migrating a seismic volume, the horizons used to constrain a velocity model. [Was Source]|Indirect|
-|Reference|A resource which captures information about the process to create the asserting work product component, but is not used directly in the process.  The prior data type is not a required ancestor of the asserting object.  For example, a bibliography relative to a published paper, a published paper used as the basis for the processing algorithm, a geologic interpretation used to QC a seismic velocity model.|Reference|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

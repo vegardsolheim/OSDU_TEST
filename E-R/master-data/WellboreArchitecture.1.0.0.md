@@ -6,7 +6,6 @@
 # WellboreArchitecture [Status: Pending]
 Describes the physical structures for a borehole
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellboreArchitecture:1.0.0`
-* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema WellboreArchitecture.1.0.0](../../Authoring/master-data/WellboreArchitecture.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreArchitecture.1.0.0](../../Generated/master-data/WellboreArchitecture.1.0.0.json)
 * Link to &rarr; [Example Record WellboreArchitecture.1.0.0](../../Examples/master-data/WellboreArchitecture.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -80,15 +79,8 @@ Describes the physical structures for a borehole
 |data.SpatialLocation.SpatialParameterTypeID &rarr; [SpatialParameterType](../reference-data/SpatialParameterType.1.0.0.md)|[AbstractMaster.1.0.0](../abstract/AbstractMaster.1.0.0.md) [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md)|string|optional|Spatial Parameter Type Id|A type of spatial representation of an object, often general (e.g. an Outline, which could be applied to Field, Reservoir, Facility, etc.) or sometimes specific (e.g. Onshore Outline, State Offshore Outline, Federal Offshore Outline, 3 spatial representations that may be used by Countries).|<code>^[\w\-\.]+:reference-data\-\-SpatialParameterType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SpatialParameterType](../reference-data/SpatialParameterType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SpatialLocation.SpatialGeometryTypeID &rarr; [SpatialGeometryType](../reference-data/SpatialGeometryType.1.0.0.md)|[AbstractMaster.1.0.0](../abstract/AbstractMaster.1.0.0.md) [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md)|string|optional|Spatial Geometry Type Id|Indicates the expected look of the SpatialParameterType, e.g. Point, MultiPoint, LineString, MultiLineString, Polygon, MultiPolygon. The value constrains the type of geometries in the GeoJSON Wgs84Coordinates and AsIngestedCoordinates.|<code>^[\w\-\.]+:reference-data\-\-SpatialGeometryType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SpatialGeometryType](../reference-data/SpatialGeometryType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VersionCreationReason|[AbstractMaster.1.0.0](../abstract/AbstractMaster.1.0.0.md)|string|optional|Version Creation Reason|This describes the reason that caused the creation of a new version of this master data.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellID &rarr; [WellPlanningWell](WellPlanningWell.1.0.0.md)| |string|required|Well ID|A reference to the well that is the subject of this activity plan|<code>^[\w\-\.]+:master-data\-\-WellPlanningWell:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellPlanningWell](WellPlanningWell.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellboreID &rarr; [WellPlanningWellbore](WellPlanningWellbore.1.0.0.md)| |string|required|Wellbore ID|A reference to the wellbore that is the subject of this activity plan|<code>^[\w\-\.]+:master-data\-\-WellPlanningWellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellPlanningWellbore](WellPlanningWellbore.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|_data.HoleSections[]_| |_object_|_required_|_Hole Section_|_Description of the Hole Sections from this architecture Fragment Description: Geometrical Description of the hole section from the Wellbore Architecture_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.HoleSections[].Name| |string|required|Name|Human recognizable context for the section.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.HoleSections[].Size| |number|required|Size|The nominal diameter of the section|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.HoleSections[].Comment| |string|optional|Comment|A comment or description associated with the section|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.HoleSections[].MeasuredDepthTop| |number|required|Measured Depth Start|The Measured depth at the top of the hole section|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.HoleSections[].MeasuredDepthBase| |number|required|Measured Depth End|The Measured depth at the base of the hole section|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.HoleSections[].BHARunIDs[] &rarr; [BHARun](BHARun.1.0.0.md)| |string|optional|BHA Run IDs|The BHA Runs plans for this hole sections|<code>^[\w\-\.]+:master-data\-\-BHARun:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BHARun](BHARun.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellboreID &rarr; [Wellbore](Wellbore.1.0.0.md)| |string|required|Wellbore ID|A reference to the wellbore that is the subject of this activity plan|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.HoleSectionIDs[] &rarr; [HoleSection](HoleSection.1.0.0.md)| |string|required|Hole Section IDs|Description of the Hole Sections for this architecture|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.InstalledTubulars[]_| |_object_|_required_|_Installed Tubular_|_Description of the Installed tubular associated to this architecture Fragment Description: Geometrical Description of tubular assembly as installed in the wellbore_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.InstalledTubulars[].MeasuredDepthTop| |number|optional|Measured Depth Tubular Top|The measured depth at the top of the tubular|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InstalledTubulars[].MeasuredDepthBase| |number|optional|Measured Depth Tubular Base|The measured depth at the base of the tubular|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -105,16 +97,11 @@ Describes the physical structures for a borehole
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [CasingDesign.1.0.0](CasingDesign.1.0.0.md) | WellboreArchitectureID | one |
 | Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
-| Referred to by | [EvaluationPlan.1.0.0](EvaluationPlan.1.0.0.md) | ReservoirEvaluations.WellboreArchitectureID | many (as array) |
-| Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | FluidIntervals.WellboreArchitectureID | many (as array) |
 | Referred to by | [PlannedCementJob.1.0.0](PlannedCementJob.1.0.0.md) | WellboreArchitectureID | one |
-| Referred to by | [RigUtilization.1.0.0](RigUtilization.1.0.0.md) | WellboreArchitectureID | one |
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases.WellboreArchitectureID | many (as array) |
 | Referred to by | [WellBarrierElementTest.1.0.0](WellBarrierElementTest.1.0.0.md) | WellboreArchitectureID | one |
-| Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | WellboreArchitectureID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

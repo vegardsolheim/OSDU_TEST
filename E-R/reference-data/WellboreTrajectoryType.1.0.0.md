@@ -6,8 +6,6 @@
 # WellboreTrajectoryType 
 Used to describe the type of wellbore trajectories.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`
-* Governance Authorities: OSDU
-* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema WellboreTrajectoryType.1.0.0](../../Authoring/reference-data/WellboreTrajectoryType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreTrajectoryType.1.0.0](../../Generated/reference-data/WellboreTrajectoryType.1.0.0.json)
 * Link to &rarr; [Example Record WellboreTrajectoryType.1.0.0](../../Examples/reference-data/WellboreTrajectoryType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -62,23 +60,6 @@ Used to describe the type of wellbore trajectories.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for WellboreTrajectoryType.1.0.0
-
-
-Status: Published
-
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Directional|A wellbore path that is drilled into the earth and is guided, purposeful, and deliberately steered with greater than 5 degrees deviation is a Directional wellbore. A wellbore path may deviate 5 or more degrees, for example, because of the dip of a drilled formation. If the intention or actual final result was to drill a directional well, this facet value should be used. [PPDM]|Directional|PPDM|
-|Horizontal|A wellbore path that is drilled into the earth and is guided, purposeful, and deliberately steered at a constant angle or varying angle in the target formation with an angle greater than 80 degrees from vertical. [PPDM]|Horizontal|PPDM|
-|Vertical|	 A wellbore path drilled into the earth with the intent to remain at 0 degrees and does not intentionally exceed an inclination of 5 degrees from vertical at any measured survey point in the wellbore.  Although a Vertical Wellbore may have some natural drift, the target is beneath the well origin and the top and bottom hole are intended to have the same location. A wellbore path may deviate more than 5 degrees, for example, because of the dip of a drilled formation. The intended trajectory of a wellbore may not be part of its permanent record, so the final trajectory should be used in classifying the wellbore.  A Vertical wellbore is often the first or main wellbore in a wellset. [PPDM]|Vertical|PPDM|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

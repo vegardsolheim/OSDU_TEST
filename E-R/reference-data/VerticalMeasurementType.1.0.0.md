@@ -6,8 +6,6 @@
 # VerticalMeasurementType 
 Used to describe the type of vertical measurements.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VerticalMeasurementType:1.0.0`
-* Governance Authorities: OSDU
-* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema VerticalMeasurementType.1.0.0](../../Authoring/reference-data/VerticalMeasurementType.1.0.0.json)
 * Link to &rarr; [Generated Schema VerticalMeasurementType.1.0.0](../../Generated/reference-data/VerticalMeasurementType.1.0.0.json)
 * Link to &rarr; [Example Record VerticalMeasurementType.1.0.0](../../Examples/reference-data/VerticalMeasurementType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -62,36 +60,6 @@ Used to describe the type of vertical measurements.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for VerticalMeasurementType.1.0.0
-
-
-Status: Published
-
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Arbitrary Point|Position measured from an arbitrary point |AP|OSDU|
-|Casing Flange|Position on along wellbore corresponding to well head&#x27;s casing flange.|CF|OSDU|
-|Crown Valve|Also known as a swab valve. This is the uppermost valve on the vertical bore of the christmas tree above the flowing outlet, and is sometimes used as a reference point for wellbore measurements.|CV|OSDU|
-|Drill Floor|Position on along wellbore corresponding to rig&#x27;s drill floor.|DF|OSDU|
-|Ellipsoid Surface|Position on along wellbore corresponding to geodetic vertical origin.|ES|OSDU|
-|Fluid Contact Surface|Position on along wellbore corresponding to top of fluid in wellbore.|FCS|OSDU|
-|Ground Level|Position on along wellbore corresponding to onshore surface of ground.|GR|OSDU|
-|Kelly Bushing|Position on along wellbore corresponding to rig&#x27;s kelly bushing.|KB|OSDU|
-|Kick Off Point|Position on along wellbore corresponding to intersection with parent wellbore.|KOP|OSDU|
-|Lowest Astronomical Tide|Position on along wellbore corresponding to average low tide sea level.|LAT|OSDU|
-|Mean Sea Level|Position on along wellbore corresponding to mean local sea level.|MSL|OSDU|
-|Mudline|Position on along wellbore corresponding to seabed.|MLS|OSDU|
-|Plug Back Depth|The depth of the point the well was plugged back to when setting the casing or completing the well. [Source:PPDM]|PBD|OSDU|
-|Rotary Table|Position on along wellbore corresponding to rig&#x27;s rotary table.|RT|OSDU|
-|Total Depth|Total Depth|TD|OSDU|
-|Tubing Head|Position on along wellbore corresponding to well head&#x27;s tubing flange.|TH|OSDU|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

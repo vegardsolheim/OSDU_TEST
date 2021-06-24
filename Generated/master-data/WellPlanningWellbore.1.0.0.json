@@ -177,15 +177,15 @@
                 }
               ]
             },
-            "WellboreArchitectureID": {
+            "HoleSectionID": {
               "type": "string",
-              "title": "Wellbore Architecture ID",
-              "description": "The definitive description of the sections associated with this wellbore",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreArchitecture:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "title": "Hole Section ID",
+              "description": "The definitive description of the hole section associated with this wellbore",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-HoleSection:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
-                  "EntityType": "WellboreArchitecture"
+                  "EntityType": "HoleSection"
                 }
               ]
             },
@@ -220,7 +220,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-side-car-type-to": [
     {
       "GroupType": "master-data",

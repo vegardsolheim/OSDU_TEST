@@ -6,8 +6,6 @@
 # TubularUmbilicalServiceType 
 Used to describe the service the umbilical is designed for (such as "Standard", "H2S Sour Service",...).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularUmbilicalServiceType:1.0.0`
-* Governance Authorities: None
-* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularUmbilicalServiceType.1.0.0](../../Authoring/reference-data/TubularUmbilicalServiceType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularUmbilicalServiceType.1.0.0](../../Generated/reference-data/TubularUmbilicalServiceType.1.0.0.json)
 * Link to &rarr; [Example Record TubularUmbilicalServiceType.1.0.0](../../Examples/reference-data/TubularUmbilicalServiceType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -62,31 +60,6 @@ Used to describe the service the umbilical is designed for (such as "Standard", 
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for TubularUmbilicalServiceType.1.0.0
-
-
-Status: Published
-
-
-|Name|Code|(COMPANY: insert comment)|Action|
-|-----|-----|-----|-----|
-|CO2 Service|CO2Service|-|-|
-|CO2 Service|CO2Service|SLB-tg: duplicate|Skip|
-|E1|E1|-|-|
-|E2|E2|-|-|
-|E3|E3|-|-|
-|E4|E4|-|-|
-|E5|E5|-|-|
-|H2S Sour Service|H2SSourService|-|-|
-|H2S Sour|H2SSour|-|-|
-|Special Service|SpecialService|-|-|
-|Standard Service|StandardService|-|-|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

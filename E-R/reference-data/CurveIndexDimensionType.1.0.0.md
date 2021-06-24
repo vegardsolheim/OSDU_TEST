@@ -6,8 +6,6 @@
 # CurveIndexDimensionType 
 Describes the physical dimension a curve index is defined from - can be Depth, Time, Counter,...
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CurveIndexDimensionType:1.0.0`
-* Governance Authorities: None
-* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema CurveIndexDimensionType.1.0.0](../../Authoring/reference-data/CurveIndexDimensionType.1.0.0.json)
 * Link to &rarr; [Generated Schema CurveIndexDimensionType.1.0.0](../../Generated/reference-data/CurveIndexDimensionType.1.0.0.json)
 * Link to &rarr; [Example Record CurveIndexDimensionType.1.0.0](../../Examples/reference-data/CurveIndexDimensionType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -62,23 +60,6 @@ Describes the physical dimension a curve index is defined from - can be Depth, T
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for CurveIndexDimensionType.1.0.0
-
-
-Status: Published
-
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Depth|Curve describing depth series|Depth|
-|Time |Curve describing time series|Time |
-|Unitless|Curve describing series which sequence being not associated to any physical growth|Unitless|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

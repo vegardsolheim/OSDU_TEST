@@ -99,15 +99,15 @@
         {
           "type": "object",
           "properties": {
-            "WellboreSegmentID": {
+            "HoleSectionID": {
               "type": "string",
-              "title": "Wellbore Segment ID",
-              "description": "Description of the Hole Section to which this FluidsProgram belongs",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreSegment:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "title": "Hole Section ID",
+              "description": "Description of the Hole Section to which this Casing Design belongs",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-HoleSection:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
-                  "EntityType": "WellboreSegment"
+                  "EntityType": "HoleSection"
                 }
               ]
             },
@@ -152,7 +152,7 @@
             }
           },
           "required": [
-            "WellboreSegmentID",
+            "HoleSectionID",
             "TubularID"
           ]
         },
@@ -173,6 +173,6 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-inheriting-from-kind": []
 }

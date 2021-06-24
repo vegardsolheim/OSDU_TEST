@@ -6,8 +6,6 @@
 # LegalStatus 
 The status of a legal status evaluation. Typical values are "compliant" and "incompliant".
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LegalStatus:1.0.0`
-* Governance Authorities: OSDU
-* Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema LegalStatus.1.0.0](../../Authoring/reference-data/LegalStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema LegalStatus.1.0.0](../../Generated/reference-data/LegalStatus.1.0.0.json)
 * Link to &rarr; [Example Record LegalStatus.1.0.0](../../Examples/reference-data/LegalStatus.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -62,22 +60,6 @@ The status of a legal status evaluation. Typical values are "compliant" and "inc
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for LegalStatus.1.0.0
-
-
-Status: Published
-
-
-|Name|Description|Code|AttributionAuthority|AttributionRevision|
-|-----|-----|-----|-----|-----|
-|Compliant|The Storage record status is compliant.|compliant|OSDU|R3|
-|Incompliant|The record fails to comply with the legal rules associated with the record&#x27;s legal tag, see Compliance Service.|incompliant|OSDU|R3|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

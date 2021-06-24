@@ -6,8 +6,6 @@
 # FluidRheologicalModelType [Status: NOT APPROVED!]
 Missing description for FluidRheologicalModelType
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidRheologicalModelType:1.0.0`
-* Governance Authorities: osdu
-* Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema FluidRheologicalModelType.1.0.0](../../Authoring/reference-data/FluidRheologicalModelType.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidRheologicalModelType.1.0.0](../../Generated/reference-data/FluidRheologicalModelType.1.0.0.json)
 * Link to &rarr; [Example Record FluidRheologicalModelType.1.0.0](../../Examples/reference-data/FluidRheologicalModelType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -71,7 +69,7 @@ Missing description for FluidRheologicalModelType
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
-| Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | CementStage.CementingFluid.FluidRheologicalModelID | many (as array) |
+| Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | CementStages.CementingFluid.FluidRheologicalModelID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

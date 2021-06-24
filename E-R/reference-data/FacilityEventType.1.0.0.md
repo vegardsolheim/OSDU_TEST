@@ -6,8 +6,6 @@
 # FacilityEventType 
 Used to describe the type of facility events.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FacilityEventType:1.0.0`
-* Governance Authorities: OSDU
-* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema FacilityEventType.1.0.0](../../Authoring/reference-data/FacilityEventType.1.0.0.json)
 * Link to &rarr; [Generated Schema FacilityEventType.1.0.0](../../Generated/reference-data/FacilityEventType.1.0.0.json)
 * Link to &rarr; [Example Record FacilityEventType.1.0.0](../../Examples/reference-data/FacilityEventType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -62,47 +60,6 @@ Used to describe the type of facility events.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for FacilityEventType.1.0.0
-
-
-Status: Published
-
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Abandon|Date of abandoning the facility.|Abandon|OSDU|
-|Cancel|This is the Cancellation event|Cancel|OSDU|
-|Closeout|Date data collected.|Closeout|OSDU|
-|Completion Report|Date of completion report of the wellbore (latest if there are re-completions).|CompletionReport|OSDU|
-|Completion|Date of completion.|Completion|OSDU|
-|Confidentiality Remove|Date that confidential information about the facility can be released outside the organisation. |ConfidentialityRemove|OSDU|
-|Contract Date|Date that the contract was agreed for drilling the wellbore.|ContractDate|OSDU|
-|Decomissioned|Date of decomissioning the facility.|Decomissioned|OSDU|
-|End of Well Report|Date of end of well report for the wellbore.|EndOfWellReport|OSDU|
-|Last Completion|Date of installing the final completion in the wellbore.|LastCompletion|OSDU|
-|On Injection|Date when the wellbore first reported injection.|OnInjection|OSDU|
-|On Production|Date the wellbore first went on production accounting hydrocarbons.|OnProduction|OSDU|
-|Permit|Date that the permit was issued.|Permit|OSDU|
-|Plugged|Date of plugging activity.|Plugged|OSDU|
-|Production Finish|Date of Production Finish|ProductionFinish|OSDU|
-|Production Start|Date of Production Start. When the well is flowing, but not on line. |ProductionStart|OSDU|
-|Public Release|Date that  the wellbore data was released to the public.|PublicRelease|OSDU|
-|Reentry|Date of re-entry of the wellbore with a drilling rig.|Reentry|OSDU|
-|Report to Government|Date that the end of wellbore report was filed with the government.|ReportToGovernment|OSDU|
-|Resume|Date of resuming activities after suspension.|Resume|OSDU|
-|Rig Release|Date of release of the drilling or workover rig following well operations. |RigRelease|OSDU|
-|Shut-in|Date when well was temporarily closed to stop production.|ShutIn|OSDU|
-|Spud|Date the drillbit first penetrates the earth&#x27;s surface for a new well which may coincide with the drilling start of the well&#x27;s first wellbore.|Spud|OSDU|
-|Suspension|Date that the wellbore activities were suspended.|Suspension|OSDU|
-|TD Reached|Date of reaching the total depth of the wellbore.|TDReached|OSDU|
-|Workover Finish|End date of a workover event|WorkoverFinish|OSDU|
-|Workover Start|Start date of a workover event|WorkoverStart|OSDU|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

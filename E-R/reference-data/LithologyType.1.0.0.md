@@ -6,8 +6,6 @@
 # LithologyType [Status: NOT APPROVED!]
 Missing description for LithologyType
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LithologyType:1.0.0`
-* Governance Authorities: osdu
-* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema LithologyType.1.0.0](../../Authoring/reference-data/LithologyType.1.0.0.json)
 * Link to &rarr; [Generated Schema LithologyType.1.0.0](../../Generated/reference-data/LithologyType.1.0.0.json)
 * Link to &rarr; [Example Record LithologyType.1.0.0](../../Examples/reference-data/LithologyType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

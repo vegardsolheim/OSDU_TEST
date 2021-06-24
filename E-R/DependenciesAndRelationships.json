@@ -1234,13 +1234,6 @@
       },
       {
         "cardinality": "1",
-        "name": "WellID",
-        "targetEntity": "Well",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "WellboreID",
         "targetEntity": "Wellbore",
         "targetGroup": "master-data",
@@ -1269,7 +1262,7 @@
       },
       {
         "cardinality": "*",
-        "name": "WellPlanningActivities.RateOfPenetrationStatiscs.ProbabilityTypeID",
+        "name": "WellPlanningActivities.RateOfPenetrationStatistics.ProbabilityTypeID",
         "targetEntity": "PPFGCurveProbability",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -1283,7 +1276,7 @@
       },
       {
         "cardinality": "*",
-        "name": "WellPlanningActivities.RisksIDs",
+        "name": "WellPlanningActivities.RiskIDs",
         "targetEntity": "AbstractWellRisk.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
@@ -1608,13 +1601,6 @@
         "targetEntity": "AbstractProject.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellID",
-        "targetEntity": "Well",
-        "targetGroup": "master-data",
-        "type": "relation"
       },
       {
         "cardinality": "1",
@@ -2103,8 +2089,8 @@
       },
       {
         "cardinality": "1",
-        "name": "WellboreSegmentID",
-        "targetEntity": "WellboreSegment",
+        "name": "HoleSectionID",
+        "targetEntity": "HoleSection",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -2904,8 +2890,8 @@
       },
       {
         "cardinality": "*",
-        "name": "ReservoirEvaluations.WellboreSegmentID",
-        "targetEntity": "WellboreSegment",
+        "name": "ReservoirEvaluations.HoleSectionID",
+        "targetEntity": "HoleSection",
         "targetGroup": "master-data",
         "type": "relation"
       }
@@ -3620,8 +3606,8 @@
       },
       {
         "cardinality": "*",
-        "name": "FluidIntervals.WellboreSegmentID",
-        "targetEntity": "WellboreSegment",
+        "name": "FluidIntervals.HoleSectionID",
+        "targetEntity": "HoleSection",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -4124,13 +4110,6 @@
         "type": "composition"
       },
       {
-        "cardinality": "1",
-        "name": "WellID",
-        "targetEntity": "WellPlanningWell",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
         "cardinality": "*",
         "name": "Targets.Type",
         "targetEntity": "TargetType",
@@ -4180,6 +4159,31 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "HoleSection.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0"
+    ],
+    "entity_name": "HoleSection",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--HoleSection:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ]
   },
@@ -5365,13 +5369,6 @@
       },
       {
         "cardinality": "1",
-        "name": "WellID",
-        "targetEntity": "WellPlanningWell",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "WellboreID",
         "targetEntity": "WellPlanningWellbore",
         "targetGroup": "master-data",
@@ -5400,14 +5397,14 @@
       },
       {
         "cardinality": "*",
-        "name": "CementStage.CementingFluid.FluidRheologicalModelID",
+        "name": "CementStages.CementingFluid.FluidRheologicalModelID",
         "targetEntity": "FluidRheologicalModelType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "CementStage.CementingFluid.CementAdditives.AdditiveTypeID",
+        "name": "CementStages.CementingFluid.CementAdditives.AdditiveTypeID",
         "targetEntity": "AdditiveType",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -6096,8 +6093,8 @@
       },
       {
         "cardinality": "1",
-        "name": "WelboreSegmentId",
-        "targetEntity": "WellboreArchitecture",
+        "name": "HoleSectionId",
+        "targetEntity": "HoleSection",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -7500,15 +7497,8 @@
       },
       {
         "cardinality": "1",
-        "name": "WellID",
-        "targetEntity": "WellPlanningWell",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "WellboreID",
-        "targetEntity": "WellPlanningWellbore",
+        "targetEntity": "Wellbore",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -7523,13 +7513,6 @@
         "cardinality": "*",
         "name": "SurveySections.SurveyToolTypeID",
         "targetEntity": "SurveyToolType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "SurveySections.SurveyCalculationTypeID",
-        "targetEntity": "CalculationMethodType",
         "targetGroup": "reference-data",
         "type": "relation"
       }
@@ -8614,15 +8597,8 @@
       },
       {
         "cardinality": "*",
-        "name": "Phases.WellID",
-        "targetEntity": "WellPlanningWell",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
         "name": "Phases.WellboreID",
-        "targetEntity": "WellPlanningWellbore",
+        "targetEntity": "Wellbore",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -8663,8 +8639,8 @@
       },
       {
         "cardinality": "*",
-        "name": "Phases.WellboreSegmentID",
-        "targetEntity": "WellboreSegment",
+        "name": "Phases.WellboreArchitectureID",
+        "targetEntity": "WellboreArchitecture",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -8740,13 +8716,6 @@
         "cardinality": "1",
         "name": "RigUtilizationID",
         "targetEntity": "RigUtilization",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellID",
-        "targetEntity": "WellPlanningWell",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -9083,29 +9052,7 @@
     "group": "master-data",
     "inherited_from": [],
     "kind": "osdu:wks:master-data--WellPlanningWell:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "WellID",
-        "targetEntity": "Well",
-        "targetGroup": "master-data",
-        "type": "relation",
-        "x-osdu-side-car-type-to": true
-      },
-      {
-        "cardinality": "1",
-        "name": "BlockID",
-        "targetEntity": "GeoPoliticalEntity",
-        "targetGroup": "master-data",
-        "type": "relation"
-      }
-    ],
-    "x-osdu-side-car-type-to": [
-      {
-        "EntityType": "Well",
-        "GroupType": "master-data"
-      }
-    ]
+    "relations": []
   },
   "WellPlanningWellbore.1.0.0": {
     "dependencies": [],
@@ -9159,80 +9106,8 @@
       },
       {
         "cardinality": "1",
-        "name": "WellboreArchitectureID",
-        "targetEntity": "WellboreArchitecture",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "PPFGDatasetID",
-        "targetEntity": "PPFGDataset",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      }
-    ],
-    "x-osdu-side-car-type-to": [
-      {
-        "EntityType": "Wellbore",
-        "GroupType": "master-data"
-      }
-    ]
-  },
-  "WellPlanningWellbore.1.0.1": {
-    "dependencies": [],
-    "entity_name": "WellPlanningWellbore",
-    "group": "master-data",
-    "inherited_from": [],
-    "kind": "osdu:wks:master-data--WellPlanningWellbore:1.0.1",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "WellboreID",
-        "targetEntity": "Wellbore",
-        "targetGroup": "master-data",
-        "type": "relation",
-        "x-osdu-side-car-type-to": true
-      },
-      {
-        "cardinality": "1",
-        "name": "WellPlanningWellID",
-        "targetEntity": "WellPlanningWell",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "SurveyProgramIDs",
-        "targetEntity": "SurveyProgram",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "TargetID",
-        "targetEntity": "GeometricTargetSet",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellboreMarkerSetID",
-        "targetEntity": "WellboreMarkerSet",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "PlannedLithologyID",
-        "targetEntity": "PlannedLithology",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellboreSegmentID",
-        "targetEntity": "WellboreSegment",
+        "name": "HoleSectionID",
+        "targetEntity": "HoleSection",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -9437,13 +9312,6 @@
       },
       {
         "cardinality": "1",
-        "name": "WellID",
-        "targetEntity": "Well",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "WellboreID",
         "targetEntity": "Wellbore",
         "targetGroup": "master-data",
@@ -9451,8 +9319,8 @@
       },
       {
         "cardinality": "*",
-        "name": "WellboreSegmentIDs",
-        "targetEntity": "WellboreSegment",
+        "name": "HoleSectionIDs",
+        "targetEntity": "HoleSection",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -9521,52 +9389,6 @@
         "name": "Markers.FeatureTypeID",
         "targetEntity": "FeatureType",
         "targetGroup": "reference-data",
-        "type": "relation"
-      }
-    ]
-  },
-  "WellboreSegment.1.0.0": {
-    "dependencies": [
-      "AbstractMaster.1.0.0"
-    ],
-    "entity_name": "WellboreSegment",
-    "group": "master-data",
-    "inherited_from": [],
-    "kind": "osdu:wks:master-data--WellboreSegment:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellID",
-        "targetEntity": "Well",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellboreID",
-        "targetEntity": "Wellbore",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellboreSegmentType",
-        "targetEntity": "WellboreSegmentType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ParentWellboreSegmentID",
-        "targetEntity": "WellboreSegment",
-        "targetGroup": "master-data",
         "type": "relation"
       }
     ]

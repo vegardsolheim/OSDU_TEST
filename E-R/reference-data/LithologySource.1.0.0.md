@@ -6,8 +6,6 @@
 # LithologySource [Status: NOT APPROVED!]
 The type of the mud log parameter. Possible values: interpreted, core, cuttings, unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LithologySource:1.0.0`
-* Governance Authorities: osdu
-* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema LithologySource.1.0.0](../../Authoring/reference-data/LithologySource.1.0.0.json)
 * Link to &rarr; [Generated Schema LithologySource.1.0.0](../../Generated/reference-data/LithologySource.1.0.0.json)
 * Link to &rarr; [Example Record LithologySource.1.0.0](../../Examples/reference-data/LithologySource.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

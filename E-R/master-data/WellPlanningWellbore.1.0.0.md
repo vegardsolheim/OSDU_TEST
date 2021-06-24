@@ -8,7 +8,6 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 * **This is a side-car object**, which delivers bounded context for the domain, extending:
    * `osdu:wks:master-data--Wellbore:*.*.*` &rarr; [Wellbore](Wellbore.1.0.0.md)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellPlanningWellbore:1.0.0`
-* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema WellPlanningWellbore.1.0.0](../../Authoring/master-data/WellPlanningWellbore.1.0.0.json)
 * Link to &rarr; [Generated Schema WellPlanningWellbore.1.0.0](../../Generated/master-data/WellPlanningWellbore.1.0.0.json)
 * Link to &rarr; [Example Record WellPlanningWellbore.1.0.0](../../Examples/master-data/WellPlanningWellbore.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -53,7 +52,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 |data.TargetID &rarr; [GeometricTargetSet](GeometricTargetSet.1.0.0.md)| |string|optional|Target ID|The drill targets associated with this definitive Drilling Program|<code>^[\w\-\.]+:master-data\-\-GeometricTargetSet:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeometricTargetSet](GeometricTargetSet.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellboreMarkerSetID &rarr; [WellboreMarkerSet](../work-product-component/WellboreMarkerSet.1.0.0.md)| |string|optional|Wellbore MarkerSet ID|The formation markers associated with the definitive Drilling Program|<code>^[\w\-\.]+:work-product-component\-\-WellboreMarkerSet:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreMarkerSet](../work-product-component/WellboreMarkerSet.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PlannedLithologyID &rarr; [PlannedLithology](../work-product-component/PlannedLithology.1.0.0.md)| |string|optional|Planned Lithology ID|A reference to the descriptive object that holds the information about the planned lithology associated with the wellbore|<code>^[\w\-\.]+:work-product-component\-\-PlannedLithology:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PlannedLithology](../work-product-component/PlannedLithology.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellboreArchitectureID &rarr; [WellboreArchitecture](WellboreArchitecture.1.0.0.md)| |string|optional|Wellbore Architecture ID|The definitive description of the sections associated with this wellbore|<code>^[\w\-\.]+:master-data\-\-WellboreArchitecture:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreArchitecture](WellboreArchitecture.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.HoleSectionID &rarr; [HoleSection](HoleSection.1.0.0.md)| |string|optional|Hole Section ID|The definitive description of the hole section associated with this wellbore|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PPFGDatasetID &rarr; [PPFGDataset](../work-product-component/PPFGDataset.1.0.0.md)| |string|optional|PPFG Dataset ID|A reference to the PPFGDataset that holds the information about the pore pressure associated with the definitive drilling program|<code>^[\w\-\.]+:work-product-component\-\-PPFGDataset:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PPFGDataset](../work-product-component/PPFGDataset.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
@@ -64,17 +63,11 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [ActivityPlan.1.0.0](ActivityPlan.1.0.0.md) | WellboreID | one |
-| Referred to by | [BHARun.1.0.0](BHARun.1.0.0.md) | WellboreID | one |
 | Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
-| Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | WellboreID | one |
 | Referred to by | [PlannedCementJob.1.0.0](PlannedCementJob.1.0.0.md) | WellboreID | one |
 | Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | WellboreID | one |
-| Referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | WellboreID | one |
-| Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases.WellboreID | many (as array) |
 | Referred to by | [WellBarrierElementTest.1.0.0](WellBarrierElementTest.1.0.0.md) | WellboreID | one |
-| Referred to by | [WellboreArchitecture.1.0.0](WellboreArchitecture.1.0.0.md) | WellboreID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

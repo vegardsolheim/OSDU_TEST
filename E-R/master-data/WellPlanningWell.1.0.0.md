@@ -8,7 +8,6 @@ Information about a single well. A well is a unique surface location from which 
 * **This is a side-car object**, which delivers bounded context for the domain, extending:
    * `osdu:wks:master-data--Well:*.*.*` &rarr; [Well](Well.1.0.0.md)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellPlanningWell:1.0.0`
-* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema WellPlanningWell.1.0.0](../../Authoring/master-data/WellPlanningWell.1.0.0.json)
 * Link to &rarr; [Generated Schema WellPlanningWell.1.0.0](../../Generated/master-data/WellPlanningWell.1.0.0.json)
 * Link to &rarr; [Example Record WellPlanningWell.1.0.0](../../Examples/master-data/WellPlanningWell.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -64,18 +63,10 @@ Information about a single well. A well is a unique surface location from which 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [ActivityPlan.1.0.0](ActivityPlan.1.0.0.md) | WellID | one |
-| Referred to by | [BHARun.1.0.0](BHARun.1.0.0.md) | WellID | one |
 | Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
-| Referred to by | [GeometricTargetSet.1.0.0](GeometricTargetSet.1.0.0.md) | WellID | one |
-| Referred to by | [PlannedCementJob.1.0.0](PlannedCementJob.1.0.0.md) | WellID | one |
 | Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | WellID | one |
-| Referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | WellID | one |
-| Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases.WellID | many (as array) |
-| Referred to by | [WellBarrierElementTest.1.0.0](WellBarrierElementTest.1.0.0.md) | WellID | one |
 | Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | WellPlanningWellID | one |
-| Referred to by | [WellboreArchitecture.1.0.0](WellboreArchitecture.1.0.0.md) | WellID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

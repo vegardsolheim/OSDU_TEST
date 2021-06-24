@@ -6,8 +6,6 @@
 # CollectionPurpose [Status: Pending]
 A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CollectionPurpose:1.0.0`
-* Governance Authorities: OSDU
-* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema CollectionPurpose.1.0.0](../../Authoring/reference-data/CollectionPurpose.1.0.0.json)
 * Link to &rarr; [Generated Schema CollectionPurpose.1.0.0](../../Generated/reference-data/CollectionPurpose.1.0.0.json)
 * Link to &rarr; [Example Record CollectionPurpose.1.0.0](../../Examples/reference-data/CollectionPurpose.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

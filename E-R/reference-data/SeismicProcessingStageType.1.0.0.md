@@ -6,8 +6,6 @@
 # SeismicProcessingStageType 
 Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired in the field, such as partial processing, migration, modeling result, synthetic model, inversion, phase rotation.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicProcessingStageType:1.0.0`
-* Governance Authorities: OSDU
-* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema SeismicProcessingStageType.1.0.0](../../Authoring/reference-data/SeismicProcessingStageType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicProcessingStageType.1.0.0](../../Generated/reference-data/SeismicProcessingStageType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicProcessingStageType.1.0.0](../../Examples/reference-data/SeismicProcessingStageType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -62,27 +60,6 @@ Describes what main process or workflow manipulated the data before arriving at 
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for SeismicProcessingStageType.1.0.0
-
-
-Status: Published
-
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Field|Indicates that the Seismic processing is at the Field stage|Field|
-|Inversion|Indicates that the Seismic processing is at the Inversion stage|Inversion|
-|Migration|Indicates that the Seismic processing is at the Migration stage|Migration|
-|Modeling Result|Indicates that the Seismic processing is at the Modeling Result stage|ModelingResult|
-|Phase Rotation|Indicates that the Seismic processing is at the Phase Rotation stage|PhaseRotation|
-|Stack|Indicates that the Seismic processing is at the Stack stage|Stack|
-|Synthetic Model|Indicates that the Seismic processing is at the Synthetic modeling stage|SyntheticModel|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

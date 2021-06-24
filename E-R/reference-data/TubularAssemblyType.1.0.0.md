@@ -6,8 +6,6 @@
 # TubularAssemblyType 
 Used to describe the type of tubular assemblies.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularAssemblyType:1.0.0`
-* Governance Authorities: None
-* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularAssemblyType.1.0.0](../../Authoring/reference-data/TubularAssemblyType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularAssemblyType.1.0.0](../../Generated/reference-data/TubularAssemblyType.1.0.0.json)
 * Link to &rarr; [Example Record TubularAssemblyType.1.0.0](../../Examples/reference-data/TubularAssemblyType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -62,78 +60,6 @@ Used to describe the type of tubular assemblies.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for TubularAssemblyType.1.0.0
-
-
-Status: Published
-
-
-|Name|AliasName|Description|Code|
-|-----|-----|-----|-----|
-|Capillary String|-|&#x27;Capillary String&#x27; typed Assembly|CapillaryString|
-|Casing Patch|casing|&#x27;Casing Patch&#x27; typed Assembly|CasingPatch|
-|Cemented Monobore|-|&#x27;Cemented Monobore&#x27; typed Assembly|CementedMonobore|
-|Cementing String|cementing|&#x27;Cementing String&#x27; typed Assembly|CementingString|
-|Cleanout String|clean out|&#x27;Cleanout String&#x27; typed Assembly|CleanoutString|
-|Coal Protective Casing|-|&#x27;Coal Protective Casing&#x27; typed Assembly|CoalProtectiveCasing|
-|Coiled Tubing with Tractor|-|&#x27;Coiled Tubing w/Tractor&#x27; typed Assembly|CoiledTubingWithTractor|
-|Coiled Tubing|-|&#x27;Coiled Tubing&#x27; typed Assembly|CoiledTubing|
-|Completion String - Long|completion or testing|&#x27;Completion String - Long&#x27; typed Assembly|CompletionStringLong|
-|Completion String - Short|completion or testing|&#x27;Completion String - Short&#x27; typed Assembly|CompletionStringShort|
-|Completion String - Single|completion or testing|&#x27;Completion String - Single&#x27; typed Assembly|CompletionStringSingle|
-|Composite Casing|-|&#x27;Composite Casing&#x27; typed Assembly|CompositeCasing|
-|Condition Mud|-|&#x27;Condition Mud&#x27; typed Assembly|ConditionMud|
-|Conductor - driven|tubing conveyed logging|&#x27;Conductor - driven&#x27; typed Assembly|ConductorDriven|
-|Conductor - jet|-|&#x27;Conductor - jet&#x27; typed Assembly|ConductorJet|
-|Conductor - run|-|&#x27;Conductor - run&#x27; typed Assembly|ConductorRun|
-|Coring|-|&#x27;Coring&#x27; typed Assembly|Coring|
-|Directional Drillstring|directional drilling|&#x27;Directional Drillstring&#x27; typed Assembly|DirectionalDrillstring|
-|Drillstring|drilling|&#x27;Drillstring&#x27; typed Assembly|Drillstring|
-|Dual Concentric|-|&#x27;Dual Concentric&#x27; typed Assembly|DualConcentric|
-|Dual Packer with Tail|-|&#x27;Dual Packer with Tail&#x27; typed Assembly|DualPackerWithTail|
-|Expandable Casing|-|&#x27;Expandable Casing&#x27; typed Assembly|ExpandableCasing|
-|Expandable Zonal Inflow Profiler Liner|-|&#x27;Expandable Zonal Inflow Profiler Liner&#x27; typed Assembly|ExpandableZonalInflowProfilerLiner|
-|Fishing String|fishing|&#x27;Fishing String&#x27; typed Assembly|FishingString|
-|Fish|-|&#x27;Fish&#x27; typed Assembly|Fish|
-|Hole Opening |underreaming|&#x27;Hole Opening &#x27; typed Assembly|HoleOpening|
-|Hot Water Circulating String|-|&#x27;Hot Water Circulating String&#x27; typed Assembly|HotWaterCirculatingString|
-|Instrument String|-|&#x27;Instrument String&#x27; typed Assembly|InstrumentString|
-|Intermediate Casing|-|&#x27;Intermediate Casing&#x27; typed Assembly|IntermediateCasing|
-|Intermediate Liner|-|&#x27;Intermediate Liner&#x27; typed Assembly|IntermediateLiner|
-|Jetting|-|&#x27;Jetting&#x27; typed Assembly|Jetting|
-|Kill String|-|&#x27;Kill String&#x27; typed Assembly|KillString|
-|Lockdown Assembly|-|&#x27;Lockdown Assembly&#x27; typed Assembly|LockdownAssembly|
-|Mechanical Item|-|&#x27;Mechanical Item&#x27; typed Assembly|MechanicalItem|
-|Mill String|-|&#x27;Mill String&#x27; typed Assembly|MillString|
-|Milling String|milling ; dressing ; cutting|&#x27;Milling String&#x27; typed Assembly|MillingString|
-|Packer with Tail|-|&#x27;Packer with Tail&#x27; typed Assembly|PackerWithTail|
-|Packerless - Liner top PBR|-|&#x27;Packerless - Liner top PBR&#x27; typed Assembly|PackerlessLinerTopPBR|
-|Production Casing|-|&#x27;Production Casing&#x27; typed Assembly|ProductionCasing|
-|Production Liner|-|&#x27;Production Liner&#x27; typed Assembly|ProductionLiner|
-|Production Packer Assembly|-|&#x27;Production Packer Assembly&#x27; typed Assembly|ProductionPackerAssembly|
-|Riser|-|&#x27;Riser&#x27; typed Assembly|Riser|
-|Sand Screens|-|&#x27;Sand Screens&#x27; typed Assembly|SandScreens|
-|Scab Liner|-|&#x27;Scab Liner&#x27; typed Assembly|ScabLiner|
-|Shared Conductor - Driven|-|&#x27;Shared Conductor - Driven&#x27; typed Assembly|SharedConductorDriven|
-|Shared Conductor - Run|-|&#x27;Shared Conductor - Run&#x27; typed Assembly|SharedConductorRun|
-|Slotted Liner|-|&#x27;Slotted Liner&#x27; typed Assembly|SlottedLiner|
-|Stove Pipe|-|&#x27;Stove Pipe&#x27; typed Assembly|StovePipe|
-|Sucker Rods|-|&#x27;Sucker Rods&#x27; typed Assembly|SuckerRods|
-|Surface Casing|-|&#x27;Surface Casing&#x27; typed Assembly|SurfaceCasing|
-|Swaged Casing|-|&#x27;Swaged Casing&#x27; typed Assembly|SwagedCasing|
-|TCP String|-|&#x27;TCP String&#x27; typed Assembly|TCPString|
-|Tapered String|-|&#x27;Tapered String&#x27; typed Assembly|TaperedString|
-|Tieback String|-|&#x27;Tieback String&#x27; typed Assembly|TiebackString|
-|Velocity String|-|&#x27;Velocity String&#x27; typed Assembly|VelocityString|
-|Whipstock|-|&#x27;Whipstock&#x27; typed Assembly|Whipstock|
-|Wiper |check ; reaming|&#x27;Wiper &#x27; typed Assembly|Wiper|
-|Wireline Item|-|&#x27;Wireline Item&#x27; typed Assembly|WirelineItem|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -6,8 +6,6 @@
 # AliasNameType 
 Used to describe the type of name aliases.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AliasNameType:1.0.0`
-* Governance Authorities: OSDU
-* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema AliasNameType.1.0.0](../../Authoring/reference-data/AliasNameType.1.0.0.json)
 * Link to &rarr; [Generated Schema AliasNameType.1.0.0](../../Generated/reference-data/AliasNameType.1.0.0.json)
 * Link to &rarr; [Example Record AliasNameType.1.0.0](../../Examples/reference-data/AliasNameType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -64,33 +62,6 @@ Used to describe the type of name aliases.
 |data.AliasNameUniqueValueIndicator| |boolean|optional|Alias Name Unique Value Indicator|Indicates whether the value for alias names of a given alias name type must be universally unique. 'Y' indicates that there is a requirement for unique values. 'N' indicates that there is no requirement for unique values.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AliasNameTypeClassID &rarr; [AliasNameTypeClass](AliasNameTypeClass.1.0.0.md)| |string|optional|Alias Name Type Class Id|This supports the type of AliasName (such as Standard Identifier, System Identifier, and so on). AliasNameTypeClass is intended to be used to categorize alias name types by their general purpose, with values like "Standard Identifier", "System Identifier", and "Moniker". Combined with the AliasNameType, and DefinitionOrganisation one can define a complete context for a particular identifier or name. For example, a standard identifier of type Regulatory ID, from API, is the US standards regulatory ID; a standard identifier of type company ID, from BigOil, is BigOil's Standard ID; System Identifiers would be particular to systems of record, or other systems, and Monikers, things like display names, plot labels, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameTypeClass:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameTypeClass](AliasNameTypeClass.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for AliasNameType.1.0.0
-
-
-Status: Published
-
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Common Name|A common name by which a person, company, or other entity is known.|CommonName|OSDU|
-|Industry Code|Short identifier from industry standard register|IndustryCode|OSDU|
-|Industry Name|Name from industry standard register. |IndustryName|OSDU|
-|Lease Identifier|A name usually associated with the lease or block, the leaseholder, or other entity associated with the lease.|LeaseIdentifier|OSDU|
-|Local Language Name|An alias name in local language.|LocalLanguageName|OSDU|
-|Preferred Name|Preferred name assigned by the firm. |PreferredName|OSDU|
-|Project Number|This is the number by which a project is known.|ProjectNumber|OSDU|
-|Regulatory Identifier |The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).|RegulatoryIdentifier |OSDU|
-|Regulatory Name|The name assigned and used by the regulatory agency that permitted the facility (e.g. well).|RegulatoryName|OSDU|
-|Short Name|A short name or abbreviated name.|ShortName|OSDU|
-|Subscription Well Name|Well name supplied by subscription organisation. |SubscriptionWellName|OSDU|
-|Unique Identifier|Unique company identifier tagged to an object throughout it&#x27;s lifecycle. (e.g. well, wellbore) |UniqueIdentifier|OSDU|
-|Wellbore Number|A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.|WellboreNumber|OSDU|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

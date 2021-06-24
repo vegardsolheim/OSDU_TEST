@@ -6,7 +6,6 @@
 # RunParameterPlan [Status: NOT APPROVED!]
 Operating parameters of a drill string run
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--RunParameterPlan:1.0.0`
-* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema RunParameterPlan.1.0.0](../../Authoring/master-data/RunParameterPlan.1.0.0.json)
 * Link to &rarr; [Generated Schema RunParameterPlan.1.0.0](../../Generated/master-data/RunParameterPlan.1.0.0.json)
 * Link to &rarr; [Example Record RunParameterPlan.1.0.0](../../Examples/master-data/RunParameterPlan.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

@@ -6,8 +6,6 @@
 # PPFGCurveTransformModelType 
 Name of the empirical calibrated model used for pressure calculation from a petrophysical curve (sonic or resistivity logs) - such as "Eaton" and  "Bowers",... 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PPFGCurveTransformModelType:1.0.0`
-* Governance Authorities: None
-* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGCurveTransformModelType.1.0.0](../../Authoring/reference-data/PPFGCurveTransformModelType.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGCurveTransformModelType.1.0.0](../../Generated/reference-data/PPFGCurveTransformModelType.1.0.0.json)
 * Link to &rarr; [Example Record PPFGCurveTransformModelType.1.0.0](../../Examples/reference-data/PPFGCurveTransformModelType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -62,28 +60,6 @@ Name of the empirical calibrated model used for pressure calculation from a petr
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for PPFGCurveTransformModelType.1.0.0
-
-
-Status: Published
-
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Apparent Poisson&#x27;s Ratio|PPFG curve computed based on an apparent Poisson&#x27;s Ratio calibrated model |ApparentPoissonsRatio|OSDU|
-|Bowers|PPFG curve computed based on a Bowers calibrated model |Bowers|OSDU|
-|Diagenetic|PPFG curve computed based on a Diagenetic calibrated model |Diagenetic|OSDU|
-|Eaton-Daines|PPFG curve computed based on an Eaton-Daines calibrated model |EatonDaines|OSDU|
-|Eaton|PPFG curve computed based on an Eaton calibrated model |Eaton|OSDU|
-|Equivalent Depth|PPFG curve computed based on an &quot;Equivalent Depth&quot; calibrated model |EquivalentDepth|OSDU|
-|K0|PPFG curve computed based on a K0 calibrated model |K0|OSDU|
-|Stress Path|PPFG curve computed based on a &quot;Stress Path&quot; calibrated model |StressPath|OSDU|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

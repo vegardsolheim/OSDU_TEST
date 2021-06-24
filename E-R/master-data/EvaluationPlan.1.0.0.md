@@ -6,7 +6,6 @@
 # EvaluationPlan [Status: NOT APPROVED!]
 A planned evaluation on a drilling operation
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--EvaluationPlan:1.0.0`
-* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema EvaluationPlan.1.0.0](../../Authoring/master-data/EvaluationPlan.1.0.0.json)
 * Link to &rarr; [Generated Schema EvaluationPlan.1.0.0](../../Generated/master-data/EvaluationPlan.1.0.0.json)
 * Link to &rarr; [Example Record EvaluationPlan.1.0.0](../../Examples/master-data/EvaluationPlan.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -154,8 +153,7 @@ A planned evaluation on a drilling operation
 |data.ReservoirEvaluations[].PackerDepth| |number|optional|Packer Depth|Depth of the Packer while running the DST|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirEvaluations[].PerforationNumber| |number|optional|Perforation Number|Sequential number of the perforation that the DST is running through|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirEvaluations[].DepthPerforationTop| |number|optional|Depth Perforation Top|Perforation Top Depth for the DST to run through|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ReservoirEvaluations[].WellboreArchitectureID &rarr; [WellboreArchitecture](WellboreArchitecture.1.0.0.md)| |string|optional|Wellbore Architecture ID|Identifier of the architecture of the wellbore the DST is running through.|<code>^[\w\-\.]+:master-data\-\-WellboreArchitecture:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreArchitecture](WellboreArchitecture.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ReservoirEvaluations[].WellboreArchitectureHoleSectionName| |string|optional|Hole Section Name|Name used to identify the Hole Section within the WellboreArchitecture Object|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ReservoirEvaluations[].HoleSectionID &rarr; [HoleSection](HoleSection.1.0.0.md)| |string|optional|Hole Section ID|Description of the Hole Section in which the evaluation will be performed|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirEvaluations[].DepthPerforationBase| |number|optional|Depth Perforation Base|Perforation Base Depth for the DST to run through|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirEvaluations[].TestTimeDuration| |number|optional|Test Time Duration|Planned test duration|(No pattern)|(No format)|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirEvaluations[].TestIntervalLength| |number|optional|Test Interval Length|Planned test length|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

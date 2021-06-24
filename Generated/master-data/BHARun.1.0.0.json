@@ -102,21 +102,6 @@
         {
           "type": "object",
           "properties": {
-            "WellID": {
-              "type": "string",
-              "title": "Well I D",
-              "description": "Unique identifier for the well. This uniquely represents\n\t\t\t\tthe well referenced by the (possibly non-unique) nameWell.",
-              "x-osdu-attribution-authority": "The Open Group",
-              "x-osdu-attribution-publication": "The OSDU Data Platform",
-              "x-osdu-attribution-revision": "evergreen",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "master-data",
-                  "EntityType": "Well"
-                }
-              ]
-            },
             "WellboreID": {
               "type": "string",
               "title": "Wellbore I D",
@@ -286,7 +271,7 @@
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
                   },
-                  "RunEndtHoleMeasuredDepth": {
+                  "RunEndHoleMeasuredDepth": {
                     "type": "number",
                     "title": "Run-End Hole Measured-Depth",
                     "description": "The end measured depth of the hole section at the end of the run",
@@ -2565,7 +2550,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-inheriting-from-kind": [
     {
       "name": "Project",

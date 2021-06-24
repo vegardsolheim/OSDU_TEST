@@ -6,8 +6,6 @@
 # FluidType [Status: NOT APPROVED!]
 Missing description for FluidType
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidType:1.0.0`
-* Governance Authorities: osdu
-* Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema FluidType.1.0.0](../../Authoring/reference-data/FluidType.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidType.1.0.0](../../Generated/reference-data/FluidType.1.0.0.json)
 * Link to &rarr; [Example Record FluidType.1.0.0](../../Examples/reference-data/FluidType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

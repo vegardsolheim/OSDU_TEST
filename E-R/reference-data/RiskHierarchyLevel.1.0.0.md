@@ -6,8 +6,6 @@
 # RiskHierarchyLevel [Status: NOT APPROVED!]
 Missing description for RiskHierarchyLevel
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskHierarchyLevel:1.0.0`
-* Governance Authorities: osdu
-* Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema RiskHierarchyLevel.1.0.0](../../Authoring/reference-data/RiskHierarchyLevel.1.0.0.json)
 * Link to &rarr; [Generated Schema RiskHierarchyLevel.1.0.0](../../Generated/reference-data/RiskHierarchyLevel.1.0.0.json)
 * Link to &rarr; [Example Record RiskHierarchyLevel.1.0.0](../../Examples/reference-data/RiskHierarchyLevel.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

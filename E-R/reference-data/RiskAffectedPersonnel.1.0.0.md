@@ -6,8 +6,6 @@
 # RiskAffectedPersonnel [Status: NOT APPROVED!]
 Proposed reference values: cementer, company man, contractor, directional driller, driller, drilling engineer, drilling superintendent, drilling team, facility engineer, field service manager, foreman, general service supervisor, geologist, member, mud engineer, mud logger, MWD or LWD engineer, perform engineer, petrophysicist, production engineer, remotely operated vehicle engineer, safety manger, sales engineer, service supervisor, technical support, tool pusher, wireline engineer
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskAffectedPersonnel:1.0.0`
-* Governance Authorities: osdu
-* Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema RiskAffectedPersonnel.1.0.0](../../Authoring/reference-data/RiskAffectedPersonnel.1.0.0.json)
 * Link to &rarr; [Generated Schema RiskAffectedPersonnel.1.0.0](../../Generated/reference-data/RiskAffectedPersonnel.1.0.0.json)
 * Link to &rarr; [Example Record RiskAffectedPersonnel.1.0.0](../../Examples/reference-data/RiskAffectedPersonnel.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

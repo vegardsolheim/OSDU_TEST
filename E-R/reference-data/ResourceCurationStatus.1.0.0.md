@@ -6,8 +6,6 @@
 # ResourceCurationStatus 
 Used to describe the resource curation statuses.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ResourceCurationStatus:1.0.0`
-* Governance Authorities: OSDU
-* Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema ResourceCurationStatus.1.0.0](../../Authoring/reference-data/ResourceCurationStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema ResourceCurationStatus.1.0.0](../../Generated/reference-data/ResourceCurationStatus.1.0.0.json)
 * Link to &rarr; [Example Record ResourceCurationStatus.1.0.0](../../Examples/reference-data/ResourceCurationStatus.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -62,23 +60,6 @@ Used to describe the resource curation statuses.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for ResourceCurationStatus.1.0.0
-
-
-Status: Published
-
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|CREATED|The resource instance has been created, but ingestion has not yet started.|CREATED|OSDU|
-|CURATED|The curation process has completed.  |CURATED|OSDU|
-|CURATING|The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.|CURATING|OSDU|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

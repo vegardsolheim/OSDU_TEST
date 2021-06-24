@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/Risk.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Risk",
@@ -18,7 +18,7 @@
           "description": "A textual description of the steps to prevent this risk",
           "items": {
             "type": "object",
-            "title": "Risk Reponse",
+            "title": "Risk Response",
             "description": "Describe a set of action to prevent for a risk or to mitigate its consequences",
             "properties": {
               "Name": {
@@ -34,7 +34,7 @@
               "Status": {
                 "type": "string",
                 "title": "Status",
-                "description": "Describes the status of the action such as (progress, done, canceled\u2026)",
+                "description": "Describes the status of the action such as (progress, done, canceled)",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RiskResponseStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "Responsibles": {
@@ -98,14 +98,14 @@
         "RiskAssociatedObjectIDs": {
           "type": "array",
           "title": "Risk Associated Object IDs",
-          "description": "Array of identifiers from the risk to related objects or documents (such as BHA, Mud design, Activitie plans...)",
+          "description": "Array of identifiers from the risk to related objects or documents (such as BHA, Mud design, Activity plans...)",
           "items": {
             "type": "string"
           }
         },
         "PublicationDate": {
           "type": "string",
-          "title": "Publicatio Date",
+          "title": "Publication Date",
           "description": "Date a resource is formed outside of OSDU before loading",
           "format": "date-time",
           "x-osdu-frame-of-reference": "DateTime"
@@ -144,8 +144,8 @@
         },
         "RiskSubCategoryID": {
           "type": "string",
-          "title": "Risk Subcategory ID",
-          "description": "Detailed category of the described risk such as \"BOP\", \"Casing\", \"Cementing\", \"Riserless\"\u2026.",
+          "title": "Risk Sub Category ID",
+          "description": "Detailed category of the described risk such as \"BOP\", \"Casing\", \"Cementing\", \"Riserless\"",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RiskSubCategory:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "RiskDisciplineID": {
@@ -160,7 +160,7 @@
           "description": "Describes the measure or measures that may be applied to the risk to mitigate its consequences",
           "items": {
             "type": "object",
-            "title": "Risk Reponse",
+            "title": "Risk Response",
             "description": "Describe a set of action to prevent for a risk or to mitigate its consequences",
             "properties": {
               "Name": {
@@ -176,7 +176,7 @@
               "Status": {
                 "type": "string",
                 "title": "Status",
-                "description": "Describes the status of the action such as (progress, done, canceled\u2026)",
+                "description": "Describes the status of the action such as (progress, done, canceled)",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RiskResponseStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "Responsibles": {
