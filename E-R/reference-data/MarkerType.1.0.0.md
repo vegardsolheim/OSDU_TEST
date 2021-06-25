@@ -6,6 +6,8 @@
 # MarkerType 
 Used to describe the type of markers.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--MarkerType:1.0.0`
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema MarkerType.1.0.0](../../Authoring/reference-data/MarkerType.1.0.0.json)
 * Link to &rarr; [Generated Schema MarkerType.1.0.0](../../Generated/reference-data/MarkerType.1.0.0.json)
 * Link to &rarr; [Example Record MarkerType.1.0.0](../../Examples/reference-data/MarkerType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -60,6 +62,27 @@ Used to describe the type of markers.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for MarkerType.1.0.0
+
+
+Status: Published
+
+
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Bio Stratigraphy|A bio-stratigraphic marker. Bio-stratigraphy is the branch of stratigraphy which focuses on correlating and assigning relative ages of rock strata by using the fossil assemblages contained within them.|BioStratigraphy|OSDU|
+|Chrono Stratigraphy|A chrono-stratigraphic marker. Chrono-stratigraphy is the branch of stratigraphy that studies the ages of rock strata in relation to time.|ChronoStratigraphy|OSDU|
+|Fluid Stratigraphy|A fluid stratigraphic marker. Typically identifying a change of pore fluid type.|FluidStratigraphy|OSDU|
+|Litho Stratigraphy|A litho-stratigraphic marker. Litho-stratigraphy is a sub-discipline of stratigraphy, the geological science associated with the study of strata or rock layers.|LithoStratigraphy|OSDU|
+|Magneto Stratigraphy|A magneto stratigraphic marker. Magneto-stratigraphy is a geophysical correlation technique used to date sedimentary and volcanic sequences.|MagnetoStratigraphy|OSDU|
+|Seismic|A seismic marker, typically based on an interpretation of seismic reflection data.|Seismic|OSDU|
+|Sequence Stratigraphy|A sequence stratigraphic marker. Sequence stratigraphy is a branch of geology that attempts to subdivide and link sedimentary deposits into unconformity bound units on a variety of scales and explain these stratigraphic units in terms of variations in sediment supply and variations in the rate of change in accommodation space.|SequenceStratigraphy|OSDU|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -6,6 +6,8 @@
 # ExistenceKind 
 ExistenceKind describes at which stage the instance is in the cradle-to-grave span of its existence. Typical values are: "Proposed", "Planned", "Active", "Inactive", "Marked for Disposal".
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ExistenceKind:1.0.0`
+* Governance Authorities: OSDU, Energistics
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema ExistenceKind.1.0.0](../../Authoring/reference-data/ExistenceKind.1.0.0.json)
 * Link to &rarr; [Generated Schema ExistenceKind.1.0.0](../../Generated/reference-data/ExistenceKind.1.0.0.json)
 * Link to &rarr; [Example Record ExistenceKind.1.0.0](../../Examples/reference-data/ExistenceKind.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -60,6 +62,28 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for ExistenceKind.1.0.0
+
+
+Status: Published
+
+
+|Name|Description|Code|AttributionAuthority|Comment|
+|-----|-----|-----|-----|-----|
+|Actual|The data describes a concrete, real implementation currently setup on field.|Actual|OSDU|Proposed for Tubular (Well Delivery Schema)|
+|Inactive|The data described are no longer active.|Inactive|OSDU|-|
+|Marked for Disposal|The data are marked for disposal.|MarkedForDisposal|OSDU|-|
+|Planned|The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed.|Planned|OSDU|Proposed for Tubular (Well Delivery Schema)|
+|Predicted|The data describes a prediction or forecast.|Predicted|OSDU|-|
+|Proposed|The data describes a proposed implementation of object under study and/or analysis, subject to evolve - prior to being planned.|Proposed|OSDU|-|
+|Prototype|The data describes a concrete implementation currently setup on field for TEST purpose.|Prototype|OSDU|Proposed for Tubular (Well Delivery Schema)|
+|Simulated|The data is generated as a result of a simulation.|Simulated|OSDU|-|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

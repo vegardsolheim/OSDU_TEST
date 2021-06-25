@@ -6,6 +6,8 @@
 # PPFGCurveMainFamily 
 Reflects the Geological Physical Quantity measured within the PPFG Curve - can be 'Pore Pressure', 'FractureGradient', 'HorizontalStress'...
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PPFGCurveMainFamily:1.0.0`
+* Governance Authorities: None
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGCurveMainFamily.1.0.0](../../Authoring/reference-data/PPFGCurveMainFamily.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGCurveMainFamily.1.0.0](../../Generated/reference-data/PPFGCurveMainFamily.1.0.0.json)
 * Link to &rarr; [Example Record PPFGCurveMainFamily.1.0.0](../../Examples/reference-data/PPFGCurveMainFamily.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -60,6 +62,41 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for PPFGCurveMainFamily.1.0.0
+
+
+Status: Published
+
+
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Compaction Trendline|Curve describing The Normal Compaction Trend Line eg the sonic and resistivity values if the pore pressure were normal |CompactionTrendline|OSDU|
+|Effective Stress Gradient|Curve describing an Effective Stress test Gradient|EffectiveStressGradient|OSDU|
+|Effective Stress|Curve describing an Effective Stress test|EffectiveStress|OSDU|
+|Formation Pressure Gradient|Curve describing the values from a Formation Pressure Gradient|FormationPressureGradient|OSDU|
+|Formation Pressure|Curve describing the values from a Formation Pressure Analysis|FormationPressure|OSDU|
+|Fracture Pressure Gradient|Curve describing the values from a Fracture Pressure Gradient|FracturePressureGradient|OSDU|
+|Fracture Pressure|Curve describing the values from a Fracture Pressure Analysis|FracturePressure|OSDU|
+|Geomechnanics|Curve describing the value from a Geomechanical answer analysis|Geomechnanics|OSDU|
+|MPD |Curve displaying the Managed Pressure Drilling|MPD|OSDU|
+|Margin|Curve describing the margin used for the PPFG Study|Margin|OSDU|
+|Overpressure Gradient|Curve from an Overpressure Gradient|OverpressureGradient|OSDU|
+|Overpressure|Curve from an Overpressure analysis|Overpressure|OSDU|
+|Pore Pressure Gradient|Curve describing the values from a Pore Pressure Gradient|PorePressureGradient|OSDU|
+|Pore Pressure|Curve describing the values from a Pore Pressure Analysis|PorePressure|OSDU|
+|Reference |Reference curve|Reference|OSDU|
+|Sedimentation Rate|Curve describing the sedimentation rate|SedimentationRate|OSDU|
+|Stress Gradient|Curve describing a Stress test Gradient|StressGradient|OSDU|
+|Stress|Curve describing a Stress test|Stress|OSDU|
+|Temperature|Temperature values curve|Temperature|OSDU|
+|Transform Model Parameter|Curve describing the Transform Model applied to the data|TransformModelParameter|OSDU|
+|Window|Curve describing the Window of PPFG calculation|Window|OSDU|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

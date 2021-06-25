@@ -151,7 +151,14 @@
         "Description": "Example Description",
         "Status": "namespace:reference-data--RiskResponseStatus:SomeUniqueRiskResponseStatusID:",
         "Responsibles": [
-          ""
+          {
+            "EmailAddress": "support@company.com",
+            "PhoneNumber": "1-555-281-5555",
+            "RoleTypeID": "namespace:reference-data--ContactRoleType:SomeUniqueContactRoleTypeID:",
+            "Comment": "Example Comment",
+            "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+            "Name": "Example Name"
+          }
         ],
         "Deadline": 12345.6,
         "UpdateDate": 12345.6
@@ -165,7 +172,7 @@
     "RiskAssociatedObjectIDs": [
       "Example RiskAssociatedObjectIDs"
     ],
-    "PublicationDate": "Example Publicatio Date",
+    "PublicationDate": "Example Publication Date",
     "InitialSeverity": 12345.6,
     "InitialProbability": 12345.6,
     "InitialRiskScore": 12345.6,
@@ -180,7 +187,14 @@
         "Description": "Example Description",
         "Status": "namespace:reference-data--RiskResponseStatus:SomeUniqueRiskResponseStatusID:",
         "Responsibles": [
-          ""
+          {
+            "EmailAddress": "support@company.com",
+            "PhoneNumber": "1-555-281-5555",
+            "RoleTypeID": "namespace:reference-data--ContactRoleType:SomeUniqueContactRoleTypeID:",
+            "Comment": "Example Comment",
+            "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+            "Name": "Example Name"
+          }
         ],
         "Deadline": 12345.6,
         "UpdateDate": 12345.6

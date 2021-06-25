@@ -6,6 +6,8 @@
 # GeoPoliticalEntityType 
 Used to describe the type of geopolitical entities.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0`
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema GeoPoliticalEntityType.1.0.0](../../Authoring/reference-data/GeoPoliticalEntityType.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoPoliticalEntityType.1.0.0](../../Generated/reference-data/GeoPoliticalEntityType.1.0.0.json)
 * Link to &rarr; [Example Record GeoPoliticalEntityType.1.0.0](../../Examples/reference-data/GeoPoliticalEntityType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -60,6 +62,70 @@ Used to describe the type of geopolitical entities.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for GeoPoliticalEntityType.1.0.0
+
+
+Status: Published
+
+
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Area|Generic Geopolitical Entity type|Area|OSDU|
+|Associated State|Area governed by a Associated State-like related system|AssociatedState|OSDU|
+|Autonomous Community|Area governed by a Autonomous Community-like related system|AutonomousCommunity|OSDU|
+|Barony|Area governed by a Barony-like related system|Barony|OSDU|
+|Canton|Area governed by a Canton-like related system|Canton|OSDU|
+|Capital City|Area governed by a Capital City-like related system|CapitalCity|OSDU|
+|City|Area governed by a City-like related system|City|OSDU|
+|Community|Area governed by a Community-like related system|Community|OSDU|
+|Confederated State|Area governed by a Confederated State-like related system|ConfederatedState|OSDU|
+|Constituency|Area governed by a Constituency-like related system|Constituency|OSDU|
+|Country|Area governed by a Country-like related system|Country|OSDU|
+|County|Area governed by a County-like related system|County|OSDU|
+|Crown Dependency|Area governed by a Crown Dependency-like related system|CrownDependency|OSDU|
+|Department|Area governed by a Department-like related system|Department|OSDU|
+|District|Area governed by a District-like related system|District|OSDU|
+|Division|Area governed by a Division-like related system|Division|OSDU|
+|Duchy|Area governed by a Duchy-like related system|Duchy|OSDU|
+|Empire|Area governed by a Empire-like related system|Empire|OSDU|
+|Entity|Area governed by a Entity-like related system|Entity|OSDU|
+|Federated state|Area governed by a Federated state-like related system|FederatedState|OSDU|
+|Governorate|Area governed by a Governorate-like related system|Governorate|OSDU|
+|Hundred|Area governed by a Hundred-like related system|Hundred|OSDU|
+|Indian Reservation|Area governed by a Indian Reservation-like related system|IndianReservation|OSDU|
+|Insular Area|Area governed by a Insular Area-like related system|InsularArea|OSDU|
+|Kingdom|Area governed by a Kingdom-like related system|Kingdom|OSDU|
+|License Block|Area governed by the Licence/Block related terms definition|LicenseBlock|OSDU|
+|Local Council|Area governed by a Local Council-like related system|LocalCouncil|OSDU|
+|Local Government Area|Area governed by a Local Government Area-like related system|LocalGovernmentArea|OSDU|
+|Metropolitan Area|Area governed by a Metropolitan Area-like related system|MetropolitanArea|OSDU|
+|Municipality|Area governed by a Municipality-like related system|Municipality|OSDU|
+|National Recreation Area|Area governed by a National Recreation Area-like related system|NationalRecreationArea|OSDU|
+|Oblast|Area governed by a Oblast-like related system|Oblast|OSDU|
+|Parish|Area governed by a Parish-like related system|Parish|OSDU|
+|Prefecture|Area governed by a Prefecture-like related system|Prefecture|OSDU|
+|Principality|Area governed by a Principality-like related system|Principality|OSDU|
+|Province|Area governed by a Province-like related system|Province|OSDU|
+|Rancheria|Area governed by a Rancheria-like related system|Rancheria|OSDU|
+|Regional County|Area governed by a Regional County-like related system|RegionalCounty|OSDU|
+|Region|Area governed by a Region-like related system|Region|OSDU|
+|Rural|Area governed by a Rural-like related system|Rural|OSDU|
+|Shire|Area governed by a Shire-like related system|Shire|OSDU|
+|Sovereign State|Area governed by a Sovereign State-like related system|SovereignState|OSDU|
+|Special Administrative Region|Area governed by a Special Administrative Region-like related system|SpecialAdministrativeRegion|OSDU|
+|State|Area governed by a State-like related system|State|OSDU|
+|Territory|Area governed by a Territory-like related system|Territory|OSDU|
+|Township|Area governed by a Township-like related system|Township|OSDU|
+|Town|Area governed by a Town-like related system|Town|OSDU|
+|Urban area|Area governed by a Urban area-like related system|UrbanArea|OSDU|
+|Village|Area governed by a Village-like related system|Village|OSDU|
+|Voivodeship|Area governed by a Voivodeship-like related system|Voivodeship|OSDU|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

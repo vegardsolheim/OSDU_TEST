@@ -40,14 +40,6 @@
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "WellID": "namespace:master-data--Well:SomeUniqueWellID:",
-    "TimeZone": "Example Time Zone",
-    "TypeWell": "Example Type Well",
-    "LicenceName": "Example Licence Name",
-    "LicenceNumber": "Example Licence Number",
-    "IssueDateTime": 12345.6,
-    "BlockID": "namespace:master-data--GeoPoliticalEntity:SomeUniqueGeoPoliticalEntityID:",
-    "OperatorPercentInterest": 12345.6,
     "ExtensionProperties": {}
   }
 }

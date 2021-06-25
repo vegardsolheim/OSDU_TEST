@@ -93,7 +93,7 @@
                     "type": "string",
                     "title": "Fluid Purpose ID",
                     "description": "The purpose the mud will play in this hole section (can be Sweep, Displacement Mud).",
-                    "example": "Sweep, Displacement Mud",
+                    "example": "namespace:reference-data--FluidRole:Sweep:",
                     "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidRole:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                   },
                   "FluidProperties": {
@@ -109,14 +109,13 @@
                           "type": "string",
                           "title": "Fluid Property Name",
                           "description": "An open reference list of fluid properties",
-                          "example": "MW, PV, YP, Gels (10sec), Gels (10min)",
+                          "example": "namespace:reference-data--FluidPropertyName:MW:",
                           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidPropertyName:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                         },
                         "FluidFacets": {
                           "type": "array",
                           "title": "Fluid Facets",
                           "description": "Array of Fluids facet that describes each individual programmed property of the fluids.",
-                          "example": "Measured, Range (Min), Range (Max)",
                           "items": {
                             "type": "object",
                             "title": "Fluid Facet",
@@ -128,11 +127,10 @@
                                 "description": "Description",
                                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidPropertyFacetName:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                               },
-                              "FluidPropertyFacetName ID": {
+                              "FluidPropertyFacetNameID": {
                                 "type": "number",
                                 "title": "Fluid Property Type Facet Name ID",
                                 "description": "Identifier to the list of potential types of Fluid Property Facet (e.g. Measured, Range (Min), Range (Max)",
-                                "example": "Measured, Range (Min), Range (Max)",
                                 "x-osdu-frame-of-reference": "UOM:FluidPropertyUnit"
                               },
                               "FluidPropertyUnit": {
@@ -150,7 +148,7 @@
                             },
                             "required": [
                               "Name",
-                              "FluidPropertyFacetName ID",
+                              "FluidPropertyFacetNameID",
                               "FluidPropertyUnit",
                               "MeasuredPropertyID"
                             ]

@@ -176,7 +176,6 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "WellID": "namespace:master-data--WellPlanningWell:SomeUniqueWellPlanningWellID:",
     "WellboreName": "Example Wellbore Name",
     "Targets": [
       {

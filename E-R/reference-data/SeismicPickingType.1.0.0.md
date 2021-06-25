@@ -6,6 +6,8 @@
 # SeismicPickingType 
 Picking method used for horizons, faults, and other feature types, such as Primary seed pick (seed), Interpolated seed pick (int), Autotracked seed pick (aut), Mixed.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicPickingType:1.0.0`
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema SeismicPickingType.1.0.0](../../Authoring/reference-data/SeismicPickingType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicPickingType.1.0.0](../../Generated/reference-data/SeismicPickingType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicPickingType.1.0.0](../../Examples/reference-data/SeismicPickingType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -60,6 +62,25 @@ Picking method used for horizons, faults, and other feature types, such as Prima
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for SeismicPickingType.1.0.0
+
+
+Status: Published
+
+
+|Name|Description|Code|
+|-----|-----|-----|
+|Autotracked|Seismic picking performed using autotracking method |Autotracked|
+|Interpolated Seed|Interpolated Seed used as Seismic picking method |InterpolatedSeed|
+|Manual|Manual picking performed for Seismic Picking|Manual|
+|Mixed|Seismic picking method used mixed methods (Primary seed, Interpolated seed, Autotracking or Manual)|Mixed|
+|Primary Seed|Primary Seed used as Seismic picking method |PrimarySeed|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -6,6 +6,8 @@
 # ResourceSecurityClassification 
 Used to describe the resource security classifications.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ResourceSecurityClassification:1.0.0`
+* Governance Authorities: None
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ResourceSecurityClassification.1.0.0](../../Authoring/reference-data/ResourceSecurityClassification.1.0.0.json)
 * Link to &rarr; [Generated Schema ResourceSecurityClassification.1.0.0](../../Generated/reference-data/ResourceSecurityClassification.1.0.0.json)
 * Link to &rarr; [Example Record ResourceSecurityClassification.1.0.0](../../Examples/reference-data/ResourceSecurityClassification.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -60,6 +62,28 @@ Used to describe the resource security classifications.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for ResourceSecurityClassification.1.0.0
+
+
+Status: Published
+
+
+|Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
+|-----|-----|-----|-----|-----|-----|
+|CLASSIFIED|Original SDU classification label &#x27;classified&#x27;.|CLASSIFIED|The Open Group|SDU|R1|
+|CONFIDENTIAL|Original SDU classification label &#x27;confidential&#x27;.|CONFIDENTIAL|The Open Group|SDU|R1|
+|Confidential|Applies to information which, if disclosed, would be prejudicial to the interests of the company or would cause serious damage to the interest of the company or its employees. A security incident involving unauthorized access to Confidential information will have a severity level of Major or Catastrophic, depending on the financial or time-to-recover impact, but never less than Major.|Confidential|The Open Group|OSDU|R3|
+|MOST-CONFIDENTIAL|Original SDU classification label &#x27;most-confidential&#x27;.|MOST-CONFIDENTIAL|The Open Group|SDU|R1|
+|Private|Applies to information available to employees and authorized third parties (e.g. contractors, interns) as part of routine business. A security incident involving unauthorized access to private information will have a severity level of Serious or Major, depending on the financial or time-to-recover impact, but never less than Serious. Unlabeled Information Assets are considered private by default.|Private|The Open Group|OSDU|R3|
+|Public|Applies to information which the company or individual routinely makes available to customers and third parties. |Public|The Open Group|OSDU|R3|
+|RESTRICTED|Original SDU classification label &#x27;restricted&#x27;.|RESTRICTED|The Open Group|SDU|R1|
+|Secret|Information is classified as Secret when it provides the company with a significant competitive edge, or shows specific business strategies and organizational directions, or is essential to the technical or financial success of a specific product or service. Unauthorized disclosure would cause serious damage to the interests of the company. The severity of an information security incident involving unauthorized access to Secret information will be reported as Catastrophic or Multi-Catastrophic, depending on the financial or time-to-recover impact, but never less than Catastrophic. |Secret|The Open Group|OSDU|R3|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -6,6 +6,8 @@
 # PPFGCurveProbability 
 The PPFG Curve Family reflects the level of probability associated to the Curve - defined by any company - could be 'Most Likely', 'Min Case',...
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PPFGCurveProbability:1.0.0`
+* Governance Authorities: None
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGCurveProbability.1.0.0](../../Authoring/reference-data/PPFGCurveProbability.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGCurveProbability.1.0.0](../../Generated/reference-data/PPFGCurveProbability.1.0.0.json)
 * Link to &rarr; [Example Record PPFGCurveProbability.1.0.0](../../Examples/reference-data/PPFGCurveProbability.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -60,6 +62,30 @@ The PPFG Curve Family reflects the level of probability associated to the Curve 
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for PPFGCurveProbability.1.0.0
+
+
+Status: Published
+
+
+|Name|Description|AttributionAuthority|
+|-----|-----|-----|
+|High|Maximum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
+|Low|Lowest scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
+|Maximum|Maximum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
+|Mean|Mean scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
+|Mid|Average scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
+|Minimum|Minimum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
+|Most Likely|Most Likely scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|
+|P10|Curve estimated with a 10% probability of occurrence (Monte Carlo Analysis)|OSDU|
+|P50|Curve estimated with a 50% probability of occurrence (Monte Carlo Analysis)|OSDU|
+|P90|Curve estimated with a 90% probability of occurrence (Monte Carlo Analysis)|OSDU|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

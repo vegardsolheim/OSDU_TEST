@@ -6,6 +6,8 @@
 # OrganisationType 
 Used to describe the type of organisations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OrganisationType:1.0.0`
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema OrganisationType.1.0.0](../../Authoring/reference-data/OrganisationType.1.0.0.json)
 * Link to &rarr; [Generated Schema OrganisationType.1.0.0](../../Generated/reference-data/OrganisationType.1.0.0.json)
 * Link to &rarr; [Example Record OrganisationType.1.0.0](../../Examples/reference-data/OrganisationType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -60,6 +62,25 @@ Used to describe the type of organisations.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for OrganisationType.1.0.0
+
+
+Status: Published
+
+
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Academic Institution|Institution of higher learning.|AcademicInstitution|OSDU|
+|Government Agency|An organization performing an official governmental function.  |GovernmentAgency|OSDU|
+|Industry Organization|Association of industry companies for benefit of common good.|IndustryOrganization|OSDU|
+|Non-Governmental Organization|Not-for-profit private agency.|NonGovernmentalOrganization|OSDU|
+|Organisation Unit|Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit). |OrganisationUnit|OSDU|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

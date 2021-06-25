@@ -203,7 +203,7 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "ProjectID": "Example ProjectID",
+    "ProjectID": "Example External Project Identifier",
     "ProjectName": "Example ProjectName",
     "Purpose": "Example Purpose",
     "ProjectBeginDate": "2020-02-13T09:13:15.55Z",
@@ -254,14 +254,13 @@
       }
     ],
     "RigUtilizationID": "namespace:master-data--RigUtilization:SomeUniqueRigUtilizationID:",
-    "WellID": "namespace:master-data--WellPlanningWell:SomeUniqueWellPlanningWellID:",
     "WellboreID": "namespace:master-data--WellPlanningWellbore:SomeUniqueWellPlanningWellboreID:",
     "WellActivityProgramID": "namespace:master-data--WellActivityProgram:SomeUniqueWellActivityProgramID:",
     "WellActivityProgramPhaseSequenceNumber": 12345.6,
     "WellboreArchitectureID": "namespace:master-data--WellboreArchitecture:SomeUniqueWellboreArchitectureID:",
     "WBETestPlanName": "Example W.B.E. Test Plan Name",
-    "TestTypeID": "BOP, Casing, Coil Tubing, Completion, Deck, Inflow, Pressure Record, Stump, Wellbore",
-    "TestSubTypeID": "e.g. Packer/Hanger",
+    "TestTypeID": "namespace:reference-data--TestType:BOP:",
+    "TestSubTypeID": "namespace:reference-data--TestSubType:Packer:",
     "TestDescription": "Example Test Description",
     "OperationalProcedureDesc": "Example Operational Procedure Desc",
     "TestSteps": [

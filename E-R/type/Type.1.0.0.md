@@ -6,6 +6,7 @@
 # Type 
 The generic type entity.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:type--Type:1.0.0`
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema Type.1.0.0](../../Authoring/type/Type.1.0.0.json)
 * Link to &rarr; [Generated Schema Type.1.0.0](../../Generated/type/Type.1.0.0.json)
 * Link to &rarr; [Example Record Type.1.0.0](../../Examples/type/Type.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

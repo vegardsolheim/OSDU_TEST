@@ -38,6 +38,7 @@
       "propertyNames": [
         "FluidIntervals[].IntervalTopMeasuredDepth",
         "FluidIntervals[].IntervalBaseMeasuredDepth",
+        "FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].FluidPropertyFacetNameID",
         "FluidIntervals[].FluidsSystem.BarrelFormulation.BarrelFormulationConcentrationValue"
       ]
     },
@@ -166,14 +167,13 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "WellboreID": "namespace:master-data--WellPlanningWellbore:SomeUniqueWellPlanningWellboreID:",
+    "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "FluidIntervals": [
       {
         "IntervalName": "Example Interval Name",
         "IntervalTopMeasuredDepth": 12345.6,
         "IntervalBaseMeasuredDepth": 12345.6,
-        "WellboreArchitectureID": "namespace:master-data--WellboreArchitecture:SomeUniqueWellboreArchitectureID:",
-        "WellboreArchitectureHoleSectionName": "Example Wellbore Architecture Hole Section Name",
+        "HoleSectionID": "namespace:master-data--HoleSection:SomeUniqueHoleSectionID:",
         "InstalledTubularAssemblyID": "namespace:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "FluidTypeID": "namespace:reference-data--FluidType:SomeUniqueFluidTypeID:",
         "LabReferenceNumber": 12345.6,
@@ -181,14 +181,14 @@
         "Comments": "Example Comments",
         "FluidsSystem": {
           "FluidSystemName": "KCL Polymer",
-          "FluidPurposeID": "Sweep, Displacement Mud",
+          "FluidPurposeID": "namespace:reference-data--FluidRole:Sweep:",
           "FluidProperties": [
             {
-              "FluidPropertyNameID": "MW, PV, YP, Gels (10sec), Gels (10min)",
+              "FluidPropertyNameID": "namespace:reference-data--FluidPropertyName:MW:",
               "FluidFacets": [
                 {
                   "Name": "namespace:reference-data--FluidPropertyFacetName:SomeUniqueFluidPropertyFacetNameID:",
-                  "FluidPropertyFacetName ID": -123.0,
+                  "FluidPropertyFacetNameID": 12345.6,
                   "FluidPropertyUnit": "namespace:reference-data--UnitOfMeasure:m:",
                   "MeasuredPropertyID": "namespace:reference-data--UnitQuantity:1:"
                 }

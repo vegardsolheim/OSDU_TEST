@@ -58,7 +58,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1852.0,\"c\":3600.0,\"d\":0.0},\"symbol\":\"knot\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:knot:",
       "propertyNames": [
-        "WellPlanningActivities[].RateOfPenetrationStatiscs[].StatisticRecord"
+        "WellPlanningActivities[].RateOfPenetrationStatistics[].StatisticRecord"
       ]
     }
   ],
@@ -177,7 +177,7 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "ProjectID": "Example ProjectID",
+    "ProjectID": "Example External Project Identifier",
     "ProjectName": "Example ProjectName",
     "Purpose": "Example Purpose",
     "ProjectBeginDate": "2020-02-13T09:13:15.55Z",
@@ -227,8 +227,7 @@
         "ProjectStateTypeID": "namespace:reference-data--ProjectStateType:Prop:"
       }
     ],
-    "WellID": "namespace:master-data--WellPlanningWell:SomeUniqueWellPlanningWellID:",
-    "WellboreID": "namespace:master-data--WellPlanningWellbore:SomeUniqueWellPlanningWellboreID:",
+    "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "WellPlanningActivities": [
       {
         "Name": "Example Name",
@@ -238,11 +237,11 @@
           "ActivityDepthStart": 12345.6,
           "ActivityDepthEnd": 12345.6
         },
-        "ParentID": "Example Parent I D",
+        "ParentID": "Example Parent ID",
         "ActivityCodeID": "namespace:reference-data--ActivityCode:SomeUniqueActivityCodeID:",
-        "PredecessorsID": "Example Predecessors I D",
-        "ProductiveTimeDuration": "Example Productive Time Duration",
-        "NonProductiveTimeDuration": "Example Non Productive Time Duration",
+        "PredecessorsID": "Example Predecessors ID",
+        "ProductiveTimeDuration": 12345.6,
+        "NonProductiveTimeDuration": 12345.6,
         "ProductiveTimeStatistics": [
           {
             "StatisticRecord": 12345.6,
@@ -255,23 +254,27 @@
             "ProbabilityTypeID": "namespace:reference-data--PPFGCurveProbability:Most%20Likely:"
           }
         ],
-        "RateOfPenetrationStatiscs": [
+        "RateOfPenetrationStatistics": [
           {
             "StatisticRecord": 12345.6,
             "ProbabilityTypeID": "namespace:reference-data--PPFGCurveProbability:Most%20Likely:"
           }
         ],
         "Comment": "Example Comment",
-        "ObjectReferencesIDs": [
-          "Example ObjectReferencesIDs"
+        "ObjectReferenceIDs": [
+          "Example ObjectReferenceIDs"
         ],
         "ActivityCodeCatalogVersion": "Example Catalog Version",
         "ActivityLevel": "namespace:reference-data--ActivityLevel:SomeUniqueActivityLevelID:",
         "PlannedStartTime": "Example Planned Start Time",
         "PlannedEndTime": "Example Planned End Time",
         "PlannedDuration": "Example Planned Duration",
-        "RisksIDs": [
-          ""
+        "RiskIDs": [
+          {
+            "RiskID": "namespace:master-data--Risk:SomeUniqueRiskID:",
+            "RiskStartDepth": "Example Risk Start Depth",
+            "RiskEndDepth": "Example Risk End Depth"
+          }
         ],
         "IsOptional": true
       }

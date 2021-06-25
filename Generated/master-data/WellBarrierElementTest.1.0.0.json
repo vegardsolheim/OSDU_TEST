@@ -164,7 +164,7 @@
               "type": "string",
               "title": "Test Type ID",
               "description": "References an Open reference list for the Well Barrier Element Test Type.\nDifferent test types will have different templated pass/fail or acceptance criteria. The list is Reference data has governance open to allow for addition of different test types (e.g. BSEE BOP test and A. N. Other BOP Test)",
-              "example": "BOP, Casing, Coil Tubing, Completion, Deck, Inflow, Pressure Record, Stump, Wellbore",
+              "example": "namespace:reference-data--TestType:BOP:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TestType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -177,7 +177,7 @@
               "type": "string",
               "title": "Test Sub Type ID",
               "description": "The Well Barrier Element Test Sub-Type - typically the barrier component being tested. For example, a test of a Packer/Hanger. Free text or Open list (perhaps local)",
-              "example": "e.g. Packer/Hanger",
+              "example": "namespace:reference-data--TestSubType:Packer:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TestSubType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {

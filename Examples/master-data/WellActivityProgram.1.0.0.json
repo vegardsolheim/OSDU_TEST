@@ -45,8 +45,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "Phases[].MAASP",
-        "Phases[].HoleSectionSize"
+        "Phases[].MAASP"
       ]
     }
   ],
@@ -165,7 +164,7 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "ProjectID": "Example ProjectID",
+    "ProjectID": "Example External Project Identifier",
     "ProjectName": "Example ProjectName",
     "Purpose": "Example Purpose",
     "ProjectBeginDate": "2020-02-13T09:13:15.55Z",
@@ -228,10 +227,13 @@
         "TypeID": "namespace:reference-data--WellActivityPhaseType:SomeUniqueWellActivityPhaseTypeID:",
         "WellActivityplanID": "namespace:master-data--ActivityPlan:SomeUniqueActivityPlanID:",
         "SequenceNo": 12345.6,
-        "WellID": "namespace:master-data--WellPlanningWell:SomeUniqueWellPlanningWellID:",
-        "WellboreID": "namespace:master-data--WellPlanningWellbore:SomeUniqueWellPlanningWellboreID:",
+        "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
         "RiskIDs": [
-          ""
+          {
+            "RiskID": "namespace:master-data--Risk:SomeUniqueRiskID:",
+            "RiskStartDepth": "Example Risk Start Depth",
+            "RiskEndDepth": "Example Risk End Depth"
+          }
         ],
         "Objective": "Example Objective",
         "BHARunIDs": [
@@ -247,12 +249,10 @@
         "KickTolerance": 12345.6,
         "MAASP": 12345.6,
         "WellboreArchitectureID": "namespace:master-data--WellboreArchitecture:SomeUniqueWellboreArchitectureID:",
-        "WellBarrierElementTestID": "namespace:master-data--WellBarrierElementTest:SomeUniqueWellBarrierElementTestID:",
-        "HoleSectionName": "Example Hole Section Name",
-        "HoleSectionSize": 12345.6
+        "WellBarrierElementTestID": "namespace:master-data--WellBarrierElementTest:SomeUniqueWellBarrierElementTestID:"
       }
     ],
-    "TypeID": "\"Primary\", \"Backup\"",
+    "TypeID": "namespace:reference-data--WellActivityProgramType:Primary:",
     "ExtensionProperties": {}
   }
 }

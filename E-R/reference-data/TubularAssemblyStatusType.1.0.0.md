@@ -6,6 +6,8 @@
 # TubularAssemblyStatusType 
 Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.....
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0`
+* Governance Authorities: None
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularAssemblyStatusType.1.0.0](../../Authoring/reference-data/TubularAssemblyStatusType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularAssemblyStatusType.1.0.0](../../Generated/reference-data/TubularAssemblyStatusType.1.0.0.json)
 * Link to &rarr; [Example Record TubularAssemblyStatusType.1.0.0](../../Examples/reference-data/TubularAssemblyStatusType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -60,6 +62,78 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for TubularAssemblyStatusType.1.0.0
+
+
+Status: Published
+
+
+|Name|AliasName|Code|
+|-----|-----|-----|
+|Capillary String|-|CapillaryString|
+|Casing Patch|casing|CasingPatch|
+|Cemented Monobore|-|CementedMonobore|
+|Cementing String|cementing|CementingString|
+|Cleanout String|clean out|CleanoutString|
+|Coal Protective Casing|-|CoalProtectiveCasing|
+|Coiled Tubing with Tractor|-|CoiledTubingWithTractor|
+|Coiled Tubing|-|CoiledTubing|
+|Completion String - Long|completion or testing|CompletionStringLong|
+|Completion String - Short|completion or testing|CompletionStringShort|
+|Completion String - Single|completion or testing|CompletionStringSingle|
+|Composite Casing|-|CompositeCasing|
+|Condition Mud|-|ConditionMud|
+|Conductor - driven|tubing conveyed logging|ConductorDriven|
+|Conductor - jet|-|ConductorJet|
+|Conductor - run|-|ConductorRun|
+|Coring|-|Coring|
+|Directional Drillstring|directional drilling|DirectionalDrillstring|
+|Drillstring|drilling|Drillstring|
+|Dual Concentric|-|DualConcentric|
+|Dual Packer with Tail|-|DualPackerWithTail|
+|Expandable Casing|-|ExpandableCasing|
+|Expandable Zonal Inflow Profiler Liner|-|ExpandableZonalInflowProfilerLiner|
+|Fishing String|fishing|FishingString|
+|Fish|-|Fish|
+|Hole Opening |underreaming|HoleOpening|
+|Hot Water Circulating String|-|HotWaterCirculatingString|
+|Instrument String|-|InstrumentString|
+|Intermediate Casing|-|IntermediateCasing|
+|Intermediate Liner|-|IntermediateLiner|
+|Jetting|-|Jetting|
+|Kill String|-|KillString|
+|Lockdown Assembly|-|LockdownAssembly|
+|Mechanical Item|-|MechanicalItem|
+|Mill String|-|MillString|
+|Milling String|milling ; dressing ; cutting|MillingString|
+|Packer with Tail|-|PackerWithTail|
+|Packerless - Liner top PBR|-|PackerlessLinerTopPBR|
+|Production Casing|-|ProductionCasing|
+|Production Liner|-|ProductionLiner|
+|Production Packer Assembly|-|ProductionPackerAssembly|
+|Riser|-|Riser|
+|Sand Screens|-|SandScreens|
+|Scab Liner|-|ScabLiner|
+|Shared Conductor - Driven|-|SharedConductorDriven|
+|Shared Conductor - Run|-|SharedConductorRun|
+|Slotted Liner|-|SlottedLiner|
+|Stove Pipe|-|StovePipe|
+|Sucker Rods|-|SuckerRods|
+|Surface Casing|-|SurfaceCasing|
+|Swaged Casing|-|SwagedCasing|
+|TCP String|-|TCPString|
+|Tapered String|-|TaperedString|
+|Tieback String|-|TiebackString|
+|Velocity String|-|VelocityString|
+|Whipstock|-|Whipstock|
+|Wiper |check ; reaming|Wiper|
+|Wireline Item|-|WirelineItem|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

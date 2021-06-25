@@ -6,6 +6,8 @@
 # InterpolationMethod 
 Mathematical form of velocity interpolation between discretely sample nodes, such as linear in space, bicubic spline, linear in time, trilinear, horizon-based, constant vertically up, constant vertically down, constant vertically both ways.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--InterpolationMethod:1.0.0`
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema InterpolationMethod.1.0.0](../../Authoring/reference-data/InterpolationMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema InterpolationMethod.1.0.0](../../Generated/reference-data/InterpolationMethod.1.0.0.json)
 * Link to &rarr; [Example Record InterpolationMethod.1.0.0](../../Examples/reference-data/InterpolationMethod.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -60,6 +62,28 @@ Mathematical form of velocity interpolation between discretely sample nodes, suc
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for InterpolationMethod.1.0.0
+
+
+Status: Published
+
+
+|Name|Description|Code|
+|-----|-----|-----|
+|Bicubic Spline|Double Surface based interpolation piecewise defined from 3rd degrees polynomials.|BicubicSpline|
+|Constant Vertically Down|Same constant applied vertically, Downward|ConstantVerticallyDown|
+|Constant Vertically Midway|Same constant applied vertically, Midway|ConstantVerticallyMidway|
+|Constant Vertically Up|Same constant applied vertically, Upward|ConstantVerticallyUp|
+|Horizon Based|Seismic Horizon steered/constrained type of interpolation|HorizonBased|
+|Linear In Space|Linear interpolation between 3D references points (X;Y;Z)|LinearInSpace|
+|Linear In Time|Linear interpolation between multiple &#x27;time locations&#x27;.|LinearInTime|
+|Trilinear|3D interpolation built from three dependent 1D equations.|Trilinear|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

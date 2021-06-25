@@ -6,6 +6,7 @@
 # GeoPoliticalEntity 
 A named geographical area which is defined and administered by an official entity.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--GeoPoliticalEntity:1.0.0`
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema GeoPoliticalEntity.1.0.0](../../Authoring/master-data/GeoPoliticalEntity.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoPoliticalEntity.1.0.0](../../Generated/master-data/GeoPoliticalEntity.1.0.0.json)
 * Link to &rarr; [Example Record GeoPoliticalEntity.1.0.0](../../Examples/master-data/GeoPoliticalEntity.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -106,7 +107,6 @@ A named geographical area which is defined and administered by an official entit
 | Referred to by | [AbstractGeoPoliticalContext.1.0.0](../abstract/AbstractGeoPoliticalContext.1.0.0.md) | GeoPoliticalEntityID | one |
 | Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
-| Referred to by | [WellPlanningWell.1.0.0](WellPlanningWell.1.0.0.md) | BlockID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

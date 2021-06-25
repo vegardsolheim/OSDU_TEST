@@ -6,6 +6,8 @@
 # FeatureType 
 Used to describe the type of features.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FeatureType:1.0.0`
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema FeatureType.1.0.0](../../Authoring/reference-data/FeatureType.1.0.0.json)
 * Link to &rarr; [Generated Schema FeatureType.1.0.0](../../Generated/reference-data/FeatureType.1.0.0.json)
 * Link to &rarr; [Example Record FeatureType.1.0.0](../../Examples/reference-data/FeatureType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -60,6 +62,27 @@ Used to describe the type of features.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for FeatureType.1.0.0
+
+
+Status: Published
+
+
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Base|An intersection with the base or bottom of a layer or an interval.|Base|OSDU|
+|Fault|An intersection with a fault, fracture or discontinuity. |Fault|OSDU|
+|Gas-Oil Contact|The location where the pore fluid changes from gas to oil.|GasOilContact|OSDU|
+|Gas-Water Contact|The location where the pore fluid changes from gas to water.|GasWaterContact|OSDU|
+|Oil-Water Contact|The location where the pore fluid changes from oil to water.|OilWaterContact|OSDU|
+|Seafloor|Also known as seabed, is the bottom of the ocean.|Seafloor|OSDU|
+|Top|An intersection the top or bottom of a layer or an interval.|Top|OSDU|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -26,7 +26,7 @@ Abstraction structure that provides a "Well Operation" context implementation of
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [ActivityPlan.1.0.0](../master-data/ActivityPlan.1.0.0.md) | WellPlanningActivities.RisksIDs | many (as array) |
+| Included by | [ActivityPlan.1.0.0](../master-data/ActivityPlan.1.0.0.md) | WellPlanningActivities.RiskIDs | many (as array) |
 | Included by | [WellActivityProgram.1.0.0](../master-data/WellActivityProgram.1.0.0.md) | RisksIDs | many (as array) |
 | Included by | [WellActivityProgram.1.0.0](../master-data/WellActivityProgram.1.0.0.md) | Phases.RiskIDs | many (as array) |
  

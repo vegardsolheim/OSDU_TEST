@@ -6,6 +6,8 @@
 # EncodingFormatType 
 Used to describe the type of encoding formats.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--EncodingFormatType:1.0.0`
+* Governance Authorities: None
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema EncodingFormatType.1.0.0](../../Authoring/reference-data/EncodingFormatType.1.0.0.json)
 * Link to &rarr; [Generated Schema EncodingFormatType.1.0.0](../../Generated/reference-data/EncodingFormatType.1.0.0.json)
 * Link to &rarr; [Example Record EncodingFormatType.1.0.0](../../Examples/reference-data/EncodingFormatType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -60,6 +62,24 @@ Used to describe the type of encoding formats.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for EncodingFormatType.1.0.0
+
+
+Status: Published
+
+
+|Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
+|-----|-----|-----|-----|-----|-----|-----|
+|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|XLSX|Excel or OpenOffice spreadsheets.|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|IANA|https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|MURATA Makoto, 2011-03-16|
+|text/csv|CSV|Text with comma-separated values.|text/csv|IANA|https://tools.ietf.org/html/rfc4180|RFC 4180, October 2005|
+|text/markdown|MD|Text as markdown.|text/markdown|-|https://tools.ietf.org/html/rfc7763|RFC 7763, March 2016|
+|text/xml|XML|Text as Extensible Markup Language (XML).|text/xml|-|https://tools.ietf.org/html/rfc7303|RFC 7303, July 2014|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

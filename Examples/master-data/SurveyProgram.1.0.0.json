@@ -157,7 +157,7 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "ProjectID": "Example ProjectID",
+    "ProjectID": "Example External Project Identifier",
     "ProjectName": "Example ProjectName",
     "Purpose": "Example Purpose",
     "ProjectBeginDate": "2020-02-13T09:13:15.55Z",
@@ -207,8 +207,7 @@
         "ProjectStateTypeID": "namespace:reference-data--ProjectStateType:Prop:"
       }
     ],
-    "WellID": "namespace:master-data--WellPlanningWell:SomeUniqueWellPlanningWellID:",
-    "WellboreID": "namespace:master-data--WellPlanningWellbore:SomeUniqueWellPlanningWellboreID:",
+    "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "Engineer": "Example Engineer",
     "SurveySections": [
       {
@@ -218,13 +217,12 @@
         "EndMeasuredDepth": 12345.6,
         "SurveyCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
         "SurveyToolName": "Example Survey Tool Name",
-        "SurveyToolTypeID": "namespace:reference-data--SurveyToolType:SomeUniqueSurveyToolTypeID:",
+        "SurveyToolTypeID": "namespace:reference-data--SurveyToolType:MWD%2BSRGM_A001Mc:",
         "ErrorModel": "Example Error Model",
         "IsOverwrite": true,
         "FrequencyMx": 12345.6,
         "SurveySectionExistenceKind": "Actual; Model ; Plan ; Unknown",
-        "Comments": "Example Comments",
-        "SurveyCalculationTypeID": "namespace:reference-data--CalculationMethodType:MinimumCurvature:"
+        "Comments": "Example Comments"
       }
     ],
     "ExtensionProperties": {}

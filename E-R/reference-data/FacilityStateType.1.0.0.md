@@ -6,6 +6,8 @@
 # FacilityStateType 
 A general classification of the functional capability of a constructed object at a point in time.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FacilityStateType:1.0.0`
+* Governance Authorities: None
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema FacilityStateType.1.0.0](../../Authoring/reference-data/FacilityStateType.1.0.0.json)
 * Link to &rarr; [Generated Schema FacilityStateType.1.0.0](../../Generated/reference-data/FacilityStateType.1.0.0.json)
 * Link to &rarr; [Example Record FacilityStateType.1.0.0](../../Examples/reference-data/FacilityStateType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -60,6 +62,25 @@ A general classification of the functional capability of a constructed object at
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for FacilityStateType.1.0.0
+
+
+Status: Published
+
+
+|Name|Description|Code|AttributionAuthority|AttributionPublication|
+|-----|-----|-----|-----|-----|
+|Closed|The phase of the Life Cycle when the well [or facility] is permanently incapable of performing any Role.|Closed|PPDM Well Status and Classification|https://ppdm.org/|
+|Closing|The set of activities of the Life Cycle to make the well or [other facility] permanently incapable of any Role.|Closing|PPDM Well Status and Classification|https://ppdm.org/|
+|Constructing|The approved activities of the Life Cycle prior to operation.|Constructing|PPDM Well Status and Classification|https://ppdm.org/|
+|Operating|The activities of the Life Cycle while the well [or facility] is capable of performing its intended Role. It includes periods where it is temporarily shut in [not active.]|Operating|PPDM Well Status and Classification|https://ppdm.org/|
+|Planning|All the activities of the Life Cycle before construction has commenced. It includes designing a well [or other facility] and obtaining management and regulatory approvals.|Planning|PPDM Well Status and Classification|https://ppdm.org/|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

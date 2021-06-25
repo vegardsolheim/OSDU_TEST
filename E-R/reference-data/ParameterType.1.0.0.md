@@ -6,6 +6,8 @@
 # ParameterType 
 Used to describe the type of parameters.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ParameterType:1.0.0`
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema ParameterType.1.0.0](../../Authoring/reference-data/ParameterType.1.0.0.json)
 * Link to &rarr; [Generated Schema ParameterType.1.0.0](../../Generated/reference-data/ParameterType.1.0.0.json)
 * Link to &rarr; [Example Record ParameterType.1.0.0](../../Examples/reference-data/ParameterType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -73,6 +75,22 @@ Used to describe the type of parameters.
 |data.ParameterTypeMaximumValueQuantity| |number|optional|Parameter Type Maximum Value Quantity|The most commonly used highest number that is used to constrain the values of the Parameter Type.|(No pattern)|(No format)|UOM_via_property:DefaultUnitOfMeasureID|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ParameterTypeMinimumValueQuantity| |number|optional|Parameter Type Minimum Value Quantity|The most commonly used lowest number that is used to constrain the values of the Parameter Type.|(No pattern)|(No format)|UOM_via_property:DefaultUnitOfMeasureID|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for ParameterType.1.0.0
+
+
+Status: Published
+
+
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Permit Number|Permit Number|PermitNumber|OSDU|
+|Slot Name|Slot Name|SlotName|OSDU|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

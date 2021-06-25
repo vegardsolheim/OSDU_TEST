@@ -6,6 +6,7 @@ skinparam class {
     BackgroundColor<<reference-data>> Turquoise
     BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
     BackgroundColor<<ReferenceType>> LightSkyBlue
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
@@ -221,6 +222,8 @@ class "WellActivityProgram" <<master-data>>
    "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
    "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
    "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   "WellboreTrajectory" --> "*" "UnitOfMeasure" : "AvailableTrajectoryStationProperties.StationPropertyUnitID"
+   "WellboreTrajectory" --> "1" "Organisation" : "CompanyID"
    class "GeologicalFormation" <<reference-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
@@ -233,7 +236,7 @@ class "WellActivityProgram" <<master-data>>
    "ActivityPlan" --> "*" "PPFGCurveProbability" : "WellPlanningActivities.RateOfPenetrationStatistics.ProbabilityTypeID"
    class "ActivityLevel" <<reference-data>>
    "ActivityPlan" --> "*" "ActivityLevel" : "WellPlanningActivities.ActivityLevel"
-   "ActivityPlan" *-- "*" "AbstractWellRisk" : "WellPlanningActivities.RisksIDs"
+   "ActivityPlan" *-- "*" "AbstractWellRisk" : "WellPlanningActivities.RiskIDs"
    "WellActivityProgram" --> "*" "Wellbore" : "Phases.WellboreID"
    "WellActivityProgram" *-- "*" "AbstractWellRisk" : "Phases.RiskIDs"
    class "BHARun" <<master-data>>
@@ -291,8 +294,6 @@ class "WellActivityProgram" <<master-data>>
    "PlannedLithology" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "WellPlanningWell" <<master-data>>
    "PlannedLithology" --> "1" "WellPlanningWell" : "WellID"
-   "WellPlanningWell" --> "1" "Well" : "[Side-Car relationship via]\nWellID"
-   "WellPlanningWell" --> "1" "GeoPoliticalEntity" : "BlockID"
    class "WellPlanningWellbore" <<master-data>>
    "PlannedLithology" --> "1" "WellPlanningWellbore" : "WellboreID"
    "WellPlanningWellbore" --> "1" "Wellbore" : "[Side-Car relationship via]\nWellboreID"

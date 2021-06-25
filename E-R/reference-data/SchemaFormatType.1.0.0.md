@@ -6,6 +6,8 @@
 # SchemaFormatType 
 Used to describe the type of schema formats.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SchemaFormatType:1.0.0`
+* Governance Authorities: None
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema SchemaFormatType.1.0.0](../../Authoring/reference-data/SchemaFormatType.1.0.0.json)
 * Link to &rarr; [Generated Schema SchemaFormatType.1.0.0](../../Generated/reference-data/SchemaFormatType.1.0.0.json)
 * Link to &rarr; [Example Record SchemaFormatType.1.0.0](../../Examples/reference-data/SchemaFormatType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -60,6 +62,26 @@ Used to describe the type of schema formats.
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for SchemaFormatType.1.0.0
+
+
+Status: Published
+
+
+|Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
+|-----|-----|-----|-----|-----|-----|-----|
+|CWLS LAS2|LAS 2|Log ASCII Standard version 2.0|CWLS LAS2|CWLS|https://www.cwls.org/wp-content/uploads/2014/09/LAS_20_Update_Jan2014.pdf|2014-01-01 00:00:00|
+|CWLS LAS3|LAS 3|Log ASCII Standard version 3.0|CWLS LAS3|CWLS|https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf|June-01-01|
+|IOGP P1/11|P1/11|Seismic line navigation format P1/11.|IOGP P1/11|IOGP|https://www.iogp.org/bookstore/product/ogp-p111-geophysical-position-data-exchange-format/|2012-11-01 00:00:00|
+|IOGP P6/11|P6/11|Seismic bin grid exchange format.|IOGP P6/11|IOGP|https://www.iogp.org/bookstore/product/ogp-p611-seismic-bin-grid-data-exchange-format/|2017-07-01 00:00:00|
+|UKOOA P1/84|P1/84|Seismic line navigation format P1/84.|UKOOA P1/84|UKOOA|https://32zn56499nov99m251h4e9t8-wpengine.netdna-ssl.com/wp-content/uploads/2016/12/UKOOA_P184.pdf|-|
+|UKOOA P1/90|P1/90|Seismic line navigation format P1/90.|UKOOA P1/90|UKOOA|https://www.iogp.org/wp-content/uploads/2016/12/P1.pdf|1990-06-28 00:00:00|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

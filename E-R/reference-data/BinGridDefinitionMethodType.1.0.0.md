@@ -6,6 +6,8 @@
 # BinGridDefinitionMethodType 
 Mathematical model describing generation of nodes for a regular grid.  Either 4 corner points using perspective transformation or P6 for origin and direction using affine operation.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BinGridDefinitionMethodType:1.0.0`
+* Governance Authorities: OSDU
+* Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema BinGridDefinitionMethodType.1.0.0](../../Authoring/reference-data/BinGridDefinitionMethodType.1.0.0.json)
 * Link to &rarr; [Generated Schema BinGridDefinitionMethodType.1.0.0](../../Generated/reference-data/BinGridDefinitionMethodType.1.0.0.json)
 * Link to &rarr; [Example Record BinGridDefinitionMethodType.1.0.0](../../Examples/reference-data/BinGridDefinitionMethodType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -60,6 +62,22 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for BinGridDefinitionMethodType.1.0.0
+
+
+Status: Published
+
+
+|Name|Description|Code|
+|-----|-----|-----|
+|4 Corner Points|Grid defined in metadata by ABCD properties.|4Corner|
+|P6|Grid defined in metadata by SEG P6 properties.|P6|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

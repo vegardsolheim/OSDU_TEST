@@ -36,9 +36,6 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "HoleSections[].Size",
-        "HoleSections[].MeasuredDepthTop",
-        "HoleSections[].MeasuredDepthBase",
         "InstalledTubulars[].MeasuredDepthTop",
         "InstalledTubulars[].MeasuredDepthBase",
         "InstalledTubulars[].MeasuredDepthErrorTop",
@@ -161,19 +158,9 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "WellID": "namespace:master-data--WellPlanningWell:SomeUniqueWellPlanningWellID:",
-    "WellboreID": "namespace:master-data--WellPlanningWellbore:SomeUniqueWellPlanningWellboreID:",
-    "HoleSections": [
-      {
-        "Name": "Example Name",
-        "Size": 12345.6,
-        "Comment": "Example Comment",
-        "MeasuredDepthTop": 12345.6,
-        "MeasuredDepthBase": 12345.6,
-        "BHARunIDs": [
-          "namespace:master-data--BHARun:SomeUniqueBHARunID:"
-        ]
-      }
+    "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
+    "HoleSectionIDs": [
+      "namespace:master-data--HoleSection:SomeUniqueHoleSectionID:"
     ],
     "InstalledTubulars": [
       {
@@ -181,8 +168,7 @@
         "MeasuredDepthBase": 12345.6,
         "MeasuredDepthErrorTop": 12345.6,
         "MeasuredDepthErrorBase": 12345.6,
-        "TubularAssemblyID": "namespace:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-        "TubularDesignID": "Example Tubular Design Identifier"
+        "TubularAssemblyID": "namespace:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
       }
     ],
     "ExtensionProperties": {}

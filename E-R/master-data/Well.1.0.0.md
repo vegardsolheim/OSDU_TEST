@@ -6,6 +6,7 @@
 # Well 
 The origin of a set of wellbores.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Well:1.0.0`
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema Well.1.0.0](../../Authoring/master-data/Well.1.0.0.json)
 * Link to &rarr; [Generated Schema Well.1.0.0](../../Generated/master-data/Well.1.0.0.json)
 * Link to &rarr; [Example Record Well.1.0.0](../../Examples/master-data/Well.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -146,7 +147,6 @@ The origin of a set of wellbores.
 | Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | WellID | one |
-| Side-Car extension | [WellPlanningWell.1.0.0](WellPlanningWell.1.0.0.md) | WellID | one |
 | Referred to by | [Wellbore.1.0.0](Wellbore.1.0.0.md) | WellID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

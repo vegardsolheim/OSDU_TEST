@@ -146,7 +146,7 @@
           "type": "string",
           "title": "Type",
           "description": "The type of well activity program. The default value for this is \"Primary\" (For example, they may have  \"primary\" program and \"backup\" programs)",
-          "example": "\"Primary\", \"Backup\"",
+          "example": "namespace:reference-data--WellActivityProgramType:Primary:",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "evergreen",

@@ -6,6 +6,8 @@
 # SeismicStackingType 
 Class of trace stacking state - the dimension stacked along, like partial (offset), full, angle, azimuth.  May be qualified with range indicator such as Near, Mid, Far.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicStackingType:1.0.0`
+* Governance Authorities: None
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema SeismicStackingType.1.0.0](../../Authoring/reference-data/SeismicStackingType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicStackingType.1.0.0](../../Generated/reference-data/SeismicStackingType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicStackingType.1.0.0](../../Examples/reference-data/SeismicStackingType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -60,6 +62,27 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for SeismicStackingType.1.0.0
+
+
+Status: Published
+
+
+|Name|Description|Code|
+|-----|-----|-----|
+|Diversity Stack|Traces are summed using diversity algorithm (weighting by inverse energy level)|DivStk|
+|Full Stack|All traces in depth point gather are summed|Stk|
+|Median Stack|Trace average of gather based on median rather than mean|MedStk|
+|Partial Stack - Angle|A limited range of traces in depth point gather - defined by incident angle - are summed|AngStk|
+|Partial Stack - Azimuth|A limited range of traces in depth point gather - defined by shot-receiver azimuth - are summed|AzmStk|
+|Partial Stack - Offset|A limited range of traces in depth point gather - defined by shot-receiver offset - are summed|OffStk|
+|Partial Stack|A limited range of traces in depth point gather are summed|PartStk|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
