@@ -1,0 +1,146 @@
+import os
+import fnmatch
+import json
+from typing import Union
+
+from Scripts.Constants import Constants
+from Scripts.Logger import Logger
+
+
+class Utility(object):
+    """Utility methods find, load and write JSON files."""
+
+    @staticmethod
+    def find_file(file_name, directory_parts=None, root=os.path.dirname(os.path.abspath(__file__))):
+        """Find a file with a given name in optional sub-path components and root"""
+        if directory_parts is None:
+            directory_parts = []
+        path = Utility.__get_root_path(root)
+        for part in directory_parts:
+            path = os.path.join(path, part)
+        for root, dirs, files in os.walk(path):
+            for one_file in fnmatch.filter(files, file_name):
+                return os.path.join(root, one_file)
+        return None
+
+    @staticmethod
+    def find_files(directory_parts=None, root=os.path.dirname(os.path.abspath(__file__)), search_expression='*.json'):
+        """Find all JSON files in optional sub-path components and root"""
+        found = list()
+        if directory_parts is None:
+            directory_parts = []
+        path = Utility.__get_root_path(root)
+        for part in directory_parts:
+            path = os.path.join(path, part)
+        for root, dirs, files in os.walk(path):
+            for one_file in fnmatch.filter(files, search_expression):
+                found.append(os.path.join(root, one_file))
+        return found
+
+    @staticmethod
+    def __get_root_path(root):
+        if os.path.isfile(root):
+            path = os.path.abspath(os.path.dirname(root))
+        else:
+            path = root
+        return path
+
+    @staticmethod
+    def load_json(path):
+        """Load a JSON file given as path"""
+        try:
+            with open(path, "r", encoding=Constants.UTF8) as text_file:
+                j_obj = json.load(text_file)
+            return j_obj
+        except json.decoder.JSONDecodeError as err:
+            Logger.error_abort('Error loading JSON {}: {}.'.format(path, str(err)))
+
+    @staticmethod
+    def save_json(schema, path, sort_keys=False):
+        """Save a JSON schema to a file given as path"""
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
+            json.dump(schema, text_file, sort_keys=sort_keys, indent=2)
+
+    @staticmethod
+    def get_relative_path(path, base_path=Constants.SCHEMA_ROOT):
+        """Given a base_path, obtain a relative path"""
+        return os.path.relpath(path, base_path)
+
+    @staticmethod
+    def get_target_path(path, top_path, sub_folder=None):
+        rel_path = Utility.get_relative_path(path)
+        parts = rel_path.split(os.sep)
+        parts[0] = os.path.abspath(top_path)
+        if sub_folder is not None:
+            parts[0] = os.path.join(parts[0], sub_folder)
+        target = os.path.join(*parts)
+        return target
+
+    @staticmethod
+    def get_authoring_path(name: str, exit_on_error=True) -> Union[str, None]:
+        return Utility.__get_path_given_a_folder(name, Constants.AUTHORING_FOLDER, exit_on_error)
+
+    @staticmethod
+    def get_generated_path(name, exit_on_error=True) -> Union[str, None]:
+        return Utility.__get_path_given_a_folder(name, Constants.GENERATED_FOLDER, exit_on_error)
+
+    @staticmethod
+    def __get_path_given_a_folder(name: str, folder_path: list, exit_on_error) -> Union[str, None]:
+        if name is None:
+            return None
+        name = Utility.make_json_extension(name)
+        path = Utility.find_file(name, folder_path, Constants.SCHEMA_ROOT)
+        if path is None and exit_on_error:
+            Logger.error_abort('Error no file for entity with name {} found.'.format(name))
+        return path
+
+    @staticmethod
+    def make_json_extension(name: str):
+        if name.endswith('[]'):
+            name = name.replace('[]', '')
+        name = name.replace(Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX, Constants.WILDCARD)  # set back to *
+        if not name.endswith(Constants.JSON_EXTENSION):
+            if name.count('.') >= 3:
+                name += Constants.JSON_EXTENSION
+            else:
+                name += '.*' + Constants.JSON_EXTENSION
+        return name
+
+    @staticmethod
+    def get_template_path(name, script=False, ignore_extension=False):
+        if not name.endswith(Constants.JSON_EXTENSION) and not ignore_extension:
+            name += Constants.JSON_EXTENSION
+        if script:
+            dir_parts = Constants.SCRIPTS_TEMPLATES_FOLDER
+        else:
+            dir_parts = Constants.TEMPLATES_FOLDER
+        path = Utility.find_file(name, directory_parts=dir_parts, root=Constants.SCHEMA_ROOT)
+        if path is None:
+            Logger.error_abort('Error no file for template {} found.'.format(name))
+        return path
+
+    @staticmethod
+    def assert_semantic_version_number(version):
+        if isinstance(version, str):
+            parts = version.split('.')
+            if len(parts) == 3:
+                try:
+                    for part in parts:
+                        int(part)
+                    return True
+                except ValueError:
+                    pass
+        return False
+
+    @staticmethod
+    def make_md_path(path):
+        path = Utility.get_target_path(path, Constants.ER_FOLDER[0])
+        path = path.replace(Constants.JSON_EXTENSION, '.md')
+        return path
+
+    @staticmethod
+    def save_md(lines, path):
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding='utf-8') as text_file:
+            text_file.writelines('\n'.join(lines))
