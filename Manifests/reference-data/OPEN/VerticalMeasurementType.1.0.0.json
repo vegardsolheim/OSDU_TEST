@@ -25,8 +25,7 @@
         "Description": "The depth of the point the well was plugged back to when setting the casing or completing the well. [Source:PPDM]",
         "Code": "PBD",
         "AttributionAuthority": "OSDU",
-        "ID": "PBD",
-        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
       }
     },
     {
@@ -53,8 +52,7 @@
         "Description": "Total Depth",
         "Code": "TD",
         "AttributionAuthority": "OSDU",
-        "ID": "TD",
-        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
       }
     },
     {
@@ -78,11 +76,10 @@
       },
       "data": {
         "Name": "Kelly Bushing",
-        "Description": "Position on along wellbore corresponding to rig's kelly bushing.",
+        "Description": "Position along wellbore corresponding to rig's kelly bushing.",
         "Code": "KB",
         "AttributionAuthority": "OSDU",
-        "ID": "KB",
-        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
       }
     },
     {
@@ -106,11 +103,10 @@
       },
       "data": {
         "Name": "Rotary Table",
-        "Description": "Position on along wellbore corresponding to rig's rotary table.",
+        "Description": "Position along wellbore corresponding to rig's rotary table.",
         "Code": "RT",
         "AttributionAuthority": "OSDU",
-        "ID": "RT",
-        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
       }
     },
     {
@@ -134,11 +130,10 @@
       },
       "data": {
         "Name": "Drill Floor",
-        "Description": "Position on along wellbore corresponding to rig's drill floor.",
+        "Description": "Position along wellbore corresponding to rig's drill floor.",
         "Code": "DF",
         "AttributionAuthority": "OSDU",
-        "ID": "DF",
-        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
       }
     },
     {
@@ -162,11 +157,10 @@
       },
       "data": {
         "Name": "Mudline",
-        "Description": "Position on along wellbore corresponding to seabed.",
+        "Description": "Position along wellbore corresponding to seabed.",
         "Code": "MLS",
         "AttributionAuthority": "OSDU",
-        "ID": "MLS",
-        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
       }
     },
     {
@@ -190,11 +184,10 @@
       },
       "data": {
         "Name": "Mean Sea Level",
-        "Description": "Position on along wellbore corresponding to mean local sea level.",
+        "Description": "Position along wellbore corresponding to mean local sea level.",
         "Code": "MSL",
         "AttributionAuthority": "OSDU",
-        "ID": "MSL",
-        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
       }
     },
     {
@@ -218,11 +211,10 @@
       },
       "data": {
         "Name": "Lowest Astronomical Tide",
-        "Description": "Position on along wellbore corresponding to average low tide sea level.",
+        "Description": "Position along wellbore corresponding to average low tide sea level.",
         "Code": "LAT",
         "AttributionAuthority": "OSDU",
-        "ID": "LAT",
-        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
       }
     },
     {
@@ -246,11 +238,18 @@
       },
       "data": {
         "Name": "Ground Level",
-        "Description": "Position on along wellbore corresponding to onshore surface of ground.",
+        "NameAlias": [
+          {
+            "AliasName": "GL"
+          },
+          {
+            "AliasName": "GRL"
+          }
+        ],
+        "Description": "Position along wellbore corresponding to onshore surface of ground.",
         "Code": "GR",
         "AttributionAuthority": "OSDU",
-        "ID": "GR",
-        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
       }
     },
     {
@@ -274,11 +273,10 @@
       },
       "data": {
         "Name": "Casing Flange",
-        "Description": "Position on along wellbore corresponding to well head's casing flange.",
+        "Description": "Position along wellbore corresponding to well head's casing flange.",
         "Code": "CF",
         "AttributionAuthority": "OSDU",
-        "ID": "CF",
-        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
       }
     },
     {
@@ -302,11 +300,10 @@
       },
       "data": {
         "Name": "Tubing Head",
-        "Description": "Position on along wellbore corresponding to well head's tubing flange.",
+        "Description": "Position along wellbore corresponding to well head's tubing flange.",
         "Code": "TH",
         "AttributionAuthority": "OSDU",
-        "ID": "TH",
-        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
       }
     },
     {
@@ -330,11 +327,10 @@
       },
       "data": {
         "Name": "Ellipsoid Surface",
-        "Description": "Position on along wellbore corresponding to geodetic vertical origin.",
+        "Description": "Position along wellbore corresponding to geodetic vertical origin.",
         "Code": "ES",
         "AttributionAuthority": "OSDU",
-        "ID": "ES",
-        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
       }
     },
     {
@@ -358,11 +354,10 @@
       },
       "data": {
         "Name": "Fluid Contact Surface",
-        "Description": "Position on along wellbore corresponding to top of fluid in wellbore.",
+        "Description": "Position along wellbore corresponding to top of fluid in wellbore.",
         "Code": "FCS",
         "AttributionAuthority": "OSDU",
-        "ID": "FCS",
-        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
       }
     },
     {
@@ -386,11 +381,10 @@
       },
       "data": {
         "Name": "Kick Off Point",
-        "Description": "Position on along wellbore corresponding to intersection with parent wellbore.",
+        "Description": "KOP: Position along a wellbore where directional drilling operations begin in order to deviate the wellbore. These operations may result in a deviated portion of a single wellbore (such as vertical transitioning to lateral), or they may result in a new side-track wellbore. In the case that a side-track is created, KOP is captured on the parent wellbore, and a separate vertical measurement, Tie-In Point (TIP) is captured on the side-track Wellbore record.",
         "Code": "KOP",
         "AttributionAuthority": "OSDU",
-        "ID": "KOP",
-        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
       }
     },
     {
@@ -417,8 +411,7 @@
         "Description": "Also known as a swab valve. This is the uppermost valve on the vertical bore of the christmas tree above the flowing outlet, and is sometimes used as a reference point for wellbore measurements.",
         "Code": "CV",
         "AttributionAuthority": "OSDU",
-        "ID": "CV",
-        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
       }
     },
     {
@@ -445,8 +438,466 @@
         "Description": "Position measured from an arbitrary point ",
         "Code": "AP",
         "AttributionAuthority": "OSDU",
-        "ID": "AP",
-        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:SRD",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Seismic Reference Datum",
+        "Description": "The elevation where seismic travel time zero is located. Usually a planar surface to which corrections are made and on which sources and receivers are assumed to lie to minimize the effects of topography and near-surface zones of low velocity.",
+        "Code": "SRD",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:BH",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Braden Head Spool",
+        "Description": "The function of the installed braden head on a well serving as origin for position measurements along a wellbore.",
+        "Code": "BH",
+        "AttributionAuthority": "SDU",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CH",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Casing Head Spool",
+        "Description": "The function of the installed casing head on a well serving as origin for position measurements along a wellbore.",
+        "Code": "CH",
+        "AttributionAuthority": "SDU",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CB",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Center Line Braden Head Outlet",
+        "Description": "Center line braden head outlet.",
+        "Code": "CB",
+        "AttributionAuthority": "SDU",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CO",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Conductor",
+        "Description": "The point where the wellbore meets the conductor.",
+        "Code": "CO",
+        "AttributionAuthority": "SDU",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:MT",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drilling Floor Mat",
+        "Description": "The point where the wellbore meets the drilling floor mat.",
+        "Code": "MT",
+        "AttributionAuthority": "SDU",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:EST",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Estimated Elevation",
+        "Description": "A wellbore with a depth reference point of type EST tells that there exists a common depth reference mark/point on the casing hardware of the well, to which measured depth values in the wellbore can be zero-ed.  The  height of that depth reference mark, above the regional datum,  is however not exactly known, but a good estimate is given.",
+        "Code": "EST",
+        "AttributionAuthority": "SDU",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:GL",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ground Level",
+        "Description": "The earth's surface where the drillstring enters the ground. This reference point is not appropriate for an offshore well.",
+        "Code": "GL",
+        "AttributionAuthority": "SDU",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:GM",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ground Mat",
+        "Description": "The function of the installed ground mat for the drilling rig serving as origin for position measurements along a wellbore.",
+        "Code": "GM",
+        "AttributionAuthority": "SDU",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:PT",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pipe Top",
+        "Description": "The top of the wellbore pipe.",
+        "Code": "PT",
+        "AttributionAuthority": "SDU",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:BR",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rig Bracing",
+        "Description": "Point in wellbore where the wellbore meets the rig bracing.",
+        "Code": "BR",
+        "AttributionAuthority": "SDU",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:RF",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rig Floor",
+        "Description": "The point where the wellbore meets the rig floor.",
+        "Code": "RF",
+        "AttributionAuthority": "SDU",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:RB",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rotary Bushing",
+        "Description": "The point where the wellbore meets the rig bracing.",
+        "Code": "RB",
+        "AttributionAuthority": "SDU",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:SF",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sea Floor",
+        "Description": "The point in a wellbore where the wellbore intersects the sea floor. This is sometimes used as a reference point for wellbore measurements.",
+        "Code": "SF",
+        "AttributionAuthority": "SDU",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TBF",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Top Bottom Flange",
+        "Description": "The top point of the bottom flange.",
+        "Code": "TBF",
+        "AttributionAuthority": "SDU",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TC",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Top Cellar",
+        "Description": "Depth Reference point for an onshore wellbore where the top cellar surface intersects the wellbore. ",
+        "Code": "TC",
+        "AttributionAuthority": "SDU",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TIP",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tie In Point",
+        "Description": "TIP: Position along the side-tracked wellbore where the side-tracked wellbore ties into its parent wellbore. A separate vertical measurement, Kick Off Point (KOP), is recorded on the parent wellbore.",
+        "Code": "TIP",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
       }
     }
   ]

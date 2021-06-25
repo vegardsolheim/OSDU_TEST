@@ -29,8 +29,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 971,
         "CurrencySymbolText": "\u060b",
-        "ID": "AFN",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -61,8 +60,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 978,
         "CurrencySymbolText": "\u20ac",
-        "ID": "EUR",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -93,8 +91,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 8,
         "CurrencySymbolText": "L",
-        "ID": "ALL",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -125,8 +122,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 12,
         "CurrencySymbolText": "\u062f.\u062c",
-        "ID": "DZD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -157,8 +153,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 840,
         "CurrencySymbolText": "$",
-        "ID": "USD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -189,8 +184,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 973,
         "CurrencySymbolText": "Kz",
-        "ID": "AOA",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -221,8 +215,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 951,
         "CurrencySymbolText": "$",
-        "ID": "XCD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -253,8 +246,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 32,
         "CurrencySymbolText": "$",
-        "ID": "ARS",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -285,8 +277,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 51,
         "CurrencySymbolText": "\u0564\u0580.",
-        "ID": "AMD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -317,8 +308,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 533,
         "CurrencySymbolText": "\u0192",
-        "ID": "AWG",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -349,8 +339,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 36,
         "CurrencySymbolText": "$",
-        "ID": "AUD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -381,8 +370,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 944,
         "CurrencySymbolText": "m",
-        "ID": "AZN",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -413,8 +401,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 44,
         "CurrencySymbolText": "$",
-        "ID": "BSD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -445,8 +432,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 48,
         "CurrencySymbolText": ".\u062f.\u0628",
-        "ID": "BHD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -477,8 +463,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 50,
         "CurrencySymbolText": "\u09f3",
-        "ID": "BDT",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -509,8 +494,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 52,
         "CurrencySymbolText": "$",
-        "ID": "BBD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -541,8 +525,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 933,
         "CurrencySymbolText": "Br",
-        "ID": "BYN",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -573,8 +556,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 84,
         "CurrencySymbolText": "$",
-        "ID": "BZD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -605,8 +587,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 952,
         "CurrencySymbolText": "Fr",
-        "ID": "XOF",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -637,8 +618,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 60,
         "CurrencySymbolText": "$",
-        "ID": "BMD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -669,8 +649,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 356,
         "CurrencySymbolText": "\u20b9",
-        "ID": "INR",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -701,8 +680,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 64,
         "CurrencySymbolText": "Nu.",
-        "ID": "BTN",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -733,8 +711,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 68,
         "CurrencySymbolText": "Bs.",
-        "ID": "BOB",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -764,8 +741,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 984,
-        "ID": "BOV",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -796,8 +772,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 977,
         "CurrencySymbolText": "\u041a\u041c",
-        "ID": "BAM",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -828,8 +803,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 72,
         "CurrencySymbolText": "P",
-        "ID": "BWP",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -860,8 +834,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 578,
         "CurrencySymbolText": "kr",
-        "ID": "NOK",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -892,8 +865,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 986,
         "CurrencySymbolText": "R$",
-        "ID": "BRL",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -924,8 +896,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 96,
         "CurrencySymbolText": "$",
-        "ID": "BND",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -956,8 +927,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 975,
         "CurrencySymbolText": "\u043b\u0432",
-        "ID": "BGN",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -988,8 +958,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 108,
         "CurrencySymbolText": "Fr",
-        "ID": "BIF",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1020,8 +989,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 132,
         "CurrencySymbolText": "Esc or $",
-        "ID": "CVE",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1052,8 +1020,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 116,
         "CurrencySymbolText": "\u17db",
-        "ID": "KHR",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1084,8 +1051,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 950,
         "CurrencySymbolText": "Fr",
-        "ID": "XAF",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1116,8 +1082,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 124,
         "CurrencySymbolText": "$",
-        "ID": "CAD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1148,8 +1113,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 136,
         "CurrencySymbolText": "$",
-        "ID": "KYD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1180,8 +1144,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 152,
         "CurrencySymbolText": "$",
-        "ID": "CLP",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1211,8 +1174,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 990,
-        "ID": "CLF",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1243,8 +1205,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 156,
         "CurrencySymbolText": "\u00a5",
-        "ID": "CNY",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1275,8 +1236,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 170,
         "CurrencySymbolText": "$",
-        "ID": "COP",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1306,8 +1266,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 970,
-        "ID": "COU",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1338,8 +1297,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 174,
         "CurrencySymbolText": "Fr",
-        "ID": "KMF",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1370,8 +1328,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 976,
         "CurrencySymbolText": "Fr",
-        "ID": "CDF",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1402,8 +1359,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 554,
         "CurrencySymbolText": "$",
-        "ID": "NZD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1434,8 +1390,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 188,
         "CurrencySymbolText": "\u20a1",
-        "ID": "CRC",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1466,8 +1421,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 191,
         "CurrencySymbolText": "kn",
-        "ID": "HRK",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1498,8 +1452,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 192,
         "CurrencySymbolText": "$",
-        "ID": "CUP",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1530,8 +1483,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 931,
         "CurrencySymbolText": "$",
-        "ID": "CUC",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1562,8 +1514,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 532,
         "CurrencySymbolText": "\u0192",
-        "ID": "ANG",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1594,8 +1545,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 203,
         "CurrencySymbolText": "K\u010d",
-        "ID": "CZK",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1626,8 +1576,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 208,
         "CurrencySymbolText": "kr",
-        "ID": "DKK",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1658,8 +1607,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 262,
         "CurrencySymbolText": "Fr",
-        "ID": "DJF",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1690,8 +1638,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 214,
         "CurrencySymbolText": "$",
-        "ID": "DOP",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1722,8 +1669,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 818,
         "CurrencySymbolText": "\u062c.\u0645",
-        "ID": "EGP",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1754,8 +1700,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 222,
         "CurrencySymbolText": "\u20a1",
-        "ID": "SVC",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1786,8 +1731,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 232,
         "CurrencySymbolText": "Nfk",
-        "ID": "ERN",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1818,8 +1762,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 748,
         "CurrencySymbolText": "L",
-        "ID": "SZL",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1850,8 +1793,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 230,
         "CurrencySymbolText": "Br",
-        "ID": "ETB",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1882,8 +1824,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 238,
         "CurrencySymbolText": "\u00a3",
-        "ID": "FKP",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1914,8 +1855,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 242,
         "CurrencySymbolText": "$",
-        "ID": "FJD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1946,8 +1886,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 953,
         "CurrencySymbolText": "Fr",
-        "ID": "XPF",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -1978,8 +1917,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 270,
         "CurrencySymbolText": "D",
-        "ID": "GMD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2010,8 +1948,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 981,
         "CurrencySymbolText": "\u10da",
-        "ID": "GEL",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2042,8 +1979,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 936,
         "CurrencySymbolText": "\u20b5",
-        "ID": "GHS",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2074,8 +2010,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 292,
         "CurrencySymbolText": "\u00a3",
-        "ID": "GIP",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2106,8 +2041,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 320,
         "CurrencySymbolText": "Q",
-        "ID": "GTQ",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2138,8 +2072,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 826,
         "CurrencySymbolText": "\u00a3",
-        "ID": "GBP",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2170,8 +2103,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 324,
         "CurrencySymbolText": "Fr",
-        "ID": "GNF",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2202,8 +2134,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 328,
         "CurrencySymbolText": "$",
-        "ID": "GYD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2234,8 +2165,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 332,
         "CurrencySymbolText": "G",
-        "ID": "HTG",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2266,8 +2196,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 340,
         "CurrencySymbolText": "L",
-        "ID": "HNL",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2298,8 +2227,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 344,
         "CurrencySymbolText": "$",
-        "ID": "HKD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2330,8 +2258,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 348,
         "CurrencySymbolText": "Ft",
-        "ID": "HUF",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2362,8 +2289,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 352,
         "CurrencySymbolText": "kr",
-        "ID": "ISK",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2394,8 +2320,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 360,
         "CurrencySymbolText": "Rp",
-        "ID": "IDR",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2425,8 +2350,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 960,
-        "ID": "XDR",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2457,8 +2381,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 364,
         "CurrencySymbolText": "\ufdfc",
-        "ID": "IRR",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2489,8 +2412,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 368,
         "CurrencySymbolText": "\u0639.\u062f",
-        "ID": "IQD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2521,8 +2443,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 376,
         "CurrencySymbolText": "\u20aa",
-        "ID": "ILS",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2553,8 +2474,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 388,
         "CurrencySymbolText": "$",
-        "ID": "JMD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2585,8 +2505,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 392,
         "CurrencySymbolText": "\u00a5",
-        "ID": "JPY",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2617,8 +2536,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 400,
         "CurrencySymbolText": "\u062f.\u0627",
-        "ID": "JOD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2649,8 +2567,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 398,
         "CurrencySymbolText": "\u20b8",
-        "ID": "KZT",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2681,8 +2598,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 404,
         "CurrencySymbolText": "Sh",
-        "ID": "KES",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2713,8 +2629,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 408,
         "CurrencySymbolText": "\u20a9",
-        "ID": "KPW",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2745,8 +2660,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 410,
         "CurrencySymbolText": "\u20a9",
-        "ID": "KRW",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2777,8 +2691,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 414,
         "CurrencySymbolText": "\u062f.\u0643",
-        "ID": "KWD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2809,8 +2722,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 417,
         "CurrencySymbolText": "\u043b\u0432",
-        "ID": "KGS",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2841,8 +2753,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 418,
         "CurrencySymbolText": "\u20ad",
-        "ID": "LAK",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2873,8 +2784,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 422,
         "CurrencySymbolText": "\u0644.\u0644",
-        "ID": "LBP",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2905,8 +2815,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 426,
         "CurrencySymbolText": "L",
-        "ID": "LSL",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2937,8 +2846,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 710,
         "CurrencySymbolText": "R",
-        "ID": "ZAR",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2969,8 +2877,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 430,
         "CurrencySymbolText": "$",
-        "ID": "LRD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3001,8 +2908,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 434,
         "CurrencySymbolText": "\u0644.\u062f",
-        "ID": "LYD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3033,8 +2939,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 756,
         "CurrencySymbolText": "Fr",
-        "ID": "CHF",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3065,8 +2970,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 446,
         "CurrencySymbolText": "P",
-        "ID": "MOP",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3097,8 +3001,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 807,
         "CurrencySymbolText": "\u0434\u0435\u043d",
-        "ID": "MKD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3129,8 +3032,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 969,
         "CurrencySymbolText": "Ar",
-        "ID": "MGA",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3161,8 +3063,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 454,
         "CurrencySymbolText": "MK",
-        "ID": "MWK",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3193,8 +3094,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 458,
         "CurrencySymbolText": "RM",
-        "ID": "MYR",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3225,8 +3125,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 462,
         "CurrencySymbolText": ".\u0783",
-        "ID": "MVR",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3257,8 +3156,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 929,
         "CurrencySymbolText": "UM",
-        "ID": "MRU",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3289,8 +3187,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 480,
         "CurrencySymbolText": "\u20a8",
-        "ID": "MUR",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3320,8 +3217,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 965,
-        "ID": "XUA",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3352,8 +3248,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 484,
         "CurrencySymbolText": "$",
-        "ID": "MXN",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3383,8 +3278,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 979,
-        "ID": "MXV",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3415,8 +3309,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 498,
         "CurrencySymbolText": "L",
-        "ID": "MDL",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3447,8 +3340,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 496,
         "CurrencySymbolText": "\u20ae",
-        "ID": "MNT",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3479,8 +3371,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 504,
         "CurrencySymbolText": "\u062f.\u0645.",
-        "ID": "MAD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3511,8 +3402,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 943,
         "CurrencySymbolText": "MT",
-        "ID": "MZN",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3543,8 +3433,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 104,
         "CurrencySymbolText": "Ks",
-        "ID": "MMK",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3575,8 +3464,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 516,
         "CurrencySymbolText": "$",
-        "ID": "NAD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3607,8 +3495,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 524,
         "CurrencySymbolText": "\u20a8",
-        "ID": "NPR",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3639,8 +3526,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 558,
         "CurrencySymbolText": "C$",
-        "ID": "NIO",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3671,8 +3557,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 566,
         "CurrencySymbolText": "\u20a6",
-        "ID": "NGN",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3703,8 +3588,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 512,
         "CurrencySymbolText": "\u0631.\u0639.",
-        "ID": "OMR",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3735,8 +3619,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 586,
         "CurrencySymbolText": "\u20a8",
-        "ID": "PKR",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3767,8 +3650,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 590,
         "CurrencySymbolText": "B/.",
-        "ID": "PAB",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3799,8 +3681,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 598,
         "CurrencySymbolText": "K",
-        "ID": "PGK",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3831,8 +3712,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 600,
         "CurrencySymbolText": "\u20b2",
-        "ID": "PYG",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3863,8 +3743,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 604,
         "CurrencySymbolText": "S/.",
-        "ID": "PEN",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3895,8 +3774,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 608,
         "CurrencySymbolText": "\u20b1",
-        "ID": "PHP",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3927,8 +3805,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 985,
         "CurrencySymbolText": "z\u0142",
-        "ID": "PLN",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3959,8 +3836,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 634,
         "CurrencySymbolText": "\u0631.\u0642",
-        "ID": "QAR",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -3991,8 +3867,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 946,
         "CurrencySymbolText": "L",
-        "ID": "RON",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4023,8 +3898,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 643,
         "CurrencySymbolText": "\u0440\u0443\u0431.",
-        "ID": "RUB",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4055,8 +3929,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 646,
         "CurrencySymbolText": "Fr",
-        "ID": "RWF",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4087,8 +3960,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 654,
         "CurrencySymbolText": "\u00a3",
-        "ID": "SHP",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4119,8 +3991,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 882,
         "CurrencySymbolText": "T",
-        "ID": "WST",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4151,8 +4022,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 930,
         "CurrencySymbolText": "Db",
-        "ID": "STN",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4183,8 +4053,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 682,
         "CurrencySymbolText": "\u0631.\u0633",
-        "ID": "SAR",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4215,8 +4084,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 941,
         "CurrencySymbolText": "\u0434\u0438\u043d.",
-        "ID": "RSD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4247,8 +4115,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 690,
         "CurrencySymbolText": "\u20a8",
-        "ID": "SCR",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4279,8 +4146,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 694,
         "CurrencySymbolText": "Le",
-        "ID": "SLL",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4311,8 +4177,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 702,
         "CurrencySymbolText": "$",
-        "ID": "SGD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4342,8 +4207,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 994,
-        "ID": "XSU",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4374,8 +4238,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 90,
         "CurrencySymbolText": "$",
-        "ID": "SBD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4406,8 +4269,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 706,
         "CurrencySymbolText": "Sh",
-        "ID": "SOS",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4438,8 +4300,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 728,
         "CurrencySymbolText": "\u00a3",
-        "ID": "SSP",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4470,8 +4331,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 144,
         "CurrencySymbolText": "Rs",
-        "ID": "LKR",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4502,8 +4362,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 938,
         "CurrencySymbolText": "\u00a3",
-        "ID": "SDG",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4534,8 +4393,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 968,
         "CurrencySymbolText": "$",
-        "ID": "SRD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4566,8 +4424,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 752,
         "CurrencySymbolText": "kr",
-        "ID": "SEK",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4597,8 +4454,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 947,
-        "ID": "CHE",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4628,8 +4484,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 948,
-        "ID": "CHW",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4660,8 +4515,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 760,
         "CurrencySymbolText": "\u0644.\u0633",
-        "ID": "SYP",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4692,8 +4546,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 901,
         "CurrencySymbolText": "$",
-        "ID": "TWD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4724,8 +4577,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 972,
         "CurrencySymbolText": "\u0405\u041c",
-        "ID": "TJS",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4756,8 +4608,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 834,
         "CurrencySymbolText": "Sh",
-        "ID": "TZS",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4788,8 +4639,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 764,
         "CurrencySymbolText": "\u0e3f",
-        "ID": "THB",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4820,8 +4670,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 776,
         "CurrencySymbolText": "T$",
-        "ID": "TOP",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4852,8 +4701,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 780,
         "CurrencySymbolText": "$",
-        "ID": "TTD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4884,8 +4732,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 788,
         "CurrencySymbolText": "\u062f.\u062a",
-        "ID": "TND",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4916,8 +4763,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 949,
         "CurrencySymbolText": "NULL",
-        "ID": "TRY",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4948,8 +4794,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 934,
         "CurrencySymbolText": "m",
-        "ID": "TMT",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -4980,8 +4825,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 800,
         "CurrencySymbolText": "Sh",
-        "ID": "UGX",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5012,8 +4856,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 980,
         "CurrencySymbolText": "\u20b4",
-        "ID": "UAH",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5044,8 +4887,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 784,
         "CurrencySymbolText": "\u062f.\u0625",
-        "ID": "AED",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5075,8 +4917,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 997,
-        "ID": "USN",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5107,8 +4948,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 858,
         "CurrencySymbolText": "$",
-        "ID": "UYU",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5138,8 +4978,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 940,
-        "ID": "UYI",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5169,8 +5008,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 927,
-        "ID": "UYW",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5201,8 +5039,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 860,
         "CurrencySymbolText": "\u043b\u0432",
-        "ID": "UZS",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5233,8 +5070,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 548,
         "CurrencySymbolText": "Vt",
-        "ID": "VUV",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5264,8 +5100,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 928,
-        "ID": "VES",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5296,8 +5131,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 704,
         "CurrencySymbolText": "\u20ab",
-        "ID": "VND",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5328,8 +5162,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 886,
         "CurrencySymbolText": "\ufdfc",
-        "ID": "YER",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5360,8 +5193,7 @@
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 967,
         "CurrencySymbolText": "ZK",
-        "ID": "ZMW",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5391,8 +5223,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 932,
-        "ID": "ZWL",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5422,8 +5253,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 955,
-        "ID": "XBA",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5453,8 +5283,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 956,
-        "ID": "XBB",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5484,8 +5313,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 957,
-        "ID": "XBC",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5515,8 +5343,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 958,
-        "ID": "XBD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5546,8 +5373,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 963,
-        "ID": "XTS",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5577,8 +5403,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 999,
-        "ID": "XXX",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5608,8 +5433,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 959,
-        "ID": "XAU",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5639,8 +5463,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 964,
-        "ID": "XPD",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5670,8 +5493,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 962,
-        "ID": "XPT",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -5701,8 +5523,7 @@
         "AttributionPublication": "List one: Currency, fund and precious metal codes",
         "AttributionRevision": "Published: 2018-08-29 00:00:00",
         "CurrencyCodeNumericNumber": 961,
-        "ID": "XAG",
-        "Source": "Workbook Authoring/Currency.1.0.0.xlsx; commit SHA 1e920776."
+        "Source": "Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

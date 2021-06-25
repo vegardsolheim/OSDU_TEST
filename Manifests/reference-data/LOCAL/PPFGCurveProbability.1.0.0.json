@@ -24,9 +24,8 @@
         "Name": "Most Likely",
         "Description": "Most Likely scenario estimated curve resulting the the Monte Carlo Analysis",
         "AttributionAuthority": "OSDU",
-        "ID": "Most%20Likely",
         "Code": "Most Likely",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -52,9 +51,8 @@
         "Name": "Minimum",
         "Description": "Minimum scenario estimated curve resulting the the Monte Carlo Analysis",
         "AttributionAuthority": "OSDU",
-        "ID": "Minimum",
         "Code": "Minimum",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -80,9 +78,8 @@
         "Name": "Maximum",
         "Description": "Maximum scenario estimated curve resulting the the Monte Carlo Analysis",
         "AttributionAuthority": "OSDU",
-        "ID": "Maximum",
         "Code": "Maximum",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -108,9 +105,8 @@
         "Name": "P10",
         "Description": "Curve estimated with a 10% probability of occurrence (Monte Carlo Analysis)",
         "AttributionAuthority": "OSDU",
-        "ID": "P10",
         "Code": "P10",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -136,9 +132,8 @@
         "Name": "P50",
         "Description": "Curve estimated with a 50% probability of occurrence (Monte Carlo Analysis)",
         "AttributionAuthority": "OSDU",
-        "ID": "P50",
         "Code": "P50",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -164,9 +159,8 @@
         "Name": "P90",
         "Description": "Curve estimated with a 90% probability of occurrence (Monte Carlo Analysis)",
         "AttributionAuthority": "OSDU",
-        "ID": "P90",
         "Code": "P90",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -192,9 +186,8 @@
         "Name": "Mean",
         "Description": "Mean scenario estimated curve resulting the the Monte Carlo Analysis",
         "AttributionAuthority": "OSDU",
-        "ID": "Mean",
         "Code": "Mean",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -220,9 +213,8 @@
         "Name": "Low",
         "Description": "Lowest scenario estimated curve resulting the the Monte Carlo Analysis",
         "AttributionAuthority": "OSDU",
-        "ID": "Low",
         "Code": "Low",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -248,9 +240,8 @@
         "Name": "Mid",
         "Description": "Average scenario estimated curve resulting the the Monte Carlo Analysis",
         "AttributionAuthority": "OSDU",
-        "ID": "Mid",
         "Code": "Mid",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -276,9 +267,8 @@
         "Name": "High",
         "Description": "Maximum scenario estimated curve resulting the the Monte Carlo Analysis",
         "AttributionAuthority": "OSDU",
-        "ID": "High",
         "Code": "High",
-        "Source": "Workbook Authoring/PPFGCurveProbability.1.0.0.xlsx; commit SHA 842ac45d."
+        "Source": "Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

@@ -24,7 +24,6 @@
         "Name": "INT",
         "Description": "Signed two's complement integer",
         "Code": "INT",
-        "ID": "INT",
         "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "UINT",
         "Description": "Unsigned integer",
         "Code": "UINT",
-        "ID": "UINT",
         "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -78,7 +76,6 @@
         "Name": "IEEE_FLOAT",
         "Description": "IEEE Floating point",
         "Code": "IEEEFLOAT",
-        "ID": "IEEEFLOAT",
         "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -105,7 +102,6 @@
         "Name": "IBM_FLOAT",
         "Description": "IBM Floating point",
         "Code": "IBMFLOAT",
-        "ID": "IBMFLOAT",
         "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -132,7 +128,6 @@
         "Name": "ASCII",
         "Description": "ASCII character (only - cannot represent additional unicodes)",
         "Code": "ASCII",
-        "ID": "ASCII",
         "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -159,7 +154,6 @@
         "Name": "EBCDIC",
         "Description": "EBCDIC character",
         "Code": "EBCDIC",
-        "ID": "EBCDIC",
         "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -186,7 +180,6 @@
         "Name": "UTF-8",
         "Description": "Unicode character of 1-4 bytes",
         "Code": "UTF8",
-        "ID": "UTF8",
         "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -213,7 +206,6 @@
         "Name": "UTF-16",
         "Description": "Unicode character of 2 or 4 bytes",
         "Code": "UTF16",
-        "ID": "UTF16",
         "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -240,7 +232,6 @@
         "Name": "UTF-32",
         "Description": "Unicode character of 4 bytes",
         "Code": "UTF32",
-        "ID": "UTF32",
         "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -267,7 +258,6 @@
         "Name": "UCS-2",
         "Description": "Universal character of 2 bytes",
         "Code": "UCS2",
-        "ID": "UCS2",
         "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -294,7 +284,6 @@
         "Name": "NATIVE",
         "Description": "Word format is non-standard but follows the rules of the file's format specification and is deduced from context",
         "Code": "NATIVE",
-        "ID": "NATIVE",
         "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -321,7 +310,6 @@
         "Name": "FIXED_POINT_GAIN",
         "Description": "Fixed point using one byte to hold binary gain values.",
         "Code": "FIXEDPOINTGAIN",
-        "ID": "FIXEDPOINTGAIN",
         "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -348,7 +336,6 @@
         "Name": "FIXED_POINT",
         "Description": "Signed integer using a sign bit",
         "Code": "FIXEDPOINT",
-        "ID": "FIXEDPOINT",
         "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
