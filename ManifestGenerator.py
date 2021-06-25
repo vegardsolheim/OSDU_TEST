@@ -587,8 +587,7 @@ class ManifestGenerator(object):
             proposed = id_candidate
             id_candidate = ManifestGenerator.__make_id_make_storage_compliant(id_candidate, is_unit,
                                                                               row.get('AttributionAuthority', ''))
-            id_candidate = urllib.parse.quote(id_candidate, safe='', encoding=Constants.UTF8)
-            id_candidate = id_candidate.replace('%3A', ':')
+            id_candidate = urllib.parse.quote(id_candidate, safe=':', encoding=Constants.UTF8)
             regex = '^[\\w\\-\\.\\:\\%]+$'  # This is the pattern used in the schemas
             f = re.compile(regex)
             matches = f.search(str(id_candidate)) is not None
@@ -616,8 +615,7 @@ class ManifestGenerator(object):
         if is_unit and Constants.ADD_ENERGISTICS_PREFIX:
             value = '{}:{}'.format(attr_auth, value)
         if not Constants.KEEP_ORIGINAL_ID:
-            value = urllib.parse.quote(value, safe='', encoding=Constants.UTF8)
-            value = value.replace('%3A', ':')
+            value = urllib.parse.quote(value, safe=':', encoding=Constants.UTF8)
         elif Constants.FANCY_ID:
             value = re.sub(Constants.RX, ' ', value)  # replace fancy symbols with blanks
             value = value.replace('–', '-')  # pretty dash to simple dash
