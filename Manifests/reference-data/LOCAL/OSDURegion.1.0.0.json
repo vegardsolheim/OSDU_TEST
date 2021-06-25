@@ -24,7 +24,6 @@
         "Name": "AWSEastUSA",
         "Description": "Amazon Web Services - Region for East USA (Ohio)",
         "Code": "AWSEastUSA",
-        "ID": "AWSEastUSA",
         "Source": "Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "AWSEuropeMilano",
         "Description": "Amazon Web Services - European Region for Milano area",
         "Code": "AWSEuropeMilano",
-        "ID": "AWSEuropeMilano",
         "Source": "Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -78,7 +76,6 @@
         "Name": "AzureNorthEurope",
         "Description": "Microsoft Azure region for Northern Europe",
         "Code": "AzureNorthEurope",
-        "ID": "AzureNorthEurope",
         "Source": "Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -105,7 +102,6 @@
         "Name": "AzureAustralia",
         "Description": "Microsoft Azure region for Australia",
         "Code": "AzureAustralia",
-        "ID": "AzureAustralia",
         "Source": "Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417."
       }
     }

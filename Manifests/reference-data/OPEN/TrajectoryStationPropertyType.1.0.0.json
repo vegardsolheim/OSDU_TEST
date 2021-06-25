@@ -42,8 +42,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "MD",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -96,8 +95,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "Inclination",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -150,8 +148,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "AzimuthTN",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -204,8 +201,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "AzimuthGN",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -243,8 +239,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "AzimuthMagN",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -288,8 +283,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "DX-GN",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -333,8 +327,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "DY-GN",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -375,8 +368,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "DX-TN",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -420,8 +412,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "DY-TN",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -465,8 +456,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "Wgs84Longitude",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -510,8 +500,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "Wgs84Latitude",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -555,8 +544,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "TVD",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -597,8 +585,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "TVDSS",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -642,8 +629,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:angle%20per%20length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "DLS",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -680,8 +666,7 @@
         },
         "ValueCount": 1,
         "ValueType": "boolean",
-        "ID": "IsOriginal",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -718,8 +703,7 @@
         },
         "ValueCount": 1,
         "ValueType": "string",
-        "ID": "StationID",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -757,8 +741,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "RadiusOfUncertaintyDistance",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -796,8 +779,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "X",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -835,8 +817,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "Y",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -874,8 +855,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "DeltaLatitude",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -913,8 +893,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "DeltaLongitude",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -955,8 +934,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "OriginalLatitude",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -997,8 +975,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "OriginalLongitude",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -1039,8 +1016,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "ClosureDistanceTN",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -1081,8 +1057,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "ClosureDistancePrj",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -1123,8 +1098,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "ClosureDistanceDirectionTN",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -1165,8 +1139,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "ClosureDistanceDirectionPrj",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -1204,8 +1177,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "ElevationMSL",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -1238,8 +1210,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "Wgs84DeltaLatitude",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
     {
@@ -1272,8 +1243,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "Wgs84DeltaLongitude",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA 12070563."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     }
   ]
