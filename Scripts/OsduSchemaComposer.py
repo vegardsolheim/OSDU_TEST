@@ -490,7 +490,7 @@ class OsduSchemaComposer(object):
         schema_as_string = schema_as_string.replace('$$group-type-folder$$', self.entity_info.group_type_folder)
         schema_as_string = schema_as_string.replace('$$EntityType$$', self.entity_info.entity_type)
         schema_as_string = schema_as_string.replace('$$version$$', str(self.entity_info.version()))
-        self.schema = json.loads(schema_as_string, encoding=Constants.UTF8)
+        self.schema = json.loads(schema_as_string)
         self.schema[Constants.DESCRIPTION] = self.entity_info.description
         if self.raw_schema and Constants.OSDU_REVIEW_STATUS in self.raw_schema:
             self.schema[Constants.OSDU_REVIEW_STATUS] = self.raw_schema[Constants.OSDU_REVIEW_STATUS]
