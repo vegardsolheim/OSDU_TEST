@@ -1157,13 +1157,6 @@
         "targetEntity": "TimeSeries",
         "targetGroup": "work-product-component",
         "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "SeismicSupport",
-        "targetEntity": "SeismicTraceData",
-        "targetGroup": "work-product-component",
-        "type": "relation"
       }
     ]
   },

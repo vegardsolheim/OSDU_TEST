@@ -56,19 +56,6 @@
       "title": "Realization Index",
       "description": "The index of the realization of this representation",
       "example": 10
-    },
-    "SeismicSupport": {
-      "type": "string",
-      "title": "Seismic support",
-      "description": "Indicates that this representation has some (inline, crossline, sampleline) coordinates given in the context of a particular seismic support",
-      "format": "uri-reference",
-      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicTraceData:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-      "x-osdu-relationship": [
-        {
-          "GroupType": "work-product-component",
-          "EntityType": "SeismicTraceData"
-        }
-      ]
     }
   },
   "x-osdu-inheriting-from-kind": []
