@@ -8,9 +8,9 @@ Specifies the types of components that can be used in a tubular string. These ar
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularComponentType:1.0.0`
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Authoring Schema TubularComponentType.1.0.0](../../Authoring/reference-data/TubularComponentType.1.0.0.json)
-* Link to &rarr; [Generated Schema TubularComponentType.1.0.0](../../Generated/reference-data/TubularComponentType.1.0.0.json)
-* Link to &rarr; [Example Record TubularComponentType.1.0.0](../../Examples/reference-data/TubularComponentType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema TubularComponentType.1.0.0.json](../../Authoring/reference-data/TubularComponentType.1.0.0.json)
+* Link to &rarr; [Generated Schema TubularComponentType.1.0.0.json](../../Generated/reference-data/TubularComponentType.1.0.0.json)
+* Link to &rarr; [Example Record TubularComponentType.1.0.0.json](../../Examples/reference-data/TubularComponentType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

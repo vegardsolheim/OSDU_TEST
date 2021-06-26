@@ -8,9 +8,9 @@ Used to describe The type of tool or equipment used to acquire this Directional 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SurveyToolType:1.0.0`
 * Governance Authorities: None
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Authoring Schema SurveyToolType.1.0.0](../../Authoring/reference-data/SurveyToolType.1.0.0.json)
-* Link to &rarr; [Generated Schema SurveyToolType.1.0.0](../../Generated/reference-data/SurveyToolType.1.0.0.json)
-* Link to &rarr; [Example Record SurveyToolType.1.0.0](../../Examples/reference-data/SurveyToolType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema SurveyToolType.1.0.0.json](../../Authoring/reference-data/SurveyToolType.1.0.0.json)
+* Link to &rarr; [Generated Schema SurveyToolType.1.0.0.json](../../Generated/reference-data/SurveyToolType.1.0.0.json)
+* Link to &rarr; [Example Record SurveyToolType.1.0.0.json](../../Examples/reference-data/SurveyToolType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

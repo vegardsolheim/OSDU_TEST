@@ -6,8 +6,8 @@
 # OSDU Common Resources 
 Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractCommonResources:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractCommonResources.1.0.0](../../Authoring/abstract/AbstractCommonResources.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractCommonResources.1.0.0](../../Generated/abstract/AbstractCommonResources.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractCommonResources.1.0.0.json](../../Authoring/abstract/AbstractCommonResources.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractCommonResources.1.0.0.json](../../Generated/abstract/AbstractCommonResources.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

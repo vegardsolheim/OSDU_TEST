@@ -8,9 +8,9 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OSDUJsonExtensions:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Authoring Schema OSDUJsonExtensions.1.0.0](../../Authoring/reference-data/OSDUJsonExtensions.1.0.0.json)
-* Link to &rarr; [Generated Schema OSDUJsonExtensions.1.0.0](../../Generated/reference-data/OSDUJsonExtensions.1.0.0.json)
-* Link to &rarr; [Example Record OSDUJsonExtensions.1.0.0](../../Examples/reference-data/OSDUJsonExtensions.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema OSDUJsonExtensions.1.0.0.json](../../Authoring/reference-data/OSDUJsonExtensions.1.0.0.json)
+* Link to &rarr; [Generated Schema OSDUJsonExtensions.1.0.0.json](../../Generated/reference-data/OSDUJsonExtensions.1.0.0.json)
+* Link to &rarr; [Example Record OSDUJsonExtensions.1.0.0.json](../../Examples/reference-data/OSDUJsonExtensions.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

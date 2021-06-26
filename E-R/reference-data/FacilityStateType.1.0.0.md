@@ -8,9 +8,9 @@ A general classification of the functional capability of a constructed object at
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FacilityStateType:1.0.0`
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Authoring Schema FacilityStateType.1.0.0](../../Authoring/reference-data/FacilityStateType.1.0.0.json)
-* Link to &rarr; [Generated Schema FacilityStateType.1.0.0](../../Generated/reference-data/FacilityStateType.1.0.0.json)
-* Link to &rarr; [Example Record FacilityStateType.1.0.0](../../Examples/reference-data/FacilityStateType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema FacilityStateType.1.0.0.json](../../Authoring/reference-data/FacilityStateType.1.0.0.json)
+* Link to &rarr; [Generated Schema FacilityStateType.1.0.0.json](../../Generated/reference-data/FacilityStateType.1.0.0.json)
+* Link to &rarr; [Example Record FacilityStateType.1.0.0.json](../../Examples/reference-data/FacilityStateType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -8,9 +8,9 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ExistenceKind:1.0.0`
 * Governance Authorities: OSDU, Energistics
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Authoring Schema ExistenceKind.1.0.0](../../Authoring/reference-data/ExistenceKind.1.0.0.json)
-* Link to &rarr; [Generated Schema ExistenceKind.1.0.0](../../Generated/reference-data/ExistenceKind.1.0.0.json)
-* Link to &rarr; [Example Record ExistenceKind.1.0.0](../../Examples/reference-data/ExistenceKind.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema ExistenceKind.1.0.0.json](../../Authoring/reference-data/ExistenceKind.1.0.0.json)
+* Link to &rarr; [Generated Schema ExistenceKind.1.0.0.json](../../Generated/reference-data/ExistenceKind.1.0.0.json)
+* Link to &rarr; [Example Record ExistenceKind.1.0.0.json](../../Examples/reference-data/ExistenceKind.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -8,9 +8,9 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Authoring Schema ResourceLifecycleStatus.1.0.0](../../Authoring/reference-data/ResourceLifecycleStatus.1.0.0.json)
-* Link to &rarr; [Generated Schema ResourceLifecycleStatus.1.0.0](../../Generated/reference-data/ResourceLifecycleStatus.1.0.0.json)
-* Link to &rarr; [Example Record ResourceLifecycleStatus.1.0.0](../../Examples/reference-data/ResourceLifecycleStatus.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema ResourceLifecycleStatus.1.0.0.json](../../Authoring/reference-data/ResourceLifecycleStatus.1.0.0.json)
+* Link to &rarr; [Generated Schema ResourceLifecycleStatus.1.0.0.json](../../Generated/reference-data/ResourceLifecycleStatus.1.0.0.json)
+* Link to &rarr; [Example Record ResourceLifecycleStatus.1.0.0.json](../../Examples/reference-data/ResourceLifecycleStatus.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

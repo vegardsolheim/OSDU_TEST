@@ -8,9 +8,9 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BinGridDefinitionMethodType:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Authoring Schema BinGridDefinitionMethodType.1.0.0](../../Authoring/reference-data/BinGridDefinitionMethodType.1.0.0.json)
-* Link to &rarr; [Generated Schema BinGridDefinitionMethodType.1.0.0](../../Generated/reference-data/BinGridDefinitionMethodType.1.0.0.json)
-* Link to &rarr; [Example Record BinGridDefinitionMethodType.1.0.0](../../Examples/reference-data/BinGridDefinitionMethodType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema BinGridDefinitionMethodType.1.0.0.json](../../Authoring/reference-data/BinGridDefinitionMethodType.1.0.0.json)
+* Link to &rarr; [Generated Schema BinGridDefinitionMethodType.1.0.0.json](../../Generated/reference-data/BinGridDefinitionMethodType.1.0.0.json)
+* Link to &rarr; [Example Record BinGridDefinitionMethodType.1.0.0.json](../../Examples/reference-data/BinGridDefinitionMethodType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

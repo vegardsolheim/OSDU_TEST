@@ -8,9 +8,9 @@ LogCurveMainFamily is the Geological Physical Quantity Measured - such as porosi
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LogCurveMainFamily:1.0.0`
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Authoring Schema LogCurveMainFamily.1.0.0](../../Authoring/reference-data/LogCurveMainFamily.1.0.0.json)
-* Link to &rarr; [Generated Schema LogCurveMainFamily.1.0.0](../../Generated/reference-data/LogCurveMainFamily.1.0.0.json)
-* Link to &rarr; [Example Record LogCurveMainFamily.1.0.0](../../Examples/reference-data/LogCurveMainFamily.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema LogCurveMainFamily.1.0.0.json](../../Authoring/reference-data/LogCurveMainFamily.1.0.0.json)
+* Link to &rarr; [Generated Schema LogCurveMainFamily.1.0.0.json](../../Generated/reference-data/LogCurveMainFamily.1.0.0.json)
+* Link to &rarr; [Example Record LogCurveMainFamily.1.0.0.json](../../Examples/reference-data/LogCurveMainFamily.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -8,9 +8,9 @@ The name given to a body of rock having a consistent set of physical (litho-stra
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GeologicalFormation:1.0.0`
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Authoring Schema GeologicalFormation.1.0.0](../../Authoring/reference-data/GeologicalFormation.1.0.0.json)
-* Link to &rarr; [Generated Schema GeologicalFormation.1.0.0](../../Generated/reference-data/GeologicalFormation.1.0.0.json)
-* Link to &rarr; [Example Record GeologicalFormation.1.0.0](../../Examples/reference-data/GeologicalFormation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema GeologicalFormation.1.0.0.json](../../Authoring/reference-data/GeologicalFormation.1.0.0.json)
+* Link to &rarr; [Generated Schema GeologicalFormation.1.0.0.json](../../Generated/reference-data/GeologicalFormation.1.0.0.json)
+* Link to &rarr; [Example Record GeologicalFormation.1.0.0.json](../../Examples/reference-data/GeologicalFormation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
