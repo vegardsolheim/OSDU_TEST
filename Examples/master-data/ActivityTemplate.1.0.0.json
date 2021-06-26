@@ -147,7 +147,7 @@
     "VersionCreationReason": "Example VersionCreationReason",
     "Parameters": [
       {
-        "AllowedParameterKind": "namespace:reference-data--ParameterKind:SomeUniqueParameterKindID:",
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Integer:",
         "IsInput": true,
         "KeyConstraints": [
           "Example KeyConstraints"
@@ -176,8 +176,8 @@
           "IntegerQuantityParameter": 2,
           "StringParameter": "Example String Parameter",
           "TimeIndexParameter": "Example Time Index Parameter",
-          "ParameterKindID": "namespace:reference-data--ParameterKind:SomeUniqueParameterKindID:",
-          "ParameterRoleID": "namespace:reference-data--ParameterRole:SomeUniqueParameterRoleID:",
+          "ParameterKindID": "namespace:reference-data--ParameterKind:Integer:",
+          "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
           "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m:"
         },
         "PropertyType": {
