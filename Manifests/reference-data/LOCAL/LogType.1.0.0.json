@@ -24,7 +24,6 @@
         "Name": "Raw",
         "Description": "As acquired from Field.",
         "Code": "Raw",
-        "ID": "Raw",
         "Source": "Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "Edited",
         "Description": "Logs, which have undergone depth shift, merge and other operations.",
         "Code": "Edited",
-        "ID": "Edited",
         "Source": "Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -78,7 +76,6 @@
         "Name": "Composite",
         "Description": "A single log created by splicing together two logs of the same type run at different times in the well; or by splicing two different types of log run at the same time.",
         "Code": "Composite",
-        "ID": "Composite",
         "Source": "Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -106,7 +103,6 @@
         "Description": "An interpreted log.",
         "Code": "Interpreted",
         "(COMPANY: insert comment)": "Removed the synonymous \"Evaluated\".",
-        "ID": "Interpreted",
         "Source": "Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -133,7 +129,6 @@
         "Name": "Corrected",
         "Description": "A log, which has been environmentally corrected.",
         "Code": "Corrected",
-        "ID": "Corrected",
         "Source": "Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }

@@ -25,7 +25,6 @@
         "Description": "Dataset resulting from a PreDrill Interpretation",
         "Code": "InterpretationPreDrill",
         "AttributionAuthority": "OSDU",
-        "ID": "InterpretationPreDrill",
         "Source": "Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -53,7 +52,6 @@
         "Description": "Dataset resulting from a PostDrill Interpretation",
         "Code": "InterpretationPostDrill",
         "AttributionAuthority": "OSDU",
-        "ID": "InterpretationPostDrill",
         "Source": "Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -81,7 +79,6 @@
         "Description": "Dataset resulting from raw measurement on site",
         "Code": "Measured",
         "AttributionAuthority": "OSDU",
-        "ID": "Measured",
         "Source": "Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -109,7 +106,6 @@
         "Description": "Dataset deducted from a parent data",
         "Code": "Inferred",
         "AttributionAuthority": "OSDU",
-        "ID": "Inferred",
         "Source": "Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -137,7 +133,6 @@
         "Description": "Dataset built as an estimation from other datasource",
         "Code": "Estimated",
         "AttributionAuthority": "OSDU",
-        "ID": "Estimated",
         "Source": "Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -165,7 +160,6 @@
         "Description": "Dataset resulting from a transformation",
         "Code": "Transform",
         "AttributionAuthority": "OSDU",
-        "ID": "Transform",
         "Source": "Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -193,7 +187,6 @@
         "Description": "Dataset resulting from a general basin modeling",
         "Code": "BasinModel",
         "AttributionAuthority": "OSDU",
-        "ID": "BasinModel",
         "Source": "Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -221,7 +214,6 @@
         "Description": "Raw dataset resulting from a real time acquisition",
         "Code": "RealTime",
         "AttributionAuthority": "OSDU",
-        "ID": "RealTime",
         "Source": "Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
