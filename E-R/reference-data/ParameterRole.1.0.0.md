@@ -8,9 +8,10 @@ Reference value type describing how an activity  parameter was used by an activi
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ParameterRole:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Authoring Schema ParameterRole.1.0.0](../../Authoring/reference-data/ParameterRole.1.0.0.json)
-* Link to &rarr; [Generated Schema ParameterRole.1.0.0](../../Generated/reference-data/ParameterRole.1.0.0.json)
-* Link to &rarr; [Example Record ParameterRole.1.0.0](../../Examples/reference-data/ParameterRole.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook ParameterRole.1.0.0.xlsx](../../Proposals/reference-data/ParameterRole.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema ParameterRole.1.0.0.json](../../Authoring/reference-data/ParameterRole.1.0.0.json)
+* Link to &rarr; [Generated Schema ParameterRole.1.0.0.json](../../Generated/reference-data/ParameterRole.1.0.0.json)
+* Link to &rarr; [Example Record ParameterRole.1.0.0.json](../../Examples/reference-data/ParameterRole.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -7,9 +7,10 @@
 Description of one type of activity.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ActivityTemplate:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema ActivityTemplate.1.0.0](../../Authoring/master-data/ActivityTemplate.1.0.0.json)
-* Link to &rarr; [Generated Schema ActivityTemplate.1.0.0](../../Generated/master-data/ActivityTemplate.1.0.0.json)
-* Link to &rarr; [Example Record ActivityTemplate.1.0.0](../../Examples/master-data/ActivityTemplate.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook ActivityTemplate.1.0.0.xlsx](../../Proposals/master-data/ActivityTemplate.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema ActivityTemplate.1.0.0.json](../../Authoring/master-data/ActivityTemplate.1.0.0.json)
+* Link to &rarr; [Generated Schema ActivityTemplate.1.0.0.json](../../Generated/master-data/ActivityTemplate.1.0.0.json)
+* Link to &rarr; [Example Record ActivityTemplate.1.0.0.json](../../Examples/master-data/ActivityTemplate.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Worked Examples, Activity](../../Examples/WorkedExamples/Activity/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

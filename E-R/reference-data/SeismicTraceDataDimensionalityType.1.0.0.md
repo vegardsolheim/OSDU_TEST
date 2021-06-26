@@ -8,9 +8,9 @@ The dimensionality of trace data sets (not as acquired but as in the dataset), s
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Authoring Schema SeismicTraceDataDimensionalityType.1.0.0](../../Authoring/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json)
-* Link to &rarr; [Generated Schema SeismicTraceDataDimensionalityType.1.0.0](../../Generated/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json)
-* Link to &rarr; [Example Record SeismicTraceDataDimensionalityType.1.0.0](../../Examples/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema SeismicTraceDataDimensionalityType.1.0.0.json](../../Authoring/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json)
+* Link to &rarr; [Generated Schema SeismicTraceDataDimensionalityType.1.0.0.json](../../Generated/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json)
+* Link to &rarr; [Example Record SeismicTraceDataDimensionalityType.1.0.0.json](../../Examples/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

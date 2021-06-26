@@ -6,8 +6,8 @@
 # AbstractFacilityOperator 
 The organisation that was responsible for a facility at some point in time.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilityOperator:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractFacilityOperator.1.0.0](../../Authoring/abstract/AbstractFacilityOperator.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractFacilityOperator.1.0.0](../../Generated/abstract/AbstractFacilityOperator.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractFacilityOperator.1.0.0.json](../../Authoring/abstract/AbstractFacilityOperator.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractFacilityOperator.1.0.0.json](../../Generated/abstract/AbstractFacilityOperator.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

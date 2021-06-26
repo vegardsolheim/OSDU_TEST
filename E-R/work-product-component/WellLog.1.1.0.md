@@ -8,9 +8,10 @@ A well log is a data type that correlates a particular measurement or multiple m
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--WellLog:1.1.0`
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `DLIS`, `LIS`, `LAS2`, `LAS3`, `csv`
-* Link to &rarr; [Authoring Schema WellLog.1.1.0](../../Authoring/work-product-component/WellLog.1.1.0.json)
-* Link to &rarr; [Generated Schema WellLog.1.1.0](../../Generated/work-product-component/WellLog.1.1.0.json)
-* Link to &rarr; [Example Record WellLog.1.1.0](../../Examples/work-product-component/WellLog.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook WellLog.1.1.0.xlsx](../../Proposals/work-product-component/WellLog.1.1.0.xlsx)
+* Link to &rarr; [Authoring Schema WellLog.1.1.0.json](../../Authoring/work-product-component/WellLog.1.1.0.json)
+* Link to &rarr; [Generated Schema WellLog.1.1.0.json](../../Generated/work-product-component/WellLog.1.1.0.json)
+* Link to &rarr; [Example Record WellLog.1.1.0.json](../../Examples/work-product-component/WellLog.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog:1.1.0`](../../Examples/WorkedExamples/WellLog.1.1.0/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

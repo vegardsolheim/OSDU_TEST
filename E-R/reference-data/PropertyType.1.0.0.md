@@ -8,9 +8,10 @@ PropertyType is part of Energistics PWLS 3, which defines a detailed hierarchy o
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PropertyType:1.0.0`
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Authoring Schema PropertyType.1.0.0](../../Authoring/reference-data/PropertyType.1.0.0.json)
-* Link to &rarr; [Generated Schema PropertyType.1.0.0](../../Generated/reference-data/PropertyType.1.0.0.json)
-* Link to &rarr; [Example Record PropertyType.1.0.0](../../Examples/reference-data/PropertyType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook PropertyType.1.0.0.xlsx](../../Proposals/reference-data/PropertyType.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema PropertyType.1.0.0.json](../../Authoring/reference-data/PropertyType.1.0.0.json)
+* Link to &rarr; [Generated Schema PropertyType.1.0.0.json](../../Generated/reference-data/PropertyType.1.0.0.json)
+* Link to &rarr; [Example Record PropertyType.1.0.0.json](../../Examples/reference-data/PropertyType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

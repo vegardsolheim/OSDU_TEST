@@ -8,9 +8,9 @@ Used to describe the type of spatial parameters.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SpatialParameterType:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Authoring Schema SpatialParameterType.1.0.0](../../Authoring/reference-data/SpatialParameterType.1.0.0.json)
-* Link to &rarr; [Generated Schema SpatialParameterType.1.0.0](../../Generated/reference-data/SpatialParameterType.1.0.0.json)
-* Link to &rarr; [Example Record SpatialParameterType.1.0.0](../../Examples/reference-data/SpatialParameterType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema SpatialParameterType.1.0.0.json](../../Authoring/reference-data/SpatialParameterType.1.0.0.json)
+* Link to &rarr; [Generated Schema SpatialParameterType.1.0.0.json](../../Generated/reference-data/SpatialParameterType.1.0.0.json)
+* Link to &rarr; [Example Record SpatialParameterType.1.0.0.json](../../Examples/reference-data/SpatialParameterType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
