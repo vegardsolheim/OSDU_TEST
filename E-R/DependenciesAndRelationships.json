@@ -7919,6 +7919,13 @@
         "targetEntity": "SurveyToolType",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SurveySections.SurveyCalculationTypeID",
+        "targetEntity": "CalculationMethodType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
@@ -9574,7 +9581,29 @@
     "group": "master-data",
     "inherited_from": [],
     "kind": "osdu:wks:master-data--WellPlanningWell:1.0.0",
-    "relations": []
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "WellID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation",
+        "x-osdu-side-car-type-to": true
+      },
+      {
+        "cardinality": "1",
+        "name": "BlockID",
+        "targetEntity": "GeoPoliticalEntity",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "x-osdu-side-car-type-to": [
+      {
+        "EntityType": "Well",
+        "GroupType": "master-data"
+      }
+    ]
   },
   "WellPlanningWellbore.1.0.0": {
     "dependencies": [],

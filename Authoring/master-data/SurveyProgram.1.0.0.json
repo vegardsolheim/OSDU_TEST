@@ -100,6 +100,12 @@
                 "type": "string",
                 "title": "Comments",
                 "description": "Comments and remarks."
+              },
+              "SurveyCalculationTypeID": {
+                "type": "string",
+                "title": "Survey Calculation Type",
+                "description": "The type of Survey - refers to a reference list",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CalculationMethodType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               }
             },
             "required": [
