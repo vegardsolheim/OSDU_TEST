@@ -8,9 +8,9 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CoordinateTransformation:1.0.0`
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Authoring Schema CoordinateTransformation.1.0.0](../../Authoring/reference-data/CoordinateTransformation.1.0.0.json)
-* Link to &rarr; [Generated Schema CoordinateTransformation.1.0.0](../../Generated/reference-data/CoordinateTransformation.1.0.0.json)
-* Link to &rarr; [Example Record CoordinateTransformation.1.0.0](../../Examples/reference-data/CoordinateTransformation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema CoordinateTransformation.1.0.0.json](../../Authoring/reference-data/CoordinateTransformation.1.0.0.json)
+* Link to &rarr; [Generated Schema CoordinateTransformation.1.0.0.json](../../Generated/reference-data/CoordinateTransformation.1.0.0.json)
+* Link to &rarr; [Example Record CoordinateTransformation.1.0.0.json](../../Examples/reference-data/CoordinateTransformation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

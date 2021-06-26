@@ -8,9 +8,10 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DataRulePurposeType:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Authoring Schema DataRulePurposeType.1.0.0](../../Authoring/reference-data/DataRulePurposeType.1.0.0.json)
-* Link to &rarr; [Generated Schema DataRulePurposeType.1.0.0](../../Generated/reference-data/DataRulePurposeType.1.0.0.json)
-* Link to &rarr; [Example Record DataRulePurposeType.1.0.0](../../Examples/reference-data/DataRulePurposeType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook DataRulePurposeType.1.0.0.xlsx](../../Proposals/reference-data/DataRulePurposeType.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema DataRulePurposeType.1.0.0.json](../../Authoring/reference-data/DataRulePurposeType.1.0.0.json)
+* Link to &rarr; [Generated Schema DataRulePurposeType.1.0.0.json](../../Generated/reference-data/DataRulePurposeType.1.0.0.json)
+* Link to &rarr; [Example Record DataRulePurposeType.1.0.0.json](../../Examples/reference-data/DataRulePurposeType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

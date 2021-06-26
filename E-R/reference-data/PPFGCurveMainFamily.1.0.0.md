@@ -8,9 +8,9 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PPFGCurveMainFamily:1.0.0`
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Authoring Schema PPFGCurveMainFamily.1.0.0](../../Authoring/reference-data/PPFGCurveMainFamily.1.0.0.json)
-* Link to &rarr; [Generated Schema PPFGCurveMainFamily.1.0.0](../../Generated/reference-data/PPFGCurveMainFamily.1.0.0.json)
-* Link to &rarr; [Example Record PPFGCurveMainFamily.1.0.0](../../Examples/reference-data/PPFGCurveMainFamily.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema PPFGCurveMainFamily.1.0.0.json](../../Authoring/reference-data/PPFGCurveMainFamily.1.0.0.json)
+* Link to &rarr; [Generated Schema PPFGCurveMainFamily.1.0.0.json](../../Generated/reference-data/PPFGCurveMainFamily.1.0.0.json)
+* Link to &rarr; [Example Record PPFGCurveMainFamily.1.0.0.json](../../Examples/reference-data/PPFGCurveMainFamily.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

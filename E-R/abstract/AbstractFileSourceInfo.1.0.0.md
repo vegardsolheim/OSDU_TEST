@@ -6,8 +6,9 @@
 # AbstractFileSourceInfo [Status: Accepted]
 A schema fragment to describe file source information.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFileSourceInfo:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractFileSourceInfo.1.0.0](../../Authoring/abstract/AbstractFileSourceInfo.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractFileSourceInfo.1.0.0](../../Generated/abstract/AbstractFileSourceInfo.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractFileSourceInfo.1.0.0.xlsx](../../Proposals/abstract/AbstractFileSourceInfo.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractFileSourceInfo.1.0.0.json](../../Authoring/abstract/AbstractFileSourceInfo.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractFileSourceInfo.1.0.0.json](../../Generated/abstract/AbstractFileSourceInfo.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
