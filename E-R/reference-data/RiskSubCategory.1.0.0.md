@@ -8,9 +8,10 @@ Proposed reference values: gas kick, shallow water influx, other influx or kicks
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskSubCategory:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Authoring Schema RiskSubCategory.1.0.0](../../Authoring/reference-data/RiskSubCategory.1.0.0.json)
-* Link to &rarr; [Generated Schema RiskSubCategory.1.0.0](../../Generated/reference-data/RiskSubCategory.1.0.0.json)
-* Link to &rarr; [Example Record RiskSubCategory.1.0.0](../../Examples/reference-data/RiskSubCategory.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook RiskSubCategory.1.0.0.xlsx](../../Proposals/reference-data/RiskSubCategory.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema RiskSubCategory.1.0.0.json](../../Authoring/reference-data/RiskSubCategory.1.0.0.json)
+* Link to &rarr; [Generated Schema RiskSubCategory.1.0.0.json](../../Generated/reference-data/RiskSubCategory.1.0.0.json)
+* Link to &rarr; [Example Record RiskSubCategory.1.0.0.json](../../Examples/reference-data/RiskSubCategory.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -62,6 +63,122 @@ Proposed reference values: gas kick, shallow water influx, other influx or kicks
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for RiskSubCategory.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|AttributionAuthority|
+|-----|-----|-----|
+|Abnormal Tendency Changes|Use to categorize a risk as related to abnormal tendency changes|WITSML|
+|Asset|Use to categorize a risk as related to asset|WITSML|
+|Automotive|Use to categorize a risk as related to automotive|WITSML|
+|Ballooning|Use to categorize a risk as related to ballooning|WITSML|
+|Bed Parallel|Use to categorize a risk as related to bed parallel|WITSML|
+|Bha Change For Directional|Use to categorize a risk as related to BHA change for directional|WITSML|
+|Bit Balling|Use to categorize a risk as related to bit balling|WITSML|
+|Bit Or Bha Performance|Use to categorize a risk as related to bit or BHA performance|WITSML|
+|Blow Out Preventer Events|Use to categorize a risk as related to blow out preventer events|WITSML|
+|Breakouts|Use to categorize a risk as related to breakouts|WITSML|
+|Broaching|Use to categorize a risk as related to broaching|WITSML|
+|Casing Collapse|Use to categorize a risk as related to casing collapse|WITSML|
+|Casing Rotation Or Reciprocation Rqd|Use to categorize a risk as related to casing rotation or reciprocation rqd|WITSML|
+|Casing Surge Losses|Use to categorize a risk as related to casing surge losses|WITSML|
+|Circulating Equipment Failure|Use to categorize a risk as related to circulating equipment failure|WITSML|
+|Completion Equipment Failure|Use to categorize a risk as related to completion equipment failure|WITSML|
+|Completion Or Casing|Use to categorize a risk as related to completion or casing|WITSML|
+|Delay Due To Political Unrest|Use to categorize a risk as related to delay due to political unrest|WITSML|
+|Downhole Tool|Use to categorize a risk as related to downhole tool|WITSML|
+|Drilling Greater Than 1000 Feet/Day|Use to categorize a risk as related to drilling greater than 1000 feet/day|WITSML|
+|Drilling Greater Than 2000 Feet/Day|Use to categorize a risk as related to drilling greater than 2000 feet/day|WITSML|
+|Drilling Less Than 20 Feet/Day|Use to categorize a risk as related to drilling less than 20 feet/day|WITSML|
+|Drilling Optimization|Use to categorize a risk as related to drilling optimization|WITSML|
+|Early Cement Setup|Use to categorize a risk as related to early cement setup|WITSML|
+|Electrical System Failure|Use to categorize a risk as related to electrical system failure|WITSML|
+|Environmental|Use to categorize a risk as related to environmental|WITSML|
+|Excessive Bit Wear Or Gauge|Use to categorize a risk as related to excessive bit wear or gauge|WITSML|
+|Excessive Casing Wear Or Cuttings|Use to categorize a risk as related to excessive casing wear or cuttings|WITSML|
+|Excessive Circulation|Use to categorize a risk as related to excessive circulation|WITSML|
+|Excessive Doglegs|Use to categorize a risk as related to excessive doglegs|WITSML|
+|Excessive Drag|Use to categorize a risk as related to excessive drag|WITSML|
+|Excessive Formation Damage Or Skin|Use to categorize a risk as related to excessive formation damage or skin|WITSML|
+|Excessive Pipe Cement Scaling|Use to categorize a risk as related to excessive pipe cement scaling|WITSML|
+|Excessive Time For Bha Makeup|Use to categorize a risk as related to excessive time for BHA makeup|WITSML|
+|Excessive Torque|Use to categorize a risk as related to excessive torque|WITSML|
+|Failed Inspections Or Fatigue Wear|Use to categorize a risk as related to failed inspections or fatigue wear|WITSML|
+|Fishing|Use to categorize a risk as related to fishing|WITSML|
+|Formation Integrity Test|Use to categorize a risk as related to formation integrity test|WITSML|
+|Fracture Problems|Use to categorize a risk as related to fracture problems|WITSML|
+|Gas Hydrates|Use to categorize a risk as related to gas hydrates|WITSML|
+|Gas Kick|Use to categorize a risk as related to the occurance of a gas kick|WITSML|
+|Geosteering|Use to categorize a risk as related to geosteering|WITSML|
+|Good Hole Cleaning At High Rop|Use to categorize a risk as related to good hole cleaning at high ROP|WITSML|
+|Gumbo Problems|Use to categorize a risk as related to gumbo problems|WITSML|
+|HSE|Use to categorize a risk as related to HSE|WITSML|
+|High Ecd - Rheology Related|Use to categorize a risk as related to high ECD rheology related|WITSML|
+|High Mud Weight|Use to categorize a risk as related to high mud weight|WITSML|
+|High Rate Of Bit Penetration|Use to categorize a risk as related to high rate of bit penetration|WITSML|
+|Hoisting Equipment Failure|Use to categorize a risk as related to hoisting equipment failure|WITSML|
+|In-Field Referencing (Ifr) Actions|Use to categorize a risk as related to in-field referencing (IFR) actions|WITSML|
+|Information|Use to categorize a risk as related to information|WITSML|
+|Junk In Hole|Use to categorize a risk as related to junk in hole|WITSML|
+|Leak-Off Test|Use to categorize a risk as related to leak-off test|WITSML|
+|Loss Circulation|Use to categorize a risk as related to the occurance of lost circulation|WITSML|
+|Lost Cones Or Broken Cutters|Use to categorize a risk as related to lost cones or broken cutters|WITSML|
+|Low Rate Of Bit Penetration|Use to categorize a risk as related to low rate of bit penetration|WITSML|
+|Mechanical|Use to categorize a risk as related to mechanical|WITSML|
+|Milling|Use to categorize a risk as related to milling|WITSML|
+|Miscellaneous Rig Equipment|Use to categorize a risk as related to miscellaneous rig equipment|WITSML|
+|Motor Or Rotary Steerable System Failure|Use to categorize a risk as related to motor or rotary steerable system failure|WITSML|
+|Mud Stability Problems|Use to categorize a risk as related to mud stability problems|WITSML|
+|Mud Weight Change|Use to categorize a risk as related to mud weight change|WITSML|
+|Other Influx Or Kicks|Use to categorize a risk as related to the occurance of other influx or kicks|WITSML|
+|Other|Use to categorize a risk as related to other|WITSML|
+|Pending Analysis|Use to categorize a risk as related to pending analysis|WITSML|
+|Performing A Kill|Use to categorize a risk as related to performing a well kill|WITSML|
+|Personnel|Use to categorize a risk as related to personnel|WITSML|
+|Pit Gain Or Loss|Use to categorize a risk as related to pit gain or loss|WITSML|
+|Poor Hole Cleaning|Use to categorize a risk as related to the occurance of poor hole cleaning|WITSML|
+|Pore Pressure|Use to categorize a risk as related to pore pressure|WITSML|
+|Reaming Greater Than 2 Hours|Use to categorize a risk as related to reaming greater than 2 hours|WITSML|
+|Resurveying|Use to categorize a risk as related to resurveying|WITSML|
+|Rig Communications|Use to categorize a risk as related to rig communications|WITSML|
+|Rig Move|Use to categorize a risk as related to rig move|WITSML|
+|Riser Disconnect|Use to categorize a risk as related to riser disconnect|WITSML|
+|Shallow Gas Flow|Use to categorize a risk as related to shallow gas flow|WITSML|
+|Shallow Water Influx|Use to categorize a risk as related to the occurance of a shallow water influx|WITSML|
+|Shoe Failures|Use to categorize a risk as related to shoe failures|WITSML|
+|Sidetrack|Use to categorize a risk as related to sidetrack|WITSML|
+|Sloughing Or Packoffs|Use to categorize a risk as related to sloughing or packoffs|WITSML|
+|Special Additives Needed|Use to categorize a risk as related to the need for special fluid additives|WITSML|
+|Squeeze Jobs|Use to categorize a risk as related to squeeze jobs|WITSML|
+|Stick And Slip|Use to categorize a risk as related to stick and slip|WITSML|
+|Stratigraphy|Use to categorize a risk as related to stratigraphy|WITSML|
+|Stuck Casing Or Completion|Use to categorize a risk as related to stuck casing or completion|WITSML|
+|Stuck Pipe|Use to categorize a risk as related to stuck pipe|WITSML|
+|Surface Instrumentation Problems|Use to categorize a risk as related to surface instrumentation problems|WITSML|
+|Surface System|Use to categorize a risk as related to surface system|WITSML|
+|Tectonics|Use to categorize a risk as related to tectonics|WITSML|
+|Tight Hole Or Overpull|Use to categorize a risk as related to tight hole or overpull|WITSML|
+|Time|Use to categorize a risk as related to time|WITSML|
+|Tool Or Equipment Failure|Use to categorize a risk as related to tool or equipment failure|WITSML|
+|Topdrive Failure|Use to categorize a risk as related to topdrive failure|WITSML|
+|Trips Greater Than 24 Hours|Use to categorize a risk as related to trips greater than 24 hours|WITSML|
+|Twist Off|Use to categorize a risk as related to twist off|WITSML|
+|Uneven Wear Of Bha|Use to categorize a risk as related to uneven wear of BHA|WITSML|
+|Uneven Wear Of Drillstring|Use to categorize a risk as related to uneven wear of drillstring|WITSML|
+|Unstable Zones|Use to categorize a risk as related to unstable zones|WITSML|
+|Vibration - Axial|Use to categorize a risk as related to vibration - axial|WITSML|
+|Vibration - Torsional|Use to categorize a risk as related to vibration - torsional|WITSML|
+|Vibration - Transverse|Use to categorize a risk as related to vibration - transverse|WITSML|
+
+**_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

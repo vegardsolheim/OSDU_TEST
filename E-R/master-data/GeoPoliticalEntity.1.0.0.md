@@ -107,6 +107,7 @@ A named geographical area which is defined and administered by an official entit
 | Referred to by | [AbstractGeoPoliticalContext.1.0.0](../abstract/AbstractGeoPoliticalContext.1.0.0.md) | GeoPoliticalEntityID | one |
 | Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Referred to by | [WellPlanningWell.1.0.0](WellPlanningWell.1.0.0.md) | BlockID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

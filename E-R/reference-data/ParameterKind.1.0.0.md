@@ -67,6 +67,26 @@ ParameterKind describes the value type of the parameter. Known values are intege
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for ParameterKind.1.0.0
+
+
+Status: Published
+
+
+|Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
+|-----|-----|-----|-----|-----|-----|-----|
+|Data Object|dataObject|The activity parameter is of type object-reference; DataObjectParameter is expected to carry the reference to the involved object.|DataObject|Energistics|energyml|2.1|
+|Double|double|The activity parameter is of type floating point (double); DataQuantityParameter is expected to carry the value.|Double|Energistics|energyml|2.1|
+|Integer|integer|The activity parameter is of type integer; IntegerQuantityParameter is expected to carry the value.|Integer|Energistics|energyml|2.1|
+|String|string|The activity parameter is of type string; StringParameter is expected to carry the value.|String|Energistics|energyml|2.1|
+|Sub Activity|subActivity|The activity parameter is of type object-reference; DataObjectParameter is expected to carry the reference to the sub-activity.|SubActivity|Energistics|energyml|2.1|
+|Timestamp|timestamp|The activity parameter is of type timestamp; TimeIndexParameter is expected to carry the value.|Timestamp|Energistics|energyml|2.1|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # ParameterKind.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

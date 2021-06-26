@@ -8,9 +8,10 @@ The Purpose of the Well. Proposed reference values: appraisal, appraisal -- conf
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellPurpose:1.0.0`
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Authoring Schema WellPurpose.1.0.0](../../Authoring/reference-data/WellPurpose.1.0.0.json)
-* Link to &rarr; [Generated Schema WellPurpose.1.0.0](../../Generated/reference-data/WellPurpose.1.0.0.json)
-* Link to &rarr; [Example Record WellPurpose.1.0.0](../../Examples/reference-data/WellPurpose.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook WellPurpose.1.0.0.xlsx](../../Proposals/reference-data/WellPurpose.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema WellPurpose.1.0.0.json](../../Authoring/reference-data/WellPurpose.1.0.0.json)
+* Link to &rarr; [Generated Schema WellPurpose.1.0.0.json](../../Generated/reference-data/WellPurpose.1.0.0.json)
+* Link to &rarr; [Example Record WellPurpose.1.0.0.json](../../Examples/reference-data/WellPurpose.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

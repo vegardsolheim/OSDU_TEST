@@ -9,9 +9,10 @@ A hole in the ground extending from a point at the earth's surface to the maximu
    * `osdu:wks:master-data--Wellbore:*.*.*` &rarr; [Wellbore](Wellbore.1.0.0.md)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellPlanningWellbore:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema WellPlanningWellbore.1.0.0](../../Authoring/master-data/WellPlanningWellbore.1.0.0.json)
-* Link to &rarr; [Generated Schema WellPlanningWellbore.1.0.0](../../Generated/master-data/WellPlanningWellbore.1.0.0.json)
-* Link to &rarr; [Example Record WellPlanningWellbore.1.0.0](../../Examples/master-data/WellPlanningWellbore.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook WellPlanningWellbore.1.0.0.xlsx](../../Proposals/master-data/WellPlanningWellbore.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema WellPlanningWellbore.1.0.0.json](../../Authoring/master-data/WellPlanningWellbore.1.0.0.json)
+* Link to &rarr; [Generated Schema WellPlanningWellbore.1.0.0.json](../../Generated/master-data/WellPlanningWellbore.1.0.0.json)
+* Link to &rarr; [Example Record WellPlanningWellbore.1.0.0.json](../../Examples/master-data/WellPlanningWellbore.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

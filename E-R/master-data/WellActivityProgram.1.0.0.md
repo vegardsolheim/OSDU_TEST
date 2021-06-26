@@ -7,9 +7,10 @@
 A complete description of an Activity Program for a unique or a set of Well(s) and/or Wellbore(s)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellActivityProgram:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema WellActivityProgram.1.0.0](../../Authoring/master-data/WellActivityProgram.1.0.0.json)
-* Link to &rarr; [Generated Schema WellActivityProgram.1.0.0](../../Generated/master-data/WellActivityProgram.1.0.0.json)
-* Link to &rarr; [Example Record WellActivityProgram.1.0.0](../../Examples/master-data/WellActivityProgram.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook WellActivityProgram.1.0.0.xlsx](../../Proposals/master-data/WellActivityProgram.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema WellActivityProgram.1.0.0.json](../../Authoring/master-data/WellActivityProgram.1.0.0.json)
+* Link to &rarr; [Generated Schema WellActivityProgram.1.0.0.json](../../Generated/master-data/WellActivityProgram.1.0.0.json)
+* Link to &rarr; [Example Record WellActivityProgram.1.0.0.json](../../Examples/master-data/WellActivityProgram.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -7,9 +7,10 @@
 Describes the non-contextual content of an OSDU Survey Program object.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--SurveyProgram:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema SurveyProgram.1.0.0](../../Authoring/master-data/SurveyProgram.1.0.0.json)
-* Link to &rarr; [Generated Schema SurveyProgram.1.0.0](../../Generated/master-data/SurveyProgram.1.0.0.json)
-* Link to &rarr; [Example Record SurveyProgram.1.0.0](../../Examples/master-data/SurveyProgram.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook SurveyProgram.1.0.0.xlsx](../../Proposals/master-data/SurveyProgram.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema SurveyProgram.1.0.0.json](../../Authoring/master-data/SurveyProgram.1.0.0.json)
+* Link to &rarr; [Generated Schema SurveyProgram.1.0.0.json](../../Generated/master-data/SurveyProgram.1.0.0.json)
+* Link to &rarr; [Example Record SurveyProgram.1.0.0.json](../../Examples/master-data/SurveyProgram.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -135,6 +136,7 @@ Describes the non-contextual content of an OSDU Survey Program object.
 |data.SurveySections[].FrequencyMx| |number|optional|Frequency Mx|Maximum allowable depth frequency for survey stations for this survey run.|(No pattern)|(No format)|UOM:frequency|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SurveySections[].SurveySectionExistenceKind| |string|required|Survey Section Existence Kind|The item state for the data object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Actual; Model ; Plan ; Unknown|
 |data.SurveySections[].Comments| |string|optional|Comments|Comments and remarks.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SurveySections[].SurveyCalculationTypeID &rarr; [CalculationMethodType](../reference-data/CalculationMethodType.1.0.0.md)| |string|optional|Survey Calculation Type|The type of Survey - refers to a reference list|<code>^[\w\-\.]+:reference-data\-\-CalculationMethodType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CalculationMethodType](../reference-data/CalculationMethodType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

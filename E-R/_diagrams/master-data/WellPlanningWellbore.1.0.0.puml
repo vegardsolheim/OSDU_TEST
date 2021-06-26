@@ -157,6 +157,8 @@ class "WellPlanningWellbore" <<master-data>>
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
    class "WellPlanningWell" <<master-data>>
    "WellPlanningWellbore" --> "1" "WellPlanningWell" : "WellPlanningWellID"
+   "WellPlanningWell" --> "1" "Well" : "[Side-Car relationship via]\nWellID"
+   "WellPlanningWell" --> "1" "GeoPoliticalEntity" : "BlockID"
    class "SurveyProgram" <<master-data>>
    "WellPlanningWellbore" --> "*" "SurveyProgram" : "SurveyProgramIDs"
    "SurveyProgram" *-- "1" "AbstractMaster" : "allOf"

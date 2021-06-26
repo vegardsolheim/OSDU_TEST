@@ -3,11 +3,12 @@
 
 [[_TOC_]]
 
-# SurveyToolType 
-Used to describe The type of tool or equipment used to acquire this Directional Survey.  For example, gyroscopic, magnetic, MWD, TOTCO, acid bottle, etc. Follow OWSG reference data and support the ISCWSA survey tool definitions.
+# SurveyToolType [Status: NOT APPROVED!]
+Standardized Type of tool used
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SurveyToolType:1.0.0`
-* Governance Authorities: None
+* Governance Authorities: osdu
 * Reference value type, governance model: OPEN
+* Link to &rarr; [Proposal workbook SurveyToolType.1.0.0.xlsx](../../Proposals/reference-data/SurveyToolType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema SurveyToolType.1.0.0.json](../../Authoring/reference-data/SurveyToolType.1.0.0.json)
 * Link to &rarr; [Generated Schema SurveyToolType.1.0.0.json](../../Generated/reference-data/SurveyToolType.1.0.0.json)
 * Link to &rarr; [Example Record SurveyToolType.1.0.0.json](../../Examples/reference-data/SurveyToolType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

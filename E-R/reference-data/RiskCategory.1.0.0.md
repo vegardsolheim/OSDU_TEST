@@ -8,9 +8,10 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskCategory:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Authoring Schema RiskCategory.1.0.0](../../Authoring/reference-data/RiskCategory.1.0.0.json)
-* Link to &rarr; [Generated Schema RiskCategory.1.0.0](../../Generated/reference-data/RiskCategory.1.0.0.json)
-* Link to &rarr; [Example Record RiskCategory.1.0.0](../../Examples/reference-data/RiskCategory.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook RiskCategory.1.0.0.xlsx](../../Proposals/reference-data/RiskCategory.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema RiskCategory.1.0.0.json](../../Authoring/reference-data/RiskCategory.1.0.0.json)
+* Link to &rarr; [Generated Schema RiskCategory.1.0.0.json](../../Generated/reference-data/RiskCategory.1.0.0.json)
+* Link to &rarr; [Example Record RiskCategory.1.0.0.json](../../Examples/reference-data/RiskCategory.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -62,6 +63,31 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for RiskCategory.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Bit|Use to categorize a risk as related to the Bit with examples being bit balling, excessive bit wear, low ROP …|BIT|WITSML|
+|Casing|Use to categorize a risk as related to Casing with examples being casing collapse, casing wear ..|CSG|WITSML|
+|Completion|Use to categorize a risk as related to Completion with examples being completion collapse, unable to land completion …|COMP|WITSML|
+|Directional Drilling|Use to categorize a risk as related to Directional Drilling with examples being excessive doglegs, well collision …|DIRD|WITSML|
+|Equipment Failure|Use to categorize a risk as related to Equipment Failure with examples being BOP events, downhole tool failure …|EQF|WITSML|
+|HSE|Use to categorize a risk as related to HSE with examples being personnel, information, environment …|HSE|WITSML|
+|Hydraulics|Use to categorize a risk as related to Hydraulics with exampels being poor hole cleaning, drilling fluid stability …|HYD|WITSML|
+|Mechanical|Use to categorize a risk as related to Mechanical with examples being stuck pipe, drillstring fatigue, drilling dynamics …|MECH|WITSML|
+|Other|Use to categorize a risk as related to Other with an example being delay due to political unrest|OTH|WITSML|
+|Time Related|Use to categorize a risk as Tme related with examples being waiting on resources, waiting on weather …|TIME|WITSML|
+|Wellbore Stability|Use to categorize a risk as related to Wellbore Stability with examples being balloning, breakouts, drilling induced fractures …|WSTAB|WITSML|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

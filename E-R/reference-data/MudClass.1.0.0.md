@@ -8,9 +8,10 @@ The status of the fluid liquid. Proposed reference values: water based, oil base
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--MudClass:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Authoring Schema MudClass.1.0.0](../../Authoring/reference-data/MudClass.1.0.0.json)
-* Link to &rarr; [Generated Schema MudClass.1.0.0](../../Generated/reference-data/MudClass.1.0.0.json)
-* Link to &rarr; [Example Record MudClass.1.0.0](../../Examples/reference-data/MudClass.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook MudClass.1.0.0.xlsx](../../Proposals/reference-data/MudClass.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema MudClass.1.0.0.json](../../Authoring/reference-data/MudClass.1.0.0.json)
+* Link to &rarr; [Generated Schema MudClass.1.0.0.json](../../Generated/reference-data/MudClass.1.0.0.json)
+* Link to &rarr; [Example Record MudClass.1.0.0.json](../../Examples/reference-data/MudClass.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

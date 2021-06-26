@@ -6,8 +6,9 @@
 # Abstract Well Risk [Status: Pending]
 Abstraction structure that provides a "Well Operation" context implementation of the generic Risk object.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWellRisk:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractWellRisk.1.0.0](../../Authoring/abstract/AbstractWellRisk.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractWellRisk.1.0.0](../../Generated/abstract/AbstractWellRisk.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractWellRisk.1.0.0.xlsx](../../Proposals/abstract/AbstractWellRisk.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractWellRisk.1.0.0.json](../../Authoring/abstract/AbstractWellRisk.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractWellRisk.1.0.0.json](../../Generated/abstract/AbstractWellRisk.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

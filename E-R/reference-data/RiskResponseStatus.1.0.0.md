@@ -8,9 +8,10 @@ Missing description for RiskResponseStatus
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskResponseStatus:1.0.0`
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Authoring Schema RiskResponseStatus.1.0.0](../../Authoring/reference-data/RiskResponseStatus.1.0.0.json)
-* Link to &rarr; [Generated Schema RiskResponseStatus.1.0.0](../../Generated/reference-data/RiskResponseStatus.1.0.0.json)
-* Link to &rarr; [Example Record RiskResponseStatus.1.0.0](../../Examples/reference-data/RiskResponseStatus.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook RiskResponseStatus.1.0.0.xlsx](../../Proposals/reference-data/RiskResponseStatus.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema RiskResponseStatus.1.0.0.json](../../Authoring/reference-data/RiskResponseStatus.1.0.0.json)
+* Link to &rarr; [Generated Schema RiskResponseStatus.1.0.0.json](../../Generated/reference-data/RiskResponseStatus.1.0.0.json)
+* Link to &rarr; [Example Record RiskResponseStatus.1.0.0.json](../../Examples/reference-data/RiskResponseStatus.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -62,6 +63,26 @@ Missing description for RiskResponseStatus
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for RiskResponseStatus.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|AttributionAuthority|
+|-----|-----|-----|
+|Cancelled|Cancelled|OSDU|
+|Closed|Closed|OSDU|
+|Deferred|Deferred|OSDU|
+|In Progress|In Progress|OSDU|
+|Not Started|Not Started|OSDU|
+|On Hold|On Hold|OSDU|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

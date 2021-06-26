@@ -8,9 +8,10 @@ Missing description for FluidPropertyName
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidPropertyName:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Authoring Schema FluidPropertyName.1.0.0](../../Authoring/reference-data/FluidPropertyName.1.0.0.json)
-* Link to &rarr; [Generated Schema FluidPropertyName.1.0.0](../../Generated/reference-data/FluidPropertyName.1.0.0.json)
-* Link to &rarr; [Example Record FluidPropertyName.1.0.0](../../Examples/reference-data/FluidPropertyName.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook FluidPropertyName.1.0.0.xlsx](../../Proposals/reference-data/FluidPropertyName.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema FluidPropertyName.1.0.0.json](../../Authoring/reference-data/FluidPropertyName.1.0.0.json)
+* Link to &rarr; [Generated Schema FluidPropertyName.1.0.0.json](../../Generated/reference-data/FluidPropertyName.1.0.0.json)
+* Link to &rarr; [Example Record FluidPropertyName.1.0.0.json](../../Examples/reference-data/FluidPropertyName.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -8,9 +8,10 @@ Missing description for RiskDiscipline
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskDiscipline:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Authoring Schema RiskDiscipline.1.0.0](../../Authoring/reference-data/RiskDiscipline.1.0.0.json)
-* Link to &rarr; [Generated Schema RiskDiscipline.1.0.0](../../Generated/reference-data/RiskDiscipline.1.0.0.json)
-* Link to &rarr; [Example Record RiskDiscipline.1.0.0](../../Examples/reference-data/RiskDiscipline.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook RiskDiscipline.1.0.0.xlsx](../../Proposals/reference-data/RiskDiscipline.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema RiskDiscipline.1.0.0.json](../../Authoring/reference-data/RiskDiscipline.1.0.0.json)
+* Link to &rarr; [Generated Schema RiskDiscipline.1.0.0.json](../../Generated/reference-data/RiskDiscipline.1.0.0.json)
+* Link to &rarr; [Example Record RiskDiscipline.1.0.0.json](../../Examples/reference-data/RiskDiscipline.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -62,6 +63,32 @@ Missing description for RiskDiscipline
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for RiskDiscipline.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|
+|-----|-----|-----|-----|
+|Cementing|Discpline with specific expertise in wellbore cement and cementing operations|CEM|OSDU|
+|Drilling Fluids|Discpline with specific expertise in the fluids used during wellbore construction and interventions|FLUD|OSDU|
+|Formation Evaluation|Discipline with specific expertise in downhole formation measurement, samling and evaluation|EVAL|OSDU|
+|Geology|Discpline with specific expertise in wellbore geology|GEOL|OSDU|
+|Geomatics|Discpline with specific expertise in geomatics|GEOMAT|OSDU|
+|Geomechanics|Discpline with specific expertise in wellbore stability and geomechnics|GEOMECH|OSDU|
+|Legal|Discpline with specific expertise in lagal matters|LEGAL|OSDU|
+|Logistics|Discpline with specific expertise in logistsis|LOGIST|OSDU|
+|Mud Logging|Discpline with specific expertise in surface data logging and rock cuttings sample analysis|MLOG|OSDU|
+|Pore Pressure|Discpline with specific expertise in formation pressures and their management|PP|OSDU|
+|Supply Chain|Discpline with specific expertise in supply chain|SCHAIN|OSDU|
+|Well Placement|Discpline with specific expertise in placement of the wellbore in 3d space and formation measurement/logging while drilling|DIRLWD|OSDU|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

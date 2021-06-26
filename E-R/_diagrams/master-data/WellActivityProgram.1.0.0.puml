@@ -294,6 +294,8 @@ class "WellActivityProgram" <<master-data>>
    "PlannedLithology" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "WellPlanningWell" <<master-data>>
    "PlannedLithology" --> "1" "WellPlanningWell" : "WellID"
+   "WellPlanningWell" --> "1" "Well" : "[Side-Car relationship via]\nWellID"
+   "WellPlanningWell" --> "1" "GeoPoliticalEntity" : "BlockID"
    class "WellPlanningWellbore" <<master-data>>
    "PlannedLithology" --> "1" "WellPlanningWellbore" : "WellboreID"
    "WellPlanningWellbore" --> "1" "Wellbore" : "[Side-Car relationship via]\nWellboreID"

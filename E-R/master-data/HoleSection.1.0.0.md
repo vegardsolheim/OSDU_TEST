@@ -7,9 +7,10 @@
 A section of a wellbore of a constant diameter
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--HoleSection:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema HoleSection.1.0.0](../../Authoring/master-data/HoleSection.1.0.0.json)
-* Link to &rarr; [Generated Schema HoleSection.1.0.0](../../Generated/master-data/HoleSection.1.0.0.json)
-* Link to &rarr; [Example Record HoleSection.1.0.0](../../Examples/master-data/HoleSection.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook HoleSection.1.0.0.xlsx](../../Proposals/master-data/HoleSection.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema HoleSection.1.0.0.json](../../Authoring/master-data/HoleSection.1.0.0.json)
+* Link to &rarr; [Generated Schema HoleSection.1.0.0.json](../../Generated/master-data/HoleSection.1.0.0.json)
+* Link to &rarr; [Example Record HoleSection.1.0.0.json](../../Examples/master-data/HoleSection.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -103,6 +104,14 @@ A section of a wellbore of a constant diameter
 | Referred to by | [RigUtilization.1.0.0](RigUtilization.1.0.0.md) | HoleSectionId | one |
 | Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | HoleSectionID | one |
 | Referred to by | [WellboreArchitecture.1.0.0](WellboreArchitecture.1.0.0.md) | HoleSectionIDs | many (as array) |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram HoleSection
+ 
+![HoleSection.1.0.0](../_diagrams/master-data/HoleSection.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

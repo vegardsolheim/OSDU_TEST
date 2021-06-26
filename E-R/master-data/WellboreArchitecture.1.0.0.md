@@ -7,9 +7,10 @@
 Describes the physical structures for a borehole
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellboreArchitecture:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema WellboreArchitecture.1.0.0](../../Authoring/master-data/WellboreArchitecture.1.0.0.json)
-* Link to &rarr; [Generated Schema WellboreArchitecture.1.0.0](../../Generated/master-data/WellboreArchitecture.1.0.0.json)
-* Link to &rarr; [Example Record WellboreArchitecture.1.0.0](../../Examples/master-data/WellboreArchitecture.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook WellboreArchitecture.1.0.0.xlsx](../../Proposals/master-data/WellboreArchitecture.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema WellboreArchitecture.1.0.0.json](../../Authoring/master-data/WellboreArchitecture.1.0.0.json)
+* Link to &rarr; [Generated Schema WellboreArchitecture.1.0.0.json](../../Generated/master-data/WellboreArchitecture.1.0.0.json)
+* Link to &rarr; [Example Record WellboreArchitecture.1.0.0.json](../../Examples/master-data/WellboreArchitecture.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -88,6 +89,7 @@ Describes the physical structures for a borehole
 |data.InstalledTubulars[].MeasuredDepthErrorTop| |number|optional|Measured Depth Tubular Top Error|The error associated with the measured depth at the top of the tubular|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InstalledTubulars[].MeasuredDepthErrorBase| |number|optional|Measured Depth Tubular Base Error|The  error associated with the measured depth at the base of the tubular|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InstalledTubulars[].TubularAssemblyID &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.0.0.md)| |string|required|Tubular Assembly Identifier|Identifier of the tubular assembly actually installed or to be installed|<code>^[\w\-\.]+:work-product-component\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.InstalledTubulars[].TubularDesignID| |string|optional|Tubular Design Identifier|Identifier of the tubular design|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
