@@ -25,7 +25,6 @@
         "Description": "Discpline with specific expertise in the fluids used during wellbore construction and interventions",
         "Code": "FLUD",
         "AttributionAuthority": "OSDU",
-        "ID": "FLUD",
         "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
       }
     },
@@ -53,7 +52,6 @@
         "Description": "Discpline with specific expertise in wellbore cement and cementing operations",
         "Code": "CEM",
         "AttributionAuthority": "OSDU",
-        "ID": "CEM",
         "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
       }
     },
@@ -81,7 +79,6 @@
         "Description": "Discpline with specific expertise in placement of the wellbore in 3d space and formation measurement/logging while drilling",
         "Code": "DIRLWD",
         "AttributionAuthority": "OSDU",
-        "ID": "DIRLWD",
         "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
       }
     },
@@ -109,7 +106,6 @@
         "Description": "Discpline with specific expertise in surface data logging and rock cuttings sample analysis",
         "Code": "MLOG",
         "AttributionAuthority": "OSDU",
-        "ID": "MLOG",
         "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
       }
     },
@@ -137,7 +133,6 @@
         "Description": "Discpline with specific expertise in wellbore stability and geomechnics",
         "Code": "GEOMECH",
         "AttributionAuthority": "OSDU",
-        "ID": "GEOMECH",
         "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
       }
     },
@@ -165,7 +160,6 @@
         "Description": "Discpline with specific expertise in formation pressures and their management",
         "Code": "PP",
         "AttributionAuthority": "OSDU",
-        "ID": "PP",
         "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
       }
     },
@@ -193,7 +187,6 @@
         "Description": "Discpline with specific expertise in wellbore geology",
         "Code": "GEOL",
         "AttributionAuthority": "OSDU",
-        "ID": "GEOL",
         "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
       }
     },
@@ -221,7 +214,6 @@
         "Description": "Discipline with specific expertise in downhole formation measurement, samling and evaluation",
         "Code": "EVAL",
         "AttributionAuthority": "OSDU",
-        "ID": "EVAL",
         "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
       }
     },
@@ -249,7 +241,6 @@
         "Description": "Discpline with specific expertise in geomatics",
         "Code": "GEOMAT",
         "AttributionAuthority": "OSDU",
-        "ID": "GEOMAT",
         "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
       }
     },
@@ -277,7 +268,6 @@
         "Description": "Discpline with specific expertise in supply chain",
         "Code": "SCHAIN",
         "AttributionAuthority": "OSDU",
-        "ID": "SCHAIN",
         "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
       }
     },
@@ -305,7 +295,6 @@
         "Description": "Discpline with specific expertise in logistsis",
         "Code": "LOGIST",
         "AttributionAuthority": "OSDU",
-        "ID": "LOGIST",
         "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
       }
     },
@@ -333,7 +322,6 @@
         "Description": "Discpline with specific expertise in lagal matters",
         "Code": "LEGAL",
         "AttributionAuthority": "OSDU",
-        "ID": "LEGAL",
         "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA e481d4a9."
       }
     }

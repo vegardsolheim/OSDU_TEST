@@ -24,7 +24,6 @@
         "Name": "Abnormal Tendency Changes",
         "Description": "Use to categorize a risk as related to abnormal tendency changes",
         "AttributionAuthority": "WITSML",
-        "ID": "Abnormal%20Tendency%20Changes",
         "Code": "Abnormal Tendency Changes",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -52,7 +51,6 @@
         "Name": "Asset",
         "Description": "Use to categorize a risk as related to asset",
         "AttributionAuthority": "WITSML",
-        "ID": "Asset",
         "Code": "Asset",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -80,7 +78,6 @@
         "Name": "Automotive",
         "Description": "Use to categorize a risk as related to automotive",
         "AttributionAuthority": "WITSML",
-        "ID": "Automotive",
         "Code": "Automotive",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -108,7 +105,6 @@
         "Name": "Ballooning",
         "Description": "Use to categorize a risk as related to ballooning",
         "AttributionAuthority": "WITSML",
-        "ID": "Ballooning",
         "Code": "Ballooning",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -136,7 +132,6 @@
         "Name": "Bed Parallel",
         "Description": "Use to categorize a risk as related to bed parallel",
         "AttributionAuthority": "WITSML",
-        "ID": "Bed%20Parallel",
         "Code": "Bed Parallel",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -164,7 +159,6 @@
         "Name": "Bha Change For Directional",
         "Description": "Use to categorize a risk as related to BHA change for directional",
         "AttributionAuthority": "WITSML",
-        "ID": "Bha%20Change%20For%20Directional",
         "Code": "Bha Change For Directional",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -192,7 +186,6 @@
         "Name": "Bit Balling",
         "Description": "Use to categorize a risk as related to bit balling",
         "AttributionAuthority": "WITSML",
-        "ID": "Bit%20Balling",
         "Code": "Bit Balling",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -220,7 +213,6 @@
         "Name": "Bit Or Bha Performance",
         "Description": "Use to categorize a risk as related to bit or BHA performance",
         "AttributionAuthority": "WITSML",
-        "ID": "Bit%20Or%20Bha%20Performance",
         "Code": "Bit Or Bha Performance",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -248,7 +240,6 @@
         "Name": "Blow Out Preventer Events",
         "Description": "Use to categorize a risk as related to blow out preventer events",
         "AttributionAuthority": "WITSML",
-        "ID": "Blow%20Out%20Preventer%20Events",
         "Code": "Blow Out Preventer Events",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -276,7 +267,6 @@
         "Name": "Breakouts",
         "Description": "Use to categorize a risk as related to breakouts",
         "AttributionAuthority": "WITSML",
-        "ID": "Breakouts",
         "Code": "Breakouts",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -304,7 +294,6 @@
         "Name": "Broaching",
         "Description": "Use to categorize a risk as related to broaching",
         "AttributionAuthority": "WITSML",
-        "ID": "Broaching",
         "Code": "Broaching",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -332,7 +321,6 @@
         "Name": "Casing Collapse",
         "Description": "Use to categorize a risk as related to casing collapse",
         "AttributionAuthority": "WITSML",
-        "ID": "Casing%20Collapse",
         "Code": "Casing Collapse",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -360,7 +348,6 @@
         "Name": "Casing Rotation Or Reciprocation Rqd",
         "Description": "Use to categorize a risk as related to casing rotation or reciprocation rqd",
         "AttributionAuthority": "WITSML",
-        "ID": "Casing%20Rotation%20Or%20Reciprocation%20Rqd",
         "Code": "Casing Rotation Or Reciprocation Rqd",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -388,7 +375,6 @@
         "Name": "Casing Surge Losses",
         "Description": "Use to categorize a risk as related to casing surge losses",
         "AttributionAuthority": "WITSML",
-        "ID": "Casing%20Surge%20Losses",
         "Code": "Casing Surge Losses",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -416,7 +402,6 @@
         "Name": "Circulating Equipment Failure",
         "Description": "Use to categorize a risk as related to circulating equipment failure",
         "AttributionAuthority": "WITSML",
-        "ID": "Circulating%20Equipment%20Failure",
         "Code": "Circulating Equipment Failure",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -444,7 +429,6 @@
         "Name": "Completion Equipment Failure",
         "Description": "Use to categorize a risk as related to completion equipment failure",
         "AttributionAuthority": "WITSML",
-        "ID": "Completion%20Equipment%20Failure",
         "Code": "Completion Equipment Failure",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -472,7 +456,6 @@
         "Name": "Completion Or Casing",
         "Description": "Use to categorize a risk as related to completion or casing",
         "AttributionAuthority": "WITSML",
-        "ID": "Completion%20Or%20Casing",
         "Code": "Completion Or Casing",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -500,7 +483,6 @@
         "Name": "Delay Due To Political Unrest",
         "Description": "Use to categorize a risk as related to delay due to political unrest",
         "AttributionAuthority": "WITSML",
-        "ID": "Delay%20Due%20To%20Political%20Unrest",
         "Code": "Delay Due To Political Unrest",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -528,7 +510,6 @@
         "Name": "Downhole Tool",
         "Description": "Use to categorize a risk as related to downhole tool",
         "AttributionAuthority": "WITSML",
-        "ID": "Downhole%20Tool",
         "Code": "Downhole Tool",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -556,7 +537,6 @@
         "Name": "Drilling Greater Than 1000 Feet/Day",
         "Description": "Use to categorize a risk as related to drilling greater than 1000 feet/day",
         "AttributionAuthority": "WITSML",
-        "ID": "Drilling%20Greater%20Than%201000%20Feet%2FDay",
         "Code": "Drilling Greater Than 1000 Feet/Day",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -584,7 +564,6 @@
         "Name": "Drilling Greater Than 2000 Feet/Day",
         "Description": "Use to categorize a risk as related to drilling greater than 2000 feet/day",
         "AttributionAuthority": "WITSML",
-        "ID": "Drilling%20Greater%20Than%202000%20Feet%2FDay",
         "Code": "Drilling Greater Than 2000 Feet/Day",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -612,7 +591,6 @@
         "Name": "Drilling Less Than 20 Feet/Day",
         "Description": "Use to categorize a risk as related to drilling less than 20 feet/day",
         "AttributionAuthority": "WITSML",
-        "ID": "Drilling%20Less%20Than%2020%20Feet%2FDay",
         "Code": "Drilling Less Than 20 Feet/Day",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -640,7 +618,6 @@
         "Name": "Drilling Optimization",
         "Description": "Use to categorize a risk as related to drilling optimization",
         "AttributionAuthority": "WITSML",
-        "ID": "Drilling%20Optimization",
         "Code": "Drilling Optimization",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -668,7 +645,6 @@
         "Name": "Early Cement Setup",
         "Description": "Use to categorize a risk as related to early cement setup",
         "AttributionAuthority": "WITSML",
-        "ID": "Early%20Cement%20Setup",
         "Code": "Early Cement Setup",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -696,7 +672,6 @@
         "Name": "Electrical System Failure",
         "Description": "Use to categorize a risk as related to electrical system failure",
         "AttributionAuthority": "WITSML",
-        "ID": "Electrical%20System%20Failure",
         "Code": "Electrical System Failure",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -724,7 +699,6 @@
         "Name": "Environmental",
         "Description": "Use to categorize a risk as related to environmental",
         "AttributionAuthority": "WITSML",
-        "ID": "Environmental",
         "Code": "Environmental",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -752,7 +726,6 @@
         "Name": "Excessive Bit Wear Or Gauge",
         "Description": "Use to categorize a risk as related to excessive bit wear or gauge",
         "AttributionAuthority": "WITSML",
-        "ID": "Excessive%20Bit%20Wear%20Or%20Gauge",
         "Code": "Excessive Bit Wear Or Gauge",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -780,7 +753,6 @@
         "Name": "Excessive Casing Wear Or Cuttings",
         "Description": "Use to categorize a risk as related to excessive casing wear or cuttings",
         "AttributionAuthority": "WITSML",
-        "ID": "Excessive%20Casing%20Wear%20Or%20Cuttings",
         "Code": "Excessive Casing Wear Or Cuttings",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -808,7 +780,6 @@
         "Name": "Excessive Circulation",
         "Description": "Use to categorize a risk as related to excessive circulation",
         "AttributionAuthority": "WITSML",
-        "ID": "Excessive%20Circulation",
         "Code": "Excessive Circulation",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -836,7 +807,6 @@
         "Name": "Excessive Doglegs",
         "Description": "Use to categorize a risk as related to excessive doglegs",
         "AttributionAuthority": "WITSML",
-        "ID": "Excessive%20Doglegs",
         "Code": "Excessive Doglegs",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -864,7 +834,6 @@
         "Name": "Excessive Drag",
         "Description": "Use to categorize a risk as related to excessive drag",
         "AttributionAuthority": "WITSML",
-        "ID": "Excessive%20Drag",
         "Code": "Excessive Drag",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -892,7 +861,6 @@
         "Name": "Excessive Formation Damage Or Skin",
         "Description": "Use to categorize a risk as related to excessive formation damage or skin",
         "AttributionAuthority": "WITSML",
-        "ID": "Excessive%20Formation%20Damage%20Or%20Skin",
         "Code": "Excessive Formation Damage Or Skin",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -920,7 +888,6 @@
         "Name": "Excessive Pipe Cement Scaling",
         "Description": "Use to categorize a risk as related to excessive pipe cement scaling",
         "AttributionAuthority": "WITSML",
-        "ID": "Excessive%20Pipe%20Cement%20Scaling",
         "Code": "Excessive Pipe Cement Scaling",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -948,7 +915,6 @@
         "Name": "Excessive Time For Bha Makeup",
         "Description": "Use to categorize a risk as related to excessive time for BHA makeup",
         "AttributionAuthority": "WITSML",
-        "ID": "Excessive%20Time%20For%20Bha%20Makeup",
         "Code": "Excessive Time For Bha Makeup",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -976,7 +942,6 @@
         "Name": "Excessive Torque",
         "Description": "Use to categorize a risk as related to excessive torque",
         "AttributionAuthority": "WITSML",
-        "ID": "Excessive%20Torque",
         "Code": "Excessive Torque",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1004,7 +969,6 @@
         "Name": "Failed Inspections Or Fatigue Wear",
         "Description": "Use to categorize a risk as related to failed inspections or fatigue wear",
         "AttributionAuthority": "WITSML",
-        "ID": "Failed%20Inspections%20Or%20Fatigue%20Wear",
         "Code": "Failed Inspections Or Fatigue Wear",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1032,7 +996,6 @@
         "Name": "Fishing",
         "Description": "Use to categorize a risk as related to fishing",
         "AttributionAuthority": "WITSML",
-        "ID": "Fishing",
         "Code": "Fishing",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1060,7 +1023,6 @@
         "Name": "Formation Integrity Test",
         "Description": "Use to categorize a risk as related to formation integrity test",
         "AttributionAuthority": "WITSML",
-        "ID": "Formation%20Integrity%20Test",
         "Code": "Formation Integrity Test",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1088,7 +1050,6 @@
         "Name": "Fracture Problems",
         "Description": "Use to categorize a risk as related to fracture problems",
         "AttributionAuthority": "WITSML",
-        "ID": "Fracture%20Problems",
         "Code": "Fracture Problems",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1116,7 +1077,6 @@
         "Name": "Gas Hydrates",
         "Description": "Use to categorize a risk as related to gas hydrates",
         "AttributionAuthority": "WITSML",
-        "ID": "Gas%20Hydrates",
         "Code": "Gas Hydrates",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1144,7 +1104,6 @@
         "Name": "Gas Kick",
         "Description": "Use to categorize a risk as related to the occurance of a gas kick",
         "AttributionAuthority": "WITSML",
-        "ID": "Gas%20Kick",
         "Code": "Gas Kick",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1172,7 +1131,6 @@
         "Name": "Geosteering",
         "Description": "Use to categorize a risk as related to geosteering",
         "AttributionAuthority": "WITSML",
-        "ID": "Geosteering",
         "Code": "Geosteering",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1200,7 +1158,6 @@
         "Name": "Good Hole Cleaning At High Rop",
         "Description": "Use to categorize a risk as related to good hole cleaning at high ROP",
         "AttributionAuthority": "WITSML",
-        "ID": "Good%20Hole%20Cleaning%20At%20High%20Rop",
         "Code": "Good Hole Cleaning At High Rop",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1228,7 +1185,6 @@
         "Name": "Gumbo Problems",
         "Description": "Use to categorize a risk as related to gumbo problems",
         "AttributionAuthority": "WITSML",
-        "ID": "Gumbo%20Problems",
         "Code": "Gumbo Problems",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1256,7 +1212,6 @@
         "Name": "High Ecd - Rheology Related",
         "Description": "Use to categorize a risk as related to high ECD rheology related",
         "AttributionAuthority": "WITSML",
-        "ID": "High%20Ecd%20-%20Rheology%20Related",
         "Code": "High Ecd - Rheology Related",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1284,7 +1239,6 @@
         "Name": "High Mud Weight",
         "Description": "Use to categorize a risk as related to high mud weight",
         "AttributionAuthority": "WITSML",
-        "ID": "High%20Mud%20Weight",
         "Code": "High Mud Weight",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1312,7 +1266,6 @@
         "Name": "High Rate Of Bit Penetration",
         "Description": "Use to categorize a risk as related to high rate of bit penetration",
         "AttributionAuthority": "WITSML",
-        "ID": "High%20Rate%20Of%20Bit%20Penetration",
         "Code": "High Rate Of Bit Penetration",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1340,7 +1293,6 @@
         "Name": "Hoisting Equipment Failure",
         "Description": "Use to categorize a risk as related to hoisting equipment failure",
         "AttributionAuthority": "WITSML",
-        "ID": "Hoisting%20Equipment%20Failure",
         "Code": "Hoisting Equipment Failure",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1368,7 +1320,6 @@
         "Name": "HSE",
         "Description": "Use to categorize a risk as related to HSE",
         "AttributionAuthority": "WITSML",
-        "ID": "HSE",
         "Code": "HSE",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1396,7 +1347,6 @@
         "Name": "In-Field Referencing (Ifr) Actions",
         "Description": "Use to categorize a risk as related to in-field referencing (IFR) actions",
         "AttributionAuthority": "WITSML",
-        "ID": "In-Field%20Referencing%20%28Ifr%29%20Actions",
         "Code": "In-Field Referencing (Ifr) Actions",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1424,7 +1374,6 @@
         "Name": "Information",
         "Description": "Use to categorize a risk as related to information",
         "AttributionAuthority": "WITSML",
-        "ID": "Information",
         "Code": "Information",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1452,7 +1401,6 @@
         "Name": "Junk In Hole",
         "Description": "Use to categorize a risk as related to junk in hole",
         "AttributionAuthority": "WITSML",
-        "ID": "Junk%20In%20Hole",
         "Code": "Junk In Hole",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1480,7 +1428,6 @@
         "Name": "Leak-Off Test",
         "Description": "Use to categorize a risk as related to leak-off test",
         "AttributionAuthority": "WITSML",
-        "ID": "Leak-Off%20Test",
         "Code": "Leak-Off Test",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1508,7 +1455,6 @@
         "Name": "Loss Circulation",
         "Description": "Use to categorize a risk as related to the occurance of lost circulation",
         "AttributionAuthority": "WITSML",
-        "ID": "Loss%20Circulation",
         "Code": "Loss Circulation",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1536,7 +1482,6 @@
         "Name": "Lost Cones Or Broken Cutters",
         "Description": "Use to categorize a risk as related to lost cones or broken cutters",
         "AttributionAuthority": "WITSML",
-        "ID": "Lost%20Cones%20Or%20Broken%20Cutters",
         "Code": "Lost Cones Or Broken Cutters",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1564,7 +1509,6 @@
         "Name": "Low Rate Of Bit Penetration",
         "Description": "Use to categorize a risk as related to low rate of bit penetration",
         "AttributionAuthority": "WITSML",
-        "ID": "Low%20Rate%20Of%20Bit%20Penetration",
         "Code": "Low Rate Of Bit Penetration",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1592,7 +1536,6 @@
         "Name": "Mechanical",
         "Description": "Use to categorize a risk as related to mechanical",
         "AttributionAuthority": "WITSML",
-        "ID": "Mechanical",
         "Code": "Mechanical",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1620,7 +1563,6 @@
         "Name": "Milling",
         "Description": "Use to categorize a risk as related to milling",
         "AttributionAuthority": "WITSML",
-        "ID": "Milling",
         "Code": "Milling",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1648,7 +1590,6 @@
         "Name": "Miscellaneous Rig Equipment",
         "Description": "Use to categorize a risk as related to miscellaneous rig equipment",
         "AttributionAuthority": "WITSML",
-        "ID": "Miscellaneous%20Rig%20Equipment",
         "Code": "Miscellaneous Rig Equipment",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1676,7 +1617,6 @@
         "Name": "Motor Or Rotary Steerable System Failure",
         "Description": "Use to categorize a risk as related to motor or rotary steerable system failure",
         "AttributionAuthority": "WITSML",
-        "ID": "Motor%20Or%20Rotary%20Steerable%20System%20Failure",
         "Code": "Motor Or Rotary Steerable System Failure",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1704,7 +1644,6 @@
         "Name": "Mud Stability Problems",
         "Description": "Use to categorize a risk as related to mud stability problems",
         "AttributionAuthority": "WITSML",
-        "ID": "Mud%20Stability%20Problems",
         "Code": "Mud Stability Problems",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1732,7 +1671,6 @@
         "Name": "Mud Weight Change",
         "Description": "Use to categorize a risk as related to mud weight change",
         "AttributionAuthority": "WITSML",
-        "ID": "Mud%20Weight%20Change",
         "Code": "Mud Weight Change",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1760,7 +1698,6 @@
         "Name": "Other",
         "Description": "Use to categorize a risk as related to other",
         "AttributionAuthority": "WITSML",
-        "ID": "Other",
         "Code": "Other",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1788,7 +1725,6 @@
         "Name": "Other Influx Or Kicks",
         "Description": "Use to categorize a risk as related to the occurance of other influx or kicks",
         "AttributionAuthority": "WITSML",
-        "ID": "Other%20Influx%20Or%20Kicks",
         "Code": "Other Influx Or Kicks",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1816,7 +1752,6 @@
         "Name": "Pending Analysis",
         "Description": "Use to categorize a risk as related to pending analysis",
         "AttributionAuthority": "WITSML",
-        "ID": "Pending%20Analysis",
         "Code": "Pending Analysis",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1844,7 +1779,6 @@
         "Name": "Performing A Kill",
         "Description": "Use to categorize a risk as related to performing a well kill",
         "AttributionAuthority": "WITSML",
-        "ID": "Performing%20A%20Kill",
         "Code": "Performing A Kill",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1872,7 +1806,6 @@
         "Name": "Personnel",
         "Description": "Use to categorize a risk as related to personnel",
         "AttributionAuthority": "WITSML",
-        "ID": "Personnel",
         "Code": "Personnel",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1900,7 +1833,6 @@
         "Name": "Pit Gain Or Loss",
         "Description": "Use to categorize a risk as related to pit gain or loss",
         "AttributionAuthority": "WITSML",
-        "ID": "Pit%20Gain%20Or%20Loss",
         "Code": "Pit Gain Or Loss",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1928,7 +1860,6 @@
         "Name": "Poor Hole Cleaning",
         "Description": "Use to categorize a risk as related to the occurance of poor hole cleaning",
         "AttributionAuthority": "WITSML",
-        "ID": "Poor%20Hole%20Cleaning",
         "Code": "Poor Hole Cleaning",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1956,7 +1887,6 @@
         "Name": "Pore Pressure",
         "Description": "Use to categorize a risk as related to pore pressure",
         "AttributionAuthority": "WITSML",
-        "ID": "Pore%20Pressure",
         "Code": "Pore Pressure",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -1984,7 +1914,6 @@
         "Name": "Reaming Greater Than 2 Hours",
         "Description": "Use to categorize a risk as related to reaming greater than 2 hours",
         "AttributionAuthority": "WITSML",
-        "ID": "Reaming%20Greater%20Than%202%20Hours",
         "Code": "Reaming Greater Than 2 Hours",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2012,7 +1941,6 @@
         "Name": "Resurveying",
         "Description": "Use to categorize a risk as related to resurveying",
         "AttributionAuthority": "WITSML",
-        "ID": "Resurveying",
         "Code": "Resurveying",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2040,7 +1968,6 @@
         "Name": "Rig Communications",
         "Description": "Use to categorize a risk as related to rig communications",
         "AttributionAuthority": "WITSML",
-        "ID": "Rig%20Communications",
         "Code": "Rig Communications",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2068,7 +1995,6 @@
         "Name": "Rig Move",
         "Description": "Use to categorize a risk as related to rig move",
         "AttributionAuthority": "WITSML",
-        "ID": "Rig%20Move",
         "Code": "Rig Move",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2096,7 +2022,6 @@
         "Name": "Riser Disconnect",
         "Description": "Use to categorize a risk as related to riser disconnect",
         "AttributionAuthority": "WITSML",
-        "ID": "Riser%20Disconnect",
         "Code": "Riser Disconnect",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2124,7 +2049,6 @@
         "Name": "Shallow Gas Flow",
         "Description": "Use to categorize a risk as related to shallow gas flow",
         "AttributionAuthority": "WITSML",
-        "ID": "Shallow%20Gas%20Flow",
         "Code": "Shallow Gas Flow",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2152,7 +2076,6 @@
         "Name": "Shallow Water Influx",
         "Description": "Use to categorize a risk as related to the occurance of a shallow water influx",
         "AttributionAuthority": "WITSML",
-        "ID": "Shallow%20Water%20Influx",
         "Code": "Shallow Water Influx",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2180,7 +2103,6 @@
         "Name": "Shoe Failures",
         "Description": "Use to categorize a risk as related to shoe failures",
         "AttributionAuthority": "WITSML",
-        "ID": "Shoe%20Failures",
         "Code": "Shoe Failures",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2208,7 +2130,6 @@
         "Name": "Sidetrack",
         "Description": "Use to categorize a risk as related to sidetrack",
         "AttributionAuthority": "WITSML",
-        "ID": "Sidetrack",
         "Code": "Sidetrack",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2236,7 +2157,6 @@
         "Name": "Sloughing Or Packoffs",
         "Description": "Use to categorize a risk as related to sloughing or packoffs",
         "AttributionAuthority": "WITSML",
-        "ID": "Sloughing%20Or%20Packoffs",
         "Code": "Sloughing Or Packoffs",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2264,7 +2184,6 @@
         "Name": "Special Additives Needed",
         "Description": "Use to categorize a risk as related to the need for special fluid additives",
         "AttributionAuthority": "WITSML",
-        "ID": "Special%20Additives%20Needed",
         "Code": "Special Additives Needed",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2292,7 +2211,6 @@
         "Name": "Squeeze Jobs",
         "Description": "Use to categorize a risk as related to squeeze jobs",
         "AttributionAuthority": "WITSML",
-        "ID": "Squeeze%20Jobs",
         "Code": "Squeeze Jobs",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2320,7 +2238,6 @@
         "Name": "Stick And Slip",
         "Description": "Use to categorize a risk as related to stick and slip",
         "AttributionAuthority": "WITSML",
-        "ID": "Stick%20And%20Slip",
         "Code": "Stick And Slip",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2348,7 +2265,6 @@
         "Name": "Stratigraphy",
         "Description": "Use to categorize a risk as related to stratigraphy",
         "AttributionAuthority": "WITSML",
-        "ID": "Stratigraphy",
         "Code": "Stratigraphy",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2376,7 +2292,6 @@
         "Name": "Stuck Casing Or Completion",
         "Description": "Use to categorize a risk as related to stuck casing or completion",
         "AttributionAuthority": "WITSML",
-        "ID": "Stuck%20Casing%20Or%20Completion",
         "Code": "Stuck Casing Or Completion",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2404,7 +2319,6 @@
         "Name": "Stuck Pipe",
         "Description": "Use to categorize a risk as related to stuck pipe",
         "AttributionAuthority": "WITSML",
-        "ID": "Stuck%20Pipe",
         "Code": "Stuck Pipe",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2432,7 +2346,6 @@
         "Name": "Surface Instrumentation Problems",
         "Description": "Use to categorize a risk as related to surface instrumentation problems",
         "AttributionAuthority": "WITSML",
-        "ID": "Surface%20Instrumentation%20Problems",
         "Code": "Surface Instrumentation Problems",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2460,7 +2373,6 @@
         "Name": "Surface System",
         "Description": "Use to categorize a risk as related to surface system",
         "AttributionAuthority": "WITSML",
-        "ID": "Surface%20System",
         "Code": "Surface System",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2488,7 +2400,6 @@
         "Name": "Tectonics",
         "Description": "Use to categorize a risk as related to tectonics",
         "AttributionAuthority": "WITSML",
-        "ID": "Tectonics",
         "Code": "Tectonics",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2516,7 +2427,6 @@
         "Name": "Tight Hole Or Overpull",
         "Description": "Use to categorize a risk as related to tight hole or overpull",
         "AttributionAuthority": "WITSML",
-        "ID": "Tight%20Hole%20Or%20Overpull",
         "Code": "Tight Hole Or Overpull",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2544,7 +2454,6 @@
         "Name": "Time",
         "Description": "Use to categorize a risk as related to time",
         "AttributionAuthority": "WITSML",
-        "ID": "Time",
         "Code": "Time",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2572,7 +2481,6 @@
         "Name": "Tool Or Equipment Failure",
         "Description": "Use to categorize a risk as related to tool or equipment failure",
         "AttributionAuthority": "WITSML",
-        "ID": "Tool%20Or%20Equipment%20Failure",
         "Code": "Tool Or Equipment Failure",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2600,7 +2508,6 @@
         "Name": "Topdrive Failure",
         "Description": "Use to categorize a risk as related to topdrive failure",
         "AttributionAuthority": "WITSML",
-        "ID": "Topdrive%20Failure",
         "Code": "Topdrive Failure",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2628,7 +2535,6 @@
         "Name": "Trips Greater Than 24 Hours",
         "Description": "Use to categorize a risk as related to trips greater than 24 hours",
         "AttributionAuthority": "WITSML",
-        "ID": "Trips%20Greater%20Than%2024%20Hours",
         "Code": "Trips Greater Than 24 Hours",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2656,7 +2562,6 @@
         "Name": "Twist Off",
         "Description": "Use to categorize a risk as related to twist off",
         "AttributionAuthority": "WITSML",
-        "ID": "Twist%20Off",
         "Code": "Twist Off",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2684,7 +2589,6 @@
         "Name": "Uneven Wear Of Bha",
         "Description": "Use to categorize a risk as related to uneven wear of BHA",
         "AttributionAuthority": "WITSML",
-        "ID": "Uneven%20Wear%20Of%20Bha",
         "Code": "Uneven Wear Of Bha",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2712,7 +2616,6 @@
         "Name": "Uneven Wear Of Drillstring",
         "Description": "Use to categorize a risk as related to uneven wear of drillstring",
         "AttributionAuthority": "WITSML",
-        "ID": "Uneven%20Wear%20Of%20Drillstring",
         "Code": "Uneven Wear Of Drillstring",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2740,7 +2643,6 @@
         "Name": "Unstable Zones",
         "Description": "Use to categorize a risk as related to unstable zones",
         "AttributionAuthority": "WITSML",
-        "ID": "Unstable%20Zones",
         "Code": "Unstable Zones",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2768,7 +2670,6 @@
         "Name": "Vibration - Axial",
         "Description": "Use to categorize a risk as related to vibration - axial",
         "AttributionAuthority": "WITSML",
-        "ID": "Vibration%20-%20Axial",
         "Code": "Vibration - Axial",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2796,7 +2697,6 @@
         "Name": "Vibration - Torsional",
         "Description": "Use to categorize a risk as related to vibration - torsional",
         "AttributionAuthority": "WITSML",
-        "ID": "Vibration%20-%20Torsional",
         "Code": "Vibration - Torsional",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2824,7 +2724,6 @@
         "Name": "Vibration - Transverse",
         "Description": "Use to categorize a risk as related to vibration - transverse",
         "AttributionAuthority": "WITSML",
-        "ID": "Vibration%20-%20Transverse",
         "Code": "Vibration - Transverse",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2852,7 +2751,6 @@
         "Name": "Vibration Unknown Or Rough Drilling",
         "Description": "Use to categorize a risk as related to vibration unknown or rough drilling",
         "AttributionAuthority": "WITSML",
-        "ID": "Vibration%20Unknown%20Or%20Rough%20Drilling",
         "Code": "Vibration Unknown Or Rough Drilling",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2880,7 +2778,6 @@
         "Name": "Waiting On Decisions",
         "Description": "Use to categorize a risk as related to waiting on decisions",
         "AttributionAuthority": "WITSML",
-        "ID": "Waiting%20On%20Decisions",
         "Code": "Waiting On Decisions",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2908,7 +2805,6 @@
         "Name": "Waiting On Tools",
         "Description": "Use to categorize a risk as related to waiting on tools",
         "AttributionAuthority": "WITSML",
-        "ID": "Waiting%20On%20Tools",
         "Code": "Waiting On Tools",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2936,7 +2832,6 @@
         "Name": "Waiting On Weather",
         "Description": "Use to categorize a risk as related to waiting on weather",
         "AttributionAuthority": "WITSML",
-        "ID": "Waiting%20On%20Weather",
         "Code": "Waiting On Weather",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2964,7 +2859,6 @@
         "Name": "Washouts",
         "Description": "Use to categorize a risk as related to washouts",
         "AttributionAuthority": "WITSML",
-        "ID": "Washouts",
         "Code": "Washouts",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -2992,7 +2886,6 @@
         "Name": "Well Collision - Actual",
         "Description": "Use to categorize a risk as related to well collision - actual",
         "AttributionAuthority": "WITSML",
-        "ID": "Well%20Collision%20-%20Actual",
         "Code": "Well Collision - Actual",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -3020,7 +2913,6 @@
         "Name": "Well Collision - Technical",
         "Description": "Use to categorize a risk as related to well collision - technical",
         "AttributionAuthority": "WITSML",
-        "ID": "Well%20Collision%20-%20Technical",
         "Code": "Well Collision - Technical",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -3048,7 +2940,6 @@
         "Name": "Wellbore Stability",
         "Description": "Use to categorize a risk as related to wellbore stability",
         "AttributionAuthority": "WITSML",
-        "ID": "Wellbore%20Stability",
         "Code": "Wellbore Stability",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -3076,7 +2967,6 @@
         "Name": "Wireline Stuck In Hole",
         "Description": "Use to categorize a risk as related to wireline stuck in hole",
         "AttributionAuthority": "WITSML",
-        "ID": "Wireline%20Stuck%20In%20Hole",
         "Code": "Wireline Stuck In Hole",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }
@@ -3104,7 +2994,6 @@
         "Name": "Wrong Total Flow Area",
         "Description": "Use to categorize a risk as related to wrong total flow area",
         "AttributionAuthority": "WITSML",
-        "ID": "Wrong%20Total%20Flow%20Area",
         "Code": "Wrong Total Flow Area",
         "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
       }

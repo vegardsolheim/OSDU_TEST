@@ -25,7 +25,6 @@
         "Description": "Group wide or Global risks",
         "Code": "GLOB",
         "AttributionAuthority": "OSDU",
-        "ID": "GLOB",
         "Source": "Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 2e1a4486."
       }
     },
@@ -53,7 +52,6 @@
         "Description": "Region wide risks",
         "Code": "REG",
         "AttributionAuthority": "OSDU",
-        "ID": "REG",
         "Source": "Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 2e1a4486."
       }
     },
@@ -81,7 +79,6 @@
         "Description": "Risks with appliacbility at a Field level",
         "Code": "FLD",
         "AttributionAuthority": "OSDU",
-        "ID": "FLD",
         "Source": "Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 2e1a4486."
       }
     },
@@ -109,7 +106,6 @@
         "Description": "Risks associated with a Well",
         "Code": "WELL",
         "AttributionAuthority": "OSDU",
-        "ID": "WELL",
         "Source": "Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 2e1a4486."
       }
     }

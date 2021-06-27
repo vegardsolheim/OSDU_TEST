@@ -25,7 +25,6 @@
         "Description": "Primary or Principal program",
         "Code": "PRIM",
         "AttributionAuthority": "OSDU",
-        "ID": "PRIM",
         "Source": "Workbook Authoring/WellActivityProgramType.1.0.0.xlsx; commit SHA e030d7d3."
       }
     },
@@ -58,7 +57,6 @@
         "Description": "Secondary or Backup program",
         "Code": "CONT",
         "AttributionAuthority": "OSDU",
-        "ID": "CONT",
         "Source": "Workbook Authoring/WellActivityProgramType.1.0.0.xlsx; commit SHA e030d7d3."
       }
     }
