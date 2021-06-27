@@ -121,6 +121,7 @@ A document can be any document that is required to be stored in an electronic fo
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Referred to by | [SeismicGeoRefImageWorkProduct.1.0.0](../work-product/SeismicGeoRefImageWorkProduct.1.0.0.md) | Components | many (as array) |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

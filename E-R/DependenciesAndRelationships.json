@@ -5067,12 +5067,49 @@
     ]
   },
   "SeismicGeoRefImageWorkProduct.1.0.0": {
-    "dependencies": [],
+    "dependencies": [
+      "AbstractSpatialLocation.1.0.0"
+    ],
     "entity_name": "SeismicGeoRefImageWorkProduct",
     "group": "work-product",
     "inherited_from": [],
     "kind": "osdu:wks:work-product--SeismicGeoRefImageWorkProduct:1.0.0",
     "relations": [
+      {
+        "cardinality": "*",
+        "name": "Components",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SpatialPoint",
+        "targetEntity": "AbstractSpatialLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SpatialArea",
+        "targetEntity": "AbstractSpatialLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "LineageAssertions.ID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "any-group-type",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LineageAssertions.LineageRelationshipType",
+        "targetEntity": "LineageRelationshipType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
       {
         "cardinality": "*",
         "name": "SeismicTraceDataIDs",

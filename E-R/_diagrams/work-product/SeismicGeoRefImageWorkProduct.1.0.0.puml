@@ -20,23 +20,8 @@ package "SeismicGeoRefImageWorkProduct.1.0.0 Entity" <<rectangle>>
 {
 class "SeismicGeoRefImageWorkProduct" <<work-product>>
    note top of "SeismicGeoRefImageWorkProduct" : Class evaluated\nin this E-R diagram
-   class "SeismicTraceData" <<work-product-component>>
-   "SeismicGeoRefImageWorkProduct" --> "*" "SeismicTraceData" : "SeismicTraceDataIDs"
-   abstract class "AbstractWPCGroupType" <<abstract>>
-   "SeismicTraceData" *-- "1" "AbstractWPCGroupType" : "allOf"
-   class "dataset/AnyObject" <<dataset>>
-   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets"
-   class "ArtefactRole" <<reference-data>>
-   "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts.ResourceID"
-   abstract class "AbstractWorkProductComponent" <<abstract>>
-   "SeismicTraceData" *-- "1" "AbstractWorkProductComponent" : "allOf"
    abstract class "AbstractSpatialLocation" <<abstract>>
-   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
-   class "QuantitativeAccuracyBand" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
-   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
    class "CoordinateReferenceSystem" <<reference-data>>
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
@@ -56,7 +41,28 @@ class "SeismicGeoRefImageWorkProduct" <<work-product>>
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    abstract class "AbstractFeatureCollection" <<abstract>>
+   class "QuantitativeAccuracyBand" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
    "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+   class "work-product-component/AnyObject" <<work-product-component>>
+   "SeismicGeoRefImageWorkProduct" --> "*" "work-product-component/AnyObject" : "Components"
+   "SeismicGeoRefImageWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+   "SeismicGeoRefImageWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+   class "any-group-type/AnyObject" <<any-group-type>>
+   "SeismicGeoRefImageWorkProduct" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
+   class "SeismicTraceData" <<work-product-component>>
+   "SeismicGeoRefImageWorkProduct" --> "*" "SeismicTraceData" : "SeismicTraceDataIDs"
+   abstract class "AbstractWPCGroupType" <<abstract>>
+   "SeismicTraceData" *-- "1" "AbstractWPCGroupType" : "allOf"
+   class "dataset/AnyObject" <<dataset>>
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets"
+   class "ArtefactRole" <<reference-data>>
+   "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts.ResourceID"
+   abstract class "AbstractWorkProductComponent" <<abstract>>
+   "SeismicTraceData" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
    abstract class "AbstractGeoContext" <<abstract>>
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts"
@@ -103,7 +109,6 @@ class "SeismicGeoRefImageWorkProduct" <<work-product>>
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases"
    "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases"
    "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
-   class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
    "SeismicTraceData" *-- "1" "AbstractSpatialLocation" : "LiveTraceOutline"
    class "SeismicBinGrid" <<work-product-component>>
