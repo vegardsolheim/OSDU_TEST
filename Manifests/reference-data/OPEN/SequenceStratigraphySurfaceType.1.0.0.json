@@ -23,7 +23,6 @@
       "data": {
         "Name": "Flooding",
         "Code": "Flooding",
-        "ID": "Flooding",
         "Source": "Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f."
       }
     },
@@ -49,7 +48,6 @@
       "data": {
         "Name": "Ravinement",
         "Code": "Ravinement",
-        "ID": "Ravinement",
         "Source": "Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f."
       }
     },
@@ -75,7 +73,6 @@
       "data": {
         "Name": "Maximum Flooding",
         "Code": "MaximumFlooding",
-        "ID": "MaximumFlooding",
         "Source": "Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f."
       }
     },
@@ -101,7 +98,6 @@
       "data": {
         "Name": "Transgressive",
         "Code": "Transgressive",
-        "ID": "Transgressive",
         "Source": "Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f."
       }
     }

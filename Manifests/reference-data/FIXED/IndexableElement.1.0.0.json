@@ -26,7 +26,6 @@
         "Code": "cells",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "cells",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -55,7 +54,6 @@
         "Code": "column edges",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "column%20edges",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -84,7 +82,6 @@
         "Code": "columns",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "columns",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -113,7 +110,6 @@
         "Code": "contacts",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "contacts",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -142,7 +138,6 @@
         "Code": "coordinate lines",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "coordinate%20lines",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -171,7 +166,6 @@
         "Code": "edges",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "edges",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -200,7 +194,6 @@
         "Code": "edges per column",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "edges%20per%20column",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -229,7 +222,6 @@
         "Code": "enumerated elements",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "enumerated%20elements",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -258,7 +250,6 @@
         "Code": "faces",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "faces",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -287,7 +278,6 @@
         "Code": "faces per cell",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "faces%20per%20cell",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -316,7 +306,6 @@
         "Code": "interval edges",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "interval%20edges",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -345,7 +334,6 @@
         "Code": "intervals",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "intervals",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -374,7 +362,6 @@
         "Code": "I0",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "I0",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -403,7 +390,6 @@
         "Code": "I0 edges",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "I0%20edges",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -432,7 +418,6 @@
         "Code": "J0",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "J0",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -461,7 +446,6 @@
         "Code": "J0 edges",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "J0%20edges",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -490,7 +474,6 @@
         "Code": "layers",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "layers",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -519,7 +502,6 @@
         "Code": "nodes",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "nodes",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -548,7 +530,6 @@
         "Code": "nodes per cell",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "nodes%20per%20cell",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -577,7 +558,6 @@
         "Code": "nodes per edge",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "nodes%20per%20edge",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -606,7 +586,6 @@
         "Code": "nodes per face",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "nodes%20per%20face",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -635,7 +614,6 @@
         "Code": "patches",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "patches",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -664,7 +642,6 @@
         "Code": "pillars",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "pillars",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -693,7 +670,6 @@
         "Code": "regions",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "regions",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -722,7 +698,6 @@
         "Code": "representation",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "representation",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -751,7 +726,6 @@
         "Code": "subnodes",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "subnodes",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -780,7 +754,6 @@
         "Code": "triangles",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "triangles",
         "Source": "Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd."
       }
     }

@@ -23,7 +23,6 @@
       "data": {
         "Name": "Unconformable",
         "Code": "Unconformable",
-        "ID": "Unconformable",
         "Source": "Workbook Authoring/BoundaryRelationType.1.0.0.xlsx; commit SHA da34e22f."
       }
     },
@@ -49,7 +48,6 @@
       "data": {
         "Name": "Conformable",
         "Code": "Conformable",
-        "ID": "Conformable",
         "Source": "Workbook Authoring/BoundaryRelationType.1.0.0.xlsx; commit SHA da34e22f."
       }
     }

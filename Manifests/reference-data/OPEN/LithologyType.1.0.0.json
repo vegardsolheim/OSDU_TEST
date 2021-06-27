@@ -32,7 +32,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "alkali%20feldspar%20rhyolite",
         "Code": "alkali feldspar rhyolite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -68,7 +67,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "alkali%20olivine%20basalt",
         "Code": "alkali olivine basalt",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -104,7 +102,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "amphibolite",
         "Code": "amphibolite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -140,7 +137,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "andesite",
         "Code": "andesite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -176,7 +172,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "anhydrite",
         "Code": "anhydrite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -212,7 +207,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "anorthositic%20rock",
         "Code": "anorthositic rock",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -248,7 +242,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "anthracite",
         "Code": "anthracite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -284,7 +277,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "aplite",
         "Code": "aplite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -320,7 +312,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "arenite",
         "Code": "arenite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -356,7 +347,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "argillaceous",
         "Code": "argillaceous",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -392,7 +382,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "arkose",
         "Code": "arkose",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -428,7 +417,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "basalt",
         "Code": "basalt",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -464,7 +452,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "basanite",
         "Code": "basanite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -500,7 +487,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "bauxite",
         "Code": "bauxite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -536,7 +522,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "bituminous%20coal",
         "Code": "bituminous coal",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -572,7 +557,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "blueschist%20metamorphic%20rock",
         "Code": "blueschist metamorphic rock",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -608,7 +592,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "boninite",
         "Code": "boninite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -644,7 +627,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "breccia",
         "Code": "breccia",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -680,7 +662,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "carbonate%20ooze",
         "Code": "carbonate ooze",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -716,7 +697,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "carbonatite",
         "Code": "carbonatite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -752,7 +732,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "chalk",
         "Code": "chalk",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -788,7 +767,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "chert",
         "Code": "chert",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -824,7 +802,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "clay",
         "Code": "clay",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -860,7 +837,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "claystone",
         "Code": "claystone",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -896,7 +872,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "coal",
         "Code": "coal",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -932,7 +907,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "conglomerate",
         "Code": "conglomerate",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -968,7 +942,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "dacite",
         "Code": "dacite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1004,7 +977,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "diabase",
         "Code": "diabase",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1040,7 +1012,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "diamictite",
         "Code": "diamictite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1076,7 +1047,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "diorite",
         "Code": "diorite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1112,7 +1082,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "dioritoid",
         "Code": "dioritoid",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1148,7 +1117,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "doleritic%20rock",
         "Code": "doleritic rock",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1184,7 +1152,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "dolomite",
         "Code": "dolomite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1220,7 +1187,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "dolomitic",
         "Code": "dolomitic",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1256,7 +1222,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "eclogite",
         "Code": "eclogite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1292,7 +1257,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "exotic%20alkaline%20rock",
         "Code": "exotic alkaline rock",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1328,7 +1292,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "feldspar",
         "Code": "feldspar",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1364,7 +1327,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "feldspathic%20arenite",
         "Code": "feldspathic arenite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1400,7 +1362,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "fine%20grained%20igneous%20rock",
         "Code": "fine grained igneous rock",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1436,7 +1397,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "foid%20dioritoid",
         "Code": "foid dioritoid",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1472,7 +1432,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "foid%20gabbroid",
         "Code": "foid gabbroid",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1508,7 +1467,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "foid%20syenitoid",
         "Code": "foid syenitoid",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1544,7 +1502,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "foidite",
         "Code": "foidite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1580,7 +1537,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "foiditoid",
         "Code": "foiditoid",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1616,7 +1572,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "foidolite",
         "Code": "foidolite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1652,7 +1607,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "foliated%20metamorphic%20rock",
         "Code": "foliated metamorphic rock",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1688,7 +1642,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "fragmental%20igneous%20rock",
         "Code": "fragmental igneous rock",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1724,7 +1677,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "gabbro",
         "Code": "gabbro",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1760,7 +1712,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "gabbroic%20rock",
         "Code": "gabbroic rock",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1796,7 +1747,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "gabbroid",
         "Code": "gabbroid",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1832,7 +1782,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "glauconite",
         "Code": "glauconite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1868,7 +1817,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "gneiss",
         "Code": "gneiss",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1904,7 +1852,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "granite",
         "Code": "granite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1940,7 +1887,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "granodiorite",
         "Code": "granodiorite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -1976,7 +1922,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "granofels",
         "Code": "granofels",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2012,7 +1957,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "granulite",
         "Code": "granulite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2048,7 +1992,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "gravel",
         "Code": "gravel",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2084,7 +2027,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "greenstone",
         "Code": "greenstone",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2120,7 +2062,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "gumbo",
         "Code": "gumbo",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2156,7 +2097,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "gypsum",
         "Code": "gypsum",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2192,7 +2132,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "halite",
         "Code": "halite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2228,7 +2167,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "hornfels",
         "Code": "hornfels",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2264,7 +2202,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "igneous%20rock",
         "Code": "igneous rock",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2300,7 +2237,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "impact%20generated%20material",
         "Code": "impact generated material",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2336,7 +2272,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "impure%20dolomite",
         "Code": "impure dolomite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2372,7 +2307,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "impure%20limestone",
         "Code": "impure limestone",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2408,7 +2342,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "intrusive%20rock%20%28plutonic%29",
         "Code": "intrusive rock (plutonic)",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2444,7 +2377,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "iron%20rich%20sedimentary%20rock",
         "Code": "iron rich sedimentary rock",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2480,7 +2412,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "kalsilitic%20and%20melilitic%20rocks",
         "Code": "kalsilitic and melilitic rocks",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2516,7 +2447,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "komatiitic%20rock",
         "Code": "komatiitic rock",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2552,7 +2482,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "latitic%20rock",
         "Code": "latitic rock",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2588,7 +2517,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "lignite",
         "Code": "lignite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2624,7 +2552,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "lime%20boundstone",
         "Code": "lime boundstone",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2660,7 +2587,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "lime%20framestone",
         "Code": "lime framestone",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2696,7 +2622,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "lime%20grainstone",
         "Code": "lime grainstone",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2732,7 +2657,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "lime%20mudstone",
         "Code": "lime mudstone",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2768,7 +2692,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "lime%20packstone",
         "Code": "lime packstone",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2804,7 +2727,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "lime%20wackestone",
         "Code": "lime wackestone",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2840,7 +2762,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "limestone",
         "Code": "limestone",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2876,7 +2797,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "marble",
         "Code": "marble",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2912,7 +2832,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "marl",
         "Code": "marl",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2948,7 +2867,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "metamorphic%20rock",
         "Code": "metamorphic rock",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -2984,7 +2902,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "mica%20schist",
         "Code": "mica schist",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3020,7 +2937,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "migmatite",
         "Code": "migmatite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3056,7 +2972,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "monzogabbro",
         "Code": "monzogabbro",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3092,7 +3007,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "mud",
         "Code": "mud",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3128,7 +3042,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "mudstone",
         "Code": "mudstone",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3164,7 +3077,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "mylonitic%20rock",
         "Code": "mylonitic rock",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3200,7 +3112,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "no%20description",
         "Code": "no description",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3236,7 +3147,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "no%20sample",
         "Code": "no sample",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3272,7 +3182,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "ooze",
         "Code": "ooze",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3308,7 +3217,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "ophiolite",
         "Code": "ophiolite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3344,7 +3252,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "organic%20bearing%20mudstone",
         "Code": "organic bearing mudstone",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3380,7 +3287,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "peat",
         "Code": "peat",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3416,7 +3322,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "pegmatite",
         "Code": "pegmatite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3452,7 +3357,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "peridotite",
         "Code": "peridotite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3488,7 +3392,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "phaneritic%20igneous%20rock",
         "Code": "phaneritic igneous rock",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3524,7 +3427,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "phonolite",
         "Code": "phonolite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3560,7 +3462,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "phonolitoid",
         "Code": "phonolitoid",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3596,7 +3497,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "phosphate",
         "Code": "phosphate",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3632,7 +3532,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "phosphate%20rock",
         "Code": "phosphate rock",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3668,7 +3567,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "phyllite",
         "Code": "phyllite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3704,7 +3602,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "porphyry",
         "Code": "porphyry",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3740,7 +3637,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "potassium%20and%20magnesium%20salts",
         "Code": "potassium and magnesium salts",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3776,7 +3672,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "pyroclastic%20breccia",
         "Code": "pyroclastic breccia",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3812,7 +3707,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "pyroclastic%20rock",
         "Code": "pyroclastic rock",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3848,7 +3742,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "pyroxenite",
         "Code": "pyroxenite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3884,7 +3777,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "quartz%20arenite",
         "Code": "quartz arenite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3920,7 +3812,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "quartzite",
         "Code": "quartzite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3956,7 +3847,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "rhyolite",
         "Code": "rhyolite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -3992,7 +3882,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "rock%20salt",
         "Code": "rock salt",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4028,7 +3917,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "sand",
         "Code": "sand",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4064,7 +3952,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "sandstone",
         "Code": "sandstone",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4100,7 +3987,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "sandy",
         "Code": "sandy",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4136,7 +4022,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "sapropel",
         "Code": "sapropel",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4172,7 +4057,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "schist",
         "Code": "schist",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4208,7 +4092,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "serpentinite",
         "Code": "serpentinite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4244,7 +4127,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "shale",
         "Code": "shale",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4280,7 +4162,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "siliceous%20ooze",
         "Code": "siliceous ooze",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4316,7 +4197,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "silt",
         "Code": "silt",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4352,7 +4232,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "siltstone",
         "Code": "siltstone",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4388,7 +4267,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "skarn",
         "Code": "skarn",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4424,7 +4302,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "slate",
         "Code": "slate",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4460,7 +4337,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "spilite",
         "Code": "spilite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4496,7 +4372,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "syenite",
         "Code": "syenite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4532,7 +4407,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "syenitoid",
         "Code": "syenitoid",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4568,7 +4442,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "sylvite",
         "Code": "sylvite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4604,7 +4477,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "tephrite",
         "Code": "tephrite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4640,7 +4512,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "tephritoid",
         "Code": "tephritoid",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4676,7 +4547,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "tholeiitic%20basalt",
         "Code": "tholeiitic basalt",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4712,7 +4582,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "tonalite",
         "Code": "tonalite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4748,7 +4617,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "trachyte",
         "Code": "trachyte",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4784,7 +4652,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "trachytic%20rock",
         "Code": "trachytic rock",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4820,7 +4687,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "trachytoid",
         "Code": "trachytoid",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4856,7 +4722,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "travertine",
         "Code": "travertine",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4892,7 +4757,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "tuff",
         "Code": "tuff",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4928,7 +4792,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "tuffite",
         "Code": "tuffite",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -4964,7 +4827,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "ultrabasic",
         "Code": "ultrabasic",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -5000,7 +4862,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "undifferentiated",
         "Code": "undifferentiated",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -5036,7 +4897,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "unknown",
         "Code": "unknown",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }
@@ -5072,7 +4932,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "wacke",
         "Code": "wacke",
         "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b679877f."
       }

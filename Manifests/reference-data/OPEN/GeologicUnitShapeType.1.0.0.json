@@ -33,7 +33,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "Sheet",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -69,7 +68,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "Dyke",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -105,7 +103,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "Dome",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -141,7 +138,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "Mushroom",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -177,7 +173,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "Channel",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -213,7 +208,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "Delta",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -249,7 +243,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "Dune",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -285,7 +278,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "Fan",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -321,7 +313,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "Reef",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -357,7 +348,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "Wedge",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     }

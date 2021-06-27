@@ -26,7 +26,6 @@
         "Code": "conditions",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "conditions",
         "Source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -55,7 +54,6 @@
         "Code": "direction",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "direction",
         "Source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -84,7 +82,6 @@
         "Code": "netgross",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "netgross",
         "Source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -113,7 +110,6 @@
         "Code": "qualifier",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "qualifier",
         "Source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -142,7 +138,6 @@
         "Code": "statistics",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "statistics",
         "Source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -171,7 +166,6 @@
         "Code": "what",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "what",
         "Source": "Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd."
       }
     }

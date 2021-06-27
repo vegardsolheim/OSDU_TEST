@@ -33,7 +33,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "Chronostratigraphic",
         "Source": "Workbook Authoring/StratigraphicUnitType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -69,7 +68,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "Lithostratigraphic",
         "Source": "Workbook Authoring/StratigraphicUnitType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -105,7 +103,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": 2,
-        "ID": "Biostratigraphic",
         "Source": "Workbook Authoring/StratigraphicUnitType.1.0.0.xlsx; commit SHA b679877f."
       }
     }

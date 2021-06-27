@@ -26,7 +26,6 @@
         "Code": "I",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "I",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -55,7 +54,6 @@
         "Code": "J",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "J",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -84,7 +82,6 @@
         "Code": "K",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "K",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -113,7 +110,6 @@
         "Code": "X",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "X",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -142,7 +138,6 @@
         "Code": "Y",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "Y",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -171,7 +166,6 @@
         "Code": "Z",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "Z",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -200,7 +194,6 @@
         "Code": "I+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "I%2B",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -229,7 +222,6 @@
         "Code": "J+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "J%2B",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -258,7 +250,6 @@
         "Code": "K+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "K%2B",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -287,7 +278,6 @@
         "Code": "X+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "X%2B",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -316,7 +306,6 @@
         "Code": "Y+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "Y%2B",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -345,7 +334,6 @@
         "Code": "Z+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "Z%2B",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -374,7 +362,6 @@
         "Code": "I-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "I-",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -403,7 +390,6 @@
         "Code": "J-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "J-",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -432,7 +418,6 @@
         "Code": "K-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "K-",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -461,7 +446,6 @@
         "Code": "X-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "X-",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -490,7 +474,6 @@
         "Code": "Y-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "Y-",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -519,7 +502,6 @@
         "Code": "Z-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "Z-",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -548,7 +530,6 @@
         "Code": "net",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "net",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -577,7 +558,6 @@
         "Code": "gross",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "gross",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -606,7 +586,6 @@
         "Code": "plus",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "plus",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -635,7 +614,6 @@
         "Code": "minus",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "minus",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -664,7 +642,6 @@
         "Code": "average",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "average",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -693,7 +670,6 @@
         "Code": "maximum",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "maximum",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -722,7 +698,6 @@
         "Code": "minimum",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "minimum",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -751,7 +726,6 @@
         "Code": "minimum threshold",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "minimum%20threshold",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -780,7 +754,6 @@
         "Code": "maximum threshold",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "maximum%20threshold",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -809,7 +782,6 @@
         "Code": "cumulative",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "cumulative",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -838,7 +810,6 @@
         "Code": "surface condition",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "surface%20condition",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -867,7 +838,6 @@
         "Code": "reservoir condition",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "reservoir%20condition",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -896,7 +866,6 @@
         "Code": "oil",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "oil",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -925,7 +894,6 @@
         "Code": "water",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "water",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -954,7 +922,6 @@
         "Code": "gas",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "gas",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -983,7 +950,6 @@
         "Code": "condensate",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "ID": "condensate",
         "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
       }
     }

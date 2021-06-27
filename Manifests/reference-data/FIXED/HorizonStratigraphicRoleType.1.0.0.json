@@ -23,7 +23,6 @@
       "data": {
         "Name": "Chronostratigraphic",
         "Code": "Chronostratigraphic",
-        "ID": "Chronostratigraphic",
         "Source": "Workbook Authoring/HorizonStratigraphicRoleType.1.0.0.xlsx; commit SHA da34e22f."
       }
     },
@@ -49,7 +48,6 @@
       "data": {
         "Name": "Lithostratigraphic",
         "Code": "Lithostratigraphic",
-        "ID": "Lithostratigraphic",
         "Source": "Workbook Authoring/HorizonStratigraphicRoleType.1.0.0.xlsx; commit SHA da34e22f."
       }
     },
@@ -75,7 +73,6 @@
       "data": {
         "Name": "Biostratigraphic",
         "Code": "Biostratigraphic",
-        "ID": "Biostratigraphic",
         "Source": "Workbook Authoring/HorizonStratigraphicRoleType.1.0.0.xlsx; commit SHA da34e22f."
       }
     }

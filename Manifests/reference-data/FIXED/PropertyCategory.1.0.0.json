@@ -26,7 +26,6 @@
         "Code": "Discrete",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "Discrete",
         "Source": "Workbook Authoring/PropertyCategory.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -55,7 +54,6 @@
         "Code": "Categorical",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "Categorical",
         "Source": "Workbook Authoring/PropertyCategory.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -84,7 +82,6 @@
         "Code": "Continuous",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "Continuous",
         "Source": "Workbook Authoring/PropertyCategory.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -113,7 +110,6 @@
         "Code": "Comment",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "Comment",
         "Source": "Workbook Authoring/PropertyCategory.1.0.0.xlsx; commit SHA ae720efd."
       }
     },
@@ -142,7 +138,6 @@
         "Code": "Boolean",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "Boolean",
         "Source": "Workbook Authoring/PropertyCategory.1.0.0.xlsx; commit SHA ae720efd."
       }
     }
