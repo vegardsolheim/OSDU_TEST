@@ -23,7 +23,6 @@
       "data": {
         "Name": "Barrel",
         "Code": "Barrel",
-        "ID": "Barrel",
         "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
       }
     },
@@ -49,7 +48,6 @@
       "data": {
         "Name": "Core Segment",
         "Code": "CoreSegment",
-        "ID": "CoreSegment",
         "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
       }
     },
@@ -75,7 +73,6 @@
       "data": {
         "Name": "Slab",
         "Code": "Slab",
-        "ID": "Slab",
         "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
       }
     },
@@ -101,7 +98,6 @@
       "data": {
         "Name": "Core",
         "Code": "Core",
-        "ID": "Core",
         "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
       }
     },
@@ -127,7 +123,6 @@
       "data": {
         "Name": "Plug",
         "Code": "Plug",
-        "ID": "Plug",
         "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
       }
     },
@@ -153,7 +148,6 @@
       "data": {
         "Name": "Cutting",
         "Code": "Cutting",
-        "ID": "Cutting",
         "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
       }
     },
@@ -179,7 +173,6 @@
       "data": {
         "Name": "Mud Log",
         "Code": "MudLog",
-        "ID": "MudLog",
         "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
       }
     }

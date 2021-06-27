@@ -60,9 +60,7 @@
         "SchemaKind": "osdu:wks:GenericDataset:1.0.0",
         "GroupType": "None",
         "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
+        "GovernanceAuthorities": []
       }
     },
     {
@@ -92,9 +90,7 @@
         "SchemaKind": "osdu:wks:GenericMasterData:1.0.0",
         "GroupType": "None",
         "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
+        "GovernanceAuthorities": []
       }
     },
     {
@@ -124,9 +120,7 @@
         "SchemaKind": "osdu:wks:GenericReferenceData:1.0.0",
         "GroupType": "None",
         "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
+        "GovernanceAuthorities": []
       }
     },
     {
@@ -156,9 +150,7 @@
         "SchemaKind": "osdu:wks:GenericWorkProduct:1.0.0",
         "GroupType": "None",
         "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
+        "GovernanceAuthorities": []
       }
     },
     {
@@ -188,9 +180,7 @@
         "SchemaKind": "osdu:wks:GenericWorkProductComponent:1.0.0",
         "GroupType": "None",
         "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
+        "GovernanceAuthorities": []
       }
     },
     {
@@ -5584,8 +5574,7 @@
         ],
         "NaturalKeys": [
           "data.Name"
-        ],
-        "GovernanceModel": "OPEN"
+        ]
       }
     },
     {
