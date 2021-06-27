@@ -29,7 +29,6 @@
         "DataRuleStatement": "If WELLBORE.FacilityState indicates production then FacilityEventType.ON_PRODUCTION must be not be null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "5",
-        "ID": "If%20the%20well%20status%20indicates%20production%2C%20the%20on-production%20date%20must%20not%20be%20null",
         "Code": "If the well status indicates production, the on-production date must not be null",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -62,7 +61,6 @@
         "DataRuleStatement": "If WELLBORE.FacilityState indicates production then FacilityEventType.LAST_COMPLETION must be not be null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "53",
-        "ID": "If%20a%20well%20has%20a%20status%20of%20completed%2C%20the%20completion%20date%20must%20not%20be%20null",
         "Code": "If a well has a status of completed, the completion date must not be null",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -95,7 +93,6 @@
         "DataRuleStatement": "GeoPoliticalContext must not be NULL.",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "60",
-        "ID": "The%20geopolitical%20context%20for%20a%20facility%20must%20not%20be%20null.",
         "Code": "The geopolitical context for a facility must not be null.",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -128,7 +125,6 @@
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be less than 50,000 feet or 15240 meters when VerticalMeasurementType is Total Depth",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "66",
-        "ID": "Total%20Depth%20must%20be%20a%20positive%20number%20greater%20than%20zero%20and%20less%20than%2050%2C000%20feet%20or%2015240%20meters.",
         "Code": "Total Depth must be a positive number greater than zero and less than 50,000 feet or 15240 meters. ",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -161,7 +157,6 @@
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be between  1 meter and 40 meters if OperatingEnvironment indicates offshore and VerticalMeasurementType is Derrick Floor, Kelly Bushing, or Rotary Table",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "76",
-        "ID": "The%20drilling%20floor%20elevation%20for%20an%20offshore%20well%20should%20be%20between%201%20and%2040%20m.",
         "Code": "The drilling floor elevation for an offshore well should be between 1 and 40 m.",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -193,7 +188,6 @@
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be less than 3000 meters if OperatingEnvironment indicates onshore and VerticalMeasurementType is Derrick Floor, Kelly Bushing, or Rotary Table",
         "DataRuleStatus": "Preliminary",
-        "ID": "PPDM",
         "Code": "PPDM",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -226,7 +220,6 @@
         "DataRuleStatement": "For a well facility the name or code for AbstractGeoBasinContext must not be null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "92",
-        "ID": "The%20basin%20name%20or%20code%20for%20a%20well%20should%20not%20be%20null.",
         "Code": "The basin name or code for a well should not be null.",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -259,7 +252,6 @@
         "DataRuleStatement": "VerticalMeasurementType Ground Level must be less than VerticalMeasurementType Kelly Bushing ",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "95",
-        "ID": "The%20ground%20elevation%20must%20be%20less%20than%20the%20kelly%20bushing%20elevation%20%28KB%29.",
         "Code": "The ground elevation must be less than the kelly bushing elevation (KB).",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -292,7 +284,6 @@
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be less than 2000 meters when VerticalMeasurementType is Ground Level",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "100",
-        "ID": "Ground%20elevation%20should%20be%20less%20than%202000%20m.%20Remark",
         "Code": "Ground elevation should be less than 2000 m. Remark: Make it a bigger number, to be on the safe side",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -325,7 +316,6 @@
         "DataRuleStatement": "For a well AbstractSpatialLocation must be populated",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "117",
-        "ID": "Well%20location%20type%20should%20not%20be%20null.%20Remark",
         "Code": "Well location type should not be null. Remark: with enum = INFORMATION",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -358,7 +348,6 @@
         "DataRuleStatement": "For a wellbore TrajectoryType must not be null for drilled wellbores",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "127",
-        "ID": "Well%20profile%20type%20should%20not%20be%20null.%20Remark",
         "Code": "Well profile type should not be null. Remark: with enum = INFORMATION",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -391,7 +380,6 @@
         "DataRuleStatement": "For a well FacilityEventType any date must not be before year 1900 and not later than year 2100",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "145",
-        "ID": "The%20well%20spud%20date%20should%20be%20later%20than%20year%201900.",
         "Code": "The well spud date should be later than year 1900.",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -424,7 +412,6 @@
         "DataRuleStatement": "For a well FacilityEventType Spud must not be later than current date",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "146",
-        "ID": "Spud%20date%20must%20be%20less%20than%20current%20date",
         "Code": "Spud date must be less than current date",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -457,7 +444,6 @@
         "DataRuleStatement": "For a well FacilityEventType Spud must be less than FacilityEventType Rig Release ",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "151",
-        "ID": "Spud%20date%20must%20be%20less%20than%20rig%20release%20date.",
         "Code": "Spud date must be less than rig release date.",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -490,7 +476,6 @@
         "DataRuleStatement": "For a well FacilityEventType TD Reached must be later than 1900 ",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "183",
-        "ID": "Well%20final%20drill%20date%20should%20be%20greater%20than%201900",
         "Code": "Well final drill date should be greater than 1900",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -523,7 +508,6 @@
         "DataRuleStatement": "FacilityName must not be null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "188",
-        "ID": "Well%20name%20should%20not%20be%20null",
         "Code": "Well name should not be null",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -556,7 +540,6 @@
         "DataRuleStatement": "SeismicAcquisitionProject.Contractors.ContractorOrganisationID is not null and SeismicAcquisitionProject.ContractorsContractorTypeID = Recording",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "27",
-        "ID": "The%20name%20of%20the%20company%20that%20conducted%20a%20seismic%20survey%20should%20not%20be%20null",
         "Code": "The name of the company that conducted a seismic survey should not be null",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -589,7 +572,6 @@
         "DataRuleStatement": "SeismicAcquisitionProject.Operator is not null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "28",
-        "ID": "The%20seismic%20survey%20client%20company%20should%20not%20be%20null",
         "Code": "The seismic survey client company should not be null",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -622,7 +604,6 @@
         "DataRuleStatement": "SeismicAcquisitionProject.ProjectBeginDate < SeismicAcquisitionProject.ProjectEndDate ",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "904",
-        "ID": "Seismic%20acquisition%20start%20date%20is%20less%20than%20completed%20date",
         "Code": "Seismic acquisition start date is less than completed date",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -655,7 +636,6 @@
         "DataRuleStatement": "if SeismicTraceData.VerticalDatumOffset is not null then SeismicTraceData.VerticalMeasurementTypeID is not null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "1852",
-        "ID": "For%20a%20group%20of%20seismic%20points%2C%20the%20datum%20to%20which%20the%20elevations%20or%20depths%20have%20been%20referenced%20should%20be%20recorded.",
         "Code": "For a group of seismic points, the datum to which the elevations or depths have been referenced should be recorded.",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -688,7 +668,6 @@
         "DataRuleStatement": "Count( SeismicBinGrid.ABCDBinGridSpatialLocation.Coordinates ) = 4",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "2357",
-        "ID": "In%20defining%20a%20seismic%20bin%20grid%20each%20corner%20must%20have%20a%20latitude%20and%20a%20longitude",
         "Code": "In defining a seismic bin grid each corner must have a latitude and a longitude",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -721,7 +700,6 @@
         "DataRuleStatement": "if match (SeismicProcessingProject.ProjectEndDate, \"T\") then match( SeismicProcessingProject.ProjectEndDate, \"T*[Z-]\" )",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "2421",
-        "ID": "The%20end%20time%20of%20a%20seismic%20activity%20must%20have%20the%20time%20zone.",
         "Code": "The end time of a seismic activity must have the time zone.",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -754,7 +732,6 @@
         "DataRuleStatement": "SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[0] = SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[1] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[1] < SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[2] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[2] = SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[3] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.Y[0] < SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[1] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.Y[1] > SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[2] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.Y[0] < SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[1] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.Y[2] < SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[3]",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "2618",
-        "ID": "The%20inline%20minimum%20number%20for%20a%20seismic%20bin%20grid%20is%20less%20than%20the%20inline%20maximum%20number",
         "Code": "The inline minimum number for a seismic bin grid is less than the inline maximum number",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }
@@ -787,7 +764,6 @@
         "DataRuleStatement": "SeismicBinGrid.P6MapGridBearingOfBinGridJAxis >=0 and SeismicBinGrid.P6MapGridBearingOfBinGridJAxis < 360",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "3052",
-        "ID": "A%20seismic%20bin%20grid%20angle%20of%20rotation%20is%20less%20than%20360%20degrees.",
         "Code": "A seismic bin grid angle of rotation is less than 360 degrees.",
         "Source": "Workbook Published/QualityDataRule.1.0.0.xlsx; commit SHA c1d72417."
       }

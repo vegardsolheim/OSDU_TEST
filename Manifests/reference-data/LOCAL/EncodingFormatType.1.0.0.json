@@ -32,7 +32,6 @@
         "AttributionAuthority": "IANA",
         "AttributionPublication": "https://tools.ietf.org/html/rfc4180",
         "AttributionRevision": "RFC 4180, October 2005",
-        "ID": "text%2Fcsv",
         "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -66,7 +65,6 @@
         "Code": "text/markdown",
         "AttributionPublication": "https://tools.ietf.org/html/rfc7763",
         "AttributionRevision": "RFC 7763, March 2016",
-        "ID": "text%2Fmarkdown",
         "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -100,7 +98,6 @@
         "Code": "text/xml",
         "AttributionPublication": "https://tools.ietf.org/html/rfc7303",
         "AttributionRevision": "RFC 7303, July 2014",
-        "ID": "text%2Fxml",
         "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -135,7 +132,6 @@
         "AttributionAuthority": "IANA",
         "AttributionPublication": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
         "AttributionRevision": "MURATA Makoto, 2011-03-16",
-        "ID": "application%2Fvnd.openxmlformats-officedocument.spreadsheetml.sheet",
         "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }

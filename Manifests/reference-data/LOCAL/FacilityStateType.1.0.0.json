@@ -26,7 +26,6 @@
         "Code": "Planning",
         "AttributionAuthority": "PPDM Well Status and Classification",
         "AttributionPublication": "https://ppdm.org/",
-        "ID": "Planning",
         "Source": "Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -55,7 +54,6 @@
         "Code": "Constructing",
         "AttributionAuthority": "PPDM Well Status and Classification",
         "AttributionPublication": "https://ppdm.org/",
-        "ID": "Constructing",
         "Source": "Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -84,7 +82,6 @@
         "Code": "Operating",
         "AttributionAuthority": "PPDM Well Status and Classification",
         "AttributionPublication": "https://ppdm.org/",
-        "ID": "Operating",
         "Source": "Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -113,7 +110,6 @@
         "Code": "Closing",
         "AttributionAuthority": "PPDM Well Status and Classification",
         "AttributionPublication": "https://ppdm.org/",
-        "ID": "Closing",
         "Source": "Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -142,7 +138,6 @@
         "Code": "Closed",
         "AttributionAuthority": "PPDM Well Status and Classification",
         "AttributionPublication": "https://ppdm.org/",
-        "ID": "Closed",
         "Source": "Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }

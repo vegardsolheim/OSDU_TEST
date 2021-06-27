@@ -25,7 +25,6 @@
         "Description": "No artificial lift used",
         "Code": "NoArtificialLift",
         "AttributionAuthority": "OSDU",
-        "ID": "NoArtificialLift",
         "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
@@ -53,7 +52,6 @@
         "Description": "Artificial lift applied with an unreferenced method",
         "Code": "OtherLiftType",
         "AttributionAuthority": "OSDU",
-        "ID": "OtherLiftType",
         "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
@@ -81,7 +79,6 @@
         "Description": "Artificial lift applied with gas.",
         "Code": "GasLift",
         "AttributionAuthority": "OSDU",
-        "ID": "GasLift",
         "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
@@ -116,7 +113,6 @@
         "Code": "ElectricalSubmersiblePump",
         "AttributionAuthority": "OSDU",
         "Comment": "Acronym -> Abbreviation",
-        "ID": "ElectricalSubmersiblePump",
         "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
@@ -149,7 +145,6 @@
         "Description": "Artificial lift applied with beam (or sucker-rod) pump.",
         "Code": "BeamPump",
         "AttributionAuthority": "OSDU",
-        "ID": "BeamPump",
         "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
@@ -184,7 +179,6 @@
         "Code": "ProgressiveCavityPump",
         "AttributionAuthority": "OSDU",
         "Comment": "Acronym -> Abbreviation",
-        "ID": "ProgressiveCavityPump",
         "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b."
       }
     }

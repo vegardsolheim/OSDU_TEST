@@ -30,7 +30,6 @@
         "Description": "The observers log is a document completed during seismic field work.  It records conditions for each energy source (shot point), the recording(s) made and other pertinent information. ",
         "Code": "ObserverLog",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
-        "ID": "ObserverLog",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -63,7 +62,6 @@
         "Description": "A completion report is written at the conclusion of specified operations in constructing a well. Regulatory and regional differences impact the details included, but often describe the lithology of the well, the steps taken to construct a wellbore, the results of various analysis and the outcome of the operation. ",
         "Code": "CompletionReport",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
-        "ID": "CompletionReport",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -99,7 +97,6 @@
         "Description": "Drilling reports are created by field operatives while a well is being drilled. They usually contain details about the equipment in use, the crew on duty, the lithology encountered, and materials used.",
         "Code": "DrillingReport",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
-        "ID": "DrillingReport",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -127,7 +124,6 @@
         "Description": "Laboratory analysis of solid, liquid or gaseous materials are provided in a report describing methods and results. The data may be presented as lists or charts and may be in proprietary format or PDF.  ",
         "Code": "SampleAnalysisReport",
         "AttributionAuthority": "PPDM Members",
-        "ID": "SampleAnalysisReport",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -155,7 +151,6 @@
         "Description": "High resolution photographs are used as pictorial evidence of the rock structure in a core section. ",
         "Code": "CorePhotograph",
         "AttributionAuthority": "PPDM Members",
-        "ID": "CorePhotograph",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -183,7 +178,6 @@
         "Description": "Field notes are usually organized by time and may be taken during any field operations, and often provide informal descriptions about activities, materials and events. ",
         "Code": "FieldNotes",
         "AttributionAuthority": "PPDM Members",
-        "ID": "FieldNotes",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -211,7 +205,6 @@
         "Description": "Regulatory guides are developed by regulators to assist in consistent fulfillment of regulations using structured or organized methods.  Regulatory guides usually provide the most detailed descriptions of regulatory requirements.  These are based on current legislation and are subject to change.  ",
         "Code": "RegulatoryGuide",
         "AttributionAuthority": "PPDM Members",
-        "ID": "RegulatoryGuide",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -239,7 +232,6 @@
         "Description": "A list and description of products, usually from a specific vendor. ",
         "Code": "ProductCatalog",
         "AttributionAuthority": "PPDM Members",
-        "ID": "ProductCatalog",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -267,7 +259,6 @@
         "Description": "A list and description of services, usually from a specific vendor. ",
         "Code": "ServiceCatalog",
         "AttributionAuthority": "PPDM Members",
-        "ID": "ServiceCatalog",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -295,7 +286,6 @@
         "Description": "Equipment specifications are written documents or manuals that describe of production capacity, mechanical tolerances, sizes, power requirement, fabrication methods and other details of the equipment.  ",
         "Code": "EquipmentSpecifications",
         "AttributionAuthority": "PPDM Members",
-        "ID": "EquipmentSpecifications",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -323,7 +313,6 @@
         "Description": "Regulations are laws that control the way that a business can operate, or a group of laws considered together. Regulations specify how legislation or Acts are enacted. ",
         "Code": "Regulations",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Regulations",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -351,7 +340,6 @@
         "Description": "A report about a daily or weekly safety meeting that covers attendance, schedules, current events or incidents, and action items. ",
         "Code": "SafetyMeetingReport",
         "AttributionAuthority": "PPDM Members",
-        "ID": "SafetyMeetingReport",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -384,7 +372,6 @@
         "Description": "A document that lays out the plans for emergency response to an physical or environmental incident.  Usually lays out communications, activities, notifications and lines of authority. ",
         "Code": "EmergencyResponsePlan",
         "AttributionAuthority": "PPDM Members",
-        "ID": "EmergencyResponsePlan",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -412,7 +399,6 @@
         "Description": "Legislation, often called Acts, are passed by governments to describe what must or must not be done.  ",
         "Code": "Legislation",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Legislation",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -440,7 +426,6 @@
         "Description": "Communications between two parties, emails, written documents",
         "Code": "Correspondence",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Correspondence",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -468,7 +453,6 @@
         "Description": "Shipping transmittal, courier documents",
         "Code": "ShippingRecord",
         "AttributionAuthority": "PPDM Members",
-        "ID": "ShippingRecord",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -496,7 +480,6 @@
         "Description": "Typically logs from tapes, job runs, and other necessary printouts",
         "Code": "DataDump",
         "AttributionAuthority": "PPDM Members",
-        "ID": "DataDump",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -524,7 +507,6 @@
         "Description": "Documentation agreement between parties",
         "Code": "Contract",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Contract",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -552,7 +534,6 @@
         "Description": "Processing, interpretation, geological reports",
         "Code": "Report",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Report",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -580,7 +561,6 @@
         "Description": "Processing workflow",
         "Code": "Workflow",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Workflow",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -608,7 +588,6 @@
         "Description": "Report of financial activities of particular projects, entities, or businesses",
         "Code": "FinancialReport",
         "AttributionAuthority": "PPDM Members",
-        "ID": "FinancialReport",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -636,7 +615,6 @@
         "Description": "A request for payment for a product or service.",
         "Code": "Invoice",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Invoice",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -665,7 +643,6 @@
         "Code": "QuitClaim",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
-        "ID": "QuitClaim",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -694,7 +671,6 @@
         "Code": "Instrument",
         "AttributionAuthority": "Wikipedia",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Legal_instrument",
-        "ID": "Instrument",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -723,7 +699,6 @@
         "Code": "Affidavit",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
-        "ID": "Affidavit",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -752,7 +727,6 @@
         "Code": "Assignment",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
-        "ID": "Assignment",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -786,7 +760,6 @@
         "Code": "AuthorityForExpenditure",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
-        "ID": "AuthorityForExpenditure",
         "Source": "Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
