@@ -28,20 +28,39 @@ and curation process.
 
 
 ## Laser Particle Size Analysis (LPSA)
-1. Sample 1
-   1. [Sample Report (Summary)](./datatypes/lpsa/LPSA_Sample_File_1.summary.xls.pdf), and 
-      [full xlsx workbook](./datatypes/lpsa/LPSA%20Sample%20File%201.xls)
-   1. [Curated standard CSV data](./datatypes/lpsa/LPSA Sample File 1.csv)
-   1. [LPSA Core Analysis record](./datatypes/lpsa/records/LPSA-CoreAnalysis-1.json), 
-      for reference [R2-style manifest](./datatypes/lpsa/CoreAnalysisLPSASample.json)
+### Sample 1
+   1. Step (1) ingests the original report/dataset (MS Excel document)  as 
+      [`work-product-component--Document` record](datatypes/lpsa/records/LPSA.example-1.Original.WPC--Document.json). 
+      This record refers to 
+      1. the original [file](./datatypes/lpsa/LPSA%20Sample%20File%201.xls) via `data.Datasets[]` to a 
+         [`dataset--File.XLSX` dataset](datatypes/lpsa/records/LPSA.example-1.Original.dataset--XLSX.json), and
+      1. an artifact, easy to read [PDF dataset](./datatypes/lpsa/LPSA_Sample_File_1.summary.xls.pdf), via 
+         [`data.Artefacts[]`to a PDF file dataset](datatypes/lpsa/records/LPSA.example-1.Original.dataset--PDF.Artefact.json).  
+         
+      Step (1) &rarr; [manifest](datatypes/lpsa/records/LPSA.example-1.Original.Manifest.json)
+   1. Step (2) standardizes and step (3) curates the [Curated standard CSV data content](./datatypes/lpsa/LPSA%20Sample%20File%201.csv).
+   1. Step (4) creates/ingests the [LPSA `work-product-component--Core Analysis` record](datatypes/lpsa/records/LPSA.example-1.Curated.WPC-CoreAnalysis.json), which
+      1. associates the [curated CSV dataset](datatypes/lpsa/records/LPSA.example-1.Curated.dataset--CSV.LPSA.CVX.json) via `data.Components[]`.
+      1. The original documents are recorded via `data.LineageAssertions[]`.
 
-1. Sample 2
-   1. [Sample Report (Summary)](./datatypes/lpsa/LPSA_Sample_File_2.summary.xls.pdf), and 
-      [full xlsx workbook](./datatypes/lpsa/LPSA%20Sample%20File%202.xls)
-   1. [Curated standard CSV data](./datatypes/lpsa/LPSA Sample File 2.csv)
-   1. [LPSA Core Analysis record](./datatypes/lpsa/records/LPSA-CoreAnalysis-2.json), 
-      for reference [R2-style manifest](./datatypes/lpsa/CoreAnalysisLPSASample.json)
+      Step (4) &rarr; [manifest](datatypes/lpsa/records/LPSA.example-1.Curated.Manifest.json)
 
+### Sample 2
+   1. Step (1) ingests the original report/dataset (MS Excel document)  as 
+      [`work-product-component--Document` record](datatypes/lpsa/records/LPSA.example-2.Original.WPC--Document.json.json). 
+      This record refers to 
+      1. the original [file](./datatypes/lpsa/LPSA%20Sample%20File%202.xls) via `data.Datasets[]` to a 
+         [`dataset--File.XLSX` dataset](datatypes/lpsa/records/LPSA.example-2.Original.dataset--XLSX.json.json), and
+      1. an artifact, easy to read [PDF dataset](./datatypes/lpsa/LPSA_Sample_File_2.summary.xls.pdf), via 
+         [`data.Artefacts[]`to a PDF file dataset](datatypes/lpsa/records/LPSA.example-2.Original.dataset--PDF.Artefact.json.json).  
+
+      Step (1) &rarr; [manifest](datatypes/lpsa/records/LPSA.example-2.Original.Manifest.json)       
+   1. Step (2) standardizes and step (3) curates the [Curated standard CSV data content](./datatypes/lpsa/LPSA%20Sample%20File%202.csv).
+   1. Step (4) creates/ingests the [LPSA `work-product-component--Core Analysis` record](datatypes/lpsa/records/LPSA.example-2.Curated.WPC-CoreAnalysis.json), which
+      1. associates the [curated CSV dataset](datatypes/lpsa/records/LPSA.example-2.Curated.dataset--CSV.LPSA.CVX.json) via `data.Components[]`.
+      1. The original documents are recorded via `data.LineageAssertions[]`.
+
+      Step (4) &rarr; [manifest](datatypes/lpsa/records/LPSA.example-2.Curated.Manifest.json)
 
 # Appendix
 ## Additional Reference Data

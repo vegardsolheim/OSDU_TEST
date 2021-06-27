@@ -103,19 +103,13 @@
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Datasets": [
-      "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
+      "namespace:dataset--File.CSV.LPSA.CVX:395336c8-c617-40c4-a953-401c11fdcdaa:"
     ],
-    "Artefacts": [
-      {
-        "RoleID": "namespace:reference-data--ArtefactRole:ConvertedContent:",
-        "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
-        "ResourceID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
-      }
-    ],
+    "Artefacts": [],
     "IsExtendedLoad": false,
     "IsDiscoverable": true,
-    "Name": "Example LPSA",
-    "Description": "Example LPSA",
+    "Name": "H-305",
+    "Description": "LPSA Example 2 H-305",
     "CreationDateTime": "2020-02-13T09:13:15.55Z",
     "GeoContexts": [
       {
@@ -135,16 +129,16 @@
         "GeoTypeID": "namespace:reference-data--ProspectType:Structural.SaltDome:"
       }
     ],
-    "SubmitterName": "Example SubmitterName",
+    "SubmitterName": "John Smith",
     "BusinessActivities": [
-      "Example Business Activity"
+      "LPSA Core Analysis"
     ],
     "AuthorIDs": [
-      "Example Author ID"
+      "Service Company"
     ],
     "LineageAssertions": [
       {
-        "ID": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
+        "ID": "namespace:work-product-component--Document:88cbffb3-45c4-488e-be5b-3e0e0436b2ee:",
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
