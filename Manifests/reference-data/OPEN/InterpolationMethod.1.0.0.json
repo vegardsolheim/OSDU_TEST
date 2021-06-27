@@ -24,7 +24,6 @@
         "Name": "Linear In Space",
         "Description": "Linear interpolation between 3D references points (X;Y;Z)",
         "Code": "LinearInSpace",
-        "ID": "LinearInSpace",
         "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "Bicubic Spline",
         "Description": "Double Surface based interpolation piecewise defined from 3rd degrees polynomials.",
         "Code": "BicubicSpline",
-        "ID": "BicubicSpline",
         "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -78,7 +76,6 @@
         "Name": "Linear In Time",
         "Description": "Linear interpolation between multiple 'time locations'.",
         "Code": "LinearInTime",
-        "ID": "LinearInTime",
         "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -105,7 +102,6 @@
         "Name": "Trilinear",
         "Description": "3D interpolation built from three dependent 1D equations.",
         "Code": "Trilinear",
-        "ID": "Trilinear",
         "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -132,7 +128,6 @@
         "Name": "Horizon Based",
         "Description": "Seismic Horizon steered/constrained type of interpolation",
         "Code": "HorizonBased",
-        "ID": "HorizonBased",
         "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -159,7 +154,6 @@
         "Name": "Constant Vertically Up",
         "Description": "Same constant applied vertically, Upward",
         "Code": "ConstantVerticallyUp",
-        "ID": "ConstantVerticallyUp",
         "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -186,7 +180,6 @@
         "Name": "Constant Vertically Down",
         "Description": "Same constant applied vertically, Downward",
         "Code": "ConstantVerticallyDown",
-        "ID": "ConstantVerticallyDown",
         "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -213,7 +206,6 @@
         "Name": "Constant Vertically Midway",
         "Description": "Same constant applied vertically, Midway",
         "Code": "ConstantVerticallyMidway",
-        "ID": "ConstantVerticallyMidway",
         "Source": "Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34."
       }
     }

@@ -6,6 +6,7 @@ import re
 import pathlib
 import urllib
 import fnmatch
+import argparse
 from typing import Union, Tuple
 from git import Repo
 # noinspection PyPackageRequirements
@@ -359,11 +360,25 @@ class ReferenceCatalogs(object):
 
 
 class ManifestGenerator(object):
+    XLSX_EXTENSION = '.xlsx'
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'  # the schema version of the Manifest
     ALIAS_PRP = ['AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID', 'EffectiveDateTime', 'TerminationDateTime']
     NAME_ALIAS = 'NameAlias'
 
     def __init__(self):
+        parser = argparse.ArgumentParser(
+            description="Given Authoring and Published workbooks, create reference value load manifests.")
+        parser.add_argument('-r', type=str,
+                            help='The reference value type name to process; '
+                                 'no argument: generate all schemas',
+                            default=None)
+        arguments = parser.parse_args()
+        self.to_process = arguments.r
+        if arguments.r is not None and isinstance(arguments.r, str):
+            items = arguments.r.split(',')
+            self.to_process = list()
+            for item in items:
+                self.to_process.append(item.strip())
         Constants()  # initialize constants using the environment
         ReferenceCatalogs()
         self.entity = None
@@ -377,6 +392,8 @@ class ManifestGenerator(object):
 
     def process(self):
         for key, data in self.data.items():
+            if not self.__process_this_one(key):
+                continue
             d, folder = self.__get_folder_and_record(data)
             if d and Constants.PATH in d:
                 print('Reading {}...'.format(os.path.basename(d[Constants.PATH])))
@@ -397,6 +414,12 @@ class ManifestGenerator(object):
                 else:
                     print('No manifest created - empty workbook.')
 
+    def __process_this_one(self, ref_value_workbook: str) -> bool:
+        if self.to_process is None:
+            return True
+        t = ref_value_workbook.replace(self.XLSX_EXTENSION, '')
+        return t in self.to_process
+
     def __create_manifest_records(self, reader: WorkbookReader, file_path: str, sha: str):
         records = list()
         ids = list()
@@ -406,7 +429,7 @@ class ManifestGenerator(object):
             if identity is not None:
                 n += 1
             if identity is not None:
-                data, add_me = self.__create_data_block(row, identity)
+                data, add_me = self.__create_data_block(row)
                 if add_me:
                     records.append(self.__create_manifest_record(reader.entity, identity, data, reader.path, sha))
                     if identity in ids:
@@ -417,7 +440,7 @@ class ManifestGenerator(object):
         self.__save_json(file_path, {'kind': self.MANIFEST_KIND, 'ReferenceData': records})
 
     @staticmethod
-    def __create_data_block(row: dict, identity: str) -> Tuple[dict, bool]:
+    def __create_data_block(row: dict) -> Tuple[dict, bool]:
         result = dict()
         add_me = True
         for key, value in row.items():
@@ -433,7 +456,7 @@ class ManifestGenerator(object):
                     ManifestGenerator.__add_nested_value(result, key, value)
             elif key == Constants.EXCLUDED_COLUMNS[0] and value == 'Skip':
                 add_me = False
-        ManifestGenerator.__consolidate(result, identity)
+        ManifestGenerator.__consolidate(result)
         ManifestGenerator.__check_spelling(result)
         return result, add_me
 
@@ -501,12 +524,12 @@ class ManifestGenerator(object):
         return aliases
 
     @staticmethod
-    def __consolidate(data: dict, identity: str):
+    def __consolidate(data: dict):
         code = data.get(Constants.CODE)
         name = data.get(Constants.NAME)
         internal_id = data.get(Constants.ID)
-        if internal_id is None:
-            data[Constants.ID] = identity.split(Constants.GROUP_TYPE_SEPARATOR, 1)[-1].split(':')[1]
+        if internal_id is not None:
+            data[Constants.ID] = internal_id
         if code is None and name is not None:
             data[Constants.CODE] = name
         if name is None and code is not None:
@@ -564,8 +587,7 @@ class ManifestGenerator(object):
             proposed = id_candidate
             id_candidate = ManifestGenerator.__make_id_make_storage_compliant(id_candidate, is_unit,
                                                                               row.get('AttributionAuthority', ''))
-            id_candidate = urllib.parse.quote(id_candidate, safe='', encoding=Constants.UTF8)
-            id_candidate = id_candidate.replace('%3A', ':')
+            id_candidate = urllib.parse.quote(id_candidate, safe=':', encoding=Constants.UTF8)
             regex = '^[\\w\\-\\.\\:\\%]+$'  # This is the pattern used in the schemas
             f = re.compile(regex)
             matches = f.search(str(id_candidate)) is not None
@@ -593,8 +615,7 @@ class ManifestGenerator(object):
         if is_unit and Constants.ADD_ENERGISTICS_PREFIX:
             value = '{}:{}'.format(attr_auth, value)
         if not Constants.KEEP_ORIGINAL_ID:
-            value = urllib.parse.quote(value, safe='', encoding=Constants.UTF8)
-            value = value.replace('%3A', ':')
+            value = urllib.parse.quote(value, safe=':', encoding=Constants.UTF8)
         elif Constants.FANCY_ID:
             value = re.sub(Constants.RX, ' ', value)  # replace fancy symbols with blanks
             value = value.replace('–', '-')  # pretty dash to simple dash
@@ -645,7 +666,7 @@ class ManifestGenerator(object):
 
     @staticmethod
     def __kind_fragment_from_file_name(file_name: str) -> str:
-        name = file_name.replace('.xlsx', '').replace(Constants.JSON, '')
+        name = file_name.replace(ManifestGenerator.XLSX_EXTENSION, '').replace(Constants.JSON, '')
         parts = name.split('.')
         if len(parts) > 3:
             version = '.'.join(parts[-3:])
@@ -733,7 +754,7 @@ class GitScanner(object):
     def __get_folder_and_workbook(rel_path):
         folder = None
         workbook = None
-        if rel_path.endswith('.xlsx'):
+        if rel_path.endswith(ManifestGenerator.XLSX_EXTENSION):
             folder = os.path.dirname(rel_path)
             workbook = os.path.basename(rel_path)
         return folder, workbook

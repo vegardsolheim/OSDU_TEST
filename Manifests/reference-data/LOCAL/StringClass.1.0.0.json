@@ -23,7 +23,6 @@
       "data": {
         "Name": "Drilling",
         "Code": "Drilling",
-        "ID": "Drilling",
         "Source": "Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -49,7 +48,6 @@
       "data": {
         "Name": "Protective",
         "Code": "Protective",
-        "ID": "Protective",
         "Source": "Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -75,7 +73,6 @@
       "data": {
         "Name": "Production",
         "Code": "Production",
-        "ID": "Production",
         "Source": "Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -101,7 +98,6 @@
       "data": {
         "Name": "Tubing",
         "Code": "Tubing",
-        "ID": "Tubing",
         "Source": "Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -127,7 +123,6 @@
       "data": {
         "Name": "Conductor",
         "Code": "Conductor",
-        "ID": "Conductor",
         "Source": "Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -153,7 +148,6 @@
       "data": {
         "Name": "Surface",
         "Code": "Surface",
-        "ID": "Surface",
         "Source": "Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -179,7 +173,6 @@
       "data": {
         "Name": "Intermediate",
         "Code": "Intermediate",
-        "ID": "Intermediate",
         "Source": "Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417."
       }
     }

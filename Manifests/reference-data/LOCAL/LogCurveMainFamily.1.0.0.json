@@ -26,7 +26,6 @@
         "Code": "Acoustic",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Acoustic",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -55,7 +54,6 @@
         "Code": "Angle",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Angle",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -84,7 +82,6 @@
         "Code": "BoreholeImage",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "BoreholeImage",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -113,7 +110,6 @@
         "Code": "BoreHoleImage",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "BoreHoleImage",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -142,7 +138,6 @@
         "Code": "BoreholeProperties",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "BoreholeProperties",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -171,7 +166,6 @@
         "Code": "CoiledTubing",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "CoiledTubing",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -200,7 +194,6 @@
         "Code": "Completion",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Completion",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -229,7 +222,6 @@
         "Code": "Conductivity",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Conductivity",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -258,7 +250,6 @@
         "Code": "CoreAnalysisRoutine",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "CoreAnalysisRoutine",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -287,7 +278,6 @@
         "Code": "CoreAnalysisSpecial",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "CoreAnalysisSpecial",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -316,7 +306,6 @@
         "Code": "DataTransmission",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "DataTransmission",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -345,7 +334,6 @@
         "Code": "Density",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Density",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -374,7 +362,6 @@
         "Code": "Dielectric",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Dielectric",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -403,7 +390,6 @@
         "Code": "DrillingParameters",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "DrillingParameters",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -432,7 +418,6 @@
         "Code": "Flag",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Flag",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -461,7 +446,6 @@
         "Code": "FluidProperties",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "FluidProperties",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -490,7 +474,6 @@
         "Code": "FormationGeometry",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "FormationGeometry",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -519,7 +502,6 @@
         "Code": "GammaRay",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "GammaRay",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -548,7 +530,6 @@
         "Code": "Geomechanics",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Geomechanics",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -577,7 +558,6 @@
         "Code": "GeophysicalSynthetics",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "GeophysicalSynthetics",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -606,7 +586,6 @@
         "Code": "Geophysics",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Geophysics",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -635,7 +614,6 @@
         "Code": "MudLogs",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "MudLogs",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -664,7 +642,6 @@
         "Code": "Neutron",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Neutron",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -693,7 +670,6 @@
         "Code": "NuclearMagneticResonance",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "NuclearMagneticResonance",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -722,7 +698,6 @@
         "Code": "Other",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Other",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -751,7 +726,6 @@
         "Code": "Permeability",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Permeability",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -780,7 +754,6 @@
         "Code": "PetrophysicalParameters",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "PetrophysicalParameters",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -809,7 +782,6 @@
         "Code": "PhotoelectricFactor",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "PhotoelectricFactor",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -838,7 +810,6 @@
         "Code": "Porosity",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Porosity",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -867,7 +838,6 @@
         "Code": "Pressure",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Pressure",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -896,7 +866,6 @@
         "Code": "Production",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Production",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -925,7 +894,6 @@
         "Code": "Quality",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Quality",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -954,7 +922,6 @@
         "Code": "Reference",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Reference",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -983,7 +950,6 @@
         "Code": "RelativeYield-Capture",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "RelativeYield-Capture",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -1012,7 +978,6 @@
         "Code": "RelativeYield-Inelastic",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "RelativeYield-Inelastic",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -1041,7 +1006,6 @@
         "Code": "Resistivity",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Resistivity",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -1070,7 +1034,6 @@
         "Code": "RockQuality",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "RockQuality",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -1099,7 +1062,6 @@
         "Code": "Salinity",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Salinity",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -1128,7 +1090,6 @@
         "Code": "Saturation",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Saturation",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -1157,7 +1118,6 @@
         "Code": "Sigma",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Sigma",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -1186,7 +1146,6 @@
         "Code": "Slowness",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Slowness",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -1215,7 +1174,6 @@
         "Code": "Spectroscopy",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Spectroscopy",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -1244,7 +1202,6 @@
         "Code": "SpontaneousPotential",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "SpontaneousPotential",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -1273,7 +1230,6 @@
         "Code": "Temperature",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Temperature",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -1302,7 +1258,6 @@
         "Code": "ToolOrientation",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "ToolOrientation",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -1331,7 +1286,6 @@
         "Code": "ToolParameters",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "ToolParameters",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -1360,7 +1314,6 @@
         "Code": "Velocity",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Velocity",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -1389,7 +1342,6 @@
         "Code": "Volume",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "Volume",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -1418,7 +1370,6 @@
         "Code": "VolumeFraction",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "VolumeFraction",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -1447,7 +1398,6 @@
         "Code": "VolumeFraction-Matrix",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "VolumeFraction-Matrix",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -1476,7 +1426,6 @@
         "Code": "WeightFraction",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "WeightFraction",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -1505,7 +1454,6 @@
         "Code": "WeightFraction-Element",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00Z",
-        "ID": "WeightFraction-Element",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
     }

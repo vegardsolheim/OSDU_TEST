@@ -24,7 +24,6 @@
         "Name": "Driller",
         "Description": "Measurement was taken by the Drilling company",
         "Code": "DRL",
-        "ID": "DRL",
         "Source": "Workbook Published/VerticalMeasurementSource.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "Logger",
         "Description": "Measurement was taken by the Logging company",
         "Code": "LOG",
-        "ID": "LOG",
         "Source": "Workbook Published/VerticalMeasurementSource.1.0.0.xlsx; commit SHA c1d72417."
       }
     }

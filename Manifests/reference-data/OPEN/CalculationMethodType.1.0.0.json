@@ -26,7 +26,6 @@
         "Code": "MinimumCurvature ",
         "AttributionAuthority": "SPE",
         "AttributionPublication": "https://petrowiki.spe.org/Calculation_methods_for_directional_survey",
-        "ID": "MinimumCurvature",
         "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -55,7 +54,6 @@
         "Code": "Tangential",
         "AttributionAuthority": "SPE",
         "AttributionPublication": "https://petrowiki.spe.org/Calculation_methods_for_directional_survey",
-        "ID": "Tangential",
         "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -89,7 +87,6 @@
         "Code": "BalancedTangential",
         "AttributionAuthority": "SPE",
         "AttributionPublication": "https://petrowiki.spe.org/Calculation_methods_for_directional_survey",
-        "ID": "BalancedTangential",
         "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -118,7 +115,6 @@
         "Code": "Mercury",
         "AttributionAuthority": "SPE",
         "AttributionPublication": "https://www.drillingmanual.com/2017/10/directional-drilling-survey-calculations-excel-spreadsheet.html",
-        "ID": "Mercury",
         "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -147,7 +143,6 @@
         "Code": "AverageAngle",
         "AttributionAuthority": "SPE",
         "AttributionPublication": "https://petrowiki.spe.org/Calculation_methods_for_directional_survey",
-        "ID": "AverageAngle",
         "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -176,7 +171,6 @@
         "Code": "CurvatureRadius",
         "AttributionAuthority": "SPE",
         "AttributionPublication": "https://petrowiki.spe.org/Calculation_methods_for_directional_survey",
-        "ID": "CurvatureRadius",
         "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }

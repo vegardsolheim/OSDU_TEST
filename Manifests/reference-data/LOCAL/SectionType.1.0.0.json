@@ -23,7 +23,6 @@
       "data": {
         "Name": "Casing",
         "Code": "Casing",
-        "ID": "Casing",
         "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -49,7 +48,6 @@
       "data": {
         "Name": "Float Collar",
         "Code": "FloatCollar",
-        "ID": "FloatCollar",
         "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -75,7 +73,6 @@
       "data": {
         "Name": "Hangers",
         "Code": "Hangers",
-        "ID": "Hangers",
         "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -101,7 +98,6 @@
       "data": {
         "Name": "Polished Bore Receptacles",
         "Code": "PolishedBoreReceptacles",
-        "ID": "PolishedBoreReceptacles",
         "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -127,7 +123,6 @@
       "data": {
         "Name": "Packer",
         "Code": "Packer",
-        "ID": "Packer",
         "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -153,7 +148,6 @@
       "data": {
         "Name": "Casing Scraper",
         "Code": "CasingScraper",
-        "ID": "CasingScraper",
         "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -179,7 +173,6 @@
       "data": {
         "Name": "Wellbore Equipment",
         "Code": "WellboreEquipment",
-        "ID": "WellboreEquipment",
         "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -205,7 +198,6 @@
       "data": {
         "Name": "Unknown",
         "Code": "Unknown",
-        "ID": "Unknown",
         "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }

@@ -25,7 +25,6 @@
         "Description": "The International Organization for Standardization is an international standard-setting body composed of representatives from various national standards organizations.",
         "Code": "ISO",
         "AttributionAuthority": "OSDU",
-        "ID": "ISO",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -53,7 +52,6 @@
         "Description": "The Professional Petroleum Data Management  is an interprofessional standard-setting body composed of representatives from various Oil & Gas Producers and Services companies aiming to provide a unified data model, reference value lists, and standardized data management practices for Oil & Gas activities",
         "Code": "PPDM",
         "AttributionAuthority": "OSDU",
-        "ID": "PPDM",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -81,7 +79,6 @@
         "Description": "Energistics an interprofessional standard-setting body composed of representatives from various Oil & Gas Producers and Services companies aiming to provide standardized format and protocols for Data Exchanges ",
         "Code": "Energistics",
         "AttributionAuthority": "OSDU",
-        "ID": "Energistics",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -111,7 +108,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "http://w3.energistics.org/PWLS/pwls_10.htm",
         "AttributionRevision": "1.0.1",
-        "ID": "Energistics%20PWLS%201",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -141,7 +137,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "http://w3.energistics.org/PWLS/pwls_20.htm",
         "AttributionRevision": "2.0",
-        "ID": "Energistics%20PWLS%202",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -171,7 +166,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "https://www.energistics.org/practical-well-log-standard-v3/",
         "AttributionRevision": "3.0",
-        "ID": "Energistics%20PWLS%203",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -201,7 +195,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "https://www.energistics.org/wp-content/uploads/2017/03/RESQML_TECHNICAL_REFERENCE_Guide_v201.pdf",
         "AttributionRevision": "2.0.1",
-        "ID": "Energistics%20RESQML%20201",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -229,7 +222,6 @@
         "Description": "EPSG was a scientific organization with ties to the European petroleum industry consisting of specialists working in applied geodesy, surveying, and cartography related to oil exploration.",
         "Code": "EPSG",
         "AttributionAuthority": "OSDU",
-        "ID": "EPSG",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -257,7 +249,6 @@
         "Description": "The International Association of Oil & Gas Producers (IOGP) is the petroleum industry's global forum in which members identify and share best practices to achieve improvements in health, safety, the environment, security, social responsibility, engineering and operations",
         "Code": "IOGP",
         "AttributionAuthority": "OSDU",
-        "ID": "IOGP",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -285,7 +276,6 @@
         "Description": "The American Petroleum Institute (API) is the largest U.S. trade association for the oil and natural gas industry. Its mission is to promote safety across the industry globally and influence public policy in support of a strong, viable U.S. oil and natural gas industry.",
         "Code": "API",
         "AttributionAuthority": "OSDU",
-        "ID": "API",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -313,7 +303,6 @@
         "Description": "Used for so-called industry standard aliases.",
         "Code": "Industry",
         "AttributionAuthority": "OSDU",
-        "ID": "Industry",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -346,7 +335,6 @@
         "Description": "ASTM International, formerly known as American Society for Testing and Materials, is an international standards organization that develops and publishes voluntary consensus technical standards for a wide range of materials, products, systems, and services. ",
         "Code": "ASTM",
         "AttributionAuthority": "OSDU",
-        "ID": "ASTM",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -383,7 +371,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "ID": "BakerHughesInteq",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -425,7 +412,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "ID": "BakerAtlas",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -462,7 +448,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "ID": "Halliburton",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -499,7 +484,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "ID": "Schlumberger",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -529,7 +513,6 @@
         "AttributionAuthority": "Schlumberger",
         "AttributionPublication": "http://w3.energistics.org/LIS/lis-79.pdf",
         "AttributionRevision": "1986",
-        "ID": "Schlumberger",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
