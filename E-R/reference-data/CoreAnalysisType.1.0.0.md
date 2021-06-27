@@ -8,9 +8,10 @@ The classification of a CoreAnalysis.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CoreAnalysisType:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Authoring Schema CoreAnalysisType.1.0.0](../../Authoring/reference-data/CoreAnalysisType.1.0.0.json)
-* Link to &rarr; [Generated Schema CoreAnalysisType.1.0.0](../../Generated/reference-data/CoreAnalysisType.1.0.0.json)
-* Link to &rarr; [Example Record CoreAnalysisType.1.0.0](../../Examples/reference-data/CoreAnalysisType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook CoreAnalysisType.1.0.0.xlsx](../../Proposals/reference-data/CoreAnalysisType.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema CoreAnalysisType.1.0.0.json](../../Authoring/reference-data/CoreAnalysisType.1.0.0.json)
+* Link to &rarr; [Generated Schema CoreAnalysisType.1.0.0.json](../../Generated/reference-data/CoreAnalysisType.1.0.0.json)
+* Link to &rarr; [Example Record CoreAnalysisType.1.0.0.json](../../Examples/reference-data/CoreAnalysisType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -54,7 +55,7 @@ The classification of a CoreAnalysis.
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].EffectiveDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].TerminationDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|~~data.ID~~|~~[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)~~|~~string~~|~~optional~~|~~Id~~|~~DEPRECATED: replaced by system property 'id'. Previously: Surrogate key to uniquely identify an instance in a domain list.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+|data.ID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|External Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InactiveIndicator|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|boolean|optional|Inactive Indicator|By default reference values are considered as 'active'. An absent 'InactiveIndicator' property value means the reference value is in active use. When 'InactiveIndicator' is set true the reverence value is no longer in use and should no longer be offered as a choice.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Description|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Description|The text which describes a NAME TYPE in detail.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Code|The abbreviation or mnemonic for a reference type if defined. Example: WELL and WLBR.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|0|(No example)|
@@ -73,40 +74,41 @@ The classification of a CoreAnalysis.
 Status: Authoring
 
 
-|Name|Description|Code|ParentID|
-|-----|-----|-----|-----|
-|Biostratigraphy|Core analysis category Biostratigraphy.|Biostratigraphy|-|
-|Cation Exchange Capacity - Ammonium Acetate|-|Mineralogy:CationExchangeCapacity-AmmoniumAcetate|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
-|Electric Log - Curve Data|-|Petrophysics:ElectricLog-CurveData|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysics:|
-|Electric Log - Petrophysical Evaluation|-|Petrophysics:ElectricLog-PetrophysicalEvaluation|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysics:|
-|Elemental analysis - EDS|-|Mineralogy:ElementalAnalysis-EDS|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
-|Geochemistry|Core analysis category Geochemistry.|Geochemistry|-|
-|Geology|Core analysis category Geology.|Geology|-|
-|Geomechanics|Core analysis category Geomechanics.|Geomechanics|-|
-|Mineralogical Analysis - Mineralog (FTIR)|-|Mineralogy:MineralogicalAnalysis-Mineralog-FTIR|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
-|Mineralogy|Core analysis category Mineralogy.|Mineralogy|-|
-|Organic Petrography and UV Fluorescence|-|Petrology:OrganicPetrographyAndUVFluorescence|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
-|PVT|Core analysis category PVT.|PVT|-|
-|Petrology|Core analysis category Petrology.|Petrology|-|
-|Petrophysics|Core analysis category Petrophysics.|Petrophysics|-|
-|RCA|Core analysis category RCA.|RCA|-|
-|Rock catalog - SEM image - Pore cast|-|Petrology:RockCatalog-SEM-Image-PoreCast|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
-|Rock catalog - SEM image|-|Petrology:RockCatalog-SEM image|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
-|Rock catalog - Thin section image|-|Petrology:RockCatalog-ThinSectionImage|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
-|Rock catalog - Whole thin section image|-|Petrology:RockCatalog-WholeThinSectionImage|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
-|SCAL|Core analysis category SCAL.|SCAL|-|
-|SEM - Image|-|Petrology:SEM-Image|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
-|Stratigraphy|Core analysis category Stratigraphy.|Stratigraphy|-|
-|Thin Section - Clay Coat|-|Petrology:ThinSection-ClayCoat|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
-|Thin Section - Image (epifluorescent)|-|Petrology:ThinSection-ImageEpifluorescent|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
-|Thin Section - Image (plane light)|-|Petrology:ThinSection-ImagePlaneLight|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
-|Thin Section - Petrographic Analysis|-|Petrology:ThinSection-PetrographicAnalysis|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
-|Thin Section - Petrographic grain size|-|Petrology:ThinSection-PetrographicGrainSize|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
-|Thin Section - Petrographic point count|-|Petrology:ThinSection-PetrographicPointCount|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
-|Whole Thin Section Image|-|Petrology:WholeThinSectionImage|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
-|X-ray diffraction - Bulk|-|Mineralogy:X-RayDiffraction-Bulk|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
-|X-ray diffraction - Clay|-|Mineralogy:X-RayDiffraction-Clay|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
-|X-ray diffraction - QXRD|-|Mineralogy:X-RayDiffraction-QXRD|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
+|Name|AliasName|Description|Code|AttributionPublication|ParentID|
+|-----|-----|-----|-----|-----|-----|
+|Biostratigraphy|-|Core analysis category Biostratigraphy.|Biostratigraphy|-|-|
+|Cation Exchange Capacity - Ammonium Acetate|-|-|Mineralogy:CationExchangeCapacity-AmmoniumAcetate|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
+|Electric Log - Curve Data|-|-|Petrophysics:ElectricLog-CurveData|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysics:|
+|Electric Log - Petrophysical Evaluation|-|-|Petrophysics:ElectricLog-PetrophysicalEvaluation|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysics:|
+|Elemental analysis - EDS|-|-|Mineralogy:ElementalAnalysis-EDS|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
+|Geochemistry|-|Core analysis category Geochemistry.|Geochemistry|-|-|
+|Geology|-|Core analysis category Geology.|Geology|-|-|
+|Geomechanics|-|Core analysis category Geomechanics.|Geomechanics|-|-|
+|Laser Particle Size Analysis|LPSA|A technique for analyzing the grain-size distribution of a core sample. A cleaned, disaggregated sample is dispersed in a carrier fluid. The grains cause diffraction of a laser beam directed through the fluid. The angle of scattering is inversely proportional to the particle size, while the intensity of scattering is proportional to the number of particles. Laser diffraction also may be referred to as laser sieve analysis.|LPSA|https://glossary.oilfield.slb.com/en/terms/l/laser_diffraction|-|
+|Mineralogical Analysis - Mineralog (FTIR)|-|-|Mineralogy:MineralogicalAnalysis-Mineralog-FTIR|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
+|Mineralogy|-|Core analysis category Mineralogy.|Mineralogy|-|-|
+|Organic Petrography and UV Fluorescence|-|-|Petrology:OrganicPetrographyAndUVFluorescence|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Petrology|-|Core analysis category Petrology.|Petrology|-|-|
+|Petrophysics|-|Core analysis category Petrophysics.|Petrophysics|-|-|
+|Pressure Volume Temperature|-|The measurement of pressure, volume, temperature. The term is used in fluid properties measurements.|PVT|https://glossary.oilfield.slb.com/en/terms/p/pvt|-|
+|Rock catalog - SEM image - Pore cast|-|-|Petrology:RockCatalog-SEM-Image-PoreCast|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Rock catalog - SEM image|-|-|Petrology:RockCatalog-SEM image|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Rock catalog - Thin section image|-|-|Petrology:RockCatalog-ThinSectionImage|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Rock catalog - Whole thin section image|-|-|Petrology:RockCatalog-WholeThinSectionImage|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Routine Core Analysis|-|The set of measurements normally carried out on core plugs or whole core. These generally include porosity, grain density, horizontal permeability, fluid saturation and a lithologic description. Routine core analyses often include a core gamma log and measurements of vertical permeability. Measurements are made at room temperature and at either atmospheric confining pressure, formation confining pressure, or both. Routine core analysis is distinct from special core analysis (SCAL). Recommended practices for routine core analysis are available in the API document RP40.|RCA|https://glossary.oilfield.slb.com/en/terms/r/routine_core_analysis|-|
+|SEM - Image|-|-|Petrology:SEM-Image|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Special Core Analysis|-|Special Core Analysis.|SCAL|https://glossary.oilfield.slb.com/en/terms/s/scal|-|
+|Stratigraphy|-|Core analysis category Stratigraphy.|Stratigraphy|-|-|
+|Thin Section - Clay Coat|-|-|Petrology:ThinSection-ClayCoat|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Thin Section - Image (epifluorescent)|-|-|Petrology:ThinSection-ImageEpifluorescent|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Thin Section - Image (plane light)|-|-|Petrology:ThinSection-ImagePlaneLight|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Thin Section - Petrographic Analysis|-|-|Petrology:ThinSection-PetrographicAnalysis|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Thin Section - Petrographic grain size|-|-|Petrology:ThinSection-PetrographicGrainSize|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Thin Section - Petrographic point count|-|-|Petrology:ThinSection-PetrographicPointCount|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|Whole Thin Section Image|-|-|Petrology:WholeThinSectionImage|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:|
+|X-ray diffraction - Bulk|-|-|Mineralogy:X-RayDiffraction-Bulk|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
+|X-ray diffraction - Clay|-|-|Mineralogy:X-RayDiffraction-Clay|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
+|X-ray diffraction - QXRD|-|-|Mineralogy:X-RayDiffraction-QXRD|-|{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:|
 
 
  
