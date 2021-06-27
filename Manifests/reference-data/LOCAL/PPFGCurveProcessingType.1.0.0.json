@@ -23,10 +23,9 @@
       "data": {
         "Name": "Filtered",
         "Description": "Applies to PPFG Dataset that has been filtered",
-        "AttributionAuthority": "OSDU",
-        "ID": "Filtered",
         "Code": "Filtered",
-        "Source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -51,10 +50,9 @@
       "data": {
         "Name": "Smoothed",
         "Description": "Applies to PPFG Dataset that has been smoothed",
-        "AttributionAuthority": "OSDU",
-        "ID": "Smoothed",
         "Code": "Smoothed",
-        "Source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -79,10 +77,9 @@
       "data": {
         "Name": "Interpolated",
         "Description": "Applies to PPFG Dataset that has been interpolated",
-        "AttributionAuthority": "OSDU",
-        "ID": "Interpolated",
         "Code": "Interpolated",
-        "Source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -107,10 +104,9 @@
       "data": {
         "Name": "Transformed",
         "Description": "Applies to PPFG Dataset that has been transformed",
-        "AttributionAuthority": "OSDU",
-        "ID": "Transformed",
         "Code": "Transformed",
-        "Source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -135,10 +131,9 @@
       "data": {
         "Name": "Calibrated",
         "Description": "Applies to PPFG Dataset that has been calibrated",
-        "AttributionAuthority": "OSDU",
-        "ID": "Calibrated",
         "Code": "Calibrated",
-        "Source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -163,10 +158,9 @@
       "data": {
         "Name": "Interpreted",
         "Description": "Applies to PPFG Dataset that has been interpreted",
-        "AttributionAuthority": "OSDU",
-        "ID": "Interpreted",
         "Code": "Interpreted",
-        "Source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -191,10 +185,9 @@
       "data": {
         "Name": "Corrected",
         "Description": "Applies to PPFG Dataset that has been corrected",
-        "AttributionAuthority": "OSDU",
-        "ID": "Corrected",
         "Code": "Corrected",
-        "Source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -219,10 +212,9 @@
       "data": {
         "Name": "Normalized",
         "Description": "Applies to PPFG Dataset that has been normalized",
-        "AttributionAuthority": "OSDU",
-        "ID": "Normalized",
         "Code": "Normalized",
-        "Source": "Workbook Authoring/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA dc28d096."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

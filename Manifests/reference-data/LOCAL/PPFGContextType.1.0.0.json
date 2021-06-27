@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:Interpretation-%20PreDrill",
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:InterpretationPreDrill",
       "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
       "acl": {
         "owners": [
@@ -23,14 +23,13 @@
       "data": {
         "Name": "Interpretation- PreDrill",
         "Description": "Dataset resulting from a PreDrill Interpretation",
+        "Code": "InterpretationPreDrill",
         "AttributionAuthority": "OSDU",
-        "ID": "Interpretation-%20PreDrill",
-        "Code": "Interpretation- PreDrill",
-        "Source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:Interpretation-%20PostDrill",
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:InterpretationPostDrill",
       "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
       "acl": {
         "owners": [
@@ -51,10 +50,9 @@
       "data": {
         "Name": "Interpretation- PostDrill",
         "Description": "Dataset resulting from a PostDrill Interpretation",
+        "Code": "InterpretationPostDrill",
         "AttributionAuthority": "OSDU",
-        "ID": "Interpretation-%20PostDrill",
-        "Code": "Interpretation- PostDrill",
-        "Source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -79,10 +77,9 @@
       "data": {
         "Name": "Measured",
         "Description": "Dataset resulting from raw measurement on site",
-        "AttributionAuthority": "OSDU",
-        "ID": "Measured",
         "Code": "Measured",
-        "Source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA dc28d096."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -107,10 +104,9 @@
       "data": {
         "Name": "Inferred",
         "Description": "Dataset deducted from a parent data",
-        "AttributionAuthority": "OSDU",
-        "ID": "Inferred",
         "Code": "Inferred",
-        "Source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA dc28d096."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -135,10 +131,9 @@
       "data": {
         "Name": "Estimated",
         "Description": "Dataset built as an estimation from other datasource",
-        "AttributionAuthority": "OSDU",
-        "ID": "Estimated",
         "Code": "Estimated",
-        "Source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA dc28d096."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -163,14 +158,13 @@
       "data": {
         "Name": "Transform",
         "Description": "Dataset resulting from a transformation",
-        "AttributionAuthority": "OSDU",
-        "ID": "Transform",
         "Code": "Transform",
-        "Source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA dc28d096."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:Basin%20Model",
+      "id": "{{NAMESPACE}}:reference-data--PPFGContextType:BasinModel",
       "kind": "osdu:wks:reference-data--PPFGContextType:1.0.0",
       "acl": {
         "owners": [
@@ -191,10 +185,9 @@
       "data": {
         "Name": "Basin Model",
         "Description": "Dataset resulting from a general basin modeling",
+        "Code": "BasinModel",
         "AttributionAuthority": "OSDU",
-        "ID": "Basin%20Model",
-        "Code": "Basin Model",
-        "Source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -219,10 +212,9 @@
       "data": {
         "Name": "RealTime",
         "Description": "Raw dataset resulting from a real time acquisition",
-        "AttributionAuthority": "OSDU",
-        "ID": "RealTime",
         "Code": "RealTime",
-        "Source": "Workbook Authoring/PPFGContextType.1.0.0.xlsx; commit SHA dc28d096."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

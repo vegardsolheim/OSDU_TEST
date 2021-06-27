@@ -322,6 +322,38 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:FileCollection.Bluware.OpenVDS",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FileCollection.Bluware.OpenVDS",
+        "Description": "The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Bluware.OpenVDS.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "Bluware"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:FileCollection.Generic",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -379,6 +411,102 @@
         "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.SEGY.1.0.0.json",
         "SchemaKind": "osdu:wks:dataset--FileCollection.SEGY:1.0.0",
         "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FileCollection.Slb.OpenZGY",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FileCollection.Slb.OpenZGY",
+        "Description": "The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Slb.OpenZGY.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "Schlumberger"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ActivityTemplate",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ActivityTemplate",
+        "Description": "Description of one type of activity.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ActivityTemplate.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--ActivityTemplate:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ActivityTemplateArc",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ActivityTemplateArc",
+        "Description": "An 'arc' establishing a link between ActivityTemplate input and output parameters.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ActivityTemplateArc.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--ActivityTemplateArc:1.0.0",
+        "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
           "OSDU"
@@ -908,7 +1036,7 @@
       },
       "data": {
         "Name": "AgreementType",
-        "Description": "Used to describe the type of agreements.",
+        "Description": "A kind of document, record or other publication containing the terms of an agreed understanding, undertaking, contract or mutual consent between two or more parties.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/AgreementType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--AgreementType:1.0.0",
@@ -1056,7 +1184,7 @@
       },
       "data": {
         "Name": "ArtefactRole",
-        "Description": "Used to describe the type of artefact roles.",
+        "Description": "A representation of some or all of an original product adapted to a purpose.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ArtefactRole.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
@@ -1167,7 +1295,7 @@
       },
       "data": {
         "Name": "BasinType",
-        "Description": "Used to describe the type of basins.",
+        "Description": "A geologic region where an accumulation of deposited sediments has depressed or is preserved within the crust.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BasinType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--BasinType:1.0.0",
@@ -1241,7 +1369,7 @@
       },
       "data": {
         "Name": "CalculationMethodType",
-        "Description": "Used to describe the type of calculation methods.",
+        "Description": "The algorithm to determine the positional coordinates along a wellbore path.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CalculationMethodType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
@@ -1278,7 +1406,7 @@
       },
       "data": {
         "Name": "CompressionMethodType",
-        "Description": "The reference type for compression method.",
+        "Description": "A scheme for packing data into a smaller digital space.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CompressionMethodType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
@@ -1611,7 +1739,7 @@
       },
       "data": {
         "Name": "DocumentType",
-        "Description": "Used to describe the type of documents.",
+        "Description": "A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DocumentType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--DocumentType:1.0.0",
@@ -1797,7 +1925,7 @@
       },
       "data": {
         "Name": "FacilityStateType",
-        "Description": "Used to describe the type of facility states.",
+        "Description": "A general classification of the functional capability of a constructed object at a point in time.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FacilityStateType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--FacilityStateType:1.0.0",
@@ -1945,7 +2073,7 @@
       },
       "data": {
         "Name": "GeologicalFormation",
-        "Description": "Used to describe the type of geological formations.",
+        "Description": "The name given to a body of rock having a consistent set of physical (litho-stratigraphic), temporal (chrono-stratigraphic) or fossil (bio-stratigraphic) characteristics that distinguishes it from adjacent bodies of rock, and which occupies a particular position in the layers of rock in a geographical region.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GeologicalFormation.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--GeologicalFormation:1.0.0",
@@ -2574,7 +2702,7 @@
       },
       "data": {
         "Name": "ObligationType",
-        "Description": "Used to describe the type of obligations.",
+        "Description": "A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ObligationType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--ObligationType:1.0.0",
@@ -2961,6 +3089,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:ParameterKind",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ParameterKind",
+        "Description": "ParameterKind describes the value type of the parameter. Known values are integer, double, string, timestamp, subActivity, dataObject.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ParameterKind.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ParameterKind:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "Energistics"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ParameterRole",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ParameterRole",
+        "Description": "Reference value type describing how an activity  parameter was used by an activity, such as input, output, control, constraint, agent, predecessor activity, successor activity.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ParameterRole.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ParameterRole:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:ParameterType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -3055,7 +3257,7 @@
       },
       "data": {
         "Name": "PlayType",
-        "Description": "PlayType further classifies a play.",
+        "Description": "The focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PlayType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--PlayType:1.0.0",
@@ -3092,7 +3294,7 @@
       },
       "data": {
         "Name": "ProcessingParameterType",
-        "Description": "Parameter type of property or characteristic.",
+        "Description": "A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ProcessingParameterType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
@@ -3257,6 +3459,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:PropertyType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PropertyType",
+        "Description": "PropertyType is part of Energistics PWLS 3, which defines a detailed hierarchy of properties linked to the Energistics UnitQuantity/UnitOfMeasure.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PropertyType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--PropertyType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "Energistics"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:ProspectType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -3277,7 +3516,7 @@
       },
       "data": {
         "Name": "ProspectType",
-        "Description": "ProspectType further classifies a prospect.",
+        "Description": "A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ProspectType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--ProspectType:1.0.0",
@@ -3314,7 +3553,7 @@
       },
       "data": {
         "Name": "QualitativeSpatialAccuracyType",
-        "Description": "Used to describe the type of spatial accuracies.",
+        "Description": "The level of confidence that the spatial feature is correctly located.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QualitativeSpatialAccuracyType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0",
@@ -3388,7 +3627,7 @@
       },
       "data": {
         "Name": "QualityDataRuleSet",
-        "Description": "Generic reference object QualityDataRuleSet.",
+        "Description": "A set of data quality rules to assess a specific aspect in the trustworthiness of data.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QualityDataRuleSet.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--QualityDataRuleSet:1.0.0",
@@ -3420,7 +3659,7 @@
       },
       "data": {
         "Name": "QuantitativeAccuracyBand",
-        "Description": "Used to describe the qualitative accuracy bands.",
+        "Description": "A number to express the proximity of a measurement to the true value. (Adapted from ISO)",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QuantitativeAccuracyBand.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0",
@@ -4288,6 +4527,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:SurveyToolType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SurveyToolType",
+        "Description": "Used to describe The type of tool or equipment used to acquire this Directional Survey.  For example, gyroscopic, magnetic, MWD, TOTCO, acid bottle, etc. Follow OWSG reference data and support the ISCWSA survey tool definitions.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SurveyToolType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SurveyToolType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "None"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:TectonicSettingType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -4312,6 +4588,43 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TectonicSettingType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--TectonicSettingType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:TrajectoryStationPropertyType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TrajectoryStationPropertyType",
+        "Description": "The trajectory station property catalog for e.g. WellboreTrajectory AvailableTrajectoryStationProperties. Similar to LogCurveType the TrajectoryStationPropertyType describes well-known properties (or curves or channels in an array view), which can be accessed via the Wellbore Domain Data Management Services.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TrajectoryStationPropertyType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -4954,6 +5267,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:WellLogSamplingDomainType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellLogSamplingDomainType",
+        "Description": "The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellLogSamplingDomainType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:WellboreTrajectoryType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -5061,6 +5411,38 @@
           "data.Name"
         ],
         "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:Activity",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Activity",
+        "Description": "Instance of a given activity",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/Activity.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--Activity:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
       }
     },
     {
@@ -5500,10 +5882,10 @@
       },
       "data": {
         "Name": "WellLog",
-        "Description": "",
+        "Description": "A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called \"curves\") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellLog.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellLog:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellLog.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellLog:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -5566,8 +5948,8 @@
         "Name": "WellboreTrajectory",
         "Description": "Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreTrajectory.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreTrajectory:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreTrajectory.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellboreTrajectory:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

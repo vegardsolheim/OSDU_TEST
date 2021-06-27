@@ -23,13 +23,12 @@
       "data": {
         "Name": "Outline",
         "Description": "Outline",
-        "ID": "Outline",
         "Code": "Outline",
-        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SpatialParameterType:Onshore%20Outline",
+      "id": "{{NAMESPACE}}:reference-data--SpatialParameterType:OnshoreOutline",
       "kind": "osdu:wks:reference-data--SpatialParameterType:1.0.0",
       "acl": {
         "owners": [
@@ -50,13 +49,12 @@
       "data": {
         "Name": "Onshore Outline",
         "Description": "Onshore Outline",
-        "ID": "Onshore%20Outline",
-        "Code": "Onshore Outline",
-        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Code": "OnshoreOutline",
+        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SpatialParameterType:State%20Offshore%20Outline",
+      "id": "{{NAMESPACE}}:reference-data--SpatialParameterType:StateOffshoreOutline",
       "kind": "osdu:wks:reference-data--SpatialParameterType:1.0.0",
       "acl": {
         "owners": [
@@ -77,13 +75,12 @@
       "data": {
         "Name": "State Offshore Outline",
         "Description": "State Offshore Outline",
-        "ID": "State%20Offshore%20Outline",
-        "Code": "State Offshore Outline",
-        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Code": "StateOffshoreOutline",
+        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SpatialParameterType:Federal%20Offshore%20Outline",
+      "id": "{{NAMESPACE}}:reference-data--SpatialParameterType:FederalOffshoreOutline",
       "kind": "osdu:wks:reference-data--SpatialParameterType:1.0.0",
       "acl": {
         "owners": [
@@ -104,9 +101,8 @@
       "data": {
         "Name": "Federal Offshore Outline",
         "Description": "Federal Offshore Outline",
-        "ID": "Federal%20Offshore%20Outline",
-        "Code": "Federal Offshore Outline",
-        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Code": "FederalOffshoreOutline",
+        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

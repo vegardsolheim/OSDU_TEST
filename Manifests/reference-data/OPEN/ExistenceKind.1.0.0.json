@@ -23,11 +23,10 @@
       "data": {
         "Name": "Prototype",
         "Description": "The data describes a concrete implementation currently setup on field for TEST purpose.",
+        "Code": "Prototype",
         "AttributionAuthority": "OSDU",
         "Comment": "Proposed for Tubular (Well Delivery Schema)",
-        "ID": "Prototype",
-        "Code": "Prototype",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 5953f7d5."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -52,11 +51,10 @@
       "data": {
         "Name": "Planned",
         "Description": "The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed.",
+        "Code": "Planned",
         "AttributionAuthority": "OSDU",
         "Comment": "Proposed for Tubular (Well Delivery Schema)",
-        "ID": "Planned",
-        "Code": "Planned",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 5953f7d5."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -81,11 +79,10 @@
       "data": {
         "Name": "Actual",
         "Description": "The data describes a concrete, real implementation currently setup on field.",
+        "Code": "Actual",
         "AttributionAuthority": "OSDU",
         "Comment": "Proposed for Tubular (Well Delivery Schema)",
-        "ID": "Actual",
-        "Code": "Actual",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 5953f7d5."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -110,10 +107,9 @@
       "data": {
         "Name": "Proposed",
         "Description": "The data describes a proposed implementation of object under study and/or analysis, subject to evolve - prior to being planned.",
-        "AttributionAuthority": "OSDU",
-        "ID": "Proposed",
         "Code": "Proposed",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 5953f7d5."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -138,14 +134,13 @@
       "data": {
         "Name": "Inactive",
         "Description": "The data described are no longer active.",
-        "AttributionAuthority": "OSDU",
-        "ID": "Inactive",
         "Code": "Inactive",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 5953f7d5."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ExistenceKind:Marked%20for%20Disposal",
+      "id": "{{NAMESPACE}}:reference-data--ExistenceKind:MarkedForDisposal",
       "kind": "osdu:wks:reference-data--ExistenceKind:1.0.0",
       "acl": {
         "owners": [
@@ -166,10 +161,9 @@
       "data": {
         "Name": "Marked for Disposal",
         "Description": "The data are marked for disposal.",
+        "Code": "MarkedForDisposal",
         "AttributionAuthority": "OSDU",
-        "ID": "Marked%20for%20Disposal",
-        "Code": "Marked for Disposal",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 5953f7d5."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -194,10 +188,9 @@
       "data": {
         "Name": "Predicted",
         "Description": "The data describes a prediction or forecast.",
-        "AttributionAuthority": "OSDU",
-        "ID": "Predicted",
         "Code": "Predicted",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 5953f7d5."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -222,10 +215,9 @@
       "data": {
         "Name": "Simulated",
         "Description": "The data is generated as a result of a simulation.",
-        "AttributionAuthority": "OSDU",
-        "ID": "Simulated",
         "Code": "Simulated",
-        "Source": "Workbook Authoring/ExistenceKind.1.0.0.xlsx; commit SHA 5953f7d5."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

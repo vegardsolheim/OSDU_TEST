@@ -23,14 +23,13 @@
       "data": {
         "Name": "Compressional",
         "Description": "Dataset computed within a compressional tectonic context",
-        "AttributionAuthority": "OSDU",
-        "ID": "Compressional",
         "Code": "Compressional",
-        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TectonicSettingType:Strike%20Slip",
+      "id": "{{NAMESPACE}}:reference-data--TectonicSettingType:StrikeSlip",
       "kind": "osdu:wks:reference-data--TectonicSettingType:1.0.0",
       "acl": {
         "owners": [
@@ -51,10 +50,9 @@
       "data": {
         "Name": "Strike Slip",
         "Description": "Dataset computed within a StrikeSlip tectonic context",
+        "Code": "StrikeSlip",
         "AttributionAuthority": "OSDU",
-        "ID": "Strike%20Slip",
-        "Code": "Strike Slip",
-        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -79,10 +77,9 @@
       "data": {
         "Name": "Extensional",
         "Description": "Dataset computed within an extensional tectonic context",
-        "AttributionAuthority": "OSDU",
-        "ID": "Extensional",
         "Code": "Extensional",
-        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -107,10 +104,9 @@
       "data": {
         "Name": "Transpressional",
         "Description": "Dataset computed within a transpressional tectonic context",
-        "AttributionAuthority": "OSDU",
-        "ID": "Transpressional",
         "Code": "Transpressional",
-        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -135,10 +131,9 @@
       "data": {
         "Name": "Transtensional",
         "Description": "Dataset computed within a transtensional tectonic context",
-        "AttributionAuthority": "OSDU",
-        "ID": "Transtensional",
         "Code": "Transtensional",
-        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA dc28d096."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

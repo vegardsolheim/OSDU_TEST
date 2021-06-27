@@ -22,9 +22,9 @@
       },
       "data": {
         "Name": "RMS",
-        "ID": "RMS",
+        "Description": "Indicates that the Velocity type is a Root Mean Square velocity",
         "Code": "RMS",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -48,9 +48,9 @@
       },
       "data": {
         "Name": "Average",
-        "ID": "Average",
+        "Description": "Indicates that the Velocity type is an Average velocity",
         "Code": "Average",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -74,9 +74,9 @@
       },
       "data": {
         "Name": "Interval",
-        "ID": "Interval",
+        "Description": "Indicates that the Velocity type is an Interval velocity",
         "Code": "Interval",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -100,9 +100,9 @@
       },
       "data": {
         "Name": "Instantaneous",
-        "ID": "Instantaneous",
+        "Description": "Indicates that the Velocity type is an Instantaneous  velocity",
         "Code": "Instantaneous",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -126,9 +126,9 @@
       },
       "data": {
         "Name": "Stacking",
-        "ID": "Stacking",
+        "Description": "Indicates that the Velocity type is a Stacking velocity",
         "Code": "Stacking",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -152,9 +152,9 @@
       },
       "data": {
         "Name": "Migration",
-        "ID": "Migration",
+        "Description": "Indicates that the Velocity type is a Migration velocity",
         "Code": "Migration",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -178,9 +178,9 @@
       },
       "data": {
         "Name": "Apparent",
-        "ID": "Apparent",
+        "Description": "Indicates that the Velocity type is an Apparent velocity",
         "Code": "Apparent",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -204,9 +204,9 @@
       },
       "data": {
         "Name": "NMO",
-        "ID": "NMO",
+        "Description": "Indicates that the Velocity type is a Normal Moveout velocity",
         "Code": "NMO",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
     {
@@ -230,9 +230,9 @@
       },
       "data": {
         "Name": "Dix",
-        "ID": "Dix",
+        "Description": "Indicates that the Velocity has been computed using Dix formula",
         "Code": "Dix",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 0b4db59a."
+        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }
   ]

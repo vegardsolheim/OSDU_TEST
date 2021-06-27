@@ -22,13 +22,12 @@
       },
       "data": {
         "Name": "Casing",
-        "ID": "Casing",
         "Code": "Casing",
-        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SectionType:Float%20Collar",
+      "id": "{{NAMESPACE}}:reference-data--SectionType:FloatCollar",
       "kind": "osdu:wks:reference-data--SectionType:1.0.0",
       "acl": {
         "owners": [
@@ -48,9 +47,8 @@
       },
       "data": {
         "Name": "Float Collar",
-        "ID": "Float%20Collar",
-        "Code": "Float Collar",
-        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096."
+        "Code": "FloatCollar",
+        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -74,13 +72,12 @@
       },
       "data": {
         "Name": "Hangers",
-        "ID": "Hangers",
         "Code": "Hangers",
-        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SectionType:Polished%20Bore%20Receptacles",
+      "id": "{{NAMESPACE}}:reference-data--SectionType:PolishedBoreReceptacles",
       "kind": "osdu:wks:reference-data--SectionType:1.0.0",
       "acl": {
         "owners": [
@@ -100,9 +97,8 @@
       },
       "data": {
         "Name": "Polished Bore Receptacles",
-        "ID": "Polished%20Bore%20Receptacles",
-        "Code": "Polished Bore Receptacles",
-        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096."
+        "Code": "PolishedBoreReceptacles",
+        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -126,13 +122,12 @@
       },
       "data": {
         "Name": "Packer",
-        "ID": "Packer",
         "Code": "Packer",
-        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SectionType:Casing%20Scraper",
+      "id": "{{NAMESPACE}}:reference-data--SectionType:CasingScraper",
       "kind": "osdu:wks:reference-data--SectionType:1.0.0",
       "acl": {
         "owners": [
@@ -152,13 +147,12 @@
       },
       "data": {
         "Name": "Casing Scraper",
-        "ID": "Casing%20Scraper",
-        "Code": "Casing Scraper",
-        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096."
+        "Code": "CasingScraper",
+        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SectionType:Wellbore%20Equipment",
+      "id": "{{NAMESPACE}}:reference-data--SectionType:WellboreEquipment",
       "kind": "osdu:wks:reference-data--SectionType:1.0.0",
       "acl": {
         "owners": [
@@ -178,9 +172,8 @@
       },
       "data": {
         "Name": "Wellbore Equipment",
-        "ID": "Wellbore%20Equipment",
-        "Code": "Wellbore Equipment",
-        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096."
+        "Code": "WellboreEquipment",
+        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -204,9 +197,8 @@
       },
       "data": {
         "Name": "Unknown",
-        "ID": "Unknown",
         "Code": "Unknown",
-        "Source": "Workbook Authoring/SectionType.1.0.0.xlsx; commit SHA dc28d096."
+        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

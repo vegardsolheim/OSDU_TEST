@@ -24,7 +24,6 @@
         "Name": "Project Manager",
         "Description": "Leads project on behalf of operator.",
         "Code": "ProjMgr",
-        "ID": "ProjMgr",
         "Source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "Party Chief",
         "Description": "Leads crew responsible for execution.",
         "Code": "PartyChief",
-        "ID": "PartyChief",
         "Source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1."
       }
     },
@@ -78,7 +76,6 @@
         "Name": "Client Representative",
         "Description": "Primary liason between contractor and operator.",
         "Code": "ClientRep",
-        "ID": "ClientRep",
         "Source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1."
       }
     },
@@ -105,7 +102,6 @@
         "Name": "Senior Observer",
         "Description": "Leads team responsible for recording (data acquisition).",
         "Code": "SnrObs",
-        "ID": "SnrObs",
         "Source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1."
       }
     }

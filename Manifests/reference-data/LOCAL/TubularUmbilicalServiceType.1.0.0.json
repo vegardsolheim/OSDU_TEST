@@ -22,9 +22,8 @@
       },
       "data": {
         "Name": "E1",
-        "ID": "E1",
         "Code": "E1",
-        "Source": "Workbook Authoring/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 8c7c5f5c."
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
     {
@@ -48,9 +47,8 @@
       },
       "data": {
         "Name": "E2",
-        "ID": "E2",
         "Code": "E2",
-        "Source": "Workbook Authoring/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 8c7c5f5c."
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
     {
@@ -74,9 +72,8 @@
       },
       "data": {
         "Name": "E3",
-        "ID": "E3",
         "Code": "E3",
-        "Source": "Workbook Authoring/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 8c7c5f5c."
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
     {
@@ -100,9 +97,8 @@
       },
       "data": {
         "Name": "E4",
-        "ID": "E4",
         "Code": "E4",
-        "Source": "Workbook Authoring/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 8c7c5f5c."
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
     {
@@ -126,13 +122,12 @@
       },
       "data": {
         "Name": "E5",
-        "ID": "E5",
         "Code": "E5",
-        "Source": "Workbook Authoring/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 8c7c5f5c."
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalServiceType:Standard%20Service",
+      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalServiceType:StandardService",
       "kind": "osdu:wks:reference-data--TubularUmbilicalServiceType:1.0.0",
       "acl": {
         "owners": [
@@ -152,13 +147,12 @@
       },
       "data": {
         "Name": "Standard Service",
-        "ID": "Standard%20Service",
-        "Code": "Standard Service",
-        "Source": "Workbook Authoring/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 8c7c5f5c."
+        "Code": "StandardService",
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalServiceType:H2S%20Sour%20Service",
+      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalServiceType:H2SSourService",
       "kind": "osdu:wks:reference-data--TubularUmbilicalServiceType:1.0.0",
       "acl": {
         "owners": [
@@ -178,13 +172,12 @@
       },
       "data": {
         "Name": "H2S Sour Service",
-        "ID": "H2S%20Sour%20Service",
-        "Code": "H2S Sour Service",
-        "Source": "Workbook Authoring/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 8c7c5f5c."
+        "Code": "H2SSourService",
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalServiceType:CO2%20Service",
+      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalServiceType:CO2Service",
       "kind": "osdu:wks:reference-data--TubularUmbilicalServiceType:1.0.0",
       "acl": {
         "owners": [
@@ -204,13 +197,12 @@
       },
       "data": {
         "Name": "CO2 Service",
-        "ID": "CO2%20Service",
-        "Code": "CO2 Service",
-        "Source": "Workbook Authoring/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 8c7c5f5c."
+        "Code": "CO2Service",
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalServiceType:Special%20Service",
+      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalServiceType:SpecialService",
       "kind": "osdu:wks:reference-data--TubularUmbilicalServiceType:1.0.0",
       "acl": {
         "owners": [
@@ -230,13 +222,12 @@
       },
       "data": {
         "Name": "Special Service",
-        "ID": "Special%20Service",
-        "Code": "Special Service",
-        "Source": "Workbook Authoring/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 8c7c5f5c."
+        "Code": "SpecialService",
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalServiceType:H2S%20Sour",
+      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalServiceType:H2SSour",
       "kind": "osdu:wks:reference-data--TubularUmbilicalServiceType:1.0.0",
       "acl": {
         "owners": [
@@ -256,35 +247,8 @@
       },
       "data": {
         "Name": "H2S Sour",
-        "ID": "H2S%20Sour",
-        "Code": "H2S Sour",
-        "Source": "Workbook Authoring/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 8c7c5f5c."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalServiceType:CO2%20Service",
-      "kind": "osdu:wks:reference-data--TubularUmbilicalServiceType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CO2 Service",
-        "ID": "CO2%20Service",
-        "Code": "CO2 Service",
-        "Source": "Workbook Authoring/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 8c7c5f5c."
+        "Code": "H2SSour",
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     }
   ]
