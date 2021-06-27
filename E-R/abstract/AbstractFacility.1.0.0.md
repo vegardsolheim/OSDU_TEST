@@ -6,8 +6,8 @@
 # AbstractFacility 
 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacility:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractFacility.1.0.0](../../Authoring/abstract/AbstractFacility.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractFacility.1.0.0](../../Generated/abstract/AbstractFacility.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractFacility.1.0.0.json](../../Authoring/abstract/AbstractFacility.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractFacility.1.0.0.json](../../Generated/abstract/AbstractFacility.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -15,7 +15,7 @@
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|~~FacilityID~~| |~~string~~|~~optional~~|~~Facility Id~~|~~DEPRECATED: replaced by system property 'id'. A system-specified unique identifier of a Facility.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+|FacilityID| |string|optional|External Facility Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |FacilityTypeID &rarr; [FacilityType](../reference-data/FacilityType.1.0.0.md)| |string|optional|Facility Type Id|The definition of a kind of capability to perform a business function or a service.|<code>^[\w\-\.]+:reference-data\-\-FacilityType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FacilityType](../reference-data/FacilityType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_FacilityOperators[]_|_[AbstractFacilityOperator.1.0.0](AbstractFacilityOperator.1.0.0.md)_|_object_|_optional_|_AbstractFacilityOperator_|_The history of operator organizations of the facility. Fragment Description: The organisation that was responsible for a facility at some point in time._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |FacilityOperators[].FacilityOperatorID|[AbstractFacilityOperator.1.0.0](AbstractFacilityOperator.1.0.0.md)|string|optional|Facility Operator ID|Internal, unique identifier for an item 'AbstractFacilityOperator'. This identifier is used by 'AbstractFacility.CurrentOperatorID' and 'AbstractFacility.InitialOperatorID'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

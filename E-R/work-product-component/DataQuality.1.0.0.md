@@ -8,9 +8,9 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--DataQuality:1.0.0`
 * Governance Authorities: OSDU
 * Supported formats: `csv`
-* Link to &rarr; [Authoring Schema DataQuality.1.0.0](../../Authoring/work-product-component/DataQuality.1.0.0.json)
-* Link to &rarr; [Generated Schema DataQuality.1.0.0](../../Generated/work-product-component/DataQuality.1.0.0.json)
-* Link to &rarr; [Example Record DataQuality.1.0.0](../../Examples/work-product-component/DataQuality.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema DataQuality.1.0.0.json](../../Authoring/work-product-component/DataQuality.1.0.0.json)
+* Link to &rarr; [Generated Schema DataQuality.1.0.0.json](../../Generated/work-product-component/DataQuality.1.0.0.json)
+* Link to &rarr; [Example Record DataQuality.1.0.0.json](../../Examples/work-product-component/DataQuality.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

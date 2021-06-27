@@ -15,6 +15,7 @@ from Scripts.EntityDependencies import EntityDependencies
 from Scripts.ReferenceValueWorkbookReader import ReferenceValueWorkbookReader
 from Scripts.IndexerHintsReport import IndexerHintsReport
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
+from Scripts.ProposalInventory import ProposalInventory
 
 
 class Report(object):
@@ -139,6 +140,16 @@ class Report(object):
     def __need_review_proposal(self) -> bool:
         return self.generate_review_proposal and self.generate_review_proposal in self.entity
 
+    @staticmethod
+    def __report_proposal(entity: str, path: str, md_path: str, lines: list):
+        folder = os.path.basename(os.path.dirname(path))
+        generated_schema = os.path.basename(path)
+        xls = ProposalInventory.get_proposal(folder, generated_schema)
+        if xls is not None:
+            proposal = pathlib.Path(os.path.relpath(xls, os.path.dirname(md_path))).as_posix()
+            lines.append('* Link to &rarr; [Proposal workbook {}{}]({})'.format(entity, Constants.EXCEL_EXTENSION,
+                                                                                proposal))
+
     def __report_side_car_info(self, schema: dict, lines: list):
         side_car = schema.get(Constants.X_SIDE_CAR)
         if isinstance(side_car, list):
@@ -216,15 +227,16 @@ class Report(object):
                 ref_obj_gt = os.path.basename(os.path.dirname(file_name))
         return ref_obj, ref_obj_ver, ref_obj_gt
 
-    def __report_type_meta(self, schema: dict) -> list:
+    @staticmethod
+    def __report_type_meta(schema: dict) -> list:
         lines = list()
-        catalog = self.workbook_reader.scanner.find_type_catalog_entry(self.kind)
-        if len(catalog) > 0:
-            lines.append('* Governance Authorities: {}'.format(', '.join(catalog.get('GovernanceAuthorities', []))))
-            ref_val = catalog.get('IsReferenceValueType', False)
-            if ref_val:
-                lines.append(
-                    '* Reference value type, governance model: {}'.format(catalog.get('GovernanceModel', 'Unknown')))
+        governance_model = Constants.get_governance_model(schema)
+        governance_authorities = Constants.get_governance_authorities(schema)
+        ref_val = Constants.is_schema_a_reference_data_type(schema)
+        if len(governance_authorities) > 0:
+            lines.append('* Governance Authorities: {}'.format(', '.join(governance_authorities)))
+        if ref_val:
+            lines.append('* Reference value type, governance model: {}'.format(governance_model))
         if Constants.X_SUPPORTED_FORMATS in schema:
             formats = Constants.formatted_comma_separated_list(schema)
             lines.append('* Supported formats: {}'.format(formats))
@@ -737,11 +749,14 @@ class Report(object):
         authoring = Report.__get_authoring_schema(path, md_path)
         generated = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
         example_p = Report.__get_example_record_path(path, md_path)
-        lines.append('* Link to &rarr; [Authoring Schema {}]({})'.format(entity, authoring))
-        lines.append('* Link to &rarr; [Generated Schema {}]({})'.format(entity, generated))
+        Report.__report_proposal(entity, path, md_path, lines)
+        lines.append('* Link to &rarr; [Authoring Schema {}{}]({})'.format(entity, Constants.JSON_EXTENSION, authoring))
+        lines.append('* Link to &rarr; [Generated Schema {}{}]({})'.format(entity, Constants.JSON_EXTENSION, generated))
         if example_p is not None:
-            lines.append('* Link to &rarr; [Example Record {}]({}) **Note:** this is auto-generated and '
-                         'not intended to be meaningful from a domain perspective.'.format(entity, example_p))
+            lines.append('* Link to &rarr; [Example Record {}{}]({}) **Note:** this is auto-generated and '
+                         'not intended to be meaningful from a domain perspective.'.format(entity,
+                                                                                           Constants.JSON_EXTENSION,
+                                                                                           example_p))
         wex = WorkedExamples.get_worked_examples(kind, md_path)
         lines.extend(wex)
 

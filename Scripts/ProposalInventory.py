@@ -1,0 +1,41 @@
+import os
+from typing import Union
+from Scripts.Constants import Constants
+from Scripts.Utility import Utility
+
+
+class ProposalInventory(object):
+    PROPOSALS = None
+
+    def __init__(self):
+        """Static class, no init required"""
+        pass
+
+    @staticmethod
+    def get_proposal(folder: str, entity: str) -> Union[str, None]:
+        if ProposalInventory.PROPOSALS is None:
+            ProposalInventory.PROPOSALS = ProposalInventory.__create_proposal_dictionary()
+        key = os.path.join(folder, entity)
+        return ProposalInventory.PROPOSALS.get(key)
+
+    @staticmethod
+    def __create_proposal_dictionary() -> dict:
+        result = dict()
+        for path in ProposalInventory.__get_all_proposals():
+            directory = os.path.dirname(path)
+            base_name = os.path.basename(path)
+            json_path = base_name[:-5] + Constants.JSON_EXTENSION
+            key = os.path.join(os.path.basename(directory), json_path)
+            result[key] = path
+        return result
+
+    @staticmethod
+    def __get_all_proposals():
+        paths = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT,
+                                   search_expression='*' + Constants.EXCEL_EXTENSION)  # all .xlsx
+        proposals = list()
+        for path in paths:
+            entity = os.path.basename(path).replace(Constants.EXCEL_EXTENSION, '')
+            if not Constants.skip_this(entity):
+                proposals.append(path)
+        return sorted(proposals)

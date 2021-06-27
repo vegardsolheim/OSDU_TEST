@@ -8,9 +8,9 @@ A single logical dataset containing seismic samples.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SeismicTraceData:1.0.0`
 * Governance Authorities: OSDU
 * Supported formats: `SEGY`, `OpenVDS`, `OpenZGY`
-* Link to &rarr; [Authoring Schema SeismicTraceData.1.0.0](../../Authoring/work-product-component/SeismicTraceData.1.0.0.json)
-* Link to &rarr; [Generated Schema SeismicTraceData.1.0.0](../../Generated/work-product-component/SeismicTraceData.1.0.0.json)
-* Link to &rarr; [Example Record SeismicTraceData.1.0.0](../../Examples/work-product-component/SeismicTraceData.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema SeismicTraceData.1.0.0.json](../../Authoring/work-product-component/SeismicTraceData.1.0.0.json)
+* Link to &rarr; [Generated Schema SeismicTraceData.1.0.0.json](../../Generated/work-product-component/SeismicTraceData.1.0.0.json)
+* Link to &rarr; [Example Record SeismicTraceData.1.0.0.json](../../Examples/work-product-component/SeismicTraceData.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

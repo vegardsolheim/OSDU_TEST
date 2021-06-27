@@ -48,6 +48,7 @@ crosslines
 crosswell
 crs
 crsid
+csv
 ct
 cts
 curation
@@ -61,6 +62,7 @@ deconvolution
 denormalized
 depositional
 deprecated
+descriptors
 discoverability
 discretisation
 discretised
