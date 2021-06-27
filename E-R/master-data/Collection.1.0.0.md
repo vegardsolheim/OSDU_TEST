@@ -7,9 +7,10 @@
 Collection of objects ingested in the data platform. The collection is persisted and can group objects of different nature, including master data, work-product-components and reference data. A Collection can also contain Collection(s).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Collection:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema Collection.1.0.0](../../Authoring/master-data/Collection.1.0.0.json)
-* Link to &rarr; [Generated Schema Collection.1.0.0](../../Generated/master-data/Collection.1.0.0.json)
-* Link to &rarr; [Example Record Collection.1.0.0](../../Examples/master-data/Collection.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook Collection.1.0.0.xlsx](../../Proposals/master-data/Collection.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema Collection.1.0.0.json](../../Authoring/master-data/Collection.1.0.0.json)
+* Link to &rarr; [Generated Schema Collection.1.0.0.json](../../Generated/master-data/Collection.1.0.0.json)
+* Link to &rarr; [Example Record Collection.1.0.0.json](../../Examples/master-data/Collection.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
