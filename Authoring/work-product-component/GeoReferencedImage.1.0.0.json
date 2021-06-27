@@ -1,0 +1,69 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/GeoReferencedImage.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GeoReferencedImage",
+  "description": "An image representation which contains a coordinate reference system or relates the image map or aerial photo image to a coordinate reference system. With this reference it is possible to compute world coordinates for each image pixel position. The mapping from pixel to world coordinates is often provided by companion file, a so-called world file, see: https://en.wikipedia.org/wiki/World_file.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "IsGeoReferenced": {
+          "type": "boolean",
+          "title": "Is Geo-Referenced",
+          "description": "a flag that determines if the image file is geo-referenced or a conventional file."
+        },
+        "HasCompanionFile": {
+          "type": "boolean",
+          "title": "Has Companion File",
+          "description": "a flag that determines if the geo-referencing information is captured in a 'world' file."
+        },
+        "DataCRS": {
+          "type": "string",
+          "title": "Data CRS",
+          "description": "The horizontal CRS of the data as stored in the WPC in either a geographic or projected CRS.",
+          "example": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "VerticalCRSID": {
+          "type": "string",
+          "title": "Vertical CRS ID",
+          "description": "Vertical CRS used by the image file.",
+          "example": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "SourceBinGridID": {
+          "type": "string",
+          "title": "Source BinGridID",
+          "description": "Identifier of the source bin grid as stored in a corporate database/application. This may be an integer in some systems or may be a string (e.g., the survey name if sourced from an application that does not use numbers)."
+        },
+        "BinGridID": {
+          "type": "string",
+          "title": "BindGrid ID",
+          "description": "For 3D only. Identifies the bin grid associated with the image file.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicBinGrid:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "SeismicReferenceDatum": {
+          "$ref": "../abstract/AbstractSeismicReferenceDatum.1.0.0.json",
+          "title": "Seismic Reference Datum",
+          "description": "Seismic Reference Datum for image file."
+        },
+        "ImageFileCoordinates": {
+          "type": "array",
+          "title": "Image File Coordinates",
+          "description": "An array of four corner points image file coordinates in the sequence of lower-left-corner-point (X0Y0), upper-left-corner-point (X0Y1), lower-right-corner-point (X1Y0), and upper-right-corner-point (X1Y1)",
+          "items": {
+            "$ref": "../abstract/AbstractCoordinates.1.0.0.json"
+          }
+        }
+      }
+    }
+  ]
+}

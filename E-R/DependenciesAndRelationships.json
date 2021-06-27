@@ -1029,6 +1029,22 @@
       }
     ]
   },
+  "AbstractSeismicReferenceDatum.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractSeismicReferenceDatum",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractSeismicReferenceDatum:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "VerticalCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractSpatialLocation.1.0.0": {
     "dependencies": [
       "AbstractAnyCrsFeatureCollection.1.0.0",
@@ -3198,6 +3214,74 @@
       }
     ]
   },
+  "GeoReferencedImage.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractSeismicReferenceDatum.1.0.0",
+      "AbstractCoordinates.1.0.0"
+    ],
+    "entity_name": "GeoReferencedImage",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--GeoReferencedImage:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DataCRS",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BinGridID",
+        "targetEntity": "SeismicBinGrid",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicReferenceDatum",
+        "targetEntity": "AbstractSeismicReferenceDatum.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "ImageFileCoordinates",
+        "targetEntity": "AbstractCoordinates.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "GeologicalFormation.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -4979,6 +5063,22 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "SeismicGeoRefImageWorkProduct.1.0.0": {
+    "dependencies": [],
+    "entity_name": "SeismicGeoRefImageWorkProduct",
+    "group": "work-product",
+    "inherited_from": [],
+    "kind": "osdu:wks:work-product--SeismicGeoRefImageWorkProduct:1.0.0",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "SeismicTraceDataIDs",
+        "targetEntity": "SeismicTraceData",
+        "targetGroup": "work-product-component",
+        "type": "relation"
       }
     ]
   },

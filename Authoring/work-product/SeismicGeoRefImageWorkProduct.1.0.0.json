@@ -1,0 +1,24 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product/SeismicGeoRefImageWorkProduct.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SeismicGeoRefImageWorkProduct",
+  "description": "A WorkProduct associating GeoReferencedImage instances with SeismicTraceData.",
+  "type": "object",
+  "properties": {
+    "SeismicTraceDataIDs": {
+      "type": "array",
+      "title": "SeismicTraceData IDs",
+      "description": "Seismic volumes used in creation of GeoTIFFs.",
+      "items": {
+        "type": "string",
+        "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicTraceData:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+      }
+    },
+    "ImageFileCount": {
+      "type": "integer",
+      "title": "Image File Count",
+      "description": "Number of image files excluding World files."
+    }
+  }
+}

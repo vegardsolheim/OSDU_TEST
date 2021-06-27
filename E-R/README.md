@@ -42,6 +42,7 @@
 * [AbstractQualityMetric.1.0.0](abstract/AbstractQualityMetric.1.0.0.md)
 * [AbstractReferencePropertyType.1.0.0](abstract/AbstractReferencePropertyType.1.0.0.md)
 * [AbstractReferenceType.1.0.0](abstract/AbstractReferenceType.1.0.0.md)
+* [AbstractSeismicReferenceDatum.1.0.0](abstract/AbstractSeismicReferenceDatum.1.0.0.md)
 * [AbstractSpatialLocation.1.0.0](abstract/AbstractSpatialLocation.1.0.0.md)
 * [AbstractSystemProperties.1.0.0](abstract/AbstractSystemProperties.1.0.0.md)
 * [AbstractVectorHeaderMapping.1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md)
@@ -210,6 +211,7 @@
 * [DataQuality.1.0.0](work-product-component/DataQuality.1.0.0.md)
 * [Document.1.0.0](work-product-component/Document.1.0.0.md)
 * [FaultSystem.1.0.0](work-product-component/FaultSystem.1.0.0.md)
+* [GeoReferencedImage.1.0.0](work-product-component/GeoReferencedImage.1.0.0.md)
 * [NotionalSeismicLine.1.0.0](work-product-component/NotionalSeismicLine.1.0.0.md)
 * [PPFGDataset.1.0.0](work-product-component/PPFGDataset.1.0.0.md)
 * [SeismicBinGrid.1.0.0](work-product-component/SeismicBinGrid.1.0.0.md)
@@ -226,6 +228,7 @@
 * [WellboreTrajectory.1.0.0](work-product-component/WellboreTrajectory.1.0.0.md)
 * [WellboreTrajectory.1.1.0](work-product-component/WellboreTrajectory.1.1.0.md)
 ## "work-product" Schemas
+* [SeismicGeoRefImageWorkProduct.1.0.0](work-product/SeismicGeoRefImageWorkProduct.1.0.0.md)
 * [WorkProduct.1.0.0](work-product/WorkProduct.1.0.0.md)
 ## Supported File Formats
 * [Table of `work-product-component` types with supported bulk file formats](work-product-component/README.md)
