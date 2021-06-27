@@ -157,6 +157,8 @@ class "TubularAssembly" <<work-product-component>>
    "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
    "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
    "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   "WellboreTrajectory" --> "*" "UnitOfMeasure" : "AvailableTrajectoryStationProperties.StationPropertyUnitID"
+   "WellboreTrajectory" --> "1" "Organisation" : "CompanyID"
    class "GeologicalFormation" <<reference-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"

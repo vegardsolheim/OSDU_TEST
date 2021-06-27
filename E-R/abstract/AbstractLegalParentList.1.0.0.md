@@ -6,8 +6,8 @@
 # Parent List 
 A list of entity IDs in the data ecosystem, which act as legal parents to the current entity. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractLegalParentList:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractLegalParentList.1.0.0](../../Authoring/abstract/AbstractLegalParentList.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractLegalParentList.1.0.0](../../Generated/abstract/AbstractLegalParentList.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractLegalParentList.1.0.0.json](../../Authoring/abstract/AbstractLegalParentList.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractLegalParentList.1.0.0.json](../../Generated/abstract/AbstractLegalParentList.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

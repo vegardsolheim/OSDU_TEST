@@ -6,8 +6,9 @@
 # AbstractCompressionInfo [Status: Accepted]
 A schema fragment containing information about the compression applied. This is typically included for types supporting compression in the dataset group-type.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractCompressionInfo:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractCompressionInfo.1.0.0](../../Authoring/abstract/AbstractCompressionInfo.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractCompressionInfo.1.0.0](../../Generated/abstract/AbstractCompressionInfo.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractCompressionInfo.1.0.0.xlsx](../../Proposals/abstract/AbstractCompressionInfo.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractCompressionInfo.1.0.0.json](../../Authoring/abstract/AbstractCompressionInfo.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractCompressionInfo.1.0.0.json](../../Generated/abstract/AbstractCompressionInfo.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

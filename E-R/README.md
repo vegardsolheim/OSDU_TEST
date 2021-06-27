@@ -40,6 +40,7 @@
 * [AbstractProjectActivity.1.0.0](abstract/AbstractProjectActivity.1.0.0.md)
 * [AbstractPropertyType.1.0.0](abstract/AbstractPropertyType.1.0.0.md)
 * [AbstractQualityMetric.1.0.0](abstract/AbstractQualityMetric.1.0.0.md)
+* [AbstractReferencePropertyType.1.0.0](abstract/AbstractReferencePropertyType.1.0.0.md)
 * [AbstractReferenceType.1.0.0](abstract/AbstractReferenceType.1.0.0.md)
 * [AbstractSpatialLocation.1.0.0](abstract/AbstractSpatialLocation.1.0.0.md)
 * [AbstractSystemProperties.1.0.0](abstract/AbstractSystemProperties.1.0.0.md)
@@ -184,7 +185,9 @@
 * [SpatialParameterType.1.0.0](reference-data/SpatialParameterType.1.0.0.md)
 * [StandardsOrganisation.1.0.0](reference-data/StandardsOrganisation.1.0.0.md)
 * [StringClass.1.0.0](reference-data/StringClass.1.0.0.md)
+* [SurveyToolType.1.0.0](reference-data/SurveyToolType.1.0.0.md)
 * [TectonicSettingType.1.0.0](reference-data/TectonicSettingType.1.0.0.md)
+* [TrajectoryStationPropertyType.1.0.0](reference-data/TrajectoryStationPropertyType.1.0.0.md)
 * [TubularAssemblyStatusType.1.0.0](reference-data/TubularAssemblyStatusType.1.0.0.md)
 * [TubularAssemblyType.1.0.0](reference-data/TubularAssemblyType.1.0.0.md)
 * [TubularComponentConnectionType.1.0.0](reference-data/TubularComponentConnectionType.1.0.0.md)
@@ -227,6 +230,7 @@
 * [WellLog.1.1.0](work-product-component/WellLog.1.1.0.md)
 * [WellboreMarkerSet.1.0.0](work-product-component/WellboreMarkerSet.1.0.0.md)
 * [WellboreTrajectory.1.0.0](work-product-component/WellboreTrajectory.1.0.0.md)
+* [WellboreTrajectory.1.1.0](work-product-component/WellboreTrajectory.1.1.0.md)
 ## "work-product" Schemas
 * [WorkProduct.1.0.0](work-product/WorkProduct.1.0.0.md)
 ## Supported File Formats
