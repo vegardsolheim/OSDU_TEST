@@ -25,7 +25,7 @@
         "NameAlias": [
           {
             "AliasName": "alkali feldspar rhyolite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -60,7 +60,7 @@
         "NameAlias": [
           {
             "AliasName": "alkali olivine basalt",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -95,7 +95,7 @@
         "NameAlias": [
           {
             "AliasName": "amphibolite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -130,7 +130,7 @@
         "NameAlias": [
           {
             "AliasName": "andesite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -165,7 +165,7 @@
         "NameAlias": [
           {
             "AliasName": "anhydrite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -200,7 +200,7 @@
         "NameAlias": [
           {
             "AliasName": "anorthositic rock",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -235,7 +235,7 @@
         "NameAlias": [
           {
             "AliasName": "anthracite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -270,7 +270,7 @@
         "NameAlias": [
           {
             "AliasName": "aplite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -305,7 +305,7 @@
         "NameAlias": [
           {
             "AliasName": "arenite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -340,7 +340,7 @@
         "NameAlias": [
           {
             "AliasName": "argillaceous",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -375,7 +375,7 @@
         "NameAlias": [
           {
             "AliasName": "arkose",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -410,7 +410,7 @@
         "NameAlias": [
           {
             "AliasName": "basalt",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -445,7 +445,7 @@
         "NameAlias": [
           {
             "AliasName": "basanite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -480,7 +480,7 @@
         "NameAlias": [
           {
             "AliasName": "bauxite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -515,7 +515,7 @@
         "NameAlias": [
           {
             "AliasName": "bituminous coal",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -550,7 +550,7 @@
         "NameAlias": [
           {
             "AliasName": "blueschist metamorphic rock",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -585,7 +585,7 @@
         "NameAlias": [
           {
             "AliasName": "boninite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -620,7 +620,7 @@
         "NameAlias": [
           {
             "AliasName": "breccia",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -655,7 +655,7 @@
         "NameAlias": [
           {
             "AliasName": "carbonate ooze",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -690,7 +690,7 @@
         "NameAlias": [
           {
             "AliasName": "carbonatite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -725,7 +725,7 @@
         "NameAlias": [
           {
             "AliasName": "chalk",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -760,7 +760,7 @@
         "NameAlias": [
           {
             "AliasName": "chert",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -795,7 +795,7 @@
         "NameAlias": [
           {
             "AliasName": "clay",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -830,7 +830,7 @@
         "NameAlias": [
           {
             "AliasName": "claystone",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -865,7 +865,7 @@
         "NameAlias": [
           {
             "AliasName": "coal",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -900,7 +900,7 @@
         "NameAlias": [
           {
             "AliasName": "conglomerate",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -935,7 +935,7 @@
         "NameAlias": [
           {
             "AliasName": "dacite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -970,7 +970,7 @@
         "NameAlias": [
           {
             "AliasName": "diabase",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1005,7 +1005,7 @@
         "NameAlias": [
           {
             "AliasName": "diamictite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1040,7 +1040,7 @@
         "NameAlias": [
           {
             "AliasName": "diorite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1075,7 +1075,7 @@
         "NameAlias": [
           {
             "AliasName": "dioritoid",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1110,7 +1110,7 @@
         "NameAlias": [
           {
             "AliasName": "doleritic rock",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1145,7 +1145,7 @@
         "NameAlias": [
           {
             "AliasName": "dolomite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1180,7 +1180,7 @@
         "NameAlias": [
           {
             "AliasName": "dolomitic",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1215,7 +1215,7 @@
         "NameAlias": [
           {
             "AliasName": "eclogite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1250,7 +1250,7 @@
         "NameAlias": [
           {
             "AliasName": "exotic alkaline rock",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1285,7 +1285,7 @@
         "NameAlias": [
           {
             "AliasName": "feldspar",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1320,7 +1320,7 @@
         "NameAlias": [
           {
             "AliasName": "feldspathic arenite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1355,7 +1355,7 @@
         "NameAlias": [
           {
             "AliasName": "fine grained igneous rock",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1390,7 +1390,7 @@
         "NameAlias": [
           {
             "AliasName": "foid dioritoid",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1425,7 +1425,7 @@
         "NameAlias": [
           {
             "AliasName": "foid gabbroid",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1460,7 +1460,7 @@
         "NameAlias": [
           {
             "AliasName": "foid syenitoid",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1495,7 +1495,7 @@
         "NameAlias": [
           {
             "AliasName": "foidite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1530,7 +1530,7 @@
         "NameAlias": [
           {
             "AliasName": "foiditoid",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1565,7 +1565,7 @@
         "NameAlias": [
           {
             "AliasName": "foidolite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1600,7 +1600,7 @@
         "NameAlias": [
           {
             "AliasName": "foliated metamorphic rock",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1635,7 +1635,7 @@
         "NameAlias": [
           {
             "AliasName": "fragmental igneous rock",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1670,7 +1670,7 @@
         "NameAlias": [
           {
             "AliasName": "gabbro",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1705,7 +1705,7 @@
         "NameAlias": [
           {
             "AliasName": "gabbroic rock",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1740,7 +1740,7 @@
         "NameAlias": [
           {
             "AliasName": "gabbroid",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1775,7 +1775,7 @@
         "NameAlias": [
           {
             "AliasName": "glauconite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1810,7 +1810,7 @@
         "NameAlias": [
           {
             "AliasName": "gneiss",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1845,7 +1845,7 @@
         "NameAlias": [
           {
             "AliasName": "granite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1880,7 +1880,7 @@
         "NameAlias": [
           {
             "AliasName": "granodiorite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1915,7 +1915,7 @@
         "NameAlias": [
           {
             "AliasName": "granofels",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1950,7 +1950,7 @@
         "NameAlias": [
           {
             "AliasName": "granulite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -1985,7 +1985,7 @@
         "NameAlias": [
           {
             "AliasName": "gravel",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2020,7 +2020,7 @@
         "NameAlias": [
           {
             "AliasName": "greenstone",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2055,7 +2055,7 @@
         "NameAlias": [
           {
             "AliasName": "gumbo",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2090,7 +2090,7 @@
         "NameAlias": [
           {
             "AliasName": "gypsum",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2125,7 +2125,7 @@
         "NameAlias": [
           {
             "AliasName": "halite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2160,7 +2160,7 @@
         "NameAlias": [
           {
             "AliasName": "hornfels",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2195,7 +2195,7 @@
         "NameAlias": [
           {
             "AliasName": "igneous rock",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2230,7 +2230,7 @@
         "NameAlias": [
           {
             "AliasName": "impact generated material",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2265,7 +2265,7 @@
         "NameAlias": [
           {
             "AliasName": "impure dolomite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2300,7 +2300,7 @@
         "NameAlias": [
           {
             "AliasName": "impure limestone",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2335,7 +2335,7 @@
         "NameAlias": [
           {
             "AliasName": "intrusive rock (plutonic)",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2370,7 +2370,7 @@
         "NameAlias": [
           {
             "AliasName": "iron rich sedimentary rock",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2405,7 +2405,7 @@
         "NameAlias": [
           {
             "AliasName": "kalsilitic and melilitic rocks",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2440,7 +2440,7 @@
         "NameAlias": [
           {
             "AliasName": "komatiitic rock",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2475,7 +2475,7 @@
         "NameAlias": [
           {
             "AliasName": "latitic rock",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2510,7 +2510,7 @@
         "NameAlias": [
           {
             "AliasName": "lignite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2545,7 +2545,7 @@
         "NameAlias": [
           {
             "AliasName": "lime boundstone",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2580,7 +2580,7 @@
         "NameAlias": [
           {
             "AliasName": "lime framestone",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2615,7 +2615,7 @@
         "NameAlias": [
           {
             "AliasName": "lime grainstone",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2650,7 +2650,7 @@
         "NameAlias": [
           {
             "AliasName": "lime mudstone",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2685,7 +2685,7 @@
         "NameAlias": [
           {
             "AliasName": "lime packstone",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2720,7 +2720,7 @@
         "NameAlias": [
           {
             "AliasName": "lime wackestone",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2755,7 +2755,7 @@
         "NameAlias": [
           {
             "AliasName": "limestone",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2790,7 +2790,7 @@
         "NameAlias": [
           {
             "AliasName": "marble",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2825,7 +2825,7 @@
         "NameAlias": [
           {
             "AliasName": "marl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2860,7 +2860,7 @@
         "NameAlias": [
           {
             "AliasName": "metamorphic rock",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2895,7 +2895,7 @@
         "NameAlias": [
           {
             "AliasName": "mica schist",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2930,7 +2930,7 @@
         "NameAlias": [
           {
             "AliasName": "migmatite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -2965,7 +2965,7 @@
         "NameAlias": [
           {
             "AliasName": "monzogabbro",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3000,7 +3000,7 @@
         "NameAlias": [
           {
             "AliasName": "mud",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3035,7 +3035,7 @@
         "NameAlias": [
           {
             "AliasName": "mudstone",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3070,7 +3070,7 @@
         "NameAlias": [
           {
             "AliasName": "mylonitic rock",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3105,7 +3105,7 @@
         "NameAlias": [
           {
             "AliasName": "no description",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3140,7 +3140,7 @@
         "NameAlias": [
           {
             "AliasName": "no sample",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3175,7 +3175,7 @@
         "NameAlias": [
           {
             "AliasName": "ooze",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3210,7 +3210,7 @@
         "NameAlias": [
           {
             "AliasName": "ophiolite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3245,7 +3245,7 @@
         "NameAlias": [
           {
             "AliasName": "organic bearing mudstone",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3280,7 +3280,7 @@
         "NameAlias": [
           {
             "AliasName": "peat",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3315,7 +3315,7 @@
         "NameAlias": [
           {
             "AliasName": "pegmatite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3350,7 +3350,7 @@
         "NameAlias": [
           {
             "AliasName": "peridotite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3385,7 +3385,7 @@
         "NameAlias": [
           {
             "AliasName": "phaneritic igneous rock",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3420,7 +3420,7 @@
         "NameAlias": [
           {
             "AliasName": "phonolite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3455,7 +3455,7 @@
         "NameAlias": [
           {
             "AliasName": "phonolitoid",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3490,7 +3490,7 @@
         "NameAlias": [
           {
             "AliasName": "phosphate",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3525,7 +3525,7 @@
         "NameAlias": [
           {
             "AliasName": "phosphate rock",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3560,7 +3560,7 @@
         "NameAlias": [
           {
             "AliasName": "phyllite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3595,7 +3595,7 @@
         "NameAlias": [
           {
             "AliasName": "porphyry",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3630,7 +3630,7 @@
         "NameAlias": [
           {
             "AliasName": "potassium and magnesium salts",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3665,7 +3665,7 @@
         "NameAlias": [
           {
             "AliasName": "pyroclastic breccia",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3700,7 +3700,7 @@
         "NameAlias": [
           {
             "AliasName": "pyroclastic rock",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3735,7 +3735,7 @@
         "NameAlias": [
           {
             "AliasName": "pyroxenite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3770,7 +3770,7 @@
         "NameAlias": [
           {
             "AliasName": "quartz arenite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3805,7 +3805,7 @@
         "NameAlias": [
           {
             "AliasName": "quartzite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
@@ -3840,7 +3840,7 @@
         "NameAlias": [
           {
             "AliasName": "rhyolite",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:InductryCode:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
