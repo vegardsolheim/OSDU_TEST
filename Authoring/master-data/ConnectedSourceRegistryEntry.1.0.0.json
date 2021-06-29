@@ -149,6 +149,7 @@
                 "type": "string",
                 "title": "Audience",
                 "description": "Audience used in OAuth2 flows",
+                "example": "tgs_account_audience",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "Evergreen"
