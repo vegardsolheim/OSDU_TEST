@@ -175,6 +175,25 @@
                 "type": "string",
                 "title": "Secret key for API key",
                 "description": "Key for obtaining an API key from the secret repository",
+                "example": "tgs_account_apikey",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "UsernameKey": {
+                "type": "string",
+                "title": "Secret key for Username",
+                "description": "Key for obtaining Username from the secret repository",
+                "example": "tgs_account_username",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "PasswordKey": {
+                "type": "string",
+                "title": "Secret key for Password",
+                "description": "Key for obtaining Password from the secret repository",
+                "example": "tgs_account_password",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "Evergreen"
