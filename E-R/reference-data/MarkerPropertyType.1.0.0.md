@@ -83,12 +83,12 @@ Status: Authoring
 
 |Name|Description|RelationshipTargetKind|UnitQuantityID|ValueCount|ValueType|
 |-----|-----|-----|-----|-----|-----|
-|AzimuthHorizontalCRS|The geographic or projected horiztonal coordinate reference system governing the SurfaceDipAzimuth. Must be consistent with AzimuthNorthType indicator. |{{NAMESPACE}}:wks:reference-data--CoordinateReferenceSystem:|-|1|string|
+|AzimuthHorizontalCRS|The geographic or projected horizontal coordinate reference system governing the SurfaceDipAzimuth. Must be consistent with AzimuthNorthType indicator. |{{NAMESPACE}}:wks:reference-data--CoordinateReferenceSystem:|-|1|string|
 |AzimuthNorthType|The type of north reference governing the SurfaceDipAzimuth, such as &quot;Grid&quot;, &quot;True&quot;, or &quot;Magnetic&quot;.|-|-|1|string|
 |CertifiedIndicator|A true / false flag indicating that the marker pick has been certified for use and is of long term value. [based on PPDM 3.9]|-|-|1|boolean|
 |ConformityRelationship|A descriptor assigned to formation markers/picks that identifies the type of conformity relationship that describes the surface that was picked. May be &quot;unconformity&quot;, &quot;disconformity&quot;, &quot;angular unconformity&quot;, &quot;conformable&quot; or &quot;paraconformable&quot;. An unconformity is a substantial break or gap in the geologic record where a rock unit is overlain by another that is not next in stratigraphic succession. Normally implies uplift or erosion with loss of the previously formed strata. [based on PPDM 3.9]|-|-|1|string|
 |DominantLithology|The dominant lithology (if applicable) of this marker pick. For example &quot;sandstone&quot;, &quot;limestone&quot;, &quot;dolomite&quot; or &quot;shale&quot;.|-|-|1|string|
-|ExistenceKind|Where does this data resource sit in the cradle-to-grave span of its existence? For example, Prototype, Planned, Actual, etc.|{{NAMESPACE}}:wks:reference-datat--ExistenceKind:|-|1|string|
+|ExistenceKind|Where does this data resource sit in the cradle-to-grave span of its existence? For example, Prototype, Planned, Actual, etc.|{{NAMESPACE}}:wks:reference-data--ExistenceKind:|-|1|string|
 |FeatureName|The name of the Feature the marker is identifying. As opposed to the Marker Name property, whose format is more flexible, Feature Name should not combine other facets of information such as Top/Base, or lithology type.   Feature Name would often align with a unit on a stratigraphic column.  (As long as no reference object exists, this is freeform.)|-|-|1|string|
 |FeatureType|A reference item describing the type of feature identified by the Marker, such as Base, Top, Sea Floor, or Oil/Water Contact, or other types of fluid contacts.|{{NAMESPACE}}:wks:reference-data--FeatureType:|-|1|string|
 |GeologicalAge|Associated geological age. (A consistent way of identifying this in OSDU is not yet defined.) This would necessarily be null for certain Marker Types.|-|-|1|number|
