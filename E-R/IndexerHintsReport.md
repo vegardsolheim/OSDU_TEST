@@ -42,6 +42,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractProjectActivity:1.0.0](abstract/AbstractProjectActivity.1.0.0.md)|Parameters[]|nested|-|
 |&rarr; [osdu:wks:AbstractProjectActivity:1.0.0](abstract/AbstractProjectActivity.1.0.0.md)|Parameters[].Keys[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractReferenceType:1.0.0](abstract/AbstractReferenceType.1.0.0.md)|NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:AbstractRepresentation:1.0.0](abstract/AbstractRepresentation.1.0.0.md)|IndexableElementCount[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractVectorHeaderMapping:1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md)|VectorHeaderMapping[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractWPCActivity:1.0.0](abstract/AbstractWPCActivity.1.0.0.md)|Parameters[]|nested|-|
 |&rarr; [osdu:wks:AbstractWPCActivity:1.0.0](abstract/AbstractWPCActivity.1.0.0.md)|Parameters[].Keys[]|object (default)|-|
@@ -367,6 +368,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--GridConnectionSetRepresentation:1.0.0](work-product-component/GridConnectionSetRepresentation.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--GridConnectionSetRepresentation:1.0.0](work-product-component/GridConnectionSetRepresentation.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--GridConnectionSetRepresentation:1.0.0](work-product-component/GridConnectionSetRepresentation.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--GridConnectionSetRepresentation:1.0.0](work-product-component/GridConnectionSetRepresentation.1.0.0.md)|data.IndexableElementCount[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--HorizonInterpretation:1.0.0](work-product-component/HorizonInterpretation.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--HorizonInterpretation:1.0.0](work-product-component/HorizonInterpretation.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--HorizonInterpretation:1.0.0](work-product-component/HorizonInterpretation.1.0.0.md)|data.LineageAssertions[]|flattened|-|
@@ -416,6 +418,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--SubRepresentation:1.0.0](work-product-component/SubRepresentation.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--SubRepresentation:1.0.0](work-product-component/SubRepresentation.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--SubRepresentation:1.0.0](work-product-component/SubRepresentation.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--SubRepresentation:1.0.0](work-product-component/SubRepresentation.1.0.0.md)|data.IndexableElementCount[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--TimeSeries:1.0.0](work-product-component/TimeSeries.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--TimeSeries:1.0.0](work-product-component/TimeSeries.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--TimeSeries:1.0.0](work-product-component/TimeSeries.1.0.0.md)|data.LineageAssertions[]|flattened|-|

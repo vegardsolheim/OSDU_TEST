@@ -1157,6 +1157,13 @@
         "targetEntity": "TimeSeries",
         "targetGroup": "work-product-component",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "IndexableElementCount.IndexableElementID",
+        "targetEntity": "IndexableElement",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },

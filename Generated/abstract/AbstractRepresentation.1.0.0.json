@@ -56,6 +56,42 @@
       "title": "Realization Index",
       "description": "The index of the realization of this representation",
       "example": 10
+    },
+    "IndexableElementCount": {
+      "type": "array",
+      "title": "Counts of Indexable element",
+      "description": "Several optional indexable element counts",
+      "items": {
+        "type": "object",
+        "title": "IndexableElementCount",
+        "description": "Defines the count of a particular indexable element in a representation",
+        "properties": {
+          "Count": {
+            "type": "integer",
+            "title": "Count",
+            "description": "The count os indexable element",
+            "example": 10000
+          },
+          "IndexableElementID": {
+            "type": "string",
+            "title": "IndexableElementID",
+            "description": "Indexable elements are used to link property values and geometry to a representation - for instance a property could be attached to a flow grid's cell or face, or to a Triangulated surface's point",
+            "x-osdu-attribution-authority": "Energistics",
+            "x-osdu-attribution-publication": "The OSDU Data Platform",
+            "x-osdu-existing-standard": "RESQML",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-IndexableElement:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+            "x-osdu-relationship": [
+              {
+                "GroupType": "reference-data",
+                "EntityType": "IndexableElement"
+              }
+            ]
+          }
+        },
+        "required": [
+          "Count"
+        ]
+      }
     }
   },
   "x-osdu-inheriting-from-kind": []

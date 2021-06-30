@@ -4,12 +4,6 @@
  
 | Schema ID (kind) | Description | Supported File Formats / Standards|
 |----|----|----|
-|&rarr; [osdu:wks:work-product-component--AbstractColumnLayerGridRepresentation:1.0.0](AbstractColumnLayerGridRepresentation.1.0.0.md)|The group of elements which all colum layer grids (ijk or unstructured) contain||
-|&rarr; [osdu:wks:work-product-component--AbstractGridRepresentation:1.0.0](AbstractGridRepresentation.1.0.0.md)|The group of elements which all different kind of grids contain||
-|&rarr; [osdu:wks:work-product-component--AbstractIjkGridRepresentation:1.0.0](AbstractIjkGridRepresentation.1.0.0.md)|Definion of a collection of hexahedra which are organized and indexable by means of 3 (almost orthogonal) directions and called I, J and K. Only an abstract group type in order to be reused in GPGrid.||
-|&rarr; [osdu:wks:work-product-component--AbstractRepresentation:1.0.0](AbstractRepresentation.1.0.0.md)|The group of elements which all different kind of representations contain||
-|&rarr; [osdu:wks:work-product-component--AbstractUnstructuredColumnLayerGridRepresentation:1.0.0](AbstractUnstructuredColumnLayerGridRepresentation.1.0.0.md)|Definition of a collection of polyhedra which are only organized by column. Only an abstract group type in order to be reused in GPGrid.||
-|&rarr; [osdu:wks:work-product-component--AbstractUnstructuredGridRepresentation:1.0.0](AbstractUnstructuredGridRepresentation.1.0.0.md)|Definition of a collection of polyhedra which are not organized in any dimension. Only an abstract group type in order to be reused in GPGrid.||
 |&rarr; [osdu:wks:work-product-component--Activity:1.0.0](Activity.1.0.0.md)|Instance of a given activity||
 |&rarr; [osdu:wks:work-product-component--ClassificationTable:1.0.0](ClassificationTable.1.0.0.md)|Missing Description!||
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](DataQuality.1.0.0.md)|This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules.|`csv`|

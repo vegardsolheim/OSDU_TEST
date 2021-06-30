@@ -14,12 +14,6 @@
     {
       "type": "object",
       "properties": {
-        "CellCount": {
-          "type": "integer",
-          "title": "Total count of all cells (active or not)",
-          "description": "Total count of all cells (active or not) in the grid",
-          "example": 1000000
-        },
         "ActiveCellCount": {
           "type": "integer",
           "title": "Total count of active cells",
