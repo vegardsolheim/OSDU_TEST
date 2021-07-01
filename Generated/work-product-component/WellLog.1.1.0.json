@@ -273,7 +273,7 @@
                   },
                   "DepthUnit": {
                     "type": "string",
-                    "description": "DEPRECATED: use data.ReferenceUnitID instead. Unit of Measure for Top and Base depth",
+                    "description": "DEPRECATED: use the meta[] to specify the sampling UnitOfMeasure (AbstractMetaItem of kind \"Unit\"; propertyNames[\"TopMeasuredDepth\", \"BottomMeasuredDepth\"]). Originally: Unit of Measure for Top and Base depth.",
                     "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {

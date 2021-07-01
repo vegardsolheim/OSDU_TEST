@@ -18,7 +18,7 @@ class CommunityRepo(object):
             self.remote.pull()
             self.commit = self.master.object
             for item in self.remote.urls:
-                self.url = item.replace('.git', '')
+                self.url = LocalRepo.remove_credentials(item)
                 break
             self.ok = True
 

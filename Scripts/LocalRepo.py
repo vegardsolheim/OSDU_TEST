@@ -7,7 +7,7 @@ class LocalRepo(object):
         self.branch_name = self.repo.active_branch.name
         for remote in self.repo.remotes:
             for url in remote.urls:
-                self.remote_url = url.replace('.git', '')
+                self.remote_url = self.remove_credentials(url)
 
     def find_files_to_update(self, extension: str) -> list:
         result = list()
@@ -20,4 +20,11 @@ class LocalRepo(object):
         for item in self.repo.index.diff('HEAD'):  # renames
             if item.b_path.endswith(extension):
                 result.append(item.b_path)
+        return result
+
+    @staticmethod
+    def remove_credentials(git_url: str) -> str:
+        result = git_url
+        if result.startswith('https://oauth2'):
+            result = 'https://{}'.format('@'.join(result.split('@')[1:]))
         return result

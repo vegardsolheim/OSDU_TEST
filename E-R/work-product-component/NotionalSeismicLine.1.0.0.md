@@ -8,9 +8,9 @@ The set of geometries comprising a full seismic transect (referenced through par
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--NotionalSeismicLine:1.0.0`
 * Governance Authorities: OSDU
 * Supported formats: `P1/11`, `P1/90`, `csv`
-* Link to &rarr; [Authoring Schema NotionalSeismicLine.1.0.0](../../Authoring/work-product-component/NotionalSeismicLine.1.0.0.json)
-* Link to &rarr; [Generated Schema NotionalSeismicLine.1.0.0](../../Generated/work-product-component/NotionalSeismicLine.1.0.0.json)
-* Link to &rarr; [Example Record NotionalSeismicLine.1.0.0](../../Examples/work-product-component/NotionalSeismicLine.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema NotionalSeismicLine.1.0.0.json](../../Authoring/work-product-component/NotionalSeismicLine.1.0.0.json)
+* Link to &rarr; [Generated Schema NotionalSeismicLine.1.0.0.json](../../Generated/work-product-component/NotionalSeismicLine.1.0.0.json)
+* Link to &rarr; [Example Record NotionalSeismicLine.1.0.0.json](../../Examples/work-product-component/NotionalSeismicLine.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -114,6 +114,7 @@ The set of geometries comprising a full seismic transect (referenced through par
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [SeismicLineGeometry.1.0.0](SeismicLineGeometry.1.0.0.md) | NotionalSeismicLineID | one |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components | many (as array) |

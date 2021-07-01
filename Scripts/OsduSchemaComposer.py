@@ -165,8 +165,8 @@ class OsduSchemaComposer(object):
                 continue
             schema_id = schema.get(Constants.D_ID, 'Not specified')
             schema_version = schema.get(Constants.D_SCHEMA, 'http://json-schema.org/draft-07/schema#')
-            governance_model = schema.get(Constants.X_GOVERNANCE_MODEL, 'LOCAL')
-            governance_authorities = schema.get(Constants.X_GOVERNANCE_AUTHORITIES, Constants.DEFAULT_AUTHORITY)
+            governance_model = Constants.get_governance_model(schema)
+            governance_authorities = Constants.get_governance_authorities(schema)
             data_record = {
                 'Name': entity,
                 'Description': description,
@@ -174,7 +174,7 @@ class OsduSchemaComposer(object):
                 'SchemaID': schema_id,
                 'SchemaKind': schema_kind,
                 'GroupType': group_type,
-                'IsReferenceValueType': self.__is_schema_a_type(schema),
+                'IsReferenceValueType': Constants.is_schema_a_reference_data_type(schema),
                 'GovernanceAuthorities': governance_authorities
             }
             self.__customize_type_record(schema, data_record, governance_model, governance_authorities)
@@ -201,7 +201,8 @@ class OsduSchemaComposer(object):
         self.__customize_governance_authorities(governance_authorities)
         if len(natural_keys) > 0:
             data_record['NaturalKeys'] = natural_keys
-        if self.__is_schema_a_type(schema) or governance_model != 'LOCAL':
+        if len(governance_model) > 0 and (
+                Constants.is_schema_a_reference_data_type(schema) or governance_model != 'LOCAL'):
             data_record['GovernanceModel'] = governance_model
 
     @staticmethod
@@ -298,16 +299,6 @@ class OsduSchemaComposer(object):
             Constants.SYS_DATA: record
         }
         return manifest
-
-    @staticmethod
-    def __is_schema_a_type(schema):
-        try:
-            for prp in schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF]:
-                if Constants.D_REF in prp and 'AbstractReferenceType' in prp[Constants.D_REF]:
-                    return True
-            return False
-        except KeyError:
-            return False
 
     def __save_dependencies(self):
         path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
@@ -490,7 +481,7 @@ class OsduSchemaComposer(object):
         schema_as_string = schema_as_string.replace('$$group-type-folder$$', self.entity_info.group_type_folder)
         schema_as_string = schema_as_string.replace('$$EntityType$$', self.entity_info.entity_type)
         schema_as_string = schema_as_string.replace('$$version$$', str(self.entity_info.version()))
-        self.schema = json.loads(schema_as_string, encoding=Constants.UTF8)
+        self.schema = json.loads(schema_as_string)
         self.schema[Constants.DESCRIPTION] = self.entity_info.description
         if self.raw_schema and Constants.OSDU_REVIEW_STATUS in self.raw_schema:
             self.schema[Constants.OSDU_REVIEW_STATUS] = self.raw_schema[Constants.OSDU_REVIEW_STATUS]
@@ -640,6 +631,12 @@ class OsduSchemaComposer(object):
     @staticmethod
     def __create_property_list(schema: Any, cumulative_key: str, prp_list: dict):
         if isinstance(schema, dict):
+            if Constants.D_REF in schema:
+                trg = schema[Constants.D_REF].split('/')[-1]
+                paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, trg)
+                if len(paths) > 0:
+                    schema = Utility.load_json(paths[0])
+
             p_type = schema.get(Constants.TYPE)
             for key, fragment in schema.items():
                 k = OsduSchemaComposer.__filter_json_artefacts(schema, cumulative_key, key)
@@ -654,8 +651,11 @@ class OsduSchemaComposer(object):
     def __filter_json_artefacts(schema: Any, cumulative_key: str, key: str) -> str:
         if isinstance(schema, dict) and \
                 schema.get(Constants.TYPE, '') == Constants.OBJECT and key == Constants.PROPERTIES or \
-                key == 'allOf' or key == 'oneOf':
+                key == Constants.ALL_OF or key == Constants.ONE_OF or key == Constants.D_REF:
             result = cumulative_key
+        elif isinstance(schema, dict) and \
+                schema.get(Constants.TYPE, '') == Constants.ARRAY and key == Constants.ITEMS:
+            result = cumulative_key + '[]'
         else:
             result = cumulative_key + '.' + key
         return result

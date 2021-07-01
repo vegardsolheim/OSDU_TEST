@@ -50,15 +50,16 @@
         "TerminationDateTime": "2020-02-13T09:13:15.55Z"
       }
     ],
+    "ID": "Example External Identifier",
     "InactiveIndicator": true,
     "Description": "Example Description",
     "Code": "Example Code",
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
-    "ParentPropertyTypeID": "namespace:reference-data--PropertyType:a48c9c25-1e3a-43c8-be6a-044224cc69cb:",
-    "ParentName": "Example Parent Name",
-    "UnitQuantityID": "namespace:reference-data--UnitQuantity:1:",
+    "ParentPropertyTypeID": "namespace:reference-data--PropertyType:46943a75-5fa3-4acf-8d9f-d9c4c748b1c9:",
+    "ParentName": "azimuth",
+    "UnitQuantityID": "namespace:reference-data--UnitQuantity:plane%20angle:",
     "ExtensionProperties": {}
   }
 }

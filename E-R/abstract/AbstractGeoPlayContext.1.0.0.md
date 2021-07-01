@@ -6,8 +6,9 @@
 # AbstractGeoPlayContext [Status: Accepted]
 A single, typed Play entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGeoPlayContext:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractGeoPlayContext.1.0.0](../../Authoring/abstract/AbstractGeoPlayContext.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractGeoPlayContext.1.0.0](../../Generated/abstract/AbstractGeoPlayContext.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractGeoPlayContext.1.0.0.xlsx](../../Proposals/abstract/AbstractGeoPlayContext.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractGeoPlayContext.1.0.0.json](../../Authoring/abstract/AbstractGeoPlayContext.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractGeoPlayContext.1.0.0.json](../../Generated/abstract/AbstractGeoPlayContext.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

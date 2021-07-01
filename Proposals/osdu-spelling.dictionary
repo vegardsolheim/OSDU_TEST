@@ -48,6 +48,7 @@ crosslines
 crosswell
 crs
 crsid
+csv
 ct
 cts
 curation
@@ -62,6 +63,7 @@ denormalization
 denormalized
 depositional
 deprecated
+descriptors
 discoverability
 discretisation
 discretised
@@ -200,6 +202,7 @@ projjson
 prototyped
 pvt
 pwls
+pwls
 raster
 ravinement
 regex
@@ -227,6 +230,7 @@ slb
 southing
 sp
 spacings
+specialisations
 specializations
 spline
 srn
@@ -250,6 +254,7 @@ timestamp
 tl
 totco
 tr
+traceability
 transect
 triangulated
 trilinear
@@ -270,10 +275,12 @@ uom
 uomi
 uomid
 url
+usability
 uso
 utc
 utils
 utm
+uuid
 v
 v0
 vds

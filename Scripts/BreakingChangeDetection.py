@@ -30,7 +30,7 @@ class BreakingChangeDetection(object):
     @staticmethod
     def execute_comparison(older: str, young: str) -> list:
         j_path = os.path.join(Constants.SCHEMA_ROOT, '_jar', 'schema-validator.jar')
-        command = 'java -jar {} -p "{}" -c "{}"'.format(j_path, older, young)
+        command = 'java -jar "{}" -p "{}" -c "{}"'.format(j_path, older, young)
         # print('Checking breaking changes {}'.format(command))
         result = []
         process = subprocess.Popen(command,
