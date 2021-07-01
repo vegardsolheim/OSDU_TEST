@@ -98,6 +98,7 @@ geoco
 geodetic
 geoid
 geojson
+geomechanical
 grav
 greencyn
 grouptype
@@ -111,6 +112,7 @@ hti
 https
 iana
 iaxis
+ijk
 incompliant
 increment
 indexable
