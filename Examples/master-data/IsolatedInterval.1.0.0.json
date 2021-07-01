@@ -29,7 +29,20 @@
   "ancestry": {
     "parents": []
   },
-  "meta": [],
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "MeasuredDepthTop",
+        "TrueVerticalDepthTop",
+        "IsolatedIntervalBases[].MeasuredDepthBase",
+        "IsolatedIntervalBases[].TrueVerticalDepthBase"
+      ]
+    }
+  ],
   "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
@@ -145,6 +158,7 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
+    "FacilityID": "Example External Facility Identifier",
     "FacilityTypeID": "namespace:reference-data--FacilityType:Well:",
     "FacilityOperators": [
       {
@@ -185,16 +199,49 @@
         "ParameterTypeID": "namespace:reference-data--ParameterType:SlotName:"
       }
     ],
-    "VerticalMeasurementID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "IsolatedIntervalID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
+    "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
+    "VerticalMeasurement": {
+      "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+      "VerticalMeasurement": 12345.6,
+      "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
+      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+      "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+      "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031018:",
+      "VerticalReferenceID": "Example VerticalReferenceID",
+      "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
+    },
+    "IsolatedIntervalID": "namespace:master-data--IsolatedInterval:SomeUniqueIsolatedIntervalID:",
     "SequenceNumber": 12345.6,
-    "Type": "Example Type",
-    "TopMD": 12345.6,
-    "BaseMD": 12345.6,
+    "IntervalTypeID": "namespace:reference-data--IntervalType:SomeUniqueIntervalTypeID:",
+    "MeasuredDepthTop": 12345.6,
+    "TrueVerticalDepthTop": 12345.6,
     "AssociatedWellComponents": [
       {
-        "WellComponentTypeID": "namespace:reference-data--WellComponentType:WellboreCompletion:",
+        "WellComponentTypeID": "namespace:reference-data--WellComponentType:SomeUniqueWellComponentTypeID:",
         "WellComponentID": "namespace:master-data--IsolatedInterval:SomeUniqueIsolatedIntervalID:"
+      }
+    ],
+    "IsolatedIntervalBases": [
+      {
+        "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
+        "MeasuredDepthBase": 12345.6,
+        "TrueVerticalDepthBase": 12345.6,
+        "VerticalMeasurement": {
+          "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+          "VerticalMeasurement": 12345.6,
+          "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+          "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
+          "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
+          "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+          "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+          "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+          "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031018:",
+          "VerticalReferenceID": "Example VerticalReferenceID",
+          "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
+        }
       }
     ],
     "ExtensionProperties": {}

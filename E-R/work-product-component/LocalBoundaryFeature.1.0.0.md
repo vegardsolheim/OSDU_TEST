@@ -7,9 +7,10 @@
 An interface between two geological objects, such as horizons and faults in the scope of a model. It is a surface object. The scope can be widened by establishing a relationship to a master-data--BoundaryFeature instance.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--LocalBoundaryFeature:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema LocalBoundaryFeature.1.0.0](../../Authoring/work-product-component/LocalBoundaryFeature.1.0.0.json)
-* Link to &rarr; [Generated Schema LocalBoundaryFeature.1.0.0](../../Generated/work-product-component/LocalBoundaryFeature.1.0.0.json)
-* Link to &rarr; [Example Record LocalBoundaryFeature.1.0.0](../../Examples/work-product-component/LocalBoundaryFeature.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook LocalBoundaryFeature.1.0.0.xlsx](../../Proposals/work-product-component/LocalBoundaryFeature.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema LocalBoundaryFeature.1.0.0.json](../../Authoring/work-product-component/LocalBoundaryFeature.1.0.0.json)
+* Link to &rarr; [Generated Schema LocalBoundaryFeature.1.0.0.json](../../Generated/work-product-component/LocalBoundaryFeature.1.0.0.json)
+* Link to &rarr; [Example Record LocalBoundaryFeature.1.0.0.json](../../Examples/work-product-component/LocalBoundaryFeature.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -113,6 +114,7 @@ An interface between two geological objects, such as horizons and faults in the 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [FaultInterpretation.1.0.0](FaultInterpretation.1.0.0.md) | FeatureID | one |
 | Referred to by | [FluidBoundaryInterpretation.1.0.0](FluidBoundaryInterpretation.1.0.0.md) | FeatureID | one |

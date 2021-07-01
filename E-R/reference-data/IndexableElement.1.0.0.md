@@ -8,9 +8,10 @@ IndexableElement follows the RESQML pattern. IndexableElement is used to 1) cont
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--IndexableElement:1.0.0`
 * Governance Authorities: Energistics, OSDU
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Authoring Schema IndexableElement.1.0.0](../../Authoring/reference-data/IndexableElement.1.0.0.json)
-* Link to &rarr; [Generated Schema IndexableElement.1.0.0](../../Generated/reference-data/IndexableElement.1.0.0.json)
-* Link to &rarr; [Example Record IndexableElement.1.0.0](../../Examples/reference-data/IndexableElement.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook IndexableElement.1.0.0.xlsx](../../Proposals/reference-data/IndexableElement.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema IndexableElement.1.0.0.json](../../Authoring/reference-data/IndexableElement.1.0.0.json)
+* Link to &rarr; [Generated Schema IndexableElement.1.0.0.json](../../Generated/reference-data/IndexableElement.1.0.0.json)
+* Link to &rarr; [Example Record IndexableElement.1.0.0.json](../../Examples/reference-data/IndexableElement.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -54,7 +55,7 @@ IndexableElement follows the RESQML pattern. IndexableElement is used to 1) cont
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].EffectiveDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].TerminationDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|~~data.ID~~|~~[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)~~|~~string~~|~~optional~~|~~Id~~|~~DEPRECATED: replaced by system property 'id'. Previously: Surrogate key to uniquely identify an instance in a domain list.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+|data.ID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|External Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InactiveIndicator|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|boolean|optional|Inactive Indicator|By default reference values are considered as 'active'. An absent 'InactiveIndicator' property value means the reference value is in active use. When 'InactiveIndicator' is set true the reverence value is no longer in use and should no longer be offered as a choice.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Description|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Description|The text which describes a NAME TYPE in detail.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Code|The abbreviation or mnemonic for a reference type if defined. Example: WELL and WLBR.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|0|(No example)|
@@ -66,51 +67,11 @@ IndexableElement follows the RESQML pattern. IndexableElement is used to 1) cont
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for IndexableElement.1.0.0
-
-
-Status: Authoring
-
-
-|Name|Description|Code|AttributionAuthority|AttributionPublication|
-|-----|-----|-----|-----|-----|
-|I0 edges|Allows to select representation&#x27;s I0 edges|I0 edges|Energistics|From RESQML 2.0.1 Data Exchange format|
-|I0|Allows to select representation&#x27;s I0|I0|Energistics|From RESQML 2.0.1 Data Exchange format|
-|J0 edges|Allows to select representation&#x27;s J0 edges|J0 edges|Energistics|From RESQML 2.0.1 Data Exchange format|
-|J0|Allows to select representation&#x27;s J0|J0|Energistics|From RESQML 2.0.1 Data Exchange format|
-|cells|Allows to select representation&#x27;s cells|cells|Energistics|From RESQML 2.0.1 Data Exchange format|
-|column edges|Allows to select representation&#x27;s column edges|column edges|Energistics|From RESQML 2.0.1 Data Exchange format|
-|columns|Allows to select representation&#x27;s columns|columns|Energistics|From RESQML 2.0.1 Data Exchange format|
-|contacts|Allows to select representation&#x27;s contacts|contacts|Energistics|From RESQML 2.0.1 Data Exchange format|
-|coordinate lines|Allows to select representation&#x27;s coordinate lines|coordinate lines|Energistics|From RESQML 2.0.1 Data Exchange format|
-|edges per column|Allows to select representation&#x27;s edges per column|edges per column|Energistics|From RESQML 2.0.1 Data Exchange format|
-|edges|Allows to select representation&#x27;s edges|edges|Energistics|From RESQML 2.0.1 Data Exchange format|
-|enumerated elements|Allows to select representation&#x27;s enumerated elements|enumerated elements|Energistics|From RESQML 2.0.1 Data Exchange format|
-|faces per cell|Allows to select representation&#x27;s faces per cell|faces per cell|Energistics|From RESQML 2.0.1 Data Exchange format|
-|faces|Allows to select representation&#x27;s faces|faces|Energistics|From RESQML 2.0.1 Data Exchange format|
-|interval edges|Allows to select representation&#x27;s interval edges|interval edges|Energistics|From RESQML 2.0.1 Data Exchange format|
-|intervals|Allows to select representation&#x27;s intervals|intervals|Energistics|From RESQML 2.0.1 Data Exchange format|
-|layers|Allows to select representation&#x27;s layers|layers|Energistics|From RESQML 2.0.1 Data Exchange format|
-|nodes per cell|Allows to select representation&#x27;s nodes per cell|nodes per cell|Energistics|From RESQML 2.0.1 Data Exchange format|
-|nodes per edge|Allows to select representation&#x27;s nodes per edge|nodes per edge|Energistics|From RESQML 2.0.1 Data Exchange format|
-|nodes per face|Allows to select representation&#x27;s nodes per face|nodes per face|Energistics|From RESQML 2.0.1 Data Exchange format|
-|nodes|Allows to select representation&#x27;s nodes|nodes|Energistics|From RESQML 2.0.1 Data Exchange format|
-|patches|Allows to select representation&#x27;s patches|patches|Energistics|From RESQML 2.0.1 Data Exchange format|
-|pillars|Allows to select representation&#x27;s pillars|pillars|Energistics|From RESQML 2.0.1 Data Exchange format|
-|regions|Allows to select representation&#x27;s regions|regions|Energistics|From RESQML 2.0.1 Data Exchange format|
-|representation|Allows to select representation&#x27;s representation|representation|Energistics|From RESQML 2.0.1 Data Exchange format|
-|subnodes|Allows to select representation&#x27;s subnodes|subnodes|Energistics|From RESQML 2.0.1 Data Exchange format|
-|triangles|Allows to select representation&#x27;s triangles|triangles|Energistics|From RESQML 2.0.1 Data Exchange format|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # IndexableElement.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | IndexableElementID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

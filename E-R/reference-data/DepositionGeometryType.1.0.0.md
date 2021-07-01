@@ -8,9 +8,10 @@ The Deposition Geometry classification (corresponding to Energistics RESQML Depo
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DepositionGeometryType:1.0.0`
 * Governance Authorities: OSDU, Energistics
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Authoring Schema DepositionGeometryType.1.0.0](../../Authoring/reference-data/DepositionGeometryType.1.0.0.json)
-* Link to &rarr; [Generated Schema DepositionGeometryType.1.0.0](../../Generated/reference-data/DepositionGeometryType.1.0.0.json)
-* Link to &rarr; [Example Record DepositionGeometryType.1.0.0](../../Examples/reference-data/DepositionGeometryType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook DepositionGeometryType.1.0.0.xlsx](../../Proposals/reference-data/DepositionGeometryType.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema DepositionGeometryType.1.0.0.json](../../Authoring/reference-data/DepositionGeometryType.1.0.0.json)
+* Link to &rarr; [Generated Schema DepositionGeometryType.1.0.0.json](../../Generated/reference-data/DepositionGeometryType.1.0.0.json)
+* Link to &rarr; [Example Record DepositionGeometryType.1.0.0.json](../../Examples/reference-data/DepositionGeometryType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -54,7 +55,7 @@ The Deposition Geometry classification (corresponding to Energistics RESQML Depo
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].EffectiveDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].TerminationDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|~~data.ID~~|~~[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)~~|~~string~~|~~optional~~|~~Id~~|~~DEPRECATED: replaced by system property 'id'. Previously: Surrogate key to uniquely identify an instance in a domain list.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+|data.ID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|External Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InactiveIndicator|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|boolean|optional|Inactive Indicator|By default reference values are considered as 'active'. An absent 'InactiveIndicator' property value means the reference value is in active use. When 'InactiveIndicator' is set true the reverence value is no longer in use and should no longer be offered as a choice.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Description|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Description|The text which describes a NAME TYPE in detail.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Code|The abbreviation or mnemonic for a reference type if defined. Example: WELL and WLBR.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|0|(No example)|
@@ -66,28 +67,11 @@ The Deposition Geometry classification (corresponding to Energistics RESQML Depo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for DepositionGeometryType.1.0.0
-
-
-Status: Authoring
-
-
-|Name|AliasName|AliasNameTypeID|DefinitionOrganisationID|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Parallel to Bottom|parallel to bottom|IndustryCode|Energistics RESQML 201|ParallelToBottom|Energistics|RESQML|2|
-|Parallel to Top|parallel to top|IndustryCode|Energistics RESQML 201|ParallelToTop|Energistics|RESQML|2|
-|Parallel to another Boundary|parallel to another boundary|IndustryCode|Energistics RESQML 201|ParallelToAnotherBoundary|Energistics|RESQML|2|
-|Proportional between Top and Bottom|proportional between top and bottom|IndustryCode|Energistics RESQML 201|ProportionalBetweenTopAndBottom|Energistics|RESQML|2|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # DepositionGeometryType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [StratigraphicUnitInterpretation.1.0.0](../work-product-component/StratigraphicUnitInterpretation.1.0.0.md) | DepositionGeometryTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

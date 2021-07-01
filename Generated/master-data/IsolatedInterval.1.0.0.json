@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--IsolatedInterval:1.0.0",
   "title": "IsolatedInterval",
-  "description": "An isolated interval in the Well or Wellbore that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement.",
+  "description": "An isolated interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement.",
   "type": "object",
   "properties": {
     "id": {
@@ -102,12 +102,10 @@
         {
           "type": "object",
           "properties": {
-            "VerticalMeasurementID": {
+            "WellboreID": {
               "type": "string",
-              "title": "VerticalMeasurementID",
-              "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all marker measured depths of the WellboreContactIntervals array.",
-              "x-osdu-attribution-authority": "OSDU",
-              "x-osdu-attribution-revision": "evergreen",
+              "title": "WellboreID",
+              "description": "SRN of the upper most isolation point within the wellbore object which this record belongs",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -116,18 +114,23 @@
                 }
               ]
             },
+            "VerticalMeasurement": {
+              "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+              "title": "VerticalMeasurement",
+              "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all marker measured depths of the Wellbore Marker Set Markers array."
+            },
             "IsolatedIntervalID": {
               "type": "string",
               "title": "IsolatedIntervalID",
-              "description": "SRN of the IsolatedInterval to which this record belongs",
+              "description": "Isolated Interval ID",
               "format": "uri",
               "x-osdu-attribution-authority": "OSDU",
               "x-osdu-attribution-revision": "1.0.0",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-IsolatedInterval:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "master-data",
-                  "EntityType": "Wellbore"
+                  "EntityType": "IsolatedInterval"
                 }
               ]
             },
@@ -136,27 +139,32 @@
               "title": "SequenceNumber",
               "description": "The sequential number assigned to a Isolated Interval in the order it is created in the Wellbore."
             },
-            "Type": {
+            "IntervalTypeID": {
               "type": "string",
-              "title": "Type",
+              "title": "IntervalTypeID",
               "description": "Denotes the category or type of the Isolated Interval. Reference Values: \"Open hole\"  or \"Cased Hole\"",
-              "x-osdu-is-derived": {
-                "RelationshipPropertyName": "Y",
-                "TargetPropertyName": "Y"
-              }
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-IntervalType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "IntervalType"
+                }
+              ]
             },
-            "TopMD": {
+            "MeasuredDepthTop": {
               "type": "number",
-              "title": "TopMD",
-              "description": "This is the top MD of the interval",
+              "title": "Measured Depth Top",
+              "description": "Top measured depth of the interval",
+              "x-osdu-frame-of-reference": "UOM:length",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "Evergreen"
             },
-            "BaseMD": {
+            "TrueVerticalDepthTop": {
               "type": "number",
-              "title": "BaseMD",
-              "description": "This is the bottom MD of the interval (Move to WellboreIsolatedBaseArray)",
+              "title": "True Vertical Depth Top",
+              "description": "Top true vertical depth of the interval",
+              "x-osdu-frame-of-reference": "UOM:length",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "Evergreen"
@@ -171,11 +179,58 @@
               "items": {
                 "$ref": "../abstract/AbstractAssociatedWellComponent.1.0.0.json"
               }
+            },
+            "IsolatedIntervalBases": {
+              "type": "array",
+              "title": "Isolated Interval Bases",
+              "description": "An array of one ore more Wellbore(s) that complete the base of the interval. Can be used for Isolated Intervals that span multiple Wellbores within the same Well.",
+              "x-osdu-indexing": {
+                "type": "nested"
+              },
+              "items": {
+                "type": "object",
+                "title": "IsolatedIntervalBase",
+                "description": "#N/A",
+                "properties": {
+                  "WellboreID": {
+                    "type": "string",
+                    "title": "WellboreID",
+                    "description": "SRN of the wellbore object which this record belongs",
+                    "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "master-data",
+                        "EntityType": "Wellbore"
+                      }
+                    ]
+                  },
+                  "MeasuredDepthBase": {
+                    "type": "number",
+                    "title": "Measured Depth Base",
+                    "description": "Bottom Measured depth of the interval",
+                    "x-osdu-frame-of-reference": "UOM:length",
+                    "x-osdu-attribution-authority": "The Open Group",
+                    "x-osdu-attribution-publication": "The OSDU Data Platform",
+                    "x-osdu-attribution-revision": "Evergreen"
+                  },
+                  "TrueVerticalDepthBase": {
+                    "type": "number",
+                    "title": "True Vertical Depth Base",
+                    "description": "Bottom true vertical depth of the interval",
+                    "x-osdu-frame-of-reference": "UOM:length"
+                  },
+                  "VerticalMeasurement": {
+                    "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+                    "title": "VerticalMeasurement",
+                    "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all marker measured depths of the Wellbore Marker Set Markers array."
+                  }
+                }
+              }
             }
           },
           "required": [
             "IsolatedIntervalID",
-            "Type",
+            "IntervalTypeID",
             "AssociatedWellComponents"
           ]
         },

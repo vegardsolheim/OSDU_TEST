@@ -266,12 +266,12 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "LithologyTypeID": "namespace:reference-data--LithologyType:alkali%20feldspar%20rhyolite:",
+    "LithologyTypeID": "namespace:reference-data--LithologyType:SomeUniqueLithologyTypeID:",
     "IsIntrusive": true,
-    "GeologicUnitShapeTypeID": "namespace:reference-data--GeologicUnitShapeType:Sheet:",
+    "GeologicUnitShapeTypeID": "namespace:reference-data--GeologicUnitShapeType:SomeUniqueGeologicUnitShapeTypeID:",
     "LocalRockVolumeFeatureID": "namespace:work-product-component--LocalRockVolumeFeature:LocalRockVolumeFeature-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "DepositionGeometryTypeID": "namespace:reference-data--DepositionGeometryType:ProportionalBetweenTopAndBottom:",
-    "StratigraphicUnitTypeID": "namespace:reference-data--StratigraphicUnitType:Chronostratigraphic:",
+    "DepositionGeometryTypeID": "namespace:reference-data--DepositionGeometryType:SomeUniqueDepositionGeometryTypeID:",
+    "StratigraphicUnitTypeID": "namespace:reference-data--StratigraphicUnitType:SomeUniqueStratigraphicUnitTypeID:",
     "MinimumThickness": 12345.6,
     "MaximumThickness": 12345.6,
     "ExtensionProperties": {}

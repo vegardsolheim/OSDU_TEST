@@ -7,9 +7,10 @@
 Enter a meaningful description for StratigraphicUnit.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--StratigraphicUnit:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema StratigraphicUnit.1.0.0](../../Authoring/master-data/StratigraphicUnit.1.0.0.json)
-* Link to &rarr; [Generated Schema StratigraphicUnit.1.0.0](../../Generated/master-data/StratigraphicUnit.1.0.0.json)
-* Link to &rarr; [Example Record StratigraphicUnit.1.0.0](../../Examples/master-data/StratigraphicUnit.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook StratigraphicUnit.1.0.0.xlsx](../../Proposals/master-data/StratigraphicUnit.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema StratigraphicUnit.1.0.0.json](../../Authoring/master-data/StratigraphicUnit.1.0.0.json)
+* Link to &rarr; [Generated Schema StratigraphicUnit.1.0.0.json](../../Generated/master-data/StratigraphicUnit.1.0.0.json)
+* Link to &rarr; [Example Record StratigraphicUnit.1.0.0.json](../../Examples/master-data/StratigraphicUnit.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -89,6 +90,7 @@ Enter a meaningful description for StratigraphicUnit.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

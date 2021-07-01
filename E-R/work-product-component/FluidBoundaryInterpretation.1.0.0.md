@@ -7,9 +7,10 @@
 Geologic knowledge associated to fluid boundary related objects (marker, seismic picks, modeled objects etc…)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--FluidBoundaryInterpretation:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema FluidBoundaryInterpretation.1.0.0](../../Authoring/work-product-component/FluidBoundaryInterpretation.1.0.0.json)
-* Link to &rarr; [Generated Schema FluidBoundaryInterpretation.1.0.0](../../Generated/work-product-component/FluidBoundaryInterpretation.1.0.0.json)
-* Link to &rarr; [Example Record FluidBoundaryInterpretation.1.0.0](../../Examples/work-product-component/FluidBoundaryInterpretation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook FluidBoundaryInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/FluidBoundaryInterpretation.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema FluidBoundaryInterpretation.1.0.0.json](../../Authoring/work-product-component/FluidBoundaryInterpretation.1.0.0.json)
+* Link to &rarr; [Generated Schema FluidBoundaryInterpretation.1.0.0.json](../../Generated/work-product-component/FluidBoundaryInterpretation.1.0.0.json)
+* Link to &rarr; [Example Record FluidBoundaryInterpretation.1.0.0.json](../../Examples/work-product-component/FluidBoundaryInterpretation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -117,6 +118,7 @@ Geologic knowledge associated to fluid boundary related objects (marker, seismic
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [FluidWellboreIntervalSet.1.0.0](FluidWellboreIntervalSet.1.0.0.md) | FluidIntervalBoundaries.FluidBoundaryInterpretationID | many (as array) |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components | many (as array) |

@@ -8,9 +8,10 @@ Description missing!
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FacetType:1.0.0`
 * Governance Authorities: Energistics
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Authoring Schema FacetType.1.0.0](../../Authoring/reference-data/FacetType.1.0.0.json)
-* Link to &rarr; [Generated Schema FacetType.1.0.0](../../Generated/reference-data/FacetType.1.0.0.json)
-* Link to &rarr; [Example Record FacetType.1.0.0](../../Examples/reference-data/FacetType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook FacetType.1.0.0.xlsx](../../Proposals/reference-data/FacetType.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema FacetType.1.0.0.json](../../Authoring/reference-data/FacetType.1.0.0.json)
+* Link to &rarr; [Generated Schema FacetType.1.0.0.json](../../Generated/reference-data/FacetType.1.0.0.json)
+* Link to &rarr; [Example Record FacetType.1.0.0.json](../../Examples/reference-data/FacetType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -54,7 +55,7 @@ Description missing!
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].EffectiveDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].TerminationDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|~~data.ID~~|~~[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)~~|~~string~~|~~optional~~|~~Id~~|~~DEPRECATED: replaced by system property 'id'. Previously: Surrogate key to uniquely identify an instance in a domain list.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+|data.ID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|External Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InactiveIndicator|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|boolean|optional|Inactive Indicator|By default reference values are considered as 'active'. An absent 'InactiveIndicator' property value means the reference value is in active use. When 'InactiveIndicator' is set true the reverence value is no longer in use and should no longer be offered as a choice.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Description|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Description|The text which describes a NAME TYPE in detail.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Code|The abbreviation or mnemonic for a reference type if defined. Example: WELL and WLBR.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|0|(No example)|
@@ -66,30 +67,11 @@ Description missing!
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for FacetType.1.0.0
-
-
-Status: Authoring
-
-
-|Name|Description|Code|AttributionAuthority|AttributionPublication|Comment (COMPANY: insert comment)|
-|-----|-----|-----|-----|-----|-----|
-|conditions|Indicates condition of how the property was acquired, e.g., distinguishing surface condition of a fluid compared to reservoir conditions.|conditions|Energistics|From RESQML 2.0.1 Data Exchange format|There is a business rule: facet role might be be linked to a facet type |
-|direction|Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.|direction|Energistics|From RESQML 2.0.1 Data Exchange format|There is a business rule: facet role might be be linked to a facet type |
-|netgross|Indicates that the property is of kind net or gross, i.e., indicates that the spatial support of a property is averaged only over the net rock or all of the rock. rock or all of the rock.|netgross|Energistics|From RESQML 2.0.1 Data Exchange format|There is a business rule: facet role might be be linked to a facet type |
-|qualifier|Used to capture any other context not covered by the other facet types listed here.|qualifier|Energistics|From RESQML 2.0.1 Data Exchange format|There is a business rule: facet role might be be linked to a facet type |
-|statistics|Indicates values such as minimum, maximum, average, etc.|statistics|Energistics|From RESQML 2.0.1 Data Exchange format|There is a business rule: facet role might be be linked to a facet type |
-|what|Indicates the element that is measured, for example, the concentration of a mineral.|what|Energistics|From RESQML 2.0.1 Data Exchange format|There is a business rule: facet role might be be linked to a facet type |
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # FacetType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | FacetIDs.FacetTypeID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -7,9 +7,10 @@
 Enter a meaningful description for ModelFeature.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ModelFeature:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema ModelFeature.1.0.0](../../Authoring/master-data/ModelFeature.1.0.0.json)
-* Link to &rarr; [Generated Schema ModelFeature.1.0.0](../../Generated/master-data/ModelFeature.1.0.0.json)
-* Link to &rarr; [Example Record ModelFeature.1.0.0](../../Examples/master-data/ModelFeature.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook ModelFeature.1.0.0.xlsx](../../Proposals/master-data/ModelFeature.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema ModelFeature.1.0.0.json](../../Authoring/master-data/ModelFeature.1.0.0.json)
+* Link to &rarr; [Generated Schema ModelFeature.1.0.0.json](../../Generated/master-data/ModelFeature.1.0.0.json)
+* Link to &rarr; [Example Record ModelFeature.1.0.0.json](../../Examples/master-data/ModelFeature.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -89,9 +90,10 @@ Enter a meaningful description for ModelFeature.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [LocalModelFeature.1.0.0](../work-product-component/LocalModelFeature.1.0.0.md) | ModelFeatureID | one |
-| Referred to by | [WellboreOpeningInterval.1.0.0](WellboreOpeningInterval.1.0.0.md) | ModelFeatureID | one |
+| Referred to by | [WellboreOpeningInterval.1.0.0](WellboreOpeningInterval.1.0.0.md) | UnitID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

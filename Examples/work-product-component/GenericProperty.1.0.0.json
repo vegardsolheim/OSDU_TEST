@@ -256,8 +256,8 @@
       }
     ],
     "PropertyTopologyID": "Example PropertyTopologyID",
-    "IndexableElementID": "namespace:reference-data--IndexableElement:cells:",
-    "CategoryID": "namespace:reference-data--PropertyCategory:Discrete:",
+    "IndexableElementID": "namespace:reference-data--IndexableElement:SomeUniqueIndexableElementID:",
+    "CategoryID": "namespace:reference-data--PropertyCategory:SomeUniquePropertyCategoryID:",
     "MaxValue": 12345.6,
     "MeanValue": 12345.6,
     "MinValue": 12345.6,
@@ -270,8 +270,8 @@
     ],
     "FacetIDs": [
       {
-        "FacetTypeID": "namespace:reference-data--FacetType:conditions:",
-        "FacetRoleID": "namespace:reference-data--FacetRole:I:"
+        "FacetTypeID": "namespace:reference-data--FacetType:SomeUniqueFacetTypeID:",
+        "FacetRoleID": "namespace:reference-data--FacetRole:SomeUniqueFacetRoleID:"
       }
     ],
     "TimeValues": [

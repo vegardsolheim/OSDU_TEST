@@ -35,6 +35,8 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Included by | [FluidWellboreIntervalSet.1.0.0](../work-product-component/FluidWellboreIntervalSet.1.0.0.md) | VerticalMeasurement | one |
+| Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | VerticalMeasurement | one |
+| Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | IsolatedIntervalBases.VerticalMeasurement | many (as array) |
 | Included by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | VerticalMeasurement | one |
 | Included by | [StratigraphicWellboreIntervalSet.1.0.0](../work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md) | VerticalMeasurement | one |
 | Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | VerticalMeasurements.allOf | one |

@@ -255,10 +255,10 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "BoundaryRelationTypeID": "namespace:reference-data--BoundaryRelationType:Unconformable:",
+    "BoundaryRelationTypeID": "namespace:reference-data--BoundaryRelationType:SomeUniqueBoundaryRelationTypeID:",
     "OlderPossibleAge": 145000000,
     "YoungerPossibleAge": 129400000,
-    "DomainTypeID": "namespace:reference-data--DomainType:Time:",
+    "DomainTypeID": "namespace:reference-data--DomainType:SomeUniqueDomainTypeID:",
     "FeatureID": "namespace:work-product-component--LocalRockVolumeFeature:LocalRockVolumeFeature-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ExtensionProperties": {}
   }
