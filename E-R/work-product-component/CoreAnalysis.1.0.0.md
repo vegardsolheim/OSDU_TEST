@@ -11,7 +11,6 @@ Enter a meaningful description for CoreAnalysis.
 * Link to &rarr; [Authoring Schema CoreAnalysis.1.0.0.json](../../Authoring/work-product-component/CoreAnalysis.1.0.0.json)
 * Link to &rarr; [Generated Schema CoreAnalysis.1.0.0.json](../../Generated/work-product-component/CoreAnalysis.1.0.0.json)
 * Link to &rarr; [Example Record CoreAnalysis.1.0.0.json](../../Examples/work-product-component/CoreAnalysis.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Core and Core Analysis](../../Examples/WorkedExamples/CoreAnalysis/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -146,6 +145,7 @@ Enter a meaningful description for CoreAnalysis.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components | many (as array) |
  
