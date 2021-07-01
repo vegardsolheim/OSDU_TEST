@@ -121,7 +121,7 @@
         "GeoTypeID": "namespace:reference-data--GeoPoliticalEntityType:Area:"
       },
       {
-        "GeoPoliticalEntityTypeID": "namespace:master-data--GeoPoliticalEntityType:Block-1:",
+        "GeoPoliticalEntityTypeID": "namespace:master-data--GeoPoliticalEntityType:Block-3:",
         "GeoTypeID": "namespace:reference-data--GeoPoliticalEntityType:LicenseBlock:"
       },
       {

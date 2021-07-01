@@ -13,18 +13,9 @@ and curation process.
 1. Curation (QA/QC)
 1. Final creation of work+product-component records and content datasets
 
-## Routine Core Analysis (RCA)
-1. Sample 1
-   1. [Sample Report 1](./datatypes/rca/RCA_Sample_File_1.xlsx.pdf)
-   1. Curated, [standard CSV data](./datatypes/rca/RCA_Curated_Sample1_Output.csv)   
-   1. [RCA CoreAnalysis record](./datatypes/rca/records/RCA-CoreAnalysis-1.json), for reference 
-      the [R2-style manifest](./datatypes/rca/CoreAnalysisRCASample_1.json)
-1. Sample 2
-   1. Sample Report 2, [page 1](./datatypes/rca/RCA_Sample_File_2.1.xlsx.pdf) and 
-      [page 2](./datatypes/rca/RCA_Sample_File_2.2.xlsx.pdf)
-   1. Curated, [standard CSV data](./datatypes/rca/RCA_Curated_Sample2_Output.csv)  
-   1. [Core Analysis example record](./datatypes/rca/CoreAnalysisRCASample_2.json)    
-      (Note: This is using the wrong R2 style schema!)
+## Core Analysis Structure
+
+![SimplifiedER.png](_Illustrations/SimplifiedER.png)
 
 
 ## Laser Particle Size Analysis (LPSA)
@@ -32,12 +23,14 @@ and curation process.
    1. Step (1) ingests the original report/dataset (MS Excel document)  as 
       [`work-product-component--Document` record](datatypes/lpsa/records/LPSA.example-1.Original.WPC--Document.json). 
       This record refers to 
+      1. [CoreSample](./datatypes/lpsa/records/LPSA.example-1.CoreSample.json) belonging to a
+      1. [Core Interval](./datatypes/lpsa/records/LPSA.example-1.IsolatedInterval.1.0.0.json)   as `IsolatedInterval`
       1. the original [file](./datatypes/lpsa/LPSA%20Sample%20File%201.xls) via `data.Datasets[]` to a 
          [`dataset--File.XLSX` dataset](datatypes/lpsa/records/LPSA.example-1.Original.dataset--XLSX.json), and
       1. an artifact, easy to read [PDF dataset](./datatypes/lpsa/LPSA_Sample_File_1.summary.xls.pdf), via 
          [`data.Artefacts[]`to a PDF file dataset](datatypes/lpsa/records/LPSA.example-1.Original.dataset--PDF.Artefact.json).  
          
-      Step (1) &rarr; [manifest](datatypes/lpsa/records/LPSA.example-1.Original.Manifest.json)
+      Step (1) &rarr; [manifest](datatypes/lpsa/records/LPSA.example-1.Original.Manifest.json) (WPC only, assuming the master-data were already present)
    1. Step (2) standardizes and step (3) curates the [Curated standard CSV data content](./datatypes/lpsa/LPSA%20Sample%20File%201.csv).
    1. Step (4) creates/ingests the [LPSA `work-product-component--Core Analysis` record](datatypes/lpsa/records/LPSA.example-1.Curated.WPC-CoreAnalysis.json), which
       1. associates the [curated CSV dataset](datatypes/lpsa/records/LPSA.example-1.Curated.dataset--CSV.LPSA.CVX.json) via `data.Components[]`.
@@ -61,6 +54,20 @@ and curation process.
       1. The original documents are recorded via `data.LineageAssertions[]`.
 
       Step (4) &rarr; [manifest](datatypes/lpsa/records/LPSA.example-2.Curated.Manifest.json)
+
+
+## Routine Core Analysis (RCA) - not completed
+1. Sample 1
+   1. [Sample Report 1](./datatypes/rca/RCA_Sample_File_1.xlsx.pdf)
+   1. Curated, [standard CSV data](./datatypes/rca/RCA_Curated_Sample1_Output.csv)   
+   1. [RCA CoreAnalysis record](./datatypes/rca/records/RCA-CoreAnalysis-1.json), for reference 
+      the [R2-style manifest](./datatypes/rca/CoreAnalysisRCASample_1.json)
+1. Sample 2
+   1. Sample Report 2, [page 1](./datatypes/rca/RCA_Sample_File_2.1.xlsx.pdf) and 
+      [page 2](./datatypes/rca/RCA_Sample_File_2.2.xlsx.pdf)
+   1. Curated, [standard CSV data](./datatypes/rca/RCA_Curated_Sample2_Output.csv)  
+   1. [Core Analysis example record](./datatypes/rca/CoreAnalysisRCASample_2.json)    
+      (Note: This is using the wrong R2 style schema!)
 
 # Appendix
 ## Additional Reference Data
