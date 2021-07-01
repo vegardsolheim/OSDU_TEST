@@ -134,6 +134,11 @@
                     "title": "Name",
                     "description": "A name given to this activity"
                   },
+                  "ActivityID": {
+                    "type": "string",
+                    "title": "Activity ID",
+                    "description": "Identifier of the activity"
+                  },
                   "DepthRange": {
                     "type": "object",
                     "title": "Depth Range",
@@ -363,7 +368,10 @@
                     "title": "Is Optional",
                     "description": "Flag used to indicates this particular activity is optional in the plan."
                   }
-                }
+                },
+                "required": [
+                  "ActivityID"
+                ]
               }
             }
           },

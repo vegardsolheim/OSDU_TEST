@@ -12,6 +12,12 @@
     {
       "type": "object",
       "properties": {
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore ID",
+          "description": "Identifier of the planned Wellbore",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
         "HoleSectionID": {
           "type": "string",
           "title": "Hole Section ID",
@@ -41,6 +47,7 @@
         }
       },
       "required": [
+        "WellboreID",
         "HoleSectionID",
         "TubularID"
       ]

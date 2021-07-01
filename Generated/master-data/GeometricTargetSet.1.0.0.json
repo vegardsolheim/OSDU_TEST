@@ -99,6 +99,18 @@
         {
           "type": "object",
           "properties": {
+            "WellboreID": {
+              "type": "string",
+              "title": "Wellbore ID",
+              "description": "Identifier of the Wellbore",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "Wellbore"
+                }
+              ]
+            },
             "WellboreName": {
               "type": "string",
               "title": "Wellbore Name",
@@ -297,6 +309,7 @@
             }
           },
           "required": [
+            "WellboreID",
             "Targets"
           ]
         },
