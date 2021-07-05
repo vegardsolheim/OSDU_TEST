@@ -6,8 +6,11 @@
 # ColumnShapeType [Status: Accepted]
 A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ColumnShapeType:1.0.0`
+* Governance Authorities: OSDU
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ColumnShapeType.1.0.0](../../Authoring/reference-data/ColumnShapeType.1.0.0.json)
 * Link to &rarr; [Generated Schema ColumnShapeType.1.0.0](../../Generated/reference-data/ColumnShapeType.1.0.0.json)
+* Link to &rarr; [Example Record ColumnShapeType.1.0.0](../../Examples/reference-data/ColumnShapeType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -59,6 +62,23 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for ColumnShapeType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|AttributionPublication|
+|-----|-----|-----|-----|-----|
+|polygonal|A column looking as a stack of polygons|polygonal|Energistics|From RESQML 2.0.1 Data Exchange format|
+|quadrilateral|A column looking as a stack of quadrilaterals|quadrilateral|Energistics|From RESQML 2.0.1 Data Exchange format|
+|triangular|A column looking as a stack of triangles|triangular|Energistics|From RESQML 2.0.1 Data Exchange format|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

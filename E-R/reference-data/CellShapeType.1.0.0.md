@@ -6,8 +6,11 @@
 # CellShapeType [Status: Accepted]
 A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CellShapeType:1.0.0`
+* Governance Authorities: OSDU
+* Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema CellShapeType.1.0.0](../../Authoring/reference-data/CellShapeType.1.0.0.json)
 * Link to &rarr; [Generated Schema CellShapeType.1.0.0](../../Generated/reference-data/CellShapeType.1.0.0.json)
+* Link to &rarr; [Example Record CellShapeType.1.0.0](../../Examples/reference-data/CellShapeType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -59,6 +62,25 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for CellShapeType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|AttributionPublication|
+|-----|-----|-----|-----|-----|
+|hexahedral|A cell composed of 6 quadrilateral faces|hexahedral|Energistics|From RESQML 2.0.1 Data Exchange format|
+|polyhedral|A cell which is not tetrahedral, pyramidal, prism, neither hexahedral|polyhedral|Energistics|From RESQML 2.0.1 Data Exchange format|
+|prism|A cell composed of 3 quadrilateral and 2 triangular faces|prism|Energistics|From RESQML 2.0.1 Data Exchange format|
+|pyramidal|A cell composed of one quadrilateral and 4 triangular faces.|pyramidal|Energistics|From RESQML 2.0.1 Data Exchange format|
+|tetrahedral|A cell composed of 4 triangular faces.|tetrahedral|Energistics|From RESQML 2.0.1 Data Exchange format|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

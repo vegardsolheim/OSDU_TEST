@@ -6,8 +6,10 @@
 # IjkGridRepresentation [Status: Pending]
 Definition of a collection of hexahedra which are organized and indexable by means of 3 (almost orthogonal) directions and called I, J and K.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--IjkGridRepresentation:1.0.0`
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema IjkGridRepresentation.1.0.0](../../Authoring/work-product-component/IjkGridRepresentation.1.0.0.json)
 * Link to &rarr; [Generated Schema IjkGridRepresentation.1.0.0](../../Generated/work-product-component/IjkGridRepresentation.1.0.0.json)
+* Link to &rarr; [Example Record IjkGridRepresentation.1.0.0](../../Examples/work-product-component/IjkGridRepresentation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

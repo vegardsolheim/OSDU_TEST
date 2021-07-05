@@ -6,8 +6,10 @@
 # RockFluidOrganizationInterpretation [Status: Pending]
 A collection of RockFluid unit interpretations which are part of a same organization i.e. which are inter related.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0`
+* Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema RockFluidOrganizationInterpretation.1.0.0](../../Authoring/work-product-component/RockFluidOrganizationInterpretation.1.0.0.json)
 * Link to &rarr; [Generated Schema RockFluidOrganizationInterpretation.1.0.0](../../Generated/work-product-component/RockFluidOrganizationInterpretation.1.0.0.json)
+* Link to &rarr; [Example Record RockFluidOrganizationInterpretation.1.0.0](../../Examples/work-product-component/RockFluidOrganizationInterpretation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

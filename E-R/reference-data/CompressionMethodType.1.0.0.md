@@ -115,6 +115,7 @@ Status: Published
 |-----|-----|-----|-----|
 | Referred to by | [AbstractCompressionInfo.1.0.0](../abstract/AbstractCompressionInfo.1.0.0.md) | CompressionMethodTypeID | one |
 | Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | MemberIDs | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

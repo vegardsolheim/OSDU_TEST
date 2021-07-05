@@ -74,107 +74,107 @@ Status: Authoring
 
 |Name|AliasName|AliasNameTypeID|DefinitionOrganisationID|AttributionAuthority|AttributionPublication|AttributionRevision|
 |-----|-----|-----|-----|-----|-----|-----|
-|alkali feldspar rhyolite|alkali feldspar rhyolite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|alkali olivine basalt|alkali olivine basalt|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|amphibolite|amphibolite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|andesite|andesite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|anhydrite|anhydrite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|anorthositic rock|anorthositic rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|anthracite|anthracite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|aplite|aplite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|arenite|arenite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|argillaceous|argillaceous|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|arkose|arkose|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|basalt|basalt|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|basanite|basanite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|bauxite|bauxite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|bituminous coal|bituminous coal|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|blueschist metamorphic rock|blueschist metamorphic rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|boninite|boninite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|breccia|breccia|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|carbonate ooze|carbonate ooze|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|carbonatite|carbonatite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|chalk|chalk|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|chert|chert|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|claystone|claystone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|clay|clay|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|coal|coal|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|conglomerate|conglomerate|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|dacite|dacite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|diabase|diabase|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|diamictite|diamictite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|diorite|diorite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|dioritoid|dioritoid|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|doleritic rock|doleritic rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|dolomite|dolomite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|dolomitic|dolomitic|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|eclogite|eclogite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|exotic alkaline rock|exotic alkaline rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|feldspar|feldspar|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|feldspathic arenite|feldspathic arenite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|fine grained igneous rock|fine grained igneous rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foid dioritoid|foid dioritoid|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foid gabbroid|foid gabbroid|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foid syenitoid|foid syenitoid|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foidite|foidite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foiditoid|foiditoid|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foidolite|foidolite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foliated metamorphic rock|foliated metamorphic rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|fragmental igneous rock|fragmental igneous rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gabbroic rock|gabbroic rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gabbroid|gabbroid|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gabbro|gabbro|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|glauconite|glauconite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gneiss|gneiss|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|granite|granite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|granodiorite|granodiorite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|granofels|granofels|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|granulite|granulite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gravel|gravel|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|greenstone|greenstone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gumbo|gumbo|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gypsum|gypsum|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|halite|halite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|hornfels|hornfels|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|igneous rock|igneous rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|impact generated material|impact generated material|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|impure dolomite|impure dolomite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|impure limestone|impure limestone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|intrusive rock (plutonic)|intrusive rock (plutonic)|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|iron rich sedimentary rock|iron rich sedimentary rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|kalsilitic and melilitic rocks|kalsilitic and melilitic rocks|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|komatiitic rock|komatiitic rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|latitic rock|latitic rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lignite|lignite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lime boundstone|lime boundstone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lime framestone|lime framestone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lime grainstone|lime grainstone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lime mudstone|lime mudstone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lime packstone|lime packstone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lime wackestone|lime wackestone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|limestone|limestone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|marble|marble|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|marl|marl|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|metamorphic rock|metamorphic rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|mica schist|mica schist|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|migmatite|migmatite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|monzogabbro|monzogabbro|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|mudstone|mudstone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|mud|mud|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|mylonitic rock|mylonitic rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|no description|no description|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|no sample|no sample|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|ooze|ooze|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|ophiolite|ophiolite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|organic bearing mudstone|organic bearing mudstone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|peat|peat|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|pegmatite|pegmatite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|peridotite|peridotite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|phaneritic igneous rock|phaneritic igneous rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|phonolite|phonolite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|phonolitoid|phonolitoid|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|phosphate rock|phosphate rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|phosphate|phosphate|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|alkali feldspar rhyolite|alkali feldspar rhyolite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|alkali olivine basalt|alkali olivine basalt|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|amphibolite|amphibolite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|andesite|andesite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|anhydrite|anhydrite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|anorthositic rock|anorthositic rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|anthracite|anthracite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|aplite|aplite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|arenite|arenite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|argillaceous|argillaceous|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|arkose|arkose|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|basalt|basalt|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|basanite|basanite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|bauxite|bauxite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|bituminous coal|bituminous coal|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|blueschist metamorphic rock|blueschist metamorphic rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|boninite|boninite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|breccia|breccia|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|carbonate ooze|carbonate ooze|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|carbonatite|carbonatite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|chalk|chalk|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|chert|chert|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|claystone|claystone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|clay|clay|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|coal|coal|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|conglomerate|conglomerate|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|dacite|dacite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|diabase|diabase|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|diamictite|diamictite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|diorite|diorite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|dioritoid|dioritoid|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|doleritic rock|doleritic rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|dolomite|dolomite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|dolomitic|dolomitic|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|eclogite|eclogite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|exotic alkaline rock|exotic alkaline rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|feldspar|feldspar|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|feldspathic arenite|feldspathic arenite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|fine grained igneous rock|fine grained igneous rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|foid dioritoid|foid dioritoid|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|foid gabbroid|foid gabbroid|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|foid syenitoid|foid syenitoid|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|foidite|foidite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|foiditoid|foiditoid|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|foidolite|foidolite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|foliated metamorphic rock|foliated metamorphic rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|fragmental igneous rock|fragmental igneous rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|gabbroic rock|gabbroic rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|gabbroid|gabbroid|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|gabbro|gabbro|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|glauconite|glauconite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|gneiss|gneiss|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|granite|granite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|granodiorite|granodiorite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|granofels|granofels|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|granulite|granulite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|gravel|gravel|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|greenstone|greenstone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|gumbo|gumbo|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|gypsum|gypsum|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|halite|halite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|hornfels|hornfels|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|igneous rock|igneous rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|impact generated material|impact generated material|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|impure dolomite|impure dolomite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|impure limestone|impure limestone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|intrusive rock (plutonic)|intrusive rock (plutonic)|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|iron rich sedimentary rock|iron rich sedimentary rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|kalsilitic and melilitic rocks|kalsilitic and melilitic rocks|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|komatiitic rock|komatiitic rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|latitic rock|latitic rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|lignite|lignite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|lime boundstone|lime boundstone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|lime framestone|lime framestone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|lime grainstone|lime grainstone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|lime mudstone|lime mudstone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|lime packstone|lime packstone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|lime wackestone|lime wackestone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|limestone|limestone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|marble|marble|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|marl|marl|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|metamorphic rock|metamorphic rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|mica schist|mica schist|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|migmatite|migmatite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|monzogabbro|monzogabbro|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|mudstone|mudstone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|mud|mud|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|mylonitic rock|mylonitic rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|no description|no description|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|no sample|no sample|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|ooze|ooze|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|ophiolite|ophiolite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|organic bearing mudstone|organic bearing mudstone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|peat|peat|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|pegmatite|pegmatite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|peridotite|peridotite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|phaneritic igneous rock|phaneritic igneous rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|phonolite|phonolite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|phonolitoid|phonolitoid|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|phosphate rock|phosphate rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|phosphate|phosphate|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
 
 **_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
 
@@ -188,6 +188,7 @@ Status: Authoring
 |-----|-----|-----|-----|
 | Referred to by | [AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md) | LithologyTypeID | one |
 | Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | MemberIDs | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
