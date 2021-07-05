@@ -6,8 +6,9 @@
 # AbstractGridRepresentation [Status: Pending]
 The group of elements which all different kind of grids contain
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGridRepresentation:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractGridRepresentation.1.0.0](../../Authoring/abstract/AbstractGridRepresentation.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractGridRepresentation.1.0.0](../../Generated/abstract/AbstractGridRepresentation.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractGridRepresentation.1.0.0.xlsx](../../Proposals/abstract/AbstractGridRepresentation.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractGridRepresentation.1.0.0.json](../../Authoring/abstract/AbstractGridRepresentation.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractGridRepresentation.1.0.0.json](../../Generated/abstract/AbstractGridRepresentation.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -27,6 +28,14 @@ The group of elements which all different kind of grids contain
 | Included by | [AbstractColumnLayerGridRepresentation.1.0.0](AbstractColumnLayerGridRepresentation.1.0.0.md) | allOf | one |
 | Included by | [AbstractUnstructuredGridRepresentation.1.0.0](AbstractUnstructuredGridRepresentation.1.0.0.md) | allOf | one |
 | Included by | [GpGridRepresentation.1.0.0](../work-product-component/GpGridRepresentation.1.0.0.md) | allOf | one |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram AbstractGridRepresentation
+ 
+![AbstractGridRepresentation.1.0.0](../_diagrams/abstract/AbstractGridRepresentation.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

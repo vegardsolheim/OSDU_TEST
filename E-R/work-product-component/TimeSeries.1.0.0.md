@@ -7,9 +7,10 @@
 Stores an ordered list of times, for example used for time-dependent properties (saturation) or geometries (varying reservoir geometry through time).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--TimeSeries:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema TimeSeries.1.0.0](../../Authoring/work-product-component/TimeSeries.1.0.0.json)
-* Link to &rarr; [Generated Schema TimeSeries.1.0.0](../../Generated/work-product-component/TimeSeries.1.0.0.json)
-* Link to &rarr; [Example Record TimeSeries.1.0.0](../../Examples/work-product-component/TimeSeries.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook TimeSeries.1.0.0.xlsx](../../Proposals/work-product-component/TimeSeries.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema TimeSeries.1.0.0.json](../../Authoring/work-product-component/TimeSeries.1.0.0.json)
+* Link to &rarr; [Generated Schema TimeSeries.1.0.0.json](../../Generated/work-product-component/TimeSeries.1.0.0.json)
+* Link to &rarr; [Example Record TimeSeries.1.0.0.json](../../Examples/work-product-component/TimeSeries.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -115,7 +116,6 @@ Stores an ordered list of times, for example used for time-dependent properties 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractGridRepresentation.1.0.0](../abstract/AbstractGridRepresentation.1.0.0.md) | StratigraphicOrganizationInterpretationID | one |
-| Referred to by | [AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md) | InterpretationID | one |
 | Referred to by | [AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md) | TimeSeriesID | one |
 | Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |

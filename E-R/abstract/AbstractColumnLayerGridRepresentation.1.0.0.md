@@ -6,8 +6,9 @@
 # AbstractColumnLayerGridRepresentation [Status: Pending]
 The group of elements which all colum layer grids (ijk or unstructured) contain
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractColumnLayerGridRepresentation:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractColumnLayerGridRepresentation.1.0.0](../../Authoring/abstract/AbstractColumnLayerGridRepresentation.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractColumnLayerGridRepresentation.1.0.0](../../Generated/abstract/AbstractColumnLayerGridRepresentation.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractColumnLayerGridRepresentation.1.0.0.xlsx](../../Proposals/abstract/AbstractColumnLayerGridRepresentation.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractColumnLayerGridRepresentation.1.0.0.json](../../Authoring/abstract/AbstractColumnLayerGridRepresentation.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractColumnLayerGridRepresentation.1.0.0.json](../../Generated/abstract/AbstractColumnLayerGridRepresentation.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -26,6 +27,14 @@ The group of elements which all colum layer grids (ijk or unstructured) contain
 |-----|-----|-----|-----|
 | Included by | [AbstractIjkGridRepresentation.1.0.0](AbstractIjkGridRepresentation.1.0.0.md) | allOf | one |
 | Included by | [AbstractUnstructuredColumnLayerGridRepresentation.1.0.0](AbstractUnstructuredColumnLayerGridRepresentation.1.0.0.md) | allOf | one |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram AbstractColumnLayerGridRepresentation
+ 
+![AbstractColumnLayerGridRepresentation.1.0.0](../_diagrams/abstract/AbstractColumnLayerGridRepresentation.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

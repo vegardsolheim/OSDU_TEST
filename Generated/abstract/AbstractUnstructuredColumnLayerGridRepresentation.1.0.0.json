@@ -19,7 +19,7 @@
           "title": "Column shape",
           "description": "Indicates the common shape of all columns in this grid : triangular, quadrilateral, polygonal",
           "format": "uri-reference",
-          "example": "Polygonal",
+          "example": "namespace:reference-data--ColumnShapeType:Polygonal:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ColumnShapeType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
           "x-osdu-relationship": [
             {

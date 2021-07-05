@@ -28,7 +28,9 @@
           "type": "array",
           "title": "Array of references to grid representations",
           "description": "References to the grid representations which the connections are based on.",
-          "example": "[srn:opendes:work-product-component/IjkGridRepresentation:85348741-3433-406B-9189-22B298C3E2D2]",
+          "example": [
+            "namespace:work-product-component--IjkGridRepresentation:85348741-3433-406B-9189-22B298C3E2D2:"
+          ],
           "items": {
             "type": "string",
             "pattern": "^[\\w\\-\\.]+:(work-product-component\\-\\-GpGridRepresentation|work-product-component\\-\\-IjkGridRepresentation|work-product-component\\-\\-UnstructuredColumnLayerGridRepresentation|work-product-component\\-\\-UnstructuredGridRepresentation):[\\w\\-\\.\\:\\%]+:[0-9]*$"
@@ -38,7 +40,9 @@
           "type": "array",
           "title": "Array of references to interpretations",
           "description": "References to the interpretations which some (or all) of the connections represent.",
-          "example": "[srn:opendes:work-product-component/FaultInterpretation:95348741-3433-406B-9189-22B298C3E2D2]",
+          "example": [
+            "namespace:work-product-component--FaultInterpretation:95348741-3433-406B-9189-22B298C3E2D2:"
+          ],
           "items": {
             "type": "string",
             "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"

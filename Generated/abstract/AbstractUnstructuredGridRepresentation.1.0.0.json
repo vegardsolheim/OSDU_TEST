@@ -29,7 +29,7 @@
           "title": "Uniform shape of all cells",
           "description": "Indicates the uniform shape of all cells in this grid : tetrahedral, pyramidal, prism, hexahedral, polyhedral",
           "format": "uri-reference",
-          "example": "Polyhedral",
+          "example": "namespace:reference-data--CellShapeType:Polyhedral:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CellShapeType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
           "x-osdu-relationship": [
             {

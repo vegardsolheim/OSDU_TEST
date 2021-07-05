@@ -6,8 +6,9 @@
 # AbstractUnstructuredColumnLayerGridRepresentation [Status: Pending]
 Definition of a collection of polyhedra which are only organized by column. Only an abstract group type in order to be reused in GPGrid.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractUnstructuredColumnLayerGridRepresentation:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractUnstructuredColumnLayerGridRepresentation.1.0.0](../../Authoring/abstract/AbstractUnstructuredColumnLayerGridRepresentation.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractUnstructuredColumnLayerGridRepresentation.1.0.0](../../Generated/abstract/AbstractUnstructuredColumnLayerGridRepresentation.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractUnstructuredColumnLayerGridRepresentation.1.0.0.xlsx](../../Proposals/abstract/AbstractUnstructuredColumnLayerGridRepresentation.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractUnstructuredColumnLayerGridRepresentation.1.0.0.json](../../Authoring/abstract/AbstractUnstructuredColumnLayerGridRepresentation.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractUnstructuredColumnLayerGridRepresentation.1.0.0.json](../../Generated/abstract/AbstractUnstructuredColumnLayerGridRepresentation.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -26,6 +27,14 @@ Definition of a collection of polyhedra which are only organized by column. Only
 |-----|-----|-----|-----|
 | Included by | [GpGridRepresentation.1.0.0](../work-product-component/GpGridRepresentation.1.0.0.md) | UnstructuredColumnLayerGridPatches | many (as array) |
 | Included by | [UnstructuredColumnLayerGridRepresentation.1.0.0](../work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.md) | allOf | one |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram AbstractUnstructuredColumnLayerGridRepresentation
+ 
+![AbstractUnstructuredColumnLayerGridRepresentation.1.0.0](../_diagrams/abstract/AbstractUnstructuredColumnLayerGridRepresentation.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

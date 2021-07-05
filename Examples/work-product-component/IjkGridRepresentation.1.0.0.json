@@ -255,10 +255,10 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "InterpretationID": "namespace:work-product-component--AnyWorkProductComponent:AnyWorkProductComponent-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "InterpretationID": "namespace:work-product-component--StratigraphicUnitInterpretation:StratigraphicUnitInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "TimeSeries": {
       "TimeIndex": 3,
-      "TimeSeriesID": "srn:opendes:work-product-component/TimeSeries:85348741-3433-406B-9189-22B298C3E2D2"
+      "TimeSeriesID": "namespace:work-product-component--TimeSeries:85348741-3433-406B-9189-22B298C3E2D2:"
     },
     "RealizationIndex": 10,
     "IndexableElementCount": [
@@ -269,7 +269,7 @@
     ],
     "ActiveCellCount": 800000,
     "HasNaNGeometry": true,
-    "ParentGridID": "srn:opendes:work-product-component/IjkGridRepresentation:85348741-3433-406B-9189-22B298C3E2D2",
+    "ParentGridID": "namespace:work-product-component--IjkGridRepresentation:85348741-3433-406B-9189-22B298C3E2D2:",
     "StratigraphicUnits": {
       "StratigraphicUnitsIndices": [
         [
@@ -285,15 +285,17 @@
           5
         ]
       ],
-      "StratigraphicOrganizationInterpretationID": "srn:opendes:work-product-component/StratigraphicColumnRankInterpretation:85348741-3433-406B-9189-22B298C3E2D2"
+      "StratigraphicOrganizationInterpretationID": "namespace:work-product-component--StratigraphicColumnRankInterpretation:85348741-3433-406B-9189-22B298C3E2D2:"
     },
-    "RockFluidOrganizationInterpretationIDS": "[srn:opendes:work-product-component/RockFluidOrganizationInterpretation:85348741-3433-406B-9189-22B298C3E2D2]",
+    "RockFluidOrganizationInterpretationIDS": [
+      "namespace:work-product-component--RockFluidOrganizationInterpretation:85348741-3433-406B-9189-22B298C3E2D2:"
+    ],
     "HasFiniteElementSubnodes": true,
     "HasNoGeometry": true,
     "Nk": 100,
-    "KDirectionID": "Down",
+    "KDirectionID": "namespace:reference-data--KDirectionType:Down:",
     "HasCollocatedNodeInKDirection": true,
-    "PillarShapeID": "Straight",
+    "PillarShapeID": "namespace:reference-data--PillarShapeType:Straight:",
     "HasIJGaps": true,
     "HasKGaps": true,
     "HasParametricGeometry": true,

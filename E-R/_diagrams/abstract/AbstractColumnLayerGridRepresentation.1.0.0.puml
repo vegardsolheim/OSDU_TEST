@@ -22,19 +22,17 @@ abstract class "AbstractColumnLayerGridRepresentation" <<abstract>>
    note top of "AbstractColumnLayerGridRepresentation" : Class evaluated\nin this E-R diagram
    abstract class "AbstractGridRepresentation" <<abstract>>
    abstract class "AbstractRepresentation" <<abstract>>
-   class "work-product-component/AnyObject" <<work-product-component>>
-   "AbstractRepresentation" --> "1" "work-product-component/AnyObject" : "InterpretationID"
-   class "TimeSeries" <<work-product-component>>
-   "AbstractRepresentation" --> "1" "TimeSeries" : "TimeSeriesID"
+   class "FaultInterpretation" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "FaultInterpretation" : "InterpretationID"
    abstract class "AbstractWPCGroupType" <<abstract>>
-   "TimeSeries" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "FaultInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    class "dataset/AnyObject" <<dataset>>
    "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets"
    class "ArtefactRole" <<reference-data>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
    "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts.ResourceID"
    abstract class "AbstractWorkProductComponent" <<abstract>>
-   "TimeSeries" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "FaultInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    abstract class "AbstractSpatialLocation" <<abstract>>
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
    class "QuantitativeAccuracyBand" <<reference-data>>
@@ -109,6 +107,52 @@ abstract class "AbstractColumnLayerGridRepresentation" <<abstract>>
    "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
+   class "LocalBoundaryFeature" <<work-product-component>>
+   "FaultInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
+   "LocalBoundaryFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "BoundaryFeature" <<master-data>>
+   "LocalBoundaryFeature" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
+   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "GeobodyBoundaryInterpretation" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "GeobodyBoundaryInterpretation" : "InterpretationID"
+   "GeobodyBoundaryInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "GeobodyBoundaryInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "LocalRockVolumeFeature" <<work-product-component>>
+   "GeobodyBoundaryInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
+   "LocalRockVolumeFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalRockVolumeFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "RockVolumeFeature" <<master-data>>
+   "LocalRockVolumeFeature" --> "1" "RockVolumeFeature" : "RockVolumeFeatureID"
+   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "GeobodyInterpretation" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "GeobodyInterpretation" : "InterpretationID"
+   "GeobodyInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "GeobodyInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   abstract class "AbstractGeologicUnitInterpretation" <<abstract>>
+   "GeobodyInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
+   "GeobodyInterpretation" --> "1" "LocalRockVolumeFeature" : "LocalRockVolumeFeatureID"
+   class "HorizonInterpretation" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "HorizonInterpretation" : "InterpretationID"
+   "HorizonInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "HorizonInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "HorizonInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
+   class "RockFluidUnitInterpretation" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "RockFluidUnitInterpretation" : "InterpretationID"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
+   "RockFluidUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "LocalRockVolumeFeatureID"
+   class "StratigraphicUnitInterpretation" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "StratigraphicUnitInterpretation" : "InterpretationID"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
+   "StratigraphicUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "LocalRockVolumeFeatureID"
+   class "TimeSeries" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "TimeSeries" : "TimeSeriesID"
+   "TimeSeries" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "TimeSeries" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "IndexableElement" <<reference-data>>
    "AbstractRepresentation" --> "*" "IndexableElement" : "IndexableElementCount.IndexableElementID"
    "AbstractGridRepresentation" *-- "1" "AbstractRepresentation" : "allOf"
@@ -140,6 +184,7 @@ abstract class "AbstractColumnLayerGridRepresentation" <<abstract>>
    abstract class "AbstractUnstructuredGridRepresentation" <<abstract>>
    "UnstructuredGridRepresentation" *-- "1" "AbstractUnstructuredGridRepresentation" : "allOf"
    "AbstractUnstructuredGridRepresentation" *-- "1" "AbstractGridRepresentation" : "allOf"
+   class "work-product-component/AnyObject" <<work-product-component>>
    "AbstractGridRepresentation" --> "1" "work-product-component/AnyObject" : "StratigraphicOrganizationInterpretationID"
    class "RockFluidOrganizationInterpretation" <<work-product-component>>
    "AbstractGridRepresentation" --> "*" "RockFluidOrganizationInterpretation" : "RockFluidOrganizationInterpretationIDS"

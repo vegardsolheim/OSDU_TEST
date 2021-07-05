@@ -6,8 +6,9 @@
 # AbstractUnstructuredGridRepresentation [Status: Pending]
 Definition of a collection of polyhedra which are not organized in any dimension. Only an abstract group type in order to be reused in GPGrid.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractUnstructuredGridRepresentation:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractUnstructuredGridRepresentation.1.0.0](../../Authoring/abstract/AbstractUnstructuredGridRepresentation.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractUnstructuredGridRepresentation.1.0.0](../../Generated/abstract/AbstractUnstructuredGridRepresentation.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractUnstructuredGridRepresentation.1.0.0.xlsx](../../Proposals/abstract/AbstractUnstructuredGridRepresentation.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractUnstructuredGridRepresentation.1.0.0.json](../../Authoring/abstract/AbstractUnstructuredGridRepresentation.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractUnstructuredGridRepresentation.1.0.0.json](../../Generated/abstract/AbstractUnstructuredGridRepresentation.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -26,6 +27,14 @@ Definition of a collection of polyhedra which are not organized in any dimension
 |-----|-----|-----|-----|
 | Included by | [GpGridRepresentation.1.0.0](../work-product-component/GpGridRepresentation.1.0.0.md) | UnstructuredGridPatches | many (as array) |
 | Included by | [UnstructuredGridRepresentation.1.0.0](../work-product-component/UnstructuredGridRepresentation.1.0.0.md) | allOf | one |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram AbstractUnstructuredGridRepresentation
+ 
+![AbstractUnstructuredGridRepresentation.1.0.0](../_diagrams/abstract/AbstractUnstructuredGridRepresentation.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -6,8 +6,9 @@
 # AbstractIjkGridRepresentation [Status: Pending]
 Definition of a collection of hexahedra which are organized and indexable by means of 3 (almost orthogonal) directions and called I, J and K. Only an abstract group type in order to be reused in GPGrid.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractIjkGridRepresentation:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractIjkGridRepresentation.1.0.0](../../Authoring/abstract/AbstractIjkGridRepresentation.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractIjkGridRepresentation.1.0.0](../../Generated/abstract/AbstractIjkGridRepresentation.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractIjkGridRepresentation.1.0.0.xlsx](../../Proposals/abstract/AbstractIjkGridRepresentation.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractIjkGridRepresentation.1.0.0.json](../../Authoring/abstract/AbstractIjkGridRepresentation.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractIjkGridRepresentation.1.0.0.json](../../Generated/abstract/AbstractIjkGridRepresentation.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -26,6 +27,14 @@ Definition of a collection of hexahedra which are organized and indexable by mea
 |-----|-----|-----|-----|
 | Included by | [GpGridRepresentation.1.0.0](../work-product-component/GpGridRepresentation.1.0.0.md) | IjkGridPatches | many (as array) |
 | Included by | [IjkGridRepresentation.1.0.0](../work-product-component/IjkGridRepresentation.1.0.0.md) | allOf | one |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram AbstractIjkGridRepresentation
+ 
+![AbstractIjkGridRepresentation.1.0.0](../_diagrams/abstract/AbstractIjkGridRepresentation.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -7,9 +7,10 @@
 A collection of RockFluid unit interpretations which are part of a same organization i.e. which are inter related.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema RockFluidOrganizationInterpretation.1.0.0](../../Authoring/work-product-component/RockFluidOrganizationInterpretation.1.0.0.json)
-* Link to &rarr; [Generated Schema RockFluidOrganizationInterpretation.1.0.0](../../Generated/work-product-component/RockFluidOrganizationInterpretation.1.0.0.json)
-* Link to &rarr; [Example Record RockFluidOrganizationInterpretation.1.0.0](../../Examples/work-product-component/RockFluidOrganizationInterpretation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook RockFluidOrganizationInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/RockFluidOrganizationInterpretation.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema RockFluidOrganizationInterpretation.1.0.0.json](../../Authoring/work-product-component/RockFluidOrganizationInterpretation.1.0.0.json)
+* Link to &rarr; [Generated Schema RockFluidOrganizationInterpretation.1.0.0.json](../../Generated/work-product-component/RockFluidOrganizationInterpretation.1.0.0.json)
+* Link to &rarr; [Example Record RockFluidOrganizationInterpretation.1.0.0.json](../../Examples/work-product-component/RockFluidOrganizationInterpretation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -117,12 +118,19 @@ A collection of RockFluid unit interpretations which are part of a same organiza
 |-----|-----|-----|-----|
 | Referred to by | [AbstractGridRepresentation.1.0.0](../abstract/AbstractGridRepresentation.1.0.0.md) | StratigraphicOrganizationInterpretationID | one |
 | Referred to by | [AbstractGridRepresentation.1.0.0](../abstract/AbstractGridRepresentation.1.0.0.md) | RockFluidOrganizationInterpretationIDS | many (as array) |
-| Referred to by | [AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md) | InterpretationID | one |
 | Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs | many (as array) |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs | many (as array) |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components | many (as array) |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram RockFluidOrganizationInterpretation
+ 
+![RockFluidOrganizationInterpretation.1.0.0](../_diagrams/work-product-component/RockFluidOrganizationInterpretation.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

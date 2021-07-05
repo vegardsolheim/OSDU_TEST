@@ -255,10 +255,10 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "InterpretationID": "namespace:work-product-component--AnyWorkProductComponent:AnyWorkProductComponent-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "InterpretationID": "namespace:work-product-component--StratigraphicUnitInterpretation:StratigraphicUnitInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "TimeSeries": {
       "TimeIndex": 3,
-      "TimeSeriesID": "srn:opendes:work-product-component/TimeSeries:85348741-3433-406B-9189-22B298C3E2D2"
+      "TimeSeriesID": "namespace:work-product-component--TimeSeries:85348741-3433-406B-9189-22B298C3E2D2:"
     },
     "RealizationIndex": 10,
     "IndexableElementCount": [
@@ -268,8 +268,12 @@
       }
     ],
     "ConnectionCount": 10000,
-    "GridRepresentationIDs": "[srn:opendes:work-product-component/IjkGridRepresentation:85348741-3433-406B-9189-22B298C3E2D2]",
-    "InterpretationIDs": "[srn:opendes:work-product-component/FaultInterpretation:95348741-3433-406B-9189-22B298C3E2D2]",
+    "GridRepresentationIDs": [
+      "namespace:work-product-component--IjkGridRepresentation:85348741-3433-406B-9189-22B298C3E2D2:"
+    ],
+    "InterpretationIDs": [
+      "namespace:work-product-component--FaultInterpretation:95348741-3433-406B-9189-22B298C3E2D2:"
+    ],
     "ExtensionProperties": {}
   }
 }
