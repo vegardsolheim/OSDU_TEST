@@ -34,8 +34,7 @@
         "Code": "Lossy.AdvancedVideoCoding",
         "AttributionAuthority": "Wikipedia",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Advanced_Video_Coding",
-        "ID": "Lossy.AdvancedVideoCoding",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -71,8 +70,7 @@
         "Code": "Lossy.WaveletPacket",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
         "AttributionPublication": "https://www.ep.total.com/en/innovations/best-innovators-2019/using-wavelet-packet-compression-seismic-data",
-        "ID": "Lossy.WaveletPacket",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -104,9 +102,8 @@
         "Description": "A class of Fourier transforms.",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://library.seg.org/doi/10.1190/1.1440443",
-        "ID": "Walsh%20Transform",
         "Code": "Walsh Transform",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -133,9 +130,8 @@
         "Description": "Compression of the signal in the time domain",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://library.seg.org/doi/10.1190/1.1440443",
-        "ID": "Analogous%20Time-domain",
         "Code": "Analogous Time-domain",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -168,8 +164,7 @@
         "Code": "DeepNeuralNetworks",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://onepetro.org/SEGAM/proceedings-abstract/SEG19/4-SEG19/D043S112R004/105628",
-        "ID": "DeepNeuralNetworks",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -205,8 +200,7 @@
         "Code": "Lossy.LinearPredictiveCoding",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Linear_predictive_coding",
-        "ID": "Lossy.LinearPredictiveCoding",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -239,8 +233,7 @@
         "Code": "Lossy.SubbandCoding",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Sub-band_coding",
-        "ID": "Lossy.SubbandCoding",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -267,9 +260,8 @@
         "Description": "In digital audio using pulse-code modulation (PCM), bit depth is the number of bits of information in each sample, and it directly corresponds to the resolution of each sample.",
         "AttributionAuthority": "Wikipedia",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Audio_bit_depth",
-        "ID": "Bit%20Resolution%20Compression",
         "Code": "Bit Resolution Compression",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -296,8 +288,7 @@
         "Description": "Bit resolution compression - 8 bit.",
         "Code": "BitResolutionCompression.8bit",
         "AttributionAuthority": "PPDM Members",
-        "ID": "BitResolutionCompression.8bit",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -324,8 +315,7 @@
         "Description": "Bit resolution compression - 8 bit floating point.",
         "Code": "BitResolutionCompression.8bitFloatingPoint",
         "AttributionAuthority": "PPDM Members",
-        "ID": "BitResolutionCompression.8bitFloatingPoint",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -353,8 +343,7 @@
         "Code": "BitResolutionCompression.16bit",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "http://help.dugeo.com/m/faq/l/652200-what-should-i-know-about-insight-s-16-bit-data-compression",
-        "ID": "BitResolutionCompression.16bit",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -381,8 +370,7 @@
         "Description": "Bit resolution compression - 32 bit integer.",
         "Code": "BitResolutionCompression.32bitInteger",
         "AttributionAuthority": "PPDM Members",
-        "ID": "BitResolutionCompression.32bitInteger",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -409,8 +397,7 @@
         "Description": "Bit resolution compression - 32 bit floating point.",
         "Code": "BitResolutionCompression.32bitFloatingPoint",
         "AttributionAuthority": "PPDM Members",
-        "ID": "BitResolutionCompression.32bitFloatingPoint",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -438,8 +425,7 @@
         "Code": "Lossless.DictionaryLearning",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://www.earthdoc.org/content/papers/10.3997/2214-4609.202034036",
-        "ID": "Lossless.DictionaryLearning",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -472,8 +458,7 @@
         "Code": "Lossy.DimensionalPatternMatching",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://pubmed.ncbi.nlm.nih.gov/18244634/",
-        "ID": "Lossy.DimensionalPatternMatching",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -500,8 +485,7 @@
         "Description": "Lossy data compression (a general category of methods) eliminates data perceived to be less important or relevant in favor of reducing file size.  Lossy compressions cannot be reversed. ",
         "Code": "Lossy",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Lossy",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -528,8 +512,7 @@
         "Description": "Lossless data compression\u00a0algorithms\u00a0use statistical data redundancy\u00a0to represent data without losing any\u00a0information, so that the process is reversible.",
         "Code": "Lossless",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Lossless",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -565,8 +548,7 @@
         "Code": "Lossless.BurrowsWheelerTransform",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Burrows%E2%80%93Wheeler_transform",
-        "ID": "Lossless.BurrowsWheelerTransform",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -599,8 +581,7 @@
         "Code": "Lossless.LempelZiv",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://en.wikipedia.org/wiki/LZ77_and_LZ78",
-        "ID": "Lossless.LempelZiv",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -636,8 +617,7 @@
         "Code": "Lossless.LZ77",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://en.wikipedia.org/wiki/LZ77_and_LZ78",
-        "ID": "Lossless.LZ77",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -673,8 +653,7 @@
         "Code": "Lossless.LZ78",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://en.wikipedia.org/wiki/LZ77_and_LZ78",
-        "ID": "Lossless.LZ78",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -707,8 +686,7 @@
         "Code": "Lossy.DiscreteCosineTransform",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Discrete_cosine_transform",
-        "ID": "Lossy.DiscreteCosineTransform",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -741,8 +719,7 @@
         "Code": "Lossless.DataDifferencing",
         "AttributionAuthority": "Wikipedia",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Data_differencing",
-        "ID": "Lossless.DataDifferencing",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -775,8 +752,7 @@
         "Code": "Lossless.ARC",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://en.wikipedia.org/wiki/ARC_(file_format)",
-        "ID": "Lossless.ARC",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -809,8 +785,7 @@
         "Code": "Lossless.Zip",
         "AttributionAuthority": "Apache Commons",
         "AttributionPublication": "http://commons.apache.org/proper/commons-compress/",
-        "ID": "Lossless.Zip",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -843,8 +818,7 @@
         "Code": "GZip",
         "AttributionAuthority": "Apache Commons",
         "AttributionPublication": "http://commons.apache.org/proper/commons-compress/",
-        "ID": "GZip",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -872,8 +846,7 @@
         "Code": "7z",
         "AttributionAuthority": "Apache Commons",
         "AttributionPublication": "http://commons.apache.org/proper/commons-compress/",
-        "ID": "7z",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -901,8 +874,7 @@
         "Code": "Jar",
         "AttributionAuthority": "Apache Commons",
         "AttributionPublication": "http://commons.apache.org/proper/commons-compress/",
-        "ID": "Jar",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -935,8 +907,7 @@
         "Code": "Lossless.BytePairEncoding",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Byte_pair_encoding",
-        "ID": "Lossless.BytePairEncoding",
-        "Source": "Workbook Authoring/CompressionMethodType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

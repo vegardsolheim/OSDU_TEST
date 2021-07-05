@@ -24,8 +24,7 @@
         "Name": "Proprietary",
         "Description": "The data is owned by the company",
         "Code": "Proprietary",
-        "ID": "Proprietary",
-        "Source": "Workbook Authoring/LicenseState.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -51,8 +50,7 @@
         "Name": "Licensed",
         "Description": "The data usage is under control of a license agreement (owned by other)",
         "Code": "Licensed",
-        "ID": "Licensed",
-        "Source": "Workbook Authoring/LicenseState.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -78,8 +76,7 @@
         "Name": "Unlicensed",
         "Description": "The data is public - without any license usage right that apply",
         "Code": "Unlicensed",
-        "ID": "Unlicensed",
-        "Source": "Workbook Authoring/LicenseState.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -105,8 +102,7 @@
         "Name": "Open",
         "Description": "The data is under control of an open licensing",
         "Code": "Open",
-        "ID": "Open",
-        "Source": "Workbook Authoring/LicenseState.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

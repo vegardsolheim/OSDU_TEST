@@ -24,8 +24,7 @@
         "Name": "Casing.Landed",
         "Description": "Landed typed connection of a Casing Component",
         "Code": "CasingLanded",
-        "ID": "CasingLanded",
-        "Source": "Workbook Authoring/TubularComponentConnectionType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -51,8 +50,7 @@
         "Name": "Casing.Self-Sealing-Threaded",
         "Description": "Self-Sealing-Threaded  typed connection of a Casing Component",
         "Code": "CasingSelfSealingThreaded",
-        "ID": "CasingSelfSealingThreaded",
-        "Source": "Workbook Authoring/TubularComponentConnectionType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -78,8 +76,7 @@
         "Name": "Tubing.DogsCompressionFit-NotSealed",
         "Description": "Dogs Compression Fit NotSealed  typed connection of a Tubing Component",
         "Code": "TubingDogsCompressionFitNotSealed",
-        "ID": "TubingDogsCompressionFitNotSealed",
-        "Source": "Workbook Authoring/TubularComponentConnectionType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -105,8 +102,7 @@
         "Name": "Rod.Eating Nipple-Cup",
         "Description": "Eating Nipple-Cup  typed connection of a Rod Component",
         "Code": "RodEatingNippleCup",
-        "ID": "RodEatingNippleCup",
-        "Source": "Workbook Authoring/TubularComponentConnectionType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -132,8 +128,7 @@
         "Name": "Any.Cemented-in-Place",
         "Description": "Cemented in Place typed connection for any type of Tubular Component",
         "Code": "AnyCementedInPlace",
-        "ID": "AnyCementedInPlace",
-        "Source": "Workbook Authoring/TubularComponentConnectionType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -159,8 +154,7 @@
         "Name": "box",
         "Description": "Component connection from 'box' type",
         "Code": "box",
-        "ID": "box",
-        "Source": "Workbook Authoring/TubularComponentConnectionType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -186,8 +180,7 @@
         "Name": "flange",
         "Description": "Component connection from 'flange' type",
         "Code": "flange",
-        "ID": "flange",
-        "Source": "Workbook Authoring/TubularComponentConnectionType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -213,8 +206,7 @@
         "Name": "mandrel",
         "Description": "Component connection from 'mandrel' type",
         "Code": "mandrel",
-        "ID": "mandrel",
-        "Source": "Workbook Authoring/TubularComponentConnectionType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -240,8 +232,7 @@
         "Name": "pin",
         "Description": "Component connection from 'pin' type",
         "Code": "pin",
-        "ID": "pin",
-        "Source": "Workbook Authoring/TubularComponentConnectionType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -267,8 +258,7 @@
         "Name": "welded",
         "Description": "Component connection from 'welded' type",
         "Code": "welded",
-        "ID": "welded",
-        "Source": "Workbook Authoring/TubularComponentConnectionType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

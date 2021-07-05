@@ -25,8 +25,7 @@
         "Description": "Dataset computed within a compressional tectonic context",
         "Code": "Compressional",
         "AttributionAuthority": "OSDU",
-        "ID": "Compressional",
-        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -53,8 +52,7 @@
         "Description": "Dataset computed within a StrikeSlip tectonic context",
         "Code": "StrikeSlip",
         "AttributionAuthority": "OSDU",
-        "ID": "StrikeSlip",
-        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -81,8 +79,7 @@
         "Description": "Dataset computed within an extensional tectonic context",
         "Code": "Extensional",
         "AttributionAuthority": "OSDU",
-        "ID": "Extensional",
-        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -109,8 +106,7 @@
         "Description": "Dataset computed within a transpressional tectonic context",
         "Code": "Transpressional",
         "AttributionAuthority": "OSDU",
-        "ID": "Transpressional",
-        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -137,8 +133,7 @@
         "Description": "Dataset computed within a transtensional tectonic context",
         "Code": "Transtensional",
         "AttributionAuthority": "OSDU",
-        "ID": "Transtensional",
-        "Source": "Workbook Authoring/TectonicSettingType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

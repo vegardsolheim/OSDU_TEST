@@ -24,8 +24,7 @@
         "Name": "Slotted",
         "Description": "Slotted Liner",
         "Code": "Slotted",
-        "ID": "Slotted",
-        "Source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/LinerType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -51,8 +50,7 @@
         "Name": "Gravel Packed",
         "Description": "Gravel Packed Liner",
         "Code": "GravelPacked",
-        "ID": "GravelPacked",
-        "Source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/LinerType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -78,8 +76,7 @@
         "Name": "Pre-Perforated",
         "Description": "Pre-Perforated Liner",
         "Code": "PrePerforated",
-        "ID": "PrePerforated",
-        "Source": "Workbook Authoring/LinerType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/LinerType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

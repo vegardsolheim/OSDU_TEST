@@ -23,8 +23,7 @@
       "data": {
         "Name": "Top to Bottom",
         "Code": "TopToBottom",
-        "ID": "TopToBottom",
-        "Source": "Workbook Authoring/TubularUmbilicalType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -49,8 +48,7 @@
       "data": {
         "Name": "Bottom to Top",
         "Code": "BottomToTop",
-        "ID": "BottomToTop",
-        "Source": "Workbook Authoring/TubularUmbilicalType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

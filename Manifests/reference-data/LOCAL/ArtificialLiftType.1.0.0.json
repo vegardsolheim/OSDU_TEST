@@ -25,8 +25,7 @@
         "Description": "No artificial lift used",
         "Code": "NoArtificialLift",
         "AttributionAuthority": "OSDU",
-        "ID": "NoArtificialLift",
-        "Source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -53,8 +52,7 @@
         "Description": "Artificial lift applied with an unreferenced method",
         "Code": "OtherLiftType",
         "AttributionAuthority": "OSDU",
-        "ID": "OtherLiftType",
-        "Source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -81,8 +79,7 @@
         "Description": "Artificial lift applied with gas.",
         "Code": "GasLift",
         "AttributionAuthority": "OSDU",
-        "ID": "GasLift",
-        "Source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -109,14 +106,14 @@
         "NameAlias": [
           {
             "AliasName": "ESP",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Acronym:"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
           }
         ],
         "Description": "Artificial lift applied with an electrical, submersible, pump.",
         "Code": "ElectricalSubmersiblePump",
         "AttributionAuthority": "OSDU",
-        "ID": "ElectricalSubmersiblePump",
-        "Source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 38615b34."
+        "Comment": "Acronym -> Abbreviation",
+        "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -148,8 +145,7 @@
         "Description": "Artificial lift applied with beam (or sucker-rod) pump.",
         "Code": "BeamPump",
         "AttributionAuthority": "OSDU",
-        "ID": "BeamPump",
-        "Source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -176,14 +172,14 @@
         "NameAlias": [
           {
             "AliasName": "PCP",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Acronym:"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
           }
         ],
         "Description": "Artificial lift applied with a progressive cavity pump",
         "Code": "ProgressiveCavityPump",
         "AttributionAuthority": "OSDU",
-        "ID": "ProgressiveCavityPump",
-        "Source": "Workbook Authoring/ArtificialLiftType.1.0.0.xlsx; commit SHA 38615b34."
+        "Comment": "Acronym -> Abbreviation",
+        "Source": "Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b."
       }
     }
   ]

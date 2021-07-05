@@ -26,8 +26,7 @@
         "Code": "compliant",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3",
-        "ID": "compliant",
-        "Source": "Workbook Authoring/LegalStatus.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/LegalStatus.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -55,8 +54,7 @@
         "Code": "incompliant",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3",
-        "ID": "incompliant",
-        "Source": "Workbook Authoring/LegalStatus.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/LegalStatus.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
   ]

@@ -24,7 +24,6 @@
         "Name": "Peak",
         "Description": "Picked on local maximum.",
         "Code": "Peak",
-        "ID": "Peak",
         "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "Trough",
         "Description": "Picked on local minimum.",
         "Code": "Trough",
-        "ID": "Trough",
         "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
@@ -78,7 +76,6 @@
         "Name": "Plus to Minus Zero Crossing",
         "Description": "Picked on zero crossing, high to low.",
         "Code": "ZeroDown",
-        "ID": "ZeroDown",
         "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
@@ -105,7 +102,6 @@
         "Name": "Minus to Plus Zero Crossing",
         "Description": "Picked on zero crossing, low to high.",
         "Code": "ZeroUp",
-        "ID": "ZeroUp",
         "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
       }
     },
@@ -132,7 +128,6 @@
         "Name": "Envelope",
         "Description": "Picked on peak of energy envelope.",
         "Code": "Env",
-        "ID": "Env",
         "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
       }
     }
