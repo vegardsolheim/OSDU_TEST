@@ -36,6 +36,7 @@ cmp
 cmpx
 cmpy
 codifies
+collocated
 concatenated
 concatenating
 coord
@@ -99,12 +100,15 @@ geodetic
 geoid
 geojson
 geomechanical
+gp
 grav
 greencyn
 grouptype
 gyroscopic
 h
 h2s
+hexahedra
+hexahedral
 hh
 hh24
 horz
@@ -166,6 +170,9 @@ nad27
 namespace
 nats
 nda
+ni
+nj
+nk
 nmo
 nondisclosure
 northing
@@ -190,6 +197,7 @@ pk
 placeholder
 plugback
 pm
+polyhedra
 polyline
 poststack
 pp
@@ -242,6 +250,8 @@ stratigraphic
 stratigraphy
 stringified
 submitter
+subnodes
+subrepresentation
 subsea
 superclass
 sv
@@ -252,11 +262,13 @@ tfm
 thr
 timestamp
 tl
+topologically
 totco
 tr
 traceability
 transect
 trilinear
+truncations
 tti
 tubulars
 tuple

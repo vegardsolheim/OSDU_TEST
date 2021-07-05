@@ -214,6 +214,7 @@ Status: Published
 | Referred to by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | UnitOfMeasureID | one |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves.CurveUOM | many (as array) |
 | Referred to by | [ParameterType.1.0.0](ParameterType.1.0.0.md) | DefaultUnitOfMeasureID | one |
+| Referred to by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicDomainUOM | one |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicAttributes.SeismicAttributeUOM | many (as array) |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | TraceDomainUOM | one |
