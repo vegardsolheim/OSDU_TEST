@@ -25,7 +25,7 @@
         "Description": "Representation support for properties",
         "Code": "Map",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee."
       }
     },
     {
@@ -52,7 +52,33 @@
         "Description": "Representation support for 3D points picked in 2D or 3D.",
         "Code": "Pick",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RepresentationRole:FaultSticks",
+      "kind": "osdu:wks:reference-data--RepresentationRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fault Sticks",
+        "Description": "Used to represent a set of fault polylines, typically picked on vertical sections, ideally oriented perpendicular to the fault. ",
+        "Code": "FaultSticks",
+        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee."
       }
     },
     {
@@ -79,7 +105,7 @@
         "Description": "Represents fault lineaments on horizons.",
         "Code": "FaultCenterLine",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee."
       }
     },
     {
@@ -106,7 +132,7 @@
         "Description": "Closed polyline that delineates a hole in a surface",
         "Code": "InnerRing",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee."
       }
     },
     {
@@ -133,7 +159,7 @@
         "Description": "Closed polyline that delineates the extension of a surface",
         "Code": "OuterRing",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee."
       }
     },
     {
@@ -160,7 +186,7 @@
         "Description": "Polyline that is used to represent a well trajectory representation.",
         "Code": "Trajectory",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee."
       }
     },
     {
@@ -187,7 +213,7 @@
         "Description": "Used to represent non-sealed contact interpretation parts defined by a horizon/fault intersection.",
         "Code": "Contact",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee."
       }
     },
     {
@@ -214,7 +240,7 @@
         "Description": "Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection.",
         "Code": "DepositionLine",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee."
       }
     },
     {
@@ -241,7 +267,7 @@
         "Description": "Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection.",
         "Code": "ErosionLine",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee."
       }
     },
     {
@@ -268,7 +294,7 @@
         "Description": "A point that represents the apex of the structure",
         "Code": "TopOfStructure",
         "Comment": "Repsol: for Basin Modeling purpose",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee."
       }
     },
     {
@@ -295,7 +321,7 @@
         "Description": "A polyline representing the isobath of the structure's spill point",
         "Code": "StructuralClosure",
         "Comment": "Repsol: for Basin Modeling purpose",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee."
       }
     }
   ]
