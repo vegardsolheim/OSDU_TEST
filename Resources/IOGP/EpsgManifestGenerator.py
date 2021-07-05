@@ -196,12 +196,11 @@ class GeoRepository(object):
 
     @staticmethod
     def __extract_one_item(path: str, response: requests.Response):
-        j_obj = json.loads(response.text, encoding=GeoRepository.UTF8)
+        j_obj = json.loads(response.text)
         if len(j_obj) > 0:
             if 'Results' in j_obj:
                 if len(j_obj['Results']) > 0:
                     GeoRepository.__save_json(path, j_obj)
-                    j_obj = j_obj['Results'][0]
                 else:
                     j_obj = dict()
             else:
@@ -384,7 +383,6 @@ class EpsgManifestGenerator(object):
             record[key] = json.dumps(to_append)
         else:
             record[key] = value
-
 
     def __get_catalog_item_name(self, cat_id: str) -> str:
         result = 'error'
