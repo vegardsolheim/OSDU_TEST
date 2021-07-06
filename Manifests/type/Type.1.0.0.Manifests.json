@@ -1541,6 +1541,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:CellShapeType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CellShapeType",
+        "Description": "A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CellShapeType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--CellShapeType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:CollectionPurpose",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -1575,6 +1612,43 @@
           "data.Name"
         ],
         "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ColumnShapeType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ColumnShapeType",
+        "Description": "A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ColumnShapeType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ColumnShapeType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
       }
     },
     {
@@ -2805,6 +2879,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:KDirectionType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "KDirectionType",
+        "Description": "A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/KDirectionType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--KDirectionType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:LegalStatus",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -3907,6 +4018,43 @@
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
           "None"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:PillarShapeType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PillarShapeType",
+        "Description": "A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PillarShapeType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--PillarShapeType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -6635,6 +6783,70 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:GpGridRepresentation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GpGridRepresentation",
+        "Description": "General Purpose Grid. This Grid is the only one to be able to mix different grid representations (ijk, unstructured column layer, unstructured) into a single one wihtout having to use grid refinement.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GpGridRepresentation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GpGridRepresentation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GridConnectionSetRepresentation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GridConnectionSetRepresentation",
+        "Description": "A list of cell (and optionally local face) connections in a grid.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GridConnectionSetRepresentation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GridConnectionSetRepresentation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:HorizonInterpretation",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -6659,6 +6871,38 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/HorizonInterpretation.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--HorizonInterpretation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:IjkGridRepresentation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "IjkGridRepresentation",
+        "Description": "Definition of a collection of hexahedra which are organized and indexable by means of 3 (almost orthogonal) directions and called I, J and K.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/IjkGridRepresentation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--IjkGridRepresentation:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -6819,6 +7063,38 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/PPFGDataset.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--PPFGDataset:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:RockFluidOrganizationInterpretation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RockFluidOrganizationInterpretation",
+        "Description": "A collection of RockFluid unit interpretations which are part of a same organization i.e. which are inter related.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockFluidOrganizationInterpretation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -7020,6 +7296,38 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:SubRepresentation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SubRepresentation",
+        "Description": "An ordered list of indexable elements and/or indexable element pairs of existing representations",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SubRepresentation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--SubRepresentation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:TimeSeries",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -7140,6 +7448,70 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/TubularUmbilical.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--TubularUmbilical:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:UnstructuredColumnLayerGridRepresentation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "UnstructuredColumnLayerGridRepresentation",
+        "Description": "Definition of a collection of polyhedra which are only organized by column.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:UnstructuredGridRepresentation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "UnstructuredGridRepresentation",
+        "Description": "Definition of a collection of polyhedra which are not organized in any dimension.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/UnstructuredGridRepresentation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--UnstructuredGridRepresentation:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
