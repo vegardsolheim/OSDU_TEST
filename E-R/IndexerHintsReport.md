@@ -16,6 +16,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 ## abstract
 |Kind|Cumulative Name|Indexer Hint|Comment|
 |----|----|----|----|
+|&rarr; [osdu:wks:AbstractActivityParameter:1.0.0](abstract/AbstractActivityParameter.1.0.0.md)|Keys[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractAnyCrsFeatureCollection:1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md)|features[]|object (default)|FeatureCollection-like structure indexed as GeoJSON|
 |&rarr; [osdu:wks:AbstractBinGrid:1.0.0](abstract/AbstractBinGrid.1.0.0.md)|ABCDBinGridLocalCoordinates[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractBusinessRule:1.0.0](abstract/AbstractBusinessRule.1.0.0.md)|DataRuleSets[]|object (default)|-|
@@ -38,8 +39,13 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractProject:1.0.0](abstract/AbstractProject.1.0.0.md)|Personnel[]|flattened|-|
 |&rarr; [osdu:wks:AbstractProject:1.0.0](abstract/AbstractProject.1.0.0.md)|ProjectSpecifications[]|flattened|-|
 |&rarr; [osdu:wks:AbstractProject:1.0.0](abstract/AbstractProject.1.0.0.md)|ProjectStates[]|flattened|-|
+|&rarr; [osdu:wks:AbstractProjectActivity:1.0.0](abstract/AbstractProjectActivity.1.0.0.md)|Parameters[]|nested|-|
+|&rarr; [osdu:wks:AbstractProjectActivity:1.0.0](abstract/AbstractProjectActivity.1.0.0.md)|Parameters[].Keys[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractReferenceType:1.0.0](abstract/AbstractReferenceType.1.0.0.md)|NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:AbstractVectorHeaderMapping:1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md)|VectorHeaderMapping[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractWPCActivity:1.0.0](abstract/AbstractWPCActivity.1.0.0.md)|Parameters[]|nested|-|
+|&rarr; [osdu:wks:AbstractWPCActivity:1.0.0](abstract/AbstractWPCActivity.1.0.0.md)|Parameters[].Keys[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractWPCActivity:1.0.0](abstract/AbstractWPCActivity.1.0.0.md)|SoftwareSpecifications[]|flattened|-|
 |&rarr; [osdu:wks:AbstractWPCGroupType:1.0.0](abstract/AbstractWPCGroupType.1.0.0.md)|Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:AbstractWorkProductComponent:1.0.0](abstract/AbstractWorkProductComponent.1.0.0.md)|GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:AbstractWorkProductComponent:1.0.0](abstract/AbstractWorkProductComponent.1.0.0.md)|LineageAssertions[]|flattened|-|
@@ -70,6 +76,14 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 ## master-data
 |Kind|Cumulative Name|Indexer Hint|Comment|
 |----|----|----|----|
+|&rarr; [osdu:wks:master-data--ActivityTemplate:1.0.0](master-data/ActivityTemplate.1.0.0.md)|data.NameAliases[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ActivityTemplate:1.0.0](master-data/ActivityTemplate.1.0.0.md)|data.GeoContexts[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ActivityTemplate:1.0.0](master-data/ActivityTemplate.1.0.0.md)|data.Parameters[]|nested|-|
+|&rarr; [osdu:wks:master-data--ActivityTemplate:1.0.0](master-data/ActivityTemplate.1.0.0.md)|data.Parameters[].DefaultValue.Keys[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--ActivityTemplateArc:1.0.0](master-data/ActivityTemplateArc.1.0.0.md)|data.NameAliases[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ActivityTemplateArc:1.0.0](master-data/ActivityTemplateArc.1.0.0.md)|data.GeoContexts[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ActivityTemplateArc:1.0.0](master-data/ActivityTemplateArc.1.0.0.md)|data.OutputInputArcs[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--ActivityTemplateArc:1.0.0](master-data/ActivityTemplateArc.1.0.0.md)|data.ActivityArcs[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Agreement:1.0.0](master-data/Agreement.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Agreement:1.0.0](master-data/Agreement.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Agreement:1.0.0](master-data/Agreement.1.0.0.md)|data.Terms[]|object (default)|-|
@@ -77,6 +91,8 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--Basin:1.0.0](master-data/Basin.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Basin:1.0.0](master-data/Basin.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Basin:1.0.0](master-data/Basin.1.0.0.md)|data.BasinNameAliases[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--Collection:1.0.0](master-data/Collection.1.0.0.md)|data.NameAliases[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Collection:1.0.0](master-data/Collection.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Field:1.0.0](master-data/Field.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Field:1.0.0](master-data/Field.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Field:1.0.0](master-data/Field.1.0.0.md)|data.FieldNameAliases[]|object (default)|Deprecated|
@@ -165,6 +181,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--BasinType:1.0.0](reference-data/BasinType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--BinGridDefinitionMethodType:1.0.0](reference-data/BinGridDefinitionMethodType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--CalculationMethodType:1.0.0](reference-data/CalculationMethodType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--CollectionPurpose:1.0.0](reference-data/CollectionPurpose.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--CompressionMethodType:1.0.0](reference-data/CompressionMethodType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--ContractorType:1.0.0](reference-data/ContractorType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md)|data.NameAlias[]|flattened|-|
@@ -214,6 +231,8 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--PPFGCurveProbability:1.0.0](reference-data/PPFGCurveProbability.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--PPFGCurveProcessingType:1.0.0](reference-data/PPFGCurveProcessingType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--PPFGCurveTransformModelType:1.0.0](reference-data/PPFGCurveTransformModelType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--ParameterKind:1.0.0](reference-data/ParameterKind.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--ParameterRole:1.0.0](reference-data/ParameterRole.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--ParameterType:1.0.0](reference-data/ParameterType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--PetroleumSystemElementType:1.0.0](reference-data/PetroleumSystemElementType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--PlayType:1.0.0](reference-data/PlayType.1.0.0.md)|data.NameAlias[]|flattened|-|
@@ -222,6 +241,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--ProjectStateType:1.0.0](reference-data/ProjectStateType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--PropertyFieldRepresentationType:1.0.0](reference-data/PropertyFieldRepresentationType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--PropertyNameType:1.0.0](reference-data/PropertyNameType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--PropertyType:1.0.0](reference-data/PropertyType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--ProspectType:1.0.0](reference-data/ProspectType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0](reference-data/QualitativeSpatialAccuracyType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--QualityDataRule:1.0.0](reference-data/QualityDataRule.1.0.0.md)|data.NameAlias[]|flattened|-|
@@ -250,7 +270,9 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--SpatialParameterType:1.0.0](reference-data/SpatialParameterType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--StandardsOrganisation:1.0.0](reference-data/StandardsOrganisation.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--StringClass:1.0.0](reference-data/StringClass.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--SurveyToolType:1.0.0](reference-data/SurveyToolType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--TectonicSettingType:1.0.0](reference-data/TectonicSettingType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0](reference-data/TrajectoryStationPropertyType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0](reference-data/TubularAssemblyStatusType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--TubularAssemblyType:1.0.0](reference-data/TubularAssemblyType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--TubularComponentConnectionType:1.0.0](reference-data/TubularComponentConnectionType.1.0.0.md)|data.NameAlias[]|flattened|-|
@@ -283,6 +305,12 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 ## work-product-component
 |Kind|Cumulative Name|Indexer Hint|Comment|
 |----|----|----|----|
+|&rarr; [osdu:wks:work-product-component--Activity:1.0.0](work-product-component/Activity.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--Activity:1.0.0](work-product-component/Activity.1.0.0.md)|data.GeoContexts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--Activity:1.0.0](work-product-component/Activity.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--Activity:1.0.0](work-product-component/Activity.1.0.0.md)|data.Parameters[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--Activity:1.0.0](work-product-component/Activity.1.0.0.md)|data.Parameters[].Keys[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--Activity:1.0.0](work-product-component/Activity.1.0.0.md)|data.SoftwareSpecifications[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](work-product-component/DataQuality.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](work-product-component/DataQuality.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](work-product-component/DataQuality.1.0.0.md)|data.LineageAssertions[]|flattened|-|
@@ -349,3 +377,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.0.0](work-product-component/WellboreTrajectory.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.0.0](work-product-component/WellboreTrajectory.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.0.0](work-product-component/WellboreTrajectory.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.1.0](work-product-component/WellboreTrajectory.1.1.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.1.0](work-product-component/WellboreTrajectory.1.1.0.md)|data.GeoContexts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.1.0](work-product-component/WellboreTrajectory.1.1.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.1.0](work-product-component/WellboreTrajectory.1.1.0.md)|data.AvailableTrajectoryStationProperties[]|flattened|-|

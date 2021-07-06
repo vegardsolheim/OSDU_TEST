@@ -6,8 +6,9 @@
 # AbstractFile [Status: Accepted]
 The schema fragment representing single files
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFile:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractFile.1.0.0](../../Authoring/abstract/AbstractFile.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractFile.1.0.0](../../Generated/abstract/AbstractFile.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractFile.1.0.0.xlsx](../../Proposals/abstract/AbstractFile.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractFile.1.0.0.json](../../Authoring/abstract/AbstractFile.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractFile.1.0.0.json](../../Generated/abstract/AbstractFile.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

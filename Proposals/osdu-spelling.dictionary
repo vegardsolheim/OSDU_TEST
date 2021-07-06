@@ -40,6 +40,7 @@ crosslines
 crosswell
 crs
 crsid
+csv
 ct
 cts
 curation
@@ -50,6 +51,7 @@ ddmmyyyy
 deconvolution
 depositional
 deprecated
+descriptors
 discoverability
 discretisation
 discretised
@@ -181,6 +183,7 @@ prestack
 proj
 projjson
 prototyped
+pwls
 raster
 regex
 reprojected
@@ -206,6 +209,7 @@ slb
 southing
 sp
 spacings
+specialisations
 specializations
 spline
 srn
@@ -226,6 +230,7 @@ timestamp
 tl
 totco
 tr
+traceability
 transect
 trilinear
 tti
@@ -243,10 +248,12 @@ uom
 uomi
 uomid
 url
+usability
 uso
 utc
 utils
 utm
+uuid
 v
 v0
 vds

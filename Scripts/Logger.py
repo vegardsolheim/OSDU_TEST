@@ -1,6 +1,6 @@
 import os
 
-from . import Constants
+from Scripts.Constants import Constants
 
 
 class Logger(object):

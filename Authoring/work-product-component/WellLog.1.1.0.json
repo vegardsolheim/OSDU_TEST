@@ -36,13 +36,13 @@
         "TopMeasuredDepth": {
           "type": "number",
           "title": "Top Measured Depth",
-          "description": "OSDU Native Top Measured Depth of the Well Log. For non-depth sampling please use SamplingStart instead.",
+          "description": "Informational Top Measured Depth of the Well Log. Always populate SamplingStart and SamplingStop, which represents the real sampling of the WellLog, including  non-depth sampling.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "BottomMeasuredDepth": {
           "type": "number",
           "title": "Bottom Measured Depth",
-          "description": "OSDU Native Bottom Measured Depth of the Well Log. For non-depth sampling please use SamplingStop instead.",
+          "description": "Informational Bottom Measured Depth of the Well Log. Always populate SamplingStart and SamplingStop, which represents the real sampling of the WellLog, including  non-depth sampling.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "ServiceCompanyID": {
@@ -166,17 +166,17 @@
               },
               "TopDepth": {
                 "type": "number",
-                "description": "DEPRECATED: use data.TopDepth instead. Top Depth",
+                "description": "DEPRECATED: populate data.SamplingStart or data.SamplingStop instead, for informational purposes data.TopMeasuredDepth. SamplingStart and SamplingStop support other domains than depth.",
                 "x-osdu-frame-of-reference": "UOM_via_property:DepthUnit"
               },
               "BaseDepth": {
                 "type": "number",
-                "description": "DEPRECATED: use data.BaseDepth instead. Base Depth",
+                "description": "DEPRECATED: populate data.SamplingStart or data.SamplingStop instead, for informational purposes data.BottomMeasuredDepth. SamplingStart and SamplingStop support other domains than depth.",
                 "x-osdu-frame-of-reference": "UOM_via_property:DepthUnit"
               },
               "DepthUnit": {
                 "type": "string",
-                "description": "DEPRECATED: use data.ReferenceUnitID instead. Unit of Measure for Top and Base depth",
+                "description": "DEPRECATED: use the meta[] to specify the sampling UnitOfMeasure (AbstractMetaItem of kind \"Unit\"; propertyNames[\"TopMeasuredDepth\", \"BottomMeasuredDepth\"]). Originally: Unit of Measure for Top and Base depth.",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "CurveUnit": {

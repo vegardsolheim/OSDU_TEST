@@ -8,9 +8,9 @@ Used to describe the type of vertical measurements.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VerticalMeasurementType:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Authoring Schema VerticalMeasurementType.1.0.0](../../Authoring/reference-data/VerticalMeasurementType.1.0.0.json)
-* Link to &rarr; [Generated Schema VerticalMeasurementType.1.0.0](../../Generated/reference-data/VerticalMeasurementType.1.0.0.json)
-* Link to &rarr; [Example Record VerticalMeasurementType.1.0.0](../../Examples/reference-data/VerticalMeasurementType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema VerticalMeasurementType.1.0.0.json](../../Authoring/reference-data/VerticalMeasurementType.1.0.0.json)
+* Link to &rarr; [Generated Schema VerticalMeasurementType.1.0.0.json](../../Generated/reference-data/VerticalMeasurementType.1.0.0.json)
+* Link to &rarr; [Example Record VerticalMeasurementType.1.0.0.json](../../Examples/reference-data/VerticalMeasurementType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -36,7 +36,7 @@ Used to describe the type of vertical measurements.
 |modifyUser| |string|optional|Resource Object Version Creation User Reference|The user reference, which created this version of this resource object. Set by the System.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|some-user@some-company-cloud.com|
 |_ancestry_|_[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)_|_object_|_optional_|_Parent List_|_The links to data, which constitute the inputs. Fragment Description: A list of entity IDs in the data ecosystem, which act as legal parents to the current entity. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |ancestry.parents[]|[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)|string|optional|Parents|An array of none, one or many entity references in the data ecosystem, which identify the source of data in the legal sense. In contract to other relationships, the source record version is required. Example: the 'parents' will be queried when e.g. the subscription of source data services is terminated; access to the derivatives is also terminated.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
-|_meta[]_|_[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_Frame of Reference Meta Data Item_|_The Frame of Reference meta data section linking the named properties to self-contained definitions._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_meta[]_|_[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_Frame of Reference Meta Data Item_|_The Frame of Reference meta data section linking the named properties to self-contained definitions. Fragment Description: A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -54,7 +54,7 @@ Used to describe the type of vertical measurements.
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].EffectiveDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].TerminationDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|~~data.ID~~|~~[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)~~|~~string~~|~~optional~~|~~Id~~|~~DEPRECATED: replaced by system property 'id'. Previously: Surrogate key to uniquely identify an instance in a domain list.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+|data.ID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|External Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InactiveIndicator|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|boolean|optional|Inactive Indicator|By default reference values are considered as 'active'. An absent 'InactiveIndicator' property value means the reference value is in active use. When 'InactiveIndicator' is set true the reverence value is no longer in use and should no longer be offered as a choice.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Description|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Description|The text which describes a NAME TYPE in detail.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Code|The abbreviation or mnemonic for a reference type if defined. Example: WELL and WLBR.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|0|(No example)|
@@ -72,26 +72,41 @@ Used to describe the type of vertical measurements.
 Status: Published
 
 
-|Name|AliasName|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|-----|
-|Arbitrary Point|-|Position measured from an arbitrary point |AP|OSDU|
-|Casing Flange|-|Position on along wellbore corresponding to well head&#x27;s casing flange.|CF|OSDU|
-|Crown Valve|-|Also known as a swab valve. This is the uppermost valve on the vertical bore of the christmas tree above the flowing outlet, and is sometimes used as a reference point for wellbore measurements.|CV|OSDU|
-|Drill Floor|-|Position on along wellbore corresponding to rig&#x27;s drill floor.|DF|OSDU|
-|Ellipsoid Surface|-|Position on along wellbore corresponding to geodetic vertical origin.|ES|OSDU|
-|Fluid Contact Surface|-|Position on along wellbore corresponding to top of fluid in wellbore.|FCS|OSDU|
-|Ground Level|-|Position on along wellbore corresponding to onshore surface of ground.|GR|OSDU|
-|Kelly Bushing|-|Position on along wellbore corresponding to rig&#x27;s kelly bushing.|KB|OSDU|
-|Kick Off Point|-|Position on along wellbore corresponding to intersection with parent wellbore.|KOP|OSDU|
-|Lowest Astronomical Tide|-|Position on along wellbore corresponding to average low tide sea level.|LAT|OSDU|
-|Mean Sea Level|-|Position on along wellbore corresponding to mean local sea level.|MSL|OSDU|
-|Mudline|-|Position on along wellbore corresponding to seabed.|MLS|OSDU|
-|Plug Back Depth|-|The depth of the point the well was plugged back to when setting the casing or completing the well. [Source:PPDM]|PBD|OSDU|
-|Rotary Table|-|Position on along wellbore corresponding to rig&#x27;s rotary table.|RT|OSDU|
-|Seismic Reference Datum|-|The elevation where seismic travel time zero is located. Usually a planar surface to which corrections are made and on which sources and receivers are assumed to lie to minimize the effects of topography and near-surface zones of low velocity.|SRD|OSDU|
-|Total Depth|-|Total Depth|TD|OSDU|
-|Tubing Head|-|Position on along wellbore corresponding to well head&#x27;s tubing flange.|TH|OSDU|
-|Zero Depth Point|Survey Datum, Well Reference Point, WRP|The reference for along hole distance and local depth, where they equal zero (measured depth, as well as other types of (corrected) along hole distance). Vertical error propagation starts at the ZDP. Examples are Drill Floor (DF), Kelly Bushing (KB). ZDP is rig-dependent. Also known as Survey Datum in Wells community and Well Reference Point in the Data Management community.|ZDP|OSDU|
+|Name|AliasName|Description|Code|AttributionAuthority|Comment (COMPANY: insert comment)|State|
+|-----|-----|-----|-----|-----|-----|-----|
+|Arbitrary Point|-|Position measured from an arbitrary point |AP|OSDU|-|-|
+|Braden Head Spool|-|The function of the installed braden head on a well serving as origin for position measurements along a wellbore.|BH|SDU|-|-|
+|Casing Flange|-|Position along wellbore corresponding to well head&#x27;s casing flange.|CF|OSDU|-|-|
+|Casing Head Spool|-|The function of the installed casing head on a well serving as origin for position measurements along a wellbore.|CH|SDU|-|-|
+|Center Line Braden Head Outlet|-|Center line braden head outlet.|CB|SDU|-|-|
+|Conductor|-|The point where the wellbore meets the conductor.|CO|SDU|-|-|
+|Crown Valve|-|Also known as a swab valve. This is the uppermost valve on the vertical bore of the christmas tree above the flowing outlet, and is sometimes used as a reference point for wellbore measurements.|CV|OSDU|-|-|
+|Drill Floor|-|Position along wellbore corresponding to rig&#x27;s drill floor.|DF|OSDU|-|-|
+|Drilling Floor Mat|-|The point where the wellbore meets the drilling floor mat.|MT|SDU|-|-|
+|Ellipsoid Surface|-|Position along wellbore corresponding to geodetic vertical origin.|ES|OSDU|-|-|
+|Estimated Elevation|-|A wellbore with a depth reference point of type EST tells that there exists a common depth reference mark/point on the casing hardware of the well, to which measured depth values in the wellbore can be zero-ed.  The  height of that depth reference mark, above the regional datum,  is however not exactly known, but a good estimate is given.|EST|SDU|-|-|
+|Fluid Contact Surface|-|Position along wellbore corresponding to top of fluid in wellbore.|FCS|OSDU|-|-|
+|Ground Level|-|The earth&#x27;s surface where the drillstring enters the ground. This reference point is not appropriate for an offshore well.|GL|SDU|Duplicate|Skip|
+|Ground Level|GL, GRL|Position along wellbore corresponding to onshore surface of ground.|GR|OSDU|-|-|
+|Ground Mat|-|The function of the installed ground mat for the drilling rig serving as origin for position measurements along a wellbore.|GM|SDU|-|-|
+|Kelly Bushing|-|Position along wellbore corresponding to rig&#x27;s kelly bushing.|KB|OSDU|-|-|
+|Kick Off Point|-|KOP: Position along a wellbore where directional drilling operations begin in order to deviate the wellbore. These operations may result in a deviated portion of a single wellbore (such as vertical transitioning to lateral), or they may result in a new side-track wellbore. In the case that a side-track is created, KOP is captured on the parent wellbore, and a separate vertical measurement, Tie-In Point (TIP) is captured on the side-track Wellbore record.|KOP|OSDU|-|-|
+|Lowest Astronomical Tide|-|Position along wellbore corresponding to average low tide sea level.|LAT|OSDU|-|-|
+|Mean Sea Level|-|Position along wellbore corresponding to mean local sea level.|MSL|OSDU|-|-|
+|Mudline|-|Position along wellbore corresponding to seabed.|MLS|OSDU|-|-|
+|Pipe Top|-|The top of the wellbore pipe.|PT|SDU|-|-|
+|Plug Back Depth|-|The depth of the point the well was plugged back to when setting the casing or completing the well. [Source:PPDM]|PBD|OSDU|-|-|
+|Rig Bracing|-|Point in wellbore where the wellbore meets the rig bracing.|BR|SDU|-|-|
+|Rig Floor|-|The point where the wellbore meets the rig floor.|RF|SDU|-|-|
+|Rotary Bushing|-|The point where the wellbore meets the rig bracing.|RB|SDU|-|-|
+|Rotary Table|-|Position along wellbore corresponding to rig&#x27;s rotary table.|RT|OSDU|-|-|
+|Sea Floor|-|The point in a wellbore where the wellbore intersects the sea floor. This is sometimes used as a reference point for wellbore measurements.|SF|SDU|-|-|
+|Seismic Reference Datum|-|The elevation where seismic travel time zero is located. Usually a planar surface to which corrections are made and on which sources and receivers are assumed to lie to minimize the effects of topography and near-surface zones of low velocity.|SRD|OSDU|-|-|
+|Tie In Point|-|TIP: Position along the side-tracked wellbore where the side-tracked wellbore ties into its parent wellbore. A separate vertical measurement, Kick Off Point (KOP), is recorded on the parent wellbore.|TIP|OSDU|-|-|
+|Top Bottom Flange|-|The top point of the bottom flange.|TBF|SDU|-|-|
+|Top Cellar|-|Depth Reference point for an onshore wellbore where the top cellar surface intersects the wellbore. |TC|SDU|-|-|
+|Total Depth|-|Total Depth|TD|OSDU|-|-|
+|Tubing Head|-|Position along wellbore corresponding to well head&#x27;s tubing flange.|TH|OSDU|-|-|
 
 
  
@@ -103,8 +118,7 @@ Status: Published
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalMeasurementTypeID | one |
-| Referred to by | [AbstractFacilityVerticalMeasurement.1.1.0](../abstract/AbstractFacilityVerticalMeasurement.1.1.0.md) | VerticalMeasurementTypeID | one |
-| Referred to by | [AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) | VerticalMeasurementTypeID | one |
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | VerticalMeasurementTypeID | one |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | VerticalMeasurementTypeID | one |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | VerticalMeasurementTypeID | one |

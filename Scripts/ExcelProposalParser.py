@@ -21,6 +21,7 @@ class ExcelProposalParser(object):
         self.spell = spell_checker
         self.parse_all = parse_all
         self.current_workbook = ''
+        self.current_xlsx = ''
         self.schema = dict()
         self.array_prp = None
         self.rework = dict()
@@ -49,6 +50,7 @@ class ExcelProposalParser(object):
         if not os.path.isfile(file):  # moved file
             return
         self.current_workbook = os.path.basename(file)
+        self.current_xlsx = file
         self.is_side_car = False  # reset
         print('Working with {}'.format(self.current_workbook))
         self.group_type = os.path.basename(os.path.dirname(file))
@@ -90,10 +92,23 @@ class ExcelProposalParser(object):
         self.patch = versions[2]
         self.context = 'workbook {}; sheet {}'.format(self.current_workbook, self.pps.sheet.title)
         if self.__create_schema():
+            self.__validate_name_consistency(self.pps.authoring)
             Utility.save_json(self.schema, self.pps.authoring)
         else:
             Logger.log_error_or_warning(
                 'Error: workbook {} has not been saved with computed cells.'.format(self.current_workbook))
+
+    def __validate_name_consistency(self, authoring_path: str):
+        e_xls = os.path.basename(self.current_xlsx)[:-5]
+        e_jsn = os.path.basename(authoring_path)[:-5]
+        g_xls = os.path.basename(os.path.dirname(self.current_xlsx))
+        g_jsn = os.path.basename(os.path.dirname(authoring_path))
+        if e_xls != e_jsn:
+            Logger.log_error_or_warning('Warning: Mismatch in name {}.xlsx versus {}.json'
+                                        ' .'.format(e_xls, e_jsn))
+        if g_xls != g_jsn:
+            Logger.log_error_or_warning('Warning: Mismatch in group-type/folder {} ({}.xlsx) versus {} ({}.json)'
+                                        ' .'.format(g_xls, e_xls, g_jsn, e_jsn))
 
     def __fix_un_versioned_references(self):
         latest_version = dict()
@@ -411,6 +426,7 @@ class ExcelProposalParser(object):
 class ProposalRecord(object):
     def __init__(self, prp: dict, inclusion_validator, spell: OsduSpellChecker, context: str):
         self.spell = spell
+        self.default = None
         self.inclusion_validator = inclusion_validator
         self.prp = prp
         self.title = self.__set_string(ProposalConstants.HDR_PRP_TIT)
@@ -458,7 +474,8 @@ class ProposalRecord(object):
                 js = json.loads(self.example)
                 if isinstance(js, dict):
                     self.pattern = js.get(Constants.PATTERN)
-                    if self.pattern is not None:  # only then change example
+                    self.default = js.get(Constants.DEFAULT)
+                    if self.pattern is not None or self.default is not None:  # only then change example
                         self.example = js.get(Constants.EXAMPLE)
                     else:
                         self.example = js
@@ -559,6 +576,8 @@ class ProposalRecord(object):
             self.__example_or_enum(prp_dict)
         if self.pattern is not None:
             prp_dict[Constants.PATTERN] = self.pattern
+        if self.default is not None:
+            prp_dict[Constants.DEFAULT] = self.default
         derived = self.__is_derived_value_for_schema_definition()
         if derived is not None:
             prp_dict[Constants.OSDU_DERIVED_TAG] = derived
@@ -595,7 +614,7 @@ class ProposalRecord(object):
                 return
             elif typ != Constants.STRING:  # PersistableReference strings must stay string!
                 try:
-                    example = json.loads(self.example, encoding=Constants.UTF8)
+                    example = json.loads(self.example)
                 except Exception:
                     example = self.example  # keep unchanged
         prp_dict[Constants.EXAMPLE] = example
