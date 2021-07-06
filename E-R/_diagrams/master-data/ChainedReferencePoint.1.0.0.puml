@@ -152,6 +152,8 @@ class "ChainedReferencePoint" <<master-data>>
    "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   "WellboreTrajectory" --> "*" "UnitOfMeasure" : "AvailableTrajectoryStationProperties.StationPropertyUnitID"
+   "WellboreTrajectory" --> "1" "Organisation" : "CompanyID"
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
    "AbstractFacilityVerticalMeasurement" *-- "1" "AbstractChainedReferencePoint" : "ReferencePoint"
    class "ChainedReferencePoint" <<master-data>>

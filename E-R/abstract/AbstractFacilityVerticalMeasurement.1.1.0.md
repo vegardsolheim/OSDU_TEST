@@ -6,8 +6,9 @@
 # AbstractFacilityVerticalMeasurement [Status: Pending]
 A location along a wellbore, _usually_ associated with some aspect of the drilling of the wellbore, but not with any intersecting _subsurface_ natural surfaces.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilityVerticalMeasurement:1.1.0`
-* Link to &rarr; [Authoring Schema AbstractFacilityVerticalMeasurement.1.1.0](../../Authoring/abstract/AbstractFacilityVerticalMeasurement.1.1.0.json)
-* Link to &rarr; [Generated Schema AbstractFacilityVerticalMeasurement.1.1.0](../../Generated/abstract/AbstractFacilityVerticalMeasurement.1.1.0.json)
+* Link to &rarr; [Proposal workbook AbstractFacilityVerticalMeasurement.1.1.0.xlsx](../../Proposals/abstract/AbstractFacilityVerticalMeasurement.1.1.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractFacilityVerticalMeasurement.1.1.0.json](../../Authoring/abstract/AbstractFacilityVerticalMeasurement.1.1.0.json)
+* Link to &rarr; [Generated Schema AbstractFacilityVerticalMeasurement.1.1.0.json](../../Generated/abstract/AbstractFacilityVerticalMeasurement.1.1.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

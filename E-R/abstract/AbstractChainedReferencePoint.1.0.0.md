@@ -6,8 +6,9 @@
 # AbstractChainedReferencePoint [Status: Pending]
 Offset to a reference point.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractChainedReferencePoint:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractChainedReferencePoint.1.0.0](../../Authoring/abstract/AbstractChainedReferencePoint.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractChainedReferencePoint.1.0.0](../../Generated/abstract/AbstractChainedReferencePoint.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractChainedReferencePoint.1.0.0.xlsx](../../Proposals/abstract/AbstractChainedReferencePoint.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractChainedReferencePoint.1.0.0.json](../../Authoring/abstract/AbstractChainedReferencePoint.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractChainedReferencePoint.1.0.0.json](../../Generated/abstract/AbstractChainedReferencePoint.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

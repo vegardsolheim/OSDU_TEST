@@ -7,10 +7,10 @@
 A vertical (optionally horizontal) offset to a reference point, which itself can be a ChainedReferencePoint. It is the expectation that the chain if references eventually ends in an absolute CoordinateReferenceSystem, a VerticalCRS or 2D or 3D CRS. During ingestion it may not be possible to resolve an absolute reference, which has the consequence that the data using the reference cannot be placed.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ChainedReferencePoint:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema ChainedReferencePoint.1.0.0](../../Authoring/master-data/ChainedReferencePoint.1.0.0.json)
-* Link to &rarr; [Generated Schema ChainedReferencePoint.1.0.0](../../Generated/master-data/ChainedReferencePoint.1.0.0.json)
-* Link to &rarr; [Example Record ChainedReferencePoint.1.0.0](../../Examples/master-data/ChainedReferencePoint.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Standalone Reference Points](../../Examples/WorkedExamples/ReferencePoint/README.md)
+* Link to &rarr; [Proposal workbook ChainedReferencePoint.1.0.0.xlsx](../../Proposals/master-data/ChainedReferencePoint.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema ChainedReferencePoint.1.0.0.json](../../Authoring/master-data/ChainedReferencePoint.1.0.0.json)
+* Link to &rarr; [Generated Schema ChainedReferencePoint.1.0.0.json](../../Generated/master-data/ChainedReferencePoint.1.0.0.json)
+* Link to &rarr; [Example Record ChainedReferencePoint.1.0.0.json](../../Examples/master-data/ChainedReferencePoint.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -36,7 +36,7 @@ A vertical (optionally horizontal) offset to a reference point, which itself can
 |modifyUser| |string|optional|Resource Object Version Creation User Reference|The user reference, which created this version of this resource object. Set by the System.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|some-user@some-company-cloud.com|
 |_ancestry_|_[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)_|_object_|_optional_|_Parent List_|_The links to data, which constitute the inputs. Fragment Description: A list of entity IDs in the data ecosystem, which act as legal parents to the current entity. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |ancestry.parents[]|[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)|string|optional|Parents|An array of none, one or many entity references in the data ecosystem, which identify the source of data in the legal sense. In contract to other relationships, the source record version is required. Example: the 'parents' will be queried when e.g. the subscription of source data services is terminated; access to the derivatives is also terminated.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
-|_meta[]_|_[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_Frame of Reference Meta Data Item_|_The Frame of Reference meta data section linking the named properties to self-contained definitions._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_meta[]_|_[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_Frame of Reference Meta Data Item_|_The Frame of Reference meta data section linking the named properties to self-contained definitions. Fragment Description: A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -71,6 +71,7 @@ A vertical (optionally horizontal) offset to a reference point, which itself can
 |-----|-----|-----|-----|
 | Referred to by | [AbstractChainedReferencePoint.1.0.0](../abstract/AbstractChainedReferencePoint.1.0.0.md) | ReferencePointID | one |
 | Referred to by | [AbstractChainedReferencePoint.1.0.0](../abstract/AbstractChainedReferencePoint.1.0.0.md) | ReferencePointID | one |
+| Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
