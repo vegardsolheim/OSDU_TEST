@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# ContactRoleType [Status: NOT APPROVED!]
+# ContactRoleType [Status: Pending]
 Missing description for ContactRoleType
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ContactRoleType:1.0.0`
 * Governance Authorities: Energistics

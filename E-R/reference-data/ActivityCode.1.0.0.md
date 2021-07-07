@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# ActivityCode [Status: NOT APPROVED!]
-Proposed reference values: Well Construction and Intevention (for L1), Construct well (for L2), Intervene well (for L2), …
+# ActivityCode [Status: Accepted]
+ActivityCode for Well Construction and Intevention (for L1), Construct well (for L2), Intervene well (for L2), …
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ActivityCode:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED

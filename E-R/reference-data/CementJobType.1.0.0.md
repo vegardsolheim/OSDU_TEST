@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# CementJobType [Status: NOT APPROVED!]
+# CementJobType [Status: Accepted]
 A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementJobType:1.0.0`
 * Governance Authorities: osdu

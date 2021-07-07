@@ -99,11 +99,8 @@ class "CasingDesign" <<master-data>>
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
    abstract class "AbstractFeatureCollection" <<abstract>>
    "CasingDesign" *-- "1" "AbstractMaster" : "allOf"
-   class "HoleSection" <<master-data>>
-   "CasingDesign" --> "1" "HoleSection" : "HoleSectionID"
-   "HoleSection" *-- "1" "AbstractMaster" : "allOf"
    class "Wellbore" <<master-data>>
-   "HoleSection" --> "1" "Wellbore" : "WellboreID"
+   "CasingDesign" --> "1" "Wellbore" : "WellboreID"
    "Wellbore" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractFacility" <<abstract>>
    "Wellbore" *-- "1" "AbstractFacility" : "allOf"
@@ -168,6 +165,10 @@ class "CasingDesign" <<master-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   class "HoleSection" <<master-data>>
+   "CasingDesign" --> "1" "HoleSection" : "HoleSectionID"
+   "HoleSection" *-- "1" "AbstractMaster" : "allOf"
+   "HoleSection" --> "1" "Wellbore" : "WellboreID"
    class "TubularAssembly" <<work-product-component>>
    "CasingDesign" --> "1" "TubularAssembly" : "TubularID"
    "TubularAssembly" *-- "1" "AbstractWPCGroupType" : "allOf"

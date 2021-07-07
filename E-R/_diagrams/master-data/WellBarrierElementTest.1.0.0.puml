@@ -213,6 +213,7 @@ class "WellBarrierElementTest" <<master-data>>
    class "GeometricTargetSet" <<master-data>>
    "WellPlanningWellbore" --> "1" "GeometricTargetSet" : "TargetID"
    "GeometricTargetSet" *-- "1" "AbstractMaster" : "allOf"
+   "GeometricTargetSet" --> "1" "Wellbore" : "WellboreID"
    "GeometricTargetSet" *-- "*" "AbstractSpatialLocation" : "Targets.Location"
    class "TargetShape" <<reference-data>>
    "GeometricTargetSet" --> "*" "TargetShape" : "Targets.Geometry.Shape"

@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# ConsequenceCategoryType [Status: NOT APPROVED!]
+# ConsequenceCategoryType [Status: Pending]
 Missing description for ConsequenceCategoryType
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ConsequenceCategoryType:1.0.0`
 * Governance Authorities: osdu

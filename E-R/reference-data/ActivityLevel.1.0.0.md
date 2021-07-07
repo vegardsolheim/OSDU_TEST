@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# ActivityLevel [Status: NOT APPROVED!]
+# ActivityLevel [Status: Accepted]
 Proposed reference values: L1, L2, L3, L4, L5, L6
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ActivityLevel:1.0.0`
 * Governance Authorities: osdu
@@ -63,6 +63,26 @@ Proposed reference values: L1, L2, L3, L4, L5, L6
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for ActivityLevel.1.0.0
+
+
+Status: Authoring
+
+
+|Code|
+|-----|
+|L1|
+|L2|
+|L3|
+|L4|
+|L5|
+|L6|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

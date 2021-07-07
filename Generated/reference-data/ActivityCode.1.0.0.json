@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--ActivityCode:1.0.0",
   "title": "ActivityCode",
-  "description": "Proposed reference values: Well Construction and Intevention (for L1), Construct well (for L2), Intervene well (for L2), \u2026",
+  "description": "ActivityCode for Well Construction and Intevention (for L1), Construct well (for L2), Intervene well (for L2), \u2026",
   "type": "object",
   "properties": {
     "id": {
@@ -117,7 +117,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "FIXED",
   "x-osdu-governance-authorities": [
     "osdu"

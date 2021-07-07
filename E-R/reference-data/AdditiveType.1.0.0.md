@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# AdditiveType [Status: NOT APPROVED!]
+# AdditiveType [Status: Pending]
 Missing description for AdditiveType
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AdditiveType:1.0.0`
 * Governance Authorities: osdu
