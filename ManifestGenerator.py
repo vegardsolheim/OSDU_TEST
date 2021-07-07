@@ -59,7 +59,8 @@ class Constants(object):
     UTF8 = 'utf-8'
     # exclusions
     EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State']
-    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx']
+    EXCEPTION_WORKBOOKS = ['UnitOfMeasureConfiguration.1.0.0.xlsx']
+    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx', *EXCEPTION_WORKBOOKS]
     #
     CODE = 'Code'
     NAME = 'Name'
@@ -392,9 +393,13 @@ class ManifestGenerator(object):
 
     def process(self):
         for key, data in self.data.items():
-            if not self.__process_this_one(key):
-                continue
             d, folder = self.__get_folder_and_record(data)
+            if not self.__process_this_one(key):
+                if d is None or folder is None:
+                    continue
+                m_file = self.__determine_manifest_path(key)
+                d[Constants.MANIFEST] = m_file
+                continue
             if d and Constants.PATH in d:
                 print('Reading {}...'.format(os.path.basename(d[Constants.PATH])))
                 path = d[Constants.PATH]
@@ -403,22 +408,28 @@ class ManifestGenerator(object):
                     self.entity = reader.entity
                     Constants.CURRENT_ENTITY = reader.entity
                     Constants.SPELL.context = reader.entity
-                    fn = '{}{}'.format(reader.entity, Constants.JSON)
-                    versioned_type = self.__kind_fragment_from_file_name(reader.entity)
-                    full_type = '{}{}{}'.format(Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR, versioned_type)
-                    gov = self.type_catalog.governance_model(full_type)
-                    m_file = os.path.join(Constants.MANIFESTS, Constants.REF_DATA, gov, fn)
+                    m_file = self.__determine_manifest_path(reader.entity)
                     self.__create_manifest_records(reader, m_file, d[Constants.SHA])
                     print('Generated {}.'.format(os.path.basename(m_file)))
                     d[Constants.MANIFEST] = m_file
                 else:
                     print('No manifest created - empty workbook.')
 
+    def __determine_manifest_path(self, versioned_entity: str) -> str:
+        fn = '{}{}'.format(versioned_entity.replace(ManifestGenerator.XLSX_EXTENSION, ''), Constants.JSON)
+        versioned_type = self.__kind_fragment_from_file_name(versioned_entity)
+        full_type = '{}{}{}'.format(Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR, versioned_type)
+        gov = self.type_catalog.governance_model(full_type)
+        m_file = os.path.join(Constants.MANIFESTS, Constants.REF_DATA, gov, fn)
+        return m_file
+
     def __process_this_one(self, ref_value_workbook: str) -> bool:
         if self.to_process is None:
-            return True
-        t = ref_value_workbook.replace(self.XLSX_EXTENSION, '')
-        return t in self.to_process
+            return ref_value_workbook not in Constants.EXCEPTION_WORKBOOKS
+        if ref_value_workbook not in Constants.EXCEPTION_WORKBOOKS:
+            t = ref_value_workbook.replace(self.XLSX_EXTENSION, '')
+            return t in self.to_process
+        return False
 
     def __create_manifest_records(self, reader: WorkbookReader, file_path: str, sha: str):
         records = list()
@@ -748,6 +759,15 @@ class GitScanner(object):
                     data[folder][Constants.SHA] = 'No SHA yet'
                 data[folder][Constants.PATH] = _path
                 self.data[workbook] = data
+            elif folder and workbook and workbook in Constants.EXCEPTION_WORKBOOKS:
+                data = self.data.get(workbook, dict())
+                data[folder] = dict()
+                data[folder][Constants.DATE] = '-'
+                data[folder][Constants.SHA] = 'No content in workbook'
+                data[folder][Constants.COMMIT] = 'Content only in manifest'
+                data[folder][Constants.PATH] = _path
+                self.data[workbook] = data
+
         print('\nFinished scanning the repository.\n')
 
     @staticmethod
