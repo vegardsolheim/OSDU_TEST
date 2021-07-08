@@ -99,6 +99,14 @@ class Constants(object):
                                      Constants.ISO_3166_ALPHA_2_CODE_VALUE, Constants.LEGAL_TAG_VALUE]
         Constants.SPELL = OsduSpellChecker()
 
+    @staticmethod
+    def load_json(file_path: str):
+        result = None
+        if os.path.isfile(file_path):
+            with open(file_path, "r", encoding=Constants.UTF8) as text_file:
+                result = json.load(text_file)
+        return result
+
 
 class Logger(object):
     SPELLING = list()
@@ -208,8 +216,7 @@ class TypeCatalog(object):
     def __init__(self):
         root = os.path.abspath(os.path.dirname(__file__))
         path = os.path.join(root, Constants.MANIFESTS, self.TYPE, self.FILE_MANIFEST + Constants.JSON)
-        with open(path, "r", encoding=Constants.UTF8) as text_file:
-            types = json.load(text_file)
+        types = Constants.load_json(path)
         self.__types = self.__read(types.get('ReferenceData', list()))
 
     @staticmethod
@@ -316,7 +323,7 @@ class ReferenceCatalogs(object):
             ct = catalog.split('.')[-1][:-2]
             if ct in ReferenceCatalogs.FILES:
                 if ct not in ReferenceCatalogs.OTHER_CATALOGS:
-                    ReferenceCatalogs.OTHER_CATALOGS[ct] = ReferenceCatalogs.__load_manifest(
+                    ReferenceCatalogs.OTHER_CATALOGS[ct] = ReferenceCatalogs.load_manifest_records(
                         ReferenceCatalogs.FILES[ct])
                 identity = ReferenceCatalogs.__look_up(ReferenceCatalogs.OTHER_CATALOGS[ct], value)
                 if identity != '':
@@ -333,11 +340,10 @@ class ReferenceCatalogs(object):
         return result
 
     @staticmethod
-    def __load_manifest(path: str):
+    def load_manifest_records(path: str):
         if os.path.isfile(path):
             try:
-                with open(path, "r", encoding=Constants.UTF8) as text_file:
-                    j_obj = json.load(text_file)
+                j_obj = Constants.load_json(path)
                 records = j_obj.get('ReferenceData')
                 return records
             except json.decoder.JSONDecodeError as err:
@@ -421,6 +427,7 @@ class ManifestGenerator(object):
         return t in self.to_process
 
     def __create_manifest_records(self, reader: WorkbookReader, file_path: str, sha: str):
+        previous_records = self.__read_previous_manifest_records(file_path)
         records = list()
         ids = list()
         n = 2
@@ -431,13 +438,19 @@ class ManifestGenerator(object):
             if identity is not None:
                 data, add_me = self.__create_data_block(row)
                 if add_me:
-                    records.append(self.__create_manifest_record(reader.entity, identity, data, reader.path, sha))
+                    new_record = self.__create_manifest_record(reader.entity, identity, data, reader.path, sha)
+                    new_record = self.__check_record_for_change(previous_records, new_record)
+                    records.append(new_record)
                     if identity in ids:
                         Logger.log_error_or_warning('Error: duplicate id: {}'.format(identity))
                     else:
                         ids.append(identity)
         records = self.__swap_placeholders(records)
         self.__save_json(file_path, {'kind': self.MANIFEST_KIND, 'ReferenceData': records})
+
+    @staticmethod
+    def __read_previous_manifest_records(file_path: str) -> list:
+        return ReferenceCatalogs.load_manifest_records(file_path)
 
     @staticmethod
     def __create_data_block(row: dict) -> Tuple[dict, bool]:
@@ -712,6 +725,43 @@ class ManifestGenerator(object):
             if tag != swap:
                 serialized = serialized.replace(tag, swap)
         return json.loads(serialized)
+
+    @staticmethod
+    def __check_record_for_change(previous_records: list, new_record: dict) -> dict:
+        result = new_record
+        rid = new_record.get('id')
+        for record in previous_records:
+            if rid == record.get('id', ''):
+                same = ManifestGenerator.__compare_records(new_record, record)
+                if same:
+                    return record
+        return result
+
+    @staticmethod
+    def __compare_records(new_record, old_record):
+        if isinstance(new_record, dict) and isinstance(old_record, dict):
+            for key, value in new_record.items():
+                if key == 'Source':
+                    continue
+                if not ManifestGenerator.__compare_records(value, old_record.get(key)):
+                    return False
+            return True
+        elif isinstance(new_record, list) and isinstance(old_record, list):
+            if len(new_record) != len(old_record):
+                return False
+            else:
+                for i in range(len(new_record)):
+                    if not ManifestGenerator.__compare_records(new_record[i], old_record[i]):
+                        return False
+                return True
+        elif isinstance(new_record, str) and isinstance(old_record, str):
+            return new_record == old_record
+        elif isinstance(new_record, int) and isinstance(old_record, int):
+            return new_record == old_record
+        elif isinstance(new_record, float) and isinstance(old_record, float):
+            return new_record == old_record
+        else:
+            return False
 
 
 class GitScanner(object):
