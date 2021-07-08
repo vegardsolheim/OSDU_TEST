@@ -71,4 +71,10 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
       [`osdu:wks:master-data--Collection:1.0.0`](../E-R/master-data/Collection.1.0.0.md).
    1. The collection purpose or intent is classified by a new reference value type
       [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../E-R/reference-data/CollectionPurpose.1.0.0.md).
-      
+1. **UnitOfMeasureConfiguration** <br>
+   A new LOCAL reference value type holding UnitOfMeasure and numeric presentation details - mainly for applications.
+   It allows defaulting, customizations and personalization (this is driven by application logic of course) and
+   a common persistence mechanism.        See
+   [`osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0`](../E-R/reference-data/UnitOfMeasureConfiguration.1.0.0.md).
+
+   
