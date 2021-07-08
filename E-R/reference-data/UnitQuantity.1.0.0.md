@@ -197,6 +197,7 @@ Status: Published
 | Referred to by | [ParameterType.1.0.0](ParameterType.1.0.0.md) | QuantityTypeID | one |
 | Referred to by | [PropertyType.1.0.0](PropertyType.1.0.0.md) | UnitQuantityID | one |
 | Referred to by | [UnitOfMeasure.1.0.0](UnitOfMeasure.1.0.0.md) | UnitQuantityID | one |
+| Referred to by | [UnitOfMeasureConfiguration.1.0.0](UnitOfMeasureConfiguration.1.0.0.md) | Configurations.UnitQuantityID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
