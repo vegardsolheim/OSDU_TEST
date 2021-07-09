@@ -13,10 +13,11 @@ The file will be uploaded and OSDU ingestion will be started (and data will be r
 
 1.	A RESQMLTM 2.0.1 file is uploaded to the cloud (FirstStructuralModel.epc and FirstStructuralModel.hdf5)
 2.	RESQML Workflow ingestion is launched through AirFlow DAG, generating a Manifest. The Manifest contains different part:
-•	Datasets to represent .hdf5 + .epc
-•	MasterData for high-level reservoir description
-•	WP: one work product 
-•	WPCs: one work product component per .xml file in the .epc file (might be up to 100 based on the number of faults and horizons in the model)
+- Datasets to represent .hdf5 + .epc
+- MasterData for high-level reservoir description
+- WP: one work product 
+- WPCs: one work product component per .xml file in the .epc file (might be up to 100 based on the number of faults and horizons in the model)
+
    
 
 
