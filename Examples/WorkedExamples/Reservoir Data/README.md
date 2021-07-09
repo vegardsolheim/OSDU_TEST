@@ -18,7 +18,6 @@ The file will be uploaded and OSDU ingestion will be started (and data will be r
 •	WP: one work product 
 •	WPCs: one work product component per .xml file in the .epc file (might be up to 100 based on the number of faults and horizons in the model)
    
-![image.png](./ManifestParts.png)
 
 
 3.	The manifest is validated and sent to DocumentDB. The ingestion service receives the request, including manifest payload. 
