@@ -742,6 +742,8 @@ class ManifestGenerator(object):
         if isinstance(new_record, dict) and isinstance(old_record, dict):
             for key, value in new_record.items():
                 if key == 'Source':
+                    if value.endswith(GitScanner.NO_SHA):  # This needs updating due to earlier uncommitted changes
+                        return False
                     continue
                 if not ManifestGenerator.__compare_records(value, old_record.get(key)):
                     return False
@@ -765,6 +767,9 @@ class ManifestGenerator(object):
 
 
 class GitScanner(object):
+    UNCOMMITTED_CHANGES = 'Uncommitted changes'
+    NO_SHA = 'No SHA yet'
+
     def __init__(self):
         print('Scanning repository', end='')
         self.data = dict()
@@ -782,7 +787,7 @@ class GitScanner(object):
                 data = self.data.get(workbook, dict())
                 data[folder] = dict()
                 if _path in self.uncommitted:
-                    status = 'Uncommitted changes'
+                    status = self.UNCOMMITTED_CHANGES
                 else:
                     status = 'Committed'
                 data[folder][Constants.COMMIT] = status
@@ -791,11 +796,14 @@ class GitScanner(object):
                     commit_id = self.repo.git.log(_path).splitlines()[0].split(' ')[-1]
                     commit = self.repo.commit(commit_id)
                     data[folder][Constants.DATE] = datetime.datetime.fromtimestamp(commit.committed_date)
-                    sha = self.repo.git.rev_parse(commit_id, short=8)
+                    if status == self.UNCOMMITTED_CHANGES:
+                        sha = self.NO_SHA
+                    else:
+                        sha = self.repo.git.rev_parse(commit_id, short=8)
                     data[folder][Constants.SHA] = sha
                 else:  # new or renamed
                     data[folder][Constants.DATE] = '-'
-                    data[folder][Constants.SHA] = 'No SHA yet'
+                    data[folder][Constants.SHA] = self.NO_SHA
                 data[folder][Constants.PATH] = _path
                 self.data[workbook] = data
         print('\nFinished scanning the repository.\n')
