@@ -17,7 +17,7 @@
       "properties": {
         "WellboreID": {
           "type": "string",
-          "title": "Wellbore I D",
+          "title": "Wellbore ID",
           "description": "Reference to the Wellbore",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
@@ -86,7 +86,7 @@
               },
               "FrequencyMx": {
                 "type": "number",
-                "title": "Frequency Mx",
+                "title": "Frequency Maximum",
                 "description": "Maximum allowable depth frequency for survey stations for this survey run.",
                 "x-osdu-frame-of-reference": "UOM:frequency"
               },
@@ -100,12 +100,6 @@
                 "type": "string",
                 "title": "Comments",
                 "description": "Comments and remarks."
-              },
-              "SurveyCalculationTypeID": {
-                "type": "string",
-                "title": "Survey Calculation Type",
-                "description": "The type of Survey - refers to a reference list",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CalculationMethodType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               }
             },
             "required": [

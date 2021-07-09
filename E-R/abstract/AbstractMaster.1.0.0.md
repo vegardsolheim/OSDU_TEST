@@ -72,7 +72,6 @@ Properties shared with all master-data schema instances.
 | Included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | allOf | one |
 | Included by | [GeometricTargetSet.1.0.0](../master-data/GeometricTargetSet.1.0.0.md) | allOf | one |
 | Included by | [HoleSection.1.0.0](../master-data/HoleSection.1.0.0.md) | allOf | one |
-| Included by | [LicenseAgreement.1.0.0](../master-data/LicenseAgreement.1.0.0.md) | allOf | one |
 | Included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | allOf | one |
 | Included by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | allOf | one |
 | Included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | allOf | one |
@@ -80,7 +79,6 @@ Properties shared with all master-data schema instances.
 | Included by | [Rig.1.0.0](../master-data/Rig.1.0.0.md) | allOf | one |
 | Included by | [RigUtilization.1.0.0](../master-data/RigUtilization.1.0.0.md) | allOf | one |
 | Included by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | allOf | one |
-| Included by | [RunParameterPlan.1.0.0](../master-data/RunParameterPlan.1.0.0.md) | allOf | one |
 | Included by | [Seismic2DInterpretationSet.1.0.0](../master-data/Seismic2DInterpretationSet.1.0.0.md) | allOf | one |
 | Included by | [Seismic3DInterpretationSet.1.0.0](../master-data/Seismic3DInterpretationSet.1.0.0.md) | allOf | one |
 | Included by | [SeismicAcquisitionSurvey.1.0.0](../master-data/SeismicAcquisitionSurvey.1.0.0.md) | allOf | one |

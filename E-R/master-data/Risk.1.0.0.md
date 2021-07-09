@@ -95,8 +95,8 @@ Possible risk potentially encountered during the run of a drilling program or a 
 |data.Preventions[].Deadline| |number|optional|Deadline|Date the response must be completed|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Preventions[].UpdateDate| |number|optional|Update Date|Date the description of the response has been updated.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Cause| |string|optional|Cause|A textual description of the cause of this risk|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.Consequence| |string|optional|Consequence|A textual description of the consequence of this risk occuring|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ConsequenceCategoryID &rarr; [ConsequenceCategoryType](../reference-data/ConsequenceCategoryType.1.0.0.md)| |string|optional|Id of the Consequence Category|Reference to the name of the category of the loss - equivalent to the "ConsequenceCategory" as defined in Bow Tie.|<code>^[\w\-\.]+:reference-data\-\-ConsequenceCategoryType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ConsequenceCategoryType](../reference-data/ConsequenceCategoryType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Consequence| |string|optional|Consequence|A textual description of the consequence of this risk occurring|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ConsequenceCategoryID &rarr; [ConsequenceCategoryType](../reference-data/ConsequenceCategoryType.1.0.0.md)| |string|optional|Consequence Category ID|Reference to the name of the category of the loss - equivalent to the "ConsequenceCategory" as defined in Bow Tie.|<code>^[\w\-\.]+:reference-data\-\-ConsequenceCategoryType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ConsequenceCategoryType](../reference-data/ConsequenceCategoryType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ResidualSeverity| |number|optional|Residual Severity|Severity Level of the Risk.       Values of 1 through 5 with 1 being the lowest.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ResidualProbability| |number|optional|Residual Probability|Probability Level of the Risk.      Values of 1 through 5 with 1 being the lowest.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RiskAssociatedObjectIDs[]| |string|optional|Risk Associated Object IDs|Array of identifiers from the risk to related objects or documents (such as BHA, Mud design, Activity plans...)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -153,7 +153,6 @@ Possible risk potentially encountered during the run of a drilling program or a 
 | Referred to by | [AbstractWellRisk.1.0.0](../abstract/AbstractWellRisk.1.0.0.md) | RiskID | one |
 | Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
-| Referred to by | [WorkPackageTemplate.1.0.0](../work-product-component/WorkPackageTemplate.1.0.0.md) | RiskID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

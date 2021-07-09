@@ -83,7 +83,6 @@
 * [GeoPoliticalEntity.1.0.0](master-data/GeoPoliticalEntity.1.0.0.md)
 * [GeometricTargetSet.1.0.0](master-data/GeometricTargetSet.1.0.0.md)
 * [HoleSection.1.0.0](master-data/HoleSection.1.0.0.md)
-* [LicenseAgreement.1.0.0](master-data/LicenseAgreement.1.0.0.md)
 * [Organisation.1.0.0](master-data/Organisation.1.0.0.md)
 * [PlannedCementJob.1.0.0](master-data/PlannedCementJob.1.0.0.md)
 * [Play.1.0.0](master-data/Play.1.0.0.md)
@@ -91,7 +90,6 @@
 * [Rig.1.0.0](master-data/Rig.1.0.0.md)
 * [RigUtilization.1.0.0](master-data/RigUtilization.1.0.0.md)
 * [Risk.1.0.0](master-data/Risk.1.0.0.md)
-* [RunParameterPlan.1.0.0](master-data/RunParameterPlan.1.0.0.md)
 * [Seismic2DInterpretationSet.1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)
 * [Seismic3DInterpretationSet.1.0.0](master-data/Seismic3DInterpretationSet.1.0.0.md)
 * [SeismicAcquisitionSurvey.1.0.0](master-data/SeismicAcquisitionSurvey.1.0.0.md)
@@ -281,7 +279,6 @@
 * [WellboreMarkerSet.1.0.0](work-product-component/WellboreMarkerSet.1.0.0.md)
 * [WellboreTrajectory.1.0.0](work-product-component/WellboreTrajectory.1.0.0.md)
 * [WellboreTrajectory.1.1.0](work-product-component/WellboreTrajectory.1.1.0.md)
-* [WorkPackageTemplate.1.0.0](work-product-component/WorkPackageTemplate.1.0.0.md)
 ## "work-product" Schemas
 * [WorkProduct.1.0.0](work-product/WorkProduct.1.0.0.md)
 ## Supported File Formats

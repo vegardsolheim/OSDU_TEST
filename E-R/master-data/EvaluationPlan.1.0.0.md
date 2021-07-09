@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# EvaluationPlan [Status: NOT APPROVED!]
+# EvaluationPlan [Status: Accepted]
 A planned evaluation on a drilling operation
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--EvaluationPlan:1.0.0`
 * Governance Authorities: OSDU
@@ -133,7 +133,7 @@ A planned evaluation on a drilling operation
 |data.FormationIntegrityEvaluations[].TestingPumpingRate| |number|optional|Testing Pumping Rate|The pumping rate used during the integrity test.|(No pattern)|(No format)|UOM:flow rate|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FormationIntegrityEvaluations[].DrilledIntervalBeforeTest| |number|optional|Drilled Interval Before Test|The depth of the interval drilled before the integrity test.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FormationIntegrityEvaluations[].Comments| |string|optional|Comments|Comments associated with the formation integrity test|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.FormationIntegrityEvaluations[].HasLeakOffOccured| |boolean|optional|Has LeakOff Occured|Indicates if a leak off has occured during the test|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.FormationIntegrityEvaluations[].HasLeakOffOccurred| |boolean|optional|Has LeakOff Occurred|Indicates if a leak off has occurred during the test|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FormationIntegrityEvaluations[].LeakOffPressure| |number|optional|LeakOff Pressure|The pressure observed from the LeakOff|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FormationIntegrityEvaluations[].VolumePumped| |number|optional|Volume Pumped|Amount of fluid pumped during the test|(No pattern)|(No format)|UOM:volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FormationIntegrityEvaluations[].FormationName| |string|optional|Formation Name|The name of the formation on which the integrity test has been run.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -147,7 +147,7 @@ A planned evaluation on a drilling operation
 |data.FormationEvaluationCorings[].MeasuredDepthBase| |number|optional|Measured Depth Base|The base depth of the interval to which the coring activity refers|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.ReservoirEvaluations[]_| |_object_|_optional_|_DST Run_|_Information regarding the evaluation of the reservoir Fragment Description: A test performed on a drillstem_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ReservoirEvaluations[].FormationName| |string|optional|Formation Name|The name of the formation in which the test was performed.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ReservoirEvaluations[].MinimumDepthTestStart| |number|optional|Minimum Depth Test Start|(No description)|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ReservoirEvaluations[].MinimumDepthTestStart| |number|optional|Minimum Depth Test Start|The minimum start depth for the drillstem test|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirEvaluations[].MaximumDepthTestStart| |number|optional|Maximum Depth Test Start|The maximum start depth for the drillstem test|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirEvaluations[].Comments| |string|optional|Comments|Comments made regarding the Drillstem Test|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirEvaluations[].Sequence| |number|optional|Sequence|Sequential number of the DST|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

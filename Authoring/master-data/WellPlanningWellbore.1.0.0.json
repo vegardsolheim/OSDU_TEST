@@ -26,7 +26,7 @@
     },
     "SurveyProgramIDs": {
       "type": "array",
-      "title": "Survey Program Ids",
+      "title": "Survey Program IDs",
       "description": "A reference to the objects that holds the information about the definitive version of the different survey programs associated with the wellbore",
       "items": {
         "type": "string",

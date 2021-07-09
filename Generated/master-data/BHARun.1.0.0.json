@@ -104,7 +104,7 @@
           "properties": {
             "WellboreID": {
               "type": "string",
-              "title": "Wellbore I D",
+              "title": "Wellbore ID",
               "description": "Unique identifier for the wellbore.  This uniquely represents\n\t\t\t\tthe wellbore referenced by the (possibly non-unique) nameWellbore.",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -127,7 +127,7 @@
             },
             "TubularID": {
               "type": "string",
-              "title": "Tubular I D",
+              "title": "Tubular ID",
               "description": "This represents a foreign key to the tubular (assembly) \n\t\t\t\t\tthat was utilized in this run.",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -183,7 +183,7 @@
             "Dogleg": {
               "type": "number",
               "title": "Dogleg",
-              "description": "dogleg severity.",
+              "description": "Dogleg severity.",
               "x-osdu-frame-of-reference": "UOM:angle per length",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -191,8 +191,8 @@
             },
             "MaximumDogleg": {
               "type": "number",
-              "title": "Dogleg Mx",
-              "description": "dogleg severity - Maximum.",
+              "title": "Dogleg Maximum",
+              "description": "Dogleg severity - Maximum.",
               "x-osdu-frame-of-reference": "UOM:angle per length",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -2100,7 +2100,7 @@
                         "properties": {
                           "MaximumFlowratePump": {
                             "type": "object",
-                            "title": "Flowrate Pump Mx",
+                            "title": "Flowrate Pump Maximum",
                             "description": "The planned maximum flowrate for the run",
                             "x-osdu-attribution-authority": "The Open Group",
                             "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -2225,7 +2225,7 @@
                           },
                           "MinimumFlowratePump": {
                             "type": "object",
-                            "title": "Flowrate Pump Mn",
+                            "title": "Flowrate Pump Minimum",
                             "description": "The planned minimum flowrate for the run",
                             "x-osdu-attribution-authority": "The Open Group",
                             "x-osdu-attribution-publication": "The OSDU Data Platform",

@@ -219,10 +219,10 @@
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
                   },
-                  "HasLeakOffOccured": {
+                  "HasLeakOffOccurred": {
                     "type": "boolean",
-                    "title": "Has LeakOff Occured",
-                    "description": "Indicates if a leak off has occured during the test"
+                    "title": "Has LeakOff Occurred",
+                    "description": "Indicates if a leak off has occurred during the test"
                   },
                   "LeakOffPressure": {
                     "type": "number",
@@ -345,6 +345,7 @@
                   "MinimumDepthTestStart": {
                     "type": "number",
                     "title": "Minimum Depth Test Start",
+                    "description": "The minimum start depth for the drillstem test",
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -446,7 +447,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-inheriting-from-kind": [
     {
       "name": "Project",

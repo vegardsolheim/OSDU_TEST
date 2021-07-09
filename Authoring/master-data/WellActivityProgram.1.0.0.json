@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/WellActivityProgram.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Well Activity Program",
@@ -49,7 +49,7 @@
               },
               "WellActivityplanID": {
                 "type": "string",
-                "title": "Well Activity Plan I D",
+                "title": "Well Activity Plan ID",
                 "description": "A reference to the object that holds the information about the activity plan for this Well Activity program",
                 "pattern": "^[\\w\\-\\.]+:master-data\\-\\-ActivityPlan:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
@@ -79,7 +79,7 @@
               },
               "BHARunIDs": {
                 "type": "array",
-                "title": "BHA Run IDS",
+                "title": "BHA Run IDs",
                 "description": "Reference to the different BHA runs",
                 "items": {
                   "type": "string",

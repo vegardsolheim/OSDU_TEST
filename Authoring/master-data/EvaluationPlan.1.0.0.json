@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/EvaluationPlan.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Evaluation Plan",
@@ -126,10 +126,10 @@
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
               },
-              "HasLeakOffOccured": {
+              "HasLeakOffOccurred": {
                 "type": "boolean",
-                "title": "Has LeakOff Occured",
-                "description": "Indicates if a leak off has occured during the test"
+                "title": "Has LeakOff Occurred",
+                "description": "Indicates if a leak off has occurred during the test"
               },
               "LeakOffPressure": {
                 "type": "number",
@@ -252,6 +252,7 @@
               "MinimumDepthTestStart": {
                 "type": "number",
                 "title": "Minimum Depth Test Start",
+                "description": "The minimum start depth for the drillstem test",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",

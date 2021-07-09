@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# FluidsProgram [Status: Pending]
+# FluidsProgram [Status: Accepted]
 Description of the fluids program design
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--FluidsProgram:1.0.0`
 * Governance Authorities: OSDU
@@ -107,7 +107,7 @@ Description of the fluids program design
 |data.FluidIntervals[].FluidsSystem.BarrelFormulation.BarrelFormulationConcentrationValue| |number|optional|Barrel Formulation Value|The actual value of the Barrel Formulation concentration|(No pattern)|(No format)|UOM:BarrelFormulationConcentrationUnitOfMeasure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FluidIntervals[].FluidsSystem.BarrelFormulation.BarrelFormulationConcentrationUnitOfMeasure &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)| |string|optional|Barrel Formulation Concentration Unit|The concentration unit of the Barrel Formulation|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FluidIntervals[].FluidsSystem.BarrelFormulation.BarrelFormulationQuantityValue| |number|optional|Barrel Formulation Quantity|The actual value of the Barrel Formulation quantity|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.FluidIntervals[].FluidsSystem.BarrelFormulation.BarrelFormulationQuantityUnitOfMeasure &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)| |string|optional|Barrel Formulation Concentration Unit|The quantity unit of measure of the Barrel Formulation|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|UOM:BarrelFormulationQuantityUnitOfMeasure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.FluidIntervals[].FluidsSystem.BarrelFormulation.BarrelFormulationQuantityUnitOfMeasure &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)| |string|optional|Barrel Formulation Quantity Unit|The quantity unit of measure of the Barrel Formulation|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|UOM:BarrelFormulationQuantityUnitOfMeasure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FluidIntervals[].FluidsSystem.PolymerType| |string|optional|Polymer Type|Type of polymers present in mud system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FluidsSupplierID &rarr; [Organisation](Organisation.1.0.0.md)| |string|optional|Fluids Supplier ID|Identifier of the fluids supplier company|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

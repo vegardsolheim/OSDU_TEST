@@ -67,26 +67,6 @@ Proposed reference values: L1, L2, L3, L4, L5, L6
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for ActivityLevel.1.0.0
-
-
-Status: Authoring
-
-
-|Code|
-|-----|
-|L1|
-|L2|
-|L3|
-|L4|
-|L5|
-|L6|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # ActivityLevel.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# PlannedLithology [Status: Pending]
+# PlannedLithology [Status: Accepted]
 Describes the sequence of expected lithologic intervals for the Wellbore
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--PlannedLithology:1.0.0`
 * Governance Authorities: OSDU
@@ -121,7 +121,7 @@ Describes the sequence of expected lithologic intervals for the Wellbore
 |data.GeologyIntervals[].ReferenceWellboreTrajectoryID &rarr; [WellboreTrajectory](WellboreTrajectory.1.0.0.md)| |string|optional|Reference Wellbore Trajectory ID|Identifier of the reference trajectory for TVD measurements|<code>^[\w\-\.]+:work-product-component\-\-WellboreTrajectory:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreTrajectory](WellboreTrajectory.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GeologyIntervals[].ReferenceDatum| |string|optional|Reference Datum|Description of the Reference Datum used for Depth Measurement|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GeologyIntervals[].LithologyType &rarr; [LithologyType](../reference-data/LithologyType.1.0.0.md)| |string|required|Lithology Type|The geological name for the type of lithology from the enum table listing a       subset of the OneGeology / CGI defined formation types.|<code>^[\w\-\.]+:reference-data\-\-LithologyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LithologyType](../reference-data/LithologyType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.GeologyIntervals[].LithologyCodeIDs[] &rarr; [LithologyCode](../reference-data/LithologyCode.1.0.0.md)| |string|optional|Lithology Code Ids|Array of lithological codes - allowing for one or more lithological codes.|<code>^[\w\-\.]+:reference-data\-\-LithologyCode:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LithologyCode](../reference-data/LithologyCode.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.GeologyIntervals[].LithologyCodeIDs[] &rarr; [LithologyCode](../reference-data/LithologyCode.1.0.0.md)| |string|optional|Lithology Code IDs|Array of lithological codes - allowing for one or more lithological codes.|<code>^[\w\-\.]+:reference-data\-\-LithologyCode:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LithologyCode](../reference-data/LithologyCode.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

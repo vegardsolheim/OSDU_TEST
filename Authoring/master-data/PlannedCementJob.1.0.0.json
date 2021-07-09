@@ -159,13 +159,13 @@
               },
               "FlowrateDisplaceAv": {
                 "type": "number",
-                "title": "Flowrate Displace Av",
+                "title": "Flowrate Displace Average",
                 "description": "Average displacement rate.",
                 "x-osdu-frame-of-reference": "UOM:volume per time"
               },
               "FlowrateDisplaceMx": {
                 "type": "number",
-                "title": "Flowrate Displace Mx",
+                "title": "Flowrate Displace Maximum",
                 "description": "Maximum displacement rate.",
                 "x-osdu-frame-of-reference": "UOM:volume per time"
               },
@@ -473,13 +473,13 @@
                         },
                         "WtSack": {
                           "type": "number",
-                          "title": "Wt Sack",
+                          "title": "Weight Sack",
                           "description": "Concentration in terms of weight per sack.",
                           "x-osdu-frame-of-reference": "UOM:mass"
                         },
                         "VolSack": {
                           "type": "number",
-                          "title": "Vol Sack",
+                          "title": "Volume Sack",
                           "description": "Concentration in terms of volume per sack.",
                           "x-osdu-frame-of-reference": "UOM:volume"
                         }

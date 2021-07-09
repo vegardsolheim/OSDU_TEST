@@ -338,7 +338,7 @@
                           },
                           "BarrelFormulationQuantityUnitOfMeasure": {
                             "type": "string",
-                            "title": "Barrel Formulation Concentration Unit",
+                            "title": "Barrel Formulation Quantity Unit",
                             "description": "The quantity unit of measure of the Barrel Formulation",
                             "x-osdu-frame-of-reference": "UOM:BarrelFormulationQuantityUnitOfMeasure",
                             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
@@ -408,6 +408,6 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-inheriting-from-kind": []
 }

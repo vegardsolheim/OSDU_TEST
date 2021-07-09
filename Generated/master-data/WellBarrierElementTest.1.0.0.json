@@ -157,7 +157,7 @@
             },
             "WBETestPlanName": {
               "type": "string",
-              "title": "W.B.E. Test Plan Name",
+              "title": "Well Barrier Element Test Plan Name",
               "description": "The name of the Well Barrier Element Test Plan"
             },
             "TestTypeID": {
@@ -226,13 +226,13 @@
                       "properties": {
                         "TargetPressureMin": {
                           "type": "number",
-                          "title": "Target Pressure Min",
+                          "title": "Target Pressure Minimum",
                           "description": "A successful positive pressure test requires the pressure to remain above the minimum allowable target test pressure.",
                           "x-osdu-frame-of-reference": "UOM:pressure"
                         },
                         "TargetPressureMax": {
                           "type": "number",
-                          "title": "Target Pressure Max",
+                          "title": "Target Pressure Maximum",
                           "description": "A successful negative pressure test or inflow test using the shut-in pressure method requires the pressure to remain below the maximum allowable target test pressure.",
                           "x-osdu-frame-of-reference": "UOM:pressure"
                         },
@@ -244,18 +244,18 @@
                         },
                         "MaxAllowedPercentageDecline": {
                           "type": "number",
-                          "title": "Max Allowed Percentage Decline",
+                          "title": "Maximum Allowed Percentage Decline",
                           "description": "the maximum allowable pressure loss for a pressure decline test (expressed as a percentage of test pressure)"
                         },
                         "MaxAllowedAbsoluteDecline": {
                           "type": "number",
-                          "title": "Max Allowed Absolute Decline",
+                          "title": "Maximum Allowed Absolute Decline",
                           "description": "the maximum allowable pressure loss for a pressure decline test (expressed as an absolute value)",
                           "x-osdu-frame-of-reference": "UOM:pressure"
                         },
                         "MaxAllowedRateOfChange": {
                           "type": "number",
-                          "title": "Max Allowed Rate of Change",
+                          "title": "Maximum Allowed Rate of Change",
                           "description": "Criteria pressure rate of change for a flat-line test. Averaged over the duration of  the Validation Duration",
                           "x-osdu-frame-of-reference": "UOM:pressure per time"
                         },
@@ -278,13 +278,13 @@
                       "properties": {
                         "TargetPressureMin": {
                           "type": "number",
-                          "title": "Target Pressure Min",
+                          "title": "Target Pressure Minimum",
                           "description": "A successful positive pressure test requires the pressure to remain above the minimum allowable target test pressure.",
                           "x-osdu-frame-of-reference": "UOM:pressure"
                         },
                         "TargetPressureMax": {
                           "type": "number",
-                          "title": "Target Pressure Max",
+                          "title": "Target Pressure Maximum",
                           "description": "A successful negative pressure test or inflow test using the shut-in pressure method requires the pressure to remain below the maximum allowable target test pressure.",
                           "x-osdu-frame-of-reference": "UOM:pressure"
                         },
@@ -296,18 +296,18 @@
                         },
                         "MaxAllowedPercentageDecline": {
                           "type": "number",
-                          "title": "Max Allowed Percentage Decline",
+                          "title": "Maximum Allowed Percentage Decline",
                           "description": "the maximum allowable pressure loss for a pressure decline test (expressed as a percentage of test pressure)"
                         },
                         "MaxAllowedAbsoluteDecline": {
                           "type": "number",
-                          "title": "Max Allowed Absolute Decline",
+                          "title": "Maximum Allowed Absolute Decline",
                           "description": "the maximum allowable pressure loss for a pressure decline test (expressed as an absolute value)",
                           "x-osdu-frame-of-reference": "UOM:pressure"
                         },
                         "MaxAllowedRateOfChange": {
                           "type": "number",
-                          "title": "Max Allowed Rate of Change",
+                          "title": "Maximum Allowed Rate of Change",
                           "description": "Criteria pressure rate of change for a flat-line test. Averaged over the duration of  the Validation Duration",
                           "x-osdu-frame-of-reference": "UOM:pressure per time"
                         },
@@ -343,7 +343,7 @@
                   },
                   "ParallelWBETestStepIDs": {
                     "type": "array",
-                    "title": "Parallel W.B.E. Test Step IDs",
+                    "title": "Parallel Well Barrier Element Test Step IDs",
                     "description": "For use when executing simultaneous tests using two or more different sets of criteria",
                     "items": {
                       "type": "string"
@@ -590,7 +590,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-inheriting-from-kind": [
     {
       "name": "Project",

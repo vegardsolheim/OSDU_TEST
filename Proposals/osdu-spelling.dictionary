@@ -148,9 +148,11 @@ ls
 lwd
 m
 mappings
+max
 md
 md5
 metadata
+min
 mitigations
 mm
 modeler
@@ -292,6 +294,7 @@ vds
 versioning
 vertexes
 vibroseis
+vol
 vp
 vs
 vti
@@ -310,10 +313,12 @@ wireline
 witsml
 wkt
 wlbr
+wob
 workflows
 workover
 wp
 wpc
+wt
 www
 x
 x000d

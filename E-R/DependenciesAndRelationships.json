@@ -4361,24 +4361,6 @@
       }
     ]
   },
-  "LicenseAgreement.1.0.0": {
-    "dependencies": [
-      "AbstractMaster.1.0.0"
-    ],
-    "entity_name": "LicenseAgreement",
-    "group": "master-data",
-    "inherited_from": [],
-    "kind": "osdu:wks:master-data--LicenseAgreement:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
   "LicenseState.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -6382,24 +6364,6 @@
       }
     ]
   },
-  "RunParameterPlan.1.0.0": {
-    "dependencies": [
-      "AbstractMaster.1.0.0"
-    ],
-    "entity_name": "RunParameterPlan",
-    "group": "master-data",
-    "inherited_from": [],
-    "kind": "osdu:wks:master-data--RunParameterPlan:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
   "SchemaFormatType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -7494,13 +7458,6 @@
         "cardinality": "*",
         "name": "SurveySections.SurveyToolTypeID",
         "targetEntity": "SurveyToolType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "SurveySections.SurveyCalculationTypeID",
-        "targetEntity": "CalculationMethodType",
         "targetGroup": "reference-data",
         "type": "relation"
       }
@@ -9570,44 +9527,6 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      }
-    ]
-  },
-  "WorkPackageTemplate.1.0.0": {
-    "dependencies": [
-      "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
-    ],
-    "entity_name": "WorkPackageTemplate",
-    "group": "work-product-component",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
-        "name": "WorkProductComponent"
-      }
-    ],
-    "kind": "osdu:wks:work-product-component--WorkPackageTemplate:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractWPCGroupType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractWorkProductComponent.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "RiskID",
-        "targetEntity": "Risk",
-        "targetGroup": "master-data",
-        "type": "relation"
       }
     ]
   },

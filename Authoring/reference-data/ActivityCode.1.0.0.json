@@ -7,7 +7,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/ActivityCode.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ActivityCode",
-  "description": "ActivityCode for Well Construction and Intevention (for L1), Construct well (for L2), Intervene well (for L2), \u2026",
+  "description": "ActivityCode for Well Construction and Intervention (for L1), Construct well (for L2), Intervene well (for L2), \u2026",
   "type": "object",
   "allOf": [
     {

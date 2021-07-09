@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/PlannedLithology.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Planned Lithology",
@@ -122,7 +122,7 @@
               },
               "LithologyCodeIDs": {
                 "type": "array",
-                "title": "Lithology Code Ids",
+                "title": "Lithology Code IDs",
                 "description": "Array of lithological codes - allowing for one or more lithological codes.",
                 "items": {
                   "type": "string",
