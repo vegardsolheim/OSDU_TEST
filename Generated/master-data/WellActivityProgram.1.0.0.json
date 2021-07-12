@@ -146,7 +146,7 @@
                       }
                     ]
                   },
-                  "WellActivityplanID": {
+                  "WellActivityPlanID": {
                     "type": "string",
                     "title": "Well Activity Plan ID",
                     "description": "A reference to the object that holds the information about the activity plan for this Well Activity program",
@@ -284,7 +284,7 @@
                 },
                 "required": [
                   "TypeID",
-                  "WellActivityplanID",
+                  "WellActivityPlanID",
                   "BHARunIDs"
                 ]
               }

@@ -8543,7 +8543,7 @@
       },
       {
         "cardinality": "*",
-        "name": "Phases.WellActivityplanID",
+        "name": "Phases.WellActivityPlanID",
         "targetEntity": "ActivityPlan",
         "targetGroup": "master-data",
         "type": "relation"
