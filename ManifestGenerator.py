@@ -742,8 +742,9 @@ class ManifestGenerator(object):
         if isinstance(new_record, dict) and isinstance(old_record, dict):
             for key, value in new_record.items():
                 if key == 'Source':
-                    if value.endswith(GitScanner.NO_SHA):  # This needs updating due to earlier uncommitted changes
-                        return False
+                    o_value = old_record.get(key, '')
+                    if o_value[:-1].endswith(GitScanner.NO_SHA):
+                        return False  # This needs updating due to earlier uncommitted changes
                     continue
                 if not ManifestGenerator.__compare_records(value, old_record.get(key)):
                     return False
