@@ -8,9 +8,10 @@ A well log is a data type that correlates a particular measurement or multiple m
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--WellLog:1.1.0`
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `DLIS`, `LIS`, `LAS2`, `LAS3`, `csv`
-* Link to &rarr; [Authoring Schema WellLog.1.1.0](../../Authoring/work-product-component/WellLog.1.1.0.json)
-* Link to &rarr; [Generated Schema WellLog.1.1.0](../../Generated/work-product-component/WellLog.1.1.0.json)
-* Link to &rarr; [Example Record WellLog.1.1.0](../../Examples/work-product-component/WellLog.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook WellLog.1.1.0.xlsx](../../Proposals/work-product-component/WellLog.1.1.0.xlsx)
+* Link to &rarr; [Authoring Schema WellLog.1.1.0.json](../../Authoring/work-product-component/WellLog.1.1.0.json)
+* Link to &rarr; [Generated Schema WellLog.1.1.0.json](../../Generated/work-product-component/WellLog.1.1.0.json)
+* Link to &rarr; [Example Record WellLog.1.1.0.json](../../Examples/work-product-component/WellLog.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog:1.1.0`](../../Examples/WorkedExamples/WellLog.1.1.0/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -148,7 +149,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 |data.Curves[].Interpolate| |boolean|optional|Interpolate|Whether curve can be interpolated or not|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |~~data.Curves[].TopDepth~~| |~~number~~|~~optional~~|~~Top Depth~~|~~DEPRECATED: populate data.SamplingStart or data.SamplingStop instead, for informational purposes data.TopMeasuredDepth. SamplingStart and SamplingStop support other domains than depth.~~|~~(No pattern)~~|~~(No format)~~|~~UOM_via_property:DepthUnit~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 |~~data.Curves[].BaseDepth~~| |~~number~~|~~optional~~|~~Base Depth~~|~~DEPRECATED: populate data.SamplingStart or data.SamplingStop instead, for informational purposes data.BottomMeasuredDepth. SamplingStart and SamplingStop support other domains than depth.~~|~~(No pattern)~~|~~(No format)~~|~~UOM_via_property:DepthUnit~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
-|~~data.Curves[].DepthUnit &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)~~| |~~string~~|~~optional~~|~~Depth Unit~~|~~DEPRECATED: use data.ReferenceUnitID instead. Unit of Measure for Top and Base depth~~|~~<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+|~~data.Curves[].DepthUnit &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)~~| |~~string~~|~~optional~~|~~Depth Unit~~|~~DEPRECATED: use the meta[] to specify the sampling UnitOfMeasure (AbstractMetaItem of kind "Unit"; propertyNames["TopMeasuredDepth", "BottomMeasuredDepth"]). Originally: Unit of Measure for Top and Base depth.~~|~~<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 |data.Curves[].CurveUnit &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)| |string|optional|Curve Unit|Unit of Measure for the Log Curve|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Curves[].Mnemonic| |string|optional|Mnemonic|The Mnemonic of the Log Curve is the value as received either from Raw Providers or from Internal Processing team|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Curves[].LogCurveTypeID &rarr; [LogCurveType](../reference-data/LogCurveType.1.0.0.md)| |string|optional|Log Curve Type Id|The related record id of the Log Curve Type - which is the standard mnemonic chosen by the company - OSDU provides an initial list|<code>^[\w\-\.]+:reference-data\-\-LogCurveType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LogCurveType](../reference-data/LogCurveType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -187,6 +188,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components | many (as array) |
  

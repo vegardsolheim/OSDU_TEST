@@ -165,7 +165,7 @@
     "WellboreSegmentType": "Example Wellbore segment Type",
     "AssociatedWellComponent": [
       {
-        "WellComponentTypeID": "namespace:reference-data--WellComponentType:WellboreCompletion:",
+        "WellComponentTypeID": "namespace:reference-data--WellComponentType:SomeUniqueWellComponentTypeID:",
         "WellComponentID": "namespace:master-data--IsolatedInterval:SomeUniqueIsolatedIntervalID:"
       }
     ],

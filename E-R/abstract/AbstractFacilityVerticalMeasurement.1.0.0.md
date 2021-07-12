@@ -6,8 +6,8 @@
 # AbstractFacilityVerticalMeasurement 
 A location along a wellbore, _usually_ associated with some aspect of the drilling of the wellbore, but not with any intersecting _subsurface_ natural surfaces.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilityVerticalMeasurement:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractFacilityVerticalMeasurement.1.0.0](../../Authoring/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractFacilityVerticalMeasurement.1.0.0](../../Generated/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractFacilityVerticalMeasurement.1.0.0.json](../../Authoring/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractFacilityVerticalMeasurement.1.0.0.json](../../Generated/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -35,6 +35,8 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Included by | [FluidWellboreIntervalSet.1.0.0](../work-product-component/FluidWellboreIntervalSet.1.0.0.md) | VerticalMeasurement | one |
+| Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | VerticalMeasurement | one |
+| Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | IsolatedIntervalBases.VerticalMeasurement | many (as array) |
 | Included by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | VerticalMeasurement | one |
 | Included by | [StratigraphicWellboreIntervalSet.1.0.0](../work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md) | VerticalMeasurement | one |
 | Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | VerticalMeasurements.allOf | one |
@@ -44,6 +46,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | VerticalMeasurements.allOf | one |
 | Included by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | VerticalMeasurement | one |
 | Included by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | VerticalMeasurement | one |
+| Included by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | VerticalMeasurement | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

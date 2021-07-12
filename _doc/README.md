@@ -107,6 +107,57 @@ See documentation and error messages in the individual scripts (in the typical s
    to be loaded into the 
    [Schema service](https://community.opengroup.org/osdu/platform/system/schema-service/-/tree/master/).
 
+# Typical Command Sequence
+Make sure the environment variables are set up, 
+see [Connections to other Repositories](#connections-to-other-repositories).
+## 1. Create New Proposals
+* Create an entirely new type: <br>
+  `python ProposalGenerator.py -g master-data -e OneNewMasterEntity.1.0.0` <br>
+  This would create `Proposals/master-data/OneNewMasterEntity.1.0.0.xlsx`
+* Create a new version of an existing type: <br>
+  `python ProposalGenerator.py -e Wellbore.1.0.0 -v 1.3.0` <br>
+  This would create `Proposals/master-data/Wellbore.1.3.0.xlsx`
+
+After creating the proposal workbook(s), open them in Excel to save them. This 
+computes the values in cells with formulae. If you forget, the parsing fails.
+
+## 2. Parse Proposals, Compose Schemas
+* After fresh synchronization of a working branch: <br>
+  `python OsduSchemaComposer.py -force -speculative` <br>
+  to force re-parsing of all proposal workbooks, `-speculative` add proposed 
+  but not yet accepted properties.
+* Routine working updates <br>
+  `python OsduSchemaComposer.py -speculative`  <br>
+  only parse locally changed workbooks  
+  and add proposed but not yet accepted properties.
+* Before preparing a merge to master: <br>
+  `python OsduSchemaComposer.py -force` <br>
+  force re-parsing of all proposal workbooks, suppress all not explicitly 
+  accepted changes.
+
+## 3. Create Examples and Validate Examples
+Proposals can contain examples, which may or may not match the property definition.
+This Script generates the examples and validates them against the schema definition.
+* Normal operation: <br>
+  `python Examples.py -q`  <br>
+  do not perform a thorough validation of all reference value 
+  manifests in the associated reference values repository.
+* After the creation of new reference value type manifests: <br>
+  `python Examples.py`
+
+## 4. Documentation, Reports, E-R Diagrams
+Generate the documentation and E-R diagrams (if needed)
+* Normal operation:  <br>
+  `python ErAnalyzer.py`
+* Re-generate E-R diagrams: <br>
+  `python ErAnalyzer.py -g`
+  
+## 5. Preparation for Deployment
+Creates the resources to feed the schema definitions into the Schema Service.
+* `python SchemaServiceBootstrapper.py` <br> 
+  creates the resources in the 
+  SchemaServiceBootstrap folder (excluded in .gitignore).
+
 # Concepts
 * [Domain Specific Extensions (Side-Car)](DomainSpecificExtensions.md)
 

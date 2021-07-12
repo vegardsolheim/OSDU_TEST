@@ -7,9 +7,9 @@
 A set of data quality rules to assess a specific aspect in the trustworthiness of data.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QualityDataRuleSet:1.0.0`
 * Governance Authorities: None
-* Link to &rarr; [Authoring Schema QualityDataRuleSet.1.0.0](../../Authoring/reference-data/QualityDataRuleSet.1.0.0.json)
-* Link to &rarr; [Generated Schema QualityDataRuleSet.1.0.0](../../Generated/reference-data/QualityDataRuleSet.1.0.0.json)
-* Link to &rarr; [Example Record QualityDataRuleSet.1.0.0](../../Examples/reference-data/QualityDataRuleSet.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema QualityDataRuleSet.1.0.0.json](../../Authoring/reference-data/QualityDataRuleSet.1.0.0.json)
+* Link to &rarr; [Generated Schema QualityDataRuleSet.1.0.0.json](../../Generated/reference-data/QualityDataRuleSet.1.0.0.json)
+* Link to &rarr; [Example Record QualityDataRuleSet.1.0.0.json](../../Examples/reference-data/QualityDataRuleSet.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -60,6 +60,7 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractBusinessRule.1.0.0](../abstract/AbstractBusinessRule.1.0.0.md) | DataRuleSets.DataRuleSetID | many (as array) |
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

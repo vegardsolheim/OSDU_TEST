@@ -6,8 +6,9 @@
 # Abstract Master [Status: Accepted]
 Properties shared with all master-data schema instances.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractMaster:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractMaster.1.0.0](../../Authoring/abstract/AbstractMaster.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractMaster.1.0.0](../../Generated/abstract/AbstractMaster.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractMaster.1.0.0.xlsx](../../Proposals/abstract/AbstractMaster.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractMaster.1.0.0.json](../../Authoring/abstract/AbstractMaster.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractMaster.1.0.0.json](../../Generated/abstract/AbstractMaster.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -57,9 +58,12 @@ Properties shared with all master-data schema instances.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Included by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | allOf | one |
+| Included by | [ActivityTemplateArc.1.0.0](../master-data/ActivityTemplateArc.1.0.0.md) | allOf | one |
 | Included by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | allOf | one |
 | Included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | allOf | one |
 | Included by | [BoundaryFeature.1.0.0](../master-data/BoundaryFeature.1.0.0.md) | allOf | one |
+| Included by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | allOf | one |
 | Included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | allOf | one |
 | Included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | allOf | one |
 | Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | allOf | one |

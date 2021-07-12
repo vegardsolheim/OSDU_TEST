@@ -130,9 +130,9 @@
                 }
               ]
             },
-            "ModelFeatureID": {
+            "UnitID": {
               "type": "string",
-              "title": "ModelFeatureID",
+              "title": "UnitID",
               "description": "Business natural key or code of the ModelFeature (ie Reservoir) entity to which this record belongs.",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-ModelFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
@@ -142,9 +142,9 @@
                 }
               ]
             },
-            "Type": {
+            "ReservoirType": {
               "type": "string",
-              "title": "Type",
+              "title": "ReservoirType",
               "description": "Denotes any special sub-divisions of the stratigraphic contact interval based on Wellbore Configuration. Reference Values: \"Stratigraphic \", \"Perforated\" ,\"IsolatedInterval\".",
               "x-osdu-attribution-authority": "PPDM",
               "x-osdu-attribution-publication": "PPDM WIAW",
@@ -153,7 +153,7 @@
             "TotalOpeningLength": {
               "type": "number",
               "title": "TotalOpeningLength",
-              "description": "The sum of the length of Wellbore in contact with the subsurface. This is not necessarily equal to the bottom measured depth minus the top measured depth, rather the sum of intervals within that range which are actually in contact, e.g. the sum of the length of included perforations",
+              "description": "The sum of the length of Wellbore in contact with the subsurface. This is not necessarily equal to the bottom measured depth minus the top measured depth, rather the sum of intervals within that range which are actually in contact, e.g. the sum of the lengths of included perforations",
               "x-osdu-frame-of-reference": "UOM:length",
               "x-osdu-attribution-authority": "PPDM",
               "x-osdu-attribution-publication": "PPDM WIAW",
@@ -182,8 +182,8 @@
           },
           "required": [
             "WellboreID",
-            "ModelFeatureID",
-            "Type",
+            "UnitID",
+            "ReservoirType",
             "AssociatedWellComponents"
           ]
         },

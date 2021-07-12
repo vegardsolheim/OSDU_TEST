@@ -7,9 +7,10 @@
 Schema describing a WITSML file resource.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.WITSML:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema File.WITSML.1.0.0](../../Authoring/dataset/File.WITSML.1.0.0.json)
-* Link to &rarr; [Generated Schema File.WITSML.1.0.0](../../Generated/dataset/File.WITSML.1.0.0.json)
-* Link to &rarr; [Example Record File.WITSML.1.0.0](../../Examples/dataset/File.WITSML.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook File.WITSML.1.0.0.xlsx](../../Proposals/dataset/File.WITSML.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema File.WITSML.1.0.0.json](../../Authoring/dataset/File.WITSML.1.0.0.json)
+* Link to &rarr; [Generated Schema File.WITSML.1.0.0.json](../../Generated/dataset/File.WITSML.1.0.0.json)
+* Link to &rarr; [Example Record File.WITSML.1.0.0.json](../../Examples/dataset/File.WITSML.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

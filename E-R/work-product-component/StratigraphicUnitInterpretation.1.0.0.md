@@ -8,9 +8,10 @@ One of potentially many boundary interpretations as a single consistent descript
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.0.0`
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
-* Link to &rarr; [Authoring Schema StratigraphicUnitInterpretation.1.0.0](../../Authoring/work-product-component/StratigraphicUnitInterpretation.1.0.0.json)
-* Link to &rarr; [Generated Schema StratigraphicUnitInterpretation.1.0.0](../../Generated/work-product-component/StratigraphicUnitInterpretation.1.0.0.json)
-* Link to &rarr; [Example Record StratigraphicUnitInterpretation.1.0.0](../../Examples/work-product-component/StratigraphicUnitInterpretation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook StratigraphicUnitInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/StratigraphicUnitInterpretation.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema StratigraphicUnitInterpretation.1.0.0.json](../../Authoring/work-product-component/StratigraphicUnitInterpretation.1.0.0.json)
+* Link to &rarr; [Generated Schema StratigraphicUnitInterpretation.1.0.0.json](../../Generated/work-product-component/StratigraphicUnitInterpretation.1.0.0.json)
+* Link to &rarr; [Example Record StratigraphicUnitInterpretation.1.0.0.json](../../Examples/work-product-component/StratigraphicUnitInterpretation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -122,6 +123,7 @@ One of potentially many boundary interpretations as a single consistent descript
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [FluidWellboreIntervalSet.1.0.0](FluidWellboreIntervalSet.1.0.0.md) | FluidIntervals.InterpretationIDs | many (as array) |
 | Referred to by | [StratigraphicWellboreIntervalSet.1.0.0](StratigraphicWellboreIntervalSet.1.0.0.md) | StratigraphicIntervals.InterpretationIDs | many (as array) |

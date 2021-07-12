@@ -8,9 +8,9 @@ A well log is a data type that correlates a particular measurement or multiple m
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--WellLog:1.0.0`
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `DLIS`, `LIS`, `LAS2`, `LAS3`, `csv`
-* Link to &rarr; [Authoring Schema WellLog.1.0.0](../../Authoring/work-product-component/WellLog.1.0.0.json)
-* Link to &rarr; [Generated Schema WellLog.1.0.0](../../Generated/work-product-component/WellLog.1.0.0.json)
-* Link to &rarr; [Example Record WellLog.1.0.0](../../Examples/work-product-component/WellLog.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema WellLog.1.0.0.json](../../Authoring/work-product-component/WellLog.1.0.0.json)
+* Link to &rarr; [Generated Schema WellLog.1.0.0.json](../../Generated/work-product-component/WellLog.1.0.0.json)
+* Link to &rarr; [Example Record WellLog.1.0.0.json](../../Examples/work-product-component/WellLog.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -163,6 +163,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components | many (as array) |
  

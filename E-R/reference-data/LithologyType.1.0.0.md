@@ -8,9 +8,10 @@ LithologyType describes types of compositions of geologic units. This set of ref
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LithologyType:1.0.0`
 * Governance Authorities: OSDU, Energistics
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Authoring Schema LithologyType.1.0.0](../../Authoring/reference-data/LithologyType.1.0.0.json)
-* Link to &rarr; [Generated Schema LithologyType.1.0.0](../../Generated/reference-data/LithologyType.1.0.0.json)
-* Link to &rarr; [Example Record LithologyType.1.0.0](../../Examples/reference-data/LithologyType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook LithologyType.1.0.0.xlsx](../../Proposals/reference-data/LithologyType.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema LithologyType.1.0.0.json](../../Authoring/reference-data/LithologyType.1.0.0.json)
+* Link to &rarr; [Generated Schema LithologyType.1.0.0.json](../../Generated/reference-data/LithologyType.1.0.0.json)
+* Link to &rarr; [Example Record LithologyType.1.0.0.json](../../Examples/reference-data/LithologyType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -54,7 +55,7 @@ LithologyType describes types of compositions of geologic units. This set of ref
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].EffectiveDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].TerminationDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|~~data.ID~~|~~[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)~~|~~string~~|~~optional~~|~~Id~~|~~DEPRECATED: replaced by system property 'id'. Previously: Surrogate key to uniquely identify an instance in a domain list.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+|data.ID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|External Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InactiveIndicator|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|boolean|optional|Inactive Indicator|By default reference values are considered as 'active'. An absent 'InactiveIndicator' property value means the reference value is in active use. When 'InactiveIndicator' is set true the reverence value is no longer in use and should no longer be offered as a choice.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Description|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Description|The text which describes a NAME TYPE in detail.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Code|The abbreviation or mnemonic for a reference type if defined. Example: WELL and WLBR.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|0|(No example)|
@@ -66,127 +67,12 @@ LithologyType describes types of compositions of geologic units. This set of ref
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for LithologyType.1.0.0
-
-
-Status: Authoring
-
-
-|Name|AliasName|AliasNameTypeID|DefinitionOrganisationID|AttributionAuthority|AttributionPublication|AttributionRevision|
-|-----|-----|-----|-----|-----|-----|-----|
-|alkali feldspar rhyolite|alkali feldspar rhyolite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|alkali olivine basalt|alkali olivine basalt|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|amphibolite|amphibolite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|andesite|andesite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|anhydrite|anhydrite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|anorthositic rock|anorthositic rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|anthracite|anthracite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|aplite|aplite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|arenite|arenite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|argillaceous|argillaceous|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|arkose|arkose|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|basalt|basalt|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|basanite|basanite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|bauxite|bauxite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|bituminous coal|bituminous coal|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|blueschist metamorphic rock|blueschist metamorphic rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|boninite|boninite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|breccia|breccia|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|carbonate ooze|carbonate ooze|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|carbonatite|carbonatite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|chalk|chalk|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|chert|chert|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|claystone|claystone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|clay|clay|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|coal|coal|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|conglomerate|conglomerate|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|dacite|dacite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|diabase|diabase|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|diamictite|diamictite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|diorite|diorite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|dioritoid|dioritoid|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|doleritic rock|doleritic rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|dolomite|dolomite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|dolomitic|dolomitic|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|eclogite|eclogite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|exotic alkaline rock|exotic alkaline rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|feldspar|feldspar|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|feldspathic arenite|feldspathic arenite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|fine grained igneous rock|fine grained igneous rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foid dioritoid|foid dioritoid|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foid gabbroid|foid gabbroid|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foid syenitoid|foid syenitoid|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foidite|foidite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foiditoid|foiditoid|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foidolite|foidolite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foliated metamorphic rock|foliated metamorphic rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|fragmental igneous rock|fragmental igneous rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gabbroic rock|gabbroic rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gabbroid|gabbroid|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gabbro|gabbro|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|glauconite|glauconite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gneiss|gneiss|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|granite|granite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|granodiorite|granodiorite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|granofels|granofels|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|granulite|granulite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gravel|gravel|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|greenstone|greenstone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gumbo|gumbo|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gypsum|gypsum|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|halite|halite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|hornfels|hornfels|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|igneous rock|igneous rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|impact generated material|impact generated material|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|impure dolomite|impure dolomite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|impure limestone|impure limestone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|intrusive rock (plutonic)|intrusive rock (plutonic)|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|iron rich sedimentary rock|iron rich sedimentary rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|kalsilitic and melilitic rocks|kalsilitic and melilitic rocks|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|komatiitic rock|komatiitic rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|latitic rock|latitic rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lignite|lignite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lime boundstone|lime boundstone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lime framestone|lime framestone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lime grainstone|lime grainstone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lime mudstone|lime mudstone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lime packstone|lime packstone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lime wackestone|lime wackestone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|limestone|limestone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|marble|marble|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|marl|marl|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|metamorphic rock|metamorphic rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|mica schist|mica schist|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|migmatite|migmatite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|monzogabbro|monzogabbro|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|mudstone|mudstone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|mud|mud|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|mylonitic rock|mylonitic rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|no description|no description|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|no sample|no sample|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|ooze|ooze|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|ophiolite|ophiolite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|organic bearing mudstone|organic bearing mudstone|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|peat|peat|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|pegmatite|pegmatite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|peridotite|peridotite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|phaneritic igneous rock|phaneritic igneous rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|phonolite|phonolite|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|phonolitoid|phonolitoid|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|phosphate rock|phosphate rock|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|phosphate|phosphate|InductryCode|Energistics RESQML 201|Energistics|RESQML|2|
-
-**_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # LithologyType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md) | LithologyTypeID | one |
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

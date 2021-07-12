@@ -7,9 +7,10 @@
 This represents a segmented  stream of fluids to support the allocation and aggregation of volumes.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ReportingEntity:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema ReportingEntity.1.0.0](../../Authoring/master-data/ReportingEntity.1.0.0.json)
-* Link to &rarr; [Generated Schema ReportingEntity.1.0.0](../../Generated/master-data/ReportingEntity.1.0.0.json)
-* Link to &rarr; [Example Record ReportingEntity.1.0.0](../../Examples/master-data/ReportingEntity.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook ReportingEntity.1.0.0.xlsx](../../Proposals/master-data/ReportingEntity.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema ReportingEntity.1.0.0.json](../../Authoring/master-data/ReportingEntity.1.0.0.json)
+* Link to &rarr; [Generated Schema ReportingEntity.1.0.0.json](../../Generated/master-data/ReportingEntity.1.0.0.json)
+* Link to &rarr; [Example Record ReportingEntity.1.0.0.json](../../Examples/master-data/ReportingEntity.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -81,7 +82,7 @@ This represents a segmented  stream of fluids to support the allocation and aggr
 |data.SpatialLocation.SpatialGeometryTypeID &rarr; [SpatialGeometryType](../reference-data/SpatialGeometryType.1.0.0.md)|[AbstractMaster.1.0.0](../abstract/AbstractMaster.1.0.0.md) [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md)|string|optional|Spatial Geometry Type Id|Indicates the expected look of the SpatialParameterType, e.g. Point, MultiPoint, LineString, MultiLineString, Polygon, MultiPolygon. The value constrains the type of geometries in the GeoJSON Wgs84Coordinates and AsIngestedCoordinates.|<code>^[\w\-\.]+:reference-data\-\-SpatialGeometryType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SpatialGeometryType](../reference-data/SpatialGeometryType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VersionCreationReason|[AbstractMaster.1.0.0](../abstract/AbstractMaster.1.0.0.md)|string|optional|Version Creation Reason|This describes the reason that caused the creation of a new version of this master data.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data_|_[AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md)_|_object_|_optional_|_AbstractFacility_| |_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|~~data.FacilityID~~|~~[AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md)~~|~~string~~|~~optional~~|~~Facility Id~~|~~DEPRECATED: replaced by system property 'id'. A system-specified unique identifier of a Facility.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+|data.FacilityID|[AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md)|string|optional|External Facility Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FacilityTypeID &rarr; [FacilityType](../reference-data/FacilityType.1.0.0.md)|[AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md)|string|optional|Facility Type Id|The definition of a kind of capability to perform a business function or a service.|<code>^[\w\-\.]+:reference-data\-\-FacilityType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FacilityType](../reference-data/FacilityType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.FacilityOperators[]_|_[AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) [AbstractFacilityOperator.1.0.0](../abstract/AbstractFacilityOperator.1.0.0.md)_|_object_|_optional_|_AbstractFacilityOperator_|_The history of operator organizations of the facility. Fragment Description: The organisation that was responsible for a facility at some point in time._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.FacilityOperators[].FacilityOperatorID|[AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) [AbstractFacilityOperator.1.0.0](../abstract/AbstractFacilityOperator.1.0.0.md)|string|optional|Facility Operator ID|Internal, unique identifier for an item 'AbstractFacilityOperator'. This identifier is used by 'AbstractFacility.CurrentOperatorID' and 'AbstractFacility.InitialOperatorID'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -130,6 +131,7 @@ This represents a segmented  stream of fluids to support the allocation and aggr
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -6,8 +6,9 @@
 # AbstractAssociatedWellComponent [Status: Pending]
 An array element of Well Master components associated with other parts of the WellTaxonomy
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractAssociatedWellComponent:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractAssociatedWellComponent.1.0.0](../../Authoring/abstract/AbstractAssociatedWellComponent.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractAssociatedWellComponent.1.0.0](../../Generated/abstract/AbstractAssociatedWellComponent.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractAssociatedWellComponent.1.0.0.xlsx](../../Proposals/abstract/AbstractAssociatedWellComponent.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractAssociatedWellComponent.1.0.0.json](../../Authoring/abstract/AbstractAssociatedWellComponent.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractAssociatedWellComponent.1.0.0.json](../../Generated/abstract/AbstractAssociatedWellComponent.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

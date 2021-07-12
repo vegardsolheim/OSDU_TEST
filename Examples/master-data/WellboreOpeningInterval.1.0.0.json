@@ -156,6 +156,7 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
+    "FacilityID": "Example External Facility Identifier",
     "FacilityTypeID": "namespace:reference-data--FacilityType:Well:",
     "FacilityOperators": [
       {
@@ -198,13 +199,13 @@
     ],
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "VerticalMeasurementID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "ModelFeatureID": "namespace:master-data--ModelFeature:SomeUniqueModelFeatureID:",
-    "Type": "Example Type",
+    "UnitID": "namespace:master-data--ModelFeature:SomeUniqueModelFeatureID:",
+    "ReservoirType": "Example ReservoirType",
     "TotalOpeningLength": 12345.6,
     "ActiveOpeningLength": 12345.6,
     "AssociatedWellComponents": [
       {
-        "WellComponentTypeID": "namespace:reference-data--WellComponentType:WellboreCompletion:",
+        "WellComponentTypeID": "namespace:reference-data--WellComponentType:SomeUniqueWellComponentTypeID:",
         "WellComponentID": "namespace:master-data--IsolatedInterval:SomeUniqueIsolatedIntervalID:"
       }
     ],

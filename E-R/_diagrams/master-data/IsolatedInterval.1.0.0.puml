@@ -116,22 +116,7 @@ class "IsolatedInterval" <<master-data>>
    "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityStates"
    "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvents"
    "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications"
-   abstract class "AbstractAssociatedWellComponent" <<abstract>>
-   class "WellboreOpeningInterval" <<master-data>>
-   "AbstractAssociatedWellComponent" --> "1" "WellboreOpeningInterval" : "WellComponentID"
-   "WellboreOpeningInterval" *-- "1" "AbstractMaster" : "allOf"
-   "WellboreOpeningInterval" *-- "1" "AbstractFacility" : "allOf"
-   class "Wellbore" <<master-data>>
-   "WellboreOpeningInterval" --> "1" "Wellbore" : "WellboreID"
-   "Wellbore" *-- "1" "AbstractMaster" : "allOf"
-   "Wellbore" *-- "1" "AbstractFacility" : "allOf"
-   class "Well" <<master-data>>
-   "Wellbore" --> "1" "Well" : "WellID"
-   "Well" *-- "1" "AbstractMaster" : "allOf"
-   "Well" *-- "1" "AbstractFacility" : "allOf"
-   "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
-   "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
    class "VerticalMeasurementPath" <<reference-data>>
    "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
    class "VerticalMeasurementSource" <<reference-data>>
@@ -153,10 +138,19 @@ class "IsolatedInterval" <<master-data>>
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
    "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
+   class "Wellbore" <<master-data>>
    "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
-   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
+   "Wellbore" *-- "1" "AbstractMaster" : "allOf"
+   "Wellbore" *-- "1" "AbstractFacility" : "allOf"
+   class "Well" <<master-data>>
+   "Wellbore" --> "1" "Well" : "WellID"
+   "Well" *-- "1" "AbstractMaster" : "allOf"
+   "Well" *-- "1" "AbstractFacility" : "allOf"
+   "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
+   "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements.allOf"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons"
    "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
@@ -164,22 +158,33 @@ class "IsolatedInterval" <<master-data>>
    "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
    "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
    "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   "WellboreTrajectory" --> "*" "UnitOfMeasure" : "AvailableTrajectoryStationProperties.StationPropertyUnitID"
+   "WellboreTrajectory" --> "1" "Organisation" : "CompanyID"
    class "GeologicalFormation" <<reference-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   abstract class "AbstractAssociatedWellComponent" <<abstract>>
+   class "WellboreOpeningInterval" <<master-data>>
+   "AbstractAssociatedWellComponent" --> "1" "WellboreOpeningInterval" : "WellComponentID"
+   "WellboreOpeningInterval" *-- "1" "AbstractMaster" : "allOf"
+   "WellboreOpeningInterval" *-- "1" "AbstractFacility" : "allOf"
+   "WellboreOpeningInterval" --> "1" "Wellbore" : "WellboreID"
    "WellboreOpeningInterval" --> "1" "Wellbore" : "VerticalMeasurementID"
    class "ModelFeature" <<master-data>>
-   "WellboreOpeningInterval" --> "1" "ModelFeature" : "ModelFeatureID"
+   "WellboreOpeningInterval" --> "1" "ModelFeature" : "UnitID"
    "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
    "WellboreOpeningInterval" *-- "*" "AbstractAssociatedWellComponent" : "AssociatedWellComponents"
    class "IsolatedInterval" <<master-data>>
    "AbstractAssociatedWellComponent" --> "1" "IsolatedInterval" : "WellComponentID"
    "IsolatedInterval" *-- "1" "AbstractMaster" : "allOf"
    "IsolatedInterval" *-- "1" "AbstractFacility" : "allOf"
-   "IsolatedInterval" --> "1" "Wellbore" : "VerticalMeasurementID"
-   "IsolatedInterval" --> "1" "Wellbore" : "IsolatedIntervalID"
+   "IsolatedInterval" --> "1" "Wellbore" : "WellboreID"
+   "IsolatedInterval" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   "IsolatedInterval" --> "1" "IsolatedInterval" : "IsolatedIntervalID"
    "IsolatedInterval" *-- "*" "AbstractAssociatedWellComponent" : "AssociatedWellComponents"
+   "IsolatedInterval" --> "*" "Wellbore" : "IsolatedIntervalBases.WellboreID"
+   "IsolatedInterval" *-- "*" "AbstractFacilityVerticalMeasurement" : "IsolatedIntervalBases.VerticalMeasurement"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>
