@@ -498,11 +498,11 @@
       },
       "data": {
         "Name": "x-osdu-default-spatial-priority",
-        "Description": "Some OSDU entities carry more than one spatial location property (a $ref to AbstractSpatialLocation). In order to disambiguate the selection of a default location, this tag has been created. The value ot this extension property is an array of strings. The order determines the priority. The first element has highest priority. Example for master-data--Wellbore: \n\"x-osdu-default-spatial-priority\": [\n    \"data.ProjectedBottomHoleLocation\",\n    \"data.GeographicBottomHoleLocation\",\n    \"data.SpatialLocation\"\n  ]",
+        "Description": "Some OSDU entities carry more than one spatial location property (a $ref to AbstractSpatialLocation). In order to disambiguate the selection of a default location, this tag has been created. The value ot this extension property is an array of strings. The order determines the priority. The first element has highest priority. Example for master-data--Wellbore: \n  \"x-osdu-default-spatial-priority\": {\n    \"DefaultLocation\": [\n      \"data.ProjectedBottomHoleLocation\",\n      \"data.GeographicBottomHoleLocation\",\n      \"data.SpatialLocation\"\n    ]\n  }",
         "Code": "x-osdu-default-spatial-priority",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3 M7",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 18e1bfed."
+        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 16b07d2b."
       }
     }
   ]
