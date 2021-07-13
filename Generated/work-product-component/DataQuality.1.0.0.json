@@ -126,7 +126,8 @@
               "description": "The list of evaluated quality metrics for the evaluated data record.",
               "$ref": "../abstract/AbstractQualityMetric.1.0.0.json"
             }
-          }
+          },
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -134,7 +135,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }

@@ -109,7 +109,8 @@
               "format": "date-time",
               "example": "2020-12-16T11:52:24.477Z"
             }
-          }
+          },
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -117,7 +118,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }
