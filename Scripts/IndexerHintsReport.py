@@ -34,7 +34,7 @@ class IndexerHintsReport(object):
         if kind in IndexerHintsReport.HINTS:
             for item in IndexerHintsReport.HINTS[kind]:
                 parts = item.split('|')
-                if parts[2].startswith(cumulative):
+                if parts[2] == cumulative:
                     return parts[3]
         return ''
 
