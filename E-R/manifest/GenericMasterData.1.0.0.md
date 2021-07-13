@@ -52,7 +52,7 @@ An auto-generated placeholder schema representing master-data group-type records
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | MasterData | many (as array) |
+| Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | MasterData[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

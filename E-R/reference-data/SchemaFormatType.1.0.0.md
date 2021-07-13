@@ -107,7 +107,7 @@ Status: Published
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractDataset.1.0.0](../abstract/AbstractDataset.1.0.0.md) | SchemaFormatTypeID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | SchemaFormatTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

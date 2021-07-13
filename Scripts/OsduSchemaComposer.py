@@ -374,6 +374,8 @@ class OsduSchemaComposer(object):
         cardinality = '1'
         if array:
             cardinality = Constants.CARDINALITY_MANY
+            if isinstance(raw, dict) and raw.get(Constants.TYPE, '') == Constants.ARRAY:
+                root += '[]'
         if isinstance(raw, dict):
             if Constants.D_REF in raw:
                 self.__process_d_ref(cardinality, my_dependencies, my_relations, raw, root)
