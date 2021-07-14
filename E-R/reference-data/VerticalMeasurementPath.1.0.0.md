@@ -11,6 +11,7 @@ Used to describe the vertical measurement paths.
 * Link to &rarr; [Authoring Schema VerticalMeasurementPath.1.0.0.json](../../Authoring/reference-data/VerticalMeasurementPath.1.0.0.json)
 * Link to &rarr; [Generated Schema VerticalMeasurementPath.1.0.0.json](../../Generated/reference-data/VerticalMeasurementPath.1.0.0.json)
 * Link to &rarr; [Example Record VerticalMeasurementPath.1.0.0.json](../../Examples/reference-data/VerticalMeasurementPath.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -11,6 +11,7 @@ Work Product Component describing an individual instance of a wellbore trajector
 * Link to &rarr; [Authoring Schema WellboreTrajectory.1.0.0.json](../../Authoring/work-product-component/WellboreTrajectory.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreTrajectory.1.0.0.json](../../Generated/work-product-component/WellboreTrajectory.1.0.0.json)
 * Link to &rarr; [Example Record WellboreTrajectory.1.0.0.json](../../Examples/work-product-component/WellboreTrajectory.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
