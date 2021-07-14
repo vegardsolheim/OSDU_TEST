@@ -249,12 +249,6 @@ class Report(object):
         return title, schema_status
 
     @staticmethod
-    def __data_block_begins(prev_cum_id: str, current_cum_id: str) -> bool:
-        p = prev_cum_id.replace('_', '', 1).replace('~~', '')
-        c = current_cum_id.replace('_', '', 1).replace('~~', '')
-        return not p.startswith(Constants.SYS_DATA) and c.startswith(Constants.SYS_DATA)
-
-    @staticmethod
     def __add_table_header(lines, headers):
         lines.append(Report.COL_SEP + Report.COL_SEP.join(headers) + Report.COL_SEP)
         sep = ['-----']
