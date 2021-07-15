@@ -1,0 +1,5045 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Phanerozoic",
+        "Description": "Eon",
+        "Code": "Phanerozoic",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cenozoic",
+        "Description": "Era",
+        "Code": "Phanerozoic_Cenozoic",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mesozoic",
+        "Description": "Era",
+        "Code": "Phanerozoic_Mesozoic",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Quaternary",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Quaternary",
+        "Description": "Period",
+        "Code": "Phanerozoic_Cenozoic_Quaternary",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Quaternary",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Neogene",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Neogene",
+        "Description": "Period",
+        "Code": "Phanerozoic_Cenozoic_Neogene",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Neogene",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Paleogene",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Paleogene",
+        "Description": "Period",
+        "Code": "Phanerozoic_Cenozoic_Paleogene",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Paleogene",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Creataceous",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Creataceous",
+        "Description": "Period",
+        "Code": "Phanerozoic_Mesozoic_Creataceous",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Creataceous",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Quaternary_Holocene",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Holocene",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Quaternary_Holocene",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Quaternary_Holocene",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Quaternary_Pleistocene",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pleistocene",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Quaternary_Pleistocene",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Quaternary_Pleistocene",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Neogene_Pliocene",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pliocene",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Neogene_Pliocene",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Neogene_Pliocene",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Neogene_Miocene",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Miocene",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Neogene_Miocene",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Neogene_Miocene",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Paleogene_Oligocene",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Oligocene",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Paleogene_Oligocene",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Paleogene_Oligocene",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Paleogene_Eocene",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Eocene",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Paleogene_Eocene",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Paleogene_Eocene",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Paleogene_Paleocene",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Paleocene",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Paleogene_Paleocene",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Paleogene_Paleocene",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Creataceous_UpperCreataceous",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Upper Creataceous",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Mesozoic_Creataceous_UpperCreataceous",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Creataceous_UpperCreataceous",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Creataceous_LowerCreataceous",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lower Creataceous",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Mesozoic_Creataceous_LowerCreataceous",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Creataceous_LowerCreataceous",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Quaternary_Holocene_Holocene",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Holocene",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Quaternary_Holocene_Holocene",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Quaternary_Holocene_Holocene",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Quaternary_Pleistocene_UpperPleistocene",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Upper Pleistocene",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Quaternary_Pleistocene_UpperPleistocene",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Quaternary_Pleistocene_UpperPleistocene",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Quaternary_Pleistocene_MiddlePleistocene",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Middle Pleistocene",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Quaternary_Pleistocene_MiddlePleistocene",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Quaternary_Pleistocene_MiddlePleistocene",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Quaternary_Pleistocene_Calabrian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Calabrian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Quaternary_Pleistocene_Calabrian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Quaternary_Pleistocene_Calabrian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Quaternary_Pleistocene_Gelasian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gelasian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Quaternary_Pleistocene_Gelasian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Quaternary_Pleistocene_Gelasian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Neogene_Pliocene_Piacenzian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Piacenzian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Neogene_Pliocene_Piacenzian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Neogene_Pliocene_Piacenzian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Neogene_Pliocene_Zanclean",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Zanclean",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Neogene_Pliocene_Zanclean",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Neogene_Pliocene_Zanclean",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Neogene_Miocene_Messinian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Messinian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Neogene_Miocene_Messinian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Neogene_Miocene_Messinian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Neogene_Miocene_Tortonian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tortonian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Neogene_Miocene_Tortonian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Neogene_Miocene_Tortonian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Neogene_Miocene_Serravallian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Serravallian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Neogene_Miocene_Serravallian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Neogene_Miocene_Serravallian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Neogene_Miocene_Langhian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Langhian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Neogene_Miocene_Langhian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Neogene_Miocene_Langhian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Neogene_Miocene_Burdigalian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Burdigalian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Neogene_Miocene_Burdigalian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Neogene_Miocene_Burdigalian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Neogene_Miocene_Aquitanian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Aquitanian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Neogene_Miocene_Aquitanian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Neogene_Miocene_Aquitanian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Paleogene_Oligocene_Chattian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Chattian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Paleogene_Oligocene_Chattian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Paleogene_Oligocene_Chattian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Paleogene_Oligocene_Rupelian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rupelian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Paleogene_Oligocene_Rupelian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Paleogene_Oligocene_Rupelian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Paleogene_Eocene_Priabonian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Priabonian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Paleogene_Eocene_Priabonian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Paleogene_Eocene_Priabonian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Paleogene_Eocene_Bartonian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bartonian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Paleogene_Eocene_Bartonian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Paleogene_Eocene_Bartonian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Paleogene_Eocene_Lutetian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lutetian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Paleogene_Eocene_Lutetian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Paleogene_Eocene_Lutetian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Paleogene_Eocene_Ypresian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ypresian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Paleogene_Eocene_Ypresian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Paleogene_Eocene_Ypresian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Paleogene_Paleocene_Thanetian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Thanetian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Paleogene_Paleocene_Thanetian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Paleogene_Paleocene_Thanetian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Paleogene_Paleocene_Selandian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Selandian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Paleogene_Paleocene_Selandian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Paleogene_Paleocene_Selandian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Paleogene_Paleocene_Danian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Danian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Paleogene_Paleocene_Danian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Paleogene_Paleocene_Danian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Maastrichtian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Maastrichtian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Maastrichtian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Maastrichtian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Campanian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Campanian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Campanian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Campanian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Santonian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Santonian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Santonian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Santonian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Coniacian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Coniacian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Coniacian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Coniacian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Turonian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Turonian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Turonian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Turonian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Cenomanian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cenomanian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Cenomanian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Cenomanian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Albian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Albian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Albian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Albian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Aptian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Aptian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Aptian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Aptian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Barremian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Barremian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Barremian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Barremian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Hauterivian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hauterivian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Hauterivian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Hauterivian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Valanginian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Valanginian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Valanginian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Valanginian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Berriasian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Berriasian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Berriasian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Berriasian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Jurassic",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Jurassic",
+        "Description": "Period",
+        "Code": "Phanerozoic_Mesozoic_Jurassic",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Jurassic",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Triassic",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Triassic",
+        "Description": "Period",
+        "Code": "Phanerozoic_Mesozoic_Triassic",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Triassic",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Permian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Permian ",
+        "Description": "Period",
+        "Code": "Phanerozoic_Mesozoic_Permian ",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Permian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Carboniferous",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Carboniferous ",
+        "Description": "Period",
+        "Code": "Phanerozoic_Mesozoic_Carboniferous ",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Carboniferous",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Jurassic_UpperJurassic",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Upper Jurassic",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Mesozoic_Jurassic_UpperJurassic",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Jurassic_UpperJurassic",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Jurassic_MiddleJurassic",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Middle Jurassic",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Mesozoic_Jurassic_MiddleJurassic",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Jurassic_MiddleJurassic",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Jurassic_LowerJurassic",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lower Jurassic",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Mesozoic_Jurassic_LowerJurassic",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Jurassic_LowerJurassic",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Triassic_UpperTriassic",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Upper Triassic",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Mesozoic_Triassic_UpperTriassic",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Triassic_UpperTriassic",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Triassic_MiddleTriassic",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Middle Triassic",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Mesozoic_Triassic_MiddleTriassic",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Triassic_MiddleTriassic",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Triassic_LowerTriassic",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lower Triassic",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Mesozoic_Triassic_LowerTriassic",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Triassic_LowerTriassic",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Permian_Lopingian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lopingian",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Mesozoic_Permian_Lopingian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Permian_Lopingian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Permian_Guadalupian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Guadalupian",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Mesozoic_Permian_Guadalupian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Permian_Guadalupian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Permian_Cisuralian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cisuralian",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Mesozoic_Permian_Cisuralian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Permian_Cisuralian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Carboniferous_UpperPennsylvanian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Upper Pennsylvanian",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Mesozoic_Carboniferous_UpperPennsylvanian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Carboniferous_UpperPennsylvanian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Carboniferous_MiddlePennsylvanian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Middle Pennsylvanian",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Mesozoic_Carboniferous_MiddlePennsylvanian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Carboniferous_MiddlePennsylvanian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Carboniferous_LowerPennsylvanian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lower Pennsylvanian",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Mesozoic_Carboniferous_LowerPennsylvanian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Carboniferous_LowerPennsylvanian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Carboniferous_UpperMississippian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Upper Mississippian",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Mesozoic_Carboniferous_UpperMississippian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Carboniferous_UpperMississippian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Carboniferous_MiddleMississippian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Middle Mississippian",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Mesozoic_Carboniferous_MiddleMississippian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Carboniferous_MiddleMississippian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Carboniferous_LowerMississippian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lower Mississippian",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Mesozoic_Carboniferous_LowerMississippian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Carboniferous_LowerMississippian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Jurassic_UpperJurassic_Tithonian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tithonian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Jurassic_UpperJurassic_Tithonian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Jurassic_UpperJurassic_Tithonian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Jurassic_UpperJurassic_Kimmeridgian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Kimmeridgian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Jurassic_UpperJurassic_Kimmeridgian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Jurassic_UpperJurassic_Kimmeridgian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Jurassic_UpperJurassic_Oxfordian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Oxfordian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Jurassic_UpperJurassic_Oxfordian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Jurassic_UpperJurassic_Oxfordian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Jurassic_MiddleJurassic_Callovian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Callovian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Jurassic_MiddleJurassic_Callovian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Jurassic_MiddleJurassic_Callovian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Jurassic_MiddleJurassic_Bathonian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bathonian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Jurassic_MiddleJurassic_Bathonian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Jurassic_MiddleJurassic_Bathonian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Jurassic_MiddleJurassic_Bajocian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bajocian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Jurassic_MiddleJurassic_Bajocian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Jurassic_MiddleJurassic_Bajocian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Jurassic_MiddleJurassic_Aalenian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Aalenian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Jurassic_MiddleJurassic_Aalenian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Jurassic_MiddleJurassic_Aalenian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Jurassic_LowerJurassic_Toarcian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Toarcian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Jurassic_LowerJurassic_Toarcian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Jurassic_LowerJurassic_Toarcian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Jurassic_LowerJurassic_Pliensbachian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pliensbachian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Jurassic_LowerJurassic_Pliensbachian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Jurassic_LowerJurassic_Pliensbachian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Jurassic_LowerJurassic_Sinemurian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sinemurian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Jurassic_LowerJurassic_Sinemurian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Jurassic_LowerJurassic_Sinemurian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Jurassic_LowerJurassic_Hettangian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hettangian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Jurassic_LowerJurassic_Hettangian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Jurassic_LowerJurassic_Hettangian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Triassic_UpperTriassic_Rhaetian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rhaetian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Triassic_UpperTriassic_Rhaetian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Triassic_UpperTriassic_Rhaetian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Triassic_UpperTriassic_Norian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Norian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Triassic_UpperTriassic_Norian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Triassic_UpperTriassic_Norian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Triassic_UpperTriassic_Carnian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Carnian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Triassic_UpperTriassic_Carnian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Triassic_UpperTriassic_Carnian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Triassic_MiddleTriassic_Ladinian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ladinian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Triassic_MiddleTriassic_Ladinian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Triassic_MiddleTriassic_Ladinian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Triassic_MiddleTriassic_Anisian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Anisian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Triassic_MiddleTriassic_Anisian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Triassic_MiddleTriassic_Anisian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Triassic_LowerTriassic_Olenekian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Olenekian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Triassic_LowerTriassic_Olenekian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Triassic_LowerTriassic_Olenekian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Triassic_LowerTriassic_Induan",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Induan",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Triassic_LowerTriassic_Induan",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Triassic_LowerTriassic_Induan",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Permian_Lopingian_Changhsingian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Changhsingian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Permian_Lopingian_Changhsingian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Permian_Lopingian_Changhsingian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Permian_Lopingian_Wuchiapingian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wuchiapingian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Permian_Lopingian_Wuchiapingian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Permian_Lopingian_Wuchiapingian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Permian_Guadalupian_Capitanian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Capitanian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Permian_Guadalupian_Capitanian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Permian_Guadalupian_Capitanian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Permian_Guadalupian_Wordian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wordian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Permian_Guadalupian_Wordian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Permian_Guadalupian_Wordian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Permian_Guadalupian_Roadian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Roadian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Permian_Guadalupian_Roadian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Permian_Guadalupian_Roadian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Permian_Cisuralian_Kungurian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Kungurian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Permian_Cisuralian_Kungurian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Permian_Cisuralian_Kungurian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Permian_Cisuralian_Artinskian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Artinskian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Permian_Cisuralian_Artinskian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Permian_Cisuralian_Artinskian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Permian_Cisuralian_Sakmarian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sakmarian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Permian_Cisuralian_Sakmarian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Permian_Cisuralian_Sakmarian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Permian_Cisuralian_Asselian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Asselian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Permian_Cisuralian_Asselian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Permian_Cisuralian_Asselian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Carboniferous_UpperPennsylvanian_Gzhelian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gzhelian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Carboniferous_UpperPennsylvanian_Gzhelian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Carboniferous_UpperPennsylvanian_Gzhelian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Carboniferous_UpperPennsylvanian_Kasimovian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Kasimovian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Carboniferous_UpperPennsylvanian_Kasimovian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Carboniferous_UpperPennsylvanian_Kasimovian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Carboniferous_MiddlePennsylvanian_Moscovian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Moscovian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Carboniferous_MiddlePennsylvanian_Moscovian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Carboniferous_MiddlePennsylvanian_Moscovian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Carboniferous_LowerPennsylvanian_Bashkirian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bashkirian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Carboniferous_LowerPennsylvanian_Bashkirian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Carboniferous_LowerPennsylvanian_Bashkirian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Carboniferous_UpperMississippian_Serpukhovian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Serpukhovian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Carboniferous_UpperMississippian_Serpukhovian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Carboniferous_UpperMississippian_Serpukhovian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Carboniferous_MiddleMississippian_Visean",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Visean",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Carboniferous_MiddleMississippian_Visean",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Carboniferous_MiddleMississippian_Visean",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Mesozoic_Carboniferous_LowerMississippian_Tournaisian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tournaisian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Mesozoic_Carboniferous_LowerMississippian_Tournaisian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Mesozoic_Carboniferous_LowerMississippian_Tournaisian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Devonian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Devonian",
+        "Description": "Period",
+        "Code": "Phanerozoic_Cenozoic_Devonian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Devonian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Silurian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Silurian",
+        "Description": "Period",
+        "Code": "Phanerozoic_Cenozoic_Silurian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Silurian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Ordovician",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ordovician",
+        "Description": "Period",
+        "Code": "Phanerozoic_Cenozoic_Ordovician",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Ordovician",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Cambrian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cambrian",
+        "Description": "Period",
+        "Code": "Phanerozoic_Cenozoic_Cambrian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Cambrian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Devonian_UpperDevonian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Upper Devonian",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Devonian_UpperDevonian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Devonian_UpperDevonian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Devonian_MiddleDevonian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Middle Devonian",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Devonian_MiddleDevonian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Devonian_MiddleDevonian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Devonian_LowerDevonian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lower Devonian",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Devonian_LowerDevonian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Devonian_LowerDevonian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Silurian_Pridoli",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pridoli",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Silurian_Pridoli",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Silurian_Pridoli",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Silurian_Ludlow",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ludlow",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Silurian_Ludlow",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Silurian_Ludlow",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Silurian_Wenlock",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wenlock",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Silurian_Wenlock",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Silurian_Wenlock",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Silurian_Llandovery",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Llandovery",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Silurian_Llandovery",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Silurian_Llandovery",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Ordovician_UpperOrdovician",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Upper Ordovician",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Ordovician_UpperOrdovician",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Ordovician_UpperOrdovician",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Ordovician_MiddleOrdovician",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Middle Ordovician",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Ordovician_MiddleOrdovician",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Ordovician_MiddleOrdovician",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Ordovician_LowerOrdovician",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lower Ordovician",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Ordovician_LowerOrdovician",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Ordovician_LowerOrdovician",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Cambrian_Furongian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Furongian",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Cambrian_Furongian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Cambrian_Furongian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Cambrian_CambrianSeries3",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cambrian Series3",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Cambrian_CambrianSeries3",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Cambrian_CambrianSeries3",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Cambrian_CambrianSeries2",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cambrian Series2",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Cambrian_CambrianSeries2",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Cambrian_CambrianSeries2",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Cambrian_Terreneuvian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Terreneuvian",
+        "Description": "Epoch",
+        "Code": "Phanerozoic_Cenozoic_Cambrian_Terreneuvian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Cambrian_Terreneuvian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Devonian_UpperDevonian_Famennian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Famennian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Devonian_UpperDevonian_Famennian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Devonian_UpperDevonian_Famennian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Devonian_UpperDevonian_Frasnian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Frasnian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Devonian_UpperDevonian_Frasnian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Devonian_UpperDevonian_Frasnian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Devonian_MiddleDevonian_Givetian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Givetian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Devonian_MiddleDevonian_Givetian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Devonian_MiddleDevonian_Givetian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Devonian_MiddleDevonian_Eifelian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Eifelian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Devonian_MiddleDevonian_Eifelian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Devonian_MiddleDevonian_Eifelian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Devonian_LowerDevonian_Emsian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Emsian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Devonian_LowerDevonian_Emsian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Devonian_LowerDevonian_Emsian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Devonian_LowerDevonian_Pragian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pragian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Devonian_LowerDevonian_Pragian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Devonian_LowerDevonian_Pragian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Devonian_LowerDevonian_Lochkovian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lochkovian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Devonian_LowerDevonian_Lochkovian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Devonian_LowerDevonian_Lochkovian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Silurian_Pridoli_Pridoli",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pridoli",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Silurian_Pridoli_Pridoli",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Silurian_Pridoli_Pridoli",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Silurian_Ludlow_Ludfordian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ludfordian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Silurian_Ludlow_Ludfordian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Silurian_Ludlow_Ludfordian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Silurian_Ludlow_Gorstian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gorstian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Silurian_Ludlow_Gorstian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Silurian_Ludlow_Gorstian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Silurian_Wenlock_Homerian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Homerian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Silurian_Wenlock_Homerian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Silurian_Wenlock_Homerian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Silurian_Wenlock_Sheinwoodian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sheinwoodian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Silurian_Wenlock_Sheinwoodian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Silurian_Wenlock_Sheinwoodian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Silurian_Llandovery_Telychian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Telychian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Silurian_Llandovery_Telychian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Silurian_Llandovery_Telychian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Silurian_Llandovery_Aeronian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Aeronian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Silurian_Llandovery_Aeronian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Silurian_Llandovery_Aeronian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Silurian_Llandovery_Rhuddanian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rhuddanian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Silurian_Llandovery_Rhuddanian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Silurian_Llandovery_Rhuddanian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Ordovician_UpperOrdovician_Hirnantian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hirnantian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Ordovician_UpperOrdovician_Hirnantian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Ordovician_UpperOrdovician_Hirnantian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Ordovician_UpperOrdovician_Katian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Katian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Ordovician_UpperOrdovician_Katian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Ordovician_UpperOrdovician_Katian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Ordovician_UpperOrdovician_Sandbian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sandbian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Ordovician_UpperOrdovician_Sandbian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Ordovician_UpperOrdovician_Sandbian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Ordovician_MiddleOrdovician_Darriwilian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Darriwilian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Ordovician_MiddleOrdovician_Darriwilian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Ordovician_MiddleOrdovician_Darriwilian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Ordovician_MiddleOrdovician_Dapingian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dapingian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Ordovician_MiddleOrdovician_Dapingian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Ordovician_MiddleOrdovician_Dapingian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Ordovician_LowerOrdovician_Floian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Floian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Ordovician_LowerOrdovician_Floian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Ordovician_LowerOrdovician_Floian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Ordovician_LowerOrdovician_Tremadocian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tremadocian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Ordovician_LowerOrdovician_Tremadocian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Ordovician_LowerOrdovician_Tremadocian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Cambrian_Furongian_Stage10",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stage 10",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Cambrian_Furongian_Stage10",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Cambrian_Furongian_Stage10",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Cambrian_Furongian_Jiangshanian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Jiangshanian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Cambrian_Furongian_Jiangshanian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Cambrian_Furongian_Jiangshanian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Cambrian_Furongian_Paibian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Paibian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Cambrian_Furongian_Paibian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Cambrian_Furongian_Paibian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Cambrian_CambrianSeries3_Guzhangian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Guzhangian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Cambrian_CambrianSeries3_Guzhangian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Cambrian_CambrianSeries3_Guzhangian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Cambrian_CambrianSeries3_Drumian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drumian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Cambrian_CambrianSeries3_Drumian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Cambrian_CambrianSeries3_Drumian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Cambrian_CambrianSeries3_Stage5",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stage 5",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Cambrian_CambrianSeries3_Stage5",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Cambrian_CambrianSeries3_Stage5",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Cambrian_CambrianSeries2_Stage4",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stage 4",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Cambrian_CambrianSeries2_Stage4",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Cambrian_CambrianSeries2_Stage4",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Cambrian_CambrianSeries2_Stage3",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stage 3",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Cambrian_CambrianSeries2_Stage3",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Cambrian_CambrianSeries2_Stage3",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Cambrian_Terreneuvian_Stage2",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stage 2",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Cambrian_Terreneuvian_Stage2",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Cambrian_Terreneuvian_Stage2",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic_Cenozoic_Cambrian_Terreneuvian_Fortunian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fortunian",
+        "Description": "Age",
+        "Code": "Phanerozoic_Cenozoic_Cambrian_Terreneuvian_Fortunian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Phanerozoic_Cenozoic_Cambrian_Terreneuvian_Fortunian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Precambrian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Precambrian",
+        "Description": "Eon",
+        "Code": "Precambrian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "Precambrian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianProterozoic",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Proterozoic",
+        "Description": "Eon",
+        "Code": "PrecambrianProterozoic",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianProterozoic",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianArchean",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Archean",
+        "Description": "Eon",
+        "Code": "PrecambrianArchean",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianArchean",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianHadean",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hadean",
+        "Description": "Eon",
+        "Code": "PrecambrianHadean",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianHadean",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianProterozoic_Neoproterozoic",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Neoproterozoic",
+        "Description": "Era",
+        "Code": "PrecambrianProterozoic_Neoproterozoic",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianProterozoic_Neoproterozoic",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianProterozoic_Mesoproterozoic",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mesoproterozoic",
+        "Description": "Era",
+        "Code": "PrecambrianProterozoic_Mesoproterozoic",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianProterozoic_Mesoproterozoic",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianProterozoic_Paleoproterozoic",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Paleoproterozoic",
+        "Description": "Era",
+        "Code": "PrecambrianProterozoic_Paleoproterozoic",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianProterozoic_Paleoproterozoic",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianArchean_Neoarchean",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Neoarchean",
+        "Description": "Era",
+        "Code": "PrecambrianArchean_Neoarchean",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianArchean_Neoarchean",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianArchean_Mesoarchean",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mesoarchean",
+        "Description": "Era",
+        "Code": "PrecambrianArchean_Mesoarchean",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianArchean_Mesoarchean",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianArchean_Paleoarchean",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Paleoarchean",
+        "Description": "Era",
+        "Code": "PrecambrianArchean_Paleoarchean",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianArchean_Paleoarchean",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianArchean_Eoarchean",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Eoarchean",
+        "Description": "Era",
+        "Code": "PrecambrianArchean_Eoarchean",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianArchean_Eoarchean",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianHadean_Hadean",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hadean",
+        "Description": "Era",
+        "Code": "PrecambrianHadean_Hadean",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianHadean_Hadean",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianProterozoic_Neoproterozoic_Ediacaran",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ediacaran",
+        "Description": "Period",
+        "Code": "PrecambrianProterozoic_Neoproterozoic_Ediacaran",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianProterozoic_Neoproterozoic_Ediacaran",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianProterozoic_Neoproterozoic_Cryogenian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cryogenian",
+        "Description": "Period",
+        "Code": "PrecambrianProterozoic_Neoproterozoic_Cryogenian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianProterozoic_Neoproterozoic_Cryogenian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianProterozoic_Neoproterozoic_Tonian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tonian",
+        "Description": "Period",
+        "Code": "PrecambrianProterozoic_Neoproterozoic_Tonian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianProterozoic_Neoproterozoic_Tonian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianProterozoic_Mesoproterozoic_Stenian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stenian",
+        "Description": "Period",
+        "Code": "PrecambrianProterozoic_Mesoproterozoic_Stenian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianProterozoic_Mesoproterozoic_Stenian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianProterozoic_Mesoproterozoic_Ectasian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ectasian",
+        "Description": "Period",
+        "Code": "PrecambrianProterozoic_Mesoproterozoic_Ectasian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianProterozoic_Mesoproterozoic_Ectasian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianProterozoic_Mesoproterozoic_Calymmian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Calymmian",
+        "Description": "Period",
+        "Code": "PrecambrianProterozoic_Mesoproterozoic_Calymmian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianProterozoic_Mesoproterozoic_Calymmian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianProterozoic_Paleoproterozoic_Statherian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Statherian",
+        "Description": "Period",
+        "Code": "PrecambrianProterozoic_Paleoproterozoic_Statherian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianProterozoic_Paleoproterozoic_Statherian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianProterozoic_Paleoproterozoic_Orosirian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Orosirian",
+        "Description": "Period",
+        "Code": "PrecambrianProterozoic_Paleoproterozoic_Orosirian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianProterozoic_Paleoproterozoic_Orosirian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianProterozoic_Paleoproterozoic_Rhyacian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rhyacian",
+        "Description": "Period",
+        "Code": "PrecambrianProterozoic_Paleoproterozoic_Rhyacian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianProterozoic_Paleoproterozoic_Rhyacian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianProterozoic_Paleoproterozoic_Siderian",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Siderian",
+        "Description": "Period",
+        "Code": "PrecambrianProterozoic_Paleoproterozoic_Siderian",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianProterozoic_Paleoproterozoic_Siderian",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianArchean_Neoarchean_Neoarchean",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Neoarchean",
+        "Description": "Period",
+        "Code": "PrecambrianArchean_Neoarchean_Neoarchean",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianArchean_Neoarchean_Neoarchean",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianArchean_Mesoarchean_Mesoarchean",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mesoarchean",
+        "Description": "Period",
+        "Code": "PrecambrianArchean_Mesoarchean_Mesoarchean",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianArchean_Mesoarchean_Mesoarchean",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianArchean_Paleoarchean_Paleoarchean",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Paleoarchean",
+        "Description": "Period",
+        "Code": "PrecambrianArchean_Paleoarchean_Paleoarchean",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianArchean_Paleoarchean_Paleoarchean",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianArchean_Eoarchean_Eoarchean",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Eoarchean",
+        "Description": "Period",
+        "Code": "PrecambrianArchean_Eoarchean_Eoarchean",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianArchean_Eoarchean_Eoarchean",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:PrecambrianHadean_Hadean_Hadean",
+      "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hadean",
+        "Description": "Period",
+        "Code": "PrecambrianHadean_Hadean_Hadean",
+        "AttributionAuthority": "stratigraphy.org",
+        "ID": "PrecambrianHadean_Hadean_Hadean",
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+      }
+    }
+  ]
+}

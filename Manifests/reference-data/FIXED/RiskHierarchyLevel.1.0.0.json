@@ -24,8 +24,8 @@
         "Name": "Group/Global",
         "Description": "Group wide or Global risks",
         "Code": "GLOB",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 2e1a4486."
+        "AttributionAuthority": "BP",
+        "Source": "Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304."
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Region",
         "Description": "Region wide risks",
         "Code": "REG",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 2e1a4486."
+        "AttributionAuthority": "BP",
+        "Source": "Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304."
       }
     },
     {
@@ -76,10 +76,10 @@
       },
       "data": {
         "Name": "Field",
-        "Description": "Risks with appliacbility at a Field level",
+        "Description": "Risks with applicability at a Field level",
         "Code": "FLD",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 2e1a4486."
+        "AttributionAuthority": "BP",
+        "Source": "Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304."
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "Well",
         "Description": "Risks associated with a Well",
         "Code": "WELL",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 2e1a4486."
+        "AttributionAuthority": "BP",
+        "Source": "Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304."
       }
     }
   ]

@@ -1,0 +1,115 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--BhaStatus:Final",
+      "kind": "osdu:wks:reference-data--BhaStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Final",
+        "Description": "Status as during execution",
+        "AttributionAuthority": "WITSML",
+        "ID": "Final",
+        "Code": "Final",
+        "Source": "Workbook Authoring/BhaStatus.1.0.0.xlsx; commit SHA ebf3670b."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BhaStatus:Planned",
+      "kind": "osdu:wks:reference-data--BhaStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Planned",
+        "Description": "Status in the planning phase",
+        "AttributionAuthority": "WITSML",
+        "ID": "Planned",
+        "Code": "Planned",
+        "Source": "Workbook Authoring/BhaStatus.1.0.0.xlsx; commit SHA ebf3670b."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BhaStatus:Progress",
+      "kind": "osdu:wks:reference-data--BhaStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Progress",
+        "AttributionAuthority": "WITSML",
+        "ID": "Progress",
+        "Code": "Progress",
+        "Source": "Workbook Authoring/BhaStatus.1.0.0.xlsx; commit SHA ebf3670b."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BhaStatus:Unknown",
+      "kind": "osdu:wks:reference-data--BhaStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unknown",
+        "AttributionAuthority": "OSDU",
+        "ID": "Unknown",
+        "Code": "Unknown",
+        "Source": "Workbook Authoring/BhaStatus.1.0.0.xlsx; commit SHA ebf3670b."
+      }
+    }
+  ]
+}

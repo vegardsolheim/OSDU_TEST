@@ -1,0 +1,113 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SurveyType:Normal",
+      "kind": "osdu:wks:reference-data--SurveyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Normal",
+        "Description": "MD, Inc and Azi values loaded, all other items are calculated ",
+        "AttributionAuthority": "OSDU",
+        "Code": "Normal",
+        "Source": "Workbook Authoring/SurveyType.1.0.0.xlsx; commit SHA 47e4ac94."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SurveyType:Inclination%20Only",
+      "kind": "osdu:wks:reference-data--SurveyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Inclination Only",
+        "Description": "Surveys with no azimuth value",
+        "AttributionAuthority": "OSDU",
+        "Code": "Inclination Only",
+        "Source": "Workbook Authoring/SurveyType.1.0.0.xlsx; commit SHA 47e4ac94."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SurveyType:Inertial",
+      "kind": "osdu:wks:reference-data--SurveyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Inertial",
+        "Description": "MD, Inc, Azi, TVD, NS & EW fields all loaded. No calculations performed",
+        "AttributionAuthority": "OSDU",
+        "Code": "Inertial",
+        "Source": "Workbook Authoring/SurveyType.1.0.0.xlsx; commit SHA 47e4ac94."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SurveyType:Inertial%20%28Calc%20MD%2C%20Inc%2C%20Azi%29",
+      "kind": "osdu:wks:reference-data--SurveyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Inertial (Calc MD, Inc, Azi)",
+        "Description": "TVD, NS, and EW data loaded. All other items are calculated ",
+        "AttributionAuthority": "OSDU",
+        "Code": "Inertial (Calc MD, Inc, Azi)",
+        "Source": "Workbook Authoring/SurveyType.1.0.0.xlsx; commit SHA 47e4ac94."
+      }
+    }
+  ]
+}

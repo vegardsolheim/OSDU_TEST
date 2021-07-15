@@ -1,0 +1,1937 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:ANH",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ANH",
+        "Description": "Anhydrite",
+        "Code": "ANH",
+        "AttributionAuthority": "SLB",
+        "ID": "ANH",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:BAS",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BAS",
+        "Description": "Basalt",
+        "Code": "BAS",
+        "AttributionAuthority": "SLB",
+        "ID": "BAS",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:BD",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BD",
+        "Description": "Basalt, Dolerite",
+        "Code": "BD",
+        "AttributionAuthority": "SLB",
+        "ID": "BD",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:BIT",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BIT",
+        "Description": "Bitumen",
+        "Code": "BIT",
+        "AttributionAuthority": "Shell",
+        "ID": "BIT",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:BO",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BO",
+        "Description": "Boulders",
+        "Code": "BO",
+        "AttributionAuthority": "SLB",
+        "ID": "BO",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:BX",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BX",
+        "Description": "Breccia",
+        "Code": "BX",
+        "AttributionAuthority": "SLB",
+        "ID": "BX",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:BU",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BU",
+        "Description": "Bundstone",
+        "Code": "BU",
+        "AttributionAuthority": "SLB",
+        "ID": "BU",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:CHK",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CHK",
+        "Description": "Chalk",
+        "Code": "CHK",
+        "AttributionAuthority": "Shell",
+        "ID": "CHK",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:CHT",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CHT",
+        "Description": "Chert",
+        "Code": "CHT",
+        "AttributionAuthority": "SLB",
+        "ID": "CHT",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:CLY",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CLY",
+        "Description": "Clay",
+        "Code": "CLY",
+        "AttributionAuthority": "Shell",
+        "ID": "CLY",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:CSH",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CSH",
+        "Description": "Clay-shale",
+        "Code": "CSH",
+        "AttributionAuthority": "SLB",
+        "ID": "CSH",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:CST",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CST",
+        "Description": "Claystone",
+        "Code": "CST",
+        "AttributionAuthority": "SLB",
+        "ID": "CST",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:COAL",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "COAL",
+        "Description": "Coal",
+        "Code": "COAL",
+        "AttributionAuthority": "SLB",
+        "ID": "COAL",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:COA",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "COA ",
+        "Description": "Coal, Anthracite",
+        "Code": "COA ",
+        "AttributionAuthority": "Shell",
+        "ID": "COA",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:COB",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "COB",
+        "Description": "Coal, Bituminous",
+        "Code": "COB",
+        "AttributionAuthority": "Shell",
+        "ID": "COB",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:COL",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "COL",
+        "Description": "Coal, Lignite",
+        "Code": "COL",
+        "AttributionAuthority": "Shell",
+        "ID": "COL",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:CB",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CB",
+        "Description": "Cobbles",
+        "Code": "CB",
+        "AttributionAuthority": "SLB",
+        "ID": "CB",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:CONG",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CONG",
+        "Description": "Conglomerate",
+        "Code": "CONG",
+        "AttributionAuthority": "SLB",
+        "ID": "CONG",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:DIA",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DIA",
+        "Description": "Diatomite",
+        "Code": "DIA",
+        "AttributionAuthority": "SLB",
+        "ID": "DIA",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:DOL",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DOL",
+        "Description": "Dolomite",
+        "Code": "DOL",
+        "AttributionAuthority": "SLB",
+        "ID": "DOL",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:EV",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EV",
+        "Description": "Evaporite",
+        "Code": "EV",
+        "AttributionAuthority": "SLB",
+        "ID": "EV",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:EVA",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EVA",
+        "Description": "Evaporites, Anhydrites",
+        "Code": "EVA",
+        "AttributionAuthority": "Shell",
+        "ID": "EVA",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:EVG",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EVG",
+        "Description": "Evaporites, Gypsum",
+        "Code": "EVG",
+        "AttributionAuthority": "Shell",
+        "ID": "EVG",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:EVH",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EVH",
+        "Description": "Evaporites, Halite",
+        "Code": "EVH",
+        "AttributionAuthority": "Shell",
+        "ID": "EVH",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:GLA",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GLA",
+        "Description": "Glacial Till",
+        "Code": "GLA",
+        "AttributionAuthority": "Shell",
+        "ID": "GLA",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:GN",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GN",
+        "Description": "Gneiss",
+        "Code": "GN",
+        "AttributionAuthority": "Shell",
+        "ID": "GN",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:GRN",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GRN",
+        "Description": "Grainstone",
+        "Code": "GRN",
+        "AttributionAuthority": "SLB",
+        "ID": "GRN",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:GRT",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GRT",
+        "Description": "Granite",
+        "Code": "GRT",
+        "AttributionAuthority": "SLB",
+        "ID": "GRT",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:GRV",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GRV",
+        "Description": "Gravel",
+        "Code": "GRV",
+        "AttributionAuthority": "Shell",
+        "ID": "GRV",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:GRW",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GRW",
+        "Description": "Greywacke",
+        "Code": "GRW",
+        "AttributionAuthority": "Shell",
+        "ID": "GRW",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:GYP",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GYP",
+        "Description": "Gypsum",
+        "Code": "GYP",
+        "AttributionAuthority": "SLB",
+        "ID": "GYP",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:HAL",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "HAL",
+        "Description": "Halite",
+        "Code": "HAL",
+        "AttributionAuthority": "SLB",
+        "ID": "HAL",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:KMG",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "KMG",
+        "Description": "K/Mg Salt",
+        "Code": "KMG",
+        "AttributionAuthority": "Shell",
+        "ID": "KMG",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:LIG",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LIG",
+        "Description": "Lignite",
+        "Code": "LIG",
+        "AttributionAuthority": "Shell",
+        "ID": "LIG",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:LST",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LST",
+        "Description": "Limestone",
+        "Code": "LST",
+        "AttributionAuthority": "SLB",
+        "ID": "LST",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:LSA",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LSA",
+        "Description": "Limestone, Argillaceous",
+        "Code": "LSA",
+        "AttributionAuthority": "Shell",
+        "ID": "LSA",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:LSD",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LSD",
+        "Description": "Limestone, Dolomitic",
+        "Code": "LSD",
+        "AttributionAuthority": "Shell",
+        "ID": "LSD",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:LSF",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LSF",
+        "Description": "Limestone, Fossiliferous",
+        "Code": "LSF",
+        "AttributionAuthority": "Shell",
+        "ID": "LSF",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:LSM",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LSM",
+        "Description": "Limestone, Micritic",
+        "Code": "LSM",
+        "AttributionAuthority": "Shell",
+        "ID": "LSM",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:LSO",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LSO",
+        "Description": "Limestone, Ooilitic",
+        "Code": "LSO",
+        "AttributionAuthority": "Shell",
+        "ID": "LSO",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:LSP",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LSP",
+        "Description": "Limestone, Porous",
+        "Code": "LSP",
+        "AttributionAuthority": "Shell",
+        "ID": "LSP",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:LSS",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LSS",
+        "Description": "Limestone, Sparitic",
+        "Code": "LSS",
+        "AttributionAuthority": "Shell",
+        "ID": "LSS",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:MRL",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "MRL",
+        "Description": "Marl",
+        "Code": "MRL",
+        "AttributionAuthority": "SLB",
+        "ID": "MRL",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:MM",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "MM",
+        "Description": "Metamorphic rock",
+        "Code": "MM",
+        "AttributionAuthority": "SLB",
+        "ID": "MM",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SMD",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SMD",
+        "Description": "Mudstone",
+        "Code": "SMD",
+        "AttributionAuthority": "SLB",
+        "ID": "SMD",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:MDST",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "MDST",
+        "Description": "Packstone",
+        "Code": "MDST",
+        "AttributionAuthority": "SLB",
+        "ID": "MDST",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:PAST",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PAST",
+        "Description": "Pebbles",
+        "Code": "PAST",
+        "AttributionAuthority": "SLB",
+        "ID": "PAST",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:RAD",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RAD",
+        "Description": "Radiolarite",
+        "Code": "RAD",
+        "AttributionAuthority": "SLB",
+        "ID": "RAD",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SA",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SA",
+        "Description": "Salt",
+        "Code": "SA",
+        "AttributionAuthority": "Shell",
+        "ID": "SA",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SD",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SD",
+        "Description": "Sand",
+        "Code": "SD",
+        "AttributionAuthority": "SLB",
+        "ID": "SD",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SST",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SST",
+        "Description": "Sandstone",
+        "Code": "SST",
+        "AttributionAuthority": "SLB",
+        "ID": "SST",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SSC",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SSC",
+        "Description": "Sandstone, Coarse",
+        "Code": "SSC",
+        "AttributionAuthority": "Shell",
+        "ID": "SSC",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SSF",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SSF",
+        "Description": "Sandstone, Fine",
+        "Code": "SSF",
+        "AttributionAuthority": "Shell",
+        "ID": "SSF",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SSFO",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SSFO",
+        "Description": "Sandstone, Fossiliferous",
+        "Code": "SSFO",
+        "AttributionAuthority": "Shell",
+        "ID": "SSFO",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SSM",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SSM",
+        "Description": "Sandstone, Medium",
+        "Code": "SSM",
+        "AttributionAuthority": "Shell",
+        "ID": "SSM",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SSS",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SSS",
+        "Description": "Sandstone, Silty",
+        "Code": "SSS",
+        "AttributionAuthority": "Shell",
+        "ID": "SSS",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SCH",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SCH",
+        "Description": "Schist",
+        "Code": "SCH",
+        "AttributionAuthority": "Shell",
+        "ID": "SCH",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SH",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SH",
+        "Description": "Shale",
+        "Code": "SH",
+        "AttributionAuthority": "SLB",
+        "ID": "SH",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SHC",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SHC",
+        "Description": "Shale, Calcareous",
+        "Code": "SHC",
+        "AttributionAuthority": "Shell",
+        "ID": "SHC",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SHD",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SHD",
+        "Description": "Shale, Dolomitic",
+        "Code": "SHD",
+        "AttributionAuthority": "Shell",
+        "ID": "SHD",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SHS",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SHS",
+        "Description": "Shale, Sandy",
+        "Code": "SHS",
+        "AttributionAuthority": "Shell",
+        "ID": "SHS",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SHSI",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SHSI",
+        "Description": "Shale, Silicious",
+        "Code": "SHSI",
+        "AttributionAuthority": "Shell",
+        "ID": "SHSI",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SHSL",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SHSL",
+        "Description": "Shale, Silty",
+        "Code": "SHSL",
+        "AttributionAuthority": "Shell",
+        "ID": "SHSL",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SLST",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SLST",
+        "Description": "Silestone",
+        "Code": "SLST",
+        "AttributionAuthority": "SLB",
+        "ID": "SLST",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SLT",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SLT",
+        "Description": "Silt",
+        "Code": "SLT",
+        "AttributionAuthority": "SLB",
+        "ID": "SLT",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:SYL",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SYL",
+        "Description": "Sylvite",
+        "Code": "SYL",
+        "AttributionAuthority": "SLB",
+        "ID": "SYL",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:TUFF",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TUFF",
+        "Description": "Tuff",
+        "Code": "TUFF",
+        "AttributionAuthority": "Shell",
+        "ID": "TUFF",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:VOL",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "VOL",
+        "Description": "Volcanic rock",
+        "Code": "VOL",
+        "AttributionAuthority": "SLB",
+        "ID": "VOL",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyCode:WAK",
+      "kind": "osdu:wks:reference-data--LithologyCode:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WAK",
+        "Description": "Wakstone",
+        "Code": "WAK",
+        "AttributionAuthority": "SLB",
+        "ID": "WAK",
+        "Source": "Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e."
+      }
+    }
+  ]
+}
