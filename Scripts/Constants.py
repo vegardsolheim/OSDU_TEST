@@ -355,7 +355,7 @@ class Constants(object):
         return ''
 
     @staticmethod
-    def is_storage_kind(schema: dict)-> bool:
+    def is_storage_kind(schema: dict) -> bool:
         try:
             group = Constants.get_group_type(schema)
             if group != '':
@@ -378,10 +378,9 @@ class Constants(object):
         try:
             kind = Constants.get_kind(schema)
             group = Constants.get_group_type(schema)
-            generic = '{}:{}:{}{}Generic'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS, group,
-                                                 Constants.SEPARATOR_UNESCAPED)
-            for part in group.split('-'):
-                generic += part.title()
+            generic = '{}:{}:{}{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS, group,
+                                          Constants.SEPARATOR_UNESCAPED)
+            generic += Constants.get_generic_entity_name_for_group_type(group)
             if Constants.is_storage_kind(schema) and not kind.startswith(generic):
                 return schema.get(Constants.X_GOVERNANCE_AUTHORITIES, Constants.DEFAULT_AUTHORITY)
             elif kind.startswith(Constants.DATA_COLLECTION_KIND) or kind.startswith(Constants.MANIFEST_KIND):
@@ -389,3 +388,10 @@ class Constants(object):
         except KeyError:
             pass
         return []
+
+    @staticmethod
+    def get_generic_entity_name_for_group_type(group: str) -> str:
+        generic = 'Generic'
+        for part in group.split('-'):
+            generic += part.title()
+        return generic

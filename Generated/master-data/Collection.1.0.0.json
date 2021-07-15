@@ -109,7 +109,7 @@
               ],
               "items": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-[\\w\\-\\.]+|reference-data\\-\\-[\\w\\-\\.]+|work-product-component\\-\\-[\\w\\-\\.]+):[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-[\\w\\-\\.]+|reference-data\\-\\-[\\w\\-\\.]+|work-product-component\\-\\-[\\w\\-\\.]+|work-product\\-\\-[\\w\\-\\.]+):[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "x-osdu-relationship": [
                   {
                     "GroupType": "master-data"
@@ -119,6 +119,9 @@
                   },
                   {
                     "GroupType": "work-product-component"
+                  },
+                  {
+                    "GroupType": "work-product"
                   }
                 ]
               }
@@ -128,9 +131,9 @@
               "title": "Description",
               "description": "Describes the Collection (free string)"
             },
-            "Purpose": {
+            "PurposeID": {
               "type": "string",
-              "title": "Purpose",
+              "title": "PurposeID",
               "description": "Purpose of the Collection",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CollectionPurpose:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
@@ -157,14 +160,13 @@
               "title": "HomogeneousMemberKind",
               "description": "If the Collection is homogeneous, this indicates the single data schema Kind within the collection (without the semantic version number). If the collection is heterogeneous (collecting multiple data types) leave this property empty.",
               "example": "osdu:wks:work-product-component--SeismicHorizon"
+            },
+            "Author": {
+              "type": "string",
+              "title": "Author",
+              "description": "The author responsible to the collection content."
             }
-          },
-          "required": [
-            "MemberIDs",
-            "Description",
-            "Purpose",
-            "ParentCollectionID"
-          ]
+          }
         },
         {
           "type": "object",
@@ -183,6 +185,6 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-inheriting-from-kind": []
 }

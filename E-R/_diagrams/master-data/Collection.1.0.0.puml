@@ -105,8 +105,10 @@ class "Collection" <<master-data>>
    "Collection" --> "*" "reference-data/AnyObject" : "MemberIDs"
    class "work-product-component/AnyObject" <<work-product-component>>
    "Collection" --> "*" "work-product-component/AnyObject" : "MemberIDs"
+   class "work-product/AnyObject" <<work-product>>
+   "Collection" --> "*" "work-product/AnyObject" : "MemberIDs"
    class "CollectionPurpose" <<reference-data>>
-   "Collection" --> "1" "CollectionPurpose" : "Purpose"
+   "Collection" --> "1" "CollectionPurpose" : "PurposeID"
    class "Collection" <<master-data>>
    "Collection" --> "1" "Collection" : "ParentCollectionID"
 }
