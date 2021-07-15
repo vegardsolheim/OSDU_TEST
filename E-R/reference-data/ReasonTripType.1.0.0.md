@@ -67,6 +67,40 @@ Missing description for ReasonTripType
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for ReasonTripType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|-----|
+|Change Bottomhole Assembly|Change Bottomhole Assembly|BHA|IADC|Add|Accepted|
+|Condition Mud|Condition Mud|CM|IADC|Add|Accepted|
+|Core Point|Core Point|CP|IADC|Add|Accepted|
+|Downhole Motor Failure|Downhole Motor Failure|DMF|IADC|Add|Accepted|
+|Downhole Tool Failure|Downhole Tool Failure|DTF|IADC|Add|Accepted|
+|Drill Plug|Drill Plug|DP|IADC|Add|Accepted|
+|Drill Stem Failure|Drill Stem Failure|DST|IADC|Add|Accepted|
+|Drillstring Fatigue|Drillstring Fatigue|DSF|IADC|Add|Accepted|
+|Formation Change|Formation Change|FM|IADC|Add|Accepted|
+|Hole Problems|Hole Problems|HP|IADC|Add|Accepted|
+|Hours|Hours|HR|IADC|Add|Accepted|
+|Penetration Rate|Penetration Rate|PR|IADC|Add|Accepted|
+|Pump Pressure|Pump Pressure|PP|IADC|Add|Accepted|
+|Rig Repair|Rig Repair|RIG|IADC|Add|Accepted|
+|Run Logs|Run Logs|LOG|IADC|Add|Accepted|
+|Torque|Torque|TQ|IADC|Add|Accepted|
+|Total Depth/CSG. Depth|Total Depth/CSG. Depth|TD|IADC|Add|Accepted|
+|Twist-Off|Twist-Off|TW|IADC|Add|Accepted|
+|Washout-Drillstring|Washout-Drillstring|WO|IADC|Add|Accepted|
+|Weather Conditions|Weather Conditions|WC|IADC|Add|Accepted|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # ReasonTripType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

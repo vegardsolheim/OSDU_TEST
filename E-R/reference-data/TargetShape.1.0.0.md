@@ -67,6 +67,25 @@ Target shape such as point, rectangular etc.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for TargetShape.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|-----|
+|Circle|A circle or a semicircle or a pie-slice|Circle|OSDU|Add|Accepted|
+|Ellipse|An ellipse or a semi-ellipse|Ellipse|OSDU|Add|Accepted|
+|Point|A point at the location specified|Point|OSDU|Add|Accepted|
+|Polygon|User defined shape|Polygon|OSDU|Add|Accepted|
+|Rectangle|A square or rectangle|Rectangle|OSDU|Add|Accepted|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # TargetShape.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

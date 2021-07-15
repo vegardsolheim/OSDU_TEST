@@ -67,6 +67,26 @@ Missing description for FluidPropertyFacetName
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for FluidPropertyFacetName.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|
+|-|F|-|-|-|
+|Average|-|OSDU|Add|Accepted|
+|Estimated|-|OSDU|Add|Accepted|
+|Maximum|-|OSDU|Add|Accepted|
+|Measured|-|OSDU|Add|Accepted|
+|Minimum|-|OSDU|Add|Accepted|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # FluidPropertyFacetName.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

@@ -67,6 +67,24 @@ Missing description for PlugType
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PlugType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|
+|Abandonment|Well or wellbore abandonment|IADC|Add|Accepted|
+|Kick-Off|Sidetracking or directional drilling|IADC|Add|Accepted|
+|Lost Circulation|Sealing off lost circulation zones|IADC|Add|Accepted|
+|Well Control|Controlling influx|IADC|Add|Accepted|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PlugType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

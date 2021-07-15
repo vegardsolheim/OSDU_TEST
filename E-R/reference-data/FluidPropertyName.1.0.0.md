@@ -67,6 +67,41 @@ Missing description for FluidPropertyName
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for FluidPropertyName.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Action|State|
+|-----|-----|-----|-----|
+|6 rpm|6 rpm|Add|Accepted|
+|Chlorides|Chlorides|Add|Accepted|
+|Comments|Comments|Add|Accepted|
+|Density|Density|Add|Accepted|
+|ElectStab|ElectStab|Add|Accepted|
+|Filtrate API FL|Filtrate API FL|Add|Accepted|
+|FiltrateHthp|FiltrateHthp|Add|Accepted|
+|Gel10Min|Gel10Min|Add|Accepted|
+|Gel10Sec|Gel10Sec|Add|Accepted|
+|Gel30Min|Gel30Min|Add|Accepted|
+|HTHP Temp (Deg F)|HTHP Temp (Deg F)|Add|Accepted|
+|Lime|Lime|Add|Accepted|
+|Oil/Water Ratio|Oil/Water Ratio|Add|Accepted|
+|Ph|Ph|Add|Accepted|
+|Potassium|Potassium|Add|Accepted|
+|Pv|Pv|Add|Accepted|
+|TCT|TCT|Add|Accepted|
+|TSS|TSS|Add|Accepted|
+|Tau0|Tau0|Add|Accepted|
+|Type|Type|Add|Accepted|
+|Yp|Yp|Add|Accepted|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # FluidPropertyName.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

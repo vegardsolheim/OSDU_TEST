@@ -67,6 +67,24 @@ Missing description for FluidRheologicalModelType
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for FluidRheologicalModelType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|
+|Bingham|Bingham|OSDU|Add|Accepted|
+|Herschel Buckley|Herschel Buckley|OSDU|Add|Accepted|
+|Newtonian|Newtonian|OSDU|Add|Accepted|
+|Power Law|Power Law|OSDU|Add|Accepted|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # FluidRheologicalModelType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

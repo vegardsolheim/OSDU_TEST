@@ -67,6 +67,25 @@ Target Category such as geological target or driller target
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for TargetType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|
+|Drillers|Drillers|OSDU|Add|Accepted|
+|Geological|Geological|OSDU|Add|Accepted|
+|Other|Other|OSDU|Add|Accepted|
+|Seismic|Seismic|OSDU|Add|Accepted|
+|Unknown|Unknown|OSDU|Add|Accepted|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # TargetType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

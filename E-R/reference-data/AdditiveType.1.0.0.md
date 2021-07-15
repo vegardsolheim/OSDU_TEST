@@ -67,6 +67,68 @@ Missing description for AdditiveType
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for AdditiveType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|
+|Accelerator|Accelerator|SLB|Add|Accepted|
+|Anti Foam|Anti Foam|Shell|Add|Accepted|
+|Anti Gelation|Anti Gelation|Shell|Add|Accepted|
+|Anti Settling|Anti Settling|Shell|Add|Accepted|
+|Anti Static|Anti Static|Shell|Add|Accepted|
+|Antifoam |Antifoam |SLB|Add|Accepted|
+|Bactericide|Bactericide|Shell|Add|Accepted|
+|Bond Accelerator|Bond Accelerator|Shell|Add|Accepted|
+|Bonding Agent|Bonding Agent|Shell|Add|Accepted|
+|Cement|Cement|Shell|Add|Accepted|
+|Corrosion Inhibitor|Corrosion Inhibitor|Shell|Add|Accepted|
+|Defoamer|Defoamer|Shell|Add|Accepted|
+|Dispenser|Dispenser|Shell|Add|Accepted|
+|Dispersant|Dispersant|SLB|Add|Accepted|
+|Dye|Dye|Shell|Add|Accepted|
+|Emulsifier|Emulsifier|Shell|Add|Accepted|
+|Expansion|Expansion|Shell|Add|Accepted|
+|Extender|Extender|SLB|Add|Accepted|
+|Fe sequestering|Fe sequestering|Shell|Add|Accepted|
+|Fiber|Fiber|Shell|Add|Accepted|
+|Flow Enhancer|Flow Enhancer|Shell|Add|Accepted|
+|Fluid Loss|Fluid Loss|SLB|Add|Accepted|
+|Foaming Agent|Foaming Agent|Shell|Add|Accepted|
+|Formation Sealer|Formation Sealer|Shell|Add|Accepted|
+|Free Water Ctrl|Free Water Ctrl|Shell|Add|Accepted|
+|Free Water|Free Water|Shell|Add|Accepted|
+|Friction Reducing |Friction Reducing |SLB|Add|Accepted|
+|Gas Migration|Gas Migration|Shell|Add|Accepted|
+|Gelling Agent|Gelling Agent|Shell|Add|Accepted|
+|Light Weight|Light Weight|Shell|Add|Accepted|
+|Liquid Extender|Liquid Extender|Shell|Add|Accepted|
+|Lost circulation|Lost circulation|SLB|Add|Accepted|
+|Mixing Fluid|Mixing Fluid|Shell|Add|Accepted|
+|Mutual Solvent|Mutual Solvent|Shell|Add|Accepted|
+|Preflush|Preflush|Shell|Add|Accepted|
+|Retarder Acc|Retarder Acc|Shell|Add|Accepted|
+|Retarder|Retarder|SLB|Add|Accepted|
+|Scale Inhibitor|Scale Inhibitor|Shell|Add|Accepted|
+|Solvent|Solvent|Shell|Add|Accepted|
+|Spacer|Spacer|Shell|Add|Accepted|
+|Stabilizer|Stabilizer|Shell|Add|Accepted|
+|Strength|Strength|Shell|Add|Accepted|
+|Surfactant|Surfactant|Shell|Add|Accepted|
+|Suspending Agent|Suspending Agent|Shell|Add|Accepted|
+|Thixotropic|Thixotropic|Shell|Add|Accepted|
+|Viscosifier|Viscosifier|SLB|Add|Accepted|
+|Water sensitive|Water sensitive|Shell|Add|Accepted|
+|Weighting agent|Weighting agent|SLB|Add|Accepted|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # AdditiveType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

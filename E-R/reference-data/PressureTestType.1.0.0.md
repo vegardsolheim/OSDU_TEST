@@ -67,6 +67,28 @@ FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Of
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PressureTestType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|-----|
+|Extended Leak Off Test|Extended Leak Off Test|XLOT|OSDU|Add|Accepted|
+|Formation Integrity Test|Standard Formation Integrity Test|FIT|OSDU|Add|Accepted|
+|Leak Off Test|Leak Off Test|LOT|OSDU|Add|Accepted|
+|Leaky Formation Integrity/Leak Off Test|Leaky Formation Integrity/Leak Off Test|LFIT|Shell|Add|Accepted|
+|Multi-slope Formation Integrity Test|Multi-slope Formation Integrity Test|MSFIT|Shell|Add|Accepted|
+|Open Hole Formation Integrity Test|Open Hole Formation Integrity Test|OFIT|Shell|Add|Accepted|
+|Other type of test not listed|Other type of test not listed|OTHR|Shell|Add|Accepted|
+|Pore Fluid Pressure Test|Pore Fluid Pressure Test|PFPT|Shell|Add|Accepted|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PressureTestType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

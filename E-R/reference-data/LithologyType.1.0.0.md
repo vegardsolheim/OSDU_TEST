@@ -67,6 +67,89 @@ Missing description for LithologyType
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for LithologyType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Code|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|
+|Anhydrite|ANH|SLB|Add|Accepted|
+|Basalt, Dolerite|BD|SLB|Add|Accepted|
+|Basalt|BAS|SLB|Add|Accepted|
+|Bitumen|BIT|Shell|Add|Accepted|
+|Boulders|BO|SLB|Add|Accepted|
+|Breccia|BX|SLB|Add|Accepted|
+|Bundstone|BU|SLB|Add|Accepted|
+|Chalk|CHK|Shell|Add|Accepted|
+|Chert|CHT|SLB|Add|Accepted|
+|Clay-shale|CSH|SLB|Add|Accepted|
+|Claystone|CST|SLB|Add|Accepted|
+|Clay|CLY|Shell|Add|Accepted|
+|Coal, Anthracite|COA |Shell|Add|Accepted|
+|Coal, Bituminous|COB|Shell|Add|Accepted|
+|Coal, Lignite|COL|Shell|Add|Accepted|
+|Coal|COAL|SLB|Add|Accepted|
+|Cobbles|CB|SLB|Add|Accepted|
+|Conglomerate|CONG|SLB|Add|Accepted|
+|Diatomite|DIA|SLB|Add|Accepted|
+|Dolomite|DOL|SLB|Add|Accepted|
+|Evaporites, Anhydrites|EVA|Shell|Add|Accepted|
+|Evaporites, Gypsum|EVG|Shell|Add|Accepted|
+|Evaporites, Halite|EVH|Shell|Add|Accepted|
+|Evaporite|EV|SLB|Add|Accepted|
+|Glacial Till|GLA|Shell|Add|Accepted|
+|Gneiss|GN|Shell|Add|Accepted|
+|Grainstone|GRN|SLB|Add|Accepted|
+|Granite|GRT|SLB|Add|Accepted|
+|Gravel|GRV|Shell|Add|Accepted|
+|Greywacke|GRW|Shell|Add|Accepted|
+|Gypsum|GYP|SLB|Add|Accepted|
+|Halite|HAL|SLB|Add|Accepted|
+|K/Mg Salt|KMG|Shell|Add|Accepted|
+|Lignite|LIG|Shell|Add|Accepted|
+|Limestone, Argillaceous|LSA|Shell|Add|Accepted|
+|Limestone, Dolomitic|LSD|Shell|Add|Accepted|
+|Limestone, Fossiliferous|LSF|Shell|Add|Accepted|
+|Limestone, Micritic|LSM|Shell|Add|Accepted|
+|Limestone, Ooilitic|LSO|Shell|Add|Accepted|
+|Limestone, Porous|LSP|Shell|Add|Accepted|
+|Limestone, Sparitic|LSS|Shell|Add|Accepted|
+|Limestone|LST|SLB|Add|Accepted|
+|Marl|MRL|SLB|Add|Accepted|
+|Metamorphic rock|MM|SLB|Add|Accepted|
+|Mudstone|SMD|SLB|Add|Accepted|
+|Packstone|MDST|SLB|Add|Accepted|
+|Pebbles|PAST|SLB|Add|Accepted|
+|Radiolarite|RAD|SLB|Add|Accepted|
+|Salt|SA|Shell|Add|Accepted|
+|Sandstone, Coarse|SSC|Shell|Add|Accepted|
+|Sandstone, Fine|SSF|Shell|Add|Accepted|
+|Sandstone, Fossiliferous|SSFO|Shell|Add|Accepted|
+|Sandstone, Medium|SSM|Shell|Add|Accepted|
+|Sandstone, Silty|SSS|Shell|Add|Accepted|
+|Sandstone|SST|SLB|Add|Accepted|
+|Sand|SD|SLB|Add|Accepted|
+|Schist|SCH|Shell|Add|Accepted|
+|Shale, Calcareous|SHC|Shell|Add|Accepted|
+|Shale, Dolomitic|SHD|Shell|Add|Accepted|
+|Shale, Sandy|SHS|Shell|Add|Accepted|
+|Shale, Silicious|SHSI|Shell|Add|Accepted|
+|Shale, Silty|SHSL|Shell|Add|Accepted|
+|Shale|SH|SLB|Add|Accepted|
+|Silestone|SLST|SLB|Add|Accepted|
+|Silt|SLT|SLB|Add|Accepted|
+|Sylvite|SYL|SLB|Add|Accepted|
+|Tuff|TUFF|Shell|Add|Accepted|
+|Volcanic rock|VOL|SLB|Add|Accepted|
+|Wakstone|WAK|SLB|Add|Accepted|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # LithologyType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

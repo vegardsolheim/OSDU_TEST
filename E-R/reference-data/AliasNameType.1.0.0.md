@@ -74,21 +74,23 @@ Used to describe the type of name aliases.
 Status: Published
 
 
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Common Name|A common name by which a person, company, or other entity is known.|CommonName|OSDU|
-|Industry Code|Short identifier from industry standard register|IndustryCode|OSDU|
-|Industry Name|Name from industry standard register. |IndustryName|OSDU|
-|Lease Identifier|A name usually associated with the lease or block, the leaseholder, or other entity associated with the lease.|LeaseIdentifier|OSDU|
-|Local Language Name|An alias name in local language.|LocalLanguageName|OSDU|
-|Preferred Name|Preferred name assigned by the firm. |PreferredName|OSDU|
-|Project Number|This is the number by which a project is known.|ProjectNumber|OSDU|
-|Regulatory Identifier |The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).|RegulatoryIdentifier |OSDU|
-|Regulatory Name|The name assigned and used by the regulatory agency that permitted the facility (e.g. well).|RegulatoryName|OSDU|
-|Short Name|A short name or abbreviated name.|ShortName|OSDU|
-|Subscription Well Name|Well name supplied by subscription organisation. |SubscriptionWellName|OSDU|
-|Unique Identifier|Unique company identifier tagged to an object throughout it&#x27;s lifecycle. (e.g. well, wellbore) |UniqueIdentifier|OSDU|
-|Wellbore Number|A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.|WellboreNumber|OSDU|
+|Name|Description|Code|AttributionAuthority|Action|AliasNameTypeClassID|AliasNameUniqueValueIndicator|
+|-----|-----|-----|-----|-----|-----|-----|
+|Abbreviation|A shortened form of a word or phrase.|Abbreviation|OSDU|added|{{NAMESPACE}}:reference-data--AliasNameTypeClass:Abbreviation:|False|
+|Acronym|An abbreviation formed from the initial letters of the full name and pronounced as a word.|Acronym|OSDU|added|{{NAMESPACE}}:reference-data--AliasNameTypeClass:Acronym:|False|
+|Common Name|A common name by which a person, company, or other entity is known.|CommonName|OSDU|-|-|False|
+|Industry Code|Short identifier from industry standard register|IndustryCode|OSDU|-|-|False|
+|Industry Name|Name from industry standard register. |IndustryName|OSDU|-|-|False|
+|Lease Identifier|A name usually associated with the lease or block, the leaseholder, or other entity associated with the lease.|LeaseIdentifier|OSDU|-|-|False|
+|Local Language Name|An alias name in local language.|LocalLanguageName|OSDU|-|-|False|
+|Preferred Name|Preferred name assigned by the firm. |PreferredName|OSDU|-|-|False|
+|Project Number|This is the number by which a project is known.|ProjectNumber|OSDU|-|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|True|
+|Regulatory Identifier |The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).|RegulatoryIdentifier |OSDU|-|{{NAMESPACE}}:reference-data--AliasNameTypeClass:StandardIdentifier:|True|
+|Regulatory Name|The name assigned and used by the regulatory agency that permitted the facility (e.g. well).|RegulatoryName|OSDU|-|-|False|
+|Short Name|A short name or abbreviated name.|ShortName|OSDU|-|-|False|
+|Subscription Well Name|Well name supplied by subscription organisation. |SubscriptionWellName|OSDU|-|-|False|
+|Unique Identifier|Unique company identifier tagged to an object throughout it's lifecycle. (e.g. well, wellbore) |UniqueIdentifier|OSDU|-|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|True|
+|Wellbore Number|A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.|WellboreNumber|OSDU|-|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|True|
 
 
  

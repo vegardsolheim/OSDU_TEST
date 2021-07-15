@@ -80,8 +80,8 @@ Status: Published
 |FIXED_POINT|Signed integer using a sign bit|FIXEDPOINT|
 |IBM_FLOAT|IBM Floating point|IBMFLOAT|
 |IEEE_FLOAT|IEEE Floating point|IEEEFLOAT|
-|INT|Signed two&#x27;s complement integer|INT|
-|NATIVE|Word format is non-standard but follows the rules of the file&#x27;s format specification and is deduced from context|NATIVE|
+|INT|Signed two's complement integer|INT|
+|NATIVE|Word format is non-standard but follows the rules of the file's format specification and is deduced from context|NATIVE|
 |UCS-2|Universal character of 2 bytes|UCS2|
 |UINT|Unsigned integer|UINT|
 |UTF-16|Unicode character of 2 or 4 bytes|UTF16|

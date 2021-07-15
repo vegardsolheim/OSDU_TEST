@@ -67,6 +67,122 @@ ActivityCode for Well Construction and Intervention (for L1), Construct well (fo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for ActivityCode.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|-----|
+|Analyse and design field location|L4|adfl_cnds_cw_wcic|SLB|Add|Accepted|
+|Case section|L4|cas_cs_cw_wcic|SLB|Add|Accepted|
+|Case section|L4|cas_cs_iw_wcic|SLB|Add|Accepted|
+|Cased hole whipstock run|L5|chwr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Cased hole window cutting run|L5|chwcr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Cement section|L4|ces_cs_cw_wcic|SLB|Add|Accepted|
+|Cement section|L4|ces_cs_iw_wcic|SLB|Add|Accepted|
+|Clean out run|L5|cor_cas_cs_cw_wcic|SLB|Add|Accepted|
+|Clean out run|L5|cor_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Complete well|L3|cw_cw_wcic|SLB|Add|Accepted|
+|Complete well|L3|cw_iw_wcic|SLB|Add|Accepted|
+|Construct new drill site|L3|cnds_cw_wcic|SLB|Add|Accepted|
+|Construct new location|L5|cnl_ild_cnds_cw_wcic|SLB|Add|Accepted|
+|Construct section|L3|cs_cw_wcic|SLB|Add|Accepted|
+|Construct section|L3|cs_iw_wcic|SLB|Add|Accepted|
+|Construct well|L2|cw_wcic|SLB|Add|Accepted|
+|Coring run|L5|cr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Cut and pull casing run|L5|cpcr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Cut casing run|L5|ccr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Demobilization|L3|d_cw_wcic|SLB|Add|Accepted|
+|Demobilization|L3|d_iw_wcic|SLB|Add|Accepted|
+|Drift run|L5|driftr_cas_cs_cw_wcic|SLB|Add|Accepted|
+|Drift run|L5|driftr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Drill section|L4|ds_cs_cw_wcic|SLB|Add|Accepted|
+|Drill section|L4|ds_cs_iw_wcic|SLB|Add|Accepted|
+|Drill stem test run|L5|dstr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Drilling run|L5|dr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Fishing run|L5|fr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Hole opening run|L5|hor_cas_cs_cw_wcic|SLB|Add|Accepted|
+|Hole opening run|L5|hor_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Implement location design|L4|ild_cnds_cw_wcic|SLB|Add|Accepted|
+|Install lower completion in open hole|L4|ilcioh_cw_cw_wcic|SLB|Add|Accepted|
+|Install lower completion inside production casing|L4|ilcipc_cw_cw_wcic|SLB|Add|Accepted|
+|Install lower completion inside production casing|L4|ilcipc_cw_iw_wcic|SLB|Add|Accepted|
+|Install lower completion inside production casing|L4|ilcipc_ww_iw_wcic|SLB|Add|Accepted|
+|Install lower completion with production casing|L4|ilcwpc_cw_cw_wcic|SLB|Add|Accepted|
+|Install lower completion with production casing|L4|ilcwpc_cw_iw_wcic|SLB|Add|Accepted|
+|Install single trip completion|L4|istp_cw_cw_wcic|SLB|Add|Accepted|
+|Install single trip completion|L4|istp_cw_iw_wcic|SLB|Add|Accepted|
+|Install single trip completion|L4|istp_ww_iw_wcic|SLB|Add|Accepted|
+|Install upper completion|L4|iuc_cw_cw_wcic|SLB|Add|Accepted|
+|Install upper completion|L4|iuc_cw_iw_wcic|SLB|Add|Accepted|
+|Install upper completion|L4|iuc_ww_iw_wcic|SLB|Add|Accepted|
+|Intervene well|L2|iw_wcic|SLB|Add|Accepted|
+|Interwell rig move|L3|irm_cw_wcic|SLB|Add|Accepted|
+|Interwell rig move|L3|irm_iw_wcic|SLB|Add|Accepted|
+|Layout new location|L5|lnl_adfl_cnds_cw_wcic|SLB|Add|Accepted|
+|Milling run|L5|mr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Mobilization|L3|m_cw_wcic|SLB|Add|Accepted|
+|Mobilization|L3|m_iw_wcic|SLB|Add|Accepted|
+|Move rig to new location|L5|mrnl_rmnl_irm_cw_wcic|SLB|Add|Accepted|
+|Move rig to new location|L5|mrnl_rmsnl_m_cw_wcic|SLB|Add|Accepted|
+|Open hole sidetrack run|L5|ohsr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Polish dress test liner top run|L5|pdtltr_cas_cs_cw_wcic|SLB|Add|Accepted|
+|Polish dress test liner top run|L5|pdtltr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Prepare new location prior to rig move|L4|pnlprm_m_cw_wcic|SLB|Add|Accepted|
+|Prepare new location prior to rig move|L4|pnlprm_m_iw_wcic|SLB|Add|Accepted|
+|Prepare new location|L5|pnl_pnlprm_m_cw_wcic|SLB|Add|Accepted|
+|Prepare storage location prior to rig move|L4|pslprm_d_cw_wcic|SLB|Add|Accepted|
+|Prepare storage location prior to rig move|L4|pslprm_d_iw_wcic|SLB|Add|Accepted|
+|Prepare well for workover|L4|pww_ww_iw_wcic|SLB|Add|Accepted|
+|Pull casing run|L5|pcr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Recover mechanical plug run|L5|rmpr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Remedial well operations|L4|rwo_ww_iw_wcic|SLB|Add|Accepted|
+|Remove lower completion|L4|rlc_ww_iw_wcic|SLB|Add|Accepted|
+|Remove upper completion|L4|ruc_ww_iw_wcic|SLB|Add|Accepted|
+|Retrieve cased hole whipstock run|L5|rchwr_cas_cs_cw_wcic|SLB|Add|Accepted|
+|Retrieve cased hole whipstock run|L5|rchwr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Retrieve open hole whipstock run|L5|rohwr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Rig move from storage to new location|L4|rmsnl_m_cw_wcic|SLB|Add|Accepted|
+|Rig move from storage to new location|L4|rmsnl_m_iw_wcic|SLB|Add|Accepted|
+|Rig move to new location|L4|rmnl_irm_cw_wcic|SLB|Add|Accepted|
+|Rig move to new location|L4|rmnl_irm_iw_wcic|SLB|Add|Accepted|
+|Rig move to storage|L4|rms_d_cw_wcic|SLB|Add|Accepted|
+|Rig move to storage|L4|rms_d_iw_wcic|SLB|Add|Accepted|
+|Rig move within current location|L4|rmcl_irm_cw_wcic|SLB|Add|Accepted|
+|Rig move within current location|L4|rmcl_irm_iw_wcic|SLB|Add|Accepted|
+|Rig up surface flow back system|L4|rusfbs_cw_cw_wcic|SLB|Add|Accepted|
+|Rig up surface flow back system|L4|rusfbs_cw_iw_wcic|SLB|Add|Accepted|
+|Rig up surface flow back system|L4|rusfbs_ww_iw_wcic|SLB|Add|Accepted|
+|Run casing|L5|rc_cas_cs_cw_wcic|SLB|Add|Accepted|
+|Run liner|L5|rl_cas_cs_cw_wcic|SLB|Add|Accepted|
+|Run tubing|L5|rt_cas_cs_cw_wcic|SLB|Add|Accepted|
+|Secure well|L4|sw_cs_cw_wcic|SLB|Add|Accepted|
+|Secure well|L4|sw_cs_iw_wcic|SLB|Add|Accepted|
+|Secure well|L4|sw_cw_cw_wcic|SLB|Add|Accepted|
+|Secure well|L4|sw_cw_iw_wcic|SLB|Add|Accepted|
+|Secure well|L4|sw_ww_iw_wcic|SLB|Add|Accepted|
+|Set cement plug run|L5|scpr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Set mechanical plug run|L5|smpr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Set open hole whipstock run|L5|sohwr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Skid or walk rig|L5|swr_rmcl_irm_cw_wcic|SLB|Add|Accepted|
+|Slickline run|L5|sr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|ThruBit logging run|L5|tlr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Well Construct & Intervene|L1|root|SLB|Add|Accepted|
+|Wellbore clean out|L4|wco_cw_cw_wcic|SLB|Add|Accepted|
+|Wellbore clean out|L4|wco_cw_iw_wcic|SLB|Add|Accepted|
+|Wellbore clean out|L4|wco_ww_iw_wcic|SLB|Add|Accepted|
+|Wireline run|L5|wr_ds_cs_cw_wcic|SLB|Add|Accepted|
+|Workover lower completion|L4|wlc_ww_iw_wcic|SLB|Add|Accepted|
+|Workover well|L3|ww_iw_wcic|SLB|Add|Accepted|
+
+**_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # ActivityCode.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

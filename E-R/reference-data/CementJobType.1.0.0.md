@@ -67,6 +67,25 @@ A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for CementJobType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|
+|Casing|-|Add|Rejected|
+|Plug|WITSML|Add|Accepted|
+|Primary|WITSML|Add|Accepted|
+|Squeeze|WITSML|Add|Accepted|
+|Unknown|WITSML|Add|Accepted|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # CementJobType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

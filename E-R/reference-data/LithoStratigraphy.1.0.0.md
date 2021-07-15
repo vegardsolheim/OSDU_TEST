@@ -67,6 +67,25 @@ Missing description for LithoStratigraphy
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for LithoStratigraphy.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|
+|Bed|A bed is a lithologically distinct layer within a member or formation and is the smallest recognisable stratigraphic unit. These are not normally named, but may be in the case of a marker horizon|OSDU|Add|Accepted|
+|Formation|Formations are the primary units used in the subdivision of a sequence and may vary in scale from tens of centimetres to kilometres. They should be distinct lithologically from other formations, although the boundaries do not need to be sharp. To be formally recognised, a formation must have sufficient extent to be useful in mapping an area.|OSDU|Add|Accepted|
+|Group|A group is a set of two or more formations that share certain lithological characteristics. A group may be made up of different formations in different geographical areas and individual formations may appear in more than one group|OSDU|Add|Accepted|
+|Member|A member is a named lithologically distinct part of a formation. Not all formations are subdivided in this way and even where they are recognized, they may only form part of the formation. A member need not be mappable at the same scale as a formation.|OSDU|Add|Accepted|
+|Supergroup|A supergroup is a set of two or more associated groups and/or formations that share certain lithological characteristics. A supergroup may be made up of different groups in different geographical areas|OSDU|Add|Accepted|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # LithoStratigraphy.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

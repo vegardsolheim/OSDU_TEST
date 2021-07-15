@@ -67,6 +67,47 @@ Missing description for FluidType
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for FluidType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|
+|BopFluid|BOP Fluid|IPTGlobal|Add|Accepted|
+|Completion Brine CaBr2|Completion Brine CaBr2|OSDU|Add|Accepted|
+|Completion Brine CaCl2|Completion Brine CaCl2|OSDU|Add|Accepted|
+|Completion Brine Cs Formate|Completion Brine Cs Formate|OSDU|Add|Accepted|
+|Completion Brine K Formate|Completion Brine K Formate|OSDU|Add|Accepted|
+|Completion Brine Na Formate|Completion Brine Na Formate|OSDU|Add|Accepted|
+|Completion Brine NaBr|Completion Brine NaBr|OSDU|Add|Accepted|
+|Completion Brine NaCl, KCl|Completion Brine NaCl, KCl|OSDU|Add|Accepted|
+|Completion Brine ZnBr2|Completion Brine ZnBr2|OSDU|Add|Accepted|
+|Direct Emulsion Fluid|Direct Emulsion Fluid|OSDU|Add|Accepted|
+|Foam|Foam|OSDU|Add|Accepted|
+|Fresh Water|Fresh Water|OSDU|Add|Accepted|
+|HydraulicFluid|Hydraulic Fluid|IPTGlobal|Add|Accepted|
+|Invert Emulsion - Diesel|Invert Emulsion - Diesel|OSDU|Add|Accepted|
+|Invert Emulsion - Mineral Oil|Invert Emulsion - Mineral Oil|OSDU|Add|Accepted|
+|Invert Emulsion - RDF|Invert Emulsion - RDF|OSDU|Add|Accepted|
+|Invert Emulsion - Synthetic|Invert Emulsion - Synthetic|OSDU|Add|Accepted|
+|MonoethyleneGlycol|MonoethyleneGlycol|IPTGlobal|Add|Accepted|
+|Seawater|Seawater|OSDU|Add|Accepted|
+|WBM - Flocculated|WBM - Flocculated|OSDU|Add|Accepted|
+|WBM - Gel|WBM - Gel|OSDU|Add|Accepted|
+|WBM - High Performance|WBM - High Performance|OSDU|Add|Accepted|
+|WBM - KCl/Polymer|WBM - KCl/Polymer|OSDU|Add|Accepted|
+|WBM - PAD Mud|WBM - PAD Mud|OSDU|Add|Accepted|
+|WBM - RDF|WBM - RDF|OSDU|Add|Accepted|
+|WBM - Salt Saturated|WBM - Salt Saturated|OSDU|Add|Accepted|
+|WBM - Silicate|WBM - Silicate|OSDU|Add|Accepted|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # FluidType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

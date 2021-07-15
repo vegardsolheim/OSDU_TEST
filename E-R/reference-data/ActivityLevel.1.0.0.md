@@ -67,6 +67,30 @@ Proposed reference values: L1, L2, L3, L4, L5, L6
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for ActivityLevel.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|-----|
+|L10|Spare4|L10|SLB|Add|Accepted|
+|L1|Value Stream|L1|SLB|Add|Accepted|
+|L2|Process|L2|SLB|Add|Accepted|
+|L3|Sub-Process|L3|SLB|Add|Accepted|
+|L4|Activity|L4|SLB|Add|Accepted|
+|L5|Activity Pond|L5|SLB|Add|Accepted|
+|L6|Task Pond|L6|SLB|Add|Accepted|
+|L7|Spare1|L7|SLB|Add|Accepted|
+|L8|Spare2|L8|SLB|Add|Accepted|
+|L9|Spare3|L9|SLB|Add|Accepted|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # ActivityLevel.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

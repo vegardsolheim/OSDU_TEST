@@ -96,7 +96,7 @@ Status: Published
 |Resume|Date of resuming activities after suspension.|Resume|OSDU|
 |Rig Release|Date of release of the drilling or workover rig following well operations. |RigRelease|OSDU|
 |Shut-in|Date when well was temporarily closed to stop production.|ShutIn|OSDU|
-|Spud|Date the drillbit first penetrates the earth&#x27;s surface for a new well which may coincide with the drilling start of the well&#x27;s first wellbore.|Spud|OSDU|
+|Spud|Date the drillbit first penetrates the earth's surface for a new well which may coincide with the drilling start of the well's first wellbore.|Spud|OSDU|
 |Suspension|Date that the wellbore activities were suspended.|Suspension|OSDU|
 |TD Reached|Date of reaching the total depth of the wellbore.|TDReached|OSDU|
 |Workover Finish|End date of a workover event|WorkoverFinish|OSDU|

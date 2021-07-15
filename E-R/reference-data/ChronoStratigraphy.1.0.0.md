@@ -67,6 +67,122 @@ Missing description for ChronoStratigraphy
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for ChronoStratigraphy.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|-----|
+|Aalenian|Age|Phanerozoic_Mesozoic_Jurassic_MiddleJurassic_Aalenian|stratigraphy.org|Add|Accepted|
+|Albian|Age|Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Albian|stratigraphy.org|Add|Accepted|
+|Anisian|Age|Phanerozoic_Mesozoic_Triassic_MiddleTriassic_Anisian|stratigraphy.org|Add|Accepted|
+|Aptian|Age|Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Aptian|stratigraphy.org|Add|Accepted|
+|Aquitanian|Age|Phanerozoic_Cenozoic_Neogene_Miocene_Aquitanian|stratigraphy.org|Add|Accepted|
+|Artinskian|Age|Phanerozoic_Mesozoic_Permian_Cisuralian_Artinskian|stratigraphy.org|Add|Accepted|
+|Asselian|Age|Phanerozoic_Mesozoic_Permian_Cisuralian_Asselian|stratigraphy.org|Add|Accepted|
+|Bajocian|Age|Phanerozoic_Mesozoic_Jurassic_MiddleJurassic_Bajocian|stratigraphy.org|Add|Accepted|
+|Barremian|Age|Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Barremian|stratigraphy.org|Add|Accepted|
+|Bartonian|Age|Phanerozoic_Cenozoic_Paleogene_Eocene_Bartonian|stratigraphy.org|Add|Accepted|
+|Bashkirian|Age|Phanerozoic_Mesozoic_Carboniferous_LowerPennsylvanian_Bashkirian|stratigraphy.org|Add|Accepted|
+|Bathonian|Age|Phanerozoic_Mesozoic_Jurassic_MiddleJurassic_Bathonian|stratigraphy.org|Add|Accepted|
+|Berriasian|Age|Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Berriasian|stratigraphy.org|Add|Accepted|
+|Burdigalian|Age|Phanerozoic_Cenozoic_Neogene_Miocene_Burdigalian|stratigraphy.org|Add|Accepted|
+|Calabrian|Age|Phanerozoic_Cenozoic_Quaternary_Pleistocene_Calabrian|stratigraphy.org|Add|Accepted|
+|Callovian|Age|Phanerozoic_Mesozoic_Jurassic_MiddleJurassic_Callovian|stratigraphy.org|Add|Accepted|
+|Campanian|Age|Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Campanian|stratigraphy.org|Add|Accepted|
+|Capitanian|Age|Phanerozoic_Mesozoic_Permian_Guadalupian_Capitanian|stratigraphy.org|Add|Accepted|
+|Carboniferous |Period|Phanerozoic_Mesozoic_Carboniferous |stratigraphy.org|Add|Accepted|
+|Carnian|Age|Phanerozoic_Mesozoic_Triassic_UpperTriassic_Carnian|stratigraphy.org|Add|Accepted|
+|Cenomanian|Age|Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Cenomanian|stratigraphy.org|Add|Accepted|
+|Cenozoic|Era|Phanerozoic_Cenozoic|stratigraphy.org|Add|Accepted|
+|Changhsingian|Age|Phanerozoic_Mesozoic_Permian_Lopingian_Changhsingian|stratigraphy.org|Add|Accepted|
+|Chattian|Age|Phanerozoic_Cenozoic_Paleogene_Oligocene_Chattian|stratigraphy.org|Add|Accepted|
+|Cisuralian|Epoch|Phanerozoic_Mesozoic_Permian_Cisuralian|stratigraphy.org|Add|Accepted|
+|Coniacian|Age|Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Coniacian|stratigraphy.org|Add|Accepted|
+|Creataceous|Period|Phanerozoic_Mesozoic_Creataceous|stratigraphy.org|Add|Accepted|
+|Danian|Age|Phanerozoic_Cenozoic_Paleogene_Paleocene_Danian|stratigraphy.org|Add|Accepted|
+|Eocene|Epoch|Phanerozoic_Cenozoic_Paleogene_Eocene|stratigraphy.org|Add|Accepted|
+|Gelasian|Age|Phanerozoic_Cenozoic_Quaternary_Pleistocene_Gelasian|stratigraphy.org|Add|Accepted|
+|Guadalupian|Epoch|Phanerozoic_Mesozoic_Permian_Guadalupian|stratigraphy.org|Add|Accepted|
+|Gzhelian|Age|Phanerozoic_Mesozoic_Carboniferous_UpperPennsylvanian_Gzhelian|stratigraphy.org|Add|Accepted|
+|Hauterivian|Age|Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Hauterivian|stratigraphy.org|Add|Accepted|
+|Hettangian|Age|Phanerozoic_Mesozoic_Jurassic_LowerJurassic_Hettangian|stratigraphy.org|Add|Accepted|
+|Holocene|Age|Phanerozoic_Cenozoic_Quaternary_Holocene_Holocene|stratigraphy.org|Add|Accepted|
+|Holocene|Epoch|Phanerozoic_Cenozoic_Quaternary_Holocene|stratigraphy.org|Add|Accepted|
+|Induan|Age|Phanerozoic_Mesozoic_Triassic_LowerTriassic_Induan|stratigraphy.org|Add|Accepted|
+|Jurassic|Period|Phanerozoic_Mesozoic_Jurassic|stratigraphy.org|Add|Accepted|
+|Kasimovian|Age|Phanerozoic_Mesozoic_Carboniferous_UpperPennsylvanian_Kasimovian|stratigraphy.org|Add|Accepted|
+|Kimmeridgian|Age|Phanerozoic_Mesozoic_Jurassic_UpperJurassic_Kimmeridgian|stratigraphy.org|Add|Accepted|
+|Kungurian|Age|Phanerozoic_Mesozoic_Permian_Cisuralian_Kungurian|stratigraphy.org|Add|Accepted|
+|Ladinian|Age|Phanerozoic_Mesozoic_Triassic_MiddleTriassic_Ladinian|stratigraphy.org|Add|Accepted|
+|Langhian|Age|Phanerozoic_Cenozoic_Neogene_Miocene_Langhian|stratigraphy.org|Add|Accepted|
+|Lopingian|Epoch|Phanerozoic_Mesozoic_Permian_Lopingian|stratigraphy.org|Add|Accepted|
+|Lower Creataceous|Epoch|Phanerozoic_Mesozoic_Creataceous_LowerCreataceous|stratigraphy.org|Add|Accepted|
+|Lower Jurassic|Epoch|Phanerozoic_Mesozoic_Jurassic_LowerJurassic|stratigraphy.org|Add|Accepted|
+|Lower Mississippian|Epoch|Phanerozoic_Mesozoic_Carboniferous_LowerMississippian|stratigraphy.org|Add|Accepted|
+|Lower Pennsylvanian|Epoch|Phanerozoic_Mesozoic_Carboniferous_LowerPennsylvanian|stratigraphy.org|Add|Accepted|
+|Lower Triassic|Epoch|Phanerozoic_Mesozoic_Triassic_LowerTriassic|stratigraphy.org|Add|Accepted|
+|Lutetian|Age|Phanerozoic_Cenozoic_Paleogene_Eocene_Lutetian|stratigraphy.org|Add|Accepted|
+|Maastrichtian|Age|Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Maastrichtian|stratigraphy.org|Add|Accepted|
+|Mesozoic|Era|Phanerozoic_Mesozoic|stratigraphy.org|Add|Accepted|
+|Messinian|Age|Phanerozoic_Cenozoic_Neogene_Miocene_Messinian|stratigraphy.org|Add|Accepted|
+|Middle Jurassic|Epoch|Phanerozoic_Mesozoic_Jurassic_MiddleJurassic|stratigraphy.org|Add|Accepted|
+|Middle Mississippian|Epoch|Phanerozoic_Mesozoic_Carboniferous_MiddleMississippian|stratigraphy.org|Add|Accepted|
+|Middle Pennsylvanian|Epoch|Phanerozoic_Mesozoic_Carboniferous_MiddlePennsylvanian|stratigraphy.org|Add|Accepted|
+|Middle Pleistocene|Age|Phanerozoic_Cenozoic_Quaternary_Pleistocene_MiddlePleistocene|stratigraphy.org|Add|Accepted|
+|Middle Triassic|Epoch|Phanerozoic_Mesozoic_Triassic_MiddleTriassic|stratigraphy.org|Add|Accepted|
+|Miocene|Epoch|Phanerozoic_Cenozoic_Neogene_Miocene|stratigraphy.org|Add|Accepted|
+|Moscovian|Age|Phanerozoic_Mesozoic_Carboniferous_MiddlePennsylvanian_Moscovian|stratigraphy.org|Add|Accepted|
+|Neogene|Period|Phanerozoic_Cenozoic_Neogene|stratigraphy.org|Add|Accepted|
+|Norian|Age|Phanerozoic_Mesozoic_Triassic_UpperTriassic_Norian|stratigraphy.org|Add|Accepted|
+|Olenekian|Age|Phanerozoic_Mesozoic_Triassic_LowerTriassic_Olenekian|stratigraphy.org|Add|Accepted|
+|Oligocene|Epoch|Phanerozoic_Cenozoic_Paleogene_Oligocene|stratigraphy.org|Add|Accepted|
+|Oxfordian|Age|Phanerozoic_Mesozoic_Jurassic_UpperJurassic_Oxfordian|stratigraphy.org|Add|Accepted|
+|Paleocene|Epoch|Phanerozoic_Cenozoic_Paleogene_Paleocene|stratigraphy.org|Add|Accepted|
+|Paleogene|Period|Phanerozoic_Cenozoic_Paleogene|stratigraphy.org|Add|Accepted|
+|Permian |Period|Phanerozoic_Mesozoic_Permian |stratigraphy.org|Add|Accepted|
+|Phanerozoic|Eon|Phanerozoic|stratigraphy.org|Add|Accepted|
+|Piacenzian|Age|Phanerozoic_Cenozoic_Neogene_Pliocene_Piacenzian|stratigraphy.org|Add|Accepted|
+|Pleistocene|Epoch|Phanerozoic_Cenozoic_Quaternary_Pleistocene|stratigraphy.org|Add|Accepted|
+|Pliensbachian|Age|Phanerozoic_Mesozoic_Jurassic_LowerJurassic_Pliensbachian|stratigraphy.org|Add|Accepted|
+|Pliocene|Epoch|Phanerozoic_Cenozoic_Neogene_Pliocene|stratigraphy.org|Add|Accepted|
+|Priabonian|Age|Phanerozoic_Cenozoic_Paleogene_Eocene_Priabonian|stratigraphy.org|Add|Accepted|
+|Quaternary|Period|Phanerozoic_Cenozoic_Quaternary|stratigraphy.org|Add|Accepted|
+|Rhaetian|Age|Phanerozoic_Mesozoic_Triassic_UpperTriassic_Rhaetian|stratigraphy.org|Add|Accepted|
+|Roadian|Age|Phanerozoic_Mesozoic_Permian_Guadalupian_Roadian|stratigraphy.org|Add|Accepted|
+|Rupelian|Age|Phanerozoic_Cenozoic_Paleogene_Oligocene_Rupelian|stratigraphy.org|Add|Accepted|
+|Sakmarian|Age|Phanerozoic_Mesozoic_Permian_Cisuralian_Sakmarian|stratigraphy.org|Add|Accepted|
+|Santonian|Age|Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Santonian|stratigraphy.org|Add|Accepted|
+|Selandian|Age|Phanerozoic_Cenozoic_Paleogene_Paleocene_Selandian|stratigraphy.org|Add|Accepted|
+|Serpukhovian|Age|Phanerozoic_Mesozoic_Carboniferous_UpperMississippian_Serpukhovian|stratigraphy.org|Add|Accepted|
+|Serravallian|Age|Phanerozoic_Cenozoic_Neogene_Miocene_Serravallian|stratigraphy.org|Add|Accepted|
+|Sinemurian|Age|Phanerozoic_Mesozoic_Jurassic_LowerJurassic_Sinemurian|stratigraphy.org|Add|Accepted|
+|Thanetian|Age|Phanerozoic_Cenozoic_Paleogene_Paleocene_Thanetian|stratigraphy.org|Add|Accepted|
+|Tithonian|Age|Phanerozoic_Mesozoic_Jurassic_UpperJurassic_Tithonian|stratigraphy.org|Add|Accepted|
+|Toarcian|Age|Phanerozoic_Mesozoic_Jurassic_LowerJurassic_Toarcian|stratigraphy.org|Add|Accepted|
+|Tortonian|Age|Phanerozoic_Cenozoic_Neogene_Miocene_Tortonian|stratigraphy.org|Add|Accepted|
+|Triassic|Period|Phanerozoic_Mesozoic_Triassic|stratigraphy.org|Add|Accepted|
+|Turonian|Age|Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Turonian|stratigraphy.org|Add|Accepted|
+|Upper Creataceous|Epoch|Phanerozoic_Mesozoic_Creataceous_UpperCreataceous|stratigraphy.org|Add|Accepted|
+|Upper Jurassic|Epoch|Phanerozoic_Mesozoic_Jurassic_UpperJurassic|stratigraphy.org|Add|Accepted|
+|Upper Mississippian|Epoch|Phanerozoic_Mesozoic_Carboniferous_UpperMississippian|stratigraphy.org|Add|Accepted|
+|Upper Pennsylvanian|Epoch|Phanerozoic_Mesozoic_Carboniferous_UpperPennsylvanian|stratigraphy.org|Add|Accepted|
+|Upper Pleistocene|Age|Phanerozoic_Cenozoic_Quaternary_Pleistocene_UpperPleistocene|stratigraphy.org|Add|Accepted|
+|Upper Triassic|Epoch|Phanerozoic_Mesozoic_Triassic_UpperTriassic|stratigraphy.org|Add|Accepted|
+|Valanginian|Age|Phanerozoic_Mesozoic_Creataceous_LowerCreataceous_Valanginian|stratigraphy.org|Add|Accepted|
+|Wordian|Age|Phanerozoic_Mesozoic_Permian_Guadalupian_Wordian|stratigraphy.org|Add|Accepted|
+|Wuchiapingian|Age|Phanerozoic_Mesozoic_Permian_Lopingian_Wuchiapingian|stratigraphy.org|Add|Accepted|
+|Ypresian|Age|Phanerozoic_Cenozoic_Paleogene_Eocene_Ypresian|stratigraphy.org|Add|Accepted|
+|Zanclean|Age|Phanerozoic_Cenozoic_Neogene_Pliocene_Zanclean|stratigraphy.org|Add|Accepted|
+
+**_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # ChronoStratigraphy.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

@@ -75,7 +75,7 @@ Status: Published
 |Name|Description|Code|AttributionAuthority|AttributionRevision|
 |-----|-----|-----|-----|-----|
 |Compliant|The Storage record status is compliant.|compliant|OSDU|R3|
-|Incompliant|The record fails to comply with the legal rules associated with the record&#x27;s legal tag, see Compliance Service.|incompliant|OSDU|R3|
+|Incompliant|The record fails to comply with the legal rules associated with the record's legal tag, see Compliance Service.|incompliant|OSDU|R3|
 
 
  

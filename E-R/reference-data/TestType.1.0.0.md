@@ -67,6 +67,39 @@ Missing description for TestType
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for TestType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|
+|Annulus Access Valve|Annulus Access Valve|Shell|Add|Accepted|
+|Annulus|Annulus|Shell|Add|Accepted|
+|BOP - Stump|BOP (Stump)|IPTGlobal|Add|Accepted|
+|BOP - SubSea|BOP (SubSea)|IPTGlobal|Add|Accepted|
+|Casing|Casing|IPTGlobal|Add|Accepted|
+|Coil Tubing|Coil Tubing|IPTGlobal|Add|Accepted|
+|Completion|Completion|IPTGlobal|Add|Accepted|
+|Control Line|Control Line|Shell|Add|Accepted|
+|Deck|Deck|IPTGlobal|Add|Accepted|
+|Fluid Isolation Valve|Fluid Isolation Valve|Shell|Add|Accepted|
+|Function|Function|IPTGlobal|Add|Accepted|
+|Inflow|Inflow|IPTGlobal|Add|Accepted|
+|Liner Top|Liner Top|Shell|Add|Accepted|
+|Lower Completions Packer|Lower Completions Packer|Shell|Add|Accepted|
+|Pressure Record|Pressure Record|IPTGlobal|Add|Accepted|
+|Production Tubing|Production Tubing|Shell|Add|Accepted|
+|Tubing Hanger|Tubing Hanger|Shell|Add|Accepted|
+|Upper Completions Packer|Upper Completions Packer|Shell|Add|Accepted|
+|Wellbore Component|Wellbore Component|IPTGlobal|Add|Accepted|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # TestType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

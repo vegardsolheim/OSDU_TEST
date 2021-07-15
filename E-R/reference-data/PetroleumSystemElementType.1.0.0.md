@@ -74,10 +74,10 @@ Status: Published
 
 |Name|Description|Code|
 |-----|-----|-----|
-|Geometry|Geometry&#x27;  type element of the petroleum system description|Geometry|
-|Reservoir|&#x27;Reservoir&#x27;  type element of the petroleum system description|Reservoir|
-|Seal|Seal&#x27;  type element of the petroleum system description|Seal|
-|Source|Source&#x27;  type element of the petroleum system description|Source|
+|Geometry|Geometry'  type element of the petroleum system description|Geometry|
+|Reservoir|'Reservoir'  type element of the petroleum system description|Reservoir|
+|Seal|Seal'  type element of the petroleum system description|Seal|
+|Source|Source'  type element of the petroleum system description|Source|
 
 
  

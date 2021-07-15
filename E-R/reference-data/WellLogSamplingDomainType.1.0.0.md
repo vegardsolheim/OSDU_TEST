@@ -12,6 +12,7 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 * Link to &rarr; [Authoring Schema WellLogSamplingDomainType.1.0.0.json](../../Authoring/reference-data/WellLogSamplingDomainType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLogSamplingDomainType.1.0.0.json](../../Generated/reference-data/WellLogSamplingDomainType.1.0.0.json)
 * Link to &rarr; [Example Record WellLogSamplingDomainType.1.0.0.json](../../Examples/reference-data/WellLogSamplingDomainType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog:1.1.0`](../../Examples/WorkedExamples/WellLog.1.1.0/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -63,6 +64,26 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for WellLogSamplingDomainType.1.0.0
+
+
+Status: Published
+
+
+|Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
+|-----|-----|-----|-----|-----|-----|
+|Depth|Sampling is along the wellbore from the vertical reference point as defined in WellLog data.VerticalMeasurement.|Depth|OSDU|OSDU|M7|
+|Seismic One-Way Travel Time|Sampling is in seismic one-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|SeismicOneWayTravelTime|OSDU|OSDU|M7|
+|Seismic Two Way Travel Time|Sampling is in seismic two-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|SeismicTwoWayTravelTime|OSDU|OSDU|M7|
+|Time Unreferenced|Sampling is in non-absolute time, e.g. a simulated calendar time.|TimeUnreferenced|OSDU|OSDU|M7|
+|Time past Jan 1, 1900|Sampling is  in time past the Network Time Protocol epoch January 1, 1900. If WellLog data.ZeroTime is populated, it is measured relative to data.ZeroTime.|TimePast-1900-01-01|OSDU|OSDU|M7|
+|Time past Jan 1, 1970|Sampling is in time past 1970-01-01T00:00:00, the UNIX epoch. If WellLog data.ZeroTime is populated, it is measured relative to data.ZeroTime.|TimePast-1970-01-01|OSDU|OSDU|M7|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# RigType [Status: NOT APPROVED!]
-Types of Drilling Rigs. Possible reference values: Barge, Coiled Tubing, Floater, Jackup, Land, Platform, Semi_Submersile, Unknown
+# RigType [Status: Accepted]
+Types of Drilling Rigs. Possible reference values: Barge, Coiled Tubing, Floater, Jackup, Land, Platform, Semi_Submersible, Unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RigType:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
@@ -63,6 +63,60 @@ Types of Drilling Rigs. Possible reference values: Barge, Coiled Tubing, Floater
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for RigType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|
+|Barge|Barge|IADC|Add|Accepted|
+|Completion Package|Completion Package|Shell|Add|Accepted|
+|Coring Unit|Coring Unit|Shell|Add|Accepted|
+|Crane|Crane|Shell|Add|Accepted|
+|Drill Ship|Drill Ship|IADC|Add|Accepted|
+|Floater|Floater|IADC|Add|Accepted|
+|Flushby Unit|Flushby Unit|Shell|Add|Accepted|
+|Fracking Unit|Fracking Unit|Shell|Add|Accepted|
+|Heli-Rig|Heli-Rig|Shell|Add|Accepted|
+|Hoist/Light Rig|Hoist/Light Rig|Shell|Add|Accepted|
+|Hydraulic W/O Unit|Hydraulic W/O Unit|Shell|Add|Accepted|
+|Jack-up over Platform|Jack-up over Platform|Shell|Add|Accepted|
+|Jack-up|Jack-up|IADC|Add|Accepted|
+|Land|Land|IADC|Add|Accepted|
+|Lift Boat|Lift Boat|Shell|Add|Accepted|
+|Motorised (Land) Cantilever|Motorised (Land) Cantilever|Shell|Add|Accepted|
+|Other|Other|Shell|Add|Accepted|
+|Permanently Moored Vessel for Production|Permanently Moored Vessel for Production|Shell|Add|Accepted|
+|Platform - Tethered Leg (TLP)|Platform - Tethered Leg (TLP)|Shell|Add|Accepted|
+|Platform - rigid leg|Platform - rigid leg|Shell|Add|Accepted|
+|Platform Tender-Assisted Jack-Up Type|Platform Tender-Assisted Jack-Up Type|Shell|Add|Accepted|
+|Platform Tender-Assisted Semi-Sub Type|Platform Tender-Assisted Semi-Sub Type|Shell|Add|Accepted|
+|Platform|Platform|IADC|Add|Accepted|
+|Pro-Rod Unit|Pro-Rod Unit|Shell|Add|Accepted|
+|Pump / Integrity Unit|Pump / Integrity Unit|Shell|Add|Accepted|
+|Pumping Unit|Pumping Unit|Shell|Add|Accepted|
+|Rig / Work Unit list - Coil Tubing Unit|Rig / Work Unit list - Coil Tubing Unit|Shell|Add|Accepted|
+|Rigless Abandonment Unit|Rigless Abandonment Unit|Shell|Add|Accepted|
+|Semi-submersible|Semi-submersible|IADC|Add|Accepted|
+|Slickline Unit|Slickline Unit|Shell|Add|Accepted|
+|Snubbing Unit|Snubbing Unit|Shell|Add|Accepted|
+|Spar Platform Rig|Spar Platform Rig|Shell|Add|Accepted|
+|Swab Rig|Swab Rig|Shell|Add|Accepted|
+|Swamp Barge|Swamp Barge|Shell|Add|Accepted|
+|Tender Barge|Tender Barge|Shell|Add|Accepted|
+|Vessel of opportunity|Vessel of opportunity|Shell|Add|Accepted|
+|Well Intervention Vessel|Well Intervention Vessel|Shell|Add|Accepted|
+|Well Test Unit|Well Test Unit|Shell|Add|Accepted|
+|Wellhead Maintenance Unit|Wellhead Maintenance Unit|Shell|Add|Accepted|
+|Wireline Unit|Wireline Unit|Shell|Add|Accepted|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

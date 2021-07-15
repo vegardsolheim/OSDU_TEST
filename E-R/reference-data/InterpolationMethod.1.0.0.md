@@ -80,7 +80,7 @@ Status: Published
 |Constant Vertically Up|Same constant applied vertically, Upward|ConstantVerticallyUp|
 |Horizon Based|Seismic Horizon steered/constrained type of interpolation|HorizonBased|
 |Linear In Space|Linear interpolation between 3D references points (X;Y;Z)|LinearInSpace|
-|Linear In Time|Linear interpolation between multiple &#x27;time locations&#x27;.|LinearInTime|
+|Linear In Time|Linear interpolation between multiple 'time locations'.|LinearInTime|
 |Trilinear|3D interpolation built from three dependent 1D equations.|Trilinear|
 
 

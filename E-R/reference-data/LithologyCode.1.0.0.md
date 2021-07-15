@@ -67,6 +67,89 @@ Missing description for LithologyCode
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for LithologyCode.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|Code|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|-----|
+|ANH|Anhydrite|ANH|SLB|Add|Accepted|
+|BAS|Basalt|BAS|SLB|Add|Accepted|
+|BD|Basalt, Dolerite|BD|SLB|Add|Accepted|
+|BIT|Bitumen|BIT|Shell|Add|Accepted|
+|BO|Boulders|BO|SLB|Add|Accepted|
+|BU|Bundstone|BU|SLB|Add|Accepted|
+|BX|Breccia|BX|SLB|Add|Accepted|
+|CB|Cobbles|CB|SLB|Add|Accepted|
+|CHK|Chalk|CHK|Shell|Add|Accepted|
+|CHT|Chert|CHT|SLB|Add|Accepted|
+|CLY|Clay|CLY|Shell|Add|Accepted|
+|COA |Coal, Anthracite|COA |Shell|Add|Accepted|
+|COAL|Coal|COAL|SLB|Add|Accepted|
+|COB|Coal, Bituminous|COB|Shell|Add|Accepted|
+|COL|Coal, Lignite|COL|Shell|Add|Accepted|
+|CONG|Conglomerate|CONG|SLB|Add|Accepted|
+|CSH|Clay-shale|CSH|SLB|Add|Accepted|
+|CST|Claystone|CST|SLB|Add|Accepted|
+|DIA|Diatomite|DIA|SLB|Add|Accepted|
+|DOL|Dolomite|DOL|SLB|Add|Accepted|
+|EVA|Evaporites, Anhydrites|EVA|Shell|Add|Accepted|
+|EVG|Evaporites, Gypsum|EVG|Shell|Add|Accepted|
+|EVH|Evaporites, Halite|EVH|Shell|Add|Accepted|
+|EV|Evaporite|EV|SLB|Add|Accepted|
+|GLA|Glacial Till|GLA|Shell|Add|Accepted|
+|GN|Gneiss|GN|Shell|Add|Accepted|
+|GRN|Grainstone|GRN|SLB|Add|Accepted|
+|GRT|Granite|GRT|SLB|Add|Accepted|
+|GRV|Gravel|GRV|Shell|Add|Accepted|
+|GRW|Greywacke|GRW|Shell|Add|Accepted|
+|GYP|Gypsum|GYP|SLB|Add|Accepted|
+|HAL|Halite|HAL|SLB|Add|Accepted|
+|KMG|K/Mg Salt|KMG|Shell|Add|Accepted|
+|LIG|Lignite|LIG|Shell|Add|Accepted|
+|LSA|Limestone, Argillaceous|LSA|Shell|Add|Accepted|
+|LSD|Limestone, Dolomitic|LSD|Shell|Add|Accepted|
+|LSF|Limestone, Fossiliferous|LSF|Shell|Add|Accepted|
+|LSM|Limestone, Micritic|LSM|Shell|Add|Accepted|
+|LSO|Limestone, Ooilitic|LSO|Shell|Add|Accepted|
+|LSP|Limestone, Porous|LSP|Shell|Add|Accepted|
+|LSS|Limestone, Sparitic|LSS|Shell|Add|Accepted|
+|LST|Limestone|LST|SLB|Add|Accepted|
+|MDST|Packstone|MDST|SLB|Add|Accepted|
+|MM|Metamorphic rock|MM|SLB|Add|Accepted|
+|MRL|Marl|MRL|SLB|Add|Accepted|
+|PAST|Pebbles|PAST|SLB|Add|Accepted|
+|RAD|Radiolarite|RAD|SLB|Add|Accepted|
+|SA|Salt|SA|Shell|Add|Accepted|
+|SCH|Schist|SCH|Shell|Add|Accepted|
+|SD|Sand|SD|SLB|Add|Accepted|
+|SHC|Shale, Calcareous|SHC|Shell|Add|Accepted|
+|SHD|Shale, Dolomitic|SHD|Shell|Add|Accepted|
+|SHSI|Shale, Silicious|SHSI|Shell|Add|Accepted|
+|SHSL|Shale, Silty|SHSL|Shell|Add|Accepted|
+|SHS|Shale, Sandy|SHS|Shell|Add|Accepted|
+|SH|Shale|SH|SLB|Add|Accepted|
+|SLST|Silestone|SLST|SLB|Add|Accepted|
+|SLT|Silt|SLT|SLB|Add|Accepted|
+|SMD|Mudstone|SMD|SLB|Add|Accepted|
+|SSC|Sandstone, Coarse|SSC|Shell|Add|Accepted|
+|SSFO|Sandstone, Fossiliferous|SSFO|Shell|Add|Accepted|
+|SSF|Sandstone, Fine|SSF|Shell|Add|Accepted|
+|SSM|Sandstone, Medium|SSM|Shell|Add|Accepted|
+|SSS|Sandstone, Silty|SSS|Shell|Add|Accepted|
+|SST|Sandstone|SST|SLB|Add|Accepted|
+|SYL|Sylvite|SYL|SLB|Add|Accepted|
+|TUFF|Tuff|TUFF|Shell|Add|Accepted|
+|VOL|Volcanic rock|VOL|SLB|Add|Accepted|
+|WAK|Wakstone|WAK|SLB|Add|Accepted|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # LithologyCode.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

@@ -67,6 +67,31 @@ Missing description for FluidRole
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for FluidRole.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|
+|Cement Displacement|Cement Displacement|OSDU|Add|Accepted|
+|Chemical Wash|Chemical Wash|OSDU|Add|Accepted|
+|Completion Fluid|Completion Fluid|OSDU|Add|Accepted|
+|Drilling Fluid|Drilling Fluid|OSDU|Add|Accepted|
+|Flush|Flush|OSDU|Add|Accepted|
+|Hole Cleaning Sweep|Hole Cleaning Sweep|OSDU|Add|Accepted|
+|Packer Fluid|Packer Fluid|OSDU|Add|Accepted|
+|Pipe Release Pill|Pipe Release Pill|OSDU|Add|Accepted|
+|Plug|Plug|OSDU|Add|Accepted|
+|Spacer|Spacer|OSDU|Add|Accepted|
+|Suspension Fluid|Suspension Fluid|OSDU|Add|Accepted|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # FluidRole.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

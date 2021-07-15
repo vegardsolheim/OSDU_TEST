@@ -75,8 +75,8 @@ Status: Published
 
 |Name|Description|Code|
 |-----|-----|-----|
-|2D|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface.|2D|
-|3D|Receivers and energy source distributed spatially near Earth&#x27;s surface.|3D|
+|2D|Receivers and energy sources roughly colinear in single line near Earth's surface.|2D|
+|3D|Receivers and energy source distributed spatially near Earth's surface.|3D|
 |4D|Recorded intentionally with time lapse.|4D|
 |Borehole|Receivers and/or energy sources in wellbore(s).|Borehole|
 

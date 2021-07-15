@@ -73,12 +73,12 @@ Missing description for RiskHierarchyLevel
 Status: Authoring
 
 
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Field|Risks with appliacbility at a Field level|FLD|OSDU|
-|Group/Global|Group wide or Global risks|GLOB|OSDU|
-|Region|Region wide risks|REG|OSDU|
-|Well|Risks associated with a Well|WELL|OSDU|
+|Name|Description|Code|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|-----|
+|Field|Risks with applicability at a Field level|FLD|BP|Add|Accepted|
+|Group/Global|Group wide or Global risks|GLOB|BP|Add|Accepted|
+|Region|Region wide risks|REG|BP|Add|Accepted|
+|Well|Risks associated with a Well|WELL|BP|Add|Accepted|
 
 
  

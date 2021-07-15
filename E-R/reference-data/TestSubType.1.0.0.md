@@ -67,6 +67,68 @@ Missing description for TestSubType
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for TestSubType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|
+|Abandoned Test|Abandoned Test|IPTGlobal|Add|Accepted|
+|BOP Connector Test|BOP Connector Test|IPTGlobal|Add|Accepted|
+|Break Test|Break Test|IPTGlobal|Add|Accepted|
+|Casing / BOP Test|Casing / BOP Test|IPTGlobal|Add|Accepted|
+|Casing / Liner Test|Casing / Liner Test|IPTGlobal|Add|Accepted|
+|Casing Seal Assembly Test|Casing Seal Assembly Test|IPTGlobal|Add|Accepted|
+|Cement Unit Test|Cement Unit Test|IPTGlobal|Add|Accepted|
+|Coiled Tubing BOP Test|Coiled Tubing BOP Test|IPTGlobal|Add|Accepted|
+|Crown Plugs Test|Crown Plugs Test|IPTGlobal|Add|Accepted|
+|Deck Test|Deck Test|IPTGlobal|Add|Accepted|
+|Diverter Test|Diverter Test|IPTGlobal|Add|Accepted|
+|Emergency System Test|Emergency System Test|IPTGlobal|Add|Accepted|
+|FIT / LOT|FIT / LOT|IPTGlobal|Add|Accepted|
+|Function Test|Function Test|IPTGlobal|Add|Accepted|
+|IRS / CWOR / WCP Test|IRS / CWOR / WCP Test|IPTGlobal|Add|Accepted|
+|Injection Test|Injection Test|IPTGlobal|Add|Accepted|
+|Line Test|Line Test|IPTGlobal|Add|Accepted|
+|Lower Completions Test|Lower Completions Test|IPTGlobal|Add|Accepted|
+|Lubricator Test|Lubricator Test|IPTGlobal|Add|Accepted|
+|MPD Manifold Test|MPD Manifold Test|IPTGlobal|Add|Accepted|
+|Manifold Test|Manifold Test|IPTGlobal|Add|Accepted|
+|Miscellaneous Test|Miscellaneous Test|IPTGlobal|Add|Accepted|
+|Negative / Inflow Test|Negative / Inflow Test|IPTGlobal|Add|Accepted|
+|Operator Test|Operator Test|IPTGlobal|Add|Accepted|
+|Packer / Hanger Test|Packer / Hanger Test|IPTGlobal|Add|Accepted|
+|Pilot Test|Pilot Test|IPTGlobal|Add|Accepted|
+|Plug Test|Plug Test|IPTGlobal|Add|Accepted|
+|Quick Test Sub|Quick Test Sub|IPTGlobal|Add|Accepted|
+|ROV Verification Test|ROV Verification Test|IPTGlobal|Add|Accepted|
+|Recommission BOP Component|Recommission BOP Component|IPTGlobal|Add|Accepted|
+|Rigid Conduit / Boost Line Test|Rigid Conduit / Boost Line Test|IPTGlobal|Add|Accepted|
+|Riser Test|Riser Test|IPTGlobal|Add|Accepted|
+|SCSSV Test|SCSSV Test|IPTGlobal|Add|Accepted|
+|Shear Rams Test|Shear Rams Test|IPTGlobal|Add|Accepted|
+|Shop Test|Shop Test|IPTGlobal|Add|Accepted|
+|Stump BOP Test|Stump BOP Test|IPTGlobal|Add|Accepted|
+|Subsea BOP Interval Test|Subsea BOP Interval Test|IPTGlobal|Add|Accepted|
+|Subsea BOP Latch-up Test|Subsea BOP Latch-up Test|IPTGlobal|Add|Accepted|
+|Subsea Tree Test|Subsea Tree Test|IPTGlobal|Add|Accepted|
+|Surface BOP Latch-up Test|Surface BOP Latch-up Test|IPTGlobal|Add|Accepted|
+|Surface BOP Test|Surface BOP Test|IPTGlobal|Add|Accepted|
+|Surface PCE Test|Surface PCE Test|IPTGlobal|Add|Accepted|
+|Surface Tree Test|Surface Tree Test|IPTGlobal|Add|Accepted|
+|Termination Test|Termination Test|IPTGlobal|Add|Accepted|
+|Top Drive Test - TIWs, IBOPs & Kelly Hose |Top Drive (TIWs, IBOPs & Kelly Hose) Test|IPTGlobal|Add|Accepted|
+|Tubing / Tubing Hanger Test|Tubing / Tubing Hanger Test|IPTGlobal|Add|Accepted|
+|Upper Completions Test|Upper Completions Test|IPTGlobal|Add|Accepted|
+|Wireline PCE Test|Wireline PCE Test|IPTGlobal|Add|Accepted|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # TestSubType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

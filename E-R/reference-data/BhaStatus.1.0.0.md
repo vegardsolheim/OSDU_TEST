@@ -67,6 +67,24 @@ The status of the Bottom Hole Assembly. Proposed reference values: final, progre
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for BhaStatus.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Description|AttributionAuthority|Action|State|
+|-----|-----|-----|-----|-----|
+|Final|Status as during execution|WITSML|Add|Accepted|
+|Planned|Status in the planning phase|WITSML|Add|Accepted|
+|Progress|-|WITSML|Add|Rejected|
+|Unknown|-|OSDU|Add|Rejected|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # BhaStatus.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

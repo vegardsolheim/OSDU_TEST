@@ -12,6 +12,7 @@ A UnitOfMeasure configuration allowing to associate preferred units and default 
 * Link to &rarr; [Authoring Schema UnitOfMeasureConfiguration.1.0.0.json](../../Authoring/reference-data/UnitOfMeasureConfiguration.1.0.0.json)
 * Link to &rarr; [Generated Schema UnitOfMeasureConfiguration.1.0.0.json](../../Generated/reference-data/UnitOfMeasureConfiguration.1.0.0.json)
 * Link to &rarr; [Example Record UnitOfMeasureConfiguration.1.0.0.json](../../Examples/reference-data/UnitOfMeasureConfiguration.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: ](../../Examples/WorkedExamples/FrameOfReference/README.md)
 * Link to worked examples in context &rarr; [Topic: Consistent Application Context using UnitOfMeasureConfiguration](../../Examples/WorkedExamples/UnitOfMeasureConfiguration/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -76,21 +77,6 @@ A UnitOfMeasure configuration allowing to associate preferred units and default 
 |data.Configurations[].NumericFormatType| |enum string|optional|Numeric Format Type|A hint how the number is expected to be presented, e.g., d or D for decimal, f or F for fixed point, e or E for exponential (scientific), or g or G for general (default). Not all languages support all codes in all cases - in principle the case means that the resulting case is transformed to upper case or lower case depending on the case of the NumericFormatType.|<code>f&#124;F&#124;g&#124;G&#124;d&#124;D&#124;e&#124;E</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|f|
 |data.Configurations[].NumericPrecision| |integer|optional|Numeric Precision|The number of decimal digits for NumericFormatType f or F or e or E, or the number of significant digits in g or G. If populated in conjunction with NumericFormatType d or D, NumericPrecision defines the minimum number of digits. If the number has less digits than given by NumericPrecision, it is padded with leading zeroes.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# Reference Values for UnitOfMeasureConfiguration.1.0.0
-
-
-Status: Authoring
-
-
-|Name|
-|-----|
-|Due to the size of the Configurations[], this speadsheet is not used as input to generate a manifest.|
-
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

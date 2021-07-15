@@ -79,11 +79,11 @@ Status: Published
 |Casing.Self-Sealing-Threaded|Self-Sealing-Threaded  typed connection of a Casing Component|CasingSelfSealingThreaded|
 |Rod.Eating Nipple-Cup|Eating Nipple-Cup  typed connection of a Rod Component|RodEatingNippleCup|
 |Tubing.DogsCompressionFit-NotSealed|Dogs Compression Fit NotSealed  typed connection of a Tubing Component|TubingDogsCompressionFitNotSealed|
-|box|Component connection from &#x27;box&#x27; type|box|
-|flange|Component connection from &#x27;flange&#x27; type|flange|
-|mandrel|Component connection from &#x27;mandrel&#x27; type|mandrel|
-|pin|Component connection from &#x27;pin&#x27; type|pin|
-|welded|Component connection from &#x27;welded&#x27; type|welded|
+|box|Component connection from 'box' type|box|
+|flange|Component connection from 'flange' type|flange|
+|mandrel|Component connection from 'mandrel' type|mandrel|
+|pin|Component connection from 'pin' type|pin|
+|welded|Component connection from 'welded' type|welded|
 
 
  

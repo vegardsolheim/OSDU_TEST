@@ -67,6 +67,30 @@ Reference value type describing how an activity  parameter was used by an activi
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for ParameterRole.1.0.0
+
+
+Status: Published
+
+
+|Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
+|-----|-----|-----|-----|-----|-----|
+|Agent|The related object is an agent to the activity.|Agent|OSDU|evergreen|R3|
+|Constraint|The related object 'constrains' the activity.|Constraint|OSDU|evergreen|R3|
+|Control|The related object 'controls' the activity.|Control|OSDU|evergreen|R3|
+|Input Direct|The related object is a direct input to the activity|InputDirect|OSDU|evergreen|R3|
+|Input Indirect|The related object is a indirect input to the activity|InputIndirect|OSDU|evergreen|R3|
+|Input Reference|The related object is a reference used as input to the activity|InputReference|OSDU|evergreen|R3|
+|Input|The related object is an input to the activity where is unknown if the type is direct, indirect, or reference. |Input|OSDU|evergreen|R3|
+|Output|The related object is an output to the activity.|Output|OSDU|evergreen|R3|
+|Predecessor|The related object is a predecessor to the activity.|Predecessor|OSDU|evergreen|R3|
+|Successor|The related object is a successor to the activity.|Successor|OSDU|evergreen|R3|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # ParameterRole.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
