@@ -1,5 +1,6 @@
 import os
 import html
+import datetime
 import openpyxl
 
 from Scripts.ReferenceValueRepoScanner import ReferenceValueRepoScanner
@@ -8,6 +9,13 @@ from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkboo
 
 class ReferenceValueWorkbookReader(object):
     """given a filepath to a reference value workbook, read the workbook and prepare a in-memory table."""
+    DEFAULT_HDR = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1',
+                   'EffectiveDateTime_1', 'TerminationDateTime_1', 'ID',
+                   'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication', 'Revision', 'Action']
+    DEFAULT_PRP = ['Name', 'AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID',
+                   'EffectiveDateTime', 'TerminationDateTime', 'ID',
+                   'InactiveIndicator', 'Description', 'Code', 'AttributionAuthority', 'AttributionPublication',
+                   'AttributionRevision', 'Action']
     COL_SEP = '|'
 
     def __init__(self, published_proposed_priority: list):
@@ -34,18 +42,27 @@ class ReferenceValueWorkbookReader(object):
         self.header_set = set()
         self.table = list()
         look_up = dict()
+        header_complete = False
         for i, row in enumerate(self.wb.active):
-            if i == 0:
-                self.__create_columns_look_up(look_up, row)
+            if i == 0 or not header_complete:
+                header_complete = self.__create_columns_look_up(look_up, row)
             else:
                 record = dict()
                 for cell in row:
                     if cell.value is not None:
                         col_name = look_up[cell.column].strip()
                         self.header_set.add(col_name)
-                        record[col_name] = html.escape(str(cell.value).replace('\n', ' '))
+                        val = self.__avoid_non_json_types(cell)
+                        record[col_name] = val
                 if len(record) > 0:
                     self.table.append(record)
+
+    @staticmethod
+    def __avoid_non_json_types(cell):
+        val = cell.value
+        if isinstance(val, datetime.datetime):
+            val = str(val)
+        return val
 
     def is_ok(self) -> bool:
         return len(self.header_set) > 0 and len(self.table) > 0
@@ -62,7 +79,7 @@ class ReferenceValueWorkbookReader(object):
             for item in self.table:
                 elements = list()
                 for key in self.headers:
-                    value = item.get(key, '-')
+                    value = str(item.get(key, '-'))
                     if '[]' in key or self.COL_SEP in value:  # these are encoded array elements
                         value = ', '.join(value.split(self.COL_SEP))
                     elements.append(value)
@@ -89,12 +106,18 @@ class ReferenceValueWorkbookReader(object):
         return lines
 
     @staticmethod
-    def __create_columns_look_up(look_up: dict, row: tuple):
+    def __create_columns_look_up(look_up: dict, row: tuple) -> bool:
         for cell in row:
             if cell.value is not None:
-                value = cell.value
-                if value in ReferenceValueProposalWorkbook.DEFAULT_HDR:
-                    i = ReferenceValueProposalWorkbook.DEFAULT_HDR.index(cell.value)
-                    value = ReferenceValueProposalWorkbook.DEFAULT_PRP[i]
+                value = str(cell.value).strip()
+                if value in ReferenceValueWorkbookReader.DEFAULT_HDR:
+                    i = ReferenceValueWorkbookReader.DEFAULT_HDR.index(value)
+                    value = ReferenceValueWorkbookReader.DEFAULT_PRP[i]
                 look_up[value] = cell.column
                 look_up[cell.column] = value
+        ok = True
+        for header in ReferenceValueWorkbookReader.DEFAULT_PRP:
+            ok = ok and header in look_up
+            if not ok:
+                break
+        return ok
