@@ -1,0 +1,1396 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Asset%20-%20Equipment",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Asset - Equipment",
+        "Description": "Consequences related to Assets - Equipment, with examples of equipment: facilities, drilling rig surface equipment, BOP's \u2026",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Asset",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Parent:"
+          }
+        ],
+        "Code": "Asset - Equipment",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Asset%20-%20Products",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Asset - Products",
+        "Description": "Consequences related to Assets - Products, with examples of products: chemicals, drill bits \u2026",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Asset"
+          }
+        ],
+        "Code": "Asset - Products",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Asset%20-%203rd%20Party",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Asset - 3rd Party",
+        "Description": "Consequences related to Assets - 3rd Party, with examples of 3rd party: equipment leased from a 3rd party ...",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Asset"
+          }
+        ],
+        "Code": "Asset - 3rd Party",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Asset%20-%20Computer",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Asset - Computer",
+        "Description": "Consequences related to Assets - Computer, with examples of computer: laptops, PC's ...",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Asset"
+          }
+        ],
+        "Code": "Asset - Computer",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Automotive%20Heavy",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Automotive Heavy",
+        "Description": "Consequences related to Automotive Heavy, defined as vehicles weighing greater than 3.5 - 7 tonnes",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Health & Safety"
+          }
+        ],
+        "Code": "Automotive Heavy",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Automotive%20Light",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Automotive Light",
+        "Description": "Consequences related to Automotive Light, defined as vehicles weighing less than 3.5 - 7 tonnes",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Health & Safety"
+          }
+        ],
+        "Code": "Automotive Light",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Environment%20-%20Accidental%20Discharge",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Environment - Accidental Discharge",
+        "Description": "Consequences related to Environment - Accidental Discharge, with examples being: a fluid breaching a pipeline / tank, a gas being released into the atmosphere \u2026",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Environment"
+          }
+        ],
+        "Code": "Environment - Accidental Discharge",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Environment%20-%20Physical%20Damage",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Environment - Physical Damage",
+        "Description": "Consequences related to Environment - Physical Damage, with examples being: damage fauna or flora \u2026",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Environment"
+          }
+        ],
+        "Code": "Environment - Physical Damage",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Environment%20-%20Sanctions%20and%20Scrutiny",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Environment - Sanctions and Scrutiny",
+        "Description": "Consequences related to Environment - Sanctions and Scrutiny, with examples being: trade barriers, tariffs, restrictions on financial transactions \u2026",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Environment"
+          }
+        ],
+        "Code": "Environment - Sanctions and Scrutiny",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Environment%20-%20Inappropriate%20Disposal",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Environment - Inappropriate Disposal",
+        "Description": "Consequences related to Environment - Inappropriate Disposal, with examples being: drilled cuttings disposal \u2026",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Environment"
+          }
+        ],
+        "Code": "Environment - Inappropriate Disposal",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Fine%2FPenalties",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fine/Penalties",
+        "Description": "Consequences related to Fine/Penalties, with examples being: regulatory fines",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "Fine/Penalties",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Information%20-%20Client",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Information - Client",
+        "Description": "Consequences related to Information - Client, with examples being:  incomplete data acquisition, lost data due to mishandling, storage of data under unsuitable conditions \u2026",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Information"
+          }
+        ],
+        "Code": "Information - Client",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Information%20-%20Schlumberger",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Information - Schlumberger",
+        "Description": "Consequences related to Information - Schlumberger, with examples being: lost data due to mishandling, storage of data under unsuitable conditions \u2026",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Information"
+          }
+        ],
+        "Code": "Information - Schlumberger",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Information%20-%203rd%20Party",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Information - 3rd Party",
+        "Description": "Consequences related to Information - 3rd Party, with examples being: lost data due to mishandling, storage of data under unsuitable conditions \u2026",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Information"
+          }
+        ],
+        "Code": "Information - 3rd Party",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:NPT%20Client",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPT Client",
+        "Description": "Consequences related to NPT Client, with an example being financial loss associated with Non-Productive Time during operations",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "NPT Client",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:NPT%20Schlumberger",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPT Schlumberger",
+        "Description": "Consequences related to NPT Schlumberger, with an example being financial loss associated with Non-Productive Time during operations",
+        "(COMMENTS: insert comment)": "GROUP: Not required. Covered by 'NPT 3rd Party'",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "NPT Schlumberger",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:NPT%203rd%20Party",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NPT 3rd Party",
+        "Description": "Consequences related to NPT 3rd Party, with an example being financial loss associated with Non-Productive Time during operations",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "NPT 3rd Party",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Personnel%20Injury",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Personnel Injury",
+        "Description": "Consequences related to Personnel Injury, with examples being; time away from work, ability to perform a restricted scope of work",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Health & Safety"
+          }
+        ],
+        "Code": "Personnel Injury",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Personnel%20Occupational%20Illness",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Personnel Occupational Illness",
+        "Description": "Consequences related to Personnel Occupational Illness, with examples being; skin or respiratory irritation from exposure to chemicals \u2026",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Health & Safety"
+          }
+        ],
+        "Code": "Personnel Occupational Illness",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Personnel%20Non-Occupational%20Illness",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Personnel Non-Occupational Illness",
+        "Description": "Consequences related to Personnel Non-Occupational Illness, with examples being; heart disease, diabetes \u2026",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Health & Safety"
+          }
+        ],
+        "Code": "Personnel Non-Occupational Illness",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Business%20Process",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Business Process",
+        "Description": "Consequences related to Process, with examples being: generation of scrap during a manufacturing process, containment failure \u2026",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "Business Process",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Reputation",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Reputation",
+        "Description": "Consequences related to Reputation, with examples being: ethical reputation, data integrity reputation \u2026",
+        "(COMMENTS: insert comment)": "GROUP: Rejected as duplicate",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "Reputation",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Revenue",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Revenue",
+        "Description": "Consequences related to Revenue, with examples being: inability to deliver services, lost work \u2026",
+        "(COMMENTS: insert comment)": "GROUP: Rejected as duplicate",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "Revenue",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Export%2Floading%20system%20shutdown",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Export/loading system shutdown",
+        "Description": "Shut-down of export / loading systems",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "Export/loading system shutdown",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Flaring%20-%20no%20production%20loss",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Flaring - no production loss",
+        "Description": "Flaring but with no loss of production",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Environment"
+          }
+        ],
+        "Code": "Flaring - no production loss",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Flaring%20-%20production%20loss",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Flaring - production loss",
+        "Description": "Flaring and loss of production",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Environment"
+          }
+        ],
+        "Code": "Flaring - production loss",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Injection%20shutdown%20%28gas%20or%20water%20injection%29",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Injection shutdown (gas or water injection)",
+        "Description": "Shut down of injection (gas or water)",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "Injection shutdown (gas or water injection)",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:No%20immediate%20consequence",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "No immediate consequence",
+        "Code": "No immediate consequence",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Other",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Other",
+        "Code": "Other",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Production%20shutdown%20%28oil%20and%2For%20gas%20system%29",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Production shutdown (oil and/or gas system)",
+        "Description": "Shut down of production oil and/or gas)",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "Production shutdown (oil and/or gas system)",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Reduced%20export%2Floading",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Reduced export/loading",
+        "Description": "Reduction in export/loading",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "Reduced export/loading",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Reduced%20injection%20%28gas%20or%20water%20injection%29",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Reduced injection (gas or water injection)",
+        "Description": "Reduction in injection (gas or water)",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "Reduced injection (gas or water injection)",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Reduced%20production%28oil%20and%2For%20gas%20system%29",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Reduced production(oil and/or gas system)",
+        "Description": "Reduction of production (oil and/or gas)",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "Reduced production(oil and/or gas system)",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Redundancy%2C%20spare%20capacity%20reduced%20or%20lost",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Redundancy, spare capacity reduced or lost",
+        "Description": "Reduction or loss of spare capacity",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "Redundancy, spare capacity reduced or lost",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Shutdown%20of%20multiple%20wells",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Shutdown of multiple wells",
+        "Description": "Multiple wells shut down",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "Shutdown of multiple wells",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Shutdown%20of%20single%20well",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Shutdown of single well",
+        "Description": "a single well shut down",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "Shutdown of single well",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Unknown",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unknown",
+        "Code": "Unknown",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Workforce%20Health%20%26%20Safety",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Workforce Health & Safety",
+        "Description": "Consequences related to the health and safety of the work force",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Health & Safety"
+          }
+        ],
+        "Code": "Workforce Health & Safety",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Public%20Health%20%26%20Safety",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Public Health & Safety",
+        "Description": "Consequences related to the health and safety of the public",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Health & Safety"
+          }
+        ],
+        "Code": "Public Health & Safety",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Business%20-%20Financial",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Business - Financial",
+        "Description": "Financial consequences should the risk occur",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "Business - Financial",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Business%20-%20Non-Financial%20-%20Accounting%20%26%20Control",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Business - Non-Financial - Accounting & Control",
+        "Description": "Consequences related to financial audit findings and/or incorrect financial reporting should the risk occur",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "Business - Non-Financial - Accounting & Control",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Business%20-%20Non-Financial%20-%20Media%20%26%20Public%20Reaction",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Business - Non-Financial - Media & Public Reaction",
+        "Description": "Media and reputational consequences should the risk occur",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "Business - Non-Financial - Media & Public Reaction",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Business%20-%20Non-Financial%20-%20Government%2C%20Legal%2C%20Regulatory%20Enforcement",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Business - Non-Financial - Government, Legal, Regulatory Enforcement",
+        "Description": "Government, legal and or regulatory consequences should the risk occur",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "Business - Non-Financial - Government, Legal, Regulatory Enforcement",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Business%20-%20Non-Financial%20-%20Key%20Stakeholder%20Reaction",
+      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Business - Non-Financial - Key Stakeholder Reaction",
+        "Description": "Consequences related to damaged relationships with key stakeholders should the risk occur",
+        "AttributionAuthority": "Well Delivery Schema Group",
+        "NameAlias": [
+          {
+            "AliasName": "Business & Reputation"
+          }
+        ],
+        "Code": "Business - Non-Financial - Key Stakeholder Reaction",
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
+      }
+    }
+  ]
+}

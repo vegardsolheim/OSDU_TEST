@@ -1,0 +1,117 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PlugType:Abandonment",
+      "kind": "osdu:wks:reference-data--PlugType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Abandonment",
+        "Description": "Well or wellbore abandonment",
+        "AttributionAuthority": "IADC",
+        "ID": "Abandonment",
+        "Code": "Abandonment",
+        "Source": "Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PlugType:Kick-Off",
+      "kind": "osdu:wks:reference-data--PlugType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Kick-Off",
+        "Description": "Sidetracking or directional drilling",
+        "AttributionAuthority": "IADC",
+        "ID": "Kick-Off",
+        "Code": "Kick-Off",
+        "Source": "Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PlugType:Well%20Control",
+      "kind": "osdu:wks:reference-data--PlugType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Well Control",
+        "Description": "Controlling influx",
+        "AttributionAuthority": "IADC",
+        "ID": "Well%20Control",
+        "Code": "Well Control",
+        "Source": "Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PlugType:Lost%20Circulation",
+      "kind": "osdu:wks:reference-data--PlugType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lost Circulation",
+        "Description": "Sealing off lost circulation zones",
+        "AttributionAuthority": "IADC",
+        "ID": "Lost%20Circulation",
+        "Code": "Lost Circulation",
+        "Source": "Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974."
+      }
+    }
+  ]
+}

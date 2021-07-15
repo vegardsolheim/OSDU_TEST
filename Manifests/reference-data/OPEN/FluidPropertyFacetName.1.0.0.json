@@ -1,0 +1,140 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyFacetName:Measured",
+      "kind": "osdu:wks:reference-data--FluidPropertyFacetName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Measured",
+        "AttributionAuthority": "OSDU",
+        "ID": "Measured",
+        "Code": "Measured",
+        "Source": "Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyFacetName:Minimum",
+      "kind": "osdu:wks:reference-data--FluidPropertyFacetName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Minimum",
+        "AttributionAuthority": "OSDU",
+        "ID": "Minimum",
+        "Code": "Minimum",
+        "Source": "Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyFacetName:Maximum",
+      "kind": "osdu:wks:reference-data--FluidPropertyFacetName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Maximum",
+        "AttributionAuthority": "OSDU",
+        "ID": "Maximum",
+        "Code": "Maximum",
+        "Source": "Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyFacetName:Average",
+      "kind": "osdu:wks:reference-data--FluidPropertyFacetName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Average",
+        "AttributionAuthority": "OSDU",
+        "ID": "Average",
+        "Code": "Average",
+        "Source": "Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyFacetName:Estimated",
+      "kind": "osdu:wks:reference-data--FluidPropertyFacetName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Estimated",
+        "AttributionAuthority": "OSDU",
+        "ID": "Estimated",
+        "Code": "Estimated",
+        "Source": "Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf."
+      }
+    }
+  ]
+}
