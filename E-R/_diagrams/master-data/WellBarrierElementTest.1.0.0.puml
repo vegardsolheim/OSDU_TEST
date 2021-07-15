@@ -293,11 +293,13 @@ class "WellBarrierElementTest" <<master-data>>
    "Collection" --> "*" "reference-data/AnyObject" : "MemberIDs"
    class "work-product-component/AnyObject" <<work-product-component>>
    "Collection" --> "*" "work-product-component/AnyObject" : "MemberIDs"
+   class "work-product/AnyObject" <<work-product>>
+   "Collection" --> "*" "work-product/AnyObject" : "MemberIDs"
    class "CollectionPurpose" <<reference-data>>
-   "Collection" --> "1" "CollectionPurpose" : "Purpose"
+   "Collection" --> "1" "CollectionPurpose" : "PurposeID"
    "Collection" --> "1" "Collection" : "ParentCollectionID"
    class "ActivityPlan" <<master-data>>
-   "WellActivityProgram" --> "*" "ActivityPlan" : "Phases.WellActivityplanID"
+   "WellActivityProgram" --> "*" "ActivityPlan" : "Phases.WellActivityPlanID"
    "ActivityPlan" *-- "1" "AbstractMaster" : "allOf"
    "ActivityPlan" *-- "1" "AbstractProject" : "allOf"
    "ActivityPlan" --> "1" "Wellbore" : "WellboreID"
