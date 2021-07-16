@@ -483,39 +483,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:NPT%20Schlumberger",
-      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "NPT Schlumberger",
-        "Description": "Consequences related to NPT Schlumberger, with an example being financial loss associated with Non-Productive Time during operations",
-        "(COMMENTS: insert comment)": "GROUP: Not required. Covered by 'NPT 3rd Party'",
-        "AttributionAuthority": "Well Delivery Schema Group",
-        "NameAlias": [
-          {
-            "AliasName": "Business & Reputation"
-          }
-        ],
-        "Code": "NPT Schlumberger",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:NPT%203rd%20Party",
       "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
       "acl": {
@@ -676,72 +643,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Reputation",
-      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Reputation",
-        "Description": "Consequences related to Reputation, with examples being: ethical reputation, data integrity reputation \u2026",
-        "(COMMENTS: insert comment)": "GROUP: Rejected as duplicate",
-        "AttributionAuthority": "Well Delivery Schema Group",
-        "NameAlias": [
-          {
-            "AliasName": "Business & Reputation"
-          }
-        ],
-        "Code": "Reputation",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Revenue",
-      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Revenue",
-        "Description": "Consequences related to Revenue, with examples being: inability to deliver services, lost work \u2026",
-        "(COMMENTS: insert comment)": "GROUP: Rejected as duplicate",
-        "AttributionAuthority": "Well Delivery Schema Group",
-        "NameAlias": [
-          {
-            "AliasName": "Business & Reputation"
-          }
-        ],
-        "Code": "Revenue",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Export%2Floading%20system%20shutdown",
       "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
       "acl": {
@@ -866,56 +767,6 @@
           }
         ],
         "Code": "Injection shutdown (gas or water injection)",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:No%20immediate%20consequence",
-      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "No immediate consequence",
-        "Code": "No immediate consequence",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Other",
-      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Other",
-        "Code": "Other",
         "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
       }
     },
@@ -1140,31 +991,6 @@
           }
         ],
         "Code": "Shutdown of single well",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Unknown",
-      "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Unknown",
-        "Code": "Unknown",
         "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 666801bd."
       }
     },
