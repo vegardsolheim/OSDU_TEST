@@ -58,8 +58,11 @@ class Constants(object):
     LEGAL = {'legaltags': [LEGAL_TAG], 'otherRelevantDataCountries': [ISO_3166_ALPHA_2_CODE]}
     UTF8 = 'utf-8'
     # exclusions
-    EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State']
+    EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State', '(COMMENTS: insert comment)']
     EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx']
+    ACTION = EXCLUDED_COLUMNS[0]
+    STATE = EXCLUDED_COLUMNS[2]
+    DO_NOT_ADD = ['Rejected', 'Deferred', 'Skip', 'Remove']
     #
     CODE = 'Code'
     NAME = 'Name'
@@ -481,7 +484,9 @@ class ManifestGenerator(object):
                     result[ManifestGenerator.NAME_ALIAS] = aliases
                 else:
                     ManifestGenerator.__add_nested_value(result, key, value)
-            elif key == Constants.EXCLUDED_COLUMNS[0] and value == 'Skip':
+            elif key == Constants.ACTION and value in Constants.DO_NOT_ADD:
+                add_me = False
+            elif key == Constants.STATE and value in Constants.DO_NOT_ADD:
                 add_me = False
         ManifestGenerator.__consolidate(result)
         ManifestGenerator.__check_spelling(result)
