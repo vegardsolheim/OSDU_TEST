@@ -108,32 +108,6 @@
         "Code": "Unknown",
         "Source": "Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA ec908293."
       }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CementJobType:Casing",
-      "kind": "osdu:wks:reference-data--CementJobType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Casing",
-        "ID": "Casing",
-        "Code": "Casing",
-        "Source": "Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA ec908293."
-      }
     }
   ]
 }
