@@ -281,17 +281,17 @@
         "IntervalTVDTop": 12345.6,
         "IntervalTVDBase": 12345.6,
         "LithostratigraphicIDs": [
-          "namespace:reference-data--LithoStratigraphy:SomeUniqueLithoStratigraphyID:"
+          "namespace:reference-data--LithoStratigraphy:Bed:"
         ],
         "ChronostratigraphicIDs": [
-          "namespace:reference-data--ChronoStratigraphy:SomeUniqueChronoStratigraphyID:"
+          "namespace:reference-data--ChronoStratigraphy:Phanerozoic:"
         ],
         "Description": "Example Description",
         "ReferenceWellboreTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "ReferenceDatum": "Example Reference Datum",
-        "LithologyType": "namespace:reference-data--LithologyType:SomeUniqueLithologyTypeID:",
+        "LithologyType": "namespace:reference-data--LithologyType:ANH:",
         "LithologyCodeIDs": [
-          "namespace:reference-data--LithologyCode:SomeUniqueLithologyCodeID:"
+          "namespace:reference-data--LithologyCode:ANH:"
         ]
       }
     ],

@@ -32,9 +32,9 @@
   "meta": [
     {
       "kind": "Unit",
-      "name": "rad/m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad/m\",\"baseMeasurement\":{\"ancestry\":\"A/L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad%2Fm:",
+      "name": "dega/m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":3.141592653589793,\"c\":180.0,\"d\":0.0},\"symbol\":\"dega/m\",\"baseMeasurement\":{\"ancestry\":\"A/L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:dega%2Fm:",
       "propertyNames": [
         "Dogleg",
         "MaximumDogleg"
@@ -72,9 +72,9 @@
     },
     {
       "kind": "Unit",
-      "name": "ct",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.0002,\"c\":1.0,\"d\":0.0},\"symbol\":\"ct\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ct:",
+      "name": "kg",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg:",
       "propertyNames": [
         "WtAboveJar",
         "WtBelowJar"
@@ -255,10 +255,10 @@
     "DrillingStopDateTime": "Example Drilling Stop Date-Time",
     "Dogleg": 12345.6,
     "MaximumDogleg": 12345.6,
-    "StatusBhaID": "namespace:reference-data--BhaStatus:SomeUniqueBhaStatusID:",
+    "StatusBhaID": "namespace:reference-data--BhaStatus:Final:",
     "BitRunNumber": "Example Bit Run Number",
     "StringRunNumber": 12345.6,
-    "TripReasonID": "namespace:reference-data--ReasonTripType:SomeUniqueReasonTripTypeID:",
+    "TripReasonID": "namespace:reference-data--ReasonTripType:BHA:",
     "ObjectiveBha": "Example Objective Bha",
     "RunParameterPlans": [
       {
