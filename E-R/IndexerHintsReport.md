@@ -112,6 +112,8 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--Prospect:1.0.0](master-data/Prospect.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Prospect:1.0.0](master-data/Prospect.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Prospect:1.0.0](master-data/Prospect.1.0.0.md)|data.ProspectNameAliases[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--Sample:1.0.0](master-data/Sample.1.0.0.md)|data.NameAliases[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Sample:1.0.0](master-data/Sample.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.ProjectNames[]|object (default)|Deprecated|

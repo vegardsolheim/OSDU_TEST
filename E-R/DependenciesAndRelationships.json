@@ -1029,6 +1029,22 @@
       }
     ]
   },
+  "AbstractRockOrFluidSample.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractRockOrFluidSample",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractRockOrFluidSample:1.0.0",
+    "relations": []
+  },
+  "AbstractSample.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractSample",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractSample:1.0.0",
+    "relations": []
+  },
   "AbstractSpatialLocation.1.0.0": {
     "dependencies": [
       "AbstractAnyCrsFeatureCollection.1.0.0",
@@ -4957,6 +4973,40 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "Sample.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractSample.1.0.0",
+      "AbstractRockOrFluidSample.1.0.0"
+    ],
+    "entity_name": "Sample",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Sample:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractSample.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractRockOrFluidSample.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }

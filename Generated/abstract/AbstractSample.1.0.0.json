@@ -1,0 +1,164 @@
+{
+  "x-osdu-license": "Copyright 2021, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractSample.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "x-osdu-schema-source": "osdu:wks:AbstractSample:1.0.0",
+  "title": "AbstractSample",
+  "description": "The sample table is used to store the physical properties and the most primary information about the sample. A row in this table may be a complete initial sample or a portion of that sample that is used for analysis. A sample may be collected during onshore or offshore well drilling operations, from a stratigraphic field station (i.e., outcrop), measured section or from any other location. These samples are used in a variety of technical analysis, including chemical, biostratigraphic, geochemical and radiometric.",
+  "type": "object",
+  "properties": {
+    "SampleID": {
+      "type": "string",
+      "title": "Sample ID",
+      "description": "SAMPLE IDENTIFIER: Unique identifier for a sample used in technical analysis."
+    },
+    "ActiveInd": {
+      "type": "string",
+      "title": "Active Ind",
+      "description": "ACTIVE INDICATOR: A Y or N flag indicating whether this row of data is currently either active/valid (Y) or inactive/invalid (N)."
+    },
+    "BaseMD": {
+      "type": "number",
+      "title": "Base MD",
+      "description": "BASE MEASURED DEPTH: The bottom or lower depth from which this sample is collected. In well drilling, the bottom of the well is the base measured depth and this depth is used as the lower limit in calculating the total length of the well.",
+      "x-osdu-frame-of-reference": "UOM:length"
+    },
+    "BaseStratUnitID": {
+      "type": "string",
+      "title": "Base Strat Unit ID",
+      "description": "BASE STRATIGRAPHY UNIT IDENTIFIER: A unique identifier for a stratigraphy unit at the bottom of the well."
+    },
+    "CollectedByBAID": {
+      "type": "string",
+      "title": "Collected By BA ID",
+      "description": "COLLECTED BY BUSINESS ASSOCIATE IDENTIFIER: A unique identifier that can be used to distinguish the business associate that collected the sample."
+    },
+    "CollectedDate": {
+      "type": "string",
+      "title": "Collected Date",
+      "description": "COLLECTED_DATE: The date the sample was collected. In cases where the collection process takes more than one day, the date when the first portion of the sample is collected is used.",
+      "format": "date-time"
+    },
+    "CollectedEquipID": {
+      "type": "string",
+      "title": "Collected Equip ID",
+      "description": "COLLECTED EQUIPMENT IDENTIFIER: A unique identifier that distinguishes the particular equipment used in the collection process. Specific information regarding the equipment can be found in the equipment database (equipment service dates, warranties, parts, etc)."
+    },
+    "CollectedForBAID": {
+      "type": "string",
+      "title": "Collected For BA ID",
+      "description": "COLLECTED FOR BUSINESS ASSOCIATE IDENTIFIER: Identifier for the business associate that the sample(s) was collected for (e.g. Individual, department, company, government, etc)."
+    },
+    "CollectionTestType": {
+      "type": "string",
+      "title": "Collection Test Type",
+      "description": "COLLECTION TEST TYPE: Various tests are used in the collection process. For example true isokinetic sample capture at the middle of the pipeline, or sample collection from the bottom of the pipeline, or bottom hole pressure test."
+    },
+    "CollectedTime": {
+      "type": "string",
+      "title": "Collected Time",
+      "description": "COLLECTED TIME: The time at which the first portion of the sample is collected.",
+      "format": "date-time"
+    },
+    "CollectionType": {
+      "type": "string",
+      "title": "Collection Type",
+      "description": "SAMPLE ANALYSIS COLLECTION TYPE: The type of collection method used for gathering this sample, such as for daily tests, weekly tests, spot analysis, etc."
+    },
+    "CompositeSampleCount": {
+      "type": "integer",
+      "title": "Composite Sample Count",
+      "description": "COMPOSITE SAMPLE COUNT: The number of samples that are blended or used in order to create a single composite sample. This number should always be a whole number."
+    },
+    "CompositeSampleInd": {
+      "type": "string",
+      "title": "Composite Sample Ind",
+      "description": "COMPOSITE SAMPLE INDICATOR: A Y/N flag indicating whether this sample is a composite sample. Composite samples are constructed by combining portions of other samples. Full information about which samples are used as input to this one are derived from SAMPLE ORIGIN."
+    },
+    "DestroyedDate": {
+      "type": "string",
+      "title": "Destroyed Date",
+      "description": "DESTROYED DATE: The date that this sample is physically destroyed.",
+      "format": "date-time"
+    },
+    "ExpiryDate": {
+      "type": "string",
+      "title": "Expiry Date",
+      "description": "EXPIRY DATE: The date that the data in this row is no longer active or in effect.",
+      "format": "date-time"
+    },
+    "PhysicalItemID": {
+      "type": "string",
+      "title": "Physical Item ID",
+      "description": "PHYSICAL ITEM IDENTIFIER: A unique identifier for the physical item that contains the actual sample. In some cases, the sample is divided into portions; in this case, each portion is described in SAMPLE_ORIGIN and a foreign key from RM PHYSICAL ITEM identifies the location of the sample itself. Note that these foreign keys are provided as a denormalized column. The nominal location for this information is RM_INFO_ITEM_CONTENT."
+    },
+    "Remark": {
+      "type": "string",
+      "title": "Remark",
+      "description": "REMARK: Narrative remarks about this row of data."
+    },
+    "SampleCount": {
+      "type": "integer",
+      "title": "Sample Count",
+      "description": "SAMPLE COUNT: The quantity of samples collected that the total sample is comprised of."
+    },
+    "SampleQuality": {
+      "type": "string",
+      "title": "Sample Quality",
+      "description": "SAMPLE QUALITY: The overall quality of the sample taken, such as good, fair, poor. Generally, quality decreases in this order: whole core, sidewall core, cuttings or outcrop samples."
+    },
+    "SampleQualityDesc": {
+      "type": "string",
+      "title": "Sample Quality Desc",
+      "description": "SAMPLE QUALITY DESCRIPTION: Narrative description of the quality of the sample in general. Note that this observation may or may not be the same as the observation noted during a particular analysis, as the sample itself may have different properties, or the observer may be noting different aspects of the condition of the sample. For example, a sample that is noted to be in good condition in general (approproate for analysis) may be qualified as biodegraded during geochemical analysis."
+    },
+    "SampleRefNum": {
+      "type": "string",
+      "title": "Sample Ref Num",
+      "description": "REFERENCE NUMBER: the number or identifier given to this sample portion in the field for identification purposes. For legal reasons, this number accompanies the sample together with a chain of custody (in the RM module) to show provenance."
+    },
+    "SampleType": {
+      "type": "string",
+      "title": "Sample Type",
+      "description": "SAMPLE TYPE: The type of sample that is described. For example, whole core, sidewall core, cuttings or outcrop samples."
+    },
+    "Source": {
+      "type": "string",
+      "title": "Source",
+      "description": "SOURCE: The individual, company, state, or government agency designated as the source of information for this row."
+    },
+    "StoredEquipID": {
+      "type": "string",
+      "title": "Stored Equip ID",
+      "description": "STORED EQUIPMENT IDENTIFIER: A unique identifier for the equipment used to store the samples. For example, fridge, cylinder, tank, etc."
+    },
+    "StratNameSetID": {
+      "type": "string",
+      "title": "Strat Name Set ID",
+      "description": "STRAT NAME SET IDENTIFIER: Unique identifier for the stratigraphic name set. A stratigraphic name set is an unordered collection of stratigraphic units, that may be in use for a Lexicon, a geographic area, a project, a company, etc."
+    },
+    "SubSampleInd": {
+      "type": "string",
+      "title": "Sub Sample Ind",
+      "description": "SUB SAMPLE INDICATOR: A Y/N flag indicating that this sample contains a subsample or a portion of an original, parent sample. This information is important, since samples may not be fully homogeneous in form or content. As a consequence, studies done on different subsamples from the same parent sample may result in different analysis results. Information about how samples and sub samples are related to each other is captured in SAMPLE ORIGIN."
+    },
+    "TopMD": {
+      "type": "number",
+      "title": "Top MD",
+      "description": "TOP MEASURED DEPTH: The top or upper depth from which this sample was collected. This depth is used as the upper limit in the total length of the sample.",
+      "x-osdu-frame-of-reference": "UOM:length"
+    },
+    "TopStratUnitID": {
+      "type": "string",
+      "title": "Top Strat Unit ID",
+      "description": "TOP STRATIGRAPHY UNIT IDENTIFIER: A unique identifier for a stratigraphy unit at the top of the well."
+    },
+    "WellDatumType": {
+      "type": "string",
+      "title": "Well Datum Type",
+      "description": "WELL DATUM TYPE: Identifies the various type of well datums that may be used as elevation reference datums. For example kelly bushing, ground, derrick floor, casing flange or sea level."
+    }
+  },
+  "x-osdu-inheriting-from-kind": []
+}

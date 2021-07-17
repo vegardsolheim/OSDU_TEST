@@ -1,0 +1,93 @@
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# AbstractSample [Status: Pending]
+The sample table is used to store the physical properties and the most primary information about the sample. A row in this table may be a complete initial sample or a portion of that sample that is used for analysis. A sample may be collected during onshore or offshore well drilling operations, from a stratigraphic field station (i.e., outcrop), measured section or from any other location. These samples are used in a variety of technical analysis, including chemical, biostratigraphic, geochemical and radiometric.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractSample:1.0.0`
+* Link to &rarr; [Proposal workbook AbstractSample.1.0.0.xlsx](../../Proposals/abstract/AbstractSample.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractSample.1.0.0.json](../../Authoring/abstract/AbstractSample.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractSample.1.0.0.json](../../Generated/abstract/AbstractSample.1.0.0.json)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+## Table of AbstractSample Properties (Version 1.0.0)
+ 
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|SampleID| |string|optional|Sample ID|SAMPLE IDENTIFIER: Unique identifier for a sample used in technical analysis.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|ActiveInd| |string|optional|Active Ind|ACTIVE INDICATOR: A Y or N flag indicating whether this row of data is currently either active/valid (Y) or inactive/invalid (N).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|BaseMD| |number|optional|Base MD|BASE MEASURED DEPTH: The bottom or lower depth from which this sample is collected. In well drilling, the bottom of the well is the base measured depth and this depth is used as the lower limit in calculating the total length of the well.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|BaseStratUnitID| |string|optional|Base Strat Unit ID|BASE STRATIGRAPHY UNIT IDENTIFIER: A unique identifier for a stratigraphy unit at the bottom of the well.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|CollectedByBAID| |string|optional|Collected By BA ID|COLLECTED BY BUSINESS ASSOCIATE IDENTIFIER: A unique identifier that can be used to distinguish the business associate that collected the sample.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|CollectedDate| |string|optional|Collected Date|COLLECTED_DATE: The date the sample was collected. In cases where the collection process takes more than one day, the date when the first portion of the sample is collected is used.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|CollectedEquipID| |string|optional|Collected Equip ID|COLLECTED EQUIPMENT IDENTIFIER: A unique identifier that distinguishes the particular equipment used in the collection process. Specific information regarding the equipment can be found in the equipment database (equipment service dates, warranties, parts, etc).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|CollectedForBAID| |string|optional|Collected For BA ID|COLLECTED FOR BUSINESS ASSOCIATE IDENTIFIER: Identifier for the business associate that the sample(s) was collected for (e.g. Individual, department, company, government, etc).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|CollectionTestType| |string|optional|Collection Test Type|COLLECTION TEST TYPE: Various tests are used in the collection process. For example true isokinetic sample capture at the middle of the pipeline, or sample collection from the bottom of the pipeline, or bottom hole pressure test.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|CollectedTime| |string|optional|Collected Time|COLLECTED TIME: The time at which the first portion of the sample is collected.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|CollectionType| |string|optional|Collection Type|SAMPLE ANALYSIS COLLECTION TYPE: The type of collection method used for gathering this sample, such as for daily tests, weekly tests, spot analysis, etc.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|CompositeSampleCount| |integer|optional|Composite Sample Count|COMPOSITE SAMPLE COUNT: The number of samples that are blended or used in order to create a single composite sample. This number should always be a whole number.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|CompositeSampleInd| |string|optional|Composite Sample Ind|COMPOSITE SAMPLE INDICATOR: A Y/N flag indicating whether this sample is a composite sample. Composite samples are constructed by combining portions of other samples. Full information about which samples are used as input to this one are derived from SAMPLE ORIGIN.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|DestroyedDate| |string|optional|Destroyed Date|DESTROYED DATE: The date that this sample is physically destroyed.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|ExpiryDate| |string|optional|Expiry Date|EXPIRY DATE: The date that the data in this row is no longer active or in effect.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|PhysicalItemID| |string|optional|Physical Item ID|PHYSICAL ITEM IDENTIFIER: A unique identifier for the physical item that contains the actual sample. In some cases, the sample is divided into portions; in this case, each portion is described in SAMPLE_ORIGIN and a foreign key from RM PHYSICAL ITEM identifies the location of the sample itself. Note that these foreign keys are provided as a denormalized column. The nominal location for this information is RM_INFO_ITEM_CONTENT.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|Remark| |string|optional|Remark|REMARK: Narrative remarks about this row of data.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|SampleCount| |integer|optional|Sample Count|SAMPLE COUNT: The quantity of samples collected that the total sample is comprised of.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|SampleQuality| |string|optional|Sample Quality|SAMPLE QUALITY: The overall quality of the sample taken, such as good, fair, poor. Generally, quality decreases in this order: whole core, sidewall core, cuttings or outcrop samples.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|SampleQualityDesc| |string|optional|Sample Quality Desc|SAMPLE QUALITY DESCRIPTION: Narrative description of the quality of the sample in general. Note that this observation may or may not be the same as the observation noted during a particular analysis, as the sample itself may have different properties, or the observer may be noting different aspects of the condition of the sample. For example, a sample that is noted to be in good condition in general (approproate for analysis) may be qualified as biodegraded during geochemical analysis.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|SampleRefNum| |string|optional|Sample Ref Num|REFERENCE NUMBER: the number or identifier given to this sample portion in the field for identification purposes. For legal reasons, this number accompanies the sample together with a chain of custody (in the RM module) to show provenance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|SampleType| |string|optional|Sample Type|SAMPLE TYPE: The type of sample that is described. For example, whole core, sidewall core, cuttings or outcrop samples.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|Source| |string|optional|Source|SOURCE: The individual, company, state, or government agency designated as the source of information for this row.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|StoredEquipID| |string|optional|Stored Equip ID|STORED EQUIPMENT IDENTIFIER: A unique identifier for the equipment used to store the samples. For example, fridge, cylinder, tank, etc.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|StratNameSetID| |string|optional|Strat Name Set ID|STRAT NAME SET IDENTIFIER: Unique identifier for the stratigraphic name set. A stratigraphic name set is an unordered collection of stratigraphic units, that may be in use for a Lexicon, a geographic area, a project, a company, etc.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|SubSampleInd| |string|optional|Sub Sample Ind|SUB SAMPLE INDICATOR: A Y/N flag indicating that this sample contains a subsample or a portion of an original, parent sample. This information is important, since samples may not be fully homogeneous in form or content. As a consequence, studies done on different subsamples from the same parent sample may result in different analysis results. Information about how samples and sub samples are related to each other is captured in SAMPLE ORIGIN.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|TopMD| |number|optional|Top MD|TOP MEASURED DEPTH: The top or upper depth from which this sample was collected. This depth is used as the upper limit in the total length of the sample.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|TopStratUnitID| |string|optional|Top Strat Unit ID|TOP STRATIGRAPHY UNIT IDENTIFIER: A unique identifier for a stratigraphy unit at the top of the well.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|WellDatumType| |string|optional|Well Datum Type|WELL DATUM TYPE: Identifies the various type of well datums that may be used as elevation reference datums. For example kelly bushing, ground, derrick floor, casing flange or sea level.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# AbstractSample.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| Included by | [Sample.1.0.0](../master-data/Sample.1.0.0.md) | allOf | one |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram AbstractSample
+ 
+![AbstractSample.1.0.0](../_diagrams/abstract/AbstractSample.1.0.0.png)
+ 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# About the Report
+ 
+The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
+```
+{
+  "PropertyBlock": {
+    "NestedProperty": "Value"
+  }
+}
+```
+This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
+The documentation of the `PropertyBlock` object will appear in _italic_.
+ 
+DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
+ 
+Arrays are indicated in "Cumulative Name" by `[]`.
+ 
+In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
+ 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+# Copyright Notice
+_**Copyright 2021, The Open Group**_ <br/>
+_Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

@@ -41,8 +41,6 @@
         "MaximumOuterDiameter",
         "DriftDiameter",
         "InnerDiameter",
-        "TubularComponentTubingGradeStrength",
-        "TubularComponentTubingStrength",
         "PilotHoleSize",
         "TubularComponentTopMD",
         "TubularComponentBaseMD",
@@ -54,11 +52,21 @@
     },
     {
       "kind": "Unit",
-      "name": "N",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"N\",\"baseMeasurement\":{\"ancestry\":\"LM/T2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:N:",
+      "name": "hN",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":100.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"hN\",\"baseMeasurement\":{\"ancestry\":\"LM/T2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:hN:",
       "propertyNames": [
         "TubularComponentNominalWeight"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "psi",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":4.4482216152605,\"c\":0.00064516,\"d\":0.0},\"symbol\":\"psi\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:psi:",
+      "propertyNames": [
+        "TubularComponentTubingGradeStrength",
+        "TubularComponentTubingStrength"
       ]
     }
   ],
