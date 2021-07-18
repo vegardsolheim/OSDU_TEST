@@ -201,9 +201,14 @@ class ExcelProposalParser(object):
             title = pps.header_obj_values.get(ProposalConstants.HDR_OBJ[ProposalConstants.HDR_TITLE])
             if title and len(title) > 0 and Constants.TITLE not in prp_dict:
                 prp_dict[Constants.TITLE] = title
+
             description = pps.header_obj_values.get(ProposalConstants.HDR_OBJ[ProposalConstants.HDR_DESCRIPTION])
             if description and len(description) > 0 and Constants.DESCRIPTION not in prp_dict:
                 prp_dict[Constants.DESCRIPTION] = description
+            one_ofs = self.__find_one_of_in_nested(pps.properties)
+            if one_ofs is not None:
+                prp_dict[Constants.ONE_OF] = one_ofs
+                return  # done here, no further properties expected
             if is_all_of:
                 self.__import_all_of_from_sheet(prp_dict, pps)
             elif len(pps.properties) > 0:
@@ -417,6 +422,34 @@ class ExcelProposalParser(object):
         if len(one_of) == 0:
             return None
         if len(self.pps.properties) != 0:
+            Logger.log_error_or_warning(
+                'Error: {} additional properties in a "oneOf" schema fragment are not permitted.'.format(
+                    self.current_workbook))
+        return one_of
+
+    def __find_one_of_in_nested(self, properties: list) -> Union[list, None]:
+        one_of = list()
+        to_delete = list()
+        for idx, value in enumerate(properties):
+            target = value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_RFO], None)
+            g_type = value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_GRP], None)
+            is_set, version = ProposalRecord.is_defined(value, ProposalConstants.HDR_PRP_ROV)
+            if value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM], '').startswith(Constants.ONE_OF) \
+                    and target == Constants.ABSTRACT and version:
+                one = {Constants.D_REF: '../abstract/{}.{}{}'.format(target, version, Constants.JSON_EXTENSION)}
+                one_of.append(one)
+                to_delete.append(value)
+            elif value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM], '').startswith(Constants.ONE_OF) \
+                    and g_type == Constants.NESTED:
+                one = dict()
+                self.import_from_sheet(one, target, False)
+                one_of.append(one)
+                to_delete.append(value)
+        for record in to_delete:
+            properties.remove(record)
+        if len(one_of) == 0:
+            return None
+        if len(properties) != 0:
             Logger.log_error_or_warning(
                 'Error: {} additional properties in a "oneOf" schema fragment are not permitted.'.format(
                     self.current_workbook))
