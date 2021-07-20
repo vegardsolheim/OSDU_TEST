@@ -61,7 +61,7 @@ available.
 ### Catalog Contents
 OSDU will not deliver contents for the CoordinateReferenceSystem and 
 CoordinateTransformation catalogs, except examples. This allows operators 
-to populate the catalogs withe their own naming and usage recommendations.
+to populate the catalogs with their own naming and usage recommendations.
 
 [&rarr; Back to Table of Contents](#TOC)
 

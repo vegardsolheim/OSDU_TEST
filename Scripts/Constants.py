@@ -87,6 +87,7 @@ class Constants(object):
     DICTIONARY = 'osdu-spelling' + DICTIONARY_EXT
     DICTIONARY_NEW_WORDS_EXT = '.new' + DICTIONARY_EXT
     SPELLING_ERROR_REPORT = 'osdu-spelling-error-report.txt'
+    EXTENSION_PROPERTIES = 'ExtensionProperties'
     STRING_FORMATS = ['date-time', 'date', 'time', 'email', 'idn-email', 'hostname', 'idn-hostname', 'ipv4', 'ipv6',
                       'uri', 'uri-reference', 'iri', 'iri-reference', 'uri-template', 'json-pointer',
                       'relative-json-pointer', 'regex']
@@ -128,6 +129,7 @@ class Constants(object):
     DEFAULT_AUTHORITY = ['OSDU']
     DEFAULT_SRN_NAMESPACE = 'namespace'
     DEFAULT_KIND_AUTHORITY = 'osdu'
+    SYSTEM_PROPERTIES_KIND = 'schema-namespace:source-context:entity-type:0.0.0'
     DATA_COLLECTION_KIND = '{}:{}:DataCollection'.format(DEFAULT_KIND_AUTHORITY, WKS)
     MANIFEST_KIND = '{}:{}:Manifest'.format(DEFAULT_KIND_AUTHORITY, WKS)
     DATA_OWNERS_GROUP = '{{DATA_OWNERS_GROUP}}'

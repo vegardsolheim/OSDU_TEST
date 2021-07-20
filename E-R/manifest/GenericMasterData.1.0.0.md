@@ -39,7 +39,7 @@ An auto-generated placeholder schema representing master-data group-type records
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GenericMasterData Data Properties (Version 1.0.0)
+## Table of GenericMasterData Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -52,7 +52,7 @@ An auto-generated placeholder schema representing master-data group-type records
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | MasterData | many (as array) |
+| Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | MasterData[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
