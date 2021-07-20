@@ -7239,28 +7239,28 @@
       },
       {
         "cardinality": "*",
-        "name": "AvailableMarkerProperties.MarkerPropertyTypeID",
+        "name": "AvailableMarkerProperties[].MarkerPropertyTypeID",
         "targetEntity": "MarkerPropertyType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "AvailableMarkerProperties.MarkerPropertyUnitID",
+        "name": "AvailableMarkerProperties[].MarkerPropertyUnitID",
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "Markers.MarkerTypeID",
+        "name": "Markers[].MarkerTypeID",
         "targetEntity": "MarkerType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "Markers.FeatureTypeID",
+        "name": "Markers[].FeatureTypeID",
         "targetEntity": "FeatureType",
         "targetGroup": "reference-data",
         "type": "relation"
