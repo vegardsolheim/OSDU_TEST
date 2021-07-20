@@ -631,33 +631,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:GL",
-      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Ground Level",
-        "Description": "The earth's surface where the drillstring enters the ground. This reference point is not appropriate for an offshore well.",
-        "Code": "GL",
-        "AttributionAuthority": "SDU",
-        "Source": "Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08."
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:GM",
       "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
       "acl": {
