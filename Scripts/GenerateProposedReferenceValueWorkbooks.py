@@ -1,0 +1,82 @@
+import os
+import copy
+from typing import Union
+
+from Scripts.Constants import Constants
+from Scripts.Utility import Utility
+from Scripts.Logger import Logger
+from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
+
+
+class GenerateProposedReferenceValueWorkbooks(object):
+    """Scan all Generated/reference-data schema definitions, which include AbstractReferenceType.1.0.0.json
+    and check whether a proposal workbook in the reference-values repo path (via environment REFERENCE_VALUES_REPO)
+    exists. If not, create an empty workbook with the schema's properties."""
+
+    def __init__(self):
+        if Constants.REFERENCE_VALUES_REPO is None:
+            Logger.log_error_or_warning('Warning: Environment setting "REFERENCE_VALUES_REPO" to connect to the '
+                                        'reference-data repository is missing.')
+            return
+        existing = set()
+        defined = set()
+        paths = copy.deepcopy(Constants.GENERATED_FOLDER)
+        paths.append('reference-data')
+        schema_files = Utility.find_files(paths, Constants.SCHEMA_ROOT)
+        for file in schema_files:
+            if self.__is_reference(file):
+                entity = os.path.splitext(os.path.basename(file))[0]
+                defined.add(entity)
+        files = Utility.find_files(['Published'], Constants.REFERENCE_VALUES_REPO,
+                                   search_expression='*' + ReferenceValueProposalWorkbook.XLS)
+        for file in files:
+            entity = os.path.splitext(os.path.basename(file))[0]
+            existing.add(entity)
+        files = Utility.find_files(['Authoring'], Constants.REFERENCE_VALUES_REPO,
+                                   search_expression='*' + ReferenceValueProposalWorkbook.XLS)
+        for file in files:
+            entity = os.path.splitext(os.path.basename(file))[0]
+            existing.add(entity)
+        for entity in defined:
+            if entity not in existing:
+                book = ReferenceValueProposalWorkbook(entity)
+                book.save_wb()
+
+    @staticmethod
+    def __is_reference(path: str) -> bool:
+        ref_type = False
+        schema = Utility.load_json(path)
+        if schema is not None:
+            ref_type = GenerateProposedReferenceValueWorkbooks.__process(schema)
+        return ref_type
+
+    @staticmethod
+    def __process(schema: Union[list, dict, str]) -> bool:
+        if isinstance(schema, dict):
+            is_ref = GenerateProposedReferenceValueWorkbooks.__process_dict(schema)
+            if is_ref:
+                return is_ref
+        elif isinstance(schema, list):
+            for item in schema:
+                is_ref = GenerateProposedReferenceValueWorkbooks.__process(item)
+                if is_ref:
+                    return is_ref
+        elif GenerateProposedReferenceValueWorkbooks.__is_abstract_reference_type(schema):
+            return True
+        return False
+
+    @staticmethod
+    def __is_abstract_reference_type(value: Union[list, dict, str]) -> bool:
+        return isinstance(value, str) and '/AbstractReferenceType.1.0.0.json' in value
+
+    @staticmethod
+    def __process_dict(schema: dict) -> bool:
+        assert isinstance(schema, dict)
+        for value in schema.values():
+            if GenerateProposedReferenceValueWorkbooks.__is_abstract_reference_type(value):
+                return True
+            else:
+                is_ref = GenerateProposedReferenceValueWorkbooks.__process(value)
+                if is_ref:
+                    return is_ref
+        return False

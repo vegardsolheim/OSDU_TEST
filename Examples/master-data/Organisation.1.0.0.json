@@ -145,7 +145,7 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "OrganisationID": "Example OrganisationID",
+    "OrganisationID": "Example External Organisation Identifier",
     "OrganisationName": "Example OrganisationName",
     "InternalOrganisationIndicator": true,
     "OrganisationPurposeDescription": "Example OrganisationPurposeDescription",

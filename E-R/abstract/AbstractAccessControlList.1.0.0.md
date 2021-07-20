@@ -6,8 +6,8 @@
 # Access Control List 
 The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractAccessControlList:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractAccessControlList.1.0.0](../../Authoring/abstract/AbstractAccessControlList.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractAccessControlList.1.0.0](../../Generated/abstract/AbstractAccessControlList.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractAccessControlList.1.0.0.json](../../Authoring/abstract/AbstractAccessControlList.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractAccessControlList.1.0.0.json](../../Generated/abstract/AbstractAccessControlList.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -26,7 +26,6 @@ The access control tags associated with this entity. This structure is included 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Included by | [AbstractSystemProperties.1.0.0](AbstractSystemProperties.1.0.0.md) | acl | one |
-| Included by | [ConnectedSourceDataJob.0.2.0](../master-data/ConnectedSourceDataJob.0.2.0.md) | OnIngestionAcl | one |
 | Included by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | acl | one |
 | Included by | [GenericMasterData.1.0.0](../manifest/GenericMasterData.1.0.0.md) | acl | one |
 | Included by | [GenericReferenceData.1.0.0](../manifest/GenericReferenceData.1.0.0.md) | acl | one |

@@ -1,0 +1,462 @@
+import os
+import json
+import argparse
+from typing import Union
+# noinspection PyPep8Naming
+import xlsxwriter.worksheet as WS
+
+from Scripts.Constants import Constants
+from Scripts.Utility import Utility
+from Scripts.Logger import Logger
+from Scripts.OsduProposalTemplate import OsduProposalTemplate
+from Scripts.ProposalGeneratorConstants import ProposalGeneratorConstants as Pgc
+from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelationships
+
+
+class ProposalGenerator(object):
+
+    def __init__(self):
+        parser = argparse.ArgumentParser(
+            description="Create a Schema Review Proposal workbook.")
+        parser.add_argument('-e', type=str,
+                            help='The entity name to generate the proposal for '
+                                 '(without -g it must match an existing schema file name); ',
+                            default=None)
+        parser.add_argument('-g', type=str,
+                            help='The group type or folder to create the new proposal for.',
+                            default=None)
+        parser.add_argument('-v', type=str,
+                            help='The semantic version number for the new proposal; default "1.0.0".',
+                            default=None)
+        parser.add_argument('-overwrite', action='store_true',
+                            help='Overwrite the proposal file; default: fail on overwrite.',
+                            default=False)
+        arguments = parser.parse_args()
+        self.overwrite = arguments.overwrite
+        self.folder = '<group-type>'
+        self.entity_prp = None
+        self.workbook = None
+        self.workbook_path = None
+        self.generated = None
+        self.hdr_lookup = dict()
+        self.rec_lookup = dict()
+        self.wb = None
+        self.sheets = dict()
+        self.nested_sheet_template = None
+        self.sem_version = arguments.v
+
+        if isinstance(arguments.e, str):
+            source = Utility.get_generated_path(arguments.e, False)
+            if source is not None and os.path.isfile(source):
+                self.workbook_path = source
+                self.generated = Utility.load_json(source)
+                print('Generating proposal based on {}.'.format(arguments.e))
+                self.__generate(source)
+            elif arguments.g in Pgc.GROUP_TYPES:
+                js = Utility.make_json_extension(arguments.e)
+                wb = js.replace(Constants.JSON_EXTENSION, Constants.EXCEL_EXTENSION)
+                g_folder = arguments.g.split('/')[0]
+                wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, g_folder, wb)
+                self.__create_new(wb_path, arguments.g)
+            else:
+                gt = arguments.g
+                if gt is None:
+                    gt = 'missing group-type/folder name'
+                Logger.error_abort('Error: Cannot find {} source in Generated folder'
+                                   ' or invalid folder/group-type {}.'.format(arguments.e, gt))
+        else:
+            Logger.error_abort('Error: no argument(s) supplied')
+
+    def __create_new(self, workbook: str, group_type: str):
+        print('Creating {}'.format(workbook))
+        self.workbook = OsduProposalTemplate(workbook)
+        self.workbook_path = workbook
+        self.entity_prp = self.__create_entity_properties(group_type)
+        self.generated = {Constants.PROPERTIES: {Constants.SYS_DATA: {Constants.PROPERTIES: {
+            'OneProperty': {Constants.TYPE: Constants.STRING,
+                            Constants.TITLE: 'One Property',
+                            Constants.DESCRIPTION: 'A description of OneProperty.',
+                            Constants.EXAMPLE: 'ExampleValue'}}}}}
+        self.__setup_main_sheet()
+        os.makedirs(os.path.dirname(self.workbook_path), exist_ok=True)
+        self.workbook.save()
+
+    def __setup_main_sheet(self):
+        ws = self.workbook.add_main_sheet(self.entity_prp)
+        self.__scan_properties(ws)
+        self.workbook.validation.hide()
+        self.__set_auto_filters()
+        return ws
+
+    def __set_auto_filters(self):
+        self.workbook.set_auto_filters_and_add_empty_records()
+
+    def __generate(self, source: str):
+        wb_path = self.__create_workbook_path_and_check(source)
+        self.workbook = OsduProposalTemplate(wb_path)
+        self.entity_prp = self.__extract_entity_properties()
+        self.__setup_main_sheet()
+        self.workbook.save()
+
+    def __scan_properties(self, ws: WS, schema=None, start_idx=0):
+        if schema is None:
+            schema = self.generated
+            if self.entity_prp[Pgc.HDR_GTY] not in ['abstract', 'data-collection', 'manifest']:
+                schema = schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA, dict())
+                if len(schema) == 0:  # try SDU
+                    schema = self.generated.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA.title(), dict())
+        prp = schema.get(Constants.PROPERTIES)
+        if prp is None:
+            if 'oneOf' in schema:
+                Logger.error_abort('Error: Proposals do not support "oneOf" JSON keywords. '
+                                   'Please edit JSON in Authoring manually.')
+            elif Constants.D_REF in schema:
+                start_idx = self.__add_all_of_d_ref_record(ws, schema, start_idx)
+            for one_of in schema.get(Constants.ALL_OF, list()):
+                start_idx = self.__scan_properties(ws, one_of, start_idx=start_idx)
+        elif not self.__is_extension(schema):
+            required = schema.get(Constants.REQUIRED, list())
+            for k, p in prp.items():
+                record = self.__make_property_record(k, p, required)
+                self.workbook.add_record_to_sheet(ws, record, start_idx)
+                start_idx += 1
+        return start_idx
+
+    def __add_all_of_d_ref_record(self, ws: WS, schema: dict, start_idx: int) -> int:
+        ref = schema[Constants.D_REF]
+        is_abstraction = False
+        for test in Pgc.ABSTRACTIONS:
+            is_abstraction = is_abstraction or test in ref
+        if not is_abstraction:
+            record = self.__make_property_record('allOf', schema, list())
+            self.workbook.add_record_to_sheet(ws, record, start_idx)
+            start_idx += 1
+        return start_idx
+
+    @staticmethod
+    def __is_extension(schema: dict) -> bool:
+        result = False
+        if isinstance(schema, dict):
+            properties = schema.get(Constants.PROPERTIES, dict())
+            e_prp = properties.get(Constants.EXTENSION_PROPERTIES, dict())
+            result = len(properties) == 1 and schema.get(Constants.TYPE) == Constants.OBJECT and e_prp.get(
+                Constants.TYPE) == Constants.OBJECT
+        return result
+
+    def __make_property_record(self, name: str, prp: dict, required: list) -> dict:
+        result = dict()
+        result[Pgc.REC_NAM] = name
+        if 'oneOf' in prp:
+            Logger.error_abort('Error: Proposals do not support "oneOf" JSON keywords. '
+                               'Please edit JSON in Authoring manually.')
+        else:
+            result[Pgc.REC_TIT] = prp.get(Constants.TITLE, '')
+            result[Pgc.REC_DSC] = prp.get(Constants.DESCRIPTION, '')
+            example = self.__prepare_example(prp)
+            result[Pgc.REC_EXA] = example
+            if 'enum' in prp:
+                result[Pgc.REC_EXA] = '{}:{}'.format(Constants.ENUM, '|'.join(prp.get(Constants.ENUM, list())))
+            result[Pgc.REC_ACT] = 'No change'  # this is default
+            self.__set_flags(name, required, prp, result)
+            self.__set_attribution_and_standard(prp, result)
+            if Constants.CONST in prp:
+                self.__make_constant(prp, result)
+            else:
+                t = ''
+                if Constants.D_REF in prp or Constants.ALL_OF in prp:
+                    t = Constants.OBJECT  # default for $ref is object
+                result[Pgc.REC_TYP] = prp.get(Constants.TYPE, t)
+                t = result[Pgc.REC_TYP]
+                if t == Constants.ARRAY:
+                    self.__make_array(prp, result, name)
+                else:
+                    self.__make_simple_property(prp, result)
+        return result
+
+    @staticmethod
+    def __prepare_example(prp: dict) -> str:
+        example = prp.get(Constants.EXAMPLE, '')
+        relations = prp.get(Constants.OSDU_RELATIONSHIP)
+        if relations is None:  # this is not a relationship, pattern needs to be merged with example
+            pattern = prp.get(Constants.PATTERN)
+            default = prp.get(Constants.DEFAULT)
+            ex = dict()
+            if pattern is not None:
+                ex[Constants.PATTERN] = pattern
+            if default is not None:
+                ex[Constants.DEFAULT] = default
+            if len(ex) > 0:
+                if example != '':
+                    ex[Constants.EXAMPLE] = example
+                example = ex
+        if isinstance(example, dict) or isinstance(example, list):
+            example = json.dumps(example)
+        return example
+
+    @staticmethod
+    def __set_attribution_and_standard(prp: dict, result: dict):
+        if Constants.OSDU_ATTRIBUTION_AUTHORITY in prp:
+            result[Pgc.REC_AUT] = prp[Constants.OSDU_ATTRIBUTION_AUTHORITY]
+        if Constants.OSDU_ATTRIBUTION_PUBLICATION in prp:
+            result[Pgc.REC_PUB] = prp[Constants.OSDU_ATTRIBUTION_PUBLICATION]
+        if Constants.OSDU_ATTRIBUTION_REVISION in prp:
+            result[Pgc.REC_REV] = prp[Constants.OSDU_ATTRIBUTION_REVISION]
+        if Constants.OSDU_EXISTING_STANDARD in prp:
+            result[Pgc.REC_STD] = prp[Constants.OSDU_EXISTING_STANDARD]
+
+    @staticmethod
+    def __set_flags(name: str, required: list, prp: dict, result: dict):
+        if name in required:
+            result[Pgc.REC_IRQ] = 'Y'
+        else:
+            result[Pgc.REC_IRQ] = 'N'
+        indexing_hint = prp.get(Constants.OSDU_INDEXING_TAG)
+        if indexing_hint is None:
+            result[Pgc.REC_IDX] = 'Y'  # default is Yes
+        else:
+            result[Pgc.REC_IDX] = json.dumps(indexing_hint, separators=(",", ":"))
+        derived = prp.get(Constants.OSDU_DERIVED_TAG)
+        result[Pgc.REC_IDR] = DerivedPropertiesAndRelationships.json_schema_to_proposal_cell(derived)
+
+    def __make_array(self, prp: dict, result: dict, parent_name: str):
+        item = prp.get(Constants.ITEMS, dict())
+        result[Pgc.REC_FMT] = item.get(Constants.TYPE, '')
+        self.__make_relationship(item, result)
+        sheet_name = self.__create_sheet_name(result)
+        if Constants.PROPERTIES in item:
+            self.__duplicate_decorations_in_item(prp, item)
+            self.__set_up_nested_sheet(result, item, sheet_name, parent_name, Constants.NESTED)
+        elif Constants.ALL_OF in item:
+            self.__set_up_nested_sheet(result, item, sheet_name, parent_name, Constants.NESTED_ALL_OF)
+        if Constants.D_REF in item:
+            self.__make_d_ref(item, result)
+
+    def __set_up_nested_sheet(self, result: dict, item: dict, sheet_name: str, prp_name: str, group_type: str,
+                              array=True):
+        if array:
+            name = self.__singularise(sheet_name)
+        else:
+            name = sheet_name
+        result[Pgc.REC_RFO] = name
+        result[Pgc.REC_RGT] = group_type
+        info = self.__extract_nested_structure_info(item, name, group_type, prp_name)
+        if name not in self.sheets:
+            ws = self.workbook.add_nested_sheet(info)
+            self.__scan_properties(ws, item)
+            self.sheets[name] = {'sheet': ws, 'schema': item}
+
+    @staticmethod
+    def __duplicate_decorations_in_item(prp: dict, item: dict):
+        title = prp.get(Constants.TITLE)
+        description = prp.get(Constants.DESCRIPTION)
+        if title is not None and Constants.TITLE not in item:
+            item[Constants.TITLE] = title
+        if description is not None and Constants.DESCRIPTION not in item:
+            item[Constants.DESCRIPTION] = description
+
+    @staticmethod
+    def __singularise(name: str) -> str:
+        if name.endswith('s') and not name.endswith('Properties'):  # R2 style schemas
+            name = name[:-1]
+        return name
+
+    def __make_simple_property(self, prp: dict, result: dict):
+        result[Pgc.REC_FMT] = prp.get(Constants.FORMAT, '')
+        result[Pgc.REC_FOR] = prp.get(Constants.OSDU_FOR_TAG, '')
+        if Constants.D_REF in prp:
+            self.__make_d_ref(prp, result)
+        self.__make_relationship(prp, result)
+        prp_name = result.get(Pgc.REC_NAM)
+        sheet_name = self.__create_sheet_name(result)
+        if Constants.PROPERTIES in prp:
+            self.__set_up_nested_sheet(result, prp, sheet_name, prp_name, Constants.NESTED, False)
+        elif Constants.ALL_OF in prp:
+            self.__set_up_nested_sheet(result, prp, sheet_name, prp_name, Constants.NESTED_ALL_OF)
+
+    @staticmethod
+    def __create_sheet_name(result: dict) -> str:
+        name = result.get(Pgc.REC_TIT, '')
+        if len(name) == 0:
+            name = result.get(Pgc.REC_NAM, 'UnknownStructure')
+        name = name.replace(' ', '')
+        if len(name) > 31:  # Excel limitation
+            name = name[:30]
+        return name
+
+    @staticmethod
+    def __make_relationship(prp: dict, result: dict):
+        relations = prp.get(Constants.OSDU_RELATIONSHIP)
+        if relations is not None:
+            grp = list()
+            ent = list()
+            for rel in relations:
+                if Constants.GROUP_TYPE_LABEL in rel:
+                    grp.append(rel[Constants.GROUP_TYPE_LABEL])
+                if Constants.ENTITY_TYPE_LABEL in rel:
+                    ent.append(rel[Constants.ENTITY_TYPE_LABEL])
+            if len(ent) == 0:  # for totally open relationships
+                ent.append('*')
+            if len(grp) == 0:  # for totally open relationships
+                grp.append('*')
+            result[Pgc.REC_RFO] = '|'.join(ent)
+            result[Pgc.REC_RGT] = '|'.join(grp)
+
+    def __make_d_ref(self, prp: dict, result: dict):
+        if result[Pgc.REC_TYP] == Constants.ARRAY:
+            result[Pgc.REC_FMT] = Constants.OBJECT
+        ref = prp[Constants.D_REF]
+        if ref.startswith('http'):
+            self.__sdu_decode_d_ref(ref, result)
+        else:
+            result[Pgc.REC_RFO] = ref.split('/')[-1].split('.')[0]
+            if '/' not in ref:
+                result[Pgc.REC_RGT] = self.entity_prp[Pgc.HDR_GTY]
+            else:
+                result[Pgc.REC_RGT] = ref.split('/')[1]
+            result[Pgc.REC_ROV] = '.'.join(ref.split('/')[-1].split('.')[1:4])
+
+    @staticmethod
+    def __sdu_decode_d_ref(ref: str, result: dict):
+        parts = ref.split('/')
+        result[Pgc.REC_RFO] = parts[-2]
+        if result[Pgc.REC_RFO].startswith('Abstract'):
+            result[Pgc.REC_RGT] = 'abstract'
+        else:
+            result[Pgc.REC_RGT] = parts[-3]
+        result[Pgc.REC_ROV] = '1.0.0'
+
+    @staticmethod
+    def __make_constant(prp: dict, result: dict):
+        constant = prp[Constants.CONST]
+        if isinstance(constant, str):
+            t = 'string'
+        elif isinstance(constant, int):
+            t = 'integer'
+        elif isinstance(constant, float):
+            t = 'number'
+        else:
+            t = ''
+        result[Pgc.REC_TYP] = t
+        result[Pgc.REC_DSC] = prp.get(Constants.DESCRIPTION, '')
+        result[Pgc.REC_CON] = constant
+
+    def __create_workbook_path_and_check(self, source: str) -> str:
+        source = self.__adjust_sem_version_number_in_path(source)
+        entity = os.path.basename(source).replace(Constants.JSON_EXTENSION, Constants.EXCEL_EXTENSION)
+        self.folder = os.path.basename(os.path.dirname(source))
+        wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, self.folder, entity)
+        if os.path.isfile(wb_path):
+            if self.overwrite:
+                print('Warning: overwrite existing {}'.format(wb_path))
+            else:
+                Logger.error_abort('Error: Proposal already exists {}'.format(wb_path))
+        return wb_path
+
+    def __create_entity_properties(self, group_type: str) -> dict:
+        fn = os.path.basename(self.workbook_path).replace(Constants.EXCEL_EXTENSION, '')
+        parts = fn.split('.')
+        if len(parts) < 4:
+            Logger.error_abort('Incorrect entity.version structure {} - it should be SomeEntity.2.3.4'.format(
+                fn.replace(Constants.EXCEL_EXTENSION, '')))
+        version = '.'.join(parts[-3:])  # with xlsx extension
+        en = fn.replace('.' + version, '')  # strip version
+        result = dict()
+        result[Pgc.HDR_VER] = version
+        result[Pgc.HDR_NAM] = en
+        result[Pgc.HDR_TIT] = en
+        result[Pgc.HDR_DSC] = 'Enter a meaningful description for {}.'.format(en)
+        result[Pgc.HDR_GTY] = group_type
+        if group_type == 'reference-data':
+            result[Pgc.HDR_GOV] = 'Local'
+            result[Pgc.HDR_AUT] = 'SomeAuthority'
+        else:
+            result[Pgc.HDR_GOV] = ''
+            result[Pgc.HDR_AUT] = ''
+        return result
+
+    def __extract_entity_properties(self) -> dict:
+        result = dict()
+        default_kind = 'ns:wks:<Group Type>--NoObjectName:NoVersion'
+        kind = self.generated.get(Constants.X_SCHEMA_SOURCE, default_kind)
+        side_car = self.generated.get(Constants.X_SIDE_CAR)
+        result[Pgc.HDR_VER] = self.__get_sem_version_number(kind)
+        result[Pgc.HDR_TIT] = self.generated.get(Constants.TITLE, 'No Title')
+        result[Pgc.HDR_DSC] = self.generated.get(Constants.DESCRIPTION, 'No Description')
+        result[Pgc.HDR_GOV] = self.generated.get(Constants.X_GOVERNANCE_MODEL, '')
+        result[Pgc.HDR_AUT] = self.generated.get(Constants.X_GOVERNANCE_AUTHORITIES, '')
+        result[Pgc.HDR_SFT] = '|'.join(self.generated.get(Constants.X_SUPPORTED_FORMATS, []))
+        if kind == default_kind:
+            result[Pgc.HDR_GTY] = self.folder
+            result[Pgc.HDR_NAM] = result[Pgc.HDR_TIT]
+        else:
+            result[Pgc.HDR_NAM] = kind.split(':')[-2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+            result[Pgc.HDR_GTY] = kind.split(':')[-2].split(Constants.SEPARATOR_UNESCAPED)[0]
+        if result[Pgc.HDR_GTY] == result[Pgc.HDR_NAM]:  # this is not a real group-type
+            result[Pgc.HDR_GTY] = self.folder  # derive pseudo group-type from path
+        if result[Pgc.HDR_GTY] == 'master-data':
+            self.__set_master_sub_type(result, side_car)
+        elif result[Pgc.HDR_GTY] == 'work-product-component':
+            self.__set_wpc_sub_type(result, side_car)
+        return result
+
+    def __set_master_sub_type(self, result: dict, side_car: Union[list, None]):
+        if side_car is not None:
+            result[Pgc.HDR_GTY] = 'master-data/SideCar'
+        else:
+            prp = self.generated.get(Constants.PROPERTIES,
+                                     dict()).get(Constants.SYS_DATA, dict()).get(Constants.ALL_OF, dict())
+            for one in prp:
+                d_ref = one.get(Constants.D_REF, '')
+                if 'AbstractProject' in d_ref:
+                    result[Pgc.HDR_GTY] = 'master-data/Project'
+                elif 'AbstractFacility' in d_ref:
+                    result[Pgc.HDR_GTY] = 'master-data/Facility'
+
+    @staticmethod
+    def __set_wpc_sub_type(result: dict, side_car: Union[list, None]):
+        if side_car is not None:
+            result[Pgc.HDR_GTY] = 'work-product-component/SideCar'
+        else:
+            result[Pgc.HDR_GTY] = 'work-product-component'
+
+    def __get_sem_version_number(self, kind: str) -> str:
+        if self.sem_version is not None:
+            sm = self.sem_version
+        else:
+            sm = kind.split(':')[-1]
+        parts = sm.split('.')
+        if len(parts) == 3:
+            for v in parts:
+                try:
+                    int(v)
+                except ValueError:
+                    Logger.log_error_or_warning('Error: invalid semantic version number "{}"; '
+                                                'expected: 2.3.1'.format(sm))
+        else:
+            Logger.log_error_or_warning('Error: invalid semantic version number "{}"; expected: 2.3.1'.format(sm))
+        return sm
+
+    def __adjust_sem_version_number_in_path(self, path: str) -> str:
+        if self.sem_version is not None:
+            sm = self.sem_version.split('.')
+            ps = path.replace(Constants.JSON_EXTENSION, '').split('.')
+            if len(ps) >= 3:
+                for i in range(-3, 0):
+                    ps[i] = sm[i]
+            else:
+                ps.extend(sm)
+            path = '.'.join(ps) + Constants.JSON_EXTENSION
+        return path
+
+    @staticmethod
+    def __extract_nested_structure_info(schema: dict, name: str, group_type: str, parent_name='') -> dict:
+        result = dict()
+        result[Pgc.HDR_NAM] = name
+        result[Pgc.HDR_TIT] = schema.get(Constants.TITLE, '')
+        result[Pgc.HDR_DSC] = schema.get(Constants.DESCRIPTION, '')
+        result[Pgc.HDR_GTY] = group_type
+        if parent_name == '':
+            result[Pgc.HDR_VER] = '0.0.0'
+        else:
+            result[Pgc.HDR_VER] = parent_name
+        return result

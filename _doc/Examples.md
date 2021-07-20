@@ -19,15 +19,16 @@ by internal references to included schema fragments in the `definitions` section
 Self-contained schemas can be useful to predict the behavior of the schemas 
 delivered by Schema service queries. Storage location _SelfContainedSchemas_.
 
-The _Examples_ and _SelfContainedSchemas_ folders 
-are excluded from GitLab.
+The _SelfContainedSchemas_ folder is excluded from GitLab.
 
 Usage:
 ```
 python Examples.py -h
 usage: Examples.py [-h] [-e E] [-v V] [-s] [-q]
 
-Given the generated schemas, create example records, or validate records.
+Given the generated schemas, create example records, or validate records. If
+neither -v nor -e is specified all worked example records are validated as
+well.
 
 optional arguments:
   -h, --help  show this help message and exit
@@ -97,8 +98,11 @@ Variable Symbol in record(s) | Replacement in validation | Descriptions
 
 Error message | Description
 ----|----
+Error: {path} failed validation. | The record in {path} failed JSON schema validation. This line is reported below the validator's error dump.
 Error: no schema found. | The `-e` option search did not find any schema file under the [Generated](../Generated) folder
 Error: invalid record path. | The `-v` path does not lead to an existing file.
 Error: kind not found in record. | The record supplied with `-v` does not contain a `kind`.
-Error: kind {kind} did not resolve to a schema definition | The third element of `kind` does not lead to a matching entity schema.
 Error: invalid kind format, must be {namespace}:{context}:{entity}:{semantic-version} | The `kind` does not follow the expected pattern.
+Error in {path}; record id: {id} | Schema validation failed for the record in {path}. See the detailed schema validation error printout above.
+Warning: Warning {kind}: Anonymous Object with properties: {list} | Schema validation has challenges with `allOf`, `oneOf`and `anyOf` array element matching. Anonymous objects are to be avoided. Please add a unique `title` to the object (unique within the `allOf`, `oneOf`, `anyOf` array). 
+Warning: kind {kind} did not resolve to a schema definition. | Validation could not be performed since the {kind} is not one of the OSDU defined canonical kinds.

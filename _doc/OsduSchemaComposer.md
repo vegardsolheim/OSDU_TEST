@@ -63,6 +63,7 @@ COMMUNITY_SCHEMA_REPO | path to a local copy of the [OSDU Community Schema GitLa
 ### Error messages
 Error message| reason
 -------------|-------
+Error: Proposal workbook does not follow the template. | The header rows of the proposal spreadsheet could not be read. 
 Essential properties are missing in the schema {path} |Abort: Any of the following are missing: name, title, description, group-type, derived group-type-folder), entity name (from file name), semantic version numbers.
 Error loading JSON  {path}: {error}. | Abort: The schema file contains in valid JSON syntax. The offending file path and the JSON load error is appended to the message.
 Error: no Type schema found. | Abort: There is no Type entity schema found.
@@ -96,6 +97,9 @@ Error: {workbook}.xlsx:{ReferencedObjectName} is not in the list of worksheets: 
 Error: {workbook}: additional properties in a "oneOf" schema fragment are not permitted. | Schema fragments with a `"oneOf"` array can only contain the alternative definitions and not additional properties.
 Error: workbook {workbook}; sheet {sheet} missing type for property {property-name} | There is no property type defines, which leads to invalid schema definitions.
 Error: workbook {workbook}; forgot to set review State in sheet {sheet}? | A sheet did not produce any object properties leading to an empty object. This may be due to missing review state settings. 
+Error: could not resolve schema reference {$ref target} | A `$ref` reference could not be resolved to a file path.
+Warning: Mismatch in name {proposal-workbook}.xlsx versus {schema-name}.json | Warning that the proposal workbook name produces schemas with a different name, which makes it difficult to trace the schemas back to the workbook. Recommended: EntityName.1.2.3 where 1 is major, 2 is minor and 3 is patch version.
+Warning: Mismatch in group-type/folder {folder} ({proposal-workbook}.xlsx) versus {folder} ({schema-name}.json) | Warning that the proposal is assigned to one group-type/folder while the produced schema is generated in another group-type/folder. Recommended: The workbook is located in the same folder name as the generated schema.
 
 # Schema Composition Sequence
 ![Successful sequence diagram for the script](_illustrations/OsduSchemaComposer.png) 

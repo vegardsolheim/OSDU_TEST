@@ -1,0 +1,99 @@
+{
+  "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714",
+  "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+  "legal": {
+    "legaltags": [
+      "{{LEGAL_TAG}}"
+    ],
+    "otherRelevantDataCountries": [
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ]
+  },
+  "acl": {
+    "owners": [
+      "{{DATA_OWNERS_GROUP}}"
+    ],
+    "viewers": [
+      "{{DATA_VIEWERS_GROUP}}"
+    ]
+  },
+  "data": {
+    "Code": "5714",
+    "CodeAsNumber": 5714,
+    "CodeSpace": "EPSG",
+    "CoordinateReferenceSystemType": "VerticalCRS",
+    "CoordinateSystem": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 6499
+      },
+      "Name": "Vertical CS. Axis: height (H). Orientation: up. UoM: m.",
+      "VerticalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
+    },
+    "Datum": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 5100
+      },
+      "Name": "Mean Sea Level"
+    },
+    "Description": "Not specific to any location or epoch.",
+    "ID": "VerticalCRS::EPSG::5714",
+    "Kind": "vertical",
+    "Name": "MSL height",
+    "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5714\"},\"name\":\"MSL_Height\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"VERTCS[\\\"MSL_Height\\\",VDATUM[\\\"Mean_Sea_Level\\\"],PARAMETER[\\\"Vertical_Shift\\\",0.0],PARAMETER[\\\"Direction\\\",1.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",5714]]\"}",
+    "PreferredUsage": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 4157
+      },
+      "Extent": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 1262
+        },
+        "BoundingBoxEastBoundLongitude": 180.0,
+        "BoundingBoxNorthBoundLatitude": 90.0,
+        "BoundingBoxSouthBoundLatitude": -90.0,
+        "BoundingBoxWestBoundLongitude": -180.0,
+        "Name": "World"
+      },
+      "Name": "World",
+      "Scope": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 1199
+        },
+        "Name": "Hydrography, drilling."
+      }
+    },
+    "RevisionDate": "2012-08-10T00:00:00",
+    "Usages": [
+      {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 4157
+        },
+        "Extent": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 1262
+          },
+          "BoundingBoxEastBoundLongitude": 180.0,
+          "BoundingBoxNorthBoundLatitude": 90.0,
+          "BoundingBoxSouthBoundLatitude": -90.0,
+          "BoundingBoxWestBoundLongitude": -180.0,
+          "Name": "World"
+        },
+        "Name": "World",
+        "Scope": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 1199
+          },
+          "Name": "Hydrography, drilling."
+        }
+      }
+    ]
+  }
+}

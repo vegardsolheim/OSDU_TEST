@@ -6,8 +6,8 @@
 # AbstractFacilityState 
 The life cycle status of a facility at some point in time.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilityState:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractFacilityState.1.0.0](../../Authoring/abstract/AbstractFacilityState.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractFacilityState.1.0.0](../../Generated/abstract/AbstractFacilityState.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractFacilityState.1.0.0.json](../../Authoring/abstract/AbstractFacilityState.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractFacilityState.1.0.0.json](../../Generated/abstract/AbstractFacilityState.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -26,7 +26,7 @@ The life cycle status of a facility at some point in time.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityStates | many (as array) |
+| Included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityStates[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -1,0 +1,399 @@
+import os
+import copy
+from typing import Tuple, Union
+
+
+class Constants(object):
+    # JSON schema keywords
+    PATTERN = 'pattern'
+    DEFAULT = 'default'
+    D_REF = '$ref'
+    D_ID = '$id'
+    D_SCHEMA = '$schema'
+    ITEMS = 'items'
+    CONST = 'const'
+    STRING = 'string'
+    INTEGER = 'integer'
+    NUMBER = 'number'
+    BOOLEAN = 'boolean'
+    ALL_OF = 'allOf'
+    ONE_OF = 'oneOf'
+    TYPE = 'type'
+    OBJECT = 'object'
+    ARRAY = 'array'
+    BASE_TYPES = [STRING, INTEGER, NUMBER, BOOLEAN]
+    FORMAT = 'format'
+    EXAMPLE = 'example'
+    PROPERTIES = 'properties'
+    REQUIRED = 'required'
+    TITLE = 'title'
+    DESCRIPTION = 'description'
+    ENUM = 'enum'
+    #
+    JSON_EXTENSION = '.json'
+    EXCEL_EXTENSION = '.xlsx'
+    UTF8 = 'utf-8'
+    SCHEMA_ROOT = os.path.abspath(os.path.dirname(os.path.dirname(__file__)))
+    TEMPLATE = 'Template.json'
+    TEMPLATES_FOLDER = ['Templates']
+    SCRIPTS_TEMPLATES_FOLDER = ['Templates', '_TemplatesUsedByScripts']
+    GENERATED_FOLDER = ['Generated']
+    AUTHORING_FOLDER = ['Authoring']
+    PROPOSALS_FOLDER = ['Proposals']
+    MANIFESTS_FOLDER = ['Manifests']
+    EXAMPLES_FOLDER = ['Examples']
+    WORKED_EXAMPLES_FOLDER = ['Examples', 'WorkedExamples']
+    REFERENCE_VALUES_REPO = os.getenv('REFERENCE_VALUES_REPO')
+    PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
+    ER_FOLDER = ['E-R']
+    DIAGRAMS_FOLDER = '_diagrams'
+    RESOURCES = 'AbstractSystemProperties.1.0.0.json'
+    COMMON_RESOURCES = {D_REF: '../abstract/AbstractCommonResources.1.0.0.json'}
+    LICENSE_TEXT = 'License.txt'
+    SLIM_MASTER_TYPES = ['ReferencePoint', 'ChainedReferencePoint']
+    LICENSE_KEY = 'x-osdu-license'
+    SYS_ID = 'id'
+    SYS_KIND = 'kind'
+    SYS_DATA = 'data'
+    SYS_LEGAL = 'legal'
+    SYS_ACL = 'acl'
+    GROUP_TYPES = [
+        'master-data',
+        'work-product',
+        'work-product-component',
+        'reference-data',
+        'data-collection',
+        'dataset',
+        'type',
+        'nested',
+        'nested-allOf'
+    ]
+    SIDE_CAR = 'SideCar'
+    NO_SYSTEM_PROPERTIES_GROUP_TYPES = ['abstract', 'manifest', 'data-collection']  # they are NOT group-types!
+    GENERIC = 'Generic'
+    REFERENCE_DATA_GROUP_TYPE = GROUP_TYPES[3]  # watch that reference-data stays
+    DATASET_DATA_GROUP_TYPE = GROUP_TYPES[5]  # watch that dataset stays
+    TYPE_GROUP_TYPE = GROUP_TYPES[6]
+    NESTED = GROUP_TYPES[7]  # watch that nested stays
+    NESTED_ALL_OF = GROUP_TYPES[8]  # watch that nested stays
+    NESTED_OPTIONS = [NESTED, NESTED_ALL_OF]
+    ANY_OBJECT = 'AnyObject'
+    ANY_GROUP = 'any-group-type'
+    EMPTY_OBJECT = {'type': 'object'}
+    DEPENDENCIES = 'DependenciesAndRelationships.json'
+    TYPE_MANIFESTS = '{}.Manifests.json'
+    REFERENCE_VALUES_FOLDER = ['Generated', 'reference-values']
+    DICTIONARY_EXT = '.dictionary'
+    DICTIONARY = 'osdu-spelling' + DICTIONARY_EXT
+    DICTIONARY_NEW_WORDS_EXT = '.new' + DICTIONARY_EXT
+    SPELLING_ERROR_REPORT = 'osdu-spelling-error-report.txt'
+    EXTENSION_PROPERTIES = 'ExtensionProperties'
+    STRING_FORMATS = ['date-time', 'date', 'time', 'email', 'idn-email', 'hostname', 'idn-hostname', 'ipv4', 'ipv6',
+                      'uri', 'uri-reference', 'iri', 'iri-reference', 'uri-template', 'json-pointer',
+                      'relative-json-pointer', 'regex']
+    HASH_DEFINITIONS = '#/definitions/'
+    # special group-type
+    ABSTRACT = 'abstract'
+    SRN_NAMESPACE_PREFIX = 'namespace'
+    SRN_NAMESPACE_PREFIX_P = '^[\\w\\-\\.]+'
+    SLASH_SEPARATOR = '\\-\\-'
+    SEPARATOR_UNESCAPED = '--'
+    ANY_PATTERN = '[\\w\\-\\.\\:\\%]+'
+    ANY_VERSION_OR_NONE = '[0-9]*$'
+    ANY_VERSION = '[0-9]+$'
+    ANY_GROUP_PATTERN = '[\\w\\-\\.]+'
+    ANY_ENTITY_PATTERN = ANY_GROUP_PATTERN
+    ANY_GROUP_ENTITY_PATTERN_PREFIX = '[\\w\\-\\.]*'
+    ANY_KIND_PATTERN = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$'
+    ANY_KIND_PATTERN_OPT_SEMVER = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:([0-9]+)?(\\.)?([0-9]+)?(\\.)?([0-9]+)?$'
+    WILDCARD = '*'
+    CARDINALITY_MANY = WILDCARD
+    SURROGATE_KEY = '(surrogate-key:.+|'
+    ANY_NUMBER_PATTERN = '^[0-9]+$'
+    ANY_RECORD_ID_PATTERN = ':'.join([SRN_NAMESPACE_PREFIX_P, ANY_ENTITY_PATTERN, ANY_PATTERN, ANY_VERSION_OR_NONE])
+    GROUP_TYPE_LABEL = 'GroupType'
+    ENTITY_TYPE_LABEL = 'EntityType'
+    DOLLAR_ID = 'https://schema.osdu.opengroup.org/json/{}/{}.{}.json'
+    SCHEMA_FILE_NAME = '{}.{}.json'
+    JSON_SCHEMA_VERSION = "http://json-schema.org/draft-07/schema#"
+    DUMMY_DATA_BLOCK = {TYPE: OBJECT,
+                        DESCRIPTION: "The data block containing the kind-specific payload. The actual schema "
+                                     "is defined by the 'kind', resolvable via the Schema Service."}
+    # Manifest constants
+    LEGAL_TAGS = ['{{LEGAL_TAG}}']
+    OTHER_RELEVANT_COUNTRIES = [
+        '{{ISO_3166_ALPHA_2_CODE}}']  # same as in reference-values repository (ManifestGenerator.py)
+    MANIFEST_NAMESPACE = 'osdu'  # Namespace or authority
+    WKS = 'wks'
+    MANIFEST_SRN_NAMESPACE = '{{NAMESPACE}}'  # same as in reference-values repository (ManifestGenerator.py)
+    DEFAULT_AUTHORITY = ['OSDU']
+    DEFAULT_SRN_NAMESPACE = 'namespace'
+    DEFAULT_KIND_AUTHORITY = 'osdu'
+    SYSTEM_PROPERTIES_KIND = 'schema-namespace:source-context:entity-type:0.0.0'
+    DATA_COLLECTION_KIND = '{}:{}:DataCollection'.format(DEFAULT_KIND_AUTHORITY, WKS)
+    MANIFEST_KIND = '{}:{}:Manifest'.format(DEFAULT_KIND_AUTHORITY, WKS)
+    DATA_OWNERS_GROUP = '{{DATA_OWNERS_GROUP}}'
+    DATA_VIEWERS_GROUP = '{{DATA_VIEWERS_GROUP}}'
+    # JSON extension tags
+    OSDU_FOR_TAG = 'x-osdu-frame-of-reference'
+    OSDU_RELATIONSHIP = 'x-osdu-relationship'
+    OSDU_DERIVED_TAG = 'x-osdu-is-derived'
+    OSDU_INDEXING_TAG = 'x-osdu-indexing'
+    INDEXER_DEFAULT_HINT = '{"type":"object"}'
+    OSDU_REVIEW_STATUS = 'x-osdu-review-status'
+    OSDU_ATTRIBUTION_AUTHORITY = 'x-osdu-attribution-authority'
+    OSDU_ATTRIBUTION_PUBLICATION = 'x-osdu-attribution-publication'
+    OSDU_ATTRIBUTION_REVISION = 'x-osdu-attribution-revision'
+    OSDU_EXISTING_STANDARD = 'x-osdu-existing-standard'
+    X_GOVERNANCE_MODEL = 'x-osdu-governance-model'
+    X_GOVERNANCE_AUTHORITIES = 'x-osdu-governance-authorities'
+    X_NATURAL_KEY = 'x-osdu-natural-key'
+    X_SCHEMA_SOURCE = 'x-osdu-schema-source'
+    X_INHERITING_FROM = 'x-osdu-inheriting-from-kind'
+    X_SUPPORTED_FORMATS = 'x-osdu-supported-file-formats'
+    X_SIDE_CAR = 'x-osdu-side-car-type-to'
+    ABSTRACTIONS = {'AbstractWPCActivity': 'Activity',
+                    'AbstractProjectActivity': 'Activity',
+                    'AbstractReferenceType': 'ReferenceType',
+                    'AbstractWPCGroupType': 'WorkProductComponent',
+                    'AbstractProject': 'Project',
+                    'AbstractSurvey': 'Survey',
+                    'AbstractDataset': 'Dataset',
+                    'AbstractFile': 'File',
+                    'AbstractFileCollection': 'FileCollection'}  # they don't necessarily exist as type
+    WORKBOOK_ARRAY_SEPARATOR = '|'
+    PROPOSAL_SPECULATIVE_PROPERTY_CREATION = False  # this is not a constant, set by OsduSchemaComposer arguments
+    MANIFEST_REF_DATA = 'ReferenceData'
+    SCHEMA_STATUS_PUBLISHED = 'PUBLISHED'
+    SCHEMA_STATUS_DEVELOPMENT = 'DEVELOPMENT'
+    COL_SEP = '|'
+
+    @staticmethod
+    def skip_this(entity: str) -> bool:
+        if entity.startswith('ProposalTest') or entity == 'SchemaStatus':
+            return True
+        return False
+
+    @staticmethod
+    def create_pattern(group_type: str, entity_type: str) -> str:
+        if group_type == Constants.WILDCARD and entity_type == Constants.WILDCARD:
+            type_expression = Constants.ANY_GROUP_PATTERN
+        else:
+            if group_type == Constants.WILDCARD:
+                group_type = Constants.ANY_GROUP_PATTERN
+            else:  # incoming *
+                group_type = group_type.replace(Constants.WILDCARD, Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX)
+            if entity_type == Constants.WILDCARD:
+                entity_type = Constants.ANY_ENTITY_PATTERN
+            else:  # incoming *
+                entity_type = entity_type.replace(Constants.WILDCARD, Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX)
+
+            type_expression = Constants.de_multiplex(group_type, entity_type)
+
+        fmt = Constants.SRN_NAMESPACE_PREFIX_P + ':{}:' + Constants.ANY_PATTERN + ':' + Constants.ANY_VERSION_OR_NONE
+        return fmt.format(type_expression)
+
+    @staticmethod
+    def unpack_pattern(in_pattern: str) -> Tuple[list, list]:
+        group_types = list()
+        entity_types = list()
+        if in_pattern is None or in_pattern == Constants.ANY_KIND_PATTERN or \
+                in_pattern == Constants.ANY_KIND_PATTERN_OPT_SEMVER:
+            return group_types, entity_types
+        elif in_pattern == Constants.ANY_RECORD_ID_PATTERN:
+            group_types.append(Constants.ANY_GROUP)
+            entity_types.append(Constants.ANY_OBJECT)
+            return group_types, entity_types
+        pattern = Constants.__remove_standard_elements(in_pattern)
+        if pattern != in_pattern and pattern != Constants.ANY_KIND_PATTERN:
+            if pattern.startswith('(') and pattern.endswith(')'):
+                pattern = pattern.replace('(', '').replace(')', '')
+                for item in pattern.split(Constants.WORKBOOK_ARRAY_SEPARATOR):
+                    group_types.append(Constants.__handle_wildcards(item, 0))
+                    entity_types.append(Constants.__handle_wildcards(item, -1))
+            elif Constants.WORKBOOK_ARRAY_SEPARATOR not in pattern:
+                group_types.append(Constants.__handle_wildcards(pattern, 0))
+                entity_types.append(Constants.__handle_wildcards(pattern, -1))
+            elif Constants.SLASH_SEPARATOR in pattern:
+                group_types = Constants.__split_group_or_entity_options(pattern, 0)
+                entity_types = Constants.__split_group_or_entity_options(pattern, -1)
+                group_types, entity_types = Constants.__force_equal_length(group_types, entity_types)
+        return group_types, entity_types
+
+    @staticmethod
+    def __force_equal_length(group_types: list, entity_types: list) -> Tuple[list, list]:
+        if len(group_types) < len(entity_types):
+            if len(group_types) == 0:
+                g = Constants.ANY_GROUP
+            else:
+                g = group_types[0]
+            group_types.clear()
+            group_types = [g] * len(entity_types)
+        else:
+            if len(entity_types) == 0:
+                e = Constants.ANY_OBJECT
+            else:
+                e = entity_types[0]
+            entity_types.clear()
+            entity_types = [e] * len(group_types)
+        return group_types, entity_types
+
+    @staticmethod
+    def __remove_standard_elements(pattern: str) -> str:
+        if Constants.SURROGATE_KEY in pattern:  # SURROGATE_KEY  '(surrogate-key:.+|'
+            pattern = pattern.replace(Constants.SURROGATE_KEY, '').replace(')$', '$')
+        pattern = pattern.replace(Constants.SRN_NAMESPACE_PREFIX_P + ':', '').replace(
+            ':' + Constants.ANY_PATTERN + ':' + Constants.ANY_VERSION_OR_NONE, '')
+        return pattern
+
+    @staticmethod
+    def __handle_wildcards(entity_type: str, part: int) -> str:
+        any_values = [Constants.ANY_GROUP, Constants.ANY_OBJECT]
+        element = entity_type.split(Constants.SLASH_SEPARATOR)[part]
+        element = element.replace(':' + Constants.ANY_PATTERN + ':' + Constants.ANY_VERSION_OR_NONE, '')
+        element = element.replace(':' + Constants.ANY_PATTERN + ':' + Constants.ANY_VERSION, '')
+        element = element.replace(Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX, Constants.WILDCARD)
+        element = element.replace(Constants.ANY_GROUP_PATTERN, any_values[part])
+        return element
+
+    @staticmethod
+    def __split_group_or_entity_options(pattern: str, part: int) -> list:
+        items = list()
+        pattern = pattern.split(Constants.SLASH_SEPARATOR)[part]
+        if pattern.startswith('(') and pattern.endswith(')'):
+            pattern = pattern.replace('(', '').replace(')', '')
+            for item in pattern.split(Constants.WORKBOOK_ARRAY_SEPARATOR):
+                items.append(Constants.__handle_wildcards(item, part))
+        else:
+            items.append(Constants.__handle_wildcards(pattern, part))
+        return items
+
+    @staticmethod
+    def de_multiplex(group_type: str, entity_type: str) -> str:
+        ng = group_type.count(Constants.WORKBOOK_ARRAY_SEPARATOR)
+        ne = entity_type.count(Constants.WORKBOOK_ARRAY_SEPARATOR)
+        if ng > 0 or ne > 0:
+            options = list()
+            n = max(ng, ne) + 1
+            lg = group_type.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
+            le = entity_type.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
+            for i in range(0, n):
+                if i >= len(lg):
+                    g = lg[-1]
+                else:
+                    g = lg[i]
+                if i >= len(le):
+                    e = le[-1]
+                else:
+                    e = le[i]
+                options.append(g + Constants.SLASH_SEPARATOR + e)
+            result = '({})'.format(Constants.WORKBOOK_ARRAY_SEPARATOR.join(options))
+        else:
+            result = group_type + Constants.SLASH_SEPARATOR + entity_type
+        return result
+
+    @staticmethod
+    def create_dollar_ref(group_type, entity_type):
+        fmt = '../{}/{}'
+        return fmt.format(group_type, entity_type)
+
+    @staticmethod
+    def create_relationship_decoration(pattern: str) -> Union[list, None]:
+        decoration = None
+        groups, entities = Constants.unpack_pattern(pattern)
+        if len(groups) > 0 and len(entities) > 0:
+            decoration = list()
+            for i, entity in enumerate(entities):  # the arrays have the same length
+                element = dict()
+                group_type = groups[i]
+                if group_type != Constants.ANY_GROUP:
+                    element[Constants.GROUP_TYPE_LABEL] = group_type
+                    if entity != Constants.ANY_OBJECT:
+                        element[Constants.ENTITY_TYPE_LABEL] = entity
+                if len(element) > 0:
+                    decoration.append(copy.deepcopy(element))
+        return decoration
+
+    @staticmethod
+    def get_overview_readme_path():
+        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'README.md')
+
+    @staticmethod
+    def formatted_comma_separated_list(schema: dict) -> str:
+        if Constants.X_SUPPORTED_FORMATS in schema:
+            formats = list()
+            for fmt in schema[Constants.X_SUPPORTED_FORMATS]:
+                formats.append('`{}`'.format(fmt))
+            return ', '.join(formats)
+        return ''
+
+    @staticmethod
+    def is_schema_a_reference_data_type(schema: dict) -> bool:
+        try:
+            for prp in schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF]:
+                if Constants.D_REF in prp and 'AbstractReferenceType' in prp[Constants.D_REF]:
+                    return True
+        except KeyError:
+            pass
+        return False
+
+    @staticmethod
+    def get_group_type(schema: dict) -> str:
+        try:
+            kind = schema[Constants.X_SCHEMA_SOURCE]
+            if Constants.SEPARATOR_UNESCAPED in kind.split(':')[2]:
+                group = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+                return group
+        except KeyError:
+            pass
+        return ''
+
+    @staticmethod
+    def get_kind(schema: dict) -> str:
+        try:
+            return schema[Constants.X_SCHEMA_SOURCE]
+        except KeyError:
+            pass
+        return ''
+
+    @staticmethod
+    def is_storage_kind(schema: dict) -> bool:
+        try:
+            group = Constants.get_group_type(schema)
+            if group != '':
+                return group not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES
+        except KeyError:
+            pass
+        return False
+
+    @staticmethod
+    def get_governance_model(schema: dict) -> str:
+        if Constants.is_schema_a_reference_data_type(schema):
+            try:
+                return schema.get(Constants.X_GOVERNANCE_MODEL, 'LOCAL')
+            except KeyError:
+                pass
+        return ''
+
+    @staticmethod
+    def get_governance_authorities(schema: dict) -> list:
+        try:
+            kind = Constants.get_kind(schema)
+            group = Constants.get_group_type(schema)
+            generic = '{}:{}:{}{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS, group,
+                                          Constants.SEPARATOR_UNESCAPED)
+            generic += Constants.get_generic_entity_name_for_group_type(group)
+            if Constants.is_storage_kind(schema) and not kind.startswith(generic):
+                return schema.get(Constants.X_GOVERNANCE_AUTHORITIES, Constants.DEFAULT_AUTHORITY)
+            elif kind.startswith(Constants.DATA_COLLECTION_KIND) or kind.startswith(Constants.MANIFEST_KIND):
+                return Constants.DEFAULT_AUTHORITY
+        except KeyError:
+            pass
+        return []
+
+    @staticmethod
+    def get_generic_entity_name_for_group_type(group: str) -> str:
+        generic = 'Generic'
+        for part in group.split('-'):
+            generic += part.title()
+        return generic

@@ -1,0 +1,106 @@
+{
+  "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4326",
+  "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+  "acl": {
+    "owners": [
+      "{{DATA_OWNERS_GROUP}}"
+    ],
+    "viewers": [
+      "{{DATA_VIEWERS_GROUP}}"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{LEGAL_TAG}}"
+    ],
+    "otherRelevantDataCountries": [
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ]
+  },
+  "data": {
+    "BaseCRS": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 4979
+      },
+      "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4979:",
+      "Name": "WGS 84"
+    },
+    "Code": "4326",
+    "CodeAsNumber": 4326,
+    "CodeSpace": "EPSG",
+    "CoordinateReferenceSystemType": "GeodeticCRS",
+    "CoordinateSystem": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 6422
+      },
+      "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree",
+      "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:"
+    },
+    "Datum": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 6326
+      },
+      "Name": "World Geodetic System 1984 ensemble"
+    },
+    "ID": "GeodeticCRS::EPSG::4326",
+    "Kind": "geographic 2D",
+    "Name": "WGS 84",
+    "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4326\"},\"name\":\"GCS_WGS_1984\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4326]]\"}",
+    "PreferredUsage": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 3202
+      },
+      "Extent": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 1262
+        },
+        "BoundingBoxEastBoundLongitude": 180.0,
+        "BoundingBoxNorthBoundLatitude": 90.0,
+        "BoundingBoxSouthBoundLatitude": -90.0,
+        "BoundingBoxWestBoundLongitude": -180.0,
+        "Name": "World"
+      },
+      "Name": "World",
+      "Scope": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 1183
+        },
+        "Name": "Horizontal component of 3D system."
+      }
+    },
+    "RevisionDate": "2020-03-14T00:00:00",
+    "Usages": [
+      {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 3202
+        },
+        "Extent": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 1262
+          },
+          "BoundingBoxEastBoundLongitude": 180.0,
+          "BoundingBoxNorthBoundLatitude": 90.0,
+          "BoundingBoxSouthBoundLatitude": -90.0,
+          "BoundingBoxWestBoundLongitude": -180.0,
+          "Name": "World"
+        },
+        "Name": "World",
+        "Scope": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 1183
+          },
+          "Name": "Horizontal component of 3D system."
+        }
+      }
+    ]
+  }
+}

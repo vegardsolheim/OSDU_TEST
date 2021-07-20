@@ -6,8 +6,9 @@
 # GeoJSON FeatureCollection 
 GeoJSON feature collection as originally published in https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude first, followed by Latitude, optionally height above MSL (EPSG:5714) as third coordinate.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFeatureCollection:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractFeatureCollection.1.0.0](../../Authoring/abstract/AbstractFeatureCollection.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractFeatureCollection.1.0.0](../../Generated/abstract/AbstractFeatureCollection.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractFeatureCollection.1.0.0.json](../../Authoring/abstract/AbstractFeatureCollection.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractFeatureCollection.1.0.0.json](../../Generated/abstract/AbstractFeatureCollection.1.0.0.json)
+* Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -16,7 +17,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |type| |enum string|required|Type|(No description)|<code>FeatureCollection</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|FeatureCollection|
-|_features[]_| |_object_|_required_|_GeoJSON Feature_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_features[]_| |_object_|_required_|_GeoJSON Feature_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |features[].type| |enum string|required|Type|(No description)|<code>Feature</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Feature|
 |features[].properties|oneOf[1]|object|required|Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_features[].geometry_|_oneOf[1]_|_object_|_required_|_GeoJSON Point_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|

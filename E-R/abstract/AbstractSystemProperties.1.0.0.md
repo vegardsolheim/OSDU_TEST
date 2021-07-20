@@ -6,9 +6,10 @@
 # OSDU System Properties 
 System properties to be injected at root level by the OsduSchemaComposer script.
 * Source `kind` (`x-osdu-schema-source`): `schema-namespace:source-context:entity-type:0.0.0`
-* Link to &rarr; [Authoring Schema AbstractSystemProperties.1.0.0](../../Authoring/abstract/AbstractSystemProperties.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractSystemProperties.1.0.0](../../Generated/abstract/AbstractSystemProperties.1.0.0.json)
-* Link to &rarr; [Example Record AbstractSystemProperties.1.0.0](../../Examples/abstract/AbstractSystemProperties.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema AbstractSystemProperties.1.0.0.json](../../Authoring/abstract/AbstractSystemProperties.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractSystemProperties.1.0.0.json](../../Generated/abstract/AbstractSystemProperties.1.0.0.json)
+* Link to &rarr; [Example Record AbstractSystemProperties.1.0.0.json](../../Examples/abstract/AbstractSystemProperties.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Frame Of Reference](../../Examples/WorkedExamples/FrameOfReference/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -34,7 +35,7 @@ System properties to be injected at root level by the OsduSchemaComposer script.
 |modifyUser| |string|optional|Resource Object Version Creation User Reference|The user reference, which created this version of this resource object. Set by the System.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|some-user@some-company-cloud.com|
 |_ancestry_|_[AbstractLegalParentList.1.0.0](AbstractLegalParentList.1.0.0.md)_|_object_|_optional_|_Parent List_|_The links to data, which constitute the inputs. Fragment Description: A list of entity IDs in the data ecosystem, which act as legal parents to the current entity. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |ancestry.parents[]|[AbstractLegalParentList.1.0.0](AbstractLegalParentList.1.0.0.md)|string|optional|Parents|An array of none, one or many entity references in the data ecosystem, which identify the source of data in the legal sense. In contract to other relationships, the source record version is required. Example: the 'parents' will be queried when e.g. the subscription of source data services is terminated; access to the derivatives is also terminated.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
-|_meta[]_|_[AbstractMetaItem.1.0.0](AbstractMetaItem.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_Frame of Reference Meta Data Item_|_The Frame of Reference meta data section linking the named properties to self-contained definitions._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_meta[]_|_[AbstractMetaItem.1.0.0](AbstractMetaItem.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_Frame of Reference Meta Data Item_|_The Frame of Reference meta data section linking the named properties to self-contained definitions. Fragment Description: A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

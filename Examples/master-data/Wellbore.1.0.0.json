@@ -145,7 +145,7 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "FacilityID": "Example FacilityID",
+    "FacilityID": "Example External Facility Identifier",
     "FacilityTypeID": "namespace:reference-data--FacilityType:Well:",
     "FacilityOperators": [
       {

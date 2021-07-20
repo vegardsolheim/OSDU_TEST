@@ -6,6 +6,7 @@ skinparam class {
     BackgroundColor<<reference-data>> Turquoise
     BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
     BackgroundColor<<ReferenceType>> LightSkyBlue
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
@@ -26,9 +27,9 @@ abstract class "AbstractProject" <<abstract>>
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
    abstract class "AbstractMaster" <<abstract>>
    "Organisation" *-- "1" "AbstractMaster" : "allOf"
-   "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases"
+   "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases[]"
    abstract class "AbstractGeoContext" <<abstract>>
-   "AbstractMaster" *-- "*" "AbstractGeoContext" : "GeoContexts"
+   "AbstractMaster" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
    abstract class "AbstractGeoPoliticalContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
    class "GeoPoliticalEntity" <<master-data>>
@@ -46,7 +47,7 @@ abstract class "AbstractProject" <<abstract>>
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    class "CoordinateTransformation" <<reference-data>>
    "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
-   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations.TransformationID"
+   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations[].TransformationID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
@@ -60,50 +61,50 @@ abstract class "AbstractProject" <<abstract>>
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    abstract class "AbstractFeatureCollection" <<abstract>>
    "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases"
+   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases[]"
    "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
    abstract class "AbstractGeoBasinContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
    class "Basin" <<master-data>>
    "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
    "Basin" *-- "1" "AbstractMaster" : "allOf"
-   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAliases"
+   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAliases[]"
    "Basin" --> "1" "Basin" : "ParentBasinID"
    abstract class "AbstractGeoFieldContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
    class "Field" <<master-data>>
    "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
    "Field" *-- "1" "AbstractMaster" : "allOf"
-   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAliases"
+   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAliases[]"
    abstract class "AbstractGeoPlayContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
    class "Play" <<master-data>>
    "AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
    "Play" *-- "1" "AbstractMaster" : "allOf"
-   "Play" *-- "*" "AbstractAliasNames" : "PlayNameAliases"
+   "Play" *-- "*" "AbstractAliasNames" : "PlayNameAliases[]"
    abstract class "AbstractGeoProspectContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
    class "Prospect" <<master-data>>
    "AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
-   "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases"
-   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases"
-   "AbstractProject" *-- "*" "AbstractAliasNames" : "ProjectNames"
+   "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
+   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   "AbstractProject" *-- "*" "AbstractAliasNames" : "ProjectNames[]"
    class "Currency" <<reference-data>>
-   "AbstractProject" --> "*" "Currency" : "FundsAuthorizations.CurrencyID"
+   "AbstractProject" --> "*" "Currency" : "FundsAuthorizations[].CurrencyID"
    class "Agreement" <<master-data>>
-   "AbstractProject" --> "*" "Agreement" : "ContractIDs"
+   "AbstractProject" --> "*" "Agreement" : "ContractIDs[]"
    "Agreement" *-- "1" "AbstractMaster" : "allOf"
    "Agreement" --> "1" "Agreement" : "AgreementParentID"
-   "Agreement" --> "*" "Organisation" : "Counterparties"
+   "Agreement" --> "*" "Organisation" : "Counterparties[]"
    class "any-group-type/AnyObject" <<any-group-type>>
-   "Agreement" --> "*" "any-group-type/AnyObject" : "RestrictedResources.ResourceID"
+   "Agreement" --> "*" "any-group-type/AnyObject" : "RestrictedResources[].ResourceID"
    "AbstractProject" --> "1" "Organisation" : "Operator"
-   "AbstractProject" --> "*" "Organisation" : "Contractors.ContractorOrganisationID"
-   "AbstractProject" --> "*" "Organisation" : "Personnel.CompanyOrganisationID"
+   "AbstractProject" --> "*" "Organisation" : "Contractors[].ContractorOrganisationID"
+   "AbstractProject" --> "*" "Organisation" : "Personnel[].CompanyOrganisationID"
    class "ProjectRole" <<reference-data>>
-   "AbstractProject" --> "*" "ProjectRole" : "Personnel.ProjectRoleID"
-   "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecifications.UnitOfMeasureID"
+   "AbstractProject" --> "*" "ProjectRole" : "Personnel[].ProjectRoleID"
+   "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecifications[].UnitOfMeasureID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

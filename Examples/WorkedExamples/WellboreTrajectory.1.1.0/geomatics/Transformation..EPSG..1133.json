@@ -1,0 +1,107 @@
+{
+  "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1133",
+  "kind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
+  "acl": {
+    "owners": [
+      "{{DATA_OWNERS_GROUP}}"
+    ],
+    "viewers": [
+      "{{DATA_VIEWERS_GROUP}}"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{LEGAL_TAG}}"
+    ],
+    "otherRelevantDataCountries": [
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ]
+  },
+  "data": {
+    "Accuracy": 10.0,
+    "Code": "1133",
+    "CodeAsNumber": 1133,
+    "CodeSpace": "EPSG",
+    "CoordTfmVersion": "DMA-mean",
+    "ID": "Transformation::EPSG::1133",
+    "Method": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 9603
+      },
+      "Name": "Geocentric translations (geog2D domain)"
+    },
+    "Name": "ED50 to WGS 84 (1)",
+    "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1133\"},\"name\":\"ED_1950_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-87.0],PARAMETER[\\\"Y_Axis_Translation\\\",-98.0],PARAMETER[\\\"Z_Axis_Translation\\\",-121.0],AUTHORITY[\\\"EPSG\\\",1133]]\"}",
+    "PreferredUsage": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 8054
+      },
+      "Extent": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 2420
+        },
+        "BoundingBoxEastBoundLongitude": 31.59,
+        "BoundingBoxNorthBoundLatitude": 71.21,
+        "BoundingBoxSouthBoundLatitude": 34.88,
+        "BoundingBoxWestBoundLongitude": -9.56,
+        "Name": "Europe - west (DMA ED50 mean)"
+      },
+      "Name": "Europe - west (DMA ED50 mean)",
+      "Scope": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 1160
+        },
+        "Name": "Military survey."
+      }
+    },
+    "RevisionDate": "2020-03-14T00:00:00",
+    "SourceCRS": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 4230
+      },
+      "Name": "ED50",
+      "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4230:"
+    },
+    "TargetCRS": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 4326
+      },
+      "Name": "WGS 84",
+      "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4326:"
+    },
+    "Usages": [
+      {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 8054
+        },
+        "Extent": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 2420
+          },
+          "BoundingBoxEastBoundLongitude": 31.59,
+          "BoundingBoxNorthBoundLatitude": 71.21,
+          "BoundingBoxSouthBoundLatitude": 34.88,
+          "BoundingBoxWestBoundLongitude": -9.56,
+          "Name": "Europe - west (DMA ED50 mean)"
+        },
+        "Name": "Europe - west (DMA ED50 mean)",
+        "Scope": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 1160
+          },
+          "Name": "Military survey."
+        }
+      }
+    ],
+    "Variant": 1
+  }
+}

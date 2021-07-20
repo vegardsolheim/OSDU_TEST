@@ -6,8 +6,8 @@
 # AbstractFacilitySpecification 
 A property, characteristic, or attribute about a facility that is not described explicitly elsewhere.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilitySpecification:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractFacilitySpecification.1.0.0](../../Authoring/abstract/AbstractFacilitySpecification.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractFacilitySpecification.1.0.0](../../Generated/abstract/AbstractFacilitySpecification.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractFacilitySpecification.1.0.0.json](../../Authoring/abstract/AbstractFacilitySpecification.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractFacilitySpecification.1.0.0.json](../../Generated/abstract/AbstractFacilitySpecification.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -31,7 +31,7 @@ A property, characteristic, or attribute about a facility that is not described 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilitySpecifications | many (as array) |
+| Included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilitySpecifications[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -6,6 +6,7 @@ skinparam class {
     BackgroundColor<<reference-data>> Turquoise
     BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
     BackgroundColor<<ReferenceType>> LightSkyBlue
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
@@ -21,7 +22,7 @@ abstract class "AbstractCommonResources" <<abstract>>
    note top of "AbstractCommonResources" : Class evaluated\nin this E-R diagram
    class "OSDURegion" <<reference-data>>
    "AbstractCommonResources" --> "1" "OSDURegion" : "ResourceHomeRegionID"
-   "AbstractCommonResources" --> "*" "OSDURegion" : "ResourceHostRegionIDs"
+   "AbstractCommonResources" --> "*" "OSDURegion" : "ResourceHostRegionIDs[]"
    class "ResourceCurationStatus" <<reference-data>>
    "AbstractCommonResources" --> "1" "ResourceCurationStatus" : "ResourceCurationStatus"
    class "ResourceLifecycleStatus" <<reference-data>>

@@ -1,6 +1,6 @@
 {
-  "id": "namespace:reference-data/PropertyType:716a91e5-3af3-5fb3-a04b-113fadb93c7d",
-  "kind": "osdu:wks:reference-data.PropertyType:1.0.0",
+  "id": "namespace:reference-data--PropertyType:9da1d25c-0b31-53b9-8f02-32c9d75067d8",
+  "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -19,44 +19,47 @@
     ],
     "status": "compliant"
   },
-  "resourceHomeRegionID": "namespace:reference-data/OSDURegion:SomeUniqueOSDURegionID:",
-  "resourceHostRegionIDs": [
-    "namespace:reference-data/OSDURegion:SomeUniqueOSDURegionID:"
-  ],
+  "tags": {
+    "NameOfKey": "String value"
+  },
   "createTime": "2020-12-16T11:46:20.163Z",
   "createUser": "some-user@some-company-cloud.com",
   "modifyTime": "2020-12-16T11:52:24.477Z",
   "modifyUser": "some-user@some-company-cloud.com",
-  "resourceCurationStatus": "namespace:reference-data/ResourceCurationStatus:CREATED:",
-  "resourceLifecycleStatus": "namespace:reference-data/ResourceLifecycleStatus:LOADING:",
-  "resourceSecurityClassification": "namespace:reference-data/ResourceSecurityClassification:SomeUniqueResourceSecurityClassificationID:",
   "ancestry": {
     "parents": []
   },
   "meta": [],
-  "source": "Example Data Source",
-  "existenceKind": "namespace:reference-data/ExistenceKind:Prototype:",
   "data": {
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
+    "ResourceHostRegionIDs": [
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
+    ],
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "Source": "Example Data Source",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Name": "Example Name",
     "NameAlias": [
       {
         "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data/AliasNameType:Regulatory Identifier:",
-        "DefinitionOrganisationID": "namespace:master-data/Organisation:SomeUniqueOrganisationID:",
+        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
+        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "TerminationDateTime": "2020-02-13T09:13:15.55Z"
       }
     ],
-    "ID": "Example ID",
+    "ID": "Example External Identifier",
     "InactiveIndicator": true,
     "Description": "Example Description",
     "Code": "Example Code",
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
-    "ParentPropertyTypeID": "namespace:reference-data/PropertyType:a48c9c25-1e3a-43c8-be6a-044224cc69cb:",
-    "ParentName": "Example Parent Name",
-    "UnitQuantityID": "namespace:reference-data/UnitQuantity:1:",
+    "ParentPropertyTypeID": "namespace:reference-data--PropertyType:46943a75-5fa3-4acf-8d9f-d9c4c748b1c9:",
+    "ParentName": "azimuth",
+    "UnitQuantityID": "namespace:reference-data--UnitQuantity:plane%20angle:",
     "ExtensionProperties": {}
   }
 }

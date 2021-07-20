@@ -1,0 +1,32 @@
+{
+  "id": "partition-id:master-data--Well:WellOffshore-1",
+  "kind": "osdu:wks:master-data--Well:1.0.0",
+  "data": {
+    "FacilityTypeID": "partition-id:reference-data--FacilityType:Well:",
+    "VerticalMeasurements": [
+      {
+        "VerticalMeasurementID": "MSL EPSG:5714",
+        "VerticalMeasurement": 0,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
+      }
+    ]
+  },
+  "acl": {
+    "owners": [
+      "someone@company.com"
+    ],
+    "viewers": [
+      "someone@company.com"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ]
+  }
+}

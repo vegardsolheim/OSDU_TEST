@@ -6,8 +6,9 @@
 # AbstractFileCollection [Status: Accepted]
 The schema fragment representing file collections.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFileCollection:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractFileCollection.1.0.0](../../Authoring/abstract/AbstractFileCollection.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractFileCollection.1.0.0](../../Generated/abstract/AbstractFileCollection.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractFileCollection.1.0.0.xlsx](../../Proposals/abstract/AbstractFileCollection.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractFileCollection.1.0.0.json](../../Authoring/abstract/AbstractFileCollection.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractFileCollection.1.0.0.json](../../Generated/abstract/AbstractFileCollection.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -18,7 +19,7 @@ The schema fragment representing file collections.
 |_DatasetProperties_| |_object_|_required_|_Dataset Properties_|_The dataset properties for a file collection._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |DatasetProperties.FileCollectionPath| |string|required|File Collection Path|The mandatory path to the file collection. A FileCollectionPath should represent folder level access to a set of files.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|s3://default_bucket/opendes/data/vds-dataset/|
 |DatasetProperties.IndexFilePath| |string|optional|Index File Path|An optional path to an index file.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|s3://default_bucket/opendes/data/vds-dataset/vds-dataset.index|
-|_DatasetProperties.FileSourceInfos[]_|_[AbstractFileSourceInfo.1.0.0](AbstractFileSourceInfo.1.0.0.md)_|_object_|_optional_|_AbstractFileSourceInfo_|_Array of file collection members as FileSourceInfo. Fragment Description: A schema fragment to describe file source information._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_DatasetProperties.FileSourceInfos[]_|_[AbstractFileSourceInfo.1.0.0](AbstractFileSourceInfo.1.0.0.md)_|_object_|_optional_|_AbstractFileSourceInfo_|_Array of file collection members as FileSourceInfo. Fragment Description: A schema fragment to describe file source information._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |DatasetProperties.FileSourceInfos[].FileSource|[AbstractFileSourceInfo.1.0.0](AbstractFileSourceInfo.1.0.0.md)|string|required|File Source|The location of the file. It can be a relative path. The actual access is provided via the File Service. When used in context of a FileCollection (dataset--FileCollection*) FileSource is a relative path from the FileCollectionPath. It can be used by consumers to pull an individual file if they so choose by concatenating the FileCollectionPath with the FileSource. This property is required.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|s3://default_bucket/r1/data/provided/documents/1000.witsml|
 |DatasetProperties.FileSourceInfos[].PreloadFilePath|[AbstractFileSourceInfo.1.0.0](AbstractFileSourceInfo.1.0.0.md)|string|optional|Preload File Path|File system path to the data file as it existed before loading to the data platform.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|s3://staging-area/r7/raw-data/provided/documents/1000.witsml|
 |DatasetProperties.FileSourceInfos[].PreloadFileCreateUser|[AbstractFileSourceInfo.1.0.0](AbstractFileSourceInfo.1.0.0.md)|string|optional|Preload File Create User|Optional user name or reference, who created the file prior to up-loading to the platform.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|somebody@acme.org|

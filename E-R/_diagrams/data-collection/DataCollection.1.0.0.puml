@@ -6,6 +6,7 @@ skinparam class {
     BackgroundColor<<reference-data>> Turquoise
     BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
     BackgroundColor<<ReferenceType>> LightSkyBlue
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
@@ -20,7 +21,7 @@ package "DataCollection.1.0.0 Entity" <<rectangle>>
 class "DataCollection" <<data-collection>>
    note top of "DataCollection" : Class evaluated\nin this E-R diagram
    class "any-group-type/AnyObject" <<any-group-type>>
-   "DataCollection" --> "*" "any-group-type/AnyObject" : "Resources"
+   "DataCollection" --> "*" "any-group-type/AnyObject" : "Resources[]"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

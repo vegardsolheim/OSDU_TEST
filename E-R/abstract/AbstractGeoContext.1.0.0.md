@@ -6,8 +6,8 @@
 # AbstractGeoContext 
 A geographic context to an entity. It can be either a reference to a GeoPoliticalEntity, Basin, Field, Play or Prospect.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGeoContext:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractGeoContext.1.0.0](../../Authoring/abstract/AbstractGeoContext.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractGeoContext.1.0.0](../../Generated/abstract/AbstractGeoContext.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractGeoContext.1.0.0.json](../../Authoring/abstract/AbstractGeoContext.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractGeoContext.1.0.0.json](../../Generated/abstract/AbstractGeoContext.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -33,8 +33,8 @@ A geographic context to an entity. It can be either a reference to a GeoPolitica
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [AbstractMaster.1.0.0](AbstractMaster.1.0.0.md) | GeoContexts | many (as array) |
-| Included by | [AbstractWorkProductComponent.1.0.0](AbstractWorkProductComponent.1.0.0.md) | GeoContexts | many (as array) |
+| Included by | [AbstractMaster.1.0.0](AbstractMaster.1.0.0.md) | GeoContexts[] | many (as array) |
+| Included by | [AbstractWorkProductComponent.1.0.0](AbstractWorkProductComponent.1.0.0.md) | GeoContexts[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

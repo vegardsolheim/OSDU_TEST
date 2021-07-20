@@ -6,6 +6,7 @@ skinparam class {
     BackgroundColor<<reference-data>> Turquoise
     BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
     BackgroundColor<<ReferenceType>> LightSkyBlue
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
@@ -20,7 +21,7 @@ package "AbstractFileCollection.1.0.0 Entity" <<rectangle>>
 abstract class "AbstractFileCollection" <<abstract>>
    note top of "AbstractFileCollection" : Class evaluated\nin this E-R diagram
    abstract class "AbstractFileSourceInfo" <<abstract>>
-   "AbstractFileCollection" *-- "*" "AbstractFileSourceInfo" : "FileSourceInfos"
+   "AbstractFileCollection" *-- "*" "AbstractFileSourceInfo" : "FileSourceInfos[]"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

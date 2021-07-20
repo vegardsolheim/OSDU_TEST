@@ -1,0 +1,168 @@
+import os
+
+from Scripts.Constants import Constants
+from Scripts.Utility import Utility
+from Scripts.ProposalConstants import ProposalConstants
+from Scripts.Logger import Logger
+
+
+class ProposalSheet(object):
+    NO_STATE = 'NOT APPROVED!'
+    NO_VERSION = 'NoVersion'
+    IGNORE_PROPERTY = [NO_STATE, 'Rejected', 'Deferred', 'Move', 'Remove']
+    REJECTED = IGNORE_PROPERTY[1]
+    DEFERRED = IGNORE_PROPERTY[2]
+
+    def __init__(self, sheet, sheet_name, group_type):
+        self.sheet = sheet
+        self.approval_state = self.NO_STATE
+        if Utility.assert_semantic_version_number(sheet_name):
+            self.sem_version = sheet_name
+        else:
+            self.sem_version = self.NO_VERSION
+        self.entity_type = ''
+        self.group_type = group_type
+        self.headers_obj = dict()
+        self.header_obj_values = dict()
+        self.headers_prp = dict()
+        self.properties = list()
+        self.__read_sheet_header_and_properties()
+
+    def __read_sheet_header_and_properties(self):
+        self.__read_obj_headers()
+        self.__read_prp_headers()
+        self.__assert_headers()
+        self.__read_entity_properties()
+
+    def __read_obj_headers(self):
+        for row in self.sheet.iter_rows():
+            row_no = row[0].row
+            if row_no == ProposalConstants.HDR_OBJ_ROW:
+                for cell in row:
+                    if cell.value in ProposalConstants.HDR_OBJ:
+                        self.headers_obj[cell.value] = cell.column
+            elif row_no == ProposalConstants.HDR_OBJ_ROW + 1:
+                self.__get_obj_properties(row_no)
+            else:
+                return
+
+    def __get_obj_properties(self, row_no):
+        for name, column in self.headers_obj.items():
+            value = self.__get_cell_value_cleaned(column, row_no)
+            self.__check_and_set_value(name, self.header_obj_values, value)
+
+    def __read_prp_headers(self):
+        for row in self.sheet.iter_rows():
+            row_no = row[0].row
+            if row_no == ProposalConstants.HDR_PRP_ROW:
+                for cell in row:
+                    if cell.value in ProposalConstants.HDR_PRP:
+                        self.headers_prp[cell.value] = cell.column
+            elif row_no > ProposalConstants.HDR_PRP_ROW:
+                if len(self.headers_prp) > 0:
+                    self.approval_state = self.sheet.cell(ProposalConstants.HDR_OBJ_ROW + 1, self.headers_prp[
+                        ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_STS]]).value
+                    if not self.approval_state:
+                        self.approval_state = self.NO_STATE
+                else:
+                    Logger.log_error_or_warning('Error: Proposal workbook does not follow the template.')
+                return
+
+    def __read_entity_properties(self):
+        for row in self.sheet.iter_rows():
+            row_no = row[0].row
+            if row_no > ProposalConstants.HDR_PRP_ROW:
+                prp = dict()
+                for name, column in self.headers_prp.items():
+                    value = self.__get_cell_value_cleaned(column, row_no)
+                    self.__check_and_set_value(name, prp, value)
+                if len(prp) > 0 and ProposalConstants.HDR_PRP[0] in prp:
+                    self.__assert_ro_group_type_set(prp)
+                    if self.__add_this_property(prp):
+                        self.properties.append(prp)
+
+    def __add_this_property(self, prp):
+        current_state = prp.get(ProposalConstants.STATE, self.NO_STATE)
+        add = (current_state != self.DEFERRED and Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION) or \
+              current_state not in self.IGNORE_PROPERTY
+        if add:  # change was approved, now see whether it was removed/moved, then don't add
+            add = prp.get(ProposalConstants.ACTION, self.NO_STATE) not in self.IGNORE_PROPERTY
+        return add
+
+    def __get_cell_value_cleaned(self, column, row_no):
+        cell = self.sheet.cell(row_no, column)
+        value = cell.value
+        # This only works for entire cell font settings: if cell.font.strike:
+        #     value = 'strike: {}'.format(value)  # nobody reacts on this either
+        return value
+
+    @staticmethod
+    def __check_and_set_value(name, prp, value):
+        if isinstance(value, str) and len(value) > 0:
+            prp[name] = value.strip()
+        elif isinstance(value, int) or isinstance(value, float):
+            prp[name] = value
+
+    @staticmethod
+    def __assert_ro_group_type_set(prp):
+        if ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_GRP] not in prp:
+            prp[ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_GRP]] = 'n/a'
+
+    def __assert_headers(self):
+        message = list()
+        group_type = self.header_obj_values.get(ProposalConstants.HDR_OBJ[ProposalConstants.HDR_GROUP_TYPE], 'None')
+        if group_type != Constants.NESTED and not self.__all_required_headers_present():
+            message.append(
+                'Not all entity type headers found. Expected: {}'.format(', '.join(ProposalConstants.HDR_OBJ)))
+        if len(ProposalConstants.HDR_PRP) != len(self.headers_prp):
+            message.append(
+                'Not all property headers found. Expected: {}'.format(', '.join(ProposalConstants.HDR_PRP)))
+        if len(message) == 0:
+            message = self.__assert_header_consistency(message)
+            abort = False
+        else:
+            abort = True
+        if len(message) > 0:
+            if abort:
+                Logger.error_abort('\n'.join(message))
+            else:
+                Logger.log_error_or_warning('\n'.join(message))
+
+    def __all_required_headers_present(self) -> bool:
+        ok = True
+        required = ProposalConstants.HDR_OBJ[:-1]
+        headers = self.headers_obj.keys()
+        for r in required:
+            ok = ok and r in headers
+        return ok
+
+    def __assert_header_consistency(self, message):
+        self.entity_type = self.header_obj_values.get(ProposalConstants.HDR_OBJ[ProposalConstants.HDR_ENTITY_TYPE],
+                                                      None)
+        if self.entity_type is None:
+            et = 'Missing EntityName'
+            message.append(et)
+        elif not isinstance(self.entity_type, str):
+            sheet = self.sheet.title
+            message.append('Error extracting fundamental entity properties from sheet "{}" -'
+                           ' please open the workbook and save it to make computed values available.'.format(sheet))
+            return message
+        else:
+            et = self.entity_type
+            self.authoring = os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, self.group_type,
+                                          Constants.SCHEMA_FILE_NAME.format(self.entity_type, self.sem_version))
+        if self.sem_version != self.NO_VERSION:
+            if self.header_obj_values.get(ProposalConstants.HDR_OBJ[ProposalConstants.HDR_VERSION],
+                                          '-') != self.sem_version:
+                message.append('Inconsistent version in Sheet name and Version property')
+            sheet_group_type = self.header_obj_values.get(
+                ProposalConstants.HDR_OBJ[ProposalConstants.HDR_GROUP_TYPE], 'None')
+            if not isinstance(sheet_group_type, str) or sheet_group_type.split('/')[0] != self.group_type:
+                message.append('Inconsistent group-type in file path and Group Type cell: '
+                               '{}'.format(str(sheet_group_type)))
+        elif self.header_obj_values.get(ProposalConstants.HDR_OBJ[ProposalConstants.HDR_GROUP_TYPE],
+                                        'None') not in Constants.NESTED_OPTIONS:
+            message.append(
+                'Unexpected group-type "{}", expected "nested" '
+                'because the sheet name does not contain a semantic version number.'.format(et))
+        return message

@@ -190,7 +190,8 @@
             "ParentWellboreID",
             "ParentAssemblyID",
             "ConnectedTubularComponentID"
-          ]
+          ],
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -198,7 +199,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }
@@ -209,7 +211,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-supported-file-formats": [
     "WITSML",
     "csv"

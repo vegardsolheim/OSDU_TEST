@@ -6,6 +6,7 @@ skinparam class {
     BackgroundColor<<reference-data>> Turquoise
     BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
     BackgroundColor<<ReferenceType>> LightSkyBlue
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
@@ -20,7 +21,7 @@ package "AbstractLegalParentList.1.0.0 Entity" <<rectangle>>
 abstract class "AbstractLegalParentList" <<abstract>>
    note top of "AbstractLegalParentList" : Class evaluated\nin this E-R diagram
    class "any-group-type/AnyObject" <<any-group-type>>
-   "AbstractLegalParentList" --> "*" "any-group-type/AnyObject" : "parents"
+   "AbstractLegalParentList" --> "*" "any-group-type/AnyObject" : "parents[]"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

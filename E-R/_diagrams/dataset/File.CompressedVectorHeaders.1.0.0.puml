@@ -6,6 +6,7 @@ skinparam class {
     BackgroundColor<<reference-data>> Turquoise
     BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
     BackgroundColor<<ReferenceType>> LightSkyBlue
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
@@ -30,9 +31,9 @@ class "File:CompressedVectorHeaders" <<dataset>>
    abstract class "AbstractCompressionInfo" <<abstract>>
    abstract class "AbstractVectorHeaderMapping" <<abstract>>
    class "HeaderKeyName" <<reference-data>>
-   "AbstractVectorHeaderMapping" --> "*" "HeaderKeyName" : "VectorHeaderMapping.KeyName"
+   "AbstractVectorHeaderMapping" --> "*" "HeaderKeyName" : "VectorHeaderMapping[].KeyName"
    class "UnitOfMeasure" <<reference-data>>
-   "AbstractVectorHeaderMapping" --> "*" "UnitOfMeasure" : "VectorHeaderMapping.UoM"
+   "AbstractVectorHeaderMapping" --> "*" "UnitOfMeasure" : "VectorHeaderMapping[].UoM"
    class "UnitQuantity" <<reference-data>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "File:CompressedVectorHeaders" *-- "1" "AbstractDataset" : "allOf"

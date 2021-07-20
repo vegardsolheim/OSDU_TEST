@@ -6,8 +6,8 @@
 # AbstractFacilityEvent 
 A significant occurrence in the life of a facility, which often changes its state, or the state of one of its components. It can describe a point-in-time (event) or a time interval of a specific type (FacilityEventType).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilityEvent:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractFacilityEvent.1.0.0](../../Authoring/abstract/AbstractFacilityEvent.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractFacilityEvent.1.0.0](../../Generated/abstract/AbstractFacilityEvent.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractFacilityEvent.1.0.0.json](../../Authoring/abstract/AbstractFacilityEvent.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractFacilityEvent.1.0.0.json](../../Generated/abstract/AbstractFacilityEvent.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -26,7 +26,7 @@ A significant occurrence in the life of a facility, which often changes its stat
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityEvents | many (as array) |
+| Included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityEvents[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
