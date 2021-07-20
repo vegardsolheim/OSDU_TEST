@@ -5067,6 +5067,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:UnitOfMeasureConfiguration",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "UnitOfMeasureConfiguration",
+        "Description": "A UnitOfMeasure configuration allowing to associate preferred units and default units to specific UnitQuantity values. UnitQuantity provides the full list of units, UnitOfMeasureConfiguration scopes the lists to a domain's/app's/user's requirements.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/UnitOfMeasureConfiguration.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:UnitQuantity",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
