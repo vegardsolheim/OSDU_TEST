@@ -21,7 +21,7 @@ package "AbstractActivityParameter.1.0.0 Entity" <<rectangle>>
 abstract class "AbstractActivityParameter" <<abstract>>
    note top of "AbstractActivityParameter" : Class evaluated\nin this E-R diagram
    class "any-group-type/AnyObject" <<any-group-type>>
-   "AbstractActivityParameter" --> "*" "any-group-type/AnyObject" : "Keys.ObjectParameterKey"
+   "AbstractActivityParameter" --> "*" "any-group-type/AnyObject" : "Keys[].ObjectParameterKey"
    "AbstractActivityParameter" --> "1" "any-group-type/AnyObject" : "DataObjectParameter"
    class "ParameterKind" <<reference-data>>
    "AbstractActivityParameter" --> "1" "ParameterKind" : "ParameterKindID"
