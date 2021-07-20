@@ -93,6 +93,20 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--Basin:1.0.0](master-data/Basin.1.0.0.md)|data.BasinNameAliases[]|object (default)|Deprecated|
 |&rarr; [osdu:wks:master-data--Collection:1.0.0](master-data/Collection.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Collection:1.0.0](master-data/Collection.1.0.0.md)|data.GeoContexts[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:0.2.0](master-data/ConnectedSourceDataJob.0.2.0.md)|data.NameAliases[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:0.2.0](master-data/ConnectedSourceDataJob.0.2.0.md)|data.GeoContexts[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:0.2.0](master-data/ConnectedSourceDataJob.0.2.0.md)|data.Workflows[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:0.2.0](master-data/ConnectedSourceDataJob.0.2.0.md)|data.Workflows[].Parameters[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.0.0](master-data/ConnectedSourceDataJob.1.0.0.md)|data.NameAliases[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.0.0](master-data/ConnectedSourceDataJob.1.0.0.md)|data.GeoContexts[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.0.0](master-data/ConnectedSourceDataJob.1.0.0.md)|data.Workflows[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.0.0](master-data/ConnectedSourceDataJob.1.0.0.md)|data.Workflows[].Parameters[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:0.2.0](master-data/ConnectedSourceRegistryEntry.0.2.0.md)|data.NameAliases[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:0.2.0](master-data/ConnectedSourceRegistryEntry.0.2.0.md)|data.GeoContexts[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:0.2.0](master-data/ConnectedSourceRegistryEntry.0.2.0.md)|data.ServiceAccounts[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0](master-data/ConnectedSourceRegistryEntry.1.0.0.md)|data.NameAliases[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0](master-data/ConnectedSourceRegistryEntry.1.0.0.md)|data.GeoContexts[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0](master-data/ConnectedSourceRegistryEntry.1.0.0.md)|data.SecuritySchemes[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Field:1.0.0](master-data/Field.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Field:1.0.0](master-data/Field.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Field:1.0.0](master-data/Field.1.0.0.md)|data.FieldNameAliases[]|object (default)|Deprecated|
@@ -169,12 +183,15 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--AnisotropyType:1.0.0](reference-data/AnisotropyType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--ArtefactRole:1.0.0](reference-data/ArtefactRole.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--ArtificialLiftType:1.0.0](reference-data/ArtificialLiftType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--AuthorizationType:1.0.0](reference-data/AuthorizationType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--AzimuthReferenceType:1.0.0](reference-data/AzimuthReferenceType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--BasinType:1.0.0](reference-data/BasinType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--BinGridDefinitionMethodType:1.0.0](reference-data/BinGridDefinitionMethodType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--CalculationMethodType:1.0.0](reference-data/CalculationMethodType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--CollectionPurpose:1.0.0](reference-data/CollectionPurpose.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--CompressionMethodType:1.0.0](reference-data/CompressionMethodType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--ConnectedDataSourceType:1.0.0](reference-data/ConnectedDataSourceType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--ContactRoleType:1.0.0](reference-data/ContactRoleType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--ContractorType:1.0.0](reference-data/ContractorType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md)|data.Usages[]|object (default)|-|
@@ -209,6 +226,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--LogType:1.0.0](reference-data/LogType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--MarkerType:1.0.0](reference-data/MarkerType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--MaterialType:1.0.0](reference-data/MaterialType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--OAuth2FlowType:0.1.0](reference-data/OAuth2FlowType.0.1.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--OSDUJsonExtensions:1.0.0](reference-data/OSDUJsonExtensions.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--OSDURegion:1.0.0](reference-data/OSDURegion.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--ObjectiveType:1.0.0](reference-data/ObjectiveType.1.0.0.md)|data.NameAlias[]|flattened|-|
@@ -244,6 +262,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--ResourceSecurityClassification:1.0.0](reference-data/ResourceSecurityClassification.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--SchemaFormatType:1.0.0](reference-data/SchemaFormatType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--SectionType:1.0.0](reference-data/SectionType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--SecuritySchemeType:0.1.0](reference-data/SecuritySchemeType.0.1.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--SeismicAttributeType:1.0.0](reference-data/SeismicAttributeType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--SeismicBinGridType:1.0.0](reference-data/SeismicBinGridType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--SeismicDomainType:1.0.0](reference-data/SeismicDomainType.1.0.0.md)|data.NameAlias[]|flattened|-|

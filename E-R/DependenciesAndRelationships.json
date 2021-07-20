@@ -2053,7 +2053,7 @@
       },
       {
         "cardinality": "*",
-        "name": "Workflows.SourceTypeID",
+        "name": "Workflows[].SourceTypeID",
         "targetEntity": "ConnectedDataSourceType",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -2101,7 +2101,7 @@
       },
       {
         "cardinality": "*",
-        "name": "Workflows.SourceTypeID",
+        "name": "Workflows[].SourceTypeID",
         "targetEntity": "ConnectedDataSourceType",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -2140,14 +2140,14 @@
       },
       {
         "cardinality": "*",
-        "name": "AgreementIDs",
+        "name": "AgreementIDs[]",
         "targetEntity": "Agreement",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "ServiceAccounts.AuthorizationTypeID",
+        "name": "ServiceAccounts[].AuthorizationTypeID",
         "targetEntity": "AuthorizationType",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -2172,21 +2172,21 @@
       },
       {
         "cardinality": "*",
-        "name": "AgreementIDs",
+        "name": "AgreementIDs[]",
         "targetEntity": "Agreement",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "SecuritySchemes.Type",
+        "name": "SecuritySchemes[].Type",
         "targetEntity": "SecuritySchemeType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "SecuritySchemes.Flow",
+        "name": "SecuritySchemes[].Flow",
         "targetEntity": "OAuth2FlowType",
         "targetGroup": "reference-data",
         "type": "relation"

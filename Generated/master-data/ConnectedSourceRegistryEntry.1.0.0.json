@@ -325,7 +325,8 @@
           "required": [
             "Name",
             "SecuritySchemes"
-          ]
+          ],
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -333,7 +334,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }

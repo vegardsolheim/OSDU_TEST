@@ -32,6 +32,7 @@ Schema fragment holding properties common for all datasets.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Included by | [ConnectedSource.Generic.0.2.0](../dataset/ConnectedSource.Generic.0.2.0.md) | allOf | one |
 | Included by | [File.CompressedVectorHeaders.1.0.0](../dataset/File.CompressedVectorHeaders.1.0.0.md) | allOf | one |
 | Included by | [File.Generic.1.0.0](../dataset/File.Generic.1.0.0.md) | allOf | one |
 | Included by | [File.WITSML.1.0.0](../dataset/File.WITSML.1.0.0.md) | allOf | one |

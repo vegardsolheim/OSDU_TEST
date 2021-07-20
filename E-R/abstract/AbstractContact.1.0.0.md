@@ -6,8 +6,9 @@
 # Abstract Contact [Status: Accepted]
 An object with properties that describe a specific person or other point-of-contact (like an email distribution list) that is relevant in this context (like a given data set or business project). The contact specified may be either internal or external to the organisation (something denoted via the Organisation object that is referenced). Note that some properties contain personally identifiable information, so it might not be appropriate to populate all properties in all scenarios.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractContact:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractContact.1.0.0](../../Authoring/abstract/AbstractContact.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractContact.1.0.0](../../Generated/abstract/AbstractContact.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractContact.1.0.0.xlsx](../../Proposals/abstract/AbstractContact.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractContact.1.0.0.json](../../Authoring/abstract/AbstractContact.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractContact.1.0.0.json](../../Generated/abstract/AbstractContact.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
