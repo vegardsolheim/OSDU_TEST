@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# PlugType [Status: NOT APPROVED!]
-Missing description for PlugType
+# PlugType [Status: Accepted]
+Purpose of Cement Plug such as wellbore abandonment, sidetracking or kick-off
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PlugType:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED

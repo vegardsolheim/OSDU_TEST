@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--LithologyCode:1.0.0",
   "title": "LithologyCode",
-  "description": "Missing description for LithologyCode",
+  "description": "Code defining the type of lithology such as ANH for Anhydrite, BAS for Basalt, VOL for Volcanics",
   "type": "object",
   "properties": {
     "id": {
@@ -117,7 +117,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
     "osdu"

@@ -11,8 +11,6 @@ A single unit quantity class representing a superclass of mutually comparable qu
 * Link to &rarr; [Authoring Schema UnitQuantity.1.0.0.json](../../Authoring/reference-data/UnitQuantity.1.0.0.json)
 * Link to &rarr; [Generated Schema UnitQuantity.1.0.0.json](../../Generated/reference-data/UnitQuantity.1.0.0.json)
 * Link to &rarr; [Example Record UnitQuantity.1.0.0.json](../../Examples/reference-data/UnitQuantity.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: ](../../Examples/WorkedExamples/FrameOfReference/README.md)
-* Link to worked examples in context &rarr; [Topic: Consistent Application Context using UnitOfMeasureConfiguration](../../Examples/WorkedExamples/UnitOfMeasureConfiguration/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--RiskHierarchyLevel:1.0.0",
   "title": "RiskHierarchyLevel",
-  "description": "Missing description for RiskHierarchyLevel",
+  "description": "Area within organisation where risks will be most applicable, includes Well-level, Field-level, Region-level, Global-level",
   "type": "object",
   "properties": {
     "id": {
@@ -117,7 +117,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "FIXED",
   "x-osdu-governance-authorities": [
     "osdu"

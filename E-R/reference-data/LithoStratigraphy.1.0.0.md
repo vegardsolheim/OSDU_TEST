@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# LithoStratigraphy [Status: NOT APPROVED!]
-Missing description for LithoStratigraphy
+# LithoStratigraphy [Status: Accepted]
+Name of lithostratigraphy, regionally dependent
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LithoStratigraphy:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN

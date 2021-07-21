@@ -11,8 +11,6 @@ Used to describe any kind of coordinate reference system. The type is identified
 * Link to &rarr; [Authoring Schema CoordinateReferenceSystem.1.0.0.json](../../Authoring/reference-data/CoordinateReferenceSystem.1.0.0.json)
 * Link to &rarr; [Generated Schema CoordinateReferenceSystem.1.0.0.json](../../Generated/reference-data/CoordinateReferenceSystem.1.0.0.json)
 * Link to &rarr; [Example Record CoordinateReferenceSystem.1.0.0.json](../../Examples/reference-data/CoordinateReferenceSystem.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
-* Link to worked examples in context &rarr; [Topic: ](../../Examples/WorkedExamples/Geomatics/README.md)
 * Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

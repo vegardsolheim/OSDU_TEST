@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# WellActivityPhaseType [Status: NOT APPROVED!]
-Missing description for WellActivityPhaseType
+# WellActivityPhaseType [Status: Accepted]
+Key milestones in a well activity program, usually based on the major sections of the well or non well-related work
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellActivityPhaseType:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
@@ -78,7 +78,7 @@ Status: Authoring
 |Clean/Displace|Includes all activities associated with wellbore clean-out or displacing the well with completion fluid.|CLNDSP|OSDU|
 |Completion|All activities related to the running and installation of completions. Includes installing equipment, perforating, running sand face completion equipment, stimulating the well, running tubing, running upper and lower completion strings, running and installing equipment from the completion to the well head. |COMP|OSDU|
 |Conductor|Includes all activities performed in the conductor hole section|COND|OSDU|
-|Demobilise|Tasks associated with rigging down and demonbilising the rig/unit at the end of operations|DEMOB|OSDU|
+|Demobilise|Tasks associated with rigging down and demobilising the rig/unit at the end of operations|DEMOB|OSDU|
 |Intermediate|Includes all activities performed in the intermediate hole interval, including but not restricted to the time to pick up the next BHA, trip-in hole, drill-out cement, and float equipment, pressure test the formation, drill the section, case/line the section and cement the casing/liner.|INT|OSDU|
 |Intervention/Workover|Activities carried out on a well, or at the end of, its productive life that alters the state of the well or well geometry, provides well diagnostics, or manages the production of the well|INTERV|OSDU|
 |Location/Site Prep|The site preparation involves building clearing land for use by the rig, building access roads to the well site or well pad, construct infrastructure for water, water disposal, and electricity, dig and line all mud pits to prevent ground water or water table contamination, dig reserve pits for cutting storage (for eventual disposal), install rat hole and the mousehole.|LOC|OSDU|

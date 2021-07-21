@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# AdditiveType [Status: Pending]
-Missing description for AdditiveType
+# AdditiveType [Status: Accepted]
+Items added to cement slurry or cement spacers, washes and fluids
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AdditiveType:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED

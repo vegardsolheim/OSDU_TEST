@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# ContactRoleType [Status: Pending]
-Missing description for ContactRoleType
+# ContactRoleType [Status: Accepted]
+Role of the contact within the associated organisation, such as Account owner, Sales Representative, Technical Support, Project Manager, Party Chief, Client Representative, Senior Observer.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ContactRoleType:1.0.0`
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
@@ -63,6 +63,27 @@ Missing description for ContactRoleType
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for ContactRoleType.1.0.0
+
+
+Status: Authoring
+
+
+|Name|Code|
+|-----|-----|
+|Account Owner|AccountOwner|
+|Client Representative|ClientRepresentative|
+|Party Chief|PartyChief|
+|Project Manager|ProjectManager|
+|Sales Representative|SalesRepresentative|
+|Senior Observer|SeniorObserver|
+|Technical Support|TechnicalSupport|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

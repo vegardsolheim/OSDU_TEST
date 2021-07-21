@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--ReasonTripType:1.0.0",
   "title": "ReasonTripType",
-  "description": "Missing description for ReasonTripType",
+  "description": "BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Drill Stem Failure",
   "type": "object",
   "properties": {
     "id": {
@@ -117,7 +117,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
     "osdu"

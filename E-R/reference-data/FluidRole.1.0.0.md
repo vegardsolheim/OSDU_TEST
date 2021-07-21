@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# FluidRole [Status: NOT APPROVED!]
-Missing description for FluidRole
+# FluidRole [Status: Accepted]
+Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidRole:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN

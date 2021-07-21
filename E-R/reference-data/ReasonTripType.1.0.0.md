@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# ReasonTripType [Status: NOT APPROVED!]
-Missing description for ReasonTripType
+# ReasonTripType [Status: Accepted]
+BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Drill Stem Failure
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReasonTripType:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN

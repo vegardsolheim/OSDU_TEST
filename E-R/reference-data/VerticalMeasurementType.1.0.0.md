@@ -11,7 +11,6 @@ Used to describe the type of vertical measurements.
 * Link to &rarr; [Authoring Schema VerticalMeasurementType.1.0.0.json](../../Authoring/reference-data/VerticalMeasurementType.1.0.0.json)
 * Link to &rarr; [Generated Schema VerticalMeasurementType.1.0.0.json](../../Generated/reference-data/VerticalMeasurementType.1.0.0.json)
 * Link to &rarr; [Example Record VerticalMeasurementType.1.0.0.json](../../Examples/reference-data/VerticalMeasurementType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

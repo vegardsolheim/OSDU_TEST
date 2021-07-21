@@ -8,7 +8,6 @@ A geographic object which can be described by a set of points.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractSpatialLocation:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractSpatialLocation.1.0.0.json](../../Authoring/abstract/AbstractSpatialLocation.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractSpatialLocation.1.0.0.json](../../Generated/abstract/AbstractSpatialLocation.1.0.0.json)
-* Link to worked examples in context &rarr; [Topic: ](../../Examples/WorkedExamples/Geomatics/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

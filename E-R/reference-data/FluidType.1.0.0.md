@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# FluidType [Status: NOT APPROVED!]
-Missing description for FluidType
+# FluidType [Status: Accepted]
+Type of drilling or completions fluid
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidType:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED

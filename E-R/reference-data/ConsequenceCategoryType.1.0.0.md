@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# ConsequenceCategoryType [Status: Pending]
-Missing description for ConsequenceCategoryType
+# ConsequenceCategoryType [Status: Accepted]
+Consequence category of the risk for possible effects on Asset, Business & Reputation, Environment, Health & Safety…
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ConsequenceCategoryType:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN

@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# WellActivityProgramType [Status: NOT APPROVED!]
-Missing description for WellActivityProgramType
+# WellActivityProgramType [Status: Accepted]
+Type of well activity program. Can be "Primary" or "Contingency"
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellActivityProgramType:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN

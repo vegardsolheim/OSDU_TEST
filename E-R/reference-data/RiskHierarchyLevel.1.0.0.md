@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# RiskHierarchyLevel [Status: NOT APPROVED!]
-Missing description for RiskHierarchyLevel
+# RiskHierarchyLevel [Status: Accepted]
+Area within organisation where risks will be most applicable, includes Well-level, Field-level, Region-level, Global-level
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskHierarchyLevel:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED

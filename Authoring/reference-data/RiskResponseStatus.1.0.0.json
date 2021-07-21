@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
     "Energistics"
@@ -7,7 +7,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/RiskResponseStatus.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Risk Response Status",
-  "description": "Missing description for RiskResponseStatus",
+  "description": "Describes the status of the action such as In progress, done, cancelled\u2026",
   "type": "object",
   "allOf": [
     {

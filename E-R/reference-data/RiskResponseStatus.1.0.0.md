@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# RiskResponseStatus [Status: NOT APPROVED!]
-Missing description for RiskResponseStatus
+# RiskResponseStatus [Status: Accepted]
+Describes the status of the action such as In progress, done, cancelled…
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskResponseStatus:1.0.0`
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN

@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# LithologyCode [Status: NOT APPROVED!]
-Missing description for LithologyCode
+# LithologyCode [Status: Accepted]
+Code defining the type of lithology such as ANH for Anhydrite, BAS for Basalt, VOL for Volcanics
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LithologyCode:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN

@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# ChronoStratigraphy [Status: Pending]
-Missing description for ChronoStratigraphy
+# ChronoStratigraphy [Status: Accepted]
+Chronostratigraphic classification
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ChronoStratigraphy:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN

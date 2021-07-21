@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# FluidPropertyName [Status: NOT APPROVED!]
-Missing description for FluidPropertyName
+# FluidPropertyName [Status: Accepted]
+Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidPropertyName:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN

@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# TestType [Status: NOT APPROVED!]
-Missing description for TestType
+# TestType [Status: Accepted]
+Well Barrier Element test types
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TestType:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED

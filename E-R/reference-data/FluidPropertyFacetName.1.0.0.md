@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# FluidPropertyFacetName [Status: NOT APPROVED!]
-Missing description for FluidPropertyFacetName
+# FluidPropertyFacetName [Status: Accepted]
+Reference list of facet names, includes items such as such as  Minimum, Maximum  and Average
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidPropertyFacetName:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN

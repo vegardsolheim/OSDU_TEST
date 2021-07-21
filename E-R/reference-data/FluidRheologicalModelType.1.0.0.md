@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# FluidRheologicalModelType [Status: NOT APPROVED!]
-Missing description for FluidRheologicalModelType
+# FluidRheologicalModelType [Status: Accepted]
+Mathematical model used in cement calculations
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidRheologicalModelType:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED

@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# LithologyType [Status: NOT APPROVED!]
-Missing description for LithologyType
+# LithologyType [Status: Accepted]
+Geological description for the type of lithology
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LithologyType:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN

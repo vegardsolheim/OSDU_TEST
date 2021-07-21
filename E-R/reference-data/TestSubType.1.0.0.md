@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# TestSubType [Status: NOT APPROVED!]
-Missing description for TestSubType
+# TestSubType [Status: Accepted]
+Well Barrier Element test sub-types for the barrier component being tested such as Subsea BOP interval test, Surface BOP test, Surface PCE test, Wireline PCE Test
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TestSubType:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
