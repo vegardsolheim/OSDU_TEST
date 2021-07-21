@@ -1,0 +1,180 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ContactRoleType:AccountOwner",
+      "kind": "osdu:wks:reference-data--ContactRoleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Account Owner",
+        "Code": "AccountOwner",
+        "Source": "Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 56d99522."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ContactRoleType:SalesRepresentative",
+      "kind": "osdu:wks:reference-data--ContactRoleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sales Representative",
+        "Code": "SalesRepresentative",
+        "Source": "Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 56d99522."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ContactRoleType:TechnicalSupport",
+      "kind": "osdu:wks:reference-data--ContactRoleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Technical Support",
+        "Code": "TechnicalSupport",
+        "Source": "Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 56d99522."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ContactRoleType:ProjectManager",
+      "kind": "osdu:wks:reference-data--ContactRoleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Project Manager",
+        "Code": "ProjectManager",
+        "Source": "Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 56d99522."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ContactRoleType:PartyChief",
+      "kind": "osdu:wks:reference-data--ContactRoleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Party Chief",
+        "Code": "PartyChief",
+        "Source": "Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 56d99522."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ContactRoleType:ClientRepresentative",
+      "kind": "osdu:wks:reference-data--ContactRoleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Client Representative",
+        "Code": "ClientRepresentative",
+        "Source": "Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 56d99522."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ContactRoleType:SeniorObserver",
+      "kind": "osdu:wks:reference-data--ContactRoleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Senior Observer",
+        "Code": "SeniorObserver",
+        "Source": "Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 56d99522."
+      }
+    }
+  ]
+}
