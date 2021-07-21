@@ -92,25 +92,6 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for CollectionPurpose.1.0.0
-
-
-Status: Published
-
-
-|Name|Description|Code|AttributionAuthority|AttributionPublication|
-|-----|-----|-----|-----|-----|
-|Folder|A collection which a human being has created to arbitrarily differentiate some data especially in a UI tree view of its data.|Folder|Energistics|From RESQML 2.2 Data Exchange format|
-|Project |A Project generally contains one to multiple collections. A Project is often the highest hierarchical level of collections.|Project |OSDU|-|
-|Realization|A collection of members within a case representing a given parameter combination.|Realization|Energistics|From RESQML 2.2 Data Exchange format|
-|Scenario|A collection containing members of scenario, which is a group of realizations, often based on multiple hypothesis. A scenario may be modelled all the way to one or multiple cases (that differ in the values drawn from the same statistical distributions of parameters). |Scenario|Energistics|From RESQML 2.2 Data Exchange format|
-|Study|A collection containing members of a same analysis context.|Study|Energistics|From RESQML 2.2 Data Exchange format|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # CollectionPurpose.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

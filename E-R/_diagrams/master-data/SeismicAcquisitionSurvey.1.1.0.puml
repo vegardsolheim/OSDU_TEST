@@ -31,9 +31,9 @@ class "SeismicAcquisitionSurvey" <<master-data>>
    class "Organisation" <<master-data>>
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
    "Organisation" *-- "1" "AbstractMaster" : "allOf"
-   "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases"
+   "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases[]"
    abstract class "AbstractGeoContext" <<abstract>>
-   "AbstractMaster" *-- "*" "AbstractGeoContext" : "GeoContexts"
+   "AbstractMaster" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
    abstract class "AbstractGeoPoliticalContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
    class "GeoPoliticalEntity" <<master-data>>
@@ -51,7 +51,7 @@ class "SeismicAcquisitionSurvey" <<master-data>>
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    class "CoordinateTransformation" <<reference-data>>
    "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
-   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations.TransformationID"
+   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations[].TransformationID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
@@ -65,34 +65,34 @@ class "SeismicAcquisitionSurvey" <<master-data>>
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    abstract class "AbstractFeatureCollection" <<abstract>>
    "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases"
+   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases[]"
    "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
    abstract class "AbstractGeoBasinContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
    class "Basin" <<master-data>>
    "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
    "Basin" *-- "1" "AbstractMaster" : "allOf"
-   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAliases"
+   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAliases[]"
    "Basin" --> "1" "Basin" : "ParentBasinID"
    abstract class "AbstractGeoFieldContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
    class "Field" <<master-data>>
    "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
    "Field" *-- "1" "AbstractMaster" : "allOf"
-   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAliases"
+   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAliases[]"
    abstract class "AbstractGeoPlayContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
    class "Play" <<master-data>>
    "AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
    "Play" *-- "1" "AbstractMaster" : "allOf"
-   "Play" *-- "*" "AbstractAliasNames" : "PlayNameAliases"
+   "Play" *-- "*" "AbstractAliasNames" : "PlayNameAliases[]"
    abstract class "AbstractGeoProspectContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
    class "Prospect" <<master-data>>
    "AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
-   "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases"
-   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases"
+   "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
+   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
    abstract class "AbstractGeoContext" <<abstract>>
    abstract class "AbstractGeoPoliticalContext" <<abstract>>
    abstract class "AbstractGeoBasinContext" <<abstract>>
@@ -104,25 +104,25 @@ class "SeismicAcquisitionSurvey" <<master-data>>
    abstract class "AbstractFeatureCollection" <<abstract>>
    abstract class "AbstractProject" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
-   "AbstractProject" *-- "*" "AbstractAliasNames" : "ProjectNames"
+   "AbstractProject" *-- "*" "AbstractAliasNames" : "ProjectNames[]"
    class "Currency" <<reference-data>>
-   "AbstractProject" --> "*" "Currency" : "FundsAuthorizations.CurrencyID"
+   "AbstractProject" --> "*" "Currency" : "FundsAuthorizations[].CurrencyID"
    class "Agreement" <<master-data>>
-   "AbstractProject" --> "*" "Agreement" : "ContractIDs"
+   "AbstractProject" --> "*" "Agreement" : "ContractIDs[]"
    "Agreement" *-- "1" "AbstractMaster" : "allOf"
    "Agreement" --> "1" "Agreement" : "AgreementParentID"
-   "Agreement" --> "*" "Organisation" : "Counterparties"
+   "Agreement" --> "*" "Organisation" : "Counterparties[]"
    class "any-group-type/AnyObject" <<any-group-type>>
-   "Agreement" --> "*" "any-group-type/AnyObject" : "RestrictedResources.ResourceID"
+   "Agreement" --> "*" "any-group-type/AnyObject" : "RestrictedResources[].ResourceID"
    "AbstractProject" --> "1" "Organisation" : "Operator"
-   "AbstractProject" --> "*" "Organisation" : "Contractors.ContractorOrganisationID"
-   "AbstractProject" --> "*" "Organisation" : "Personnel.CompanyOrganisationID"
+   "AbstractProject" --> "*" "Organisation" : "Contractors[].ContractorOrganisationID"
+   "AbstractProject" --> "*" "Organisation" : "Personnel[].CompanyOrganisationID"
    class "ProjectRole" <<reference-data>>
-   "AbstractProject" --> "*" "ProjectRole" : "Personnel.ProjectRoleID"
-   "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecifications.UnitOfMeasureID"
+   "AbstractProject" --> "*" "ProjectRole" : "Personnel[].ProjectRoleID"
+   "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecifications[].UnitOfMeasureID"
    abstract class "AbstractProjectActivity" <<abstract>>
    abstract class "AbstractActivityParameter" <<abstract>>
-   "AbstractActivityParameter" --> "*" "any-group-type/AnyObject" : "Keys.ObjectParameterKey"
+   "AbstractActivityParameter" --> "*" "any-group-type/AnyObject" : "Keys[].ObjectParameterKey"
    "AbstractActivityParameter" --> "1" "any-group-type/AnyObject" : "DataObjectParameter"
    class "ParameterKind" <<reference-data>>
    "AbstractActivityParameter" --> "1" "ParameterKind" : "ParameterKindID"
@@ -132,14 +132,14 @@ class "SeismicAcquisitionSurvey" <<master-data>>
    class "ActivityTemplate" <<master-data>>
    "AbstractProjectActivity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
    "ActivityTemplate" *-- "1" "AbstractMaster" : "allOf"
-   "ActivityTemplate" --> "*" "ParameterKind" : "Parameters.AllowedParameterKind"
-   "ActivityTemplate" *-- "*" "AbstractActivityParameter" : "Parameters.DefaultValue"
-   "ActivityTemplate" --> "*" "UnitQuantity" : "Parameters.UnitQuantityID"
+   "ActivityTemplate" --> "*" "ParameterKind" : "Parameters[].AllowedParameterKind"
+   "ActivityTemplate" *-- "*" "AbstractActivityParameter" : "Parameters[].DefaultValue"
+   "ActivityTemplate" --> "*" "UnitQuantity" : "Parameters[].UnitQuantityID"
    class "*Project*" <<master-data>>
    "AbstractProjectActivity" --> "1" "*Project*" : "ParentProjectID"
    class "*Survey*" <<master-data>>
    "AbstractProjectActivity" --> "1" "*Survey*" : "ParentProjectID"
-   "AbstractProjectActivity" *-- "*" "AbstractActivityParameter" : "Parameters"
+   "AbstractProjectActivity" *-- "*" "AbstractActivityParameter" : "Parameters[]"
    "SeismicAcquisitionSurvey" *-- "1" "AbstractMaster" : "allOf"
    "SeismicAcquisitionSurvey" *-- "1" "AbstractProject" : "allOf"
    "SeismicAcquisitionSurvey" *-- "1" "AbstractProjectActivity" : "allOf"

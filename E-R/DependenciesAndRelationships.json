@@ -4841,7 +4841,7 @@
       },
       {
         "cardinality": "*",
-        "name": "SeismicLineGeometries.SeismicLineGeometryID",
+        "name": "SeismicLineGeometries[].SeismicLineGeometryID",
         "targetEntity": "SeismicLineGeometry",
         "targetGroup": "work-product-component",
         "type": "relation"
@@ -5059,14 +5059,14 @@
       },
       {
         "cardinality": "*",
-        "name": "SourceConfigurations.EnergySourceTypeID",
+        "name": "SourceConfigurations[].EnergySourceTypeID",
         "targetEntity": "SeismicEnergySourceType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "ReceiverConfigurations.ReceiverTypeID",
+        "name": "ReceiverConfigurations[].ReceiverTypeID",
         "targetEntity": "SeismicReceiverType",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -5672,7 +5672,7 @@
       },
       {
         "cardinality": "*",
-        "name": "SeismicAcquisitionSurveys",
+        "name": "SeismicAcquisitionSurveys[]",
         "targetEntity": "SeismicAcquisitionSurvey",
         "targetGroup": "master-data",
         "type": "relation"
@@ -6092,7 +6092,7 @@
       },
       {
         "cardinality": "*",
-        "name": "ProcessingParameters.ProcessingParameterTypeID",
+        "name": "ProcessingParameters[].ProcessingParameterTypeID",
         "targetEntity": "ProcessingParameterType",
         "targetGroup": "reference-data",
         "type": "relation"

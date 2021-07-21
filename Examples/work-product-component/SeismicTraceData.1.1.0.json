@@ -472,7 +472,7 @@
         "Maximum": 12345.6
       }
     ],
-    "SortOrderID": "namespace:reference-data--SeismicTraceSortOrder:CMP.Offset:",
+    "SortOrderID": "namespace:reference-data--SeismicTraceSortOrder:CMP_AbsoluteOffset:",
     "GatherTypeID": "namespace:reference-data--SeismicGatherType:CommonShot:",
     "ExtensionProperties": {}
   }

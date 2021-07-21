@@ -205,6 +205,7 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
+    "ProjectID": "Example External Project Identifier",
     "ProjectName": "Example ProjectName",
     "Purpose": "Example Purpose",
     "ProjectBeginDate": "2020-02-13T09:13:15.55Z",
@@ -254,8 +255,32 @@
         "ProjectStateTypeID": "namespace:reference-data--ProjectStateType:Prop:"
       }
     ],
+    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:SomeUniqueActivityTemplateID:",
+    "ParentProjectID": "namespace:master-data--AnySurvey:SomeUniqueAnySurveyID:",
+    "Parameters": [
+      {
+        "Title": "Example Title",
+        "Index": 2,
+        "Selection": "Example Selection",
+        "Keys": [
+          {
+            "ObjectParameterKey": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
+            "TimeIndexParameterKey": "Example Time Index Parameter Key",
+            "ParameterKey": "Example Internal Parameter Key"
+          }
+        ],
+        "DataObjectParameter": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
+        "DataQuantityParameter": 12345.6,
+        "IntegerQuantityParameter": 2,
+        "StringParameter": "Example String Parameter",
+        "TimeIndexParameter": "Example Time Index Parameter",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Integer:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m:"
+      }
+    ],
     "SeismicGeometryTypeID": "namespace:reference-data--SeismicGeometryType:Borehole:",
-    "AcquisitionTypeID": "namespace:reference-data--SeismicAcquisitionType:Conventional:",
+    "AcquisitionTypeID": "namespace:reference-data--SeismicAcquisitionType:Marine2D:",
     "OperatingEnvironmentID": "namespace:reference-data--OperatingEnvironment:Onshore:",
     "AreaCalculated": 12345.6,
     "AreaNominal": 12345.6,

@@ -150,7 +150,7 @@
       "namespace:work-product-component--SeismicHorizon:aff9a086-3da6-53c0-baef-222c2273a040:"
     ],
     "Description": "Example Description",
-    "PurposeID": "namespace:reference-data--CollectionPurpose:Project:",
+    "PurposeID": "namespace:reference-data--CollectionPurpose:SomeUniqueCollectionPurposeID:",
     "ParentCollectionID": "namespace:master-data--Collection:SomeUniqueCollectionID:",
     "HomogeneousMemberKind": "osdu:wks:work-product-component--SeismicHorizon",
     "Author": "Example Author",
