@@ -508,7 +508,7 @@
             "Name": "Oil and gas exploration and production."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2021-03-18T00:00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -707,9 +707,9 @@
               "Code": 2601
             },
             "BoundingBoxEastBoundLongitude": 38.0,
-            "BoundingBoxNorthBoundLatitude": 84.722623821813,
+            "BoundingBoxNorthBoundLatitude": 84.73,
             "BoundingBoxSouthBoundLatitude": 62.0,
-            "BoundingBoxWestBoundLongitude": -3.3437137437567,
+            "BoundingBoxWestBoundLongitude": -3.35,
             "Name": "Norway - offshore north of 62\u00b0N; Svalbard"
           },
           "Name": "Norway - offshore north of 62\u00b0N; Svalbard",
@@ -750,9 +750,9 @@
                 "Code": 2601
               },
               "BoundingBoxEastBoundLongitude": 38.0,
-              "BoundingBoxNorthBoundLatitude": 84.722623821813,
+              "BoundingBoxNorthBoundLatitude": 84.73,
               "BoundingBoxSouthBoundLatitude": 62.0,
-              "BoundingBoxWestBoundLongitude": -3.3437137437567,
+              "BoundingBoxWestBoundLongitude": -3.35,
               "Name": "Norway - offshore north of 62\u00b0N; Svalbard"
             },
             "Name": "Norway - offshore north of 62\u00b0N; Svalbard",
