@@ -6,9 +6,9 @@
 # GenericWorkProductComponent 
 An auto-generated placeholder schema representing work-product-component group-type records in data loading/ingestion/creation manifests. Do not use this kind for actual records.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0`
-* Link to &rarr; [Authoring Schema GenericWorkProductComponent.1.0.0](../../Authoring/manifest/GenericWorkProductComponent.1.0.0.json)
-* Link to &rarr; [Generated Schema GenericWorkProductComponent.1.0.0](../../Generated/manifest/GenericWorkProductComponent.1.0.0.json)
-* Link to &rarr; [Example Record GenericWorkProductComponent.1.0.0](../../Examples/manifest/GenericWorkProductComponent.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema GenericWorkProductComponent.1.0.0.json](../../Authoring/manifest/GenericWorkProductComponent.1.0.0.json)
+* Link to &rarr; [Generated Schema GenericWorkProductComponent.1.0.0.json](../../Generated/manifest/GenericWorkProductComponent.1.0.0.json)
+* Link to &rarr; [Example Record GenericWorkProductComponent.1.0.0.json](../../Examples/manifest/GenericWorkProductComponent.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -39,11 +39,19 @@ An auto-generated placeholder schema representing work-product-component group-t
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GenericWorkProductComponent Data Properties (Version 1.0.0)
+## Table of GenericWorkProductComponent Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of GenericWorkProductComponent Data Properties, Section AbstractWPCGroupType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_AbstractWPCGroupType_|_Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Datasets[]| |string|optional|Datasets|The SRN which identifies this OSDU File resource.|<code>^(surrogate-key:.+&#124;[\w\-\.]+:dataset\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*)$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.Artefacts[]_| |_object_|_optional_|_Artefacts_|_An array of Artefacts - each artefact has a Role, Resource tuple. An artefact is distinct from the file, in the sense certain valuable information is generated during loading process (Artefact generation process). Examples include retrieving location data, performing an OCR which may result in the generation of artefacts which need to be preserved distinctly_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -60,7 +68,7 @@ An auto-generated placeholder schema representing work-product-component group-t
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | WorkProductComponents | many (as array) |
+| Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | WorkProductComponents[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

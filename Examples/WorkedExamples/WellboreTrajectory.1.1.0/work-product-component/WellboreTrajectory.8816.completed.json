@@ -1,0 +1,207 @@
+{
+  "id": "partition_id:work-product-component--WellboreTrajectory:0362ff79-26c2-440f-98a7-7aad2305022b",
+  "kind": "osdu:wks:work-product-component--WellboreTrajectory:1.1.0",
+  "version": 1621076020029332,
+  "acl": {
+    "owners": [
+      "someone@company.com"
+    ],
+    "viewers": [
+      "someone@company.com"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ]
+  },
+  "ancestry": {
+    "parents": [
+      "partition_id:work-product-component--WellboreTrajectory:cdbb127d-2864-4913-af98-ac2d5a06d344:1621068020029332"
+    ]
+  },
+  "data": {
+    "ResourceSecurityClassification": "partition_id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "Name": "8816.completed.csv",
+    "Description": "Wellbore Trajectory completed.",
+    "LineageAssertions": [
+      {
+        "ID": "partition_id:work-product-component--WellboreTrajectory:cdbb127d-2864-4913-af98-ac2d5a06d344:1621068020029332",
+        "LineageRelationshipType": "partition_id:reference-data--LineageRelationshipType:Direct:"
+      },
+      {
+        "ID": "partition_id:master-data--Well:8816:1621065020029332",
+        "LineageRelationshipType": "partition_id:reference-data--LineageRelationshipType:Reference:"
+      },
+      {
+        "ID": "partition-id:master-data--Wellbore:8816:1621059020029332",
+        "LineageRelationshipType": "partition_id:reference-data--LineageRelationshipType:Reference:"
+      }
+    ],
+    "Datasets": [
+      "partition_id:dataset--File.Generic.CSV:77a75f58-ea1d-4f90-a4ba-e93004f81e33:"
+    ],
+    "Artefacts": [
+      {
+        "RoleID": "partition_id:reference-data--ArtefactRole:ConvertedContent:",
+        "ResourceKind": "osdu:wks:dataset--File.Generic.GeoJSON:1.0.0",
+        "ResourceID": "partition_id:dataset--File.Generic.GeoJSON:ed47e511-0150-441d-b21a-c7c3fdab33bc:"
+      },
+      {
+        "RoleID": "partition_id:reference-data--ArtefactRole:ConvertedContent:",
+        "ResourceKind": "osdu:wks:dataset--File.Generic.GeoJSON:1.0.0",
+        "ResourceID": "partition_id:dataset--File.Generic.GeoJSON:6023513a-c5e0-498d-bafa-b77f476c2503:"
+      }
+    ],
+    "WellboreID": "partition-id:master-data--Wellbore:8816:",
+    "TopDepthMeasuredDepth": 22.0,
+    "BaseDepthMeasuredDepth": 2790.0,
+    "AzimuthReferenceType": "partition_id:reference-data--AzimuthReferenceType:GridNorth:",
+    "ProjectedCRSID": "partition_id:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23095001:",
+    "VerticalMeasurement": {
+      "VerticalMeasurementID": "Rotary Table",
+      "VerticalMeasurement": 42.51,
+      "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:RT:",
+      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
+      "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
+    },
+    "AvailableTrajectoryStationProperties": [
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:MD:",
+        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:m:",
+        "Name": "md"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:AzimuthGN:",
+        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "Name": "azimuthGN"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:AzimuthTN:",
+        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "Name": "azimuthTN"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:Inclination:",
+        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "Name": "inclination"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:DX-TN:",
+        "Name": "dxTN"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:DY-TN:",
+        "Name": "dyTN"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:X:",
+        "Name": "x"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:Y:",
+        "Name": "y"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:ElevationMSL:",
+        "Name": "z"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:Wgs84Longitude:",
+        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "Name": "wgs84Longitude"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:Wgs84Latitude:",
+        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "Name": "wgs84Latitude"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:DLS:",
+        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:1%2F30%20dega%2Fm:",
+        "Name": "dls"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:IsOriginal:",
+        "Name": "original"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:TVD:",
+        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:m:",
+        "Name": "dz"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:DX-GN:",
+        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:m:",
+        "Name": "DX-GN"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:DY-GN:",
+        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:m:",
+        "Name": "DY-GN"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:TVDSS:",
+        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:m:",
+        "Name": "TVDSS"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:Wgs84DeltaLatitude:",
+        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "Name": "Wgs84DeltaLatitude"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:Wgs84DeltaLongitude:",
+        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "Name": "Wgs84DeltaLongitude"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:ClosureDistancePrj:",
+        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:m:",
+        "Name": "ClosureDistanceProjected"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:ClosureDistanceDirectionPrj:",
+        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "Name": "ClosureDistanceDirectionProjected"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:ClosureDistanceTrueNorth:",
+        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:m:",
+        "Name": "ClosureDistanceTrueNorth"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:ClosureDistanceDirectionTN:",
+        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "Name": "ClosureDistanceDirectionTrueNorth"
+      }
+    ],
+    "AppliedOperations": [
+      "derived TN from GN azimuth by grid convergence 359.865323",
+      "Using SLB Drilling's trajectory computation engine",
+      "Performed trajectory calculation for each of the 117 input survey station.",
+      "computation method: AzimuthalEquidistant",
+      "conversion from 'Azimuthal Equidistant Lng=4.83209241;Lat=53.33031266' to 'GCS_European_1950'",
+      "conversion from 'GCS_European_1950' to 'ED_1950_TM_5_NE'",
+      "to WGS 84: conversion from ED_1950_TM_5_NE to GCS_European_1950; 117 points converted",
+      "to WGS 84: transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_1; 117 points successfully transformed"
+    ]
+  },
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "TopDepthMeasuredDepth",
+        "BaseDepthMeasuredDepth",
+        "VerticalMeasurement.VerticalMeasurement"
+      ]
+    }
+  ]
+}

@@ -15,6 +15,7 @@ from Scripts.EntityDependencies import EntityDependencies
 from Scripts.ReferenceValueWorkbookReader import ReferenceValueWorkbookReader
 from Scripts.IndexerHintsReport import IndexerHintsReport
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
+from Scripts.ProposalInventory import ProposalInventory
 
 
 class Report(object):
@@ -104,18 +105,16 @@ class Report(object):
                                                               version))
         lines.append(' ')
         self.__add_table_header(lines, Report.COLUMN_HS)
-        prev = ''
         for item in all_properties:
-            cum_name = item[self.COLUMNS[self.CUM_NAME]]
-            parts = list()
-            for p in Report.COLUMNS:
-                parts.append(item[p])
-            if self.__data_block_begins(prev, cum_name):
+            if isinstance(item, str):  # new table
                 self.__back_to_overview(lines)
-                lines.append('\n## Table of {} Data Properties (Version {})\n'.format(title, version))
+                lines.append('\n## Table of {} Data Properties, Section {}\n'.format(title, item))
                 self.__add_table_header(lines, Report.COLUMN_HS)
-            lines.append(self.COL_SEP + self.COL_SEP.join(parts) + self.COL_SEP)
-            prev = cum_name
+            else:
+                parts = list()
+                for p in Report.COLUMNS:
+                    parts.append(item[p])
+                lines.append(self.COL_SEP + self.COL_SEP.join(parts) + self.COL_SEP)
 
         self.__reference_values(lines)
         self.__used_by_table(lines)
@@ -138,6 +137,16 @@ class Report(object):
 
     def __need_review_proposal(self) -> bool:
         return self.generate_review_proposal and self.generate_review_proposal in self.entity
+
+    @staticmethod
+    def __report_proposal(entity: str, path: str, md_path: str, lines: list):
+        folder = os.path.basename(os.path.dirname(path))
+        generated_schema = os.path.basename(path)
+        xls = ProposalInventory.get_proposal(folder, generated_schema)
+        if xls is not None:
+            proposal = pathlib.Path(os.path.relpath(xls, os.path.dirname(md_path))).as_posix()
+            lines.append('* Link to &rarr; [Proposal workbook {}{}]({})'.format(entity, Constants.EXCEL_EXTENSION,
+                                                                                proposal))
 
     def __report_side_car_info(self, schema: dict, lines: list):
         side_car = schema.get(Constants.X_SIDE_CAR)
@@ -216,15 +225,16 @@ class Report(object):
                 ref_obj_gt = os.path.basename(os.path.dirname(file_name))
         return ref_obj, ref_obj_ver, ref_obj_gt
 
-    def __report_type_meta(self, schema: dict) -> list:
+    @staticmethod
+    def __report_type_meta(schema: dict) -> list:
         lines = list()
-        catalog = self.workbook_reader.scanner.find_type_catalog_entry(self.kind)
-        if len(catalog) > 0:
-            lines.append('* Governance Authorities: {}'.format(', '.join(catalog.get('GovernanceAuthorities', []))))
-            ref_val = catalog.get('IsReferenceValueType', False)
-            if ref_val:
-                lines.append(
-                    '* Reference value type, governance model: {}'.format(catalog.get('GovernanceModel', 'Unknown')))
+        governance_model = Constants.get_governance_model(schema)
+        governance_authorities = Constants.get_governance_authorities(schema)
+        ref_val = Constants.is_schema_a_reference_data_type(schema)
+        if len(governance_authorities) > 0:
+            lines.append('* Governance Authorities: {}'.format(', '.join(governance_authorities)))
+        if ref_val:
+            lines.append('* Reference value type, governance model: {}'.format(governance_model))
         if Constants.X_SUPPORTED_FORMATS in schema:
             formats = Constants.formatted_comma_separated_list(schema)
             lines.append('* Supported formats: {}'.format(formats))
@@ -237,12 +247,6 @@ class Report(object):
         if len(schema_status) > 0:
             schema_status = '[Status: {}]'.format(schema_status)
         return title, schema_status
-
-    @staticmethod
-    def __data_block_begins(prev_cum_id: str, current_cum_id: str) -> bool:
-        p = prev_cum_id.replace('_', '', 1).replace('~~', '')
-        c = current_cum_id.replace('_', '', 1).replace('~~', '')
-        return not p.startswith(Constants.SYS_DATA) and c.startswith(Constants.SYS_DATA)
 
     @staticmethod
     def __add_table_header(lines, headers):
@@ -376,6 +380,8 @@ class Report(object):
 
     def __is_worth_it(self, schema: dict) -> bool:
         title = schema.get(Constants.TITLE)
+        if isinstance(title, str) and title == Constants.EXTENSION_PROPERTIES:
+            title = None  # ignore ExtensionProperties
         description = schema.get(Constants.DESCRIPTION, '')
         # -------description not empty----- title not empty ------------- description in context not empty
         worth_it = len(description) > 0 or title is not None or len(self.__description_in_context_cleaned()) > 0
@@ -404,7 +410,19 @@ class Report(object):
                             parts.append(pt)
                         parts.append(what_of)
                         pt = '{}[{}]'.format(' '.join(parts), str(i))
+                    self.__add_table_break_if_necessary(all_properties, cumulative_name, item)
                     self.__process_schema(item, cumulative_name, all_properties, pt, required=required)
+
+    @staticmethod
+    def __add_table_break_if_necessary(all_properties: list, cumulative_name: str, schema):
+        if isinstance(schema, dict):
+            d_ref = schema.get(Constants.D_REF)
+            title = schema.get(Constants.TITLE)
+            if cumulative_name == Constants.SYS_DATA:
+                if d_ref is not None:
+                    title = '.'.join(d_ref.split('/')[-1].split('.')[:-4])
+                if title is not None:
+                    all_properties.append(title)
 
     def __process_schema_type(self, all_properties, cumulative_name, parent_schema, parent_type, required, schema):
         typ = schema.get(Constants.TYPE, None)
@@ -737,11 +755,14 @@ class Report(object):
         authoring = Report.__get_authoring_schema(path, md_path)
         generated = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
         example_p = Report.__get_example_record_path(path, md_path)
-        lines.append('* Link to &rarr; [Authoring Schema {}]({})'.format(entity, authoring))
-        lines.append('* Link to &rarr; [Generated Schema {}]({})'.format(entity, generated))
+        Report.__report_proposal(entity, path, md_path, lines)
+        lines.append('* Link to &rarr; [Authoring Schema {}{}]({})'.format(entity, Constants.JSON_EXTENSION, authoring))
+        lines.append('* Link to &rarr; [Generated Schema {}{}]({})'.format(entity, Constants.JSON_EXTENSION, generated))
         if example_p is not None:
-            lines.append('* Link to &rarr; [Example Record {}]({}) **Note:** this is auto-generated and '
-                         'not intended to be meaningful from a domain perspective.'.format(entity, example_p))
+            lines.append('* Link to &rarr; [Example Record {}{}]({}) **Note:** this is auto-generated and '
+                         'not intended to be meaningful from a domain perspective.'.format(entity,
+                                                                                           Constants.JSON_EXTENSION,
+                                                                                           example_p))
         wex = WorkedExamples.get_worked_examples(kind, md_path)
         lines.extend(wex)
 

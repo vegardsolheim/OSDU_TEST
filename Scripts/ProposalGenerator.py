@@ -138,7 +138,7 @@ class ProposalGenerator(object):
         result = False
         if isinstance(schema, dict):
             properties = schema.get(Constants.PROPERTIES, dict())
-            e_prp = properties.get('ExtensionProperties', dict())
+            e_prp = properties.get(Constants.EXTENSION_PROPERTIES, dict())
             result = len(properties) == 1 and schema.get(Constants.TYPE) == Constants.OBJECT and e_prp.get(
                 Constants.TYPE) == Constants.OBJECT
         return result

@@ -6,8 +6,8 @@
 # AbstractProject 
 A Project is a business activity that consumes financial and human resources and produces (digital) work products.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractProject:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractProject.1.0.0](../../Authoring/abstract/AbstractProject.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractProject.1.0.0](../../Generated/abstract/AbstractProject.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractProject.1.0.0.json](../../Authoring/abstract/AbstractProject.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractProject.1.0.0.json](../../Generated/abstract/AbstractProject.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -15,7 +15,7 @@ A Project is a business activity that consumes financial and human resources and
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|~~ProjectID~~| |~~string~~|~~optional~~|~~Project Id~~|~~DEPRECATED: replaced by system property 'id'. A system-specified unique identifier of a Project.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+|ProjectID| |string|optional|External Project Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |ProjectName| |string|optional|Project Name|The common or preferred name of a Project.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|0|(No example)|
 |~~_ProjectNames[]_~~|~~_[AbstractAliasNames.1.0.0](AbstractAliasNames.1.0.0.md)_~~|~~_object_~~|~~_optional_~~|~~_AbstractAliasNames_~~|~~_DEPRECATED: please use data.NameAliases. The history of Project names, codes, and other business identifiers. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._~~|~~_(No pattern)_~~|~~_(No format)_~~|~~_(No frame of reference)_~~|~~_object (default)_~~|~~_(Not derived)_~~|~~_(No natural key)_~~|~~_(No example)_~~|
 |~~ProjectNames[].AliasName~~|~~[AbstractAliasNames.1.0.0](AbstractAliasNames.1.0.0.md)~~|~~string~~|~~optional~~|~~Alias Name~~|~~Alternative Name value of defined name type for an object.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|

@@ -88,7 +88,7 @@ class ErAnalyzer(object):
     @staticmethod
     def __generate_plant_uml_png():
         j_path = os.path.join('_jar', 'plantuml.jar')
-        command = 'java -jar {} -DPLANTUML_LIMIT_SIZE=8192 "{}/{}/*/*.puml"'.format(j_path, Constants.ER_FOLDER[0],
+        command = 'java -jar "{}" -DPLANTUML_LIMIT_SIZE=8192 "{}/{}/*/*.puml"'.format(j_path, Constants.ER_FOLDER[0],
                                                                                     Constants.DIAGRAMS_FOLDER)
         print('Creating image files with command {}'.format(command))
         result = []

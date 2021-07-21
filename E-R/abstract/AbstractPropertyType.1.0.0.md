@@ -6,8 +6,9 @@
 # AbstractPropertyType [Status: Accepted]
 A nested object holding the relationship to a PropertyType by id (uuid) and a derived, human-readable name.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractPropertyType:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractPropertyType.1.0.0](../../Authoring/abstract/AbstractPropertyType.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractPropertyType.1.0.0](../../Generated/abstract/AbstractPropertyType.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractPropertyType.1.0.0.xlsx](../../Proposals/abstract/AbstractPropertyType.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractPropertyType.1.0.0.json](../../Authoring/abstract/AbstractPropertyType.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractPropertyType.1.0.0.json](../../Generated/abstract/AbstractPropertyType.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -25,7 +26,9 @@ A nested object holding the relationship to a PropertyType by id (uuid) and a de
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | Parameters.PropertyType | many (as array) |
+| Included by | [AbstractReferencePropertyType.1.0.0](AbstractReferencePropertyType.1.0.0.md) | PropertyType | one |
+| Included by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | Parameters[].PropertyType | many (as array) |
+| Included by | [UnitOfMeasureConfiguration.1.0.0](../reference-data/UnitOfMeasureConfiguration.1.0.0.md) | Configurations[].PropertyType | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

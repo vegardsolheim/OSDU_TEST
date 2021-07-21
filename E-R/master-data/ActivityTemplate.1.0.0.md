@@ -7,9 +7,10 @@
 Description of one type of activity.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ActivityTemplate:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema ActivityTemplate.1.0.0](../../Authoring/master-data/ActivityTemplate.1.0.0.json)
-* Link to &rarr; [Generated Schema ActivityTemplate.1.0.0](../../Generated/master-data/ActivityTemplate.1.0.0.json)
-* Link to &rarr; [Example Record ActivityTemplate.1.0.0](../../Examples/master-data/ActivityTemplate.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook ActivityTemplate.1.0.0.xlsx](../../Proposals/master-data/ActivityTemplate.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema ActivityTemplate.1.0.0.json](../../Authoring/master-data/ActivityTemplate.1.0.0.json)
+* Link to &rarr; [Generated Schema ActivityTemplate.1.0.0.json](../../Generated/master-data/ActivityTemplate.1.0.0.json)
+* Link to &rarr; [Example Record ActivityTemplate.1.0.0.json](../../Examples/master-data/ActivityTemplate.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Worked Examples, Activity](../../Examples/WorkedExamples/Activity/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -41,11 +42,19 @@ Description of one type of activity.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ActivityTemplate Data Properties (Version 1.0.0)
+## Table of ActivityTemplate Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of ActivityTemplate Data Properties, Section AbstractMaster
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractMaster.1.0.0](../abstract/AbstractMaster.1.0.0.md)_|_object_|_optional_|_Abstract Master_|_Properties shared with all master-data schema instances._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.NameAliases[]_|_[AbstractMaster.1.0.0](../abstract/AbstractMaster.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this master data is/has been known (it should include all the identifiers). Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAliases[].AliasName|[AbstractMaster.1.0.0](../abstract/AbstractMaster.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -81,6 +90,15 @@ Description of one type of activity.
 |data.SpatialLocation.SpatialParameterTypeID &rarr; [SpatialParameterType](../reference-data/SpatialParameterType.1.0.0.md)|[AbstractMaster.1.0.0](../abstract/AbstractMaster.1.0.0.md) [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md)|string|optional|Spatial Parameter Type Id|A type of spatial representation of an object, often general (e.g. an Outline, which could be applied to Field, Reservoir, Facility, etc.) or sometimes specific (e.g. Onshore Outline, State Offshore Outline, Federal Offshore Outline, 3 spatial representations that may be used by Countries).|<code>^[\w\-\.]+:reference-data\-\-SpatialParameterType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SpatialParameterType](../reference-data/SpatialParameterType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SpatialLocation.SpatialGeometryTypeID &rarr; [SpatialGeometryType](../reference-data/SpatialGeometryType.1.0.0.md)|[AbstractMaster.1.0.0](../abstract/AbstractMaster.1.0.0.md) [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md)|string|optional|Spatial Geometry Type Id|Indicates the expected look of the SpatialParameterType, e.g. Point, MultiPoint, LineString, MultiLineString, Polygon, MultiPolygon. The value constrains the type of geometries in the GeoJSON Wgs84Coordinates and AsIngestedCoordinates.|<code>^[\w\-\.]+:reference-data\-\-SpatialGeometryType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SpatialGeometryType](../reference-data/SpatialGeometryType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VersionCreationReason|[AbstractMaster.1.0.0](../abstract/AbstractMaster.1.0.0.md)|string|optional|Version Creation Reason|This describes the reason that caused the creation of a new version of this master data.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of ActivityTemplate Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.Parameters[]_| |_object_|_required_|_Parameter Template_|_Description of one parameter that participate in one type of activity. Fragment Description: Description of one parameter that participates in one type of activity. [Without inheritance, combined specializations.]_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Parameters[].AllowedParameterKind &rarr; [ParameterKind](../reference-data/ParameterKind.1.0.0.md)| |string|optional|Allowed Parameter Kind|If no allowed kind is given, then all kind of data types are allowed.|<code>^[\w\-\.]+:reference-data\-\-ParameterKind:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ParameterKind](../reference-data/ParameterKind.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Parameters[].IsInput| |boolean|required|Is Input|Indicates if the parameter is an input of the activity. If the parameter is a data object and is also an output of the activity, it is strongly advised to use two parameters : one for input and one for output. The reason is to be able to give two different versions strings for the input and output data object which has got obviously the same UUID.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -111,6 +129,14 @@ Description of one type of activity.
 |data.Parameters[].PropertyType.PropertyTypeID &rarr; [PropertyType](../reference-data/PropertyType.1.0.0.md)|[AbstractPropertyType.1.0.0](../abstract/AbstractPropertyType.1.0.0.md)|string|optional|Property Type ID|The relationship to the PropertyType reference data item, typically containing an Energistics PWLS 3 uuid. For better traceability and usability the property name is to be populated in the Name property.|<code>^[\w\-\.]+:reference-data\-\-PropertyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PropertyType](../reference-data/PropertyType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--PropertyType:ace68d4c-7400-431d-9a33-0541b8bfc4b4:|
 |data.Parameters[].PropertyType.Name|[AbstractPropertyType.1.0.0](../abstract/AbstractPropertyType.1.0.0.md)|string|optional|Name|The name of the PropertyType, de-normalized, derived from the record referenced in PropertyTypeID.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|{"RelationshipPropertyName": "PropertyTypeID", "TargetPropertyName": "Name"}|(No natural key)|dip azimuth|
 |data.Parameters[].UnitQuantityID &rarr; [UnitQuantity](../reference-data/UnitQuantity.1.0.0.md)| |string|optional|Unit Quantity ID|The expected UnitQuantity for the parameter value. A more precise context can be  provided by PropertyType. If UnitQuantityID is provided, PropertyType is expected to be omitted.|<code>^[\w\-\.]+:reference-data\-\-UnitQuantity:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitQuantity](../reference-data/UnitQuantity.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of ActivityTemplate Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -122,10 +148,11 @@ Description of one type of activity.
 |-----|-----|-----|-----|
 | Referred to by | [AbstractProjectActivity.1.0.0](../abstract/AbstractProjectActivity.1.0.0.md) | ActivityTemplateID | one |
 | Referred to by | [AbstractWPCActivity.1.0.0](../abstract/AbstractWPCActivity.1.0.0.md) | ActivityTemplateID | one |
-| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | OutputInputArcs.ProducingActivityTemplateID | many (as array) |
-| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | OutputInputArcs.ConsumingActivityTemplateID | many (as array) |
-| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | ActivityArcs.PrecedingActivityTemplateID | many (as array) |
-| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | ActivityArcs.SucceedingActivityTemplateID | many (as array) |
+| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | OutputInputArcs[].ProducingActivityTemplateID | many (as array) |
+| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | OutputInputArcs[].ConsumingActivityTemplateID | many (as array) |
+| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | ActivityArcs[].PrecedingActivityTemplateID | many (as array) |
+| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | ActivityArcs[].SucceedingActivityTemplateID | many (as array) |
+| Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

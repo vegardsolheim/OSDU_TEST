@@ -40,7 +40,7 @@ Changed entity types 'deriving' from Project:
 All of the above include [`AbstractProjectActivity`](../../Authoring/abstract/AbstractProjectActivity.1.0.0.json),
 
 ### 3. Concrete `Activity`
-[work-product-component/Activity.xlsx](../../Proposals/work-product-component/Activity.xlsx) has no
+[work-product-component/Activity.1.0.0.xlsx](../../Proposals/work-product-component/Activity.1.0.0.xlsx) has no
 individual properties as it derives all properties from `AbstractWPCActivity`, see
 [work-product-component/Activity.1.0.0.json](../../Authoring/work-product-component/Activity.1.0.0.json)
 

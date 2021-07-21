@@ -614,7 +614,7 @@ class ProposalRecord(object):
                 return
             elif typ != Constants.STRING:  # PersistableReference strings must stay string!
                 try:
-                    example = json.loads(self.example, encoding=Constants.UTF8)
+                    example = json.loads(self.example)
                 except Exception:
                     example = self.example  # keep unchanged
         prp_dict[Constants.EXAMPLE] = example
