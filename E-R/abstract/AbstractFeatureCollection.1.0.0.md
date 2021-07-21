@@ -8,6 +8,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFeatureCollection:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractFeatureCollection.1.0.0.json](../../Authoring/abstract/AbstractFeatureCollection.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFeatureCollection.1.0.0.json](../../Generated/abstract/AbstractFeatureCollection.1.0.0.json)
+* Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

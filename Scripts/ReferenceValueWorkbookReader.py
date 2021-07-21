@@ -62,6 +62,7 @@ class ReferenceValueWorkbookReader(object):
         val = cell.value
         if isinstance(val, datetime.datetime):
             val = str(val)
+        val = html.escape(str(val).replace('\n', ' '))
         return val
 
     def is_ok(self) -> bool:

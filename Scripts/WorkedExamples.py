@@ -23,6 +23,7 @@ class WorkedExamples(object):
     def __init__(self):
         self.kinds = dict()
         self.mds = list()
+
         self.__get_all_mds()
         self.__get_all_json()
         Utility.save_json(self.kinds, self.INVENTORY_PATH, sort_keys=True)
@@ -133,3 +134,5 @@ class WorkedExamples(object):
         k_part.extend([entity, sem_ver])
         kind = ':'.join(k_part)
         return kind
+
+
