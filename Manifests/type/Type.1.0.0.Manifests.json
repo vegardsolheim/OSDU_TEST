@@ -1697,7 +1697,7 @@
       },
       "data": {
         "Name": "AdditiveType",
-        "Description": "Missing description for AdditiveType",
+        "Description": "Items added to cement slurry or cement spacers, washes and fluids",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/AdditiveType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--AdditiveType:1.0.0",
@@ -2178,7 +2178,7 @@
       },
       "data": {
         "Name": "ChronoStratigraphy",
-        "Description": "Missing description for ChronoStratigraphy",
+        "Description": "Chronostratigraphic classification",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ChronoStratigraphy.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
@@ -2289,7 +2289,7 @@
       },
       "data": {
         "Name": "ConsequenceCategoryType",
-        "Description": "Missing description for ConsequenceCategoryType",
+        "Description": "Consequence category of the risk for possible effects on Asset, Business & Reputation, Environment, Health & Safety\u2026",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ConsequenceCategoryType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--ConsequenceCategoryType:1.0.0",
@@ -2326,7 +2326,7 @@
       },
       "data": {
         "Name": "ContactRoleType",
-        "Description": "Missing description for ContactRoleType",
+        "Description": "Role of the contact within the associated organisation, such as Account owner, Sales Representative, Technical Support, Project Manager, Party Chief, Client Representative, Senior Observer.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ContactRoleType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--ContactRoleType:1.0.0",
@@ -2956,7 +2956,7 @@
       },
       "data": {
         "Name": "FluidPropertyFacetName",
-        "Description": "Missing description for FluidPropertyFacetName",
+        "Description": "Reference list of facet names, includes items such as such as  Minimum, Maximum  and Average",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidPropertyFacetName.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--FluidPropertyFacetName:1.0.0",
@@ -2993,7 +2993,7 @@
       },
       "data": {
         "Name": "FluidPropertyName",
-        "Description": "Missing description for FluidPropertyName",
+        "Description": "Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidPropertyName.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
@@ -3030,7 +3030,7 @@
       },
       "data": {
         "Name": "FluidRheologicalModelType",
-        "Description": "Missing description for FluidRheologicalModelType",
+        "Description": "Mathematical model used in cement calculations",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidRheologicalModelType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--FluidRheologicalModelType:1.0.0",
@@ -3067,7 +3067,7 @@
       },
       "data": {
         "Name": "FluidRole",
-        "Description": "Missing description for FluidRole",
+        "Description": "Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidRole.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--FluidRole:1.0.0",
@@ -3104,7 +3104,7 @@
       },
       "data": {
         "Name": "FluidType",
-        "Description": "Missing description for FluidType",
+        "Description": "Type of drilling or completions fluid",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--FluidType:1.0.0",
@@ -3437,7 +3437,7 @@
       },
       "data": {
         "Name": "LithoStratigraphy",
-        "Description": "Missing description for LithoStratigraphy",
+        "Description": "Name of lithostratigraphy, regionally dependent",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LithoStratigraphy.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--LithoStratigraphy:1.0.0",
@@ -3474,7 +3474,7 @@
       },
       "data": {
         "Name": "LithologyCode",
-        "Description": "Missing description for LithologyCode",
+        "Description": "Code defining the type of lithology such as ANH for Anhydrite, BAS for Basalt, VOL for Volcanics",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LithologyCode.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--LithologyCode:1.0.0",
@@ -3511,7 +3511,7 @@
       },
       "data": {
         "Name": "LithologyType",
-        "Description": "Missing description for LithologyType",
+        "Description": "Geological description for the type of lithology",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LithologyType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--LithologyType:1.0.0",
@@ -4510,7 +4510,7 @@
       },
       "data": {
         "Name": "PlugType",
-        "Description": "Missing description for PlugType",
+        "Description": "Purpose of Cement Plug such as wellbore abandonment, sidetracking or kick-off",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PlugType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--PlugType:1.0.0",
@@ -4986,7 +4986,7 @@
       },
       "data": {
         "Name": "ReasonTripType",
-        "Description": "Missing description for ReasonTripType",
+        "Description": "BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Drill Stem Failure",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReasonTripType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--ReasonTripType:1.0.0",
@@ -5208,7 +5208,7 @@
       },
       "data": {
         "Name": "RiskDiscipline",
-        "Description": "Missing description for RiskDiscipline",
+        "Description": "Organisational unit accountable for maintaining appropriate focus on a risk and its management and for appropriate consultation with stakeholders",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskDiscipline.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--RiskDiscipline:1.0.0",
@@ -5245,7 +5245,7 @@
       },
       "data": {
         "Name": "RiskHierarchyLevel",
-        "Description": "Missing description for RiskHierarchyLevel",
+        "Description": "Area within organisation where risks will be most applicable, includes Well-level, Field-level, Region-level, Global-level",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskHierarchyLevel.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--RiskHierarchyLevel:1.0.0",
@@ -5282,7 +5282,7 @@
       },
       "data": {
         "Name": "RiskResponseStatus",
-        "Description": "Missing description for RiskResponseStatus",
+        "Description": "Describes the status of the action such as In progress, done, cancelled\u2026",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskResponseStatus.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--RiskResponseStatus:1.0.0",
@@ -6281,7 +6281,7 @@
       },
       "data": {
         "Name": "TestSubType",
-        "Description": "Missing description for TestSubType",
+        "Description": "Well Barrier Element test sub-types for the barrier component being tested such as Subsea BOP interval test, Surface BOP test, Surface PCE test, Wireline PCE Test",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TestSubType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--TestSubType:1.0.0",
@@ -6318,7 +6318,7 @@
       },
       "data": {
         "Name": "TestType",
-        "Description": "Missing description for TestType",
+        "Description": "Well Barrier Element test types",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TestType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--TestType:1.0.0",
@@ -6705,6 +6705,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:UnitOfMeasureConfiguration",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "UnitOfMeasureConfiguration",
+        "Description": "A UnitOfMeasure configuration allowing to associate preferred units and default units to specific UnitQuantity values. UnitQuantity provides the full list of units, UnitOfMeasureConfiguration scopes the lists to a domain's/app's/user's requirements.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/UnitOfMeasureConfiguration.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:UnitQuantity",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -6984,7 +7021,7 @@
       },
       "data": {
         "Name": "WellActivityPhaseType",
-        "Description": "Missing description for WellActivityPhaseType",
+        "Description": "Key milestones in a well activity program, usually based on the major sections of the well or non well-related work",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellActivityPhaseType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--WellActivityPhaseType:1.0.0",
@@ -7021,7 +7058,7 @@
       },
       "data": {
         "Name": "WellActivityProgramType",
-        "Description": "Missing description for WellActivityProgramType",
+        "Description": "Type of well activity program. Can be \"Primary\" or \"Contingency\"",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellActivityProgramType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--WellActivityProgramType:1.0.0",

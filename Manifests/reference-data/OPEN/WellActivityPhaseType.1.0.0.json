@@ -76,10 +76,10 @@
       },
       "data": {
         "Name": "Demobilise",
-        "Description": "Tasks associated with rigging down and demonbilising the rig/unit at the end of operations",
+        "Description": "Tasks associated with rigging down and demobilising the rig/unit at the end of operations",
         "Code": "DEMOB",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/WellActivityPhaseType.1.0.0.xlsx; commit SHA b8f37270."
+        "Source": "Workbook Authoring/WellActivityPhaseType.1.0.0.xlsx; commit SHA cccc78ba."
       }
     },
     {
