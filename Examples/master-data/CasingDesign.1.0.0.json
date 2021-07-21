@@ -145,6 +145,7 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
+    "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "HoleSectionID": "namespace:master-data--HoleSection:SomeUniqueHoleSectionID:",
     "TubularID": "namespace:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "PPFGDatasetID": "namespace:work-product-component--PPFGDataset:PPFGDataset-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",

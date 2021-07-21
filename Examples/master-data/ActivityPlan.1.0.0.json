@@ -54,9 +54,9 @@
     },
     {
       "kind": "Unit",
-      "name": "knot",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1852.0,\"c\":3600.0,\"d\":0.0},\"symbol\":\"knot\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:knot:",
+      "name": "km/h",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":3.6,\"d\":0.0},\"symbol\":\"km/h\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:km%2Fh:",
       "propertyNames": [
         "WellPlanningActivities[].RateOfPenetrationStatistics[].StatisticRecord"
       ]
@@ -231,6 +231,7 @@
     "WellPlanningActivities": [
       {
         "Name": "Example Name",
+        "ActivityID": "Example Activity ID",
         "DepthRange": {
           "HoleDepthStart": 12345.6,
           "HoleDepthEnd": 12345.6,
@@ -238,7 +239,7 @@
           "ActivityDepthEnd": 12345.6
         },
         "ParentID": "Example Parent ID",
-        "ActivityCodeID": "namespace:reference-data--ActivityCode:SomeUniqueActivityCodeID:",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:root:",
         "PredecessorsID": "Example Predecessors ID",
         "ProductiveTimeDuration": 12345.6,
         "NonProductiveTimeDuration": 12345.6,
@@ -265,7 +266,7 @@
           "Example ObjectReferenceIDs"
         ],
         "ActivityCodeCatalogVersion": "Example Catalog Version",
-        "ActivityLevel": "namespace:reference-data--ActivityLevel:SomeUniqueActivityLevelID:",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L1:",
         "PlannedStartTime": "Example Planned Start Time",
         "PlannedEndTime": "Example Planned End Time",
         "PlannedDuration": "Example Planned Duration",

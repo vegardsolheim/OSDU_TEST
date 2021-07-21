@@ -37,7 +37,15 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "SurveySections[].StartMeasuredDepth",
-        "SurveySections[].EndMeasuredDepth",
+        "SurveySections[].EndMeasuredDepth"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "Hz",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Hz\",\"baseMeasurement\":{\"ancestry\":\"1/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Hz:",
+      "propertyNames": [
         "SurveySections[].FrequencyMx"
       ]
     }
@@ -222,8 +230,7 @@
         "IsOverwrite": true,
         "FrequencyMx": 12345.6,
         "SurveySectionExistenceKind": "Actual; Model ; Plan ; Unknown",
-        "Comments": "Example Comments",
-        "SurveyCalculationTypeID": "namespace:reference-data--CalculationMethodType:MinimumCurvature:"
+        "Comments": "Example Comments"
       }
     ],
     "ExtensionProperties": {}

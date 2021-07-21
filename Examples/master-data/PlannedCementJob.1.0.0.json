@@ -46,32 +46,16 @@
         "EstimatedStringSetTrueVerticalDepth",
         "CementStages[].IntervalTopMeasuredDepth",
         "CementStages[].CementBaseMeasuredDepth",
-        "CementStages[].PressureDisplace",
-        "CementStages[].PresMudCirc",
         "CementStages[].CementingFluid.FluidTopMeasuredDepth",
         "CementStages[].CementingFluid.FluidBaseMeasuredDepth",
         "CementStages[].CementingFluid.RatioMixWater",
-        "CementStages[].CementingFluid.CementPumpSchedule.BackPressure",
-        "CementStages[].CementingFluid.Viscosity",
-        "CementStages[].CementingFluid.YieldPoint",
         "CementStages[].CementingFluid.N",
         "CementStages[].CementingFluid.K",
-        "CementStages[].CementingFluid.Gel10SecReading",
-        "CementStages[].CementingFluid.Gel10SecStrength",
-        "CementStages[].CementingFluid.Gel1MinReading",
-        "CementStages[].CementingFluid.Gel1MinStrength",
-        "CementStages[].CementingFluid.Gel10MinReading",
-        "CementStages[].CementingFluid.Gel10MinStrength",
         "CementStages[].CementingFluid.DryBlendMass",
         "CementStages[].CementingFluid.DryBlendMassSack",
-        "CementStages[].CementingFluid.CementAdditives[].Concentration",
         "CementStages[].StringMeasuredDepth",
         "CementStages[].ToolMeasuredDepth",
         "CementStages[].CoilTubingMeasuredDepth",
-        "CementStages[].PlasticViscoMud",
-        "CementStages[].YieldPointMud",
-        "CementStages[].Gel10Sec",
-        "CementStages[].Gel10Min",
         "SqueezeMeasuredDepth",
         "EstimatedCementTopMeasuredDepth"
       ]
@@ -99,9 +83,9 @@
     },
     {
       "kind": "Unit",
-      "name": "m3/s",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/s\",\"baseMeasurement\":{\"ancestry\":\"L3/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+      "name": "bbl/d",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.158987294928,\"c\":86400.0,\"d\":0.0},\"symbol\":\"bbl/d\",\"baseMeasurement\":{\"ancestry\":\"L3/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:bbl%2Fd:",
       "propertyNames": [
         "CementStages[].FlowrateDisplaceAv",
         "CementStages[].FlowrateDisplaceMx",
@@ -112,9 +96,30 @@
     },
     {
       "kind": "Unit",
-      "name": "kg/m3",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg/m3\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fm3:",
+      "name": "psi",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":4.4482216152605,\"c\":0.00064516,\"d\":0.0},\"symbol\":\"psi\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:psi:",
+      "propertyNames": [
+        "CementStages[].PressureDisplace",
+        "CementStages[].PresMudCirc",
+        "CementStages[].CementingFluid.CementPumpSchedule.BackPressure",
+        "CementStages[].CementingFluid.YieldPoint",
+        "CementStages[].CementingFluid.Gel10SecReading",
+        "CementStages[].CementingFluid.Gel10SecStrength",
+        "CementStages[].CementingFluid.Gel1MinReading",
+        "CementStages[].CementingFluid.Gel1MinStrength",
+        "CementStages[].CementingFluid.Gel10MinReading",
+        "CementStages[].CementingFluid.Gel10MinStrength",
+        "CementStages[].YieldPointMud",
+        "CementStages[].Gel10Sec",
+        "CementStages[].Gel10Min"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "grain/gal[US]",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":6.479891e-05,\"c\":0.003785411784,\"d\":0.0},\"symbol\":\"grain/gal[US]\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:grain%2Fgal%5BUS%5D:",
       "propertyNames": [
         "CementStages[].CementingFluid.Density",
         "CementStages[].CementingFluid.BaseFluidDensity",
@@ -127,12 +132,31 @@
     },
     {
       "kind": "Unit",
-      "name": "ct",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.0002,\"c\":1.0,\"d\":0.0},\"symbol\":\"ct\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ct:",
+      "name": "TD[API]",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"TD[API]\",\"baseMeasurement\":{\"ancestry\":\"L2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:TD%5BAPI%5D:",
+      "propertyNames": [
+        "CementStages[].CementingFluid.Viscosity",
+        "CementStages[].PlasticViscoMud"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "kg",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg:",
       "propertyNames": [
         "CementStages[].CementingFluid.CementAdditives[].AdditiveAmount",
         "CementStages[].CementingFluid.CementAdditives[].WtSack"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "mg/g",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"mg/g\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:mg%2Fg:",
+      "propertyNames": [
+        "CementStages[].CementingFluid.CementAdditives[].Concentration"
       ]
     }
   ],
@@ -253,7 +277,7 @@
     "VersionCreationReason": "Example VersionCreationReason",
     "Name": "Example Name",
     "WellboreID": "namespace:master-data--WellPlanningWellbore:SomeUniqueWellPlanningWellboreID:",
-    "JobTypeID": "namespace:reference-data--CementJobType:SomeUniqueCementJobTypeID:",
+    "JobTypeID": "namespace:reference-data--CementJobType:Primary:",
     "JobConfig": "Example Job Config",
     "NameCementedString": "Example Name Cemented String",
     "WorkStringID": "namespace:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
@@ -306,7 +330,7 @@
           "Density": 12345.6,
           "PumpedVolume": 12345.6,
           "OtherVolume": 12345.6,
-          "FluidRheologicalModelID": "namespace:reference-data--FluidRheologicalModelType:SomeUniqueFluidRheologicalModelTypeID:",
+          "FluidRheologicalModelID": "namespace:reference-data--FluidRheologicalModelType:Newtonian:",
           "Viscosity": 12345.6,
           "YieldPoint": 12345.6,
           "N": 12345.6,
@@ -327,7 +351,7 @@
           "CementAdditives": [
             {
               "AdditiveName": "Example Additive Name",
-              "AdditiveTypeID": "namespace:reference-data--AdditiveType:SomeUniqueAdditiveTypeID:",
+              "AdditiveTypeID": "namespace:reference-data--AdditiveType:Accelerator:",
               "AdditiveFormulation": "Example Additive Formulation",
               "AdditiveDensity": 12345.6,
               "AdditiveAmount": 12345.6,
@@ -360,7 +384,7 @@
         "VolDisplaceFluid": 12345.6
       }
     ],
-    "PlugTypeID": "namespace:reference-data--PlugType:SomeUniquePlugTypeID:",
+    "PlugTypeID": "namespace:reference-data--PlugType:Abandonment:",
     "TypeSqueeze": "Example Type Squeeze",
     "SqueezeMeasuredDepth": 12345.6,
     "IsCoilTubing": true,

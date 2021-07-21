@@ -32,23 +32,19 @@
   "meta": [
     {
       "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "name": "psi",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":4.4482216152605,\"c\":0.00064516,\"d\":0.0},\"symbol\":\"psi\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:psi:",
       "propertyNames": [
         "TestSteps[].HighPressureCriteria[].TargetPressureMin",
         "TestSteps[].HighPressureCriteria[].TargetPressureMax",
         "TestSteps[].HighPressureCriteria[].MaxAllowedAbsoluteDecline",
-        "TestSteps[].HighPressureCriteria[].MaxAllowedRateOfChange",
         "TestSteps[].LowPressureCriteria[].TargetPressureMin",
         "TestSteps[].LowPressureCriteria[].TargetPressureMax",
         "TestSteps[].LowPressureCriteria[].MaxAllowedAbsoluteDecline",
-        "TestSteps[].LowPressureCriteria[].MaxAllowedRateOfChange",
         "TestSteps[].ExpectedPressureChangeDueToThermalEffects",
         "TestSteps[].ExpectedVolumesPumped[].Pressure",
-        "TestSteps[].ExpectedVolumesBledBack[].Pressure",
-        "TestSteps[].TestFluids[].FluidDensityTest",
-        "TestSteps[].TestFluids[].FluidDensitySystem"
+        "TestSteps[].ExpectedVolumesBledBack[].Pressure"
       ]
     },
     {
@@ -59,6 +55,16 @@
       "propertyNames": [
         "TestSteps[].HighPressureCriteria[].ValidationDuration",
         "TestSteps[].LowPressureCriteria[].ValidationDuration"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "bar/h",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":100000.0,\"c\":3600.0,\"d\":0.0},\"symbol\":\"bar/h\",\"baseMeasurement\":{\"ancestry\":\"M/LT3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:bar%2Fh:",
+      "propertyNames": [
+        "TestSteps[].HighPressureCriteria[].MaxAllowedRateOfChange",
+        "TestSteps[].LowPressureCriteria[].MaxAllowedRateOfChange"
       ]
     },
     {
@@ -79,9 +85,19 @@
     },
     {
       "kind": "Unit",
-      "name": "K",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"K\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:K:",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "TestSteps[].TestFluids[].FluidDensityTest",
+        "TestSteps[].TestFluids[].FluidDensitySystem"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "degF",
+      "persistableReference": "{\"abcd\":{\"a\":2298.35,\"b\":5.0,\"c\":9.0,\"d\":0.0},\"symbol\":\"degF\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:degF:",
       "propertyNames": [
         "TestSteps[].TestFluids[].AmbientTemperature",
         "TestSteps[].TestFluids[].DownholeTemperature"
@@ -258,7 +274,7 @@
     "WellActivityProgramID": "namespace:master-data--WellActivityProgram:SomeUniqueWellActivityProgramID:",
     "WellActivityProgramPhaseSequenceNumber": 12345.6,
     "WellboreArchitectureID": "namespace:master-data--WellboreArchitecture:SomeUniqueWellboreArchitectureID:",
-    "WBETestPlanName": "Example W.B.E. Test Plan Name",
+    "WBETestPlanName": "Example Well Barrier Element Test Plan Name",
     "TestTypeID": "namespace:reference-data--TestType:BOP:",
     "TestSubTypeID": "namespace:reference-data--TestSubType:Packer:",
     "TestDescription": "Example Test Description",
@@ -322,7 +338,7 @@
         ],
         "TestFluids": [
           {
-            "TestFluidTypeID": "namespace:reference-data--FluidType:SomeUniqueFluidTypeID:",
+            "TestFluidTypeID": "namespace:reference-data--FluidType:WBM%20-%20PAD%20Mud:",
             "FluidDensityTest": 12345.6,
             "FluidDensitySystem": 12345.6,
             "AmbientTemperature": 12345.6,

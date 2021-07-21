@@ -50,11 +50,8 @@
         "FormationIntegrityEvaluations[].MeasuredDepthCasingShoe",
         "FormationIntegrityEvaluations[].TrueVerticalDepthCasingShoe",
         "FormationIntegrityEvaluations[].TestFluidDensity",
-        "FormationIntegrityEvaluations[].TestPressureAtSurface",
-        "FormationIntegrityEvaluations[].MaxTestPressureAtSurface",
         "FormationIntegrityEvaluations[].TestingPumpingRate",
         "FormationIntegrityEvaluations[].DrilledIntervalBeforeTest",
-        "FormationIntegrityEvaluations[].LeakOffPressure",
         "FormationEvaluationCorings[].MeasuredDepthTop",
         "FormationEvaluationCorings[].Length",
         "FormationEvaluationCorings[].CoreDiameter",
@@ -65,6 +62,17 @@
         "ReservoirEvaluations[].DepthPerforationTop",
         "ReservoirEvaluations[].DepthPerforationBase",
         "ReservoirEvaluations[].TestIntervalLength"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "psi",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":4.4482216152605,\"c\":0.00064516,\"d\":0.0},\"symbol\":\"psi\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:psi:",
+      "propertyNames": [
+        "FormationIntegrityEvaluations[].TestPressureAtSurface",
+        "FormationIntegrityEvaluations[].MaxTestPressureAtSurface",
+        "FormationIntegrityEvaluations[].LeakOffPressure"
       ]
     },
     {
@@ -244,7 +252,7 @@
     ],
     "FormationIntegrityEvaluations": [
       {
-        "Type": "namespace:reference-data--PressureTestType:SomeUniquePressureTestTypeID:",
+        "Type": "namespace:reference-data--PressureTestType:FIT:",
         "DesignKickTolerance": 12345.6,
         "EquivalentMudWeightEstimated": 12345.6,
         "MeasuredDepthCasingShoe": 12345.6,
@@ -255,7 +263,7 @@
         "TestingPumpingRate": 12345.6,
         "DrilledIntervalBeforeTest": 12345.6,
         "Comments": "Example Comments",
-        "HasLeakOffOccured": true,
+        "HasLeakOffOccurred": true,
         "LeakOffPressure": 12345.6,
         "VolumePumped": 12345.6,
         "FormationName": "Example Formation Name"
