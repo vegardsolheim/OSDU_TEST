@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicTraceSortOrder:CMP.Offset",
+      "id": "{{NAMESPACE}}:reference-data--SeismicTraceSortOrder:CMP_AbsoluteOffset",
       "kind": "osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0",
       "acl": {
         "owners": [
@@ -21,14 +21,15 @@
         ]
       },
       "data": {
-        "Name": "CMP/Offset",
-        "Code": "CMP.Offset",
-        "ID": "CMP.Offset",
-        "Source": "Workbook Authoring/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 2893ae96."
+        "Name": "CMP/Absolute Offset",
+        "Description": "Traces are sorted by common mid or image point and increasing absolute source-receiver offset",
+        "Code": "CMP_AbsoluteOffset",
+        "ID": "CMP_AbsoluteOffset",
+        "Source": "Workbook Authoring/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA ad1f788d."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicTraceSortOrder:CMP.Offset.Azimuth",
+      "id": "{{NAMESPACE}}:reference-data--SeismicTraceSortOrder:COCA",
       "kind": "osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0",
       "acl": {
         "owners": [
@@ -48,9 +49,128 @@
       },
       "data": {
         "Name": "CMP/Offset/Azimuth",
-        "Code": "CMP.Offset.Azimuth",
-        "ID": "CMP.Offset.Azimuth",
-        "Source": "Workbook Authoring/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 2893ae96."
+        "NameAlias": [
+          {
+            "AliasName": "COCA"
+          }
+        ],
+        "Description": "For a common mid or image point, traces are sorted by increasing common offset and increasing azimuth (requires offset binning)",
+        "Code": "COCA",
+        "ID": "COCA",
+        "Source": "Workbook Authoring/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA ad1f788d."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicTraceSortOrder:CACO",
+      "kind": "osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CMP/Azimuth/Offset",
+        "NameAlias": [
+          {
+            "AliasName": "CACO"
+          }
+        ],
+        "Description": "For a common mid or image point, traces are sorted by increasing common azimuth and increasing offset (requires azimuth binning)",
+        "Code": "CACO",
+        "ID": "CACO",
+        "Source": "Workbook Authoring/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA ad1f788d."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicTraceSortOrder:Shot_DetectLine_DetectPoint",
+      "kind": "osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Shot/Detect Line/Detect Point",
+        "Description": "Traces are sorted by shot number, detect line or cable and detector point or receiver, depending on land or marine acquisition",
+        "Code": "Shot_DetectLine_DetectPoint",
+        "ID": "Shot_DetectLine_DetectPoint",
+        "Source": "Workbook Authoring/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA ad1f788d."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicTraceSortOrder:DetectPoint_DetectLine_Shot",
+      "kind": "osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Detect Point/Detect Line/Shot",
+        "Description": "Traces are sorted by detect point or receiver, detect line or cable and shot number, depending on land or marine acquisition",
+        "Code": "DetectPoint_DetectLine_Shot",
+        "ID": "DetectPoint_DetectLine_Shot",
+        "Source": "Workbook Authoring/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA ad1f788d."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicTraceSortOrder:CrossSpreadSort",
+      "kind": "osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cross Spread Sort",
+        "Description": "Traces are sorted by increasing source line and source point and increasing detect line and detect point ",
+        "Code": "CrossSpreadSort",
+        "ID": "CrossSpreadSort",
+        "Source": "Workbook Authoring/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA ad1f788d."
       }
     }
   ]

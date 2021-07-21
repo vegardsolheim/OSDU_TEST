@@ -60,9 +60,7 @@
         "SchemaKind": "osdu:wks:GenericDataset:1.0.0",
         "GroupType": "None",
         "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
+        "GovernanceAuthorities": []
       }
     },
     {
@@ -92,9 +90,7 @@
         "SchemaKind": "osdu:wks:GenericMasterData:1.0.0",
         "GroupType": "None",
         "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
+        "GovernanceAuthorities": []
       }
     },
     {
@@ -124,9 +120,7 @@
         "SchemaKind": "osdu:wks:GenericReferenceData:1.0.0",
         "GroupType": "None",
         "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
+        "GovernanceAuthorities": []
       }
     },
     {
@@ -156,9 +150,7 @@
         "SchemaKind": "osdu:wks:GenericWorkProduct:1.0.0",
         "GroupType": "None",
         "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
+        "GovernanceAuthorities": []
       }
     },
     {
@@ -188,9 +180,7 @@
         "SchemaKind": "osdu:wks:GenericWorkProductComponent:1.0.0",
         "GroupType": "None",
         "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
+        "GovernanceAuthorities": []
       }
     },
     {
@@ -578,6 +568,38 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:Collection",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Collection",
+        "Description": "Collection of objects ingested in the data platform. The collection is persisted and can group objects of different nature, including master data, work-product-components and reference data. A Collection can also contain Collection(s).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Collection.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--Collection:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:Field",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -760,8 +782,8 @@
         "Name": "Seismic2DInterpretationSet",
         "Description": "A seismic 2D interpretation set is a collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation.  It does not comprise all of the datasets with a common processing geometry, nor all of the lines/datasets from a processing project, nor all of the lines/datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include 2D lines and datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity.  Interpretation objects (horizons) are hung from an interpretation project to give context and to derive spatial location based on the processing geometry of the associated 2D lines. Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Seismic2DInterpretationSet.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Seismic2DInterpretationSet.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -795,8 +817,8 @@
         "Name": "Seismic3DInterpretationSet",
         "Description": "A seismic 3D interpretation survey is a collection of trace datasets with a common bin grid that are important for interpretation.  It does not comprise all of the datasets with a common bin grid, nor all of the datasets from a processing project, nor all of the datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity. Interpretation objects (horizons) are hung from an interpretation survey to give context and to derive spatial location based on the common bin grid.  Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Seismic3DInterpretationSet.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Seismic3DInterpretationSet.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -865,8 +887,8 @@
         "Name": "SeismicProcessingProject",
         "Description": "A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (binning or bin grid), which is a work product component, although it typically defines a single binning.  A processing project may merge data from multiple field surveys, so it is not required to be equated to a single field survey.  Original processing and re-processing activities generate separate and independent processing projects.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SeismicProcessingProject.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--SeismicProcessingProject:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SeismicProcessingProject.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--SeismicProcessingProject:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1373,6 +1395,43 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CalculationMethodType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:CollectionPurpose",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CollectionPurpose",
+        "Description": "A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CollectionPurpose.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--CollectionPurpose:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -4675,6 +4734,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:SurveyToolType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SurveyToolType",
+        "Description": "Used to describe The type of tool or equipment used to acquire this Directional Survey.  For example, gyroscopic, magnetic, MWD, TOTCO, acid bottle, etc. Follow OWSG reference data and support the ISCWSA survey tool definitions.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SurveyToolType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SurveyToolType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "None"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:TectonicSettingType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -4699,6 +4795,43 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TectonicSettingType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--TectonicSettingType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:TrajectoryStationPropertyType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TrajectoryStationPropertyType",
+        "Description": "The trajectory station property catalog for e.g. WellboreTrajectory AvailableTrajectoryStationProperties. Similar to LogCurveType the TrajectoryStationPropertyType describes well-known properties (or curves or channels in an array view), which can be accessed via the Wellbore Domain Data Management Services.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TrajectoryStationPropertyType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -5042,6 +5175,43 @@
           "data.Name"
         ],
         "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:UnitOfMeasureConfiguration",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "UnitOfMeasureConfiguration",
+        "Description": "A UnitOfMeasure configuration allowing to associate preferred units and default units to specific UnitQuantity values. UnitQuantity provides the full list of units, UnitOfMeasureConfiguration scopes the lists to a domain's/app's/user's requirements.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/UnitOfMeasureConfiguration.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
       }
     },
     {
@@ -5483,8 +5653,7 @@
         ],
         "NaturalKeys": [
           "data.Name"
-        ],
-        "GovernanceModel": "OPEN"
+        ]
       }
     },
     {
@@ -6022,8 +6191,8 @@
         "Name": "WellboreTrajectory",
         "Description": "Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreTrajectory.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreTrajectory:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreTrajectory.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellboreTrajectory:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
