@@ -567,7 +567,7 @@
         ]
       },
       "data": {
-        "Name": "Ture Vertical Depth Sub Sea",
+        "Name": "True Vertical Depth Sub Sea",
         "NameAlias": [
           {
             "AliasName": "TVDSS"
@@ -585,7 +585,7 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA d1d0e521."
       }
     },
     {
