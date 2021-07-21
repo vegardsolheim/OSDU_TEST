@@ -90,21 +90,26 @@ class WorkbookReaderWriter(object):
         self.header_set = None
         self.table = None
         self.xls_path = file_path
+        self.is_ok = False
         self.read_by_file_path()
 
     def read_by_file_path(self):
-        self.wb = openpyxl.load_workbook(filename=self.xls_path, data_only=True)
-        self.headers = list()
-        self.header_set = set()
-        self.table = list()
-        self.next_row = 1
-        look_up = dict()
-        self.ws = self.wb.active
-        for i, row in enumerate(self.wb.active):
-            if i == 0:
-                self.__create_columns_look_up(look_up, row)
-            else:
-                return
+        if os.path.isfile(self.xls_path):
+            self.wb = openpyxl.load_workbook(filename=self.xls_path, data_only=True)
+            self.headers = list()
+            self.header_set = set()
+            self.table = list()
+            self.next_row = 1
+            look_up = dict()
+            self.ws = self.wb.active
+            for i, row in enumerate(self.wb.active):
+                if i == 0:
+                    self.__create_columns_look_up(look_up, row)
+                    self.is_ok = True
+                else:
+                    return
+        else:
+            print('Please copy an Excel workbook to {}'.format(self.xls_path))
 
     def __create_columns_look_up(self, look_up: dict, row: tuple):
         for cell in row:
@@ -333,26 +338,30 @@ class EpsgManifestGenerator(object):
     def __transfer_to_crs_workbook(self):
         path = os.path.join(*self.CRS_WB)
         wrw = WorkbookReaderWriter(path)
-        for item in self.crs_catalog.values():
-            data = item.get('data')
-            crs = CoordinateReferenceSystem.coordinate_reference_system_to_dict(data)
-            context = list()
-            record = dict()
-            self.__fill_one_record(context, crs, record)
-            wrw.add_record(record)
-        wrw.save_wb()
+        if wrw.is_ok:
+            for item in self.crs_catalog.values():
+                crs = item.get('data')
+                if isinstance(crs, CoordinateReferenceSystem.CoordinateReferenceSystem):
+                    crs = CoordinateReferenceSystem.coordinate_reference_system_to_dict(crs)
+                context = list()
+                record = dict()
+                self.__fill_one_record(context, crs, record)
+                wrw.add_record(record)
+            wrw.save_wb()
 
     def __transfer_to_trf_workbook(self):
         path = os.path.join(*self.TRF_WB)
         wrw = WorkbookReaderWriter(path)
-        for item in self.trf_catalog.values():
-            data = item.get('data')
-            trf = CoordinateTransformation.coordinate_transformation_to_dict(data)
-            context = list()
-            record = dict()
-            self.__fill_one_record(context, trf, record)
-            wrw.add_record(record)
-        wrw.save_wb()
+        if wrw.is_ok:
+            for item in self.trf_catalog.values():
+                trf = item.get('data')
+                if isinstance(trf, CoordinateTransformation.CoordinateTransformation):
+                    trf = CoordinateTransformation.coordinate_transformation_to_dict(trf)
+                context = list()
+                record = dict()
+                self.__fill_one_record(context, trf, record)
+                wrw.add_record(record)
+            wrw.save_wb()
 
     @staticmethod
     def __fill_one_record(context: list, data: Union[list, dict], record: dict):
@@ -514,7 +523,7 @@ class EpsgManifestGenerator(object):
                          crs: CoordinateReferenceSystem.CoordinateReferenceSystem,
                          trf: CoordinateTransformation.CoordinateTransformation) -> str:
         trf_version = trf.coord_tfm_version
-        if crs.coordinate_reference_system_type == 'ProjectedCRS':
+        if crs.coordinate_reference_system_type.value == 'ProjectedCRS':
             geo_name = crs.base_crs.name
             op_name = crs.projection.name
             name = '{} * {} / {} [{},{}]'.format(geo_name, trf_version, op_name, self.crs, self.trf)
