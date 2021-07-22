@@ -34,7 +34,7 @@
         "Code": "MWD+SRGM_A001Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -71,7 +71,7 @@
         "Code": "MWD+SRGM_Fl_A001Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -108,7 +108,7 @@
         "Code": "MWD+SRGM+SAG_A002Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -145,7 +145,7 @@
         "Code": "MWD+SRGM+SAG_Fl_A002Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -182,7 +182,7 @@
         "Code": "MWD+SRGM+AX_A003Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -219,7 +219,7 @@
         "Code": "MWD+SRGM+AX_Fl_A003Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -256,7 +256,7 @@
         "Code": "MWD+SRGM+AX+SAG_A004Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -293,7 +293,7 @@
         "Code": "MWD+SRGM+AX+SAG_Fl_A004Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -330,7 +330,7 @@
         "Code": "MWD+IFR1_A005Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -367,7 +367,7 @@
         "Code": "MWD+IFR1_Fl_A005Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -404,7 +404,7 @@
         "Code": "MWD+IFR1+AX_A006Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -441,7 +441,7 @@
         "Code": "MWD+IFR1+AX_Fl_A006Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -478,7 +478,7 @@
         "Code": "MWD+IFR1+AX+SAG_A007Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -515,7 +515,7 @@
         "Code": "MWD+IFR1+AX+SAG_Fl_A007Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -552,7 +552,7 @@
         "Code": "MWD+IFR1+MS_A008Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -589,7 +589,7 @@
         "Code": "MWD+IFR1+MS_Fl_A008Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -626,7 +626,7 @@
         "Code": "MWD+IFR1+SAG_A009Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -663,7 +663,7 @@
         "Code": "MWD+IFR1+SAG_Fl_A009Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -700,7 +700,7 @@
         "Code": "MWD+IFR1+SAG+MS_A010Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -737,7 +737,7 @@
         "Code": "MWD+IFR1+SAG+MS_Fl_A010Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -774,7 +774,7 @@
         "Code": "MWD+IFR2+AX+SAG_A011Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -811,7 +811,7 @@
         "Code": "MWD+IFR2+AX+SAG_Fl_A011Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -848,7 +848,7 @@
         "Code": "MWD+IFR2+SAG_A012Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -885,7 +885,7 @@
         "Code": "MWD+IFR2+SAG_Fl_A012Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -922,7 +922,7 @@
         "Code": "MWD+IFR2+SAG+MS_A013Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -959,7 +959,7 @@
         "Code": "MWD+IFR2+SAG+MS_Fl_A013Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -996,7 +996,7 @@
         "Code": "EMS+SRGM_A014Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1033,7 +1033,7 @@
         "Code": "EMS+SRGM_Fl_A014Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1070,7 +1070,7 @@
         "Code": "EMS+SRGM+AX_A015Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1107,7 +1107,7 @@
         "Code": "EMS+SRGM+AX_Fl_A015Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1144,7 +1144,7 @@
         "Code": "EMS+SRGM+AX+SAG_A016Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1181,7 +1181,7 @@
         "Code": "EMS+SRGM+AX+SAG_Fl_A016Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1218,7 +1218,7 @@
         "Code": "EMS+SRGM+SAG_A017Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1255,7 +1255,7 @@
         "Code": "EMS+SRGM+SAG_Fl_A017Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1292,7 +1292,7 @@
         "Code": "DIPMETER_A018Mb",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1329,7 +1329,7 @@
         "Code": "DIPMETER_Fl_A018Mb",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1366,7 +1366,7 @@
         "Code": "GYRO-MWD_A019Gb",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1403,7 +1403,7 @@
         "Code": "GYRO-MWD_Fl_A019Gb",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1440,7 +1440,7 @@
         "Code": "GYRO-NS_A020Gb",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1477,7 +1477,7 @@
         "Code": "GYRO-NS_Fl_A020Gb",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1514,7 +1514,7 @@
         "Code": "GYRO-NS-CT_A021Gc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1551,7 +1551,7 @@
         "Code": "GYRO-NS-CT_Fl_A021Gc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1588,7 +1588,7 @@
         "Code": "CB_Film_GMS_A022Gb",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1625,7 +1625,7 @@
         "Code": "CB_Film_GMS_Fl_A022Gb",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1662,7 +1662,7 @@
         "Code": "CB_Film_GSS_A023Gb",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1699,7 +1699,7 @@
         "Code": "CB_Film_GSS_Fl_A023Gb",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1736,7 +1736,7 @@
         "Code": "CB_Film_MMS_A024Mb",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1773,7 +1773,7 @@
         "Code": "CB_Film_MMS_Fl_A024Mb",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1810,7 +1810,7 @@
         "Code": "CB_Film_MSS_A025Mb",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1847,7 +1847,7 @@
         "Code": "CB_Film_MSS_Fl_A025Mb",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1884,7 +1884,7 @@
         "Code": "BLIND_A026Ua",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 1,
+        "AttributionRevision": "1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1921,7 +1921,7 @@
         "Code": "BLIND_Fl_A026Ua",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 1,
+        "AttributionRevision": "1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1958,7 +1958,7 @@
         "Code": "INC-ONLY_A027Ub",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -1995,7 +1995,7 @@
         "Code": "INC-ONLY_Fl_A027Ub",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2032,7 +2032,7 @@
         "Code": "INC-ONLY_PLANNED_5_DEG_A028Ub",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2069,7 +2069,7 @@
         "Code": "INC-ONLY_PLANNED_5_DEG_Fl_A028Ub",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2106,7 +2106,7 @@
         "Code": "UNKNOWN_A029Ub",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2143,7 +2143,7 @@
         "Code": "UNKNOWN_Fl_A029Ub",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5,
+        "AttributionRevision": "5",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2180,7 +2180,7 @@
         "Code": "ZERO-ERROR_A030Ua",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 1,
+        "AttributionRevision": "1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2217,7 +2217,7 @@
         "Code": "MWD+HRGM_B001Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2254,7 +2254,7 @@
         "Code": "MWD+HRGM_Fl_B001Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2291,7 +2291,7 @@
         "Code": "MWD+HRGM+AX_B002Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2328,7 +2328,7 @@
         "Code": "MWD+HRGM+AX_Fl_B002Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2365,7 +2365,7 @@
         "Code": "MWD+HRGM+AX+SAG_B003Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2402,7 +2402,7 @@
         "Code": "MWD+HRGM+AX+SAG_Fl_B003Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2439,7 +2439,7 @@
         "Code": "MWD+HRGM+SAG_B004Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2476,7 +2476,7 @@
         "Code": "MWD+HRGM+SAG_Fl_B004Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2513,7 +2513,7 @@
         "Code": "MWD+HRGM+SAG+MS_B005Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2550,7 +2550,7 @@
         "Code": "MWD+HRGM+SAG+MS_Fl_B005Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2587,7 +2587,7 @@
         "Code": "MWD+LRGM_B006Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2624,7 +2624,7 @@
         "Code": "MWD+LRGM_Fl_B006Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2661,7 +2661,7 @@
         "Code": "MWD+LRGM+AX_B007Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2698,7 +2698,7 @@
         "Code": "MWD+LRGM+AX_Fl_B007Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2735,7 +2735,7 @@
         "Code": "MWD+LRGM+AX+SAG_B008Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2772,7 +2772,7 @@
         "Code": "MWD+LRGM+AX+SAG_Fl_B008Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2809,7 +2809,7 @@
         "Code": "MWD+LRGM+SAG_B009Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2846,7 +2846,7 @@
         "Code": "MWD+LRGM+SAG_Fl_B009Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2883,7 +2883,7 @@
         "Code": "EMS+IFR1+AX+SAG_B010Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2920,7 +2920,7 @@
         "Code": "EMS+IFR1+AX+SAG_Fl_B010Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2957,7 +2957,7 @@
         "Code": "EMS+IFR1+SAG_B011Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -2994,7 +2994,7 @@
         "Code": "EMS+IFR1+SAG_Fl_B011Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3031,7 +3031,7 @@
         "Code": "EMS+IFR1+SAG+MS_B012Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3068,7 +3068,7 @@
         "Code": "EMS+IFR1+SAG+MS_Fl_B012Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3105,7 +3105,7 @@
         "Code": "EMS+HRGM_B013Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3142,7 +3142,7 @@
         "Code": "EMS+HRGM_Fl_B013Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3179,7 +3179,7 @@
         "Code": "EMS+HRGM+AX_B014Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3216,7 +3216,7 @@
         "Code": "EMS+HRGM+AX_Fl_B014Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3253,7 +3253,7 @@
         "Code": "EMS+HRGM+AX+SAG_B015Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3290,7 +3290,7 @@
         "Code": "EMS+HRGM+AX+SAG_Fl_B015Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3327,7 +3327,7 @@
         "Code": "EMS+HRGM+SAG_B016Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3364,7 +3364,7 @@
         "Code": "EMS+HRGM+SAG_Fl_B016Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3401,7 +3401,7 @@
         "Code": "EMS+LRGM_B017Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3438,7 +3438,7 @@
         "Code": "EMS+LRGM_Fl_B017Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3475,7 +3475,7 @@
         "Code": "EMS+LRGM+AX_B018Md",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3512,7 +3512,7 @@
         "Code": "EMS+LRGM+AX_Fl_B018Md",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3549,7 +3549,7 @@
         "Code": "EMS+LRGM+AX+SAG_B019Md",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3586,7 +3586,7 @@
         "Code": "EMS+LRGM+AX+SAG_Fl_B019Md",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3623,7 +3623,7 @@
         "Code": "EMS+LRGM+SAG_B020Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3660,7 +3660,7 @@
         "Code": "EMS+LRGM+SAG_Fl_B020Mc",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 5.1,
+        "AttributionRevision": "5.1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3697,7 +3697,7 @@
         "Code": "FINDS_B021Ga",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 1,
+        "AttributionRevision": "1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     },
@@ -3734,7 +3734,7 @@
         "Code": "BLIND+TREND_B022Ua",
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
-        "AttributionRevision": 1,
+        "AttributionRevision": "1",
         "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
       }
     }
