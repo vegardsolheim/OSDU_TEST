@@ -138,7 +138,6 @@ System-level object containing business and technical metadata for an external O
 |-----|-----|-----|-----|
 | Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [ConnectedSource.Generic.0.2.0](../dataset/ConnectedSource.Generic.0.2.0.md) | ConnectedSourceRegistryEntryID | one |
-| Referred to by | [ConnectedSourceDataJob.0.2.0](ConnectedSourceDataJob.0.2.0.md) | ConnectedSourceRegistryEntryID | one |
 | Referred to by | [ConnectedSourceDataJob.1.0.0](ConnectedSourceDataJob.1.0.0.md) | ConnectedSourceRegistryEntryID | one |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
  

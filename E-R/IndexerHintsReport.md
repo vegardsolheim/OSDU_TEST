@@ -93,17 +93,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--Basin:1.0.0](master-data/Basin.1.0.0.md)|data.BasinNameAliases[]|object (default)|Deprecated|
 |&rarr; [osdu:wks:master-data--Collection:1.0.0](master-data/Collection.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Collection:1.0.0](master-data/Collection.1.0.0.md)|data.GeoContexts[]|flattened|-|
-|&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:0.2.0](master-data/ConnectedSourceDataJob.0.2.0.md)|data.NameAliases[]|flattened|-|
-|&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:0.2.0](master-data/ConnectedSourceDataJob.0.2.0.md)|data.GeoContexts[]|flattened|-|
-|&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:0.2.0](master-data/ConnectedSourceDataJob.0.2.0.md)|data.Workflows[]|object (default)|-|
-|&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:0.2.0](master-data/ConnectedSourceDataJob.0.2.0.md)|data.Workflows[].Parameters[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.0.0](master-data/ConnectedSourceDataJob.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.0.0](master-data/ConnectedSourceDataJob.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.0.0](master-data/ConnectedSourceDataJob.1.0.0.md)|data.Workflows[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.0.0](master-data/ConnectedSourceDataJob.1.0.0.md)|data.Workflows[].Parameters[]|object (default)|-|
-|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:0.2.0](master-data/ConnectedSourceRegistryEntry.0.2.0.md)|data.NameAliases[]|flattened|-|
-|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:0.2.0](master-data/ConnectedSourceRegistryEntry.0.2.0.md)|data.GeoContexts[]|flattened|-|
-|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:0.2.0](master-data/ConnectedSourceRegistryEntry.0.2.0.md)|data.ServiceAccounts[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0](master-data/ConnectedSourceRegistryEntry.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0](master-data/ConnectedSourceRegistryEntry.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0](master-data/ConnectedSourceRegistryEntry.1.0.0.md)|data.SecuritySchemes[]|object (default)|-|
@@ -191,7 +184,6 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--CollectionPurpose:1.0.0](reference-data/CollectionPurpose.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--CompressionMethodType:1.0.0](reference-data/CompressionMethodType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--ConnectedDataSourceType:1.0.0](reference-data/ConnectedDataSourceType.1.0.0.md)|data.NameAlias[]|flattened|-|
-|&rarr; [osdu:wks:reference-data--ContactRoleType:1.0.0](reference-data/ContactRoleType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--ContractorType:1.0.0](reference-data/ContractorType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md)|data.Usages[]|object (default)|-|

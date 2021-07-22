@@ -63,9 +63,7 @@ Properties shared with all master-data schema instances.
 | Included by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | allOf | one |
 | Included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | allOf | one |
 | Included by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | allOf | one |
-| Included by | [ConnectedSourceDataJob.0.2.0](../master-data/ConnectedSourceDataJob.0.2.0.md) | allOf | one |
 | Included by | [ConnectedSourceDataJob.1.0.0](../master-data/ConnectedSourceDataJob.1.0.0.md) | allOf | one |
-| Included by | [ConnectedSourceRegistryEntry.0.2.0](../master-data/ConnectedSourceRegistryEntry.0.2.0.md) | allOf | one |
 | Included by | [ConnectedSourceRegistryEntry.1.0.0](../master-data/ConnectedSourceRegistryEntry.1.0.0.md) | allOf | one |
 | Included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | allOf | one |
 | Included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | allOf | one |

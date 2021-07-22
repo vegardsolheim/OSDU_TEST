@@ -97,7 +97,6 @@ Reference value for authorizations pertaining to connected data source service a
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
-| Referred to by | [ConnectedSourceRegistryEntry.0.2.0](../master-data/ConnectedSourceRegistryEntry.0.2.0.md) | ServiceAccounts[].AuthorizationTypeID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
