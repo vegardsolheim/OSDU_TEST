@@ -338,7 +338,7 @@ class ReferenceCatalogs(object):
                         ReferenceCatalogs.FILES[ct])
                 identity = ReferenceCatalogs.__look_up(ReferenceCatalogs.OTHER_CATALOGS[ct], value)
                 if identity != '':
-                    result = identity
+                    result = identity + ':'  # this will be used as relationship: need a trailing : for last version
         return result
 
     @staticmethod
