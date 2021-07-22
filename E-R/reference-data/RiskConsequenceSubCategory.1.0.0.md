@@ -78,7 +78,7 @@ References the consequence sub-category of the risk. Possible effects arising we
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.ConsequenceCategoryID| |string|optional|Consequence Category ID|Parent consequence category of the risk for possible effects on Asset, Business & Reputation, Environment, Health & Safety…|<code>^[\w\-\.]+:reference-data\-\-RiskConsequenceCategory:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ConsequenceCategoryID &rarr; [RiskConsequenceCategory](RiskConsequenceCategory.1.0.0.md)| |string|optional|Consequence Category ID|Parent consequence category of the risk for possible effects on Asset, Business & Reputation, Environment, Health & Safety…|<code>^[\w\-\.]+:reference-data\-\-RiskConsequenceCategory:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RiskConsequenceCategory](RiskConsequenceCategory.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

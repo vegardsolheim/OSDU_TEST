@@ -57,7 +57,6 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ChronoStratigraphy.1.0.0](../reference-data/ChronoStratigraphy.1.0.0.md) | allOf | one |
 | Included by | [CollectionPurpose.1.0.0](../reference-data/CollectionPurpose.1.0.0.md) | allOf | one |
 | Included by | [CompressionMethodType.1.0.0](../reference-data/CompressionMethodType.1.0.0.md) | allOf | one |
-| Included by | [ConsequenceCategoryType.1.0.0](../reference-data/ConsequenceCategoryType.1.0.0.md) | allOf | one |
 | Included by | [ContactRoleType.1.0.0](../reference-data/ContactRoleType.1.0.0.md) | allOf | one |
 | Included by | [ContractorType.1.0.0](../reference-data/ContractorType.1.0.0.md) | allOf | one |
 | Included by | [CoordinateReferenceSystem.1.0.0](../reference-data/CoordinateReferenceSystem.1.0.0.md) | allOf | one |
@@ -135,6 +134,8 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ResourceSecurityClassification.1.0.0](../reference-data/ResourceSecurityClassification.1.0.0.md) | allOf | one |
 | Included by | [RigType.1.0.0](../reference-data/RigType.1.0.0.md) | allOf | one |
 | Included by | [RiskCategory.1.0.0](../reference-data/RiskCategory.1.0.0.md) | allOf | one |
+| Included by | [RiskConsequenceCategory.1.0.0](../reference-data/RiskConsequenceCategory.1.0.0.md) | allOf | one |
+| Included by | [RiskConsequenceSubCategory.1.0.0](../reference-data/RiskConsequenceSubCategory.1.0.0.md) | allOf | one |
 | Included by | [RiskDiscipline.1.0.0](../reference-data/RiskDiscipline.1.0.0.md) | allOf | one |
 | Included by | [RiskHierarchyLevel.1.0.0](../reference-data/RiskHierarchyLevel.1.0.0.md) | allOf | one |
 | Included by | [RiskResponseStatus.1.0.0](../reference-data/RiskResponseStatus.1.0.0.md) | allOf | one |
