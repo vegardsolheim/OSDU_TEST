@@ -16,7 +16,7 @@ skinparam class {
     BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
-package "ConnectedSource.Generic.0.2.0 Entity" <<rectangle>>
+package "ConnectedSource.Generic.1.0.0 Entity" <<rectangle>>
 {
 abstract class "Abstraction of Dataset" <<Dataset>>
 "Abstraction of Dataset" <|-- "ConnectedSource:Generic"

@@ -5,21 +5,21 @@
 
 # ConnectedSource.Generic [Status: Pending]
 The dataset linked to a connected source.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--ConnectedSource.Generic:0.2.0`
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--ConnectedSource.Generic:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook ConnectedSource.Generic.0.2.0.xlsx](../../Proposals/dataset/ConnectedSource.Generic.0.2.0.xlsx)
-* Link to &rarr; [Authoring Schema ConnectedSource.Generic.0.2.0.json](../../Authoring/dataset/ConnectedSource.Generic.0.2.0.json)
-* Link to &rarr; [Generated Schema ConnectedSource.Generic.0.2.0.json](../../Generated/dataset/ConnectedSource.Generic.0.2.0.json)
-* Link to &rarr; [Example Record ConnectedSource.Generic.0.2.0.json](../../Examples/dataset/ConnectedSource.Generic.0.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook ConnectedSource.Generic.1.0.0.xlsx](../../Proposals/dataset/ConnectedSource.Generic.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema ConnectedSource.Generic.1.0.0.json](../../Authoring/dataset/ConnectedSource.Generic.1.0.0.json)
+* Link to &rarr; [Generated Schema ConnectedSource.Generic.1.0.0.json](../../Generated/dataset/ConnectedSource.Generic.1.0.0.json)
+* Link to &rarr; [Example Record ConnectedSource.Generic.1.0.0.json](../../Examples/dataset/ConnectedSource.Generic.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ConnectedSource.Generic System Properties (Version Generic.0.2.0)
+## Table of ConnectedSource.Generic System Properties (Version Generic.1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:dataset\-\-ConnectedSource.Generic:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:dataset--ConnectedSource.Generic:72e981d6-aa5f-51ea-a76b-f3f2f01eb53a|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:dataset--ConnectedSource.Generic:0.2.0|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:dataset--ConnectedSource.Generic:1.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -90,7 +90,7 @@ The dataset linked to a connected source.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# ConnectedSource.Generic.0.2.0 Usage
+# ConnectedSource.Generic.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
@@ -103,7 +103,7 @@ The dataset linked to a connected source.
  
 # E-R Diagram ConnectedSource.Generic
  
-![ConnectedSource.Generic.0.2.0](../_diagrams/dataset/ConnectedSource.Generic.0.2.0.png)
+![ConnectedSource.Generic.1.0.0](../_diagrams/dataset/ConnectedSource.Generic.1.0.0.png)
  
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

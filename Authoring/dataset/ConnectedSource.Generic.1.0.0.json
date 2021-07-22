@@ -1,6 +1,6 @@
 {
   "x-osdu-review-status": "Pending",
-  "$id": "https://schema.osdu.opengroup.org/json/dataset/ConnectedSource.Generic.0.2.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/dataset/ConnectedSource.Generic.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ConnectedSource.Generic",
   "description": "The dataset linked to a connected source.",

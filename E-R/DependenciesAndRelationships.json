@@ -1966,7 +1966,7 @@
       }
     ]
   },
-  "ConnectedSource.Generic.0.2.0": {
+  "ConnectedSource.Generic.1.0.0": {
     "dependencies": [
       "AbstractDataset.1.0.0"
     ],
@@ -1978,7 +1978,7 @@
         "name": "Dataset"
       }
     ],
-    "kind": "osdu:wks:dataset--ConnectedSource.Generic:0.2.0",
+    "kind": "osdu:wks:dataset--ConnectedSource.Generic:1.0.0",
     "relations": [
       {
         "cardinality": "1",

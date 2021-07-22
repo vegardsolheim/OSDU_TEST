@@ -45,7 +45,7 @@
   "osdu:wks:AbstractWorkProductComponent:1.0.0": "DEVELOPMENT",
   "osdu:wks:DataCollection:1.0.0": "DEVELOPMENT",
   "osdu:wks:Manifest:1.0.0": "DEVELOPMENT",
-  "osdu:wks:dataset--ConnectedSource.Generic:0.2.0": "DEVELOPMENT",
+  "osdu:wks:dataset--ConnectedSource.Generic:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--File.Generic:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--File.WITSML:1.0.0": "DEVELOPMENT",
@@ -59,9 +59,7 @@
   "osdu:wks:master-data--Agreement:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--Basin:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--Collection:1.0.0": "DEVELOPMENT",
-  "osdu:wks:master-data--ConnectedSourceDataJob:0.2.0": "DEVELOPMENT",
   "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0": "DEVELOPMENT",
-  "osdu:wks:master-data--ConnectedSourceRegistryEntry:0.2.0": "DEVELOPMENT",
   "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--Field:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--GenericMasterData:1.0.0": "DEVELOPMENT",
@@ -91,7 +89,6 @@
   "osdu:wks:reference-data--CollectionPurpose:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--CompressionMethodType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--ConnectedDataSourceType:1.0.0": "DEVELOPMENT",
-  "osdu:wks:reference-data--ContactRoleType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--ContractorType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--CoordinateTransformation:1.0.0": "DEVELOPMENT",
@@ -226,5 +223,4 @@
   "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": "DEVELOPMENT",
-  "schema-namespace:source-context:entity-type:0.0.0": "DEVELOPMENT"
 }

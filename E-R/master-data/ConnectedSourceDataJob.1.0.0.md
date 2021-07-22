@@ -142,7 +142,7 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs[] | many (as array) |
-| Referred to by | [ConnectedSource.Generic.0.2.0](../dataset/ConnectedSource.Generic.0.2.0.md) | ConnectedSourceDataJobID | one |
+| Referred to by | [ConnectedSource.Generic.1.0.0](../dataset/ConnectedSource.Generic.1.0.0.md) | ConnectedSourceDataJobID | one |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

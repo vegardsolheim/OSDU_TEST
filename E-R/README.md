@@ -52,7 +52,7 @@
 ## "data-collection" Schemas
 * [DataCollection.1.0.0](data-collection/DataCollection.1.0.0.md)
 ## "dataset" Schemas
-* [ConnectedSource.Generic.0.2.0](dataset/ConnectedSource.Generic.0.2.0.md)
+* [ConnectedSource.Generic.1.0.0](dataset/ConnectedSource.Generic.1.0.0.md)
 * [File.CompressedVectorHeaders.1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md)
 * [File.Generic.1.0.0](dataset/File.Generic.1.0.0.md)
 * [File.WITSML.1.0.0](dataset/File.WITSML.1.0.0.md)
