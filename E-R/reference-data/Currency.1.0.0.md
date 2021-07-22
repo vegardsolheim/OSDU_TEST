@@ -119,7 +119,7 @@ Status: Published
 |Brunei Dollar|Currency used in Brunei Darussalam.|BND|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|96|$|
 |Bulgarian Lev|Currency used in Bulgaria.|BGN|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|975|лв|
 |Burundi Franc|Currency used in Burundi.|BIF|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|108|Fr|
-|CFA Franc BCEAO|Currency used in Benin, Burkina Faso, Côte d'Ivoire, Guinea-Bissau, Mali, Niger (the), Senegal, Togo.|XOF|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|952|Fr|
+|CFA Franc BCEAO|Currency used in Benin, Burkina Faso, Côte d&#x27;Ivoire, Guinea-Bissau, Mali, Niger (the), Senegal, Togo.|XOF|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|952|Fr|
 |CFA Franc BEAC|Currency used in Cameroon, Central African Republic (the), Chad, Congo (the), Equatorial Guinea, Gabon.|XAF|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|950|Fr|
 |CFP Franc|Currency used in French Polynesia, New Caledonia, Wallis and Futuna.|XPF|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|953|Fr|
 |Cabo Verde Escudo|Currency used in Cabo Verde.|CVE|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|132|Esc or $|

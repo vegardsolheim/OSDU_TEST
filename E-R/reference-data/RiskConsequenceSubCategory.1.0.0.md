@@ -3,24 +3,23 @@
 
 [[_TOC_]]
 
-# ConsequenceCategoryType [Status: Accepted]
-Consequence category of the risk for possible effects on Asset, Business & Reputation, Environment, Health & Safety…
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ConsequenceCategoryType:1.0.0`
-* Governance Authorities: osdu
+# RiskConsequenceSubCategory [Status: Accepted]
+References the consequence sub-category of the risk. Possible effects arising were a risk event to occur.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0`
+* Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook ConsequenceCategoryType.1.0.0.xlsx](../../Proposals/reference-data/ConsequenceCategoryType.1.0.0.xlsx)
-* Link to &rarr; [Authoring Schema ConsequenceCategoryType.1.0.0.json](../../Authoring/reference-data/ConsequenceCategoryType.1.0.0.json)
-* Link to &rarr; [Generated Schema ConsequenceCategoryType.1.0.0.json](../../Generated/reference-data/ConsequenceCategoryType.1.0.0.json)
-* Link to &rarr; [Example Record ConsequenceCategoryType.1.0.0.json](../../Examples/reference-data/ConsequenceCategoryType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook RiskConsequenceSubCategory.1.0.0.xlsx](../../Proposals/reference-data/RiskConsequenceSubCategory.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema RiskConsequenceSubCategory.1.0.0.json](../../Authoring/reference-data/RiskConsequenceSubCategory.1.0.0.json)
+* Link to &rarr; [Generated Schema RiskConsequenceSubCategory.1.0.0.json](../../Generated/reference-data/RiskConsequenceSubCategory.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ConsequenceCategoryType System Properties (Version 1.0.0)
+## Table of RiskConsequenceSubCategory System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-ConsequenceCategoryType:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ConsequenceCategoryType:efde5dfa-f4ec-5931-84c7-2cf84f766d72|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--ConsequenceCategoryType:1.0.0|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-RiskConsequenceSubCategory:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--RiskConsequenceSubCategory:a2ad9387-d96f-543e-9447-3be6d8212e92|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -42,11 +41,19 @@ Consequence category of the risk for possible effects on Asset, Business & Reput
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ConsequenceCategoryType Data Properties (Version 1.0.0)
+## Table of RiskConsequenceSubCategory Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of RiskConsequenceSubCategory Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -62,25 +69,93 @@ Consequence category of the risk for possible effects on Asset, Business & Reput
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of RiskConsequenceSubCategory Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.ConsequenceCategoryID| |string|optional|Consequence Category ID|Parent consequence category of the risk for possible effects on Asset, Business & Reputation, Environment, Health & Safety…|<code>^[\w\-\.]+:reference-data\-\-RiskConsequenceCategory:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of RiskConsequenceSubCategory Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# ConsequenceCategoryType.1.0.0 Usage
+# Reference Values for RiskConsequenceSubCategory.1.0.0
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
-| Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | ConsequenceCategoryID | one |
+
+Status: Authoring
+
+
+|Name|AliasName|AliasNameTypeID|Description|AttributionAuthority|(COMMENTS: insert comment)|State|
+|-----|-----|-----|-----|-----|-----|-----|
+|Asset - 3rd Party|Asset|-|Consequences related to Assets - 3rd Party, with examples of 3rd party: equipment leased from a 3rd party ...|Well Delivery Schema Group|-|Accepted|
+|Asset - Computer|Asset|-|Consequences related to Assets - Computer, with examples of computer: laptops, PC&#x27;s ...|Well Delivery Schema Group|-|Accepted|
+|Asset - Equipment|Asset|Parent|Consequences related to Assets - Equipment, with examples of equipment: facilities, drilling rig surface equipment, BOP&#x27;s …|Well Delivery Schema Group|-|Accepted|
+|Asset - Products|Asset|-|Consequences related to Assets - Products, with examples of products: chemicals, drill bits …|Well Delivery Schema Group|-|Accepted|
+|Automotive Heavy|Health &amp; Safety|-|Consequences related to Automotive Heavy, defined as vehicles weighing greater than 3.5 - 7 tonnes|Well Delivery Schema Group|-|Accepted|
+|Automotive Light|Health &amp; Safety|-|Consequences related to Automotive Light, defined as vehicles weighing less than 3.5 - 7 tonnes|Well Delivery Schema Group|-|Accepted|
+|Business - Financial|Business &amp; Reputation|-|Financial consequences should the risk occur|Well Delivery Schema Group|-|Accepted|
+|Business - Non-Financial - Accounting &amp; Control|Business &amp; Reputation|-|Consequences related to financial audit findings and/or incorrect financial reporting should the risk occur|Well Delivery Schema Group|-|Accepted|
+|Business - Non-Financial - Government, Legal, Regulatory Enforcement|Business &amp; Reputation|-|Government, legal and or regulatory consequences should the risk occur|Well Delivery Schema Group|-|Accepted|
+|Business - Non-Financial - Key Stakeholder Reaction|Business &amp; Reputation|-|Consequences related to damaged relationships with key stakeholders should the risk occur|Well Delivery Schema Group|-|Accepted|
+|Business - Non-Financial - Media &amp; Public Reaction|Business &amp; Reputation|-|Media and reputational consequences should the risk occur|Well Delivery Schema Group|-|Accepted|
+|Business Process|Business &amp; Reputation|-|Consequences related to Process, with examples being: generation of scrap during a manufacturing process, containment failure …|Well Delivery Schema Group|-|Accepted|
+|Environment - Accidental Discharge|Environment|-|Consequences related to Environment - Accidental Discharge, with examples being: a fluid breaching a pipeline / tank, a gas being released into the atmosphere …|Well Delivery Schema Group|-|Accepted|
+|Environment - Inappropriate Disposal|Environment|-|Consequences related to Environment - Inappropriate Disposal, with examples being: drilled cuttings disposal …|Well Delivery Schema Group|-|Accepted|
+|Environment - Physical Damage|Environment|-|Consequences related to Environment - Physical Damage, with examples being: damage fauna or flora …|Well Delivery Schema Group|-|Accepted|
+|Environment - Sanctions and Scrutiny|Environment|-|Consequences related to Environment - Sanctions and Scrutiny, with examples being: trade barriers, tariffs, restrictions on financial transactions …|Well Delivery Schema Group|-|Accepted|
+|Export/loading system shutdown|Business &amp; Reputation|-|Shut-down of export / loading systems|Well Delivery Schema Group|-|Accepted|
+|Fine/Penalties|Business &amp; Reputation|-|Consequences related to Fine/Penalties, with examples being: regulatory fines|Well Delivery Schema Group|-|Accepted|
+|Flaring - no production loss|Environment|-|Flaring but with no loss of production|Well Delivery Schema Group|-|Accepted|
+|Flaring - production loss|Environment|-|Flaring and loss of production|Well Delivery Schema Group|-|Accepted|
+|Information - 3rd Party|Information|-|Consequences related to Information - 3rd Party, with examples being: lost data due to mishandling, storage of data under unsuitable conditions …|Well Delivery Schema Group|-|Accepted|
+|Information - Client|Information|-|Consequences related to Information - Client, with examples being:  incomplete data acquisition, lost data due to mishandling, storage of data under unsuitable conditions …|Well Delivery Schema Group|-|Accepted|
+|Information - Schlumberger|Information|-|Consequences related to Information - Schlumberger, with examples being: lost data due to mishandling, storage of data under unsuitable conditions …|Well Delivery Schema Group|-|Accepted|
+|Injection shutdown (gas or water injection)|Business &amp; Reputation|-|Shut down of injection (gas or water)|Well Delivery Schema Group|-|Accepted|
+|NPT 3rd Party|Business &amp; Reputation|-|Consequences related to NPT 3rd Party, with an example being financial loss associated with Non-Productive Time during operations|Well Delivery Schema Group|-|Accepted|
+|NPT Client|Business &amp; Reputation|-|Consequences related to NPT Client, with an example being financial loss associated with Non-Productive Time during operations|Well Delivery Schema Group|-|Accepted|
+|NPT Schlumberger|Business &amp; Reputation|-|Consequences related to NPT Schlumberger, with an example being financial loss associated with Non-Productive Time during operations|Well Delivery Schema Group|GROUP: Not required. Covered by &#x27;NPT 3rd Party&#x27;|Rejected|
+|No immediate consequence|-|-|-|-|-|Rejected|
+|Other|-|-|-|-|-|Rejected|
+|Personnel Injury|Health &amp; Safety|-|Consequences related to Personnel Injury, with examples being; time away from work, ability to perform a restricted scope of work|Well Delivery Schema Group|-|Accepted|
+|Personnel Non-Occupational Illness|Health &amp; Safety|-|Consequences related to Personnel Non-Occupational Illness, with examples being; heart disease, diabetes …|Well Delivery Schema Group|-|Accepted|
+|Personnel Occupational Illness|Health &amp; Safety|-|Consequences related to Personnel Occupational Illness, with examples being; skin or respiratory irritation from exposure to chemicals …|Well Delivery Schema Group|-|Accepted|
+|Production shutdown (oil and/or gas system)|Business &amp; Reputation|-|Shut down of production oil and/or gas)|Well Delivery Schema Group|-|Accepted|
+|Public Health &amp; Safety|Health &amp; Safety|-|Consequences related to the health and safety of the public|Well Delivery Schema Group|-|Accepted|
+|Reduced export/loading|Business &amp; Reputation|-|Reduction in export/loading|Well Delivery Schema Group|-|Accepted|
+|Reduced injection (gas or water injection)|Business &amp; Reputation|-|Reduction in injection (gas or water)|Well Delivery Schema Group|-|Accepted|
+|Reduced production(oil and/or gas system)|Business &amp; Reputation|-|Reduction of production (oil and/or gas)|Well Delivery Schema Group|-|Accepted|
+|Redundancy, spare capacity reduced or lost|Business &amp; Reputation|-|Reduction or loss of spare capacity|Well Delivery Schema Group|-|Accepted|
+|Reputation|Business &amp; Reputation|-|Consequences related to Reputation, with examples being: ethical reputation, data integrity reputation …|Well Delivery Schema Group|GROUP: Rejected as duplicate|Rejected|
+|Revenue|Business &amp; Reputation|-|Consequences related to Revenue, with examples being: inability to deliver services, lost work …|Well Delivery Schema Group|GROUP: Rejected as duplicate|Rejected|
+|Shutdown of multiple wells|Business &amp; Reputation|-|Multiple wells shut down|Well Delivery Schema Group|-|Accepted|
+|Shutdown of single well|Business &amp; Reputation|-|a single well shut down|Well Delivery Schema Group|-|Accepted|
+|Unknown|-|-|-|-|-|Rejected|
+|Workforce Health &amp; Safety|Health &amp; Safety|-|Consequences related to the health and safety of the work force|Well Delivery Schema Group|-|Accepted|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
-# E-R Diagram ConsequenceCategoryType
- 
-![ConsequenceCategoryType.1.0.0](../_diagrams/reference-data/ConsequenceCategoryType.1.0.0.png)
- 
+
+# RiskConsequenceSubCategory.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | ConsequenceSubCategoryID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -8,7 +8,6 @@ A geographic object which can be described by a set of points.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractSpatialLocation:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractSpatialLocation.1.0.0.json](../../Authoring/abstract/AbstractSpatialLocation.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractSpatialLocation.1.0.0.json](../../Generated/abstract/AbstractSpatialLocation.1.0.0.json)
-* Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -41,8 +40,8 @@ A geographic object which can be described by a set of points.
 | Included by | [AbstractWorkProductComponent.1.0.0](AbstractWorkProductComponent.1.0.0.md) | SpatialArea | one |
 | Included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | SpatialPoint | one |
 | Included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | SpatialArea | one |
-| Included by | [GeometricTargetSet.1.0.0](../master-data/GeometricTargetSet.1.0.0.md) | Targets.Location | many (as array) |
-| Included by | [GeometricTargetSet.1.0.0](../master-data/GeometricTargetSet.1.0.0.md) | Targets.Geometry.GeometrySections.Location | many (as array) |
+| Included by | [GeometricTargetSet.1.0.0](../master-data/GeometricTargetSet.1.0.0.md) | Targets[].Location | many (as array) |
+| Included by | [GeometricTargetSet.1.0.0](../master-data/GeometricTargetSet.1.0.0.md) | Targets[].Geometry.GeometrySections[].Location | many (as array) |
 | Included by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | FirstLocation | one |
 | Included by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | LastLocation | one |
 | Included by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | LiveTraceOutline | one |

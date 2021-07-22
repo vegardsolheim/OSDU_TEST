@@ -43,11 +43,20 @@ Information about a single well. A well is a unique surface location from which 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellPlanningWell Data Properties (Version 1.0.0)
+## Table of WellPlanningWell Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of WellPlanningWell Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellID &rarr; [Well](Well.1.0.0.md)| |string|optional|Well ID|Identifier of the parent well.|<code>^[\w\-\.]+:master-data\-\-Well:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Well](Well.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TimeZone| |string|optional|Time Zone|The UTC time zone in which  well is located - expressed as ISO 8601.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TypeWell| |string|optional|Type Well|Proposed values : Mining, Petroleum, Scientific, Geothermal, Storage, Surface Coring, Water well|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -56,6 +65,14 @@ Information about a single well. A well is a unique surface location from which 
 |data.IssueDateTime| |number|optional|Issue Date-Time|Date and time license was issued|(No pattern)|(No format)|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BlockID &rarr; [GeoPoliticalEntity](GeoPoliticalEntity.1.0.0.md)| |string|optional|Block ID|Identifier of the Geopolitical Entity that describes the Block associated to the Licence|<code>^[\w\-\.]+:master-data\-\-GeoPoliticalEntity:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeoPoliticalEntity](GeoPoliticalEntity.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperatorPercentInterest| |number|optional|Operator Percent Interest|Interest for Operator, Commonly in percent|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of WellPlanningWell Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -65,7 +82,7 @@ Information about a single well. A well is a unique surface location from which 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | WellID | one |
 | Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | WellPlanningWellID | one |

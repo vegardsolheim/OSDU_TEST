@@ -141,7 +141,8 @@
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen"
             }
-          }
+          },
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -149,7 +150,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }

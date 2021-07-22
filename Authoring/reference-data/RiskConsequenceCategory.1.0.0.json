@@ -4,9 +4,9 @@
   "x-osdu-governance-authorities": [
     "osdu"
   ],
-  "$id": "https://schema.osdu.opengroup.org/json/reference-data/ConsequenceCategoryType.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/RiskConsequenceCategory.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "ConsequenceCategoryType",
+  "title": "RiskConsequenceCategory",
   "description": "Consequence category of the risk for possible effects on Asset, Business & Reputation, Environment, Health & Safety\u2026",
   "type": "object",
   "allOf": [

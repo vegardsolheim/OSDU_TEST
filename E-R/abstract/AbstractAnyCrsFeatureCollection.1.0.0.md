@@ -8,8 +8,6 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractAnyCrsFeatureCollection:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractAnyCrsFeatureCollection.1.0.0.json](../../Authoring/abstract/AbstractAnyCrsFeatureCollection.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractAnyCrsFeatureCollection.1.0.0.json](../../Generated/abstract/AbstractAnyCrsFeatureCollection.1.0.0.json)
-* Link to worked examples in context &rarr; [Topic: Frame Of Reference](../../Examples/WorkedExamples/FrameOfReference/README.md)
-* Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

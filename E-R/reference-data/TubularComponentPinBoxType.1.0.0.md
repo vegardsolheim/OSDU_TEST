@@ -90,10 +90,10 @@ Status: Published
 
 |Name|Description|Code|
 |-----|-----|-----|
-|BoxBox|Component to component connection from 'BoxBox' type|BoxBox|
-|BoxPin|Component to component connection from 'BoxPin' type|BoxPin|
-|PinBox|Component to component connection from 'PinBox' type|PinBox|
-|PinPin|Component to component connection from 'PinPin' type|PinPin|
+|BoxBox|Component to component connection from &#x27;BoxBox&#x27; type|BoxBox|
+|BoxPin|Component to component connection from &#x27;BoxPin&#x27; type|BoxPin|
+|PinBox|Component to component connection from &#x27;PinBox&#x27; type|PinBox|
+|PinPin|Component to component connection from &#x27;PinPin&#x27; type|PinPin|
 
 
  

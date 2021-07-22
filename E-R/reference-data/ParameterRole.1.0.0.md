@@ -101,8 +101,8 @@ Status: Published
 |Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
 |-----|-----|-----|-----|-----|-----|
 |Agent|The related object is an agent to the activity.|Agent|OSDU|evergreen|R3|
-|Constraint|The related object 'constrains' the activity.|Constraint|OSDU|evergreen|R3|
-|Control|The related object 'controls' the activity.|Control|OSDU|evergreen|R3|
+|Constraint|The related object &#x27;constrains&#x27; the activity.|Constraint|OSDU|evergreen|R3|
+|Control|The related object &#x27;controls&#x27; the activity.|Control|OSDU|evergreen|R3|
 |Input Direct|The related object is a direct input to the activity|InputDirect|OSDU|evergreen|R3|
 |Input Indirect|The related object is a indirect input to the activity|InputIndirect|OSDU|evergreen|R3|
 |Input Reference|The related object is a reference used as input to the activity|InputReference|OSDU|evergreen|R3|

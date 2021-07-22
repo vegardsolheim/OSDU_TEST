@@ -389,7 +389,8 @@
           "required": [
             "WellboreID",
             "FluidIntervals"
-          ]
+          ],
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -397,7 +398,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }

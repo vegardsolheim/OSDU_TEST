@@ -91,11 +91,11 @@ Status: Published
 |Name|AliasName|AliasNameTypeID|Description|Code|AttributionAuthority|Action|Comment|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Beam Pump|Sucker-Rod Pump|-|Artificial lift applied with beam (or sucker-rod) pump.|BeamPump|OSDU|-|-|
-|Electrical Submersible Pump|ESP|Abbreviation|Artificial lift applied with an electrical, submersible, pump.|ElectricalSubmersiblePump|OSDU|update|Acronym -> Abbreviation|
+|Electrical Submersible Pump|ESP|Abbreviation|Artificial lift applied with an electrical, submersible, pump.|ElectricalSubmersiblePump|OSDU|update|Acronym -&gt; Abbreviation|
 |Gas Lift|-|-|Artificial lift applied with gas.|GasLift|OSDU|-|-|
 |No Artificial Lift|-|-|No artificial lift used|NoArtificialLift|OSDU|-|-|
 |Other Lift Type|-|-|Artificial lift applied with an unreferenced method|OtherLiftType|OSDU|-|-|
-|Progressive Cavity Pump|PCP|Abbreviation|Artificial lift applied with a progressive cavity pump|ProgressiveCavityPump|OSDU|update|Acronym -> Abbreviation|
+|Progressive Cavity Pump|PCP|Abbreviation|Artificial lift applied with a progressive cavity pump|ProgressiveCavityPump|OSDU|update|Acronym -&gt; Abbreviation|
 
 
  

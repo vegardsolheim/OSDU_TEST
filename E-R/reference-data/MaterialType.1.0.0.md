@@ -90,55 +90,54 @@ Status: Published
 
 |Name|DefinitionOrganisationID|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Action|Comment|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|13Cr1Ni|-|Tubular Component made from '13Cr1Ni' based material|13Cr1Ni|OSDU|-|-|-|TubularComponentValue|
-|13CrL80Casing&Tubing|-|Tubular Component made from '13CrL80Casing&Tubing' based material|13CrL80Casing&Tubing|OSDU|-|-|-|TubularComponentValue|
-|13Cr|-|Tubular Component made from '13Cr' based material|13Cr|OSDU|-|-|-|TubularComponentValue|
-|1515LCDrillCollar|-|Tubular Component made from '1515LCDrillCollar' based material|1515LCDrillCollar|OSDU|-|-|-|TubularComponentValue|
-|1515LC|-|Tubular Component made from '1515LC' based material|1515LC|OSDU|-|-|-|TubularComponentValue|
-|174PH|-|Tubular Component made from '174PH' based material|174PH|OSDU|-|-|-|TubularComponentValue|
-|203522Cr35Ni4Mo|-|Tubular Component made from '203522Cr35Ni4Mo' based material|203522Cr35Ni4Mo|OSDU|-|-|-|TubularComponentValue|
-|253525Cr32Ni3Mo|-|Tubular Component made from '253525Cr32Ni3Mo' based material|253525Cr32Ni3Mo|OSDU|-|-|-|TubularComponentValue|
-|255025Cr50Ni6Mo|-|Tubular Component made from '255025Cr50Ni6Mo' based material|255025Cr50Ni6Mo|OSDU|-|-|-|TubularComponentValue|
-|4140110|-|Tubular Component made from '4140110' based material|4140110|OSDU|-|-|-|TubularComponentValue|
-|4140|-|Tubular Component made from '4140' based material|4140|OSDU|-|-|-|TubularComponentValue|
-|42Cr4Mo|-|Tubular Component made from '42Cr4Mo' based material|42Cr4Mo|OSDU|-|-|-|TubularComponentValue|
-|718|-|Tubular Component made from '718' based material|718|OSDU|-|-|-|TubularComponentValue|
-|82521Cr42Ni3Mo|-|Tubular Component made from '82521Cr42Ni3Mo' based material|82521Cr42Ni3Mo|OSDU|-|-|-|TubularComponentValue|
-|925|-|Tubular Component made from '925' based material|925|OSDU|-|-|-|TubularComponentValue|
-|9Cr1Mo|-|Tubular Component made from '9Cr1Mo' based material|9Cr1Mo|OSDU|-|-|-|TubularComponentValue|
-|9CrL80Casing&Tubing|-|Tubular Component made from '9CrL80Casing&Tubing' based material|9CrL80Casing&Tubing|OSDU|-|-|-|TubularComponentValue|
-|Alloy25DrillCollar|-|Tubular Component made from 'Alloy25DrillCollar' based material|Alloy25DrillCollar|OSDU|-|-|-|TubularComponentValue|
-|Alloy2827Cr31Ni4Mo|-|Tubular Component made from 'Alloy2827Cr31Ni4Mo' based material|Alloy2827Cr31Ni4Mo|OSDU|-|-|-|TubularComponentValue|
-|Brass|-|Tubular Component made from 'Brass' based material|Brass|OSDU|-|-|-|TubularComponentValue|
-|CRAC27615Cr60Ni16Mo|-|Tubular Component made from 'CRAC27615Cr60Ni16Mo' based material|CRAC27615Cr60Ni16Mo|OSDU|-|-|-|TubularComponentValue|
-|CS|-|Tubular Component made from 'CS' based material|CS|OSDU|-|-|-|TubularComponentValue|
-|Condensate|PPDM|The Condensate Product Kind is a natural gas mixture that exists in a gas phase at reservoir conditions but condenses to a liquid phase as the gas temperature drops during production and processing.|Condensate|The Open Group|OSDU Data Platform|Evergreen|Add|Dropped "Gas" prefix from the name|
-|Duplex22Cr5Ni3Mo|-|Tubular Component made from 'Duplex22Cr5Ni3Mo' based material|Duplex22Cr5Ni3Mo|OSDU|-|-|-|TubularComponentValue|
-|Duplex25Cr7Ni3Mo|-|Tubular Component made from 'Duplex25Cr7Ni3Mo' based material|Duplex25Cr7Ni3Mo|OSDU|-|-|-|TubularComponentValue|
-|G322Cr50Ni7Mo|-|Tubular Component made from 'G322Cr50Ni7Mo' based material|G322Cr50Ni7Mo|OSDU|-|-|-|TubularComponentValue|
+|13Cr1Ni|-|Tubular Component made from &#x27;13Cr1Ni&#x27; based material|13Cr1Ni|OSDU|-|-|-|TubularComponentValue|
+|13CrL80Casing&amp;Tubing|-|Tubular Component made from &#x27;13CrL80Casing&amp;Tubing&#x27; based material|13CrL80Casing&amp;Tubing|OSDU|-|-|-|TubularComponentValue|
+|13Cr|-|Tubular Component made from &#x27;13Cr&#x27; based material|13Cr|OSDU|-|-|-|TubularComponentValue|
+|1515LCDrillCollar|-|Tubular Component made from &#x27;1515LCDrillCollar&#x27; based material|1515LCDrillCollar|OSDU|-|-|-|TubularComponentValue|
+|1515LC|-|Tubular Component made from &#x27;1515LC&#x27; based material|1515LC|OSDU|-|-|-|TubularComponentValue|
+|174PH|-|Tubular Component made from &#x27;174PH&#x27; based material|174PH|OSDU|-|-|-|TubularComponentValue|
+|203522Cr35Ni4Mo|-|Tubular Component made from &#x27;203522Cr35Ni4Mo&#x27; based material|203522Cr35Ni4Mo|OSDU|-|-|-|TubularComponentValue|
+|253525Cr32Ni3Mo|-|Tubular Component made from &#x27;253525Cr32Ni3Mo&#x27; based material|253525Cr32Ni3Mo|OSDU|-|-|-|TubularComponentValue|
+|255025Cr50Ni6Mo|-|Tubular Component made from &#x27;255025Cr50Ni6Mo&#x27; based material|255025Cr50Ni6Mo|OSDU|-|-|-|TubularComponentValue|
+|4140110|-|Tubular Component made from &#x27;4140110&#x27; based material|4140110|OSDU|-|-|-|TubularComponentValue|
+|4140|-|Tubular Component made from &#x27;4140&#x27; based material|4140|OSDU|-|-|-|TubularComponentValue|
+|42Cr4Mo|-|Tubular Component made from &#x27;42Cr4Mo&#x27; based material|42Cr4Mo|OSDU|-|-|-|TubularComponentValue|
+|718|-|Tubular Component made from &#x27;718&#x27; based material|718|OSDU|-|-|-|TubularComponentValue|
+|82521Cr42Ni3Mo|-|Tubular Component made from &#x27;82521Cr42Ni3Mo&#x27; based material|82521Cr42Ni3Mo|OSDU|-|-|-|TubularComponentValue|
+|925|-|Tubular Component made from &#x27;925&#x27; based material|925|OSDU|-|-|-|TubularComponentValue|
+|9Cr1Mo|-|Tubular Component made from &#x27;9Cr1Mo&#x27; based material|9Cr1Mo|OSDU|-|-|-|TubularComponentValue|
+|9CrL80Casing&amp;Tubing|-|Tubular Component made from &#x27;9CrL80Casing&amp;Tubing&#x27; based material|9CrL80Casing&amp;Tubing|OSDU|-|-|-|TubularComponentValue|
+|Alloy25DrillCollar|-|Tubular Component made from &#x27;Alloy25DrillCollar&#x27; based material|Alloy25DrillCollar|OSDU|-|-|-|TubularComponentValue|
+|Alloy2827Cr31Ni4Mo|-|Tubular Component made from &#x27;Alloy2827Cr31Ni4Mo&#x27; based material|Alloy2827Cr31Ni4Mo|OSDU|-|-|-|TubularComponentValue|
+|Brass|-|Tubular Component made from &#x27;Brass&#x27; based material|Brass|OSDU|-|-|-|TubularComponentValue|
+|CRAC27615Cr60Ni16Mo|-|Tubular Component made from &#x27;CRAC27615Cr60Ni16Mo&#x27; based material|CRAC27615Cr60Ni16Mo|OSDU|-|-|-|TubularComponentValue|
+|CS|-|Tubular Component made from &#x27;CS&#x27; based material|CS|OSDU|-|-|-|TubularComponentValue|
+|Condensate|PPDM|The Condensate Product Kind is a natural gas mixture that exists in a gas phase at reservoir conditions but condenses to a liquid phase as the gas temperature drops during production and processing.|Condensate|The Open Group|OSDU Data Platform|Evergreen|Add|Dropped &quot;Gas&quot; prefix from the name|
+|Duplex22Cr5Ni3Mo|-|Tubular Component made from &#x27;Duplex22Cr5Ni3Mo&#x27; based material|Duplex22Cr5Ni3Mo|OSDU|-|-|-|TubularComponentValue|
+|Duplex25Cr7Ni3Mo|-|Tubular Component made from &#x27;Duplex25Cr7Ni3Mo&#x27; based material|Duplex25Cr7Ni3Mo|OSDU|-|-|-|TubularComponentValue|
+|G322Cr50Ni7Mo|-|Tubular Component made from &#x27;G322Cr50Ni7Mo&#x27; based material|G322Cr50Ni7Mo|OSDU|-|-|-|TubularComponentValue|
 |Gas|PPDM|The Gas Product Kind is a hydrocarbon substance that exists as a vapor at reservoir conditions or flashes into a vapor during subsequent processing.|Gas|The Open Group|OSDU Data Platform|Evergreen|Add|-|
-|Monel|-|Tubular Component made from 'Monel' based material|Monel|OSDU|-|-|-|TubularComponentValue|
+|Monel|-|Tubular Component made from &#x27;Monel&#x27; based material|Monel|OSDU|-|-|-|TubularComponentValue|
 |Nonhydrocarbon Gas|PPDM|The Nonhydrocarbon Gas Product Kind is a non-hydrocarbon substance that exists as a vapor at reservoir conditions or flashes into a vapor during subsequent processing.|NonhydrocarbonGas|The Open Group|OSDU Data Platform|Evergreen|Add|-|
 |Oil|PPDM|The Oil Product Kind is a mixture of hydrocarbon substances that occurs as a liquid at stock tank conditions.|Oil|The Open Group|OSDU Data Platform|Evergreen|Add|-|
-|SST|-|Tubular Component made from 'SST' based material|SST|OSDU|-|-|-|TubularComponentValue|
-|StainlessSteel|-|Tubular Component made from 'StainlessSteel' based material|StainlessSteel|OSDU|-|-|-|TubularComponentValue|
-|Steam|PPDM|The Steam Product Kind is water in the gas phase.|Steam|PPDM|Well Status & Classification|v3|Add|Replaced "type" with "kind"|
-|SteelCasing&Tubing|-|Tubular Component made from 'SteelCasing&Tubing' based material|SteelCasing&Tubing|OSDU|-|-|-|TubularComponentValue|
-|SteelCoiledTubing|-|Tubular Component made from 'SteelCoiledTubing' based material|SteelCoiledTubing|OSDU|-|-|-|TubularComponentValue|
-|SteelDrillCollar|-|Tubular Component made from 'SteelDrillCollar' based material|SteelDrillCollar|OSDU|-|-|-|TubularComponentValue|
-|SteelDrillPipe|-|Tubular Component made from 'SteelDrillPipe' based material|SteelDrillPipe|OSDU|-|-|-|TubularComponentValue|
-|SteelLinePipeASTM|-|Tubular Component made from 'SteelLinePipeASTM' based material|SteelLinePipeASTM|OSDU|-|-|-|TubularComponentValue|
-|SteelLinePipe|-|Tubular Component made from 'SteelLinePipe' based material|SteelLinePipe|OSDU|-|-|-|TubularComponentValue|
-|SteelLowAlloySteel|-|Tubular Component made from 'SteelLowAlloySteel' based material|SteelLowAlloySteel|OSDU|-|-|-|TubularComponentValue|
-|Steel|-|Tubular Component made from 'Steel' based material|Steel|OSDU|-|-|-|TubularComponentValue|
-|Super13Cr4Ni1Mo|-|Tubular Component made from 'Super13Cr4Ni1Mo' based material|Super13Cr4Ni1Mo|OSDU|-|-|-|TubularComponentValue|
-|Super13Cr5Ni1Mo|-|Tubular Component made from 'Super13Cr5Ni1Mo' based material|Super13Cr5Ni1Mo|OSDU|-|-|-|TubularComponentValue|
-|Super13Cr5Ni2Mo|-|Tubular Component made from 'Super13Cr5Ni2Mo' based material|Super13Cr5Ni2Mo|OSDU|-|-|-|TubularComponentValue|
-|Super13Cr5Ni3Mo|-|Tubular Component made from 'Super13Cr5Ni3Mo' based material|Super13Cr5Ni3Mo|OSDU|-|-|-|TubularComponentValue|
-|SuperDuplex25Cr7Ni4Mo|-|Tubular Component made from 'SuperDuplex25Cr7Ni4Mo' based material|SuperDuplex25Cr7Ni4Mo|OSDU|-|-|-|TubularComponentValue|
-|SuperDuplex26Cr6Ni3Mo|-|Tubular Component made from 'SuperDuplex26Cr6Ni3Mo' based material|SuperDuplex26Cr6Ni3Mo|OSDU|-|-|-|TubularComponentValue|
-|Water|PPDM|The Water Product Kind is a chemical substance of hydrogen and oxygen (H2O). In common usage, water is the liquid phase.|Water|PPDM|Well Status & Classification|v3|Add|Remove last sentence "Water is denser than oil or gas."
-Replaced "type" with "kind"|
+|SST|-|Tubular Component made from &#x27;SST&#x27; based material|SST|OSDU|-|-|-|TubularComponentValue|
+|StainlessSteel|-|Tubular Component made from &#x27;StainlessSteel&#x27; based material|StainlessSteel|OSDU|-|-|-|TubularComponentValue|
+|Steam|PPDM|The Steam Product Kind is water in the gas phase.|Steam|PPDM|Well Status &amp; Classification|v3|Add|Replaced &quot;type&quot; with &quot;kind&quot;|
+|SteelCasing&amp;Tubing|-|Tubular Component made from &#x27;SteelCasing&amp;Tubing&#x27; based material|SteelCasing&amp;Tubing|OSDU|-|-|-|TubularComponentValue|
+|SteelCoiledTubing|-|Tubular Component made from &#x27;SteelCoiledTubing&#x27; based material|SteelCoiledTubing|OSDU|-|-|-|TubularComponentValue|
+|SteelDrillCollar|-|Tubular Component made from &#x27;SteelDrillCollar&#x27; based material|SteelDrillCollar|OSDU|-|-|-|TubularComponentValue|
+|SteelDrillPipe|-|Tubular Component made from &#x27;SteelDrillPipe&#x27; based material|SteelDrillPipe|OSDU|-|-|-|TubularComponentValue|
+|SteelLinePipeASTM|-|Tubular Component made from &#x27;SteelLinePipeASTM&#x27; based material|SteelLinePipeASTM|OSDU|-|-|-|TubularComponentValue|
+|SteelLinePipe|-|Tubular Component made from &#x27;SteelLinePipe&#x27; based material|SteelLinePipe|OSDU|-|-|-|TubularComponentValue|
+|SteelLowAlloySteel|-|Tubular Component made from &#x27;SteelLowAlloySteel&#x27; based material|SteelLowAlloySteel|OSDU|-|-|-|TubularComponentValue|
+|Steel|-|Tubular Component made from &#x27;Steel&#x27; based material|Steel|OSDU|-|-|-|TubularComponentValue|
+|Super13Cr4Ni1Mo|-|Tubular Component made from &#x27;Super13Cr4Ni1Mo&#x27; based material|Super13Cr4Ni1Mo|OSDU|-|-|-|TubularComponentValue|
+|Super13Cr5Ni1Mo|-|Tubular Component made from &#x27;Super13Cr5Ni1Mo&#x27; based material|Super13Cr5Ni1Mo|OSDU|-|-|-|TubularComponentValue|
+|Super13Cr5Ni2Mo|-|Tubular Component made from &#x27;Super13Cr5Ni2Mo&#x27; based material|Super13Cr5Ni2Mo|OSDU|-|-|-|TubularComponentValue|
+|Super13Cr5Ni3Mo|-|Tubular Component made from &#x27;Super13Cr5Ni3Mo&#x27; based material|Super13Cr5Ni3Mo|OSDU|-|-|-|TubularComponentValue|
+|SuperDuplex25Cr7Ni4Mo|-|Tubular Component made from &#x27;SuperDuplex25Cr7Ni4Mo&#x27; based material|SuperDuplex25Cr7Ni4Mo|OSDU|-|-|-|TubularComponentValue|
+|SuperDuplex26Cr6Ni3Mo|-|Tubular Component made from &#x27;SuperDuplex26Cr6Ni3Mo&#x27; based material|SuperDuplex26Cr6Ni3Mo|OSDU|-|-|-|TubularComponentValue|
+|Water|PPDM|The Water Product Kind is a chemical substance of hydrogen and oxygen (H2O). In common usage, water is the liquid phase.|Water|PPDM|Well Status &amp; Classification|v3|Add|Remove last sentence &quot;Water is denser than oil or gas.&quot; Replaced &quot;type&quot; with &quot;kind&quot;|
 
 
  

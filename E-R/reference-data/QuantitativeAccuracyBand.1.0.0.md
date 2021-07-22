@@ -100,18 +100,18 @@ Status: Published
 |10 Seconds|10 s|Quantitative accuracy for time|Time.10s|PPDM Members|
 |2 Milliseconds|2 ms|Quantitative accuracy for time|Time.2ms|PPDM Members|
 |2 Seconds|2 s|Quantitative accuracy for time|Time.2s|PPDM Members|
-|Greater than 500 m|>500 m|Applicable to coordinates of which accuracy and quality cannot be verified.|Length.GreaterThan500m|-|
-|Less than 1 Minute|< 1 min|Quantitative accuracy for time|Time.LessThan1min|PPDM Members|
-|Less than 1 Second|< 1 s|Quantitative accuracy for time|Time.LessThan1s|PPDM Members|
-|Less than 1 m|<1 m|Modern onshore wells, positioned with GPS; homogeneous geodetic control network.|Length.LessThan1m|-|
-|Less than 10 m|<10 m|Unambiguous CRS, with inhomogeneous geodetic control network, but uncertainty of applied transformation. Or for example a GPS surface tie of the rig, but wellhead coordinates on seabed have a lower accuracy. Or for example USBL (ultra-short baseline) at 2000 m water depth (~ 0.5% of depth).|Length.LessThan10m|-|
-|Less than 100 m|<100 m|Legacy well surveyed with e.g. offshore radio positioning for an exploration well in 1970. Well locations digitized from a map scale 1:200,000.|Length.LessThan100m|-|
-|Less than 2 m|<2 m|Accurate offshore wells.|Length.LessThan2m|-|
-|Less than 25 m|<25 m|Unambiguous CRS, but uncertainty of applied transformation. Well locations digitized from a map scale 1:50,000.|Length.LessThan25m|-|
-|Less than 250 m|<250 m|Well survey with less accurate methods, e.g., offshore radio positioning for an exploration well early 1970s (e.g. Decca Main Chain). Ambiguity in CRS.|Length.LessThan250m|-|
-|Less than 5 m|<5 m|Modern onshore wells, positioned with GPS; traditional, inhomogeneous geodetic control network. Deepwater wells.|Length.LessThan5m|-|
-|Less than 50 m|<50 m|Well survey e.g. in past with less accurate methods, e.g., offshore radio positioning for an exploration well in 1970.Well locations digitized from a map scale 1:100,000.|Length.LessThan50m|-|
-|Less than 500 m|<500 m|Ambiguity in CRSs, e.g. typical assigned to IHS data if not further confirmed.|Length.LessThan500m|-|
+|Greater than 500 m|&gt;500 m|Applicable to coordinates of which accuracy and quality cannot be verified.|Length.GreaterThan500m|-|
+|Less than 1 Minute|&lt; 1 min|Quantitative accuracy for time|Time.LessThan1min|PPDM Members|
+|Less than 1 Second|&lt; 1 s|Quantitative accuracy for time|Time.LessThan1s|PPDM Members|
+|Less than 1 m|&lt;1 m|Modern onshore wells, positioned with GPS; homogeneous geodetic control network.|Length.LessThan1m|-|
+|Less than 10 m|&lt;10 m|Unambiguous CRS, with inhomogeneous geodetic control network, but uncertainty of applied transformation. Or for example a GPS surface tie of the rig, but wellhead coordinates on seabed have a lower accuracy. Or for example USBL (ultra-short baseline) at 2000 m water depth (~ 0.5% of depth).|Length.LessThan10m|-|
+|Less than 100 m|&lt;100 m|Legacy well surveyed with e.g. offshore radio positioning for an exploration well in 1970. Well locations digitized from a map scale 1:200,000.|Length.LessThan100m|-|
+|Less than 2 m|&lt;2 m|Accurate offshore wells.|Length.LessThan2m|-|
+|Less than 25 m|&lt;25 m|Unambiguous CRS, but uncertainty of applied transformation. Well locations digitized from a map scale 1:50,000.|Length.LessThan25m|-|
+|Less than 250 m|&lt;250 m|Well survey with less accurate methods, e.g., offshore radio positioning for an exploration well early 1970s (e.g. Decca Main Chain). Ambiguity in CRS.|Length.LessThan250m|-|
+|Less than 5 m|&lt;5 m|Modern onshore wells, positioned with GPS; traditional, inhomogeneous geodetic control network. Deepwater wells.|Length.LessThan5m|-|
+|Less than 50 m|&lt;50 m|Well survey e.g. in past with less accurate methods, e.g., offshore radio positioning for an exploration well in 1970.Well locations digitized from a map scale 1:100,000.|Length.LessThan50m|-|
+|Less than 500 m|&lt;500 m|Ambiguity in CRSs, e.g. typical assigned to IHS data if not further confirmed.|Length.LessThan500m|-|
 
 
  

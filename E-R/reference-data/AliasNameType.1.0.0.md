@@ -114,7 +114,7 @@ Status: Published
 |Regulatory Name|The name assigned and used by the regulatory agency that permitted the facility (e.g. well).|RegulatoryName|OSDU|-|-|False|
 |Short Name|A short name or abbreviated name.|ShortName|OSDU|-|-|False|
 |Subscription Well Name|Well name supplied by subscription organisation. |SubscriptionWellName|OSDU|-|-|False|
-|Unique Identifier|Unique company identifier tagged to an object throughout it's lifecycle. (e.g. well, wellbore) |UniqueIdentifier|OSDU|-|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|True|
+|Unique Identifier|Unique company identifier tagged to an object throughout it&#x27;s lifecycle. (e.g. well, wellbore) |UniqueIdentifier|OSDU|-|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|True|
 |Wellbore Number|A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.|WellboreNumber|OSDU|-|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|True|
 
 

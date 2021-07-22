@@ -92,7 +92,7 @@ Status: Published
 |-----|-----|-----|-----|-----|
 |Grid North|Map North, GN|CommonName, Abbreviation|Grid north (GN) is a navigational term referring to the direction northwards along the grid lines of a map projection.|GridNorth|
 |Magnetic North|MagN, MagNorth|Abbreviation, Abbreviation|Magnetic North depends on location and time. North is aligned with the direction in which the compass needle points.|MagneticNorth|
-|True North|Geographic North, TN|CommonName, Abbreviation|True North (also called geodetic north) is the direction along Earth's surface towards the geographic North Pole or True North Pole.|TrueNorth|
+|True North|Geographic North, TN|CommonName, Abbreviation|True North (also called geodetic north) is the direction along Earth&#x27;s surface towards the geographic North Pole or True North Pole.|TrueNorth|
 
 
  

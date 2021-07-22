@@ -9,7 +9,6 @@ System properties to be injected at root level by the OsduSchemaComposer script.
 * Link to &rarr; [Authoring Schema AbstractSystemProperties.1.0.0.json](../../Authoring/abstract/AbstractSystemProperties.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractSystemProperties.1.0.0.json](../../Generated/abstract/AbstractSystemProperties.1.0.0.json)
 * Link to &rarr; [Example Record AbstractSystemProperties.1.0.0.json](../../Examples/abstract/AbstractSystemProperties.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Frame Of Reference](../../Examples/WorkedExamples/FrameOfReference/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

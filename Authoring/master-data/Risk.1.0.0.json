@@ -83,7 +83,13 @@
           "title": "Consequence Category ID",
           "description": "Reference to the name of the category of the loss - equivalent to the \"ConsequenceCategory\" as defined in Bow Tie.",
           "x-osdu-existing-standard": "Proposed reference values: Asset - Equipment, Asset - Products, Asset - 3rd Party, Asset - Computer, Automotive Heavy, Automotive Light, Environment - Accidental Discharge, Environment - Physical Damage, Environment - Sanctions and Scrutiny, Environment - Inappropriate Disposal, Fine/Penalties, Information - Client, Information - Schlumberger, Information - 3rd Party, NPT Client, NPT Schlumberger, NPT 3rd Party, Personnel Injury, Personnel Occupational Illness, Personnel Non-Occupational Illness, Process, Reputation, Revenue",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ConsequenceCategoryType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RiskConsequenceCategory:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ConsequenceSubCategoryID": {
+          "type": "string",
+          "title": "Consequence SubCategory ID",
+          "description": "References the consequence sub-category of the risk. Possible effects arising were a risk event to occur.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RiskConsequenceSubCategory:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ResidualSeverity": {
           "type": "number",

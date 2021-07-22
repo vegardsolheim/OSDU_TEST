@@ -93,7 +93,7 @@ Status: Published
 |Composite|A single log created by splicing together two logs of the same type run at different times in the well; or by splicing two different types of log run at the same time.|Composite|-|
 |Corrected|A log, which has been environmentally corrected.|Corrected|-|
 |Edited|Logs, which have undergone depth shift, merge and other operations.|Edited|-|
-|Interpreted|An interpreted log.|Interpreted|Removed the synonymous "Evaluated".|
+|Interpreted|An interpreted log.|Interpreted|Removed the synonymous &quot;Evaluated&quot;.|
 |Raw|As acquired from Field.|Raw|-|
 
 

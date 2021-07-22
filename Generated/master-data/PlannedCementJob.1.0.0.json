@@ -821,7 +821,8 @@
             "TubularAssemblyID",
             "WellboreArchitectureID",
             "CementToolTubularComponentID"
-          ]
+          ],
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -829,7 +830,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }

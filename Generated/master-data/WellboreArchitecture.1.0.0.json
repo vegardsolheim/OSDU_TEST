@@ -182,7 +182,8 @@
             "WellboreID",
             "HoleSectionIDs",
             "InstalledTubulars"
-          ]
+          ],
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -190,7 +191,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }

@@ -154,7 +154,8 @@
               "title": "Operator Percent Interest",
               "description": "Interest for Operator, Commonly in percent"
             }
-          }
+          },
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -162,7 +163,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }

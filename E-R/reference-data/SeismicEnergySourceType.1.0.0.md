@@ -92,7 +92,7 @@ Status: Published
 |-----|-----|-----|
 |Airgun|Uses impulsive release of compressed gas within water column.|Airgun|
 |Dynamite|Uses chemical explosives.|Dynamite|
-|Vibroseis|Uses oscillating mass coupled to Earth's surface onshore.|Vibroseis|
+|Vibroseis|Uses oscillating mass coupled to Earth&#x27;s surface onshore.|Vibroseis|
 |Watergun|Uses impulsive release of water within water column.|Watergun|
 
 

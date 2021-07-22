@@ -90,14 +90,14 @@ Status: Published
 
 |Name|Description|Code|AttributionAuthority|
 |-----|-----|-----|-----|
-|Apparent Poisson's Ratio|PPFG curve computed based on an apparent Poisson's Ratio calibrated model |ApparentPoissonsRatio|OSDU|
+|Apparent Poisson&#x27;s Ratio|PPFG curve computed based on an apparent Poisson&#x27;s Ratio calibrated model |ApparentPoissonsRatio|OSDU|
 |Bowers|PPFG curve computed based on a Bowers calibrated model |Bowers|OSDU|
 |Diagenetic|PPFG curve computed based on a Diagenetic calibrated model |Diagenetic|OSDU|
 |Eaton-Daines|PPFG curve computed based on an Eaton-Daines calibrated model |EatonDaines|OSDU|
 |Eaton|PPFG curve computed based on an Eaton calibrated model |Eaton|OSDU|
-|Equivalent Depth|PPFG curve computed based on an "Equivalent Depth" calibrated model |EquivalentDepth|OSDU|
+|Equivalent Depth|PPFG curve computed based on an &quot;Equivalent Depth&quot; calibrated model |EquivalentDepth|OSDU|
 |K0|PPFG curve computed based on a K0 calibrated model |K0|OSDU|
-|Stress Path|PPFG curve computed based on a "Stress Path" calibrated model |StressPath|OSDU|
+|Stress Path|PPFG curve computed based on a &quot;Stress Path&quot; calibrated model |StressPath|OSDU|
 
 
  
