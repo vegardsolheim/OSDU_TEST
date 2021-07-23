@@ -343,20 +343,24 @@ class ReferenceCatalogs(object):
         result = value
         if catalog not in ReferenceCatalogs.IGNORE_PS and catalog.endswith('ID') and '|' not in value:
             ct = catalog.split('.')[-1][:-2]
+            if ct == 'PropertyType':
+                identifier = 'ID'  # this is the exceptional catalog
+            else:
+                identifier = 'Code'
             if ct in ReferenceCatalogs.FILES:
                 if ct not in ReferenceCatalogs.OTHER_CATALOGS:
                     ReferenceCatalogs.OTHER_CATALOGS[ct] = ReferenceCatalogs.load_manifest_records(
                         ReferenceCatalogs.FILES[ct])
-                identity = ReferenceCatalogs.__look_up(ReferenceCatalogs.OTHER_CATALOGS[ct], value)
+                identity = ReferenceCatalogs.__look_up(ReferenceCatalogs.OTHER_CATALOGS[ct], value, identifier)
                 if identity != '':
                     result = identity + ':'  # this will be used as relationship: need a trailing : for last version
         return result
 
     @staticmethod
-    def __look_up(records: list, value: str) -> str:
+    def __look_up(records: list, value: str, identifier: str) -> str:
         result = ''
         for item in records:
-            the_id = item.get('data', dict()).get('ID', '')
+            the_id = item.get('data', dict()).get(identifier, '')
             if the_id == value:
                 return item.get('id', '')
         return result
