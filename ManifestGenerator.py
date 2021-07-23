@@ -249,6 +249,7 @@ class WorkbookReader(object):
                    'EffectiveDateTime', 'TerminationDateTime', 'ID',
                    'InactiveIndicator', 'Description', 'Code', 'AttributionAuthority', 'AttributionPublication',
                    'AttributionRevision', 'Action']
+    INACTIVE_INDICATOR = DEFAULT_PRP[7]
     CODE = 9
     ID = 6
     NAME = 0
@@ -282,6 +283,7 @@ class WorkbookReader(object):
                         col_name = look_up[cell.column].strip()
                         self.header_set.add(col_name)
                         val = self.__avoid_non_json_types(cell)
+                        val = self.__make_default_properties_schema_compliant(col_name, val)
                         record[col_name] = val
                 if len(record) > 0:
                     self.table.append(record)
@@ -314,6 +316,15 @@ class WorkbookReader(object):
                 break
         return ok
 
+    def __make_default_properties_schema_compliant(self, col_name: str, val):
+        result = val
+        if col_name in self.DEFAULT_PRP:
+            if col_name == self.INACTIVE_INDICATOR:
+                result = bool(val)
+            elif not isinstance(val, str):
+                result = str(val)
+        return result
+
 
 class ReferenceCatalogs(object):
     FILES = dict()
@@ -338,7 +349,7 @@ class ReferenceCatalogs(object):
                         ReferenceCatalogs.FILES[ct])
                 identity = ReferenceCatalogs.__look_up(ReferenceCatalogs.OTHER_CATALOGS[ct], value)
                 if identity != '':
-                    result = identity
+                    result = identity + ':'  # this will be used as relationship: need a trailing : for last version
         return result
 
     @staticmethod
