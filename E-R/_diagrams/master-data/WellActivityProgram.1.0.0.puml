@@ -131,13 +131,14 @@ class "WellActivityProgram" <<master-data>>
    "Risk" --> "1" "RiskConsequenceCategory" : "ConsequenceCategoryID"
    class "RiskConsequenceSubCategory" <<reference-data>>
    "Risk" --> "1" "RiskConsequenceSubCategory" : "ConsequenceSubCategoryID"
-   "RiskConsequenceSubCategory" --> "1" "RiskConsequenceCategory" : "ConsequenceCategoryID"
+   "RiskConsequenceSubCategory" --> "1" "RiskConsequenceCategory" : "RiskConsequenceCategoryID"
    class "RiskHierarchyLevel" <<reference-data>>
    "Risk" --> "1" "RiskHierarchyLevel" : "RiskHierarchyLevelID"
    class "RiskCategory" <<reference-data>>
    "Risk" --> "1" "RiskCategory" : "RiskCategoryID"
    class "RiskSubCategory" <<reference-data>>
    "Risk" --> "1" "RiskSubCategory" : "RiskSubCategoryID"
+   "RiskSubCategory" --> "1" "RiskCategory" : "RiskCategoryID"
    class "RiskDiscipline" <<reference-data>>
    "Risk" --> "1" "RiskDiscipline" : "RiskDisciplineID"
    "Risk" --> "*" "RiskResponseStatus" : "Mitigations[].Status"

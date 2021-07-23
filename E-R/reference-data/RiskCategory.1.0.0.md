@@ -100,17 +100,17 @@ Status: Authoring
 
 |Name|Description|Code|AttributionAuthority|
 |-----|-----|-----|-----|
-|Bit|Use to categorize a risk as related to the Bit with examples being bit balling, excessive bit wear, low ROP …|BIT|WITSML|
-|Casing|Use to categorize a risk as related to Casing with examples being casing collapse, casing wear ..|CSG|WITSML|
-|Completion|Use to categorize a risk as related to Completion with examples being completion collapse, unable to land completion …|COMP|WITSML|
-|Directional Drilling|Use to categorize a risk as related to Directional Drilling with examples being excessive doglegs, well collision …|DIRD|WITSML|
-|Equipment Failure|Use to categorize a risk as related to Equipment Failure with examples being BOP events, downhole tool failure …|EQF|WITSML|
-|HSE|Use to categorize a risk as related to HSE with examples being personnel, information, environment …|HSE|WITSML|
-|Hydraulics|Use to categorize a risk as related to Hydraulics with exampels being poor hole cleaning, drilling fluid stability …|HYD|WITSML|
-|Mechanical|Use to categorize a risk as related to Mechanical with examples being stuck pipe, drillstring fatigue, drilling dynamics …|MECH|WITSML|
-|Other|Use to categorize a risk as related to Other with an example being delay due to political unrest|OTH|WITSML|
-|Time Related|Use to categorize a risk as Tme related with examples being waiting on resources, waiting on weather …|TIME|WITSML|
-|Wellbore Stability|Use to categorize a risk as related to Wellbore Stability with examples being balloning, breakouts, drilling induced fractures …|WSTAB|WITSML|
+|Bit|Use to categorize a risk as related to the Bit with examples being bit balling, excessive bit wear, low ROP …|Bit|WITSML|
+|Casing|Use to categorize a risk as related to Casing with examples being casing collapse, casing wear ..|Csg|WITSML|
+|Completion|Use to categorize a risk as related to Completion with examples being completion collapse, unable to land completion …|Completion|WITSML|
+|Directional Drilling|Use to categorize a risk as related to Directional Drilling with examples being excessive doglegs, well collision …|DirectionalDrilling|WITSML|
+|Equipment Failure|Use to categorize a risk as related to Equipment Failure with examples being BOP events, downhole tool failure …|EquipmentFailure|WITSML|
+|Health Safety and Environment|Use to categorize a risk as related to HSE with examples being personnel, information, environment …|HealthSafetyAndEnvironment|WITSML|
+|Hydraulics|Use to categorize a risk as related to Hydraulics with exampels being poor hole cleaning, drilling fluid stability …|Hyd|WITSML|
+|Mechanical|Use to categorize a risk as related to Mechanical with examples being stuck pipe, drillstring fatigue, drilling dynamics …|Mech|WITSML|
+|Other|Use to categorize a risk as related to Other with an example being delay due to political unrest|Other|WITSML|
+|Time Related|Use to categorize a risk as Tme related with examples being waiting on resources, waiting on weather …|TimeRelated|WITSML|
+|Wellbore Stability|Use to categorize a risk as related to Wellbore Stability with examples being balloning, breakouts, drilling induced fractures …|WellboreStability|WITSML|
 
 
  
@@ -123,6 +123,7 @@ Status: Authoring
 |-----|-----|-----|-----|
 | Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RiskCategoryID | one |
+| Referred to by | [RiskSubCategory.1.0.0](RiskSubCategory.1.0.0.md) | RiskCategoryID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

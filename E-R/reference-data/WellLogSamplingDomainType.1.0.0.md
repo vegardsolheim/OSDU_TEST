@@ -12,6 +12,7 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 * Link to &rarr; [Authoring Schema WellLogSamplingDomainType.1.0.0.json](../../Authoring/reference-data/WellLogSamplingDomainType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLogSamplingDomainType.1.0.0.json](../../Generated/reference-data/WellLogSamplingDomainType.1.0.0.json)
 * Link to &rarr; [Example Record WellLogSamplingDomainType.1.0.0.json](../../Examples/reference-data/WellLogSamplingDomainType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog:1.1.0`](../../Examples/WorkedExamples/WellLog.1.1.0/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

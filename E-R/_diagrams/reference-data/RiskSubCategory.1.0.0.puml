@@ -100,6 +100,9 @@ class "RiskSubCategory" <<reference-data>>
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
    "RiskSubCategory" *-- "1" "AbstractReferenceType" : "allOf"
+   class "RiskCategory" <<reference-data>>
+   "RiskSubCategory" --> "1" "RiskCategory" : "RiskCategoryID"
+   "RiskCategory" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

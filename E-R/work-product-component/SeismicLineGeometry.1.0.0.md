@@ -11,6 +11,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 * Link to &rarr; [Authoring Schema SeismicLineGeometry.1.0.0.json](../../Authoring/work-product-component/SeismicLineGeometry.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicLineGeometry.1.0.0.json](../../Generated/work-product-component/SeismicLineGeometry.1.0.0.json)
 * Link to &rarr; [Example Record SeismicLineGeometry.1.0.0.json](../../Examples/work-product-component/SeismicLineGeometry.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -6286,7 +6286,7 @@
       },
       {
         "cardinality": "1",
-        "name": "ConsequenceCategoryID",
+        "name": "RiskConsequenceCategoryID",
         "targetEntity": "RiskConsequenceCategory",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -6382,6 +6382,13 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "RiskCategoryID",
+        "targetEntity": "RiskCategory",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },

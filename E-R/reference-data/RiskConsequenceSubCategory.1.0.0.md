@@ -11,6 +11,7 @@ References the consequence sub-category of the risk. Possible effects arising we
 * Link to &rarr; [Proposal workbook RiskConsequenceSubCategory.1.0.0.xlsx](../../Proposals/reference-data/RiskConsequenceSubCategory.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema RiskConsequenceSubCategory.1.0.0.json](../../Authoring/reference-data/RiskConsequenceSubCategory.1.0.0.json)
 * Link to &rarr; [Generated Schema RiskConsequenceSubCategory.1.0.0.json](../../Generated/reference-data/RiskConsequenceSubCategory.1.0.0.json)
+* Link to &rarr; [Example Record RiskConsequenceSubCategory.1.0.0.json](../../Examples/reference-data/RiskConsequenceSubCategory.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -78,7 +79,7 @@ References the consequence sub-category of the risk. Possible effects arising we
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.ConsequenceCategoryID &rarr; [RiskConsequenceCategory](RiskConsequenceCategory.1.0.0.md)| |string|optional|Consequence Category ID|Parent consequence category of the risk for possible effects on Asset, Business & Reputation, Environment, Health & Safety…|<code>^[\w\-\.]+:reference-data\-\-RiskConsequenceCategory:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RiskConsequenceCategory](RiskConsequenceCategory.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.RiskConsequenceCategoryID &rarr; [RiskConsequenceCategory](RiskConsequenceCategory.1.0.0.md)| |string|optional|Risk Consequence Category ID|Parent consequence category of the risk for possible effects on Asset, Business & Reputation, Environment, Health & Safety…|<code>^[\w\-\.]+:reference-data\-\-RiskConsequenceCategory:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RiskConsequenceCategory](RiskConsequenceCategory.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -98,52 +99,52 @@ References the consequence sub-category of the risk. Possible effects arising we
 Status: Authoring
 
 
-|Name|AliasName|AliasNameTypeID|Description|AttributionAuthority|(COMMENTS: insert comment)|State|
+|Name|Description|Code|AttributionAuthority|(COMMENTS: insert comment)|RiskConsequenceCategoryID|State|
 |-----|-----|-----|-----|-----|-----|-----|
-|Asset - 3rd Party|Asset|-|Consequences related to Assets - 3rd Party, with examples of 3rd party: equipment leased from a 3rd party ...|Well Delivery Schema Group|-|Accepted|
-|Asset - Computer|Asset|-|Consequences related to Assets - Computer, with examples of computer: laptops, PC&#x27;s ...|Well Delivery Schema Group|-|Accepted|
-|Asset - Equipment|Asset|Parent|Consequences related to Assets - Equipment, with examples of equipment: facilities, drilling rig surface equipment, BOP&#x27;s …|Well Delivery Schema Group|-|Accepted|
-|Asset - Products|Asset|-|Consequences related to Assets - Products, with examples of products: chemicals, drill bits …|Well Delivery Schema Group|-|Accepted|
-|Automotive Heavy|Health &amp; Safety|-|Consequences related to Automotive Heavy, defined as vehicles weighing greater than 3.5 - 7 tonnes|Well Delivery Schema Group|-|Accepted|
-|Automotive Light|Health &amp; Safety|-|Consequences related to Automotive Light, defined as vehicles weighing less than 3.5 - 7 tonnes|Well Delivery Schema Group|-|Accepted|
-|Business - Financial|Business &amp; Reputation|-|Financial consequences should the risk occur|Well Delivery Schema Group|-|Accepted|
-|Business - Non-Financial - Accounting &amp; Control|Business &amp; Reputation|-|Consequences related to financial audit findings and/or incorrect financial reporting should the risk occur|Well Delivery Schema Group|-|Accepted|
-|Business - Non-Financial - Government, Legal, Regulatory Enforcement|Business &amp; Reputation|-|Government, legal and or regulatory consequences should the risk occur|Well Delivery Schema Group|-|Accepted|
-|Business - Non-Financial - Key Stakeholder Reaction|Business &amp; Reputation|-|Consequences related to damaged relationships with key stakeholders should the risk occur|Well Delivery Schema Group|-|Accepted|
-|Business - Non-Financial - Media &amp; Public Reaction|Business &amp; Reputation|-|Media and reputational consequences should the risk occur|Well Delivery Schema Group|-|Accepted|
-|Business Process|Business &amp; Reputation|-|Consequences related to Process, with examples being: generation of scrap during a manufacturing process, containment failure …|Well Delivery Schema Group|-|Accepted|
-|Environment - Accidental Discharge|Environment|-|Consequences related to Environment - Accidental Discharge, with examples being: a fluid breaching a pipeline / tank, a gas being released into the atmosphere …|Well Delivery Schema Group|-|Accepted|
-|Environment - Inappropriate Disposal|Environment|-|Consequences related to Environment - Inappropriate Disposal, with examples being: drilled cuttings disposal …|Well Delivery Schema Group|-|Accepted|
-|Environment - Physical Damage|Environment|-|Consequences related to Environment - Physical Damage, with examples being: damage fauna or flora …|Well Delivery Schema Group|-|Accepted|
-|Environment - Sanctions and Scrutiny|Environment|-|Consequences related to Environment - Sanctions and Scrutiny, with examples being: trade barriers, tariffs, restrictions on financial transactions …|Well Delivery Schema Group|-|Accepted|
-|Export/loading system shutdown|Business &amp; Reputation|-|Shut-down of export / loading systems|Well Delivery Schema Group|-|Accepted|
-|Fine/Penalties|Business &amp; Reputation|-|Consequences related to Fine/Penalties, with examples being: regulatory fines|Well Delivery Schema Group|-|Accepted|
-|Flaring - no production loss|Environment|-|Flaring but with no loss of production|Well Delivery Schema Group|-|Accepted|
-|Flaring - production loss|Environment|-|Flaring and loss of production|Well Delivery Schema Group|-|Accepted|
-|Information - 3rd Party|Information|-|Consequences related to Information - 3rd Party, with examples being: lost data due to mishandling, storage of data under unsuitable conditions …|Well Delivery Schema Group|-|Accepted|
-|Information - Client|Information|-|Consequences related to Information - Client, with examples being:  incomplete data acquisition, lost data due to mishandling, storage of data under unsuitable conditions …|Well Delivery Schema Group|-|Accepted|
-|Information - Schlumberger|Information|-|Consequences related to Information - Schlumberger, with examples being: lost data due to mishandling, storage of data under unsuitable conditions …|Well Delivery Schema Group|-|Accepted|
-|Injection shutdown (gas or water injection)|Business &amp; Reputation|-|Shut down of injection (gas or water)|Well Delivery Schema Group|-|Accepted|
-|NPT 3rd Party|Business &amp; Reputation|-|Consequences related to NPT 3rd Party, with an example being financial loss associated with Non-Productive Time during operations|Well Delivery Schema Group|-|Accepted|
-|NPT Client|Business &amp; Reputation|-|Consequences related to NPT Client, with an example being financial loss associated with Non-Productive Time during operations|Well Delivery Schema Group|-|Accepted|
-|NPT Schlumberger|Business &amp; Reputation|-|Consequences related to NPT Schlumberger, with an example being financial loss associated with Non-Productive Time during operations|Well Delivery Schema Group|GROUP: Not required. Covered by &#x27;NPT 3rd Party&#x27;|Rejected|
-|No immediate consequence|-|-|-|-|-|Rejected|
-|Other|-|-|-|-|-|Rejected|
-|Personnel Injury|Health &amp; Safety|-|Consequences related to Personnel Injury, with examples being; time away from work, ability to perform a restricted scope of work|Well Delivery Schema Group|-|Accepted|
-|Personnel Non-Occupational Illness|Health &amp; Safety|-|Consequences related to Personnel Non-Occupational Illness, with examples being; heart disease, diabetes …|Well Delivery Schema Group|-|Accepted|
-|Personnel Occupational Illness|Health &amp; Safety|-|Consequences related to Personnel Occupational Illness, with examples being; skin or respiratory irritation from exposure to chemicals …|Well Delivery Schema Group|-|Accepted|
-|Production shutdown (oil and/or gas system)|Business &amp; Reputation|-|Shut down of production oil and/or gas)|Well Delivery Schema Group|-|Accepted|
-|Public Health &amp; Safety|Health &amp; Safety|-|Consequences related to the health and safety of the public|Well Delivery Schema Group|-|Accepted|
-|Reduced export/loading|Business &amp; Reputation|-|Reduction in export/loading|Well Delivery Schema Group|-|Accepted|
-|Reduced injection (gas or water injection)|Business &amp; Reputation|-|Reduction in injection (gas or water)|Well Delivery Schema Group|-|Accepted|
-|Reduced production(oil and/or gas system)|Business &amp; Reputation|-|Reduction of production (oil and/or gas)|Well Delivery Schema Group|-|Accepted|
-|Redundancy, spare capacity reduced or lost|Business &amp; Reputation|-|Reduction or loss of spare capacity|Well Delivery Schema Group|-|Accepted|
-|Reputation|Business &amp; Reputation|-|Consequences related to Reputation, with examples being: ethical reputation, data integrity reputation …|Well Delivery Schema Group|GROUP: Rejected as duplicate|Rejected|
-|Revenue|Business &amp; Reputation|-|Consequences related to Revenue, with examples being: inability to deliver services, lost work …|Well Delivery Schema Group|GROUP: Rejected as duplicate|Rejected|
-|Shutdown of multiple wells|Business &amp; Reputation|-|Multiple wells shut down|Well Delivery Schema Group|-|Accepted|
-|Shutdown of single well|Business &amp; Reputation|-|a single well shut down|Well Delivery Schema Group|-|Accepted|
-|Unknown|-|-|-|-|-|Rejected|
-|Workforce Health &amp; Safety|Health &amp; Safety|-|Consequences related to the health and safety of the work force|Well Delivery Schema Group|-|Accepted|
+|Asset - 3rd Party|Consequences related to Assets - 3rd Party, with examples of 3rd party: equipment leased from a 3rd party ...|Asset-3rdParty|Well Delivery Schema Group|-|Asset|Accepted|
+|Asset - Computer|Consequences related to Assets - Computer, with examples of computer: laptops, PC&#x27;s ...|Asset-Computer|Well Delivery Schema Group|-|Asset|Accepted|
+|Asset - Equipment|Consequences related to Assets - Equipment, with examples of equipment: facilities, drilling rig surface equipment, BOP&#x27;s …|Asseet-Equipment|Well Delivery Schema Group|-|Asset|Accepted|
+|Asset - Products|Consequences related to Assets - Products, with examples of products: chemicals, drill bits …|Asset-Products|Well Delivery Schema Group|-|Asset|Accepted|
+|Automotive Heavy|Consequences related to Automotive Heavy, defined as vehicles weighing greater than 3.5 - 7 tonnes|AutomotiveHeavy|Well Delivery Schema Group|-|HealthAndSafety|Accepted|
+|Automotive Light|Consequences related to Automotive Light, defined as vehicles weighing less than 3.5 - 7 tonnes|AutomotiveLight|Well Delivery Schema Group|-|HealthAndSafety|Accepted|
+|Business - Financial|Financial consequences should the risk occur|Business-Financial|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
+|Business - Non-Financial - AccountingAndControl|Consequences related to financial audit findings and/or incorrect financial reporting should the risk occur|Business-Non-Financial-AccountingAndControl|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
+|Business - Non-Financial - Government, Legal, Regulatory Enforcement|Government, legal and or regulatory consequences should the risk occur|Business-Non-Financial-Government-Legal-RegulatoryEnforcement|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
+|Business - Non-Financial - Key Stakeholder Reaction|Consequences related to damaged relationships with key stakeholders should the risk occur|Business-Non-Financial-KeyStakeholderReaction|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
+|Business - Non-Financial - MediaAndPublic Reaction|Media and reputational consequences should the risk occur|Business-Non-Financial-MediaAndPublicReaction|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
+|Business Process|Consequences related to Process, with examples being: generation of scrap during a manufacturing process, containment failure …|BusinessProcess|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
+|Environment - Accidental Discharge|Consequences related to Environment - Accidental Discharge, with examples being: a fluid breaching a pipeline / tank, a gas being released into the atmosphere …|Environment-AccidentalDischarge|Well Delivery Schema Group|-|Environment|Accepted|
+|Environment - Inappropriate Disposal|Consequences related to Environment - Inappropriate Disposal, with examples being: drilled cuttings disposal …|Environment-InappropriateDisposal|Well Delivery Schema Group|-|Environment|Accepted|
+|Environment - Physical Damage|Consequences related to Environment - Physical Damage, with examples being: damage fauna or flora …|Environment-PhysicalDamage|Well Delivery Schema Group|-|Environment|Accepted|
+|Environment - Sanctions and Scrutiny|Consequences related to Environment - Sanctions and Scrutiny, with examples being: trade barriers, tariffs, restrictions on financial transactions …|Environment-SanctionsAndScrutiny|Well Delivery Schema Group|-|Environment|Accepted|
+|Export/Loading system shutdown|Shut-down of export / loading systems|Export-LoadingSystemShutdown|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
+|Fine/Penalties|Consequences related to Fine/Penalties, with examples being: regulatory fines|Fine-Penalties|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
+|Flaring - no production loss|Flaring but with no loss of production|Flaring-NoProductionLoss|Well Delivery Schema Group|-|Environment|Accepted|
+|Flaring - production loss|Flaring and loss of production|Flaring-ProductionLoss|Well Delivery Schema Group|-|Environment|Accepted|
+|Information - 3rd Party|Consequences related to Information - 3rd Party, with examples being: lost data due to mishandling, storage of data under unsuitable conditions …|Information-3rdParty|Well Delivery Schema Group|-|Information|Accepted|
+|Information - Client|Consequences related to Information - Client, with examples being:  incomplete data acquisition, lost data due to mishandling, storage of data under unsuitable conditions …|Information-Client|Well Delivery Schema Group|-|Information|Accepted|
+|Information - Schlumberger|Consequences related to Information - Schlumberger, with examples being: lost data due to mishandling, storage of data under unsuitable conditions …|Information-Schlumberger|Well Delivery Schema Group|-|Information|Accepted|
+|Injection shutdown (gas or water injection)|Shut down of injection (gas or water)|InjectionShutdown-GasOrWaterInjection|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
+|NPT 3rd Party|Consequences related to NPT 3rd Party, with an example being financial loss associated with Non-Productive Time during operations|NPT3rdParty|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
+|NPT Client|Consequences related to NPT Client, with an example being financial loss associated with Non-Productive Time during operations|NPTClient|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
+|NPT Schlumberger|Consequences related to NPT Schlumberger, with an example being financial loss associated with Non-Productive Time during operations|NPTSchlumberger|Well Delivery Schema Group|GROUP: Not required. Covered by &#x27;NPT 3rd Party&#x27;|BusinessAndReputation|Rejected|
+|No immediate consequence|-|Production shutdown (oil and/or gas system)|-|-|-|Rejected|
+|Other|-|Reduced export/loading|-|-|-|Rejected|
+|Personnel Injury|Consequences related to Personnel Injury, with examples being; time away from work, ability to perform a restricted scope of work|PersonnelInjury|Well Delivery Schema Group|-|HealthAndSafety|Accepted|
+|Personnel Non-Occupational Illness|Consequences related to Personnel Non-Occupational Illness, with examples being; heart disease, diabetes …|PersonnelNon-OccupationalIllness|Well Delivery Schema Group|-|HealthAndSafety|Accepted|
+|Personnel Occupational Illness|Consequences related to Personnel Occupational Illness, with examples being; skin or respiratory irritation from exposure to chemicals …|PersonnelOccupationalIllness|Well Delivery Schema Group|-|HealthAndSafety|Accepted|
+|Production shutdown (oil and/or gas system)|Shut down of production oil and/or gas)|ProductionShutdown-OilAnd-OrGasSystem|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
+|Public HealthAndSafety|Consequences related to the health and safety of the public|PublicHealthAndSafety|Well Delivery Schema Group|-|HealthAndSafety|Accepted|
+|Reduced export/loading|Reduction in export/loading|ReducedExport-Loading|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
+|Reduced injection (gas or water injection)|Reduction in injection (gas or water)|ReducedInjection-GasOrWaterInjection|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
+|Reduced production(oil and/or gas system)|Reduction of production (oil and/or gas)|ReducedProduction-OilAnd-OrGasSystem|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
+|Redundancy, spare capacity reduced or lost|Reduction or loss of spare capacity|Redundancy-SpareCapacityReducedOrLost|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
+|Reputation|Consequences related to Reputation, with examples being: ethical reputation, data integrity reputation …|Reputation|Well Delivery Schema Group|GROUP: Rejected as duplicate|BusinessAndReputation|Rejected|
+|Revenue|Consequences related to Revenue, with examples being: inability to deliver services, lost work …|Revenue|Well Delivery Schema Group|GROUP: Rejected as duplicate|BusinessAndReputation|Rejected|
+|Shutdown of multiple wells|Multiple wells shut down|ShutdownOfMultipleWells|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
+|Shutdown of single well|a single well shut down|ShutdownOfSingleWell|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
+|Unknown|-|Unknown|-|-|-|Rejected|
+|Workforce HealthAndSafety|Consequences related to the health and safety of the work force|WorkforceHealthAndSafety|Well Delivery Schema Group|-|HealthAndSafety|Accepted|
 
 
  

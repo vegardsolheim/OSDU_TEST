@@ -101,7 +101,7 @@ class "RiskConsequenceSubCategory" <<reference-data>>
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
    "RiskConsequenceSubCategory" *-- "1" "AbstractReferenceType" : "allOf"
    class "RiskConsequenceCategory" <<reference-data>>
-   "RiskConsequenceSubCategory" --> "1" "RiskConsequenceCategory" : "ConsequenceCategoryID"
+   "RiskConsequenceSubCategory" --> "1" "RiskConsequenceCategory" : "RiskConsequenceCategoryID"
    "RiskConsequenceCategory" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

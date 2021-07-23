@@ -12,6 +12,7 @@ PropertyType is part of Energistics PWLS 3, which defines a detailed hierarchy o
 * Link to &rarr; [Authoring Schema PropertyType.1.0.0.json](../../Authoring/reference-data/PropertyType.1.0.0.json)
 * Link to &rarr; [Generated Schema PropertyType.1.0.0.json](../../Generated/reference-data/PropertyType.1.0.0.json)
 * Link to &rarr; [Example Record PropertyType.1.0.0.json](../../Examples/reference-data/PropertyType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Consistent Application Context using UnitOfMeasureConfiguration](../../Examples/WorkedExamples/UnitOfMeasureConfiguration/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

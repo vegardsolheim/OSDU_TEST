@@ -99,9 +99,9 @@
         {
           "type": "object",
           "properties": {
-            "ConsequenceCategoryID": {
+            "RiskConsequenceCategoryID": {
               "type": "string",
-              "title": "Consequence Category ID",
+              "title": "Risk Consequence Category ID",
               "description": "Parent consequence category of the risk for possible effects on Asset, Business & Reputation, Environment, Health & Safety\u2026",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RiskConsequenceCategory:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [

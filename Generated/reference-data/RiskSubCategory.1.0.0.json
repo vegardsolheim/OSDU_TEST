@@ -98,7 +98,20 @@
         },
         {
           "type": "object",
-          "properties": {},
+          "properties": {
+            "RiskCategoryID": {
+              "type": "string",
+              "title": "Risk Category ID",
+              "description": "General category of the described risk such as \"Reservoir\", \"Overburden\", \"Life of Well\", \"Drilling\", \"Completion\" or \"Opportunity\"",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RiskCategory:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "RiskCategory"
+                }
+              ]
+            }
+          },
           "title": "IndividualProperties"
         },
         {
@@ -119,7 +132,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "FIXED",
   "x-osdu-governance-authorities": [
     "osdu"

@@ -154,7 +154,7 @@
           {
             "EmailAddress": "support@company.com",
             "PhoneNumber": "1-555-281-5555",
-            "RoleTypeID": "namespace:reference-data--ContactRoleType:SomeUniqueContactRoleTypeID:",
+            "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
             "Comment": "Example Comment",
             "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
             "Name": "Example Name"
@@ -166,7 +166,8 @@
     ],
     "Cause": "Example Cause",
     "Consequence": "Example Consequence",
-    "ConsequenceCategoryID": "namespace:reference-data--ConsequenceCategoryType:SomeUniqueConsequenceCategoryTypeID:",
+    "ConsequenceCategoryID": "namespace:reference-data--RiskConsequenceCategory:Environment:",
+    "ConsequenceSubCategoryID": "namespace:reference-data--RiskConsequenceSubCategory:Asset%20-%20Equipment:",
     "ResidualSeverity": 12345.6,
     "ResidualProbability": 12345.6,
     "RiskAssociatedObjectIDs": [
@@ -190,7 +191,7 @@
           {
             "EmailAddress": "support@company.com",
             "PhoneNumber": "1-555-281-5555",
-            "RoleTypeID": "namespace:reference-data--ContactRoleType:SomeUniqueContactRoleTypeID:",
+            "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
             "Comment": "Example Comment",
             "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
             "Name": "Example Name"
@@ -211,7 +212,7 @@
       {
         "EmailAddress": "support@company.com",
         "PhoneNumber": "1-555-281-5555",
-        "RoleTypeID": "namespace:reference-data--ContactRoleType:SomeUniqueContactRoleTypeID:",
+        "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
         "Comment": "Example Comment",
         "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
         "Name": "Example Name"

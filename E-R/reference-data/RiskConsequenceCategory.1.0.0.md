@@ -11,6 +11,7 @@ Consequence category of the risk for possible effects on Asset, Business & Reput
 * Link to &rarr; [Proposal workbook RiskConsequenceCategory.1.0.0.xlsx](../../Proposals/reference-data/RiskConsequenceCategory.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema RiskConsequenceCategory.1.0.0.json](../../Authoring/reference-data/RiskConsequenceCategory.1.0.0.json)
 * Link to &rarr; [Generated Schema RiskConsequenceCategory.1.0.0.json](../../Generated/reference-data/RiskConsequenceCategory.1.0.0.json)
+* Link to &rarr; [Example Record RiskConsequenceCategory.1.0.0.json](../../Examples/reference-data/RiskConsequenceCategory.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -103,11 +104,11 @@ Status: Authoring
 |Asset - Computer|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
 |Asset - Equipment|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
 |Asset - Products|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Asset|Consequences to physical assets such as equipment, products, computing infrastructure|ASSET|Well Delivery Schema Group|-|Add|Accepted|
+|Asset|Consequences to physical assets such as equipment, products, computing infrastructure|Asset|Well Delivery Schema Group|-|Add|Accepted|
 |Automotive Heavy|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
 |Automotive Light|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
 |Business &amp; Reputation|-|-|Chevron|Moved to Sub-category / rationalised|Add|Rejected|
-|Business &amp; Reputation|Business consequences should the risk occur. for example: Financial consequences; consequences related to financial audit findings and/or incorrect financial reporting; media and reputational consequences; government, legal and or regulatory consequences; consequences related to damaged relationships with key stakeholders|BUS|Well Delivery Schema Group|-|Add|Accepted|
+|Business &amp; Reputation|Business consequences should the risk occur. for example: Financial consequences; consequences related to financial audit findings and/or incorrect financial reporting; media and reputational consequences; government, legal and or regulatory consequences; consequences related to damaged relationships with key stakeholders|BusinessAndReputation|Well Delivery Schema Group|-|Add|Accepted|
 |Business - Financial|Financial consequences should the risk occur|-|BP|Moved to Sub-category / rationalised|Add|Rejected|
 |Business - Non-Financial - Accounting &amp; Control|Consequences related to financial audit findings and/or incorrect financial reporting should the risk occur|-|BP|Moved to Sub-category / rationalised|Add|Rejected|
 |Business - Non-Financial - Government, Legal, Regulatory Enforcement|Government, legal and or regulatory consequences should the risk occur|-|BP|Moved to Sub-category / rationalised|Add|Rejected|
@@ -119,14 +120,14 @@ Status: Authoring
 |Environment - Sanctions and Scrutiny|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
 |Environmental|Environmental consequences should the risk occur|-|BP|Moved to Sub-category / rationalised|Add|Rejected|
 |Environment|-|-|Chevron|Moved to Sub-category / rationalised|Add|Rejected|
-|Environment|Environmental consequences should the risk occur|ENV|Well Delivery Schema Group|-|Add|Accepted|
+|Environment|Environmental consequences should the risk occur|Environment|Well Delivery Schema Group|-|Add|Accepted|
 |Fine/Penalties|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
 |Health &amp; Safety|Health and or safety consequences should the risk occur|-|BP|Moved to Sub-category / rationalised|Add|Rejected|
-|Health &amp; Safety|Health and or safety consequences should the risk occur|HS|Well Delivery Schema Group|-|Add|Accepted|
+|Health &amp; Safety|Health and or safety consequences should the risk occur|HealthAndSafety|Well Delivery Schema Group|-|Add|Accepted|
 |Information - 3rd Party|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
 |Information - Client|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
 |Information - Schlumberger|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Information|Consequences related damage to or loss of data and information|INF|Well Delivery Schema Group|-|Add|Accepted|
+|Information|Consequences related damage to or loss of data and information|Information|Well Delivery Schema Group|-|Add|Accepted|
 |NPT 3rd Party|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
 |NPT Client|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
 |NPT Schlumberger|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
@@ -150,7 +151,7 @@ Status: Authoring
 |-----|-----|-----|-----|
 | Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | ConsequenceCategoryID | one |
-| Referred to by | [RiskConsequenceSubCategory.1.0.0](RiskConsequenceSubCategory.1.0.0.md) | ConsequenceCategoryID | one |
+| Referred to by | [RiskConsequenceSubCategory.1.0.0](RiskConsequenceSubCategory.1.0.0.md) | RiskConsequenceCategoryID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
