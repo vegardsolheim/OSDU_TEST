@@ -446,11 +446,15 @@
       "data": {
         "Name": "SurfaceDipAngle",
         "Description": "The inclination angle of a tilted planar feature, in degrees relative to the horizontal plane. It must be combined with a dip azimuth direction.",
+        "PropertyType": {
+          "Name": "dip angle",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:df4dff81-6714-4bfc-b2d9-ef9ddb961ab1:"
+        },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "SurfaceDipAngle",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
       }
     },
     {
@@ -533,11 +537,15 @@
       "data": {
         "Name": "SurfaceDipAzimuth",
         "Description": "The azimuth direction identifying where the planar feature is dipping most steeply downwards relative to a horizontal plane. This is 90 degrees to the strike angle.",
+        "PropertyType": {
+          "Name": "dip azimuth",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:ace68d4c-7400-431d-9a33-0541b8bfc4b4:"
+        },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "SurfaceDipAzimuth",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
       }
     },
     {
@@ -732,11 +740,15 @@
       "data": {
         "Name": "MissingThickness",
         "Description": "The thickness of material (typically a rock formation) that was expected in this wellbore, but that is actually missing from this wellbore for geologic reasons. It should be recorded as an along-hole length in the wellbore to be consistent with pick depths.",
+        "PropertyType": {
+          "Name": "thickness loss",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e115e20d-9913-4361-a535-3f64342b46e0:"
+        },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "MissingThickness",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
       }
     },
     {
@@ -845,10 +857,15 @@
       "data": {
         "Name": "MarkerMeasuredDepth",
         "Description": "The Measured Depth from a given Vertical Reference at which the Marker was interpreted or prognosed.",
+        "PropertyType": {
+          "Name": "measured depth",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c48c65d4-9680-4d10-903c-a1b2e30f66b5:"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "MarkerMeasuredDepth",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
       }
     },
     {
@@ -931,11 +948,15 @@
       "data": {
         "Name": "MarkerTVD",
         "Description": "The True Vertical Depth from a given Vertical Reference or Vertical CRS at which the Marker was interpreted or prognosed.",
+        "PropertyType": {
+          "Name": "true vertical depth",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c17d98b8-17f5-4a1b-9a1c-e95e06ea5628:"
+        },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "MarkerTVD",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
       }
     },
     {
@@ -1328,11 +1349,15 @@
       "data": {
         "Name": "PositiveVerticalDelta",
         "Description": "The distance vertically above the Marker position that marks the limit of the high confidence range for the Marker pick.",
+        "PropertyType": {
+          "Name": "vertical depth offset",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:b04a0764-add3-4044-bd09-bd60029bf0fe:"
+        },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "PositiveVerticalDelta",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
       }
     },
     {
@@ -1412,8 +1437,13 @@
       "data": {
         "Name": "NegativeVerticalDelta",
         "Description": "The distance vertically below the Marker position that marks the limit of the high confidence range for the Marker pick.",
+        "PropertyType": {
+          "Name": "vertical depth offset",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:b04a0764-add3-4044-bd09-bd60029bf0fe:"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "Code": "NegativeVerticalDelta",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
       }
     },
     {
@@ -1611,11 +1641,15 @@
       "data": {
         "Name": "MarkerX",
         "Description": "The geographic map \"X\" value (aka Easting) of this specific marker pick. The MarkerXYCRS metadata must by populated to interpret these X, Y values. To know how this property was computed, refer to TrajectoryIDforMarker.",
+        "PropertyType": {
+          "Name": "x coordinate",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:620cec71-5ce3-4ea5-9120-833756b427d7:"
+        },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "MarkerX",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
       }
     },
     {
@@ -1640,11 +1674,15 @@
       "data": {
         "Name": "MarkerY",
         "Description": "The geographic map \"Y\" value (aka Northing) of this specific marker pick. The MarkerXYCRS metadata must by populated to interpret these X, Y values. To know how this property was computed, refer to TrajectoryIDforMarker.",
+        "PropertyType": {
+          "Name": "y coordinate",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:cfcfdb04-02c1-4262-b66b-459b0aab3e8e:"
+        },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "MarkerY",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
       }
     },
     {
@@ -1758,6 +1796,47 @@
         "ValueType": "string",
         "Code": "WPCOriginalCreationDateTime",
         "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MarkerPropertyType:MarkerSubSeaVerticalDepth",
+      "kind": "osdu:wks:reference-data--MarkerPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "MarkerSubSeaVerticalDepth",
+        "NameAlias": [
+          {
+            "AliasName": "TVDSS"
+          },
+          {
+            "AliasName": "TVDMSL"
+          }
+        ],
+        "Description": "The marker's true vertical depth sub-sea, i.e., below Mean Sea Level. Note that TVD values above MSL are negative. This is the same as true vertical depth referenced to the vertical CRS \u201cMSL depth\u201d. ",
+        "PropertyType": {
+          "Name": "subsea vertical depth",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8f4fbd79-87c9-4232-8934-f663e2fbf538:"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
+        "ValueCount": 1,
+        "ValueType": "number",
+        "Code": "MarkerSubSeaVerticalDepth",
+        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
       }
     }
   ]
