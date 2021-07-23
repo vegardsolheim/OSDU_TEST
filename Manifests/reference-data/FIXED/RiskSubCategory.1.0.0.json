@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Abnormal%20Tendency%20Changes",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:AbnormalTendencyChanges",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -23,9 +23,9 @@
       "data": {
         "Name": "Abnormal Tendency Changes",
         "Description": "Use to categorize a risk as related to abnormal tendency changes",
+        "Code": "AbnormalTendencyChanges",
         "AttributionAuthority": "WITSML",
-        "Code": "Abnormal Tendency Changes",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -110,7 +110,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Bed%20Parallel",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:BedParallel",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -131,13 +131,13 @@
       "data": {
         "Name": "Bed Parallel",
         "Description": "Use to categorize a risk as related to bed parallel",
+        "Code": "BedParallel",
         "AttributionAuthority": "WITSML",
-        "Code": "Bed Parallel",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Bha%20Change%20For%20Directional",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:BhaChangeForDirectional",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -158,13 +158,13 @@
       "data": {
         "Name": "Bha Change For Directional",
         "Description": "Use to categorize a risk as related to BHA change for directional",
+        "Code": "BhaChangeForDirectional",
         "AttributionAuthority": "WITSML",
-        "Code": "Bha Change For Directional",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Bit%20Balling",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:BitBalling",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -185,13 +185,13 @@
       "data": {
         "Name": "Bit Balling",
         "Description": "Use to categorize a risk as related to bit balling",
+        "Code": "BitBalling",
         "AttributionAuthority": "WITSML",
-        "Code": "Bit Balling",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Bit%20Or%20Bha%20Performance",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:BitOrBhaPerformance",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -212,13 +212,13 @@
       "data": {
         "Name": "Bit Or Bha Performance",
         "Description": "Use to categorize a risk as related to bit or BHA performance",
+        "Code": "BitOrBhaPerformance",
         "AttributionAuthority": "WITSML",
-        "Code": "Bit Or Bha Performance",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Blow%20Out%20Preventer%20Events",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:BlowOutPreventerEvents",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -239,9 +239,9 @@
       "data": {
         "Name": "Blow Out Preventer Events",
         "Description": "Use to categorize a risk as related to blow out preventer events",
+        "Code": "BlowOutPreventerEvents",
         "AttributionAuthority": "WITSML",
-        "Code": "Blow Out Preventer Events",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -299,7 +299,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Casing%20Collapse",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:CasingCollapse",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -320,13 +320,13 @@
       "data": {
         "Name": "Casing Collapse",
         "Description": "Use to categorize a risk as related to casing collapse",
+        "Code": "CasingCollapse",
         "AttributionAuthority": "WITSML",
-        "Code": "Casing Collapse",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Casing%20Rotation%20Or%20Reciprocation%20Rqd",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:CasingRotationOrReciprocationRqd",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -347,13 +347,13 @@
       "data": {
         "Name": "Casing Rotation Or Reciprocation Rqd",
         "Description": "Use to categorize a risk as related to casing rotation or reciprocation rqd",
+        "Code": "CasingRotationOrReciprocationRqd",
         "AttributionAuthority": "WITSML",
-        "Code": "Casing Rotation Or Reciprocation Rqd",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Casing%20Surge%20Losses",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:CasingSurgeLosses",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -374,13 +374,13 @@
       "data": {
         "Name": "Casing Surge Losses",
         "Description": "Use to categorize a risk as related to casing surge losses",
+        "Code": "CasingSurgeLosses",
         "AttributionAuthority": "WITSML",
-        "Code": "Casing Surge Losses",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Circulating%20Equipment%20Failure",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:CirculatingEquipmentFailure",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -401,13 +401,13 @@
       "data": {
         "Name": "Circulating Equipment Failure",
         "Description": "Use to categorize a risk as related to circulating equipment failure",
+        "Code": "CirculatingEquipmentFailure",
         "AttributionAuthority": "WITSML",
-        "Code": "Circulating Equipment Failure",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Completion%20Equipment%20Failure",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:CompletionEquipmentFailure",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -428,13 +428,13 @@
       "data": {
         "Name": "Completion Equipment Failure",
         "Description": "Use to categorize a risk as related to completion equipment failure",
+        "Code": "CompletionEquipmentFailure",
         "AttributionAuthority": "WITSML",
-        "Code": "Completion Equipment Failure",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Completion%20Or%20Casing",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:CompletionOrCasing",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -455,13 +455,13 @@
       "data": {
         "Name": "Completion Or Casing",
         "Description": "Use to categorize a risk as related to completion or casing",
+        "Code": "CompletionOrCasing",
         "AttributionAuthority": "WITSML",
-        "Code": "Completion Or Casing",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Delay%20Due%20To%20Political%20Unrest",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:DelayDueToPoliticalUnrest",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -482,13 +482,13 @@
       "data": {
         "Name": "Delay Due To Political Unrest",
         "Description": "Use to categorize a risk as related to delay due to political unrest",
+        "Code": "DelayDueToPoliticalUnrest",
         "AttributionAuthority": "WITSML",
-        "Code": "Delay Due To Political Unrest",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Downhole%20Tool",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:DownholeTool",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -509,13 +509,13 @@
       "data": {
         "Name": "Downhole Tool",
         "Description": "Use to categorize a risk as related to downhole tool",
+        "Code": "DownholeTool",
         "AttributionAuthority": "WITSML",
-        "Code": "Downhole Tool",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Drilling%20Greater%20Than%201000%20Feet%2FDay",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:DrillingGreaterThan1000Feet%2FDay",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -536,13 +536,13 @@
       "data": {
         "Name": "Drilling Greater Than 1000 Feet/Day",
         "Description": "Use to categorize a risk as related to drilling greater than 1000 feet/day",
+        "Code": "DrillingGreaterThan1000Feet/Day",
         "AttributionAuthority": "WITSML",
-        "Code": "Drilling Greater Than 1000 Feet/Day",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Drilling%20Greater%20Than%202000%20Feet%2FDay",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:DrillingGreaterThan2000Feet%2FDay",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -563,13 +563,13 @@
       "data": {
         "Name": "Drilling Greater Than 2000 Feet/Day",
         "Description": "Use to categorize a risk as related to drilling greater than 2000 feet/day",
+        "Code": "DrillingGreaterThan2000Feet/Day",
         "AttributionAuthority": "WITSML",
-        "Code": "Drilling Greater Than 2000 Feet/Day",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Drilling%20Less%20Than%2020%20Feet%2FDay",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:DrillingLessThan20Feet%2FDay",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -590,13 +590,13 @@
       "data": {
         "Name": "Drilling Less Than 20 Feet/Day",
         "Description": "Use to categorize a risk as related to drilling less than 20 feet/day",
+        "Code": "DrillingLessThan20Feet/Day",
         "AttributionAuthority": "WITSML",
-        "Code": "Drilling Less Than 20 Feet/Day",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Drilling%20Optimization",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:DrillingOptimization",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -617,13 +617,13 @@
       "data": {
         "Name": "Drilling Optimization",
         "Description": "Use to categorize a risk as related to drilling optimization",
+        "Code": "DrillingOptimization",
         "AttributionAuthority": "WITSML",
-        "Code": "Drilling Optimization",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Early%20Cement%20Setup",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:EarlyCementSetup",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -644,13 +644,13 @@
       "data": {
         "Name": "Early Cement Setup",
         "Description": "Use to categorize a risk as related to early cement setup",
+        "Code": "EarlyCementSetup",
         "AttributionAuthority": "WITSML",
-        "Code": "Early Cement Setup",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Electrical%20System%20Failure",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:ElectricalSystemFailure",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -671,9 +671,9 @@
       "data": {
         "Name": "Electrical System Failure",
         "Description": "Use to categorize a risk as related to electrical system failure",
+        "Code": "ElectricalSystemFailure",
         "AttributionAuthority": "WITSML",
-        "Code": "Electrical System Failure",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -704,7 +704,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Excessive%20Bit%20Wear%20Or%20Gauge",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:ExcessiveBitWearOrGauge",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -725,13 +725,13 @@
       "data": {
         "Name": "Excessive Bit Wear Or Gauge",
         "Description": "Use to categorize a risk as related to excessive bit wear or gauge",
+        "Code": "ExcessiveBitWearOrGauge",
         "AttributionAuthority": "WITSML",
-        "Code": "Excessive Bit Wear Or Gauge",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Excessive%20Casing%20Wear%20Or%20Cuttings",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:ExcessiveCasingWearOrCuttings",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -752,13 +752,13 @@
       "data": {
         "Name": "Excessive Casing Wear Or Cuttings",
         "Description": "Use to categorize a risk as related to excessive casing wear or cuttings",
+        "Code": "ExcessiveCasingWearOrCuttings",
         "AttributionAuthority": "WITSML",
-        "Code": "Excessive Casing Wear Or Cuttings",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Excessive%20Circulation",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:ExcessiveCirculation",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -779,13 +779,13 @@
       "data": {
         "Name": "Excessive Circulation",
         "Description": "Use to categorize a risk as related to excessive circulation",
+        "Code": "ExcessiveCirculation",
         "AttributionAuthority": "WITSML",
-        "Code": "Excessive Circulation",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Excessive%20Doglegs",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:ExcessiveDoglegs",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -806,13 +806,13 @@
       "data": {
         "Name": "Excessive Doglegs",
         "Description": "Use to categorize a risk as related to excessive doglegs",
+        "Code": "ExcessiveDoglegs",
         "AttributionAuthority": "WITSML",
-        "Code": "Excessive Doglegs",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Excessive%20Drag",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:ExcessiveDrag",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -833,13 +833,13 @@
       "data": {
         "Name": "Excessive Drag",
         "Description": "Use to categorize a risk as related to excessive drag",
+        "Code": "ExcessiveDrag",
         "AttributionAuthority": "WITSML",
-        "Code": "Excessive Drag",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Excessive%20Formation%20Damage%20Or%20Skin",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:ExcessiveFormationDamageOrSkin",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -860,13 +860,13 @@
       "data": {
         "Name": "Excessive Formation Damage Or Skin",
         "Description": "Use to categorize a risk as related to excessive formation damage or skin",
+        "Code": "ExcessiveFormationDamageOrSkin",
         "AttributionAuthority": "WITSML",
-        "Code": "Excessive Formation Damage Or Skin",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Excessive%20Pipe%20Cement%20Scaling",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:ExcessivePipeCementScaling",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -887,13 +887,13 @@
       "data": {
         "Name": "Excessive Pipe Cement Scaling",
         "Description": "Use to categorize a risk as related to excessive pipe cement scaling",
+        "Code": "ExcessivePipeCementScaling",
         "AttributionAuthority": "WITSML",
-        "Code": "Excessive Pipe Cement Scaling",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Excessive%20Time%20For%20Bha%20Makeup",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:ExcessiveTimeForBhaMakeup",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -914,13 +914,13 @@
       "data": {
         "Name": "Excessive Time For Bha Makeup",
         "Description": "Use to categorize a risk as related to excessive time for BHA makeup",
+        "Code": "ExcessiveTimeForBhaMakeup",
         "AttributionAuthority": "WITSML",
-        "Code": "Excessive Time For Bha Makeup",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Excessive%20Torque",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:ExcessiveTorque",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -941,13 +941,13 @@
       "data": {
         "Name": "Excessive Torque",
         "Description": "Use to categorize a risk as related to excessive torque",
+        "Code": "ExcessiveTorque",
         "AttributionAuthority": "WITSML",
-        "Code": "Excessive Torque",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Failed%20Inspections%20Or%20Fatigue%20Wear",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:FailedInspectionsOrFatigueWear",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -968,9 +968,9 @@
       "data": {
         "Name": "Failed Inspections Or Fatigue Wear",
         "Description": "Use to categorize a risk as related to failed inspections or fatigue wear",
+        "Code": "FailedInspectionsOrFatigueWear",
         "AttributionAuthority": "WITSML",
-        "Code": "Failed Inspections Or Fatigue Wear",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1001,7 +1001,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Formation%20Integrity%20Test",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:FormationIntegrityTest",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1022,13 +1022,13 @@
       "data": {
         "Name": "Formation Integrity Test",
         "Description": "Use to categorize a risk as related to formation integrity test",
+        "Code": "FormationIntegrityTest",
         "AttributionAuthority": "WITSML",
-        "Code": "Formation Integrity Test",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Fracture%20Problems",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:FractureProblems",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1049,13 +1049,13 @@
       "data": {
         "Name": "Fracture Problems",
         "Description": "Use to categorize a risk as related to fracture problems",
+        "Code": "FractureProblems",
         "AttributionAuthority": "WITSML",
-        "Code": "Fracture Problems",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Gas%20Hydrates",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:GasHydrates",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1076,13 +1076,13 @@
       "data": {
         "Name": "Gas Hydrates",
         "Description": "Use to categorize a risk as related to gas hydrates",
+        "Code": "GasHydrates",
         "AttributionAuthority": "WITSML",
-        "Code": "Gas Hydrates",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Gas%20Kick",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:GasKick",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1103,9 +1103,9 @@
       "data": {
         "Name": "Gas Kick",
         "Description": "Use to categorize a risk as related to the occurance of a gas kick",
+        "Code": "GasKick",
         "AttributionAuthority": "WITSML",
-        "Code": "Gas Kick",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1136,7 +1136,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Good%20Hole%20Cleaning%20At%20High%20Rop",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:GoodHoleCleaningAtHighRop",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1157,13 +1157,13 @@
       "data": {
         "Name": "Good Hole Cleaning At High Rop",
         "Description": "Use to categorize a risk as related to good hole cleaning at high ROP",
+        "Code": "GoodHoleCleaningAtHighRop",
         "AttributionAuthority": "WITSML",
-        "Code": "Good Hole Cleaning At High Rop",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Gumbo%20Problems",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:GumboProblems",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1184,13 +1184,13 @@
       "data": {
         "Name": "Gumbo Problems",
         "Description": "Use to categorize a risk as related to gumbo problems",
+        "Code": "GumboProblems",
         "AttributionAuthority": "WITSML",
-        "Code": "Gumbo Problems",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:High%20Ecd%20-%20Rheology%20Related",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:HighEcd-RheologyRelated",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1211,13 +1211,13 @@
       "data": {
         "Name": "High Ecd - Rheology Related",
         "Description": "Use to categorize a risk as related to high ECD rheology related",
+        "Code": "HighEcd-RheologyRelated",
         "AttributionAuthority": "WITSML",
-        "Code": "High Ecd - Rheology Related",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:High%20Mud%20Weight",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:HighMudWeight",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1238,13 +1238,13 @@
       "data": {
         "Name": "High Mud Weight",
         "Description": "Use to categorize a risk as related to high mud weight",
+        "Code": "HighMudWeight",
         "AttributionAuthority": "WITSML",
-        "Code": "High Mud Weight",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:High%20Rate%20Of%20Bit%20Penetration",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:HighRateOfBitPenetration",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1265,13 +1265,13 @@
       "data": {
         "Name": "High Rate Of Bit Penetration",
         "Description": "Use to categorize a risk as related to high rate of bit penetration",
+        "Code": "HighRateOfBitPenetration",
         "AttributionAuthority": "WITSML",
-        "Code": "High Rate Of Bit Penetration",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Hoisting%20Equipment%20Failure",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:HoistingEquipmentFailure",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1292,13 +1292,13 @@
       "data": {
         "Name": "Hoisting Equipment Failure",
         "Description": "Use to categorize a risk as related to hoisting equipment failure",
+        "Code": "HoistingEquipmentFailure",
         "AttributionAuthority": "WITSML",
-        "Code": "Hoisting Equipment Failure",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:HSE",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:HealthSafetyAndEnvironment",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1317,15 +1317,15 @@
         ]
       },
       "data": {
-        "Name": "HSE",
+        "Name": "Health Safety and Environment",
         "Description": "Use to categorize a risk as related to HSE",
+        "Code": "HealthSafetyAndEnvironment",
         "AttributionAuthority": "WITSML",
-        "Code": "HSE",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:In-Field%20Referencing%20%28Ifr%29%20Actions",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:In-FieldReferencing-Ifr-Actions",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1346,9 +1346,9 @@
       "data": {
         "Name": "In-Field Referencing (Ifr) Actions",
         "Description": "Use to categorize a risk as related to in-field referencing (IFR) actions",
+        "Code": "In-FieldReferencing-Ifr-Actions",
         "AttributionAuthority": "WITSML",
-        "Code": "In-Field Referencing (Ifr) Actions",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1379,7 +1379,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Junk%20In%20Hole",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:JunkInHole",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1400,13 +1400,13 @@
       "data": {
         "Name": "Junk In Hole",
         "Description": "Use to categorize a risk as related to junk in hole",
+        "Code": "JunkInHole",
         "AttributionAuthority": "WITSML",
-        "Code": "Junk In Hole",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Leak-Off%20Test",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Leak-OffTest",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1427,13 +1427,13 @@
       "data": {
         "Name": "Leak-Off Test",
         "Description": "Use to categorize a risk as related to leak-off test",
+        "Code": "Leak-OffTest",
         "AttributionAuthority": "WITSML",
-        "Code": "Leak-Off Test",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Loss%20Circulation",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:LossCirculation",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1454,13 +1454,13 @@
       "data": {
         "Name": "Loss Circulation",
         "Description": "Use to categorize a risk as related to the occurance of lost circulation",
+        "Code": "LossCirculation",
         "AttributionAuthority": "WITSML",
-        "Code": "Loss Circulation",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Lost%20Cones%20Or%20Broken%20Cutters",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:LostConesOrBrokenCutters",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1481,13 +1481,13 @@
       "data": {
         "Name": "Lost Cones Or Broken Cutters",
         "Description": "Use to categorize a risk as related to lost cones or broken cutters",
+        "Code": "LostConesOrBrokenCutters",
         "AttributionAuthority": "WITSML",
-        "Code": "Lost Cones Or Broken Cutters",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Low%20Rate%20Of%20Bit%20Penetration",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:LowRateOfBitPenetration",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1508,9 +1508,9 @@
       "data": {
         "Name": "Low Rate Of Bit Penetration",
         "Description": "Use to categorize a risk as related to low rate of bit penetration",
+        "Code": "LowRateOfBitPenetration",
         "AttributionAuthority": "WITSML",
-        "Code": "Low Rate Of Bit Penetration",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1568,7 +1568,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Miscellaneous%20Rig%20Equipment",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:MiscellaneousRigEquipment",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1589,13 +1589,13 @@
       "data": {
         "Name": "Miscellaneous Rig Equipment",
         "Description": "Use to categorize a risk as related to miscellaneous rig equipment",
+        "Code": "MiscellaneousRigEquipment",
         "AttributionAuthority": "WITSML",
-        "Code": "Miscellaneous Rig Equipment",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Motor%20Or%20Rotary%20Steerable%20System%20Failure",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:MotorOrRotarySteerableSystemFailure",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1616,13 +1616,13 @@
       "data": {
         "Name": "Motor Or Rotary Steerable System Failure",
         "Description": "Use to categorize a risk as related to motor or rotary steerable system failure",
+        "Code": "MotorOrRotarySteerableSystemFailure",
         "AttributionAuthority": "WITSML",
-        "Code": "Motor Or Rotary Steerable System Failure",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Mud%20Stability%20Problems",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:MudStabilityProblems",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1643,13 +1643,13 @@
       "data": {
         "Name": "Mud Stability Problems",
         "Description": "Use to categorize a risk as related to mud stability problems",
+        "Code": "MudStabilityProblems",
         "AttributionAuthority": "WITSML",
-        "Code": "Mud Stability Problems",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Mud%20Weight%20Change",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:MudWeightChange",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1670,9 +1670,9 @@
       "data": {
         "Name": "Mud Weight Change",
         "Description": "Use to categorize a risk as related to mud weight change",
+        "Code": "MudWeightChange",
         "AttributionAuthority": "WITSML",
-        "Code": "Mud Weight Change",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1703,7 +1703,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Other%20Influx%20Or%20Kicks",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:OtherInfluxOrKicks",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1724,13 +1724,13 @@
       "data": {
         "Name": "Other Influx Or Kicks",
         "Description": "Use to categorize a risk as related to the occurance of other influx or kicks",
+        "Code": "OtherInfluxOrKicks",
         "AttributionAuthority": "WITSML",
-        "Code": "Other Influx Or Kicks",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Pending%20Analysis",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:PendingAnalysis",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1751,13 +1751,13 @@
       "data": {
         "Name": "Pending Analysis",
         "Description": "Use to categorize a risk as related to pending analysis",
+        "Code": "PendingAnalysis",
         "AttributionAuthority": "WITSML",
-        "Code": "Pending Analysis",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Performing%20A%20Kill",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:PerformingAKill",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1778,9 +1778,9 @@
       "data": {
         "Name": "Performing A Kill",
         "Description": "Use to categorize a risk as related to performing a well kill",
+        "Code": "PerformingAKill",
         "AttributionAuthority": "WITSML",
-        "Code": "Performing A Kill",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1811,7 +1811,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Pit%20Gain%20Or%20Loss",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:PitGainOrLoss",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1832,13 +1832,13 @@
       "data": {
         "Name": "Pit Gain Or Loss",
         "Description": "Use to categorize a risk as related to pit gain or loss",
+        "Code": "PitGainOrLoss",
         "AttributionAuthority": "WITSML",
-        "Code": "Pit Gain Or Loss",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Poor%20Hole%20Cleaning",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:PoorHoleCleaning",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1859,13 +1859,13 @@
       "data": {
         "Name": "Poor Hole Cleaning",
         "Description": "Use to categorize a risk as related to the occurance of poor hole cleaning",
+        "Code": "PoorHoleCleaning",
         "AttributionAuthority": "WITSML",
-        "Code": "Poor Hole Cleaning",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Pore%20Pressure",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:PorePressure",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1886,13 +1886,13 @@
       "data": {
         "Name": "Pore Pressure",
         "Description": "Use to categorize a risk as related to pore pressure",
+        "Code": "PorePressure",
         "AttributionAuthority": "WITSML",
-        "Code": "Pore Pressure",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Reaming%20Greater%20Than%202%20Hours",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:ReamingGreaterThan2Hours",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1913,9 +1913,9 @@
       "data": {
         "Name": "Reaming Greater Than 2 Hours",
         "Description": "Use to categorize a risk as related to reaming greater than 2 hours",
+        "Code": "ReamingGreaterThan2Hours",
         "AttributionAuthority": "WITSML",
-        "Code": "Reaming Greater Than 2 Hours",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1946,7 +1946,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Rig%20Communications",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:RigCommunications",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1967,13 +1967,13 @@
       "data": {
         "Name": "Rig Communications",
         "Description": "Use to categorize a risk as related to rig communications",
+        "Code": "RigCommunications",
         "AttributionAuthority": "WITSML",
-        "Code": "Rig Communications",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Rig%20Move",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:RigMove",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -1994,13 +1994,13 @@
       "data": {
         "Name": "Rig Move",
         "Description": "Use to categorize a risk as related to rig move",
+        "Code": "RigMove",
         "AttributionAuthority": "WITSML",
-        "Code": "Rig Move",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Riser%20Disconnect",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:RiserDisconnect",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2021,13 +2021,13 @@
       "data": {
         "Name": "Riser Disconnect",
         "Description": "Use to categorize a risk as related to riser disconnect",
+        "Code": "RiserDisconnect",
         "AttributionAuthority": "WITSML",
-        "Code": "Riser Disconnect",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Shallow%20Gas%20Flow",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:ShallowGasFlow",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2048,13 +2048,13 @@
       "data": {
         "Name": "Shallow Gas Flow",
         "Description": "Use to categorize a risk as related to shallow gas flow",
+        "Code": "ShallowGasFlow",
         "AttributionAuthority": "WITSML",
-        "Code": "Shallow Gas Flow",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Shallow%20Water%20Influx",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:ShallowWaterInflux",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2075,13 +2075,13 @@
       "data": {
         "Name": "Shallow Water Influx",
         "Description": "Use to categorize a risk as related to the occurance of a shallow water influx",
+        "Code": "ShallowWaterInflux",
         "AttributionAuthority": "WITSML",
-        "Code": "Shallow Water Influx",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Shoe%20Failures",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:ShoeFailures",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2102,9 +2102,9 @@
       "data": {
         "Name": "Shoe Failures",
         "Description": "Use to categorize a risk as related to shoe failures",
+        "Code": "ShoeFailures",
         "AttributionAuthority": "WITSML",
-        "Code": "Shoe Failures",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -2135,7 +2135,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Sloughing%20Or%20Packoffs",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:SloughingOrPackoffs",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2156,13 +2156,13 @@
       "data": {
         "Name": "Sloughing Or Packoffs",
         "Description": "Use to categorize a risk as related to sloughing or packoffs",
+        "Code": "SloughingOrPackoffs",
         "AttributionAuthority": "WITSML",
-        "Code": "Sloughing Or Packoffs",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Special%20Additives%20Needed",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:SpecialAdditivesNeeded",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2183,13 +2183,13 @@
       "data": {
         "Name": "Special Additives Needed",
         "Description": "Use to categorize a risk as related to the need for special fluid additives",
+        "Code": "SpecialAdditivesNeeded",
         "AttributionAuthority": "WITSML",
-        "Code": "Special Additives Needed",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Squeeze%20Jobs",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:SqueezeJobs",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2210,13 +2210,13 @@
       "data": {
         "Name": "Squeeze Jobs",
         "Description": "Use to categorize a risk as related to squeeze jobs",
+        "Code": "SqueezeJobs",
         "AttributionAuthority": "WITSML",
-        "Code": "Squeeze Jobs",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Stick%20And%20Slip",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:StickAndSlip",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2237,9 +2237,9 @@
       "data": {
         "Name": "Stick And Slip",
         "Description": "Use to categorize a risk as related to stick and slip",
+        "Code": "StickAndSlip",
         "AttributionAuthority": "WITSML",
-        "Code": "Stick And Slip",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -2270,7 +2270,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Stuck%20Casing%20Or%20Completion",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:StuckCasingOrCompletion",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2291,13 +2291,13 @@
       "data": {
         "Name": "Stuck Casing Or Completion",
         "Description": "Use to categorize a risk as related to stuck casing or completion",
+        "Code": "StuckCasingOrCompletion",
         "AttributionAuthority": "WITSML",
-        "Code": "Stuck Casing Or Completion",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Stuck%20Pipe",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:StuckPipe",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2318,13 +2318,13 @@
       "data": {
         "Name": "Stuck Pipe",
         "Description": "Use to categorize a risk as related to stuck pipe",
+        "Code": "StuckPipe",
         "AttributionAuthority": "WITSML",
-        "Code": "Stuck Pipe",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Surface%20Instrumentation%20Problems",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:SurfaceInstrumentationProblems",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2345,13 +2345,13 @@
       "data": {
         "Name": "Surface Instrumentation Problems",
         "Description": "Use to categorize a risk as related to surface instrumentation problems",
+        "Code": "SurfaceInstrumentationProblems",
         "AttributionAuthority": "WITSML",
-        "Code": "Surface Instrumentation Problems",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Surface%20System",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:SurfaceSystem",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2372,9 +2372,9 @@
       "data": {
         "Name": "Surface System",
         "Description": "Use to categorize a risk as related to surface system",
+        "Code": "SurfaceSystem",
         "AttributionAuthority": "WITSML",
-        "Code": "Surface System",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -2405,7 +2405,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Tight%20Hole%20Or%20Overpull",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:TightHoleOrOverpull",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2426,9 +2426,9 @@
       "data": {
         "Name": "Tight Hole Or Overpull",
         "Description": "Use to categorize a risk as related to tight hole or overpull",
+        "Code": "TightHoleOrOverpull",
         "AttributionAuthority": "WITSML",
-        "Code": "Tight Hole Or Overpull",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -2459,7 +2459,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Tool%20Or%20Equipment%20Failure",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:ToolOrEquipmentFailure",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2480,13 +2480,13 @@
       "data": {
         "Name": "Tool Or Equipment Failure",
         "Description": "Use to categorize a risk as related to tool or equipment failure",
+        "Code": "ToolOrEquipmentFailure",
         "AttributionAuthority": "WITSML",
-        "Code": "Tool Or Equipment Failure",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Topdrive%20Failure",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:TopdriveFailure",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2507,13 +2507,13 @@
       "data": {
         "Name": "Topdrive Failure",
         "Description": "Use to categorize a risk as related to topdrive failure",
+        "Code": "TopdriveFailure",
         "AttributionAuthority": "WITSML",
-        "Code": "Topdrive Failure",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Trips%20Greater%20Than%2024%20Hours",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:TripsGreaterThan24Hours",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2534,13 +2534,13 @@
       "data": {
         "Name": "Trips Greater Than 24 Hours",
         "Description": "Use to categorize a risk as related to trips greater than 24 hours",
+        "Code": "TripsGreaterThan24Hours",
         "AttributionAuthority": "WITSML",
-        "Code": "Trips Greater Than 24 Hours",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Twist%20Off",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:TwistOff",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2561,13 +2561,13 @@
       "data": {
         "Name": "Twist Off",
         "Description": "Use to categorize a risk as related to twist off",
+        "Code": "TwistOff",
         "AttributionAuthority": "WITSML",
-        "Code": "Twist Off",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Uneven%20Wear%20Of%20Bha",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:UnevenWearOfBha",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2588,13 +2588,13 @@
       "data": {
         "Name": "Uneven Wear Of Bha",
         "Description": "Use to categorize a risk as related to uneven wear of BHA",
+        "Code": "UnevenWearOfBha",
         "AttributionAuthority": "WITSML",
-        "Code": "Uneven Wear Of Bha",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Uneven%20Wear%20Of%20Drillstring",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:UnevenWearOfDrillstring",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2615,13 +2615,13 @@
       "data": {
         "Name": "Uneven Wear Of Drillstring",
         "Description": "Use to categorize a risk as related to uneven wear of drillstring",
+        "Code": "UnevenWearOfDrillstring",
         "AttributionAuthority": "WITSML",
-        "Code": "Uneven Wear Of Drillstring",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Unstable%20Zones",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:UnstableZones",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2642,13 +2642,13 @@
       "data": {
         "Name": "Unstable Zones",
         "Description": "Use to categorize a risk as related to unstable zones",
+        "Code": "UnstableZones",
         "AttributionAuthority": "WITSML",
-        "Code": "Unstable Zones",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Vibration%20-%20Axial",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Vibration-Axial",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2669,13 +2669,13 @@
       "data": {
         "Name": "Vibration - Axial",
         "Description": "Use to categorize a risk as related to vibration - axial",
+        "Code": "Vibration-Axial",
         "AttributionAuthority": "WITSML",
-        "Code": "Vibration - Axial",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Vibration%20-%20Torsional",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Vibration-Torsional",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2696,13 +2696,13 @@
       "data": {
         "Name": "Vibration - Torsional",
         "Description": "Use to categorize a risk as related to vibration - torsional",
+        "Code": "Vibration-Torsional",
         "AttributionAuthority": "WITSML",
-        "Code": "Vibration - Torsional",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Vibration%20-%20Transverse",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Vibration-Transverse",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2723,13 +2723,13 @@
       "data": {
         "Name": "Vibration - Transverse",
         "Description": "Use to categorize a risk as related to vibration - transverse",
+        "Code": "Vibration-Transverse",
         "AttributionAuthority": "WITSML",
-        "Code": "Vibration - Transverse",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Vibration%20Unknown%20Or%20Rough%20Drilling",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:VibrationUnknownOrRoughDrilling",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2750,13 +2750,13 @@
       "data": {
         "Name": "Vibration Unknown Or Rough Drilling",
         "Description": "Use to categorize a risk as related to vibration unknown or rough drilling",
+        "Code": "VibrationUnknownOrRoughDrilling",
         "AttributionAuthority": "WITSML",
-        "Code": "Vibration Unknown Or Rough Drilling",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Waiting%20On%20Decisions",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:WaitingOnDecisions",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2777,13 +2777,13 @@
       "data": {
         "Name": "Waiting On Decisions",
         "Description": "Use to categorize a risk as related to waiting on decisions",
+        "Code": "WaitingOnDecisions",
         "AttributionAuthority": "WITSML",
-        "Code": "Waiting On Decisions",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Waiting%20On%20Tools",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:WaitingOnTools",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2804,13 +2804,13 @@
       "data": {
         "Name": "Waiting On Tools",
         "Description": "Use to categorize a risk as related to waiting on tools",
+        "Code": "WaitingOnTools",
         "AttributionAuthority": "WITSML",
-        "Code": "Waiting On Tools",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Waiting%20On%20Weather",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:WaitingOnWeather",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2831,9 +2831,9 @@
       "data": {
         "Name": "Waiting On Weather",
         "Description": "Use to categorize a risk as related to waiting on weather",
+        "Code": "WaitingOnWeather",
         "AttributionAuthority": "WITSML",
-        "Code": "Waiting On Weather",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -2864,7 +2864,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Well%20Collision%20-%20Actual",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:WellCollision-Actual",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2885,13 +2885,13 @@
       "data": {
         "Name": "Well Collision - Actual",
         "Description": "Use to categorize a risk as related to well collision - actual",
+        "Code": "WellCollision-Actual",
         "AttributionAuthority": "WITSML",
-        "Code": "Well Collision - Actual",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Well%20Collision%20-%20Technical",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:WellCollision-Technical",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2912,13 +2912,13 @@
       "data": {
         "Name": "Well Collision - Technical",
         "Description": "Use to categorize a risk as related to well collision - technical",
+        "Code": "WellCollision-Technical",
         "AttributionAuthority": "WITSML",
-        "Code": "Well Collision - Technical",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Wellbore%20Stability",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:WellboreStability",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2939,13 +2939,13 @@
       "data": {
         "Name": "Wellbore Stability",
         "Description": "Use to categorize a risk as related to wellbore stability",
+        "Code": "WellboreStability",
         "AttributionAuthority": "WITSML",
-        "Code": "Wellbore Stability",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Wireline%20Stuck%20In%20Hole",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:WirelineStuckInHole",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2966,13 +2966,13 @@
       "data": {
         "Name": "Wireline Stuck In Hole",
         "Description": "Use to categorize a risk as related to wireline stuck in hole",
+        "Code": "WirelineStuckInHole",
         "AttributionAuthority": "WITSML",
-        "Code": "Wireline Stuck In Hole",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:Wrong%20Total%20Flow%20Area",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:WrongTotalFlowArea",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -2993,9 +2993,9 @@
       "data": {
         "Name": "Wrong Total Flow Area",
         "Description": "Use to categorize a risk as related to wrong total flow area",
+        "Code": "WrongTotalFlowArea",
         "AttributionAuthority": "WITSML",
-        "Code": "Wrong Total Flow Area",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     }
   ]

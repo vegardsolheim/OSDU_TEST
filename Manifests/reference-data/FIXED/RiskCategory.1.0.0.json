@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskCategory:HYD",
+      "id": "{{NAMESPACE}}:reference-data--RiskCategory:Hyd",
       "kind": "osdu:wks:reference-data--RiskCategory:1.0.0",
       "acl": {
         "owners": [
@@ -23,13 +23,13 @@
       "data": {
         "Name": "Hydraulics",
         "Description": "Use to categorize a risk as related to Hydraulics with exampels being poor hole cleaning, drilling fluid stability \u2026",
-        "Code": "HYD",
+        "Code": "Hyd",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 72be4679."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskCategory:MECH",
+      "id": "{{NAMESPACE}}:reference-data--RiskCategory:Mech",
       "kind": "osdu:wks:reference-data--RiskCategory:1.0.0",
       "acl": {
         "owners": [
@@ -50,13 +50,13 @@
       "data": {
         "Name": "Mechanical",
         "Description": "Use to categorize a risk as related to Mechanical with examples being stuck pipe, drillstring fatigue, drilling dynamics \u2026",
-        "Code": "MECH",
+        "Code": "Mech",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 72be4679."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskCategory:TIME",
+      "id": "{{NAMESPACE}}:reference-data--RiskCategory:TimeRelated",
       "kind": "osdu:wks:reference-data--RiskCategory:1.0.0",
       "acl": {
         "owners": [
@@ -77,13 +77,13 @@
       "data": {
         "Name": "Time Related",
         "Description": "Use to categorize a risk as Tme related with examples being waiting on resources, waiting on weather \u2026",
-        "Code": "TIME",
+        "Code": "TimeRelated",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 72be4679."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskCategory:WSTAB",
+      "id": "{{NAMESPACE}}:reference-data--RiskCategory:WellboreStability",
       "kind": "osdu:wks:reference-data--RiskCategory:1.0.0",
       "acl": {
         "owners": [
@@ -104,13 +104,13 @@
       "data": {
         "Name": "Wellbore Stability",
         "Description": "Use to categorize a risk as related to Wellbore Stability with examples being balloning, breakouts, drilling induced fractures \u2026",
-        "Code": "WSTAB",
+        "Code": "WellboreStability",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 72be4679."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskCategory:DIRD",
+      "id": "{{NAMESPACE}}:reference-data--RiskCategory:DirectionalDrilling",
       "kind": "osdu:wks:reference-data--RiskCategory:1.0.0",
       "acl": {
         "owners": [
@@ -131,13 +131,13 @@
       "data": {
         "Name": "Directional Drilling",
         "Description": "Use to categorize a risk as related to Directional Drilling with examples being excessive doglegs, well collision \u2026",
-        "Code": "DIRD",
+        "Code": "DirectionalDrilling",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 72be4679."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskCategory:BIT",
+      "id": "{{NAMESPACE}}:reference-data--RiskCategory:Bit",
       "kind": "osdu:wks:reference-data--RiskCategory:1.0.0",
       "acl": {
         "owners": [
@@ -158,13 +158,13 @@
       "data": {
         "Name": "Bit",
         "Description": "Use to categorize a risk as related to the Bit with examples being bit balling, excessive bit wear, low ROP \u2026",
-        "Code": "BIT",
+        "Code": "Bit",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 72be4679."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskCategory:EQF",
+      "id": "{{NAMESPACE}}:reference-data--RiskCategory:EquipmentFailure",
       "kind": "osdu:wks:reference-data--RiskCategory:1.0.0",
       "acl": {
         "owners": [
@@ -185,13 +185,13 @@
       "data": {
         "Name": "Equipment Failure",
         "Description": "Use to categorize a risk as related to Equipment Failure with examples being BOP events, downhole tool failure \u2026",
-        "Code": "EQF",
+        "Code": "EquipmentFailure",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 72be4679."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskCategory:COMP",
+      "id": "{{NAMESPACE}}:reference-data--RiskCategory:Completion",
       "kind": "osdu:wks:reference-data--RiskCategory:1.0.0",
       "acl": {
         "owners": [
@@ -212,13 +212,13 @@
       "data": {
         "Name": "Completion",
         "Description": "Use to categorize a risk as related to Completion with examples being completion collapse, unable to land completion \u2026",
-        "Code": "COMP",
+        "Code": "Completion",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 72be4679."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskCategory:CSG",
+      "id": "{{NAMESPACE}}:reference-data--RiskCategory:Csg",
       "kind": "osdu:wks:reference-data--RiskCategory:1.0.0",
       "acl": {
         "owners": [
@@ -239,13 +239,13 @@
       "data": {
         "Name": "Casing",
         "Description": "Use to categorize a risk as related to Casing with examples being casing collapse, casing wear ..",
-        "Code": "CSG",
+        "Code": "Csg",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 72be4679."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskCategory:OTH",
+      "id": "{{NAMESPACE}}:reference-data--RiskCategory:Other",
       "kind": "osdu:wks:reference-data--RiskCategory:1.0.0",
       "acl": {
         "owners": [
@@ -266,13 +266,13 @@
       "data": {
         "Name": "Other",
         "Description": "Use to categorize a risk as related to Other with an example being delay due to political unrest",
-        "Code": "OTH",
+        "Code": "Other",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 72be4679."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskCategory:HSE",
+      "id": "{{NAMESPACE}}:reference-data--RiskCategory:HealthSafetyAndEnvironment",
       "kind": "osdu:wks:reference-data--RiskCategory:1.0.0",
       "acl": {
         "owners": [
@@ -291,11 +291,11 @@
         ]
       },
       "data": {
-        "Name": "HSE",
+        "Name": "Health Safety and Environment",
         "Description": "Use to categorize a risk as related to HSE with examples being personnel, information, environment \u2026",
-        "Code": "HSE",
+        "Code": "HealthSafetyAndEnvironment",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 72be4679."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     }
   ]

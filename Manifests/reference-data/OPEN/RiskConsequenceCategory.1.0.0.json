@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:ENV",
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:Environment",
       "kind": "osdu:wks:reference-data--RiskConsequenceCategory:1.0.0",
       "acl": {
         "owners": [
@@ -23,13 +23,13 @@
       "data": {
         "Name": "Environment",
         "Description": "Environmental consequences should the risk occur",
-        "Code": "ENV",
+        "Code": "Environment",
         "AttributionAuthority": "Well Delivery Schema Group",
-        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA f87fe2db."
+        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BUS",
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation",
       "kind": "osdu:wks:reference-data--RiskConsequenceCategory:1.0.0",
       "acl": {
         "owners": [
@@ -50,13 +50,13 @@
       "data": {
         "Name": "Business & Reputation",
         "Description": "Business consequences should the risk occur. for example: Financial consequences; consequences related to financial audit findings and/or incorrect financial reporting; media and reputational consequences; government, legal and or regulatory consequences; consequences related to damaged relationships with key stakeholders",
-        "Code": "BUS",
+        "Code": "BusinessAndReputation",
         "AttributionAuthority": "Well Delivery Schema Group",
-        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA f87fe2db."
+        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:HS",
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:HealthAndSafety",
       "kind": "osdu:wks:reference-data--RiskConsequenceCategory:1.0.0",
       "acl": {
         "owners": [
@@ -77,13 +77,13 @@
       "data": {
         "Name": "Health & Safety",
         "Description": "Health and or safety consequences should the risk occur",
-        "Code": "HS",
+        "Code": "HealthAndSafety",
         "AttributionAuthority": "Well Delivery Schema Group",
-        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA f87fe2db."
+        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:ASSET",
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:Asset",
       "kind": "osdu:wks:reference-data--RiskConsequenceCategory:1.0.0",
       "acl": {
         "owners": [
@@ -104,13 +104,13 @@
       "data": {
         "Name": "Asset",
         "Description": "Consequences to physical assets such as equipment, products, computing infrastructure",
-        "Code": "ASSET",
+        "Code": "Asset",
         "AttributionAuthority": "Well Delivery Schema Group",
-        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA f87fe2db."
+        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:INF",
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:Information",
       "kind": "osdu:wks:reference-data--RiskConsequenceCategory:1.0.0",
       "acl": {
         "owners": [
@@ -131,9 +131,9 @@
       "data": {
         "Name": "Information",
         "Description": "Consequences related damage to or loss of data and information",
-        "Code": "INF",
+        "Code": "Information",
         "AttributionAuthority": "Well Delivery Schema Group",
-        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA f87fe2db."
+        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA No SHA yet."
       }
     }
   ]
