@@ -25,7 +25,7 @@
         "Description": "Use to categorize a risk as related to Hydraulics with exampels being poor hole cleaning, drilling fluid stability \u2026",
         "Code": "Hyd",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
       }
     },
     {
@@ -52,7 +52,7 @@
         "Description": "Use to categorize a risk as related to Mechanical with examples being stuck pipe, drillstring fatigue, drilling dynamics \u2026",
         "Code": "Mech",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
       }
     },
     {
@@ -79,7 +79,7 @@
         "Description": "Use to categorize a risk as Tme related with examples being waiting on resources, waiting on weather \u2026",
         "Code": "TimeRelated",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
       }
     },
     {
@@ -106,7 +106,7 @@
         "Description": "Use to categorize a risk as related to Wellbore Stability with examples being balloning, breakouts, drilling induced fractures \u2026",
         "Code": "WellboreStability",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
       }
     },
     {
@@ -133,7 +133,7 @@
         "Description": "Use to categorize a risk as related to Directional Drilling with examples being excessive doglegs, well collision \u2026",
         "Code": "DirectionalDrilling",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
       }
     },
     {
@@ -160,7 +160,7 @@
         "Description": "Use to categorize a risk as related to the Bit with examples being bit balling, excessive bit wear, low ROP \u2026",
         "Code": "Bit",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
       }
     },
     {
@@ -187,7 +187,7 @@
         "Description": "Use to categorize a risk as related to Equipment Failure with examples being BOP events, downhole tool failure \u2026",
         "Code": "EquipmentFailure",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
       }
     },
     {
@@ -214,7 +214,7 @@
         "Description": "Use to categorize a risk as related to Completion with examples being completion collapse, unable to land completion \u2026",
         "Code": "Completion",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
       }
     },
     {
@@ -241,7 +241,7 @@
         "Description": "Use to categorize a risk as related to Casing with examples being casing collapse, casing wear ..",
         "Code": "Csg",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
       }
     },
     {
@@ -268,7 +268,7 @@
         "Description": "Use to categorize a risk as related to Other with an example being delay due to political unrest",
         "Code": "Other",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
       }
     },
     {
@@ -295,7 +295,7 @@
         "Description": "Use to categorize a risk as related to HSE with examples being personnel, information, environment \u2026",
         "Code": "HealthSafetyAndEnvironment",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
       }
     }
   ]

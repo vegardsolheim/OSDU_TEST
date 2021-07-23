@@ -25,7 +25,7 @@
         "Description": "Environmental consequences should the risk occur",
         "Code": "Environment",
         "AttributionAuthority": "Well Delivery Schema Group",
-        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
       }
     },
     {
@@ -52,7 +52,7 @@
         "Description": "Business consequences should the risk occur. for example: Financial consequences; consequences related to financial audit findings and/or incorrect financial reporting; media and reputational consequences; government, legal and or regulatory consequences; consequences related to damaged relationships with key stakeholders",
         "Code": "BusinessAndReputation",
         "AttributionAuthority": "Well Delivery Schema Group",
-        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
       }
     },
     {
@@ -79,7 +79,7 @@
         "Description": "Health and or safety consequences should the risk occur",
         "Code": "HealthAndSafety",
         "AttributionAuthority": "Well Delivery Schema Group",
-        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
       }
     },
     {
@@ -106,7 +106,7 @@
         "Description": "Consequences to physical assets such as equipment, products, computing infrastructure",
         "Code": "Asset",
         "AttributionAuthority": "Well Delivery Schema Group",
-        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
       }
     },
     {
@@ -133,7 +133,7 @@
         "Description": "Consequences related damage to or loss of data and information",
         "Code": "Information",
         "AttributionAuthority": "Well Delivery Schema Group",
-        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
       }
     }
   ]
