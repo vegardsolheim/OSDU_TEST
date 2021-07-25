@@ -57,6 +57,7 @@
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
+    "RiskCategoryID": "namespace:reference-data--RiskCategory:Hyd:",
     "ExtensionProperties": {}
   }
 }

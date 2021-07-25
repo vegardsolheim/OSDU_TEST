@@ -167,7 +167,7 @@
     "Cause": "Example Cause",
     "Consequence": "Example Consequence",
     "ConsequenceCategoryID": "namespace:reference-data--RiskConsequenceCategory:Environment:",
-    "ConsequenceSubCategoryID": "namespace:reference-data--RiskConsequenceSubCategory:Asset%20-%20Equipment:",
+    "ConsequenceSubCategoryID": "namespace:reference-data--RiskConsequenceSubCategory:Asset-Equipment:",
     "ResidualSeverity": 12345.6,
     "ResidualProbability": 12345.6,
     "RiskAssociatedObjectIDs": [
@@ -179,9 +179,9 @@
     "InitialRiskScore": 12345.6,
     "ResidualRiskScore": 12345.6,
     "RiskHierarchyLevelID": "namespace:reference-data--RiskHierarchyLevel:GLOB:",
-    "RiskCategoryID": "namespace:reference-data--RiskCategory:HYD:",
-    "RiskSubCategoryID": "namespace:reference-data--RiskSubCategory:Abnormal%20Tendency%20Changes:",
-    "RiskDisciplineID": "namespace:reference-data--RiskDiscipline:FLUD:",
+    "RiskCategoryID": "namespace:reference-data--RiskCategory:Hyd:",
+    "RiskSubCategoryID": "namespace:reference-data--RiskSubCategory:AbnormalTendencyChanges:",
+    "RiskDisciplineID": "namespace:reference-data--RiskDiscipline:FLUID:",
     "Mitigations": [
       {
         "Name": "Example Name",

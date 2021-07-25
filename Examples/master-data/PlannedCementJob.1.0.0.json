@@ -48,11 +48,6 @@
         "CementStages[].CementBaseMeasuredDepth",
         "CementStages[].CementingFluid.FluidTopMeasuredDepth",
         "CementStages[].CementingFluid.FluidBaseMeasuredDepth",
-        "CementStages[].CementingFluid.RatioMixWater",
-        "CementStages[].CementingFluid.N",
-        "CementStages[].CementingFluid.K",
-        "CementStages[].CementingFluid.DryBlendMass",
-        "CementStages[].CementingFluid.DryBlendMassSack",
         "CementStages[].StringMeasuredDepth",
         "CementStages[].ToolMeasuredDepth",
         "CementStages[].CoilTubingMeasuredDepth",
@@ -117,6 +112,17 @@
     },
     {
       "kind": "Unit",
+      "name": "fEuc",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1e-15,\"c\":1.0,\"d\":0.0},\"symbol\":\"fEuc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:fEuc:",
+      "propertyNames": [
+        "CementStages[].CementingFluid.RatioMixWater",
+        "CementStages[].CementingFluid.N",
+        "CementStages[].CementingFluid.K"
+      ]
+    },
+    {
+      "kind": "Unit",
       "name": "grain/gal[US]",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":6.479891e-05,\"c\":0.003785411784,\"d\":0.0},\"symbol\":\"grain/gal[US]\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:grain%2Fgal%5BUS%5D:",
@@ -146,6 +152,8 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg:",
       "propertyNames": [
+        "CementStages[].CementingFluid.DryBlendMass",
+        "CementStages[].CementingFluid.DryBlendMassSack",
         "CementStages[].CementingFluid.CementAdditives[].AdditiveAmount",
         "CementStages[].CementingFluid.CementAdditives[].WtSack"
       ]
@@ -310,7 +318,7 @@
         "CementingFluid": {
           "TypeFluid": "Example Type Fluid",
           "FluidIndex": 12345.6,
-          "DescFluid": "Example Desc Fluid",
+          "FluidDescription": "Example Fluid Description",
           "Purpose": "Example Purpose",
           "ClassSlurryDryBlend": "Example Class Slurry Dry Blend",
           "FluidTopMeasuredDepth": 12345.6,

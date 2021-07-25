@@ -278,7 +278,7 @@
     "TestTypeID": "namespace:reference-data--TestType:BOP:",
     "TestSubTypeID": "namespace:reference-data--TestSubType:Packer:",
     "TestDescription": "Example Test Description",
-    "OperationalProcedureDesc": "Example Operational Procedure Desc",
+    "OperationalProcedureDescription": "Example Operational Procedure Description",
     "TestSteps": [
       {
         "StepNumber": 2,
