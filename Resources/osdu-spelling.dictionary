@@ -498,6 +498,7 @@ ansi
 anso
 antennna
 anticline
+antifoam
 antillean
 antu
 aoa
@@ -985,6 +986,7 @@ backreamcasingtodepth
 backreamtodepth
 backreamtubingtodepth
 backreef
+bactericide
 badf
 badh
 badhole
@@ -2565,6 +2567,7 @@ ctmp
 ctmsta
 ctot
 ctr
+ctrl
 ctrld
 cts
 ctsp
@@ -2945,6 +2948,7 @@ definelocationlayout
 definewellheadlocations
 defl
 defn
+defoamer
 deftc
 defvolper
 dega
@@ -4699,6 +4703,7 @@ fllv
 flm
 flmap
 flmax
+flocculated
 floco
 flof
 floian
@@ -4805,6 +4810,7 @@ forcheimer
 forearc
 foreland
 forex
+formate
 formatin
 formationdensity
 formpres
@@ -5187,6 +5193,7 @@ gdtmp
 gdts
 gdv
 gelasian
+gelation
 genv
 geochronologic
 geochronological
@@ -7773,6 +7780,7 @@ molodensky
 monazite
 monel
 monobore
+monoethylene
 monophasic
 monople
 monosensor
@@ -9668,6 +9676,7 @@ preamplifier
 preb
 precnum
 predte
+preflush
 preparerigtoskidorwalk
 preparerigtospud
 prepensity
@@ -13331,6 +13340,7 @@ tcsa
 tcsaw
 tcsg
 tcsp
+tct
 tcube
 tcur
 tcvo
@@ -13502,6 +13512,7 @@ thfl
 thfpm
 thh
 thinbed
+thixotropic
 thk
 thkd
 thkp
@@ -13887,6 +13898,7 @@ tsoc
 tspd
 tspk
 tspm
+tss
 tssg
 tsst
 tst
@@ -14511,6 +14523,7 @@ vinjrd
 visc
 viscometer
 viscosibility
+viscosifier
 viscosities
 visean
 vitr
@@ -14745,6 +14758,7 @@ wb
 wbfit
 wbgcr
 wbio
+wbm
 wc
 wca
 wcal
@@ -15262,6 +15276,7 @@ yncr
 ynv
 ynvo
 yoc
+yp
 ypot
 ypresian
 yra
