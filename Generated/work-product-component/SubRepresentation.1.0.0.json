@@ -156,7 +156,8 @@
               "description": "The count of elements in this subrepresentation",
               "example": 10000
             }
-          }
+          },
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -164,7 +165,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }

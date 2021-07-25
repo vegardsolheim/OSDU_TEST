@@ -104,7 +104,6 @@ Nature of the vertical axis in the trace data set, usually Depth or Time.  Indic
 |-----|-----|-----|-----|
 | Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | SeismicDomainTypeID | one |
-| Referred to by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicDomainTypeID | one |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | SeismicDomainTypeID | one |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | SeismicDomainTypeID | one |

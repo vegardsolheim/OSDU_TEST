@@ -42,11 +42,19 @@ The category the property belongs to. A GenericProperty can either be discrete, 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PropertyCategory Data Properties (Version 1.0.0)
+## Table of PropertyCategory Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of PropertyCategory Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -62,6 +70,23 @@ The category the property belongs to. A GenericProperty can either be discrete, 
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of PropertyCategory Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of PropertyCategory Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -69,17 +94,17 @@ The category the property belongs to. A GenericProperty can either be discrete, 
 
 # Reference Values for PropertyCategory.1.0.0
 
+* Status: Authoring
+* Governance: FIXED
 
-Status: Authoring
 
-
-|Name|Description|Code|AttributionAuthority|AttributionPublication|
-|-----|-----|-----|-----|-----|
-|Boolean|Contains boolean values. Seach properties are used to capture a choice between 2 and only 2 possible values/States for each indexable element of a data object. For exemple identifing active indexable elements. A zero value means False everything else means True|Boolean|Energistics|From RESQML 2.0.1 Data Exchange format|
-|Categorical|Contains discrete integer. This type of property is associated either as: an internally stored index to a string through a lookup mapping.|Categorical|Energistics|From RESQML 2.0.1 Data Exchange format|
-|Comment|Contains strings of character. Used to capture comments or annotations associated with a given element type in a data object, for example, including comments on specific location on a well path. |Comment|Energistics|From RESQML 2.0.1 Data Exchange format|
-|Continuous|Contains floating point values; most common type of property used for storing rock or fluid attributes. |Continuous|Energistics|From RESQML 2.0.1 Data Exchange format|
-|Discrete|Contains discrete integer values; typically used to store any type of index. |Discrete|Energistics|From RESQML 2.0.1 Data Exchange format|
+|`id` with prefix `namespace:reference-data--PropertyCategory:`|Name|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|Boolean|Boolean|Contains boolean values. Seach properties are used to capture a choice between 2 and only 2 possible values/States for each indexable element of a data object. For exemple identifing active indexable elements. A zero value means False everything else means True|Boolean|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/PropertyCategory.1.0.0.xlsx; commit SHA ae720efd.|
+|Categorical|Categorical|Contains discrete integer. This type of property is associated either as: an internally stored index to a string through a lookup mapping.|Categorical|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/PropertyCategory.1.0.0.xlsx; commit SHA ae720efd.|
+|Comment|Comment|Contains strings of character. Used to capture comments or annotations associated with a given element type in a data object, for example, including comments on specific location on a well path. |Comment|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/PropertyCategory.1.0.0.xlsx; commit SHA ae720efd.|
+|Continuous|Continuous|Contains floating point values; most common type of property used for storing rock or fluid attributes. |Continuous|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/PropertyCategory.1.0.0.xlsx; commit SHA ae720efd.|
+|Discrete|Discrete|Contains discrete integer values; typically used to store any type of index. |Discrete|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/PropertyCategory.1.0.0.xlsx; commit SHA ae720efd.|
 
 
  
@@ -90,9 +115,8 @@ Status: Authoring
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | CategoryID | one |
-| Referred to by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | MemberIDs | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

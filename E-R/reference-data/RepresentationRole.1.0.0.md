@@ -42,11 +42,19 @@ A specification of the role, which the representation in context plays. For exam
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of RepresentationRole Data Properties (Version 1.0.0)
+## Table of RepresentationRole Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of RepresentationRole Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -62,6 +70,23 @@ A specification of the role, which the representation in context plays. For exam
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of RepresentationRole Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of RepresentationRole Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -69,24 +94,24 @@ A specification of the role, which the representation in context plays. For exam
 
 # Reference Values for RepresentationRole.1.0.0
 
+* Status: Authoring
+* Governance: OPEN
 
-Status: Authoring
 
-
-|Name|Description|Code|AttributionAuthority|Comment|
-|-----|-----|-----|-----|-----|
-|Contact|Used to represent non-sealed contact interpretation parts defined by a horizon/fault intersection.|Contact|Energistics |-|
-|Deposition Line|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection.|DepositionLine|Energistics |-|
-|Erosion Line|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection.|ErosionLine|Energistics |-|
-|Fault Center Line|Represents fault lineaments on horizons.|FaultCenterLine|Energistics |-|
-|Fault Sticks|Used to represent a set of fault polylines, typically picked on vertical sections, ideally oriented perpendicular to the fault. |FaultSticks|-|-|
-|Inner Ring|Closed polyline that delineates a hole in a surface|InnerRing|Energistics |-|
-|Map|Representation support for properties|Map|Energistics |-|
-|Outer Ring|Closed polyline that delineates the extension of a surface|OuterRing|Energistics |-|
-|Pick|Representation support for 3D points picked in 2D or 3D.|Pick|Energistics |-|
-|Structural Closure|A polyline representing the isobath of the structure&#x27;s spill point|StructuralClosure|-|Repsol: for Basin Modeling purpose|
-|Top of Structure|A point that represents the apex of the structure|TopOfStructure|-|Repsol: for Basin Modeling purpose|
-|Trajectory|Polyline that is used to represent a well trajectory representation.|Trajectory|Energistics |-|
+|`id` with prefix `namespace:reference-data--RepresentationRole:`|Name|Description|Code|AttributionAuthority|Source|Comment|
+|-----|-----|-----|-----|-----|-----|-----|
+|Contact|Contact|Used to represent non-sealed contact interpretation parts defined by a horizon/fault intersection.|Contact|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|DepositionLine|Deposition Line|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection.|DepositionLine|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|ErosionLine|Erosion Line|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection.|ErosionLine|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|FaultCenterLine|Fault Center Line|Represents fault lineaments on horizons.|FaultCenterLine|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|FaultSticks|Fault Sticks|Used to represent a set of fault polylines, typically picked on vertical sections, ideally oriented perpendicular to the fault. |FaultSticks|-|Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|InnerRing|Inner Ring|Closed polyline that delineates a hole in a surface|InnerRing|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|Map|Map|Representation support for properties|Map|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|OuterRing|Outer Ring|Closed polyline that delineates the extension of a surface|OuterRing|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|Pick|Pick|Representation support for 3D points picked in 2D or 3D.|Pick|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|StructuralClosure|Structural Closure|A polyline representing the isobath of the structure&#x27;s spill point|StructuralClosure|-|Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|Repsol: for Basin Modeling purpose|
+|TopOfStructure|Top of Structure|A point that represents the apex of the structure|TopOfStructure|-|Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|Repsol: for Basin Modeling purpose|
+|Trajectory|Trajectory|Polyline that is used to represent a well trajectory representation.|Trajectory|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
 
 
  
@@ -97,9 +122,8 @@ Status: Authoring
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [GenericRepresentation.1.0.0](../work-product-component/GenericRepresentation.1.0.0.md) | Role | one |
-| Referred to by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | MemberIDs | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

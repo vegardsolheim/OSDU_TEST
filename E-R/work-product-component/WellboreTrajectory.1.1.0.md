@@ -184,9 +184,12 @@ Work Product Component describing an individual instance of a wellbore trajector
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | WellboreTVDTrajectoryID | one |
+| Referred to by | [AbstractGridRepresentation.1.0.0](../abstract/AbstractGridRepresentation.1.0.0.md) | StratigraphicOrganizationInterpretationID | one |
 | Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |
 | Referred to by | [PPFGDataset.1.0.0](PPFGDataset.1.0.0.md) | ReferenceWellTrajectoryID | one |
+| Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) |
 | Referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | DefinitiveTrajectoryID | one |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) |
  

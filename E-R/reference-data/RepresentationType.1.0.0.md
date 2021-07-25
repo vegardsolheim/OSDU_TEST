@@ -42,11 +42,19 @@ The type of a representation, such as, for example, 'PointSet', 'Polyline', 'Pol
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of RepresentationType Data Properties (Version 1.0.0)
+## Table of RepresentationType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of RepresentationType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -62,6 +70,23 @@ The type of a representation, such as, for example, 'PointSet', 'Polyline', 'Pol
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of RepresentationType Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of RepresentationType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -69,23 +94,23 @@ The type of a representation, such as, for example, 'PointSet', 'Polyline', 'Pol
 
 # Reference Values for RepresentationType.1.0.0
 
+* Status: Authoring
+* Governance: OPEN
 
-Status: Authoring
 
-
-|Name|AliasName|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|-----|
-|Graph 2D|-|A representation composed of connected edges. Similar as a polylineSet where the polylines are connected to each other.|Graph2D|Energistics |
-|Irregular 2D Grid|-|2D grid representation where the I axis and J axis are not cartesian ones.|Irregular2DGrid|Energistics |
-|Non-Sealed Surface Framework|-|An organization of surfacic representations which all together correspond to a sealed representation of a structural model|NonSealedSurfaceFramework|Energistics |
-|Plane Set|-|2D plane, horizontal or tilted, used to represent fluid contacts|PlaneSet|Energistics |
-|Point Set|-|1D representation composed of a set of  points|PointSet|Energistics |
-|Polyline Set|-|2D representation: Set of polylines (used to define the same geological object)|PolylineSet|Energistics |
-|Polyline|-|2D representation: continuous line composed of one or more line segments |Polyline|Energistics |
-|Regular 2D Grid|Regular Height Field|A regular 2D grid which is not based on a seismic lattice. If your 2d grid is based on a seismic lattice, please use SeismicHorizon instead.|Regular2DGrid|Energistics |
-|Sealed Surface Framework|-|An organization of surfacic representations which all together correspond to a non sealed representation of a structural model|SealedSurfaceFramework|Energistics |
-|Sealed Volume Framework|-|A boundary representation (BREP) which represents the volume region of a structural model|SealedVolumeFramework|Energistics |
-|Triangulated Surface|-|2D representation composed of a set of triangles|TriangulatedSurface|Energistics |
+|`id` with prefix `namespace:reference-data--RepresentationType:`|Name|Description|Code|AttributionAuthority|Source|NameAlias[].AliasName|
+|-----|-----|-----|-----|-----|-----|-----|
+|Graph2D|Graph 2D|A representation composed of connected edges. Similar as a polylineSet where the polylines are connected to each other.|Graph2D|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|Irregular2DGrid|Irregular 2D Grid|2D grid representation where the I axis and J axis are not cartesian ones.|Irregular2DGrid|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|NonSealedSurfaceFramework|Non-Sealed Surface Framework|An organization of surfacic representations which all together correspond to a sealed representation of a structural model|NonSealedSurfaceFramework|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|PlaneSet|Plane Set|2D plane, horizontal or tilted, used to represent fluid contacts|PlaneSet|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|PointSet|Point Set|1D representation composed of a set of  points|PointSet|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|PolylineSet|Polyline Set|2D representation: Set of polylines (used to define the same geological object)|PolylineSet|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|Polyline|Polyline|2D representation: continuous line composed of one or more line segments |Polyline|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|Regular2DGrid|Regular 2D Grid|A regular 2D grid which is not based on a seismic lattice. If your 2d grid is based on a seismic lattice, please use SeismicHorizon instead.|Regular2DGrid|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|Regular Height Field|
+|SealedSurfaceFramework|Sealed Surface Framework|An organization of surfacic representations which all together correspond to a non sealed representation of a structural model|SealedSurfaceFramework|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|SealedVolumeFramework|Sealed Volume Framework|A boundary representation (BREP) which represents the volume region of a structural model|SealedVolumeFramework|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|TriangulatedSurface|Triangulated Surface|2D representation composed of a set of triangles|TriangulatedSurface|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
 
 
  
@@ -96,9 +121,8 @@ Status: Authoring
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [GenericRepresentation.1.0.0](../work-product-component/GenericRepresentation.1.0.0.md) | Type | one |
-| Referred to by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | MemberIDs | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

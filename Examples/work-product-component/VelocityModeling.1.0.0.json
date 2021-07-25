@@ -299,7 +299,7 @@
     "SeismicDomainTypeID": "namespace:reference-data--SeismicDomainType:Time:",
     "SeismicDomainUOM": "namespace:reference-data--UnitOfMeasure:m:",
     "RecordLength": 12345.6,
-    "HorizontalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
+    "HorizontalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031018:",
     "VelocityAnalysisMethodID": "namespace:reference-data--VelocityAnalysisMethod:NMO:",
     "FloatingDatumIndicator": true,
     "VerticalDatumOffset": 12345.6,

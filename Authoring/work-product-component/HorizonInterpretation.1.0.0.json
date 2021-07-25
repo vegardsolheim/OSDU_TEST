@@ -13,8 +13,21 @@
       "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
     },
     {
+      "$ref": "../abstract/AbstractInterpretation.1.0.0.json"
+    },
+    {
       "type": "object",
       "properties": {
+        "isConformableAbove": {
+          "type": "boolean",
+          "title": "isConformableAbove",
+          "description": "Defines whether the stratigraphic unit above the horizon is conformable"
+        },
+        "isConformableBelow": {
+          "type": "boolean",
+          "title": "isConformableBelow",
+          "description": "Defines whether the stratigraphic unit below the horizon is conformable"
+        },
         "HorizonStratigraphicRoleTypeID": {
           "type": "array",
           "title": "HorizonStratigraphicRoleTypeID",

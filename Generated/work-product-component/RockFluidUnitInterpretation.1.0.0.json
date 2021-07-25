@@ -103,6 +103,9 @@
           "$ref": "../abstract/AbstractGeologicUnitInterpretation.1.0.0.json"
         },
         {
+          "$ref": "../abstract/AbstractInterpretation.1.0.0.json"
+        },
+        {
           "type": "object",
           "properties": {
             "LocalRockVolumeFeatureID": {
@@ -129,7 +132,8 @@
                 }
               ]
             }
-          }
+          },
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -137,7 +141,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }

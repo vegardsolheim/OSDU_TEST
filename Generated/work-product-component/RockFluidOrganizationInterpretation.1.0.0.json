@@ -100,28 +100,26 @@
           "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
         },
         {
+          "$ref": "../abstract/AbstractInterpretation.1.0.0.json"
+        },
+        {
           "type": "object",
           "properties": {
             "MemberIDs": {
               "type": "array",
               "title": "MemberIDs",
-              "description": "List of objects part of the Collection, defined as an array of the member IDs",
+              "description": "List of RockFluidUnit interpretation parts of the Collection, defined as an array of the member IDs",
               "example": [
-                "namespace:work-product-component--SeismicHorizon:a7a81843-9bea-5ce4-913c-f67e4ea154ff:",
-                "namespace:work-product-component--SeismicHorizon:aff9a086-3da6-53c0-baef-222c2273a040:"
+                "namespace:work-product-component--RockFluidUnitInterpretation:a7a81843-9bea-5ce4-913c-f67e4ea154ff:",
+                "namespace:work-product-component--RockFluidUnitInterpretation:aff9a086-3da6-53c0-baef-222c2273a040:"
               ],
               "items": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-[\\w\\-\\.]+|reference-data\\-\\-[\\w\\-\\.]+|work-product-component\\-\\-[\\w\\-\\.]+):[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-RockFluidUnitInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "x-osdu-relationship": [
                   {
-                    "GroupType": "master-data"
-                  },
-                  {
-                    "GroupType": "reference-data"
-                  },
-                  {
-                    "GroupType": "work-product-component"
+                    "GroupType": "work-product-component",
+                    "EntityType": "RockFluidUnitInterpretation"
                   }
                 ]
               }
@@ -146,7 +144,8 @@
           },
           "required": [
             "MemberIDs"
-          ]
+          ],
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -154,7 +153,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }

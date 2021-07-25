@@ -1,0 +1,66 @@
+<a name="TOC"></a>
+### Table of Contents
+
+[[_TOC_]]
+
+# AbstractInterpretation [Status: Pending]
+The group of properties shared by different kinds of interpretations
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractInterpretation:1.0.0`
+* Link to &rarr; [Proposal workbook AbstractInterpretation.1.0.0.xlsx](../../Proposals/abstract/AbstractInterpretation.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractInterpretation.1.0.0.json](../../Authoring/abstract/AbstractInterpretation.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractInterpretation.1.0.0.json](../../Generated/abstract/AbstractInterpretation.1.0.0.json)
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+## Table of AbstractInterpretation Properties (Version 1.0.0)
+ 
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|OlderPossibleAge| |integer|optional|OlderPossibleAge|Represents the older possible age for the horizon deposition. Expressed in Geological time, and value muse be positive.|(No pattern)|(No format)|UOM:geologic time|(No indexing hint)|(Not derived)|(No natural key)|100000000|
+|YoungerPossibleAge| |integer|optional|YoungerPossibleAge|Represents the younger possible age for the horizon deposition. Expressed in Geological time, and value muse be positive.|(No pattern)|(No format)|UOM:geologic time|(No indexing hint)|(Not derived)|(No natural key)|80000000|
+|DomainTypeID &rarr; [DomainType](../reference-data/DomainType.1.0.0.md)| |string|optional|DomainTypeID|Describes the domain of the horizon interpretation: Depth, Time, Mixed|<code>^[\w\-\.]+:reference-data\-\-DomainType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DomainType](../reference-data/DomainType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|FeatureID &rarr; [LocalBoundaryFeature](../work-product-component/LocalBoundaryFeature.1.0.0.md)| |string|optional|FeatureID|Reference to the Feature the Interpretation refers to|<code>^[\w\-\.]+:work-product-component\-\-LocalBoundaryFeature:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LocalBoundaryFeature](../work-product-component/LocalBoundaryFeature.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|FeatureName| |string|optional|FeatureName|Name of the feature the Interpretation refers to|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# AbstractInterpretation.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| Included by | [GeobodyBoundaryInterpretation.1.0.0](../work-product-component/GeobodyBoundaryInterpretation.1.0.0.md) | allOf | one |
+| Included by | [GeobodyInterpretation.1.0.0](../work-product-component/GeobodyInterpretation.1.0.0.md) | allOf | one |
+| Included by | [HorizonInterpretation.1.0.0](../work-product-component/HorizonInterpretation.1.0.0.md) | allOf | one |
+| Included by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | allOf | one |
+| Included by | [RockFluidUnitInterpretation.1.0.0](../work-product-component/RockFluidUnitInterpretation.1.0.0.md) | allOf | one |
+| Included by | [StratigraphicUnitInterpretation.1.0.0](../work-product-component/StratigraphicUnitInterpretation.1.0.0.md) | allOf | one |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# About the Report
+ 
+The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
+```
+{
+  "PropertyBlock": {
+    "NestedProperty": "Value"
+  }
+}
+```
+This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
+The documentation of the `PropertyBlock` object will appear in _italic_.
+ 
+DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
+ 
+Arrays are indicated in "Cumulative Name" by `[]`.
+ 
+In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
+ 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+# Copyright Notice
+_**Copyright 2021, The Open Group**_ <br/>
+_Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

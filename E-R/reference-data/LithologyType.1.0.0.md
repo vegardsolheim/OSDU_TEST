@@ -42,11 +42,19 @@ LithologyType describes types of compositions of geologic units. This set of ref
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of LithologyType Data Properties (Version 1.0.0)
+## Table of LithologyType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of LithologyType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -62,6 +70,23 @@ LithologyType describes types of compositions of geologic units. This set of ref
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of LithologyType Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of LithologyType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -69,113 +94,113 @@ LithologyType describes types of compositions of geologic units. This set of ref
 
 # Reference Values for LithologyType.1.0.0
 
+* Status: Authoring
+* Governance: OPEN
 
-Status: Authoring
 
-
-|Name|AliasName|AliasNameTypeID|DefinitionOrganisationID|AttributionAuthority|AttributionPublication|AttributionRevision|
-|-----|-----|-----|-----|-----|-----|-----|
-|alkali feldspar rhyolite|alkali feldspar rhyolite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|alkali olivine basalt|alkali olivine basalt|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|amphibolite|amphibolite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|andesite|andesite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|anhydrite|anhydrite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|anorthositic rock|anorthositic rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|anthracite|anthracite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|aplite|aplite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|arenite|arenite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|argillaceous|argillaceous|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|arkose|arkose|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|basalt|basalt|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|basanite|basanite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|bauxite|bauxite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|bituminous coal|bituminous coal|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|blueschist metamorphic rock|blueschist metamorphic rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|boninite|boninite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|breccia|breccia|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|carbonate ooze|carbonate ooze|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|carbonatite|carbonatite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|chalk|chalk|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|chert|chert|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|claystone|claystone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|clay|clay|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|coal|coal|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|conglomerate|conglomerate|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|dacite|dacite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|diabase|diabase|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|diamictite|diamictite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|diorite|diorite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|dioritoid|dioritoid|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|doleritic rock|doleritic rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|dolomite|dolomite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|dolomitic|dolomitic|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|eclogite|eclogite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|exotic alkaline rock|exotic alkaline rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|feldspar|feldspar|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|feldspathic arenite|feldspathic arenite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|fine grained igneous rock|fine grained igneous rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foid dioritoid|foid dioritoid|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foid gabbroid|foid gabbroid|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foid syenitoid|foid syenitoid|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foidite|foidite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foiditoid|foiditoid|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foidolite|foidolite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|foliated metamorphic rock|foliated metamorphic rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|fragmental igneous rock|fragmental igneous rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gabbroic rock|gabbroic rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gabbroid|gabbroid|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gabbro|gabbro|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|glauconite|glauconite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gneiss|gneiss|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|granite|granite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|granodiorite|granodiorite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|granofels|granofels|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|granulite|granulite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gravel|gravel|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|greenstone|greenstone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gumbo|gumbo|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|gypsum|gypsum|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|halite|halite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|hornfels|hornfels|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|igneous rock|igneous rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|impact generated material|impact generated material|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|impure dolomite|impure dolomite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|impure limestone|impure limestone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|intrusive rock (plutonic)|intrusive rock (plutonic)|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|iron rich sedimentary rock|iron rich sedimentary rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|kalsilitic and melilitic rocks|kalsilitic and melilitic rocks|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|komatiitic rock|komatiitic rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|latitic rock|latitic rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lignite|lignite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lime boundstone|lime boundstone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lime framestone|lime framestone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lime grainstone|lime grainstone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lime mudstone|lime mudstone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lime packstone|lime packstone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|lime wackestone|lime wackestone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|limestone|limestone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|marble|marble|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|marl|marl|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|metamorphic rock|metamorphic rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|mica schist|mica schist|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|migmatite|migmatite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|monzogabbro|monzogabbro|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|mudstone|mudstone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|mud|mud|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|mylonitic rock|mylonitic rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|no description|no description|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|no sample|no sample|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|ooze|ooze|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|ophiolite|ophiolite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|organic bearing mudstone|organic bearing mudstone|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|peat|peat|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|pegmatite|pegmatite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|peridotite|peridotite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|phaneritic igneous rock|phaneritic igneous rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|phonolite|phonolite|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|phonolitoid|phonolitoid|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|phosphate rock|phosphate rock|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
-|phosphate|phosphate|IndustryCode|Energistics RESQML 201|Energistics|RESQML|2|
+|`id` with prefix `namespace:reference-data--LithologyType:`|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|AttributionAuthority|AttributionPublication|AttributionRevision|Code|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|alkali%20feldspar%20rhyolite|alkali feldspar rhyolite|alkali feldspar rhyolite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|alkali feldspar rhyolite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|alkali%20olivine%20basalt|alkali olivine basalt|alkali olivine basalt|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|alkali olivine basalt|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|amphibolite|amphibolite|amphibolite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|amphibolite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|andesite|andesite|andesite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|andesite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|anhydrite|anhydrite|anhydrite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|anhydrite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|anorthositic%20rock|anorthositic rock|anorthositic rock|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|anorthositic rock|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|anthracite|anthracite|anthracite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|anthracite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|aplite|aplite|aplite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|aplite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|arenite|arenite|arenite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|arenite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|argillaceous|argillaceous|argillaceous|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|argillaceous|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|arkose|arkose|arkose|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|arkose|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|basalt|basalt|basalt|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|basalt|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|basanite|basanite|basanite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|basanite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|bauxite|bauxite|bauxite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|bauxite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|bituminous%20coal|bituminous coal|bituminous coal|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|bituminous coal|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|blueschist%20metamorphic%20rock|blueschist metamorphic rock|blueschist metamorphic rock|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|blueschist metamorphic rock|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|boninite|boninite|boninite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|boninite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|breccia|breccia|breccia|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|breccia|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|carbonate%20ooze|carbonate ooze|carbonate ooze|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|carbonate ooze|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|carbonatite|carbonatite|carbonatite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|carbonatite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|chalk|chalk|chalk|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|chalk|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|chert|chert|chert|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|chert|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|claystone|claystone|claystone|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|claystone|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|clay|clay|clay|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|clay|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|coal|coal|coal|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|coal|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|conglomerate|conglomerate|conglomerate|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|conglomerate|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|dacite|dacite|dacite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|dacite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|diabase|diabase|diabase|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|diabase|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|diamictite|diamictite|diamictite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|diamictite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|diorite|diorite|diorite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|diorite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|dioritoid|dioritoid|dioritoid|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|dioritoid|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|doleritic%20rock|doleritic rock|doleritic rock|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|doleritic rock|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|dolomite|dolomite|dolomite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|dolomite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|dolomitic|dolomitic|dolomitic|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|dolomitic|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|eclogite|eclogite|eclogite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|eclogite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|exotic%20alkaline%20rock|exotic alkaline rock|exotic alkaline rock|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|exotic alkaline rock|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|feldspar|feldspar|feldspar|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|feldspar|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|feldspathic%20arenite|feldspathic arenite|feldspathic arenite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|feldspathic arenite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|fine%20grained%20igneous%20rock|fine grained igneous rock|fine grained igneous rock|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|fine grained igneous rock|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|foid%20dioritoid|foid dioritoid|foid dioritoid|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|foid dioritoid|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|foid%20gabbroid|foid gabbroid|foid gabbroid|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|foid gabbroid|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|foid%20syenitoid|foid syenitoid|foid syenitoid|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|foid syenitoid|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|foidite|foidite|foidite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|foidite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|foiditoid|foiditoid|foiditoid|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|foiditoid|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|foidolite|foidolite|foidolite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|foidolite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|foliated%20metamorphic%20rock|foliated metamorphic rock|foliated metamorphic rock|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|foliated metamorphic rock|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|fragmental%20igneous%20rock|fragmental igneous rock|fragmental igneous rock|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|fragmental igneous rock|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|gabbroic%20rock|gabbroic rock|gabbroic rock|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|gabbroic rock|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|gabbroid|gabbroid|gabbroid|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|gabbroid|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|gabbro|gabbro|gabbro|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|gabbro|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|glauconite|glauconite|glauconite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|glauconite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|gneiss|gneiss|gneiss|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|gneiss|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|granite|granite|granite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|granite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|granodiorite|granodiorite|granodiorite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|granodiorite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|granofels|granofels|granofels|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|granofels|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|granulite|granulite|granulite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|granulite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|gravel|gravel|gravel|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|gravel|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|greenstone|greenstone|greenstone|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|greenstone|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|gumbo|gumbo|gumbo|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|gumbo|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|gypsum|gypsum|gypsum|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|gypsum|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|halite|halite|halite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|halite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|hornfels|hornfels|hornfels|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|hornfels|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|igneous%20rock|igneous rock|igneous rock|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|igneous rock|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|impact%20generated%20material|impact generated material|impact generated material|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|impact generated material|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|impure%20dolomite|impure dolomite|impure dolomite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|impure dolomite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|impure%20limestone|impure limestone|impure limestone|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|impure limestone|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|intrusive%20rock%20%28plutonic%29|intrusive rock (plutonic)|intrusive rock (plutonic)|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|intrusive rock (plutonic)|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|iron%20rich%20sedimentary%20rock|iron rich sedimentary rock|iron rich sedimentary rock|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|iron rich sedimentary rock|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|kalsilitic%20and%20melilitic%20rocks|kalsilitic and melilitic rocks|kalsilitic and melilitic rocks|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|kalsilitic and melilitic rocks|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|komatiitic%20rock|komatiitic rock|komatiitic rock|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|komatiitic rock|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|latitic%20rock|latitic rock|latitic rock|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|latitic rock|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|lignite|lignite|lignite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|lignite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|lime%20boundstone|lime boundstone|lime boundstone|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|lime boundstone|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|lime%20framestone|lime framestone|lime framestone|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|lime framestone|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|lime%20grainstone|lime grainstone|lime grainstone|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|lime grainstone|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|lime%20mudstone|lime mudstone|lime mudstone|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|lime mudstone|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|lime%20packstone|lime packstone|lime packstone|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|lime packstone|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|lime%20wackestone|lime wackestone|lime wackestone|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|lime wackestone|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|limestone|limestone|limestone|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|limestone|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|marble|marble|marble|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|marble|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|marl|marl|marl|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|marl|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|metamorphic%20rock|metamorphic rock|metamorphic rock|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|metamorphic rock|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|mica%20schist|mica schist|mica schist|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|mica schist|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|migmatite|migmatite|migmatite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|migmatite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|monzogabbro|monzogabbro|monzogabbro|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|monzogabbro|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|mudstone|mudstone|mudstone|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|mudstone|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|mud|mud|mud|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|mud|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|mylonitic%20rock|mylonitic rock|mylonitic rock|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|mylonitic rock|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|no%20description|no description|no description|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|no description|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|no%20sample|no sample|no sample|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|no sample|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|ooze|ooze|ooze|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|ooze|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|ophiolite|ophiolite|ophiolite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|ophiolite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|organic%20bearing%20mudstone|organic bearing mudstone|organic bearing mudstone|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|organic bearing mudstone|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|peat|peat|peat|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|peat|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|pegmatite|pegmatite|pegmatite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|pegmatite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|peridotite|peridotite|peridotite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|peridotite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|phaneritic%20igneous%20rock|phaneritic igneous rock|phaneritic igneous rock|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|phaneritic igneous rock|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|phonolite|phonolite|phonolite|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|phonolite|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|phonolitoid|phonolitoid|phonolitoid|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|phonolitoid|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|phosphate%20rock|phosphate rock|phosphate rock|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|phosphate rock|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
+|phosphate|phosphate|phosphate|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|phosphate|Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f.|
 
 **_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
 
@@ -188,8 +213,7 @@ Status: Authoring
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md) | LithologyTypeID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
-| Referred to by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

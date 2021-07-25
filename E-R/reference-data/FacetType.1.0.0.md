@@ -42,11 +42,19 @@ Enumerations of the type of qualifier that applies to a property type to provide
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FacetType Data Properties (Version 1.0.0)
+## Table of FacetType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of FacetType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -62,6 +70,23 @@ Enumerations of the type of qualifier that applies to a property type to provide
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of FacetType Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of FacetType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -69,18 +94,18 @@ Enumerations of the type of qualifier that applies to a property type to provide
 
 # Reference Values for FacetType.1.0.0
 
+* Status: Authoring
+* Governance: FIXED
 
-Status: Authoring
 
-
-|Name|Description|Code|AttributionAuthority|AttributionPublication|Comment (COMPANY: insert comment)|
-|-----|-----|-----|-----|-----|-----|
-|conditions|Indicates condition of how the property was acquired, e.g., distinguishing surface condition of a fluid compared to reservoir conditions.|conditions|Energistics|From RESQML 2.0.1 Data Exchange format|There is a business rule: facet role might be be linked to a facet type |
-|direction|Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.|direction|Energistics|From RESQML 2.0.1 Data Exchange format|There is a business rule: facet role might be be linked to a facet type |
-|netgross|Indicates that the property is of kind net or gross, i.e., indicates that the spatial support of a property is averaged only over the net rock or all of the rock. rock or all of the rock.|netgross|Energistics|From RESQML 2.0.1 Data Exchange format|There is a business rule: facet role might be be linked to a facet type |
-|qualifier|Used to capture any other context not covered by the other facet types listed here.|qualifier|Energistics|From RESQML 2.0.1 Data Exchange format|There is a business rule: facet role might be be linked to a facet type |
-|statistics|Indicates values such as minimum, maximum, average, etc.|statistics|Energistics|From RESQML 2.0.1 Data Exchange format|There is a business rule: facet role might be be linked to a facet type |
-|what|Indicates the element that is measured, for example, the concentration of a mineral.|what|Energistics|From RESQML 2.0.1 Data Exchange format|There is a business rule: facet role might be be linked to a facet type |
+|`id` with prefix `namespace:reference-data--FacetType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|conditions|conditions|Indicates condition of how the property was acquired, e.g., distinguishing surface condition of a fluid compared to reservoir conditions.|conditions|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
+|direction|direction|Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.|direction|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
+|netgross|netgross|Indicates that the property is of kind net or gross, i.e., indicates that the spatial support of a property is averaged only over the net rock or all of the rock. rock or all of the rock.|netgross|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
+|qualifier|qualifier|Used to capture any other context not covered by the other facet types listed here.|qualifier|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
+|statistics|statistics|Indicates values such as minimum, maximum, average, etc.|statistics|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
+|what|what|Indicates the element that is measured, for example, the concentration of a mineral.|what|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
 
 
  
@@ -91,9 +116,8 @@ Status: Authoring
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
-| Referred to by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | FacetIDs.FacetTypeID | many (as array) |
-| Referred to by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | FacetIDs[].FacetTypeID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -35,6 +35,7 @@
 * [AbstractGeologicUnitInterpretation.1.0.0](abstract/AbstractGeologicUnitInterpretation.1.0.0.md)
 * [AbstractGridRepresentation.1.0.0](abstract/AbstractGridRepresentation.1.0.0.md)
 * [AbstractIjkGridRepresentation.1.0.0](abstract/AbstractIjkGridRepresentation.1.0.0.md)
+* [AbstractInterpretation.1.0.0](abstract/AbstractInterpretation.1.0.0.md)
 * [AbstractLegalParentList.1.0.0](abstract/AbstractLegalParentList.1.0.0.md)
 * [AbstractLegalTags.1.0.0](abstract/AbstractLegalTags.1.0.0.md)
 * [AbstractMaster.1.0.0](abstract/AbstractMaster.1.0.0.md)

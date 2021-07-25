@@ -129,7 +129,8 @@
                 "$ref": "../abstract/AbstractUnstructuredGridRepresentation.1.0.0.json"
               }
             }
-          }
+          },
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -137,7 +138,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }

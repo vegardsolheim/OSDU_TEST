@@ -384,7 +384,7 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "BinGridID": "namespace:work-product-component--SeismicBinGrid:SeismicBinGrid-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "HorizontalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
+    "HorizontalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031018:",
     "SeismicLineGeometryID": "namespace:work-product-component--SeismicLineGeometry:SeismicLineGeometry-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "TraceRelationFileID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:",
     "PrincipalAcquisitionProjectID": "namespace:master-data--SeismicAcquisitionSurvey:SomeUniqueSeismicAcquisitionSurveyID:",

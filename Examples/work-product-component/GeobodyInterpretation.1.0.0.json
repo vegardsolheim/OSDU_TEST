@@ -258,6 +258,11 @@
     "LithologyTypeID": "namespace:reference-data--LithologyType:alkali%20feldspar%20rhyolite:",
     "IsIntrusive": true,
     "GeologicUnitShapeTypeID": "namespace:reference-data--GeologicUnitShapeType:Sheet:",
+    "OlderPossibleAge": 100000000,
+    "YoungerPossibleAge": 80000000,
+    "DomainTypeID": "namespace:reference-data--DomainType:Time:",
+    "FeatureID": "namespace:work-product-component--LocalBoundaryFeature:LocalBoundaryFeature-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "FeatureName": "Example FeatureName",
     "LocalRockVolumeFeatureID": "namespace:work-product-component--LocalRockVolumeFeature:LocalRockVolumeFeature-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ExtensionProperties": {}
   }

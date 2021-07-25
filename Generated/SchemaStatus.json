@@ -29,6 +29,7 @@
   "osdu:wks:AbstractGeologicUnitInterpretation:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractGridRepresentation:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractIjkGridRepresentation:1.0.0": "DEVELOPMENT",
+  "osdu:wks:AbstractInterpretation:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractLegalParentList:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractLegalTags:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractMaster:1.0.0": "DEVELOPMENT",
