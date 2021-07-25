@@ -1477,12 +1477,11 @@
         ]
       },
       "data": {
-        "Name": "Permian ",
+        "Name": "Permian",
         "Description": "Period",
-        "Code": "Phanerozoic_Mesozoic_Permian ",
+        "Code": "Phanerozoic_Mesozoic_Permian",
         "AttributionAuthority": "stratigraphy.org",
-        "ID": "Phanerozoic_Mesozoic_Permian",
-        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA d7ffc28d."
       }
     },
     {
@@ -1505,12 +1504,11 @@
         ]
       },
       "data": {
-        "Name": "Carboniferous ",
+        "Name": "Carboniferous",
         "Description": "Period",
-        "Code": "Phanerozoic_Mesozoic_Carboniferous ",
+        "Code": "Phanerozoic_Mesozoic_Carboniferous",
         "AttributionAuthority": "stratigraphy.org",
-        "ID": "Phanerozoic_Mesozoic_Carboniferous",
-        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA f4265de2."
+        "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA d7ffc28d."
       }
     },
     {
