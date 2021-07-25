@@ -16,13 +16,14 @@ class ReferenceValueManifestReader(object):
         self.scanner = ReferenceValueRepoScanner(published_proposed_priority)
         self.entity = ''
         self.headers = list()
-        self.header_set = set()
         self.table = list()
         self.state = ''
         self.governance = ''
         self.manifest_records = list()
 
     def read_manifest(self, entity: str):
+        self.table.clear()
+        self.headers.clear()
         if entity in self.scanner.manifests:
             self.truncated = False
             self.entity = entity
@@ -32,8 +33,6 @@ class ReferenceValueManifestReader(object):
             id_name = '`id` with prefix `namespace:reference-data--{}:`'.format(
                 Constants.entity_name_from_entity_version(entity))
             self.headers = [id_name]
-            self.header_set = set()
-            self.table = list()
             if os.path.isfile(file_path):
                 manifest = Utility.load_json(file_path)
                 self.manifest_records = manifest.get(Constants.MANIFEST_REF_DATA)
@@ -71,7 +70,6 @@ class ReferenceValueManifestReader(object):
                 record[key] = v
             if key not in self.headers:
                 self.headers.append(key)
-            self.header_set.add(key)
 
     def is_ok(self) -> bool:
         return len(self.headers) > 0 and len(self.table) > 0
