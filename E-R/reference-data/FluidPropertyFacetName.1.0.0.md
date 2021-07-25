@@ -94,18 +94,17 @@ Reference list of facet names, includes items such as such as  Minimum, Maximum 
 
 # Reference Values for FluidPropertyFacetName.1.0.0
 
+* Status: Authoring
+* Governance: OPEN
 
-Status: Authoring
 
-
-|Name|Description|AttributionAuthority|Action|State|
-|-----|-----|-----|-----|-----|
-|-|F|-|-|-|
-|Average|-|OSDU|Add|Accepted|
-|Estimated|-|OSDU|Add|Accepted|
-|Maximum|-|OSDU|Add|Accepted|
-|Measured|-|OSDU|Add|Accepted|
-|Minimum|-|OSDU|Add|Accepted|
+|`id` with prefix `namespace:reference-data--FluidPropertyFacetName:`|Name|AttributionAuthority|ID|Code|Source|
+|-----|-----|-----|-----|-----|-----|
+|Average|Average|OSDU|Average|Average|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf.|
+|Estimated|Estimated|OSDU|Estimated|Estimated|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf.|
+|Maximum|Maximum|OSDU|Maximum|Maximum|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf.|
+|Measured|Measured|OSDU|Measured|Measured|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf.|
+|Minimum|Minimum|OSDU|Minimum|Minimum|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf.|
 
 
  

@@ -94,16 +94,16 @@ Mathematical model used in cement calculations
 
 # Reference Values for FluidRheologicalModelType.1.0.0
 
+* Status: Authoring
+* Governance: FIXED
 
-Status: Authoring
 
-
-|Name|Description|AttributionAuthority|Action|State|
-|-----|-----|-----|-----|-----|
-|Bingham|Bingham|OSDU|Add|Accepted|
-|Herschel Buckley|Herschel Buckley|OSDU|Add|Accepted|
-|Newtonian|Newtonian|OSDU|Add|Accepted|
-|Power Law|Power Law|OSDU|Add|Accepted|
+|`id` with prefix `namespace:reference-data--FluidRheologicalModelType:`|Name|Description|AttributionAuthority|ID|Code|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|Bingham|Bingham|Bingham|OSDU|Bingham|Bingham|Workbook Authoring/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 3ec4be55.|
+|Herschel%20Buckley|Herschel Buckley|Herschel Buckley|OSDU|Herschel%20Buckley|Herschel Buckley|Workbook Authoring/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 3ec4be55.|
+|Newtonian|Newtonian|Newtonian|OSDU|Newtonian|Newtonian|Workbook Authoring/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 3ec4be55.|
+|Power%20Law|Power Law|Power Law|OSDU|Power%20Law|Power Law|Workbook Authoring/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 3ec4be55.|
 
 
  

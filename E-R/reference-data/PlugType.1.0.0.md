@@ -94,16 +94,16 @@ Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off.
 
 # Reference Values for PlugType.1.0.0
 
+* Status: Authoring
+* Governance: FIXED
 
-Status: Authoring
 
-
-|Name|Description|AttributionAuthority|Action|State|
-|-----|-----|-----|-----|-----|
-|Abandonment|Well or wellbore abandonment|IADC|Add|Accepted|
-|Kick-Off|Sidetracking or directional drilling|IADC|Add|Accepted|
-|Lost Circulation|Sealing off lost circulation zones|IADC|Add|Accepted|
-|Well Control|Controlling influx|IADC|Add|Accepted|
+|`id` with prefix `namespace:reference-data--PlugType:`|Name|Description|AttributionAuthority|ID|Code|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|Abandonment|Abandonment|Well or wellbore abandonment|IADC|Abandonment|Abandonment|Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974.|
+|Kick-Off|Kick-Off|Sidetracking or directional drilling|IADC|Kick-Off|Kick-Off|Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974.|
+|Lost%20Circulation|Lost Circulation|Sealing off lost circulation zones|IADC|Lost%20Circulation|Lost Circulation|Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974.|
+|Well%20Control|Well Control|Controlling influx|IADC|Well%20Control|Well Control|Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974.|
 
 
  

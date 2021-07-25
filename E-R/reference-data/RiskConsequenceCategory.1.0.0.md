@@ -94,51 +94,17 @@ Consequence category of the risk for possible effects on Asset, Business & Reput
 
 # Reference Values for RiskConsequenceCategory.1.0.0
 
+* Status: Authoring
+* Governance: OPEN
 
-Status: Authoring
 
-
-|Name|Description|Code|AttributionAuthority|(COMMENTS: insert comment)|Action|State|
-|-----|-----|-----|-----|-----|-----|-----|
-|Asset - 3rd Party|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Asset - Computer|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Asset - Equipment|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Asset - Products|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Asset|Consequences to physical assets such as equipment, products, computing infrastructure|Asset|Well Delivery Schema Group|-|Add|Accepted|
-|Automotive Heavy|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Automotive Light|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Business &amp; Reputation|-|-|Chevron|Moved to Sub-category / rationalised|Add|Rejected|
-|Business &amp; Reputation|Business consequences should the risk occur. for example: Financial consequences; consequences related to financial audit findings and/or incorrect financial reporting; media and reputational consequences; government, legal and or regulatory consequences; consequences related to damaged relationships with key stakeholders|BusinessAndReputation|Well Delivery Schema Group|-|Add|Accepted|
-|Business - Financial|Financial consequences should the risk occur|-|BP|Moved to Sub-category / rationalised|Add|Rejected|
-|Business - Non-Financial - Accounting &amp; Control|Consequences related to financial audit findings and/or incorrect financial reporting should the risk occur|-|BP|Moved to Sub-category / rationalised|Add|Rejected|
-|Business - Non-Financial - Government, Legal, Regulatory Enforcement|Government, legal and or regulatory consequences should the risk occur|-|BP|Moved to Sub-category / rationalised|Add|Rejected|
-|Business - Non-Financial - Key Stakeholder Reaction|Consequences related to damaged relationships with key stakeholders should the risk occur|-|BP|Moved to Sub-category / rationalised|Add|Rejected|
-|Business - Non-Financial - Media &amp; Public Reaction|Media and reputational consequences should the risk occur|-|BP|Moved to Sub-category / rationalised|Add|Rejected|
-|Environment - Accidental Discharge|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Environment - Inappropriate Disposal|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Environment - Physical Damage|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Environment - Sanctions and Scrutiny|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Environmental|Environmental consequences should the risk occur|-|BP|Moved to Sub-category / rationalised|Add|Rejected|
-|Environment|-|-|Chevron|Moved to Sub-category / rationalised|Add|Rejected|
-|Environment|Environmental consequences should the risk occur|Environment|Well Delivery Schema Group|-|Add|Accepted|
-|Fine/Penalties|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Health &amp; Safety|Health and or safety consequences should the risk occur|-|BP|Moved to Sub-category / rationalised|Add|Rejected|
-|Health &amp; Safety|Health and or safety consequences should the risk occur|HealthAndSafety|Well Delivery Schema Group|-|Add|Accepted|
-|Information - 3rd Party|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Information - Client|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Information - Schlumberger|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Information|Consequences related damage to or loss of data and information|Information|Well Delivery Schema Group|-|Add|Accepted|
-|NPT 3rd Party|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|NPT Client|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|NPT Schlumberger|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Personnel Injury|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Personnel Non-Occupational Illness|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Personnel Occupational Illness|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Process|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Public Health &amp; Safety|-|-|Chevron|Moved to Sub-category / rationalised|Add|Rejected|
-|Reputation|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Revenue|-|-|SLB|Moved to Sub-category / rationalised|Add|Rejected|
-|Workforce Health &amp; Safety|-|-|Chevron|Moved to Sub-category / rationalised|Add|Rejected|
+|`id` with prefix `namespace:reference-data--RiskConsequenceCategory:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|Asset|Asset|Consequences to physical assets such as equipment, products, computing infrastructure|Asset|Well Delivery Schema Group|Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|BusinessAndReputation|Business &amp; Reputation|Business consequences should the risk occur. for example: Financial consequences; consequences related to financial audit findings and/or incorrect financial reporting; media and reputational consequences; government, legal and or regulatory consequences; consequences related to damaged relationships with key stakeholders|BusinessAndReputation|Well Delivery Schema Group|Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|Environment|Environment|Environmental consequences should the risk occur|Environment|Well Delivery Schema Group|Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|HealthAndSafety|Health &amp; Safety|Health and or safety consequences should the risk occur|HealthAndSafety|Well Delivery Schema Group|Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|Information|Information|Consequences related damage to or loss of data and information|Information|Well Delivery Schema Group|Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
 
 
  

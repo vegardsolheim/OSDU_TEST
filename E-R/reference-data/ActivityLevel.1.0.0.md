@@ -94,22 +94,22 @@ Proposed reference values: L1, L2, L3, L4, L5, L6
 
 # Reference Values for ActivityLevel.1.0.0
 
+* Status: Authoring
+* Governance: FIXED
 
-Status: Authoring
 
-
-|Name|Description|Code|AttributionAuthority|Action|State|
-|-----|-----|-----|-----|-----|-----|
-|L10|Spare4|L10|SLB|Add|Accepted|
-|L1|Value Stream|L1|SLB|Add|Accepted|
-|L2|Process|L2|SLB|Add|Accepted|
-|L3|Sub-Process|L3|SLB|Add|Accepted|
-|L4|Activity|L4|SLB|Add|Accepted|
-|L5|Activity Pond|L5|SLB|Add|Accepted|
-|L6|Task Pond|L6|SLB|Add|Accepted|
-|L7|Spare1|L7|SLB|Add|Accepted|
-|L8|Spare2|L8|SLB|Add|Accepted|
-|L9|Spare3|L9|SLB|Add|Accepted|
+|`id` with prefix `namespace:reference-data--ActivityLevel:`|Name|Description|Code|AttributionAuthority|ID|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|L10|L10|Spare4|L10|SLB|L10|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L1|L1|Value Stream|L1|SLB|L1|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L2|L2|Process|L2|SLB|L2|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L3|L3|Sub-Process|L3|SLB|L3|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L4|L4|Activity|L4|SLB|L4|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L5|L5|Activity Pond|L5|SLB|L5|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L6|L6|Task Pond|L6|SLB|L6|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L7|L7|Spare1|L7|SLB|L7|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L8|L8|Spare2|L8|SLB|L8|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L9|L9|Spare3|L9|SLB|L9|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
 
 
  

@@ -94,17 +94,17 @@ Target shape such as point, rectangular etc.
 
 # Reference Values for TargetShape.1.0.0
 
+* Status: Authoring
+* Governance: OPEN
 
-Status: Authoring
 
-
-|Name|Description|Code|AttributionAuthority|Action|State|
-|-----|-----|-----|-----|-----|-----|
-|Circle|A circle or a semicircle or a pie-slice|Circle|OSDU|Add|Accepted|
-|Ellipse|An ellipse or a semi-ellipse|Ellipse|OSDU|Add|Accepted|
-|Point|A point at the location specified|Point|OSDU|Add|Accepted|
-|Polygon|User defined shape|Polygon|OSDU|Add|Accepted|
-|Rectangle|A square or rectangle|Rectangle|OSDU|Add|Accepted|
+|`id` with prefix `namespace:reference-data--TargetShape:`|Name|Description|Code|AttributionAuthority|ID|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|Circle|Circle|A circle or a semicircle or a pie-slice|Circle|OSDU|Circle|Workbook Authoring/TargetShape.1.0.0.xlsx; commit SHA 465f33b1.|
+|Ellipse|Ellipse|An ellipse or a semi-ellipse|Ellipse|OSDU|Ellipse|Workbook Authoring/TargetShape.1.0.0.xlsx; commit SHA 465f33b1.|
+|Point|Point|A point at the location specified|Point|OSDU|Point|Workbook Authoring/TargetShape.1.0.0.xlsx; commit SHA 465f33b1.|
+|Polygon|Polygon|User defined shape|Polygon|OSDU|Polygon|Workbook Authoring/TargetShape.1.0.0.xlsx; commit SHA 465f33b1.|
+|Rectangle|Rectangle|A square or rectangle|Rectangle|OSDU|Rectangle|Workbook Authoring/TargetShape.1.0.0.xlsx; commit SHA 465f33b1.|
 
 
  

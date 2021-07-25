@@ -94,81 +94,81 @@ Code defining the type of lithology such as ANH for Anhydrite, BAS for Basalt, V
 
 # Reference Values for LithologyCode.1.0.0
 
+* Status: Authoring
+* Governance: OPEN
 
-Status: Authoring
 
-
-|Name|Description|Code|AttributionAuthority|Action|State|
-|-----|-----|-----|-----|-----|-----|
-|ANH|Anhydrite|ANH|SLB|Add|Accepted|
-|BAS|Basalt|BAS|SLB|Add|Accepted|
-|BD|Basalt, Dolerite|BD|SLB|Add|Accepted|
-|BIT|Bitumen|BIT|Shell|Add|Accepted|
-|BO|Boulders|BO|SLB|Add|Accepted|
-|BU|Bundstone|BU|SLB|Add|Accepted|
-|BX|Breccia|BX|SLB|Add|Accepted|
-|CB|Cobbles|CB|SLB|Add|Accepted|
-|CHK|Chalk|CHK|Shell|Add|Accepted|
-|CHT|Chert|CHT|SLB|Add|Accepted|
-|CLY|Clay|CLY|Shell|Add|Accepted|
-|COAL|Coal|COAL|SLB|Add|Accepted|
-|COA|Coal, Anthracite|COA|Shell|Add|Accepted|
-|COB|Coal, Bituminous|COB|Shell|Add|Accepted|
-|COL|Coal, Lignite|COL|Shell|Add|Accepted|
-|CONG|Conglomerate|CONG|SLB|Add|Accepted|
-|CSH|Clay-shale|CSH|SLB|Add|Accepted|
-|CST|Claystone|CST|SLB|Add|Accepted|
-|DIA|Diatomite|DIA|SLB|Add|Accepted|
-|DOL|Dolomite|DOL|SLB|Add|Accepted|
-|EVA|Evaporites, Anhydrites|EVA|Shell|Add|Accepted|
-|EVG|Evaporites, Gypsum|EVG|Shell|Add|Accepted|
-|EVH|Evaporites, Halite|EVH|Shell|Add|Accepted|
-|EV|Evaporite|EV|SLB|Add|Accepted|
-|GLA|Glacial Till|GLA|Shell|Add|Accepted|
-|GN|Gneiss|GN|Shell|Add|Accepted|
-|GRN|Grainstone|GRN|SLB|Add|Accepted|
-|GRT|Granite|GRT|SLB|Add|Accepted|
-|GRV|Gravel|GRV|Shell|Add|Accepted|
-|GRW|Greywacke|GRW|Shell|Add|Accepted|
-|GYP|Gypsum|GYP|SLB|Add|Accepted|
-|HAL|Halite|HAL|SLB|Add|Accepted|
-|KMG|K/Mg Salt|KMG|Shell|Add|Accepted|
-|LIG|Lignite|LIG|Shell|Add|Accepted|
-|LSA|Limestone, Argillaceous|LSA|Shell|Add|Accepted|
-|LSD|Limestone, Dolomitic|LSD|Shell|Add|Accepted|
-|LSF|Limestone, Fossiliferous|LSF|Shell|Add|Accepted|
-|LSM|Limestone, Micritic|LSM|Shell|Add|Accepted|
-|LSO|Limestone, Ooilitic|LSO|Shell|Add|Accepted|
-|LSP|Limestone, Porous|LSP|Shell|Add|Accepted|
-|LSS|Limestone, Sparitic|LSS|Shell|Add|Accepted|
-|LST|Limestone|LST|SLB|Add|Accepted|
-|MDST|Packstone|MDST|SLB|Add|Accepted|
-|MM|Metamorphic rock|MM|SLB|Add|Accepted|
-|MRL|Marl|MRL|SLB|Add|Accepted|
-|PAST|Pebbles|PAST|SLB|Add|Accepted|
-|RAD|Radiolarite|RAD|SLB|Add|Accepted|
-|SA|Salt|SA|Shell|Add|Accepted|
-|SCH|Schist|SCH|Shell|Add|Accepted|
-|SD|Sand|SD|SLB|Add|Accepted|
-|SHC|Shale, Calcareous|SHC|Shell|Add|Accepted|
-|SHD|Shale, Dolomitic|SHD|Shell|Add|Accepted|
-|SHSI|Shale, Silicious|SHSI|Shell|Add|Accepted|
-|SHSL|Shale, Silty|SHSL|Shell|Add|Accepted|
-|SHS|Shale, Sandy|SHS|Shell|Add|Accepted|
-|SH|Shale|SH|SLB|Add|Accepted|
-|SLST|Silestone|SLST|SLB|Add|Accepted|
-|SLT|Silt|SLT|SLB|Add|Accepted|
-|SMD|Mudstone|SMD|SLB|Add|Accepted|
-|SSC|Sandstone, Coarse|SSC|Shell|Add|Accepted|
-|SSFO|Sandstone, Fossiliferous|SSFO|Shell|Add|Accepted|
-|SSF|Sandstone, Fine|SSF|Shell|Add|Accepted|
-|SSM|Sandstone, Medium|SSM|Shell|Add|Accepted|
-|SSS|Sandstone, Silty|SSS|Shell|Add|Accepted|
-|SST|Sandstone|SST|SLB|Add|Accepted|
-|SYL|Sylvite|SYL|SLB|Add|Accepted|
-|TUFF|Tuff|TUFF|Shell|Add|Accepted|
-|VOL|Volcanic rock|VOL|SLB|Add|Accepted|
-|WAK|Wakstone|WAK|SLB|Add|Accepted|
+|`id` with prefix `namespace:reference-data--LithologyCode:`|Name|Description|Code|AttributionAuthority|ID|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|ANH|ANH|Anhydrite|ANH|SLB|ANH|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|BAS|BAS|Basalt|BAS|SLB|BAS|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|BD|BD|Basalt, Dolerite|BD|SLB|BD|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|BIT|BIT|Bitumen|BIT|Shell|BIT|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|BO|BO|Boulders|BO|SLB|BO|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|BU|BU|Bundstone|BU|SLB|BU|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|BX|BX|Breccia|BX|SLB|BX|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|CB|CB|Cobbles|CB|SLB|CB|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|CHK|CHK|Chalk|CHK|Shell|CHK|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|CHT|CHT|Chert|CHT|SLB|CHT|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|CLY|CLY|Clay|CLY|Shell|CLY|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|COAL|COAL|Coal|COAL|SLB|COAL|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|COA|COA|Coal, Anthracite|COA|Shell|-|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA dfdf3e89.|
+|COB|COB|Coal, Bituminous|COB|Shell|COB|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|COL|COL|Coal, Lignite|COL|Shell|COL|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|CONG|CONG|Conglomerate|CONG|SLB|CONG|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|CSH|CSH|Clay-shale|CSH|SLB|CSH|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|CST|CST|Claystone|CST|SLB|CST|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|DIA|DIA|Diatomite|DIA|SLB|DIA|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|DOL|DOL|Dolomite|DOL|SLB|DOL|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|EVA|EVA|Evaporites, Anhydrites|EVA|Shell|EVA|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|EVG|EVG|Evaporites, Gypsum|EVG|Shell|EVG|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|EVH|EVH|Evaporites, Halite|EVH|Shell|EVH|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|EV|EV|Evaporite|EV|SLB|EV|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|GLA|GLA|Glacial Till|GLA|Shell|GLA|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|GN|GN|Gneiss|GN|Shell|GN|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|GRN|GRN|Grainstone|GRN|SLB|GRN|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|GRT|GRT|Granite|GRT|SLB|GRT|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|GRV|GRV|Gravel|GRV|Shell|GRV|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|GRW|GRW|Greywacke|GRW|Shell|GRW|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|GYP|GYP|Gypsum|GYP|SLB|GYP|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|HAL|HAL|Halite|HAL|SLB|HAL|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|KMG|KMG|K/Mg Salt|KMG|Shell|KMG|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|LIG|LIG|Lignite|LIG|Shell|LIG|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|LSA|LSA|Limestone, Argillaceous|LSA|Shell|LSA|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|LSD|LSD|Limestone, Dolomitic|LSD|Shell|LSD|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|LSF|LSF|Limestone, Fossiliferous|LSF|Shell|LSF|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|LSM|LSM|Limestone, Micritic|LSM|Shell|LSM|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|LSO|LSO|Limestone, Ooilitic|LSO|Shell|LSO|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|LSP|LSP|Limestone, Porous|LSP|Shell|LSP|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|LSS|LSS|Limestone, Sparitic|LSS|Shell|LSS|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|LST|LST|Limestone|LST|SLB|LST|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|MDST|MDST|Packstone|MDST|SLB|MDST|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|MM|MM|Metamorphic rock|MM|SLB|MM|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|MRL|MRL|Marl|MRL|SLB|MRL|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|PAST|PAST|Pebbles|PAST|SLB|PAST|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|RAD|RAD|Radiolarite|RAD|SLB|RAD|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SA|SA|Salt|SA|Shell|SA|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SCH|SCH|Schist|SCH|Shell|SCH|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SD|SD|Sand|SD|SLB|SD|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SHC|SHC|Shale, Calcareous|SHC|Shell|SHC|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SHD|SHD|Shale, Dolomitic|SHD|Shell|SHD|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SHSI|SHSI|Shale, Silicious|SHSI|Shell|SHSI|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SHSL|SHSL|Shale, Silty|SHSL|Shell|SHSL|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SHS|SHS|Shale, Sandy|SHS|Shell|SHS|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SH|SH|Shale|SH|SLB|SH|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SLST|SLST|Silestone|SLST|SLB|SLST|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SLT|SLT|Silt|SLT|SLB|SLT|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SMD|SMD|Mudstone|SMD|SLB|SMD|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SSC|SSC|Sandstone, Coarse|SSC|Shell|SSC|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SSFO|SSFO|Sandstone, Fossiliferous|SSFO|Shell|SSFO|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SSF|SSF|Sandstone, Fine|SSF|Shell|SSF|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SSM|SSM|Sandstone, Medium|SSM|Shell|SSM|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SSS|SSS|Sandstone, Silty|SSS|Shell|SSS|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SST|SST|Sandstone|SST|SLB|SST|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|SYL|SYL|Sylvite|SYL|SLB|SYL|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|TUFF|TUFF|Tuff|TUFF|Shell|TUFF|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|VOL|VOL|Volcanic rock|VOL|SLB|VOL|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
+|WAK|WAK|Wakstone|WAK|SLB|WAK|Workbook Authoring/LithologyCode.1.0.0.xlsx; commit SHA 37371c0e.|
 
 
  

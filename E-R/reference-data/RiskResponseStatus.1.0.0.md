@@ -94,18 +94,18 @@ Describes the status of the action such as In progress, done, cancelled…
 
 # Reference Values for RiskResponseStatus.1.0.0
 
+* Status: Authoring
+* Governance: OPEN
 
-Status: Authoring
 
-
-|Name|Description|AttributionAuthority|
-|-----|-----|-----|
-|Cancelled|Cancelled|OSDU|
-|Closed|Closed|OSDU|
-|Deferred|Deferred|OSDU|
-|In Progress|In Progress|OSDU|
-|Not Started|Not Started|OSDU|
-|On Hold|On Hold|OSDU|
+|`id` with prefix `namespace:reference-data--RiskResponseStatus:`|Name|Description|AttributionAuthority|Code|Source|
+|-----|-----|-----|-----|-----|-----|
+|Cancelled|Cancelled|Cancelled|OSDU|Cancelled|Workbook Authoring/RiskResponseStatus.1.0.0.xlsx; commit SHA 86ba283a.|
+|Closed|Closed|Closed|OSDU|Closed|Workbook Authoring/RiskResponseStatus.1.0.0.xlsx; commit SHA 86ba283a.|
+|Deferred|Deferred|Deferred|OSDU|Deferred|Workbook Authoring/RiskResponseStatus.1.0.0.xlsx; commit SHA 86ba283a.|
+|In%20Progress|In Progress|In Progress|OSDU|In Progress|Workbook Authoring/RiskResponseStatus.1.0.0.xlsx; commit SHA 86ba283a.|
+|Not%20Started|Not Started|Not Started|OSDU|Not Started|Workbook Authoring/RiskResponseStatus.1.0.0.xlsx; commit SHA 86ba283a.|
+|On%20Hold|On Hold|On Hold|OSDU|On Hold|Workbook Authoring/RiskResponseStatus.1.0.0.xlsx; commit SHA 86ba283a.|
 
 
  

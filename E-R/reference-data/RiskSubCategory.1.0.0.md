@@ -95,113 +95,113 @@ Proposed reference values: gas kick, shallow water influx, other influx or kicks
 
 # Reference Values for RiskSubCategory.1.0.0
 
+* Status: Authoring
+* Governance: FIXED
 
-Status: Authoring
 
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Abnormal Tendency Changes|Use to categorize a risk as related to abnormal tendency changes|AbnormalTendencyChanges|WITSML|
-|Asset|Use to categorize a risk as related to asset|Asset|WITSML|
-|Automotive|Use to categorize a risk as related to automotive|Automotive|WITSML|
-|Ballooning|Use to categorize a risk as related to ballooning|Ballooning|WITSML|
-|Bed Parallel|Use to categorize a risk as related to bed parallel|BedParallel|WITSML|
-|Bha Change For Directional|Use to categorize a risk as related to BHA change for directional|BhaChangeForDirectional|WITSML|
-|Bit Balling|Use to categorize a risk as related to bit balling|BitBalling|WITSML|
-|Bit Or Bha Performance|Use to categorize a risk as related to bit or BHA performance|BitOrBhaPerformance|WITSML|
-|Blow Out Preventer Events|Use to categorize a risk as related to blow out preventer events|BlowOutPreventerEvents|WITSML|
-|Breakouts|Use to categorize a risk as related to breakouts|Breakouts|WITSML|
-|Broaching|Use to categorize a risk as related to broaching|Broaching|WITSML|
-|Casing Collapse|Use to categorize a risk as related to casing collapse|CasingCollapse|WITSML|
-|Casing Rotation Or Reciprocation Required|Use to categorize a risk as related to casing rotation or reciprocation required.|CasingRotationOrReciprocationRequired|WITSML|
-|Casing Surge Losses|Use to categorize a risk as related to casing surge losses|CasingSurgeLosses|WITSML|
-|Circulating Equipment Failure|Use to categorize a risk as related to circulating equipment failure|CirculatingEquipmentFailure|WITSML|
-|Completion Equipment Failure|Use to categorize a risk as related to completion equipment failure|CompletionEquipmentFailure|WITSML|
-|Completion Or Casing|Use to categorize a risk as related to completion or casing|CompletionOrCasing|WITSML|
-|Delay Due To Political Unrest|Use to categorize a risk as related to delay due to political unrest|DelayDueToPoliticalUnrest|WITSML|
-|Downhole Tool|Use to categorize a risk as related to downhole tool|DownholeTool|WITSML|
-|Drilling Greater Than 1000 Feet/Day|Use to categorize a risk as related to drilling greater than 1000 feet/day|DrillingGreaterThan1000Feet/Day|WITSML|
-|Drilling Greater Than 2000 Feet/Day|Use to categorize a risk as related to drilling greater than 2000 feet/day|DrillingGreaterThan2000Feet/Day|WITSML|
-|Drilling Less Than 20 Feet/Day|Use to categorize a risk as related to drilling less than 20 feet/day|DrillingLessThan20Feet/Day|WITSML|
-|Drilling Optimization|Use to categorize a risk as related to drilling optimization|DrillingOptimization|WITSML|
-|Early Cement Setup|Use to categorize a risk as related to early cement setup|EarlyCementSetup|WITSML|
-|Electrical System Failure|Use to categorize a risk as related to electrical system failure|ElectricalSystemFailure|WITSML|
-|Environmental|Use to categorize a risk as related to environmental|Environmental|WITSML|
-|Excessive Bit Wear Or Gauge|Use to categorize a risk as related to excessive bit wear or gauge|ExcessiveBitWearOrGauge|WITSML|
-|Excessive Casing Wear Or Cuttings|Use to categorize a risk as related to excessive casing wear or cuttings|ExcessiveCasingWearOrCuttings|WITSML|
-|Excessive Circulation|Use to categorize a risk as related to excessive circulation|ExcessiveCirculation|WITSML|
-|Excessive Doglegs|Use to categorize a risk as related to excessive doglegs|ExcessiveDoglegs|WITSML|
-|Excessive Drag|Use to categorize a risk as related to excessive drag|ExcessiveDrag|WITSML|
-|Excessive Formation Damage Or Skin|Use to categorize a risk as related to excessive formation damage or skin|ExcessiveFormationDamageOrSkin|WITSML|
-|Excessive Pipe Cement Scaling|Use to categorize a risk as related to excessive pipe cement scaling|ExcessivePipeCementScaling|WITSML|
-|Excessive Time For Bha Makeup|Use to categorize a risk as related to excessive time for BHA makeup|ExcessiveTimeForBhaMakeup|WITSML|
-|Excessive Torque|Use to categorize a risk as related to excessive torque|ExcessiveTorque|WITSML|
-|Failed Inspections Or Fatigue Wear|Use to categorize a risk as related to failed inspections or fatigue wear|FailedInspectionsOrFatigueWear|WITSML|
-|Fishing|Use to categorize a risk as related to fishing|Fishing|WITSML|
-|Formation Integrity Test|Use to categorize a risk as related to formation integrity test|FormationIntegrityTest|WITSML|
-|Fracture Problems|Use to categorize a risk as related to fracture problems|FractureProblems|WITSML|
-|Gas Hydrates|Use to categorize a risk as related to gas hydrates|GasHydrates|WITSML|
-|Gas Kick|Use to categorize a risk as related to the occurrence of a gas kick|GasKick|WITSML|
-|Geosteering|Use to categorize a risk as related to geosteering|Geosteering|WITSML|
-|Good Hole Cleaning At High Rop|Use to categorize a risk as related to good hole cleaning at high ROP|GoodHoleCleaningAtHighRop|WITSML|
-|Gumbo Problems|Use to categorize a risk as related to gumbo problems|GumboProblems|WITSML|
-|Health Safety and Environment|Use to categorize a risk as related to HSE|HealthSafetyAndEnvironment|WITSML|
-|High Ecd - Rheology Related|Use to categorize a risk as related to high ECD rheology related|HighEcd-RheologyRelated|WITSML|
-|High Mud Weight|Use to categorize a risk as related to high mud weight|HighMudWeight|WITSML|
-|High Rate Of Bit Penetration|Use to categorize a risk as related to high rate of bit penetration|HighRateOfBitPenetration|WITSML|
-|Hoisting Equipment Failure|Use to categorize a risk as related to hoisting equipment failure|HoistingEquipmentFailure|WITSML|
-|In-Field Referencing (Ifr) Actions|Use to categorize a risk as related to in-field referencing (IFR) actions|In-FieldReferencing-Ifr-Actions|WITSML|
-|Information|Use to categorize a risk as related to information|Information|WITSML|
-|Junk In Hole|Use to categorize a risk as related to junk in hole|JunkInHole|WITSML|
-|Leak-Off Test|Use to categorize a risk as related to leak-off test|Leak-OffTest|WITSML|
-|Loss Circulation|Use to categorize a risk as related to the occurrence of lost circulation|LossCirculation|WITSML|
-|Lost Cones Or Broken Cutters|Use to categorize a risk as related to lost cones or broken cutters|LostConesOrBrokenCutters|WITSML|
-|Low Rate Of Bit Penetration|Use to categorize a risk as related to low rate of bit penetration|LowRateOfBitPenetration|WITSML|
-|Mechanical|Use to categorize a risk as related to mechanical|Mechanical|WITSML|
-|Milling|Use to categorize a risk as related to milling|Milling|WITSML|
-|Miscellaneous Rig Equipment|Use to categorize a risk as related to miscellaneous rig equipment|MiscellaneousRigEquipment|WITSML|
-|Motor Or Rotary Steerable System Failure|Use to categorize a risk as related to motor or rotary steerable system failure|MotorOrRotarySteerableSystemFailure|WITSML|
-|Mud Stability Problems|Use to categorize a risk as related to mud stability problems|MudStabilityProblems|WITSML|
-|Mud Weight Change|Use to categorize a risk as related to mud weight change|MudWeightChange|WITSML|
-|Other Influx Or Kicks|Use to categorize a risk as related to the occurrence of other influx or kicks|OtherInfluxOrKicks|WITSML|
-|Other|Use to categorize a risk as related to other|Other|WITSML|
-|Pending Analysis|Use to categorize a risk as related to pending analysis|PendingAnalysis|WITSML|
-|Performing A Kill|Use to categorize a risk as related to performing a well kill|PerformingAKill|WITSML|
-|Personnel|Use to categorize a risk as related to personnel|Personnel|WITSML|
-|Pit Gain Or Loss|Use to categorize a risk as related to pit gain or loss|PitGainOrLoss|WITSML|
-|Poor Hole Cleaning|Use to categorize a risk as related to the occurrence of poor hole cleaning|PoorHoleCleaning|WITSML|
-|Pore Pressure|Use to categorize a risk as related to pore pressure|PorePressure|WITSML|
-|Reaming Greater Than 2 Hours|Use to categorize a risk as related to reaming greater than 2 hours|ReamingGreaterThan2Hours|WITSML|
-|Resurveying|Use to categorize a risk as related to resurveying|Resurveying|WITSML|
-|Rig Communications|Use to categorize a risk as related to rig communications|RigCommunications|WITSML|
-|Rig Move|Use to categorize a risk as related to rig move|RigMove|WITSML|
-|Riser Disconnect|Use to categorize a risk as related to riser disconnect|RiserDisconnect|WITSML|
-|Shallow Gas Flow|Use to categorize a risk as related to shallow gas flow|ShallowGasFlow|WITSML|
-|Shallow Water Influx|Use to categorize a risk as related to the occurrence of a shallow water influx|ShallowWaterInflux|WITSML|
-|Shoe Failures|Use to categorize a risk as related to shoe failures|ShoeFailures|WITSML|
-|Sidetrack|Use to categorize a risk as related to sidetrack|Sidetrack|WITSML|
-|Sloughing Or Packoffs|Use to categorize a risk as related to sloughing or packoffs|SloughingOrPackoffs|WITSML|
-|Special Additives Needed|Use to categorize a risk as related to the need for special fluid additives|SpecialAdditivesNeeded|WITSML|
-|Squeeze Jobs|Use to categorize a risk as related to squeeze jobs|SqueezeJobs|WITSML|
-|Stick And Slip|Use to categorize a risk as related to stick and slip|StickAndSlip|WITSML|
-|Stratigraphy|Use to categorize a risk as related to stratigraphy|Stratigraphy|WITSML|
-|Stuck Casing Or Completion|Use to categorize a risk as related to stuck casing or completion|StuckCasingOrCompletion|WITSML|
-|Stuck Pipe|Use to categorize a risk as related to stuck pipe|StuckPipe|WITSML|
-|Surface Instrumentation Problems|Use to categorize a risk as related to surface instrumentation problems|SurfaceInstrumentationProblems|WITSML|
-|Surface System|Use to categorize a risk as related to surface system|SurfaceSystem|WITSML|
-|Tectonics|Use to categorize a risk as related to tectonics|Tectonics|WITSML|
-|Tight Hole Or Overpull|Use to categorize a risk as related to tight hole or overpull|TightHoleOrOverpull|WITSML|
-|Time|Use to categorize a risk as related to time|Time|WITSML|
-|Tool Or Equipment Failure|Use to categorize a risk as related to tool or equipment failure|ToolOrEquipmentFailure|WITSML|
-|Topdrive Failure|Use to categorize a risk as related to topdrive failure|TopdriveFailure|WITSML|
-|Trips Greater Than 24 Hours|Use to categorize a risk as related to trips greater than 24 hours|TripsGreaterThan24Hours|WITSML|
-|Twist Off|Use to categorize a risk as related to twist off|TwistOff|WITSML|
-|Uneven Wear Of Bha|Use to categorize a risk as related to uneven wear of BHA|UnevenWearOfBha|WITSML|
-|Uneven Wear Of Drillstring|Use to categorize a risk as related to uneven wear of drillstring|UnevenWearOfDrillstring|WITSML|
-|Unstable Zones|Use to categorize a risk as related to unstable zones|UnstableZones|WITSML|
-|Vibration - Axial|Use to categorize a risk as related to vibration - axial|Vibration-Axial|WITSML|
-|Vibration - Torsional|Use to categorize a risk as related to vibration - torsional|Vibration-Torsional|WITSML|
-|Vibration - Transverse|Use to categorize a risk as related to vibration - transverse|Vibration-Transverse|WITSML|
+|`id` with prefix `namespace:reference-data--RiskSubCategory:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|AbnormalTendencyChanges|Abnormal Tendency Changes|Use to categorize a risk as related to abnormal tendency changes|AbnormalTendencyChanges|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|Asset|Asset|Use to categorize a risk as related to asset|Asset|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a.|
+|Automotive|Automotive|Use to categorize a risk as related to automotive|Automotive|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a.|
+|Ballooning|Ballooning|Use to categorize a risk as related to ballooning|Ballooning|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a.|
+|BedParallel|Bed Parallel|Use to categorize a risk as related to bed parallel|BedParallel|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|BhaChangeForDirectional|Bha Change For Directional|Use to categorize a risk as related to BHA change for directional|BhaChangeForDirectional|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|BitBalling|Bit Balling|Use to categorize a risk as related to bit balling|BitBalling|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|BitOrBhaPerformance|Bit Or Bha Performance|Use to categorize a risk as related to bit or BHA performance|BitOrBhaPerformance|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|BlowOutPreventerEvents|Blow Out Preventer Events|Use to categorize a risk as related to blow out preventer events|BlowOutPreventerEvents|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|Breakouts|Breakouts|Use to categorize a risk as related to breakouts|Breakouts|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a.|
+|Broaching|Broaching|Use to categorize a risk as related to broaching|Broaching|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a.|
+|CasingCollapse|Casing Collapse|Use to categorize a risk as related to casing collapse|CasingCollapse|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|CasingRotationOrReciprocationRequired|Casing Rotation Or Reciprocation Required|Use to categorize a risk as related to casing rotation or reciprocation required.|CasingRotationOrReciprocationRequired|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4358c09e.|
+|CasingSurgeLosses|Casing Surge Losses|Use to categorize a risk as related to casing surge losses|CasingSurgeLosses|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|CirculatingEquipmentFailure|Circulating Equipment Failure|Use to categorize a risk as related to circulating equipment failure|CirculatingEquipmentFailure|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|CompletionEquipmentFailure|Completion Equipment Failure|Use to categorize a risk as related to completion equipment failure|CompletionEquipmentFailure|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|CompletionOrCasing|Completion Or Casing|Use to categorize a risk as related to completion or casing|CompletionOrCasing|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|DelayDueToPoliticalUnrest|Delay Due To Political Unrest|Use to categorize a risk as related to delay due to political unrest|DelayDueToPoliticalUnrest|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|DownholeTool|Downhole Tool|Use to categorize a risk as related to downhole tool|DownholeTool|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|DrillingGreaterThan1000Feet%2FDay|Drilling Greater Than 1000 Feet/Day|Use to categorize a risk as related to drilling greater than 1000 feet/day|DrillingGreaterThan1000Feet/Day|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|DrillingGreaterThan2000Feet%2FDay|Drilling Greater Than 2000 Feet/Day|Use to categorize a risk as related to drilling greater than 2000 feet/day|DrillingGreaterThan2000Feet/Day|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|DrillingLessThan20Feet%2FDay|Drilling Less Than 20 Feet/Day|Use to categorize a risk as related to drilling less than 20 feet/day|DrillingLessThan20Feet/Day|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|DrillingOptimization|Drilling Optimization|Use to categorize a risk as related to drilling optimization|DrillingOptimization|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|EarlyCementSetup|Early Cement Setup|Use to categorize a risk as related to early cement setup|EarlyCementSetup|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|ElectricalSystemFailure|Electrical System Failure|Use to categorize a risk as related to electrical system failure|ElectricalSystemFailure|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|Environmental|Environmental|Use to categorize a risk as related to environmental|Environmental|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a.|
+|ExcessiveBitWearOrGauge|Excessive Bit Wear Or Gauge|Use to categorize a risk as related to excessive bit wear or gauge|ExcessiveBitWearOrGauge|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|ExcessiveCasingWearOrCuttings|Excessive Casing Wear Or Cuttings|Use to categorize a risk as related to excessive casing wear or cuttings|ExcessiveCasingWearOrCuttings|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|ExcessiveCirculation|Excessive Circulation|Use to categorize a risk as related to excessive circulation|ExcessiveCirculation|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|ExcessiveDoglegs|Excessive Doglegs|Use to categorize a risk as related to excessive doglegs|ExcessiveDoglegs|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|ExcessiveDrag|Excessive Drag|Use to categorize a risk as related to excessive drag|ExcessiveDrag|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|ExcessiveFormationDamageOrSkin|Excessive Formation Damage Or Skin|Use to categorize a risk as related to excessive formation damage or skin|ExcessiveFormationDamageOrSkin|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|ExcessivePipeCementScaling|Excessive Pipe Cement Scaling|Use to categorize a risk as related to excessive pipe cement scaling|ExcessivePipeCementScaling|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|ExcessiveTimeForBhaMakeup|Excessive Time For Bha Makeup|Use to categorize a risk as related to excessive time for BHA makeup|ExcessiveTimeForBhaMakeup|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|ExcessiveTorque|Excessive Torque|Use to categorize a risk as related to excessive torque|ExcessiveTorque|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|FailedInspectionsOrFatigueWear|Failed Inspections Or Fatigue Wear|Use to categorize a risk as related to failed inspections or fatigue wear|FailedInspectionsOrFatigueWear|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|Fishing|Fishing|Use to categorize a risk as related to fishing|Fishing|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a.|
+|FormationIntegrityTest|Formation Integrity Test|Use to categorize a risk as related to formation integrity test|FormationIntegrityTest|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|FractureProblems|Fracture Problems|Use to categorize a risk as related to fracture problems|FractureProblems|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|GasHydrates|Gas Hydrates|Use to categorize a risk as related to gas hydrates|GasHydrates|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|GasKick|Gas Kick|Use to categorize a risk as related to the occurrence of a gas kick|GasKick|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4358c09e.|
+|Geosteering|Geosteering|Use to categorize a risk as related to geosteering|Geosteering|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a.|
+|GoodHoleCleaningAtHighRop|Good Hole Cleaning At High Rop|Use to categorize a risk as related to good hole cleaning at high ROP|GoodHoleCleaningAtHighRop|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|GumboProblems|Gumbo Problems|Use to categorize a risk as related to gumbo problems|GumboProblems|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|HealthSafetyAndEnvironment|Health Safety and Environment|Use to categorize a risk as related to HSE|HealthSafetyAndEnvironment|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|HighEcd-RheologyRelated|High Ecd - Rheology Related|Use to categorize a risk as related to high ECD rheology related|HighEcd-RheologyRelated|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|HighMudWeight|High Mud Weight|Use to categorize a risk as related to high mud weight|HighMudWeight|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|HighRateOfBitPenetration|High Rate Of Bit Penetration|Use to categorize a risk as related to high rate of bit penetration|HighRateOfBitPenetration|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|HoistingEquipmentFailure|Hoisting Equipment Failure|Use to categorize a risk as related to hoisting equipment failure|HoistingEquipmentFailure|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|In-FieldReferencing-Ifr-Actions|In-Field Referencing (Ifr) Actions|Use to categorize a risk as related to in-field referencing (IFR) actions|In-FieldReferencing-Ifr-Actions|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|Information|Information|Use to categorize a risk as related to information|Information|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a.|
+|JunkInHole|Junk In Hole|Use to categorize a risk as related to junk in hole|JunkInHole|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|Leak-OffTest|Leak-Off Test|Use to categorize a risk as related to leak-off test|Leak-OffTest|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|LossCirculation|Loss Circulation|Use to categorize a risk as related to the occurrence of lost circulation|LossCirculation|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4358c09e.|
+|LostConesOrBrokenCutters|Lost Cones Or Broken Cutters|Use to categorize a risk as related to lost cones or broken cutters|LostConesOrBrokenCutters|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|LowRateOfBitPenetration|Low Rate Of Bit Penetration|Use to categorize a risk as related to low rate of bit penetration|LowRateOfBitPenetration|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|Mechanical|Mechanical|Use to categorize a risk as related to mechanical|Mechanical|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a.|
+|Milling|Milling|Use to categorize a risk as related to milling|Milling|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a.|
+|MiscellaneousRigEquipment|Miscellaneous Rig Equipment|Use to categorize a risk as related to miscellaneous rig equipment|MiscellaneousRigEquipment|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|MotorOrRotarySteerableSystemFailure|Motor Or Rotary Steerable System Failure|Use to categorize a risk as related to motor or rotary steerable system failure|MotorOrRotarySteerableSystemFailure|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|MudStabilityProblems|Mud Stability Problems|Use to categorize a risk as related to mud stability problems|MudStabilityProblems|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|MudWeightChange|Mud Weight Change|Use to categorize a risk as related to mud weight change|MudWeightChange|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|OtherInfluxOrKicks|Other Influx Or Kicks|Use to categorize a risk as related to the occurrence of other influx or kicks|OtherInfluxOrKicks|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4358c09e.|
+|Other|Other|Use to categorize a risk as related to other|Other|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a.|
+|PendingAnalysis|Pending Analysis|Use to categorize a risk as related to pending analysis|PendingAnalysis|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|PerformingAKill|Performing A Kill|Use to categorize a risk as related to performing a well kill|PerformingAKill|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|Personnel|Personnel|Use to categorize a risk as related to personnel|Personnel|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a.|
+|PitGainOrLoss|Pit Gain Or Loss|Use to categorize a risk as related to pit gain or loss|PitGainOrLoss|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|PoorHoleCleaning|Poor Hole Cleaning|Use to categorize a risk as related to the occurrence of poor hole cleaning|PoorHoleCleaning|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4358c09e.|
+|PorePressure|Pore Pressure|Use to categorize a risk as related to pore pressure|PorePressure|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|ReamingGreaterThan2Hours|Reaming Greater Than 2 Hours|Use to categorize a risk as related to reaming greater than 2 hours|ReamingGreaterThan2Hours|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|Resurveying|Resurveying|Use to categorize a risk as related to resurveying|Resurveying|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a.|
+|RigCommunications|Rig Communications|Use to categorize a risk as related to rig communications|RigCommunications|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|RigMove|Rig Move|Use to categorize a risk as related to rig move|RigMove|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|RiserDisconnect|Riser Disconnect|Use to categorize a risk as related to riser disconnect|RiserDisconnect|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|ShallowGasFlow|Shallow Gas Flow|Use to categorize a risk as related to shallow gas flow|ShallowGasFlow|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|ShallowWaterInflux|Shallow Water Influx|Use to categorize a risk as related to the occurrence of a shallow water influx|ShallowWaterInflux|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4358c09e.|
+|ShoeFailures|Shoe Failures|Use to categorize a risk as related to shoe failures|ShoeFailures|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|Sidetrack|Sidetrack|Use to categorize a risk as related to sidetrack|Sidetrack|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a.|
+|SloughingOrPackoffs|Sloughing Or Packoffs|Use to categorize a risk as related to sloughing or packoffs|SloughingOrPackoffs|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|SpecialAdditivesNeeded|Special Additives Needed|Use to categorize a risk as related to the need for special fluid additives|SpecialAdditivesNeeded|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|SqueezeJobs|Squeeze Jobs|Use to categorize a risk as related to squeeze jobs|SqueezeJobs|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|StickAndSlip|Stick And Slip|Use to categorize a risk as related to stick and slip|StickAndSlip|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|Stratigraphy|Stratigraphy|Use to categorize a risk as related to stratigraphy|Stratigraphy|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a.|
+|StuckCasingOrCompletion|Stuck Casing Or Completion|Use to categorize a risk as related to stuck casing or completion|StuckCasingOrCompletion|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|StuckPipe|Stuck Pipe|Use to categorize a risk as related to stuck pipe|StuckPipe|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|SurfaceInstrumentationProblems|Surface Instrumentation Problems|Use to categorize a risk as related to surface instrumentation problems|SurfaceInstrumentationProblems|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|SurfaceSystem|Surface System|Use to categorize a risk as related to surface system|SurfaceSystem|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|Tectonics|Tectonics|Use to categorize a risk as related to tectonics|Tectonics|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a.|
+|TightHoleOrOverpull|Tight Hole Or Overpull|Use to categorize a risk as related to tight hole or overpull|TightHoleOrOverpull|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|Time|Time|Use to categorize a risk as related to time|Time|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a.|
+|ToolOrEquipmentFailure|Tool Or Equipment Failure|Use to categorize a risk as related to tool or equipment failure|ToolOrEquipmentFailure|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|TopdriveFailure|Topdrive Failure|Use to categorize a risk as related to topdrive failure|TopdriveFailure|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|TripsGreaterThan24Hours|Trips Greater Than 24 Hours|Use to categorize a risk as related to trips greater than 24 hours|TripsGreaterThan24Hours|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|TwistOff|Twist Off|Use to categorize a risk as related to twist off|TwistOff|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|UnevenWearOfBha|Uneven Wear Of Bha|Use to categorize a risk as related to uneven wear of BHA|UnevenWearOfBha|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|UnevenWearOfDrillstring|Uneven Wear Of Drillstring|Use to categorize a risk as related to uneven wear of drillstring|UnevenWearOfDrillstring|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|UnstableZones|Unstable Zones|Use to categorize a risk as related to unstable zones|UnstableZones|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|Vibration-Axial|Vibration - Axial|Use to categorize a risk as related to vibration - axial|Vibration-Axial|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|Vibration-Torsional|Vibration - Torsional|Use to categorize a risk as related to vibration - torsional|Vibration-Torsional|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
+|Vibration-Transverse|Vibration - Transverse|Use to categorize a risk as related to vibration - transverse|Vibration-Transverse|WITSML|Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
 
 **_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
 

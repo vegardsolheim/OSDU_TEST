@@ -94,14 +94,14 @@ Type of well activity program. Can be "Primary" or "Contingency"
 
 # Reference Values for WellActivityProgramType.1.0.0
 
+* Status: Authoring
+* Governance: OPEN
 
-Status: Authoring
 
-
-|Name|AliasName|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|-----|
-|Contingency|Backup|Secondary or Backup program|CONT|OSDU|
-|Primary|-|Primary or Principal program|PRIM|OSDU|
+|`id` with prefix `namespace:reference-data--WellActivityProgramType:`|Name|Description|Code|AttributionAuthority|Source|NameAlias[].AliasName|
+|-----|-----|-----|-----|-----|-----|-----|
+|CONT|Contingency|Secondary or Backup program|CONT|OSDU|Workbook Authoring/WellActivityProgramType.1.0.0.xlsx; commit SHA e030d7d3.|Backup|
+|PRIM|Primary|Primary or Principal program|PRIM|OSDU|Workbook Authoring/WellActivityProgramType.1.0.0.xlsx; commit SHA e030d7d3.|None|
 
 
  

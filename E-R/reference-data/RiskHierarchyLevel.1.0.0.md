@@ -94,16 +94,16 @@ Area within organisation where risks will be most applicable, includes Well-leve
 
 # Reference Values for RiskHierarchyLevel.1.0.0
 
+* Status: Authoring
+* Governance: FIXED
 
-Status: Authoring
 
-
-|Name|Description|Code|AttributionAuthority|Action|State|
+|`id` with prefix `namespace:reference-data--RiskHierarchyLevel:`|Name|Description|Code|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|Field|Risks with applicability at a Field level|FLD|BP|Add|Accepted|
-|Group/Global|Group wide or Global risks|GLOB|BP|Add|Accepted|
-|Region|Region wide risks|REG|BP|Add|Accepted|
-|Well|Risks associated with a Well|WELL|BP|Add|Accepted|
+|FLD|Field|Risks with applicability at a Field level|FLD|BP|Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304.|
+|GLOB|Group/Global|Group wide or Global risks|GLOB|BP|Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304.|
+|REG|Region|Region wide risks|REG|BP|Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304.|
+|WELL|Well|Risks associated with a Well|WELL|BP|Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304.|
 
 
  

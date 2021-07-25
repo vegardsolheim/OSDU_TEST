@@ -94,19 +94,19 @@ Role of the contact within the associated organisation, such as Account owner, S
 
 # Reference Values for ContactRoleType.1.0.0
 
+* Status: Authoring
+* Governance: OPEN
 
-Status: Authoring
 
-
-|Name|Code|
-|-----|-----|
-|Account Owner|AccountOwner|
-|Client Representative|ClientRepresentative|
-|Party Chief|PartyChief|
-|Project Manager|ProjectManager|
-|Sales Representative|SalesRepresentative|
-|Senior Observer|SeniorObserver|
-|Technical Support|TechnicalSupport|
+|`id` with prefix `namespace:reference-data--ContactRoleType:`|Name|Code|Source|
+|-----|-----|-----|-----|
+|AccountOwner|Account Owner|AccountOwner|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 56d99522.|
+|ClientRepresentative|Client Representative|ClientRepresentative|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 56d99522.|
+|PartyChief|Party Chief|PartyChief|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 56d99522.|
+|ProjectManager|Project Manager|ProjectManager|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 56d99522.|
+|SalesRepresentative|Sales Representative|SalesRepresentative|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 56d99522.|
+|SeniorObserver|Senior Observer|SeniorObserver|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 56d99522.|
+|TechnicalSupport|Technical Support|TechnicalSupport|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 56d99522.|
 
 
  

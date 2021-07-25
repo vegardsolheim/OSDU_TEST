@@ -94,17 +94,16 @@ A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown
 
 # Reference Values for CementJobType.1.0.0
 
+* Status: Authoring
+* Governance: OPEN
 
-Status: Authoring
 
-
-|Name|AttributionAuthority|Action|State|
-|-----|-----|-----|-----|
-|Casing|-|Add|Rejected|
-|Plug|WITSML|Add|Accepted|
-|Primary|WITSML|Add|Accepted|
-|Squeeze|WITSML|Add|Accepted|
-|Unknown|WITSML|Add|Accepted|
+|`id` with prefix `namespace:reference-data--CementJobType:`|Name|AttributionAuthority|ID|Code|Source|
+|-----|-----|-----|-----|-----|-----|
+|Plug|Plug|WITSML|Plug|Plug|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA ec908293.|
+|Primary|Primary|WITSML|Primary|Primary|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA ec908293.|
+|Squeeze|Squeeze|WITSML|Squeeze|Squeeze|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA ec908293.|
+|Unknown|Unknown|WITSML|Unknown|Unknown|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA ec908293.|
 
 
  
