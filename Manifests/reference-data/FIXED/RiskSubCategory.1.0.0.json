@@ -326,7 +326,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:CasingRotationOrReciprocationRqd",
+      "id": "{{NAMESPACE}}:reference-data--RiskSubCategory:CasingRotationOrReciprocationRequired",
       "kind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -345,11 +345,11 @@
         ]
       },
       "data": {
-        "Name": "Casing Rotation Or Reciprocation Rqd",
-        "Description": "Use to categorize a risk as related to casing rotation or reciprocation rqd",
-        "Code": "CasingRotationOrReciprocationRqd",
+        "Name": "Casing Rotation Or Reciprocation Required",
+        "Description": "Use to categorize a risk as related to casing rotation or reciprocation required.",
+        "Code": "CasingRotationOrReciprocationRequired",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4358c09e."
       }
     },
     {
@@ -1102,10 +1102,10 @@
       },
       "data": {
         "Name": "Gas Kick",
-        "Description": "Use to categorize a risk as related to the occurance of a gas kick",
+        "Description": "Use to categorize a risk as related to the occurrence of a gas kick",
         "Code": "GasKick",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4358c09e."
       }
     },
     {
@@ -1453,10 +1453,10 @@
       },
       "data": {
         "Name": "Loss Circulation",
-        "Description": "Use to categorize a risk as related to the occurance of lost circulation",
+        "Description": "Use to categorize a risk as related to the occurrence of lost circulation",
         "Code": "LossCirculation",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4358c09e."
       }
     },
     {
@@ -1723,10 +1723,10 @@
       },
       "data": {
         "Name": "Other Influx Or Kicks",
-        "Description": "Use to categorize a risk as related to the occurance of other influx or kicks",
+        "Description": "Use to categorize a risk as related to the occurrence of other influx or kicks",
         "Code": "OtherInfluxOrKicks",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4358c09e."
       }
     },
     {
@@ -1858,10 +1858,10 @@
       },
       "data": {
         "Name": "Poor Hole Cleaning",
-        "Description": "Use to categorize a risk as related to the occurance of poor hole cleaning",
+        "Description": "Use to categorize a risk as related to the occurrence of poor hole cleaning",
         "Code": "PoorHoleCleaning",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4358c09e."
       }
     },
     {
@@ -2074,10 +2074,10 @@
       },
       "data": {
         "Name": "Shallow Water Influx",
-        "Description": "Use to categorize a risk as related to the occurance of a shallow water influx",
+        "Description": "Use to categorize a risk as related to the occurrence of a shallow water influx",
         "Code": "ShallowWaterInflux",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4358c09e."
       }
     },
     {
