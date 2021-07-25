@@ -84,33 +84,33 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 
 # Reference Values for ProspectType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|
-|-----|-----|-----|-----|-----|-----|
-|Anticline|-|Reservoir is convex-upward sequence of porous rocks capped by a seal (impermeable rock).|Structural.Anticline|PPDM Members|-|
-|Backreef|-|Porous carbonate reservoir behind a reef margin.|Stratigraphic.Backreef|PPDM Members|-|
-|Beach|-|Reservoir is sand beach on a marine margin.|Stratigraphic.Beach|PPDM Members|-|
-|Channel|-|Reservoir is sand fill in a river channel.|Stratigraphic.Channel|PPDM Members|-|
-|Delta|Delta Sand|Reservoir is river deposits at the marine margin.|Stratigraphic.DeltaSand|PPDM Members|-|
-|Fault Imbricate|-|Porous reservoir capped by top seal and laterally truncated by sealing fault.|StructuralStratigraphic.FaultImbricate|PPDM Members|-|
-|Fault Plane|-|Reservoir is porous rock abutting a sealing fault or non-permeable rock across the fault.|Structural.FaultPlane|PPDM Members|-|
-|Hybrid Trap|-|Prospect involves more than one trapping constraint.|StructuralStratigraphic.Hybrid|PPDM Members|-|
-|Hydrodynamic Trap|-|Hydrocarbons trapped by a flowing aquifer in reservoir.|Unconventional.Hydrodynamic|PPDM Members|-|
-|Pinchout|-|Reservoir is porous sand tapering up dip into shale.|Stratigraphic.Pinchout|PPDM Members|-|
-|Pinnacle Reef|-|Isolated carbonate reef in marine shale.|Stratigraphic.PinnacleReef|PPDM Members|https://project.geo.msu.edu/geogmich/pinnacle_reefs_II.html|
-|Reef Margin|-|Carbonate reef margin with up dip and top seals of marine shale|Stratigraphic.ReefMargin|PPDM Members|-|
-|Reef|-|Porous carbonate reef|Stratigraphic.Reef|PPDM Members|-|
-|Salt Dome|-|Porous rocks deformed and sealed by a salt diapir moving upward through the strata.|Structural.SaltDome|PPDM Members|https://en.wikipedia.org/wiki/Petroleum_trap#Salt_dome_trap|
-|Sand Bar|-|Reservoir is sand bar deposited in a river.|Stratigraphic.SandBar|PPDM Members|-|
-|Shale|-|Hydrocarbon-bearing shale requiring specialized unconventional completion methods.|Unconventional.Shale|PPDM Members|-|
-|Stacked Pay|-|Multiple hydrocarbon reservoir zones in a thick vertical section.|Stratigraphic.StackedPay|PPDM Members|-|
-|Subsalt|-|Reservoir is tilted or deformed porous sediments beneath a salt layer.|Structural.Subsalt|PPDM Members|-|
-|Tight Sand|-|Very low porosity sand requiring specialized unconventional completion methods.|Unconventional.TightSand|PPDM Members|-|
-|Turbidite|Turbidite Sand|Reservoir is sand moved by gravity flow down the continental margin and deposited as a sand lens in the basin.|Stratigraphic.TurbiditeSand|PPDM Members|-|
-|Unconformity|-|Reservoir rock is overlain by non-porous sediments deposited after a major gap in the geological time record.|Stratigraphic.Unconformity|PPDM Members|https://en.wikipedia.org/wiki/Petroleum_trap#Stratigraphic_trap|
+|`id` with prefix `namespace:reference-data--ProspectType:`|Name|Description|Code|AttributionAuthority|Source|AttributionPublication|NameAlias[].AliasName|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Stratigraphic.Backreef|Backreef|Porous carbonate reservoir behind a reef margin.|Stratigraphic.Backreef|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Stratigraphic.Beach|Beach|Reservoir is sand beach on a marine margin.|Stratigraphic.Beach|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Stratigraphic.Channel|Channel|Reservoir is sand fill in a river channel.|Stratigraphic.Channel|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Stratigraphic.DeltaSand|Delta|Reservoir is river deposits at the marine margin.|Stratigraphic.DeltaSand|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|Delta Sand|
+|Stratigraphic.Pinchout|Pinchout|Reservoir is porous sand tapering up dip into shale.|Stratigraphic.Pinchout|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Stratigraphic.PinnacleReef|Pinnacle Reef|Isolated carbonate reef in marine shale.|Stratigraphic.PinnacleReef|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|https://project.geo.msu.edu/geogmich/pinnacle_reefs_II.html|None|
+|Stratigraphic.ReefMargin|Reef Margin|Carbonate reef margin with up dip and top seals of marine shale|Stratigraphic.ReefMargin|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Stratigraphic.Reef|Reef|Porous carbonate reef|Stratigraphic.Reef|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Stratigraphic.SandBar|Sand Bar|Reservoir is sand bar deposited in a river.|Stratigraphic.SandBar|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Stratigraphic.StackedPay|Stacked Pay|Multiple hydrocarbon reservoir zones in a thick vertical section.|Stratigraphic.StackedPay|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Stratigraphic.TurbiditeSand|Turbidite|Reservoir is sand moved by gravity flow down the continental margin and deposited as a sand lens in the basin.|Stratigraphic.TurbiditeSand|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|Turbidite Sand|
+|Stratigraphic.Unconformity|Unconformity|Reservoir rock is overlain by non-porous sediments deposited after a major gap in the geological time record.|Stratigraphic.Unconformity|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|https://en.wikipedia.org/wiki/Petroleum_trap#Stratigraphic_trap|None|
+|Structural.Anticline|Anticline|Reservoir is convex-upward sequence of porous rocks capped by a seal (impermeable rock).|Structural.Anticline|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Structural.FaultPlane|Fault Plane|Reservoir is porous rock abutting a sealing fault or non-permeable rock across the fault.|Structural.FaultPlane|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Structural.SaltDome|Salt Dome|Porous rocks deformed and sealed by a salt diapir moving upward through the strata.|Structural.SaltDome|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|https://en.wikipedia.org/wiki/Petroleum_trap#Salt_dome_trap|None|
+|Structural.Subsalt|Subsalt|Reservoir is tilted or deformed porous sediments beneath a salt layer.|Structural.Subsalt|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|StructuralStratigraphic.FaultImbricate|Fault Imbricate|Porous reservoir capped by top seal and laterally truncated by sealing fault.|StructuralStratigraphic.FaultImbricate|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|StructuralStratigraphic.Hybrid|Hybrid Trap|Prospect involves more than one trapping constraint.|StructuralStratigraphic.Hybrid|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Unconventional.Hydrodynamic|Hydrodynamic Trap|Hydrocarbons trapped by a flowing aquifer in reservoir.|Unconventional.Hydrodynamic|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Unconventional.Shale|Shale|Hydrocarbon-bearing shale requiring specialized unconventional completion methods.|Unconventional.Shale|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Unconventional.TightSand|Tight Sand|Very low porosity sand requiring specialized unconventional completion methods.|Unconventional.TightSand|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
 
 
  

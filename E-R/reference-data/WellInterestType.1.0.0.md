@@ -84,15 +84,15 @@ Used to describe the type of well interests.
 
 # Reference Values for WellInterestType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|AttributionAuthority|
-|-----|-----|-----|
-|Competitor|Competitor|OSDU|
-|Non Operated Joint Venture|NonOperatedJointVenture|OSDU|
-|Operated|Operated|OSDU|
+|`id` with prefix `namespace:reference-data--WellInterestType:`|Name|Description|AttributionAuthority|Code|Source|
+|-----|-----|-----|-----|-----|-----|
+|Competitor|Competitor|Competitor|OSDU|Competitor|Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34.|
+|Non%20Operated%20Joint%20Venture|Non Operated Joint Venture|NonOperatedJointVenture|OSDU|Non Operated Joint Venture|Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34.|
+|Operated|Operated|Operated|OSDU|Operated|Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

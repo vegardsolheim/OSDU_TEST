@@ -84,23 +84,22 @@ Used to describe the service the umbilical is designed for (such as "Standard", 
 
 # Reference Values for TubularUmbilicalServiceType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Code|(COMPANY: insert comment)|Action|
+|`id` with prefix `namespace:reference-data--TubularUmbilicalServiceType:`|Name|Code|Source|
 |-----|-----|-----|-----|
-|CO2 Service|CO2Service|-|-|
-|CO2 Service|CO2Service|SLB-tg: duplicate|Skip|
-|E1|E1|-|-|
-|E2|E2|-|-|
-|E3|E3|-|-|
-|E4|E4|-|-|
-|E5|E5|-|-|
-|H2S Sour Service|H2SSourService|-|-|
-|H2S Sour|H2SSour|-|-|
-|Special Service|SpecialService|-|-|
-|Standard Service|StandardService|-|-|
+|CO2Service|CO2 Service|CO2Service|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
+|E1|E1|E1|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
+|E2|E2|E2|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
+|E3|E3|E3|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
+|E4|E4|E4|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
+|E5|E5|E5|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
+|H2SSourService|H2S Sour Service|H2SSourService|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
+|H2SSour|H2S Sour|H2SSour|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
+|SpecialService|Special Service|SpecialService|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
+|StandardService|Standard Service|StandardService|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
 
 
  

@@ -84,19 +84,19 @@ Used to describe the string classes.
 
 # Reference Values for StringClass.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Code|
-|-----|-----|
-|Conductor|Conductor|
-|Drilling|Drilling|
-|Intermediate|Intermediate|
-|Production|Production|
-|Protective|Protective|
-|Surface|Surface|
-|Tubing|Tubing|
+|`id` with prefix `namespace:reference-data--StringClass:`|Name|Code|Source|
+|-----|-----|-----|-----|
+|Conductor|Conductor|Conductor|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|
+|Drilling|Drilling|Drilling|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|
+|Intermediate|Intermediate|Intermediate|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|
+|Production|Production|Production|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|
+|Protective|Protective|Protective|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|
+|Surface|Surface|Surface|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|
+|Tubing|Tubing|Tubing|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

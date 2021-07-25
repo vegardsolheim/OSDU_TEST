@@ -84,15 +84,15 @@ Used to describe the type of azimuth reference, e.g. 'True North', 'Grid North',
 
 # Reference Values for AzimuthReferenceType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|AliasName|AliasNameTypeID|Description|Code|
-|-----|-----|-----|-----|-----|
-|Grid North|Map North, GN|CommonName, Abbreviation|Grid north (GN) is a navigational term referring to the direction northwards along the grid lines of a map projection.|GridNorth|
-|Magnetic North|MagN, MagNorth|Abbreviation, Abbreviation|Magnetic North depends on location and time. North is aligned with the direction in which the compass needle points.|MagneticNorth|
-|True North|Geographic North, TN|CommonName, Abbreviation|True North (also called geodetic north) is the direction along Earth&#x27;s surface towards the geographic North Pole or True North Pole.|TrueNorth|
+|`id` with prefix `namespace:reference-data--AzimuthReferenceType:`|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|Description|Code|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|GridNorth|Grid North|Map North, <br>GN|{{NAMESPACE}}:reference-data--AliasNameType:CommonName:, <br>{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:|Grid north (GN) is a navigational term referring to the direction northwards along the grid lines of a map projection.|GridNorth|Workbook Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA a087c15b.|
+|MagneticNorth|Magnetic North|MagN, <br>MagNorth|{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:, <br>{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:|Magnetic North depends on location and time. North is aligned with the direction in which the compass needle points.|MagneticNorth|Workbook Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA a087c15b.|
+|TrueNorth|True North|Geographic North, <br>TN|{{NAMESPACE}}:reference-data--AliasNameType:CommonName:, <br>{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:|True North (also called geodetic north) is the direction along Earth&#x27;s surface towards the geographic North Pole or True North Pole.|TrueNorth|Workbook Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA a087c15b.|
 
 
  
