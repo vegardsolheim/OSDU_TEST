@@ -373,10 +373,9 @@
       },
       "data": {
         "Name": "Coal, Anthracite",
-        "Code": "COA ",
+        "Code": "COA",
         "AttributionAuthority": "Shell",
-        "ID": "COA",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA d3b1785c."
       }
     },
     {
