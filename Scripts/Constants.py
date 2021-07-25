@@ -397,3 +397,11 @@ class Constants(object):
         for part in group.split('-'):
             generic += part.title()
         return generic
+
+    @staticmethod
+    def entity_name_from_entity_version(entity_version: str) -> str:
+        result = entity_version
+        parts = entity_version.split('.')
+        if len(parts) > 3:
+            result = '.'.join(parts[:-3])
+        return result

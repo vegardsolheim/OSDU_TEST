@@ -3,6 +3,8 @@ import html
 import datetime
 import openpyxl
 
+from Scripts.Utility import Utility
+from Scripts.Constants import Constants
 from Scripts.ReferenceValueRepoScanner import ReferenceValueRepoScanner
 from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
 
@@ -19,6 +21,7 @@ class ReferenceValueWorkbookReader(object):
     COL_SEP = '|'
 
     def __init__(self, published_proposed_priority: list):
+        self.truncated = False
         self.wb = None
         self.scanner = ReferenceValueRepoScanner(published_proposed_priority)
         self.entity = ''
@@ -26,99 +29,96 @@ class ReferenceValueWorkbookReader(object):
         self.header_set = set()
         self.table = list()
         self.state = ''
+        self.governance = ''
+        self.manifest_records = list()
 
-    def read_by_entity_name(self, entity: str):
-        self.header_set.clear()
-        self.table.clear()
-        file_path = self.scanner.find_reference_value_workbook(entity)
-        if os.path.isfile(file_path):
-            self.read_by_file_path(file_path)
-
-    def read_by_file_path(self, file_path: str):
-        self.wb = openpyxl.load_workbook(filename=file_path, data_only=True)
-        self.entity = os.path.splitext(os.path.basename(file_path))[0]
-        self.state = os.path.basename(os.path.dirname(file_path))
-        self.headers = list()
-        self.header_set = set()
-        self.table = list()
-        look_up = dict()
-        header_complete = False
-        for i, row in enumerate(self.wb.active):
-            if i == 0 or not header_complete:
-                header_complete = self.__create_columns_look_up(look_up, row)
-            else:
-                record = dict()
-                for cell in row:
-                    if cell.value is not None:
-                        col_name = look_up[cell.column].strip()
-                        self.header_set.add(col_name)
-                        val = self.__avoid_non_json_types(cell)
-                        record[col_name] = val
-                if len(record) > 0:
+    def read_manifest(self, entity: str):
+        if entity in self.scanner.manifests:
+            self.truncated = False
+            self.entity = entity
+            file_path = self.scanner.manifests[entity]
+            self.state, self.governance = self.scanner.get_state__and_governance_for_entity(entity)
+            self.manifest_records = list()
+            id_name = '`id` with prefix `namespace:reference-data--{}:`'.format(
+                Constants.entity_name_from_entity_version(entity))
+            self.headers = [id_name]
+            self.header_set = set()
+            self.table = list()
+            if os.path.isfile(file_path):
+                manifest = Utility.load_json(file_path)
+                self.manifest_records = manifest.get(Constants.MANIFEST_REF_DATA)
+                n = 0
+                for manifest_record in self.manifest_records:
+                    record = dict()
+                    id_code = manifest_record.get(Constants.SYS_ID).split(':', 2)[-1]
+                    record[id_name] = id_code
+                    for k, v in manifest_record.get(Constants.SYS_DATA, dict()).items():
+                        self.__flatten_manifest_record(record, k, v)
                     self.table.append(record)
+                    n = n + 1
+                    if n > 100:
+                        self.truncated = True
+                        break
 
-    @staticmethod
-    def __avoid_non_json_types(cell):
-        val = cell.value
-        if isinstance(val, datetime.datetime):
-            val = str(val)
-        val = html.escape(str(val).replace('\n', ' '))
-        return val
+    def __flatten_manifest_record(self, record: dict, key: str, value):
+        if isinstance(value, dict):
+            for k, v in value.items():
+                self.__flatten_manifest_record(record, key + '.' + k, v)
+        elif isinstance(value, list):
+            for v in value:
+                self.__flatten_manifest_record(record, key + '[]', v)
+        else:
+            if not isinstance(value, str):
+                v = str(value)
+            else:
+                v = value
+            v = html.escape(v.replace('\n', ' ')).replace('\\&quot;', '&bsol;&quot;')
+            if '[]' in key:
+                previous = record.get(key, list())
+                previous.append(v)
+                record[key] = previous
+            else:
+                record[key] = v
+            if key not in self.headers:
+                self.headers.append(key)
+            self.header_set.add(key)
 
     def is_ok(self) -> bool:
-        return len(self.header_set) > 0 and len(self.table) > 0
+        return len(self.headers) > 0 and len(self.table) > 0
 
     def create_markdown(self) -> list:
         lines = list()
         if self.is_ok():
             last = '\n'
-            n = 0
             lines.append('\n# Reference Values for {}\n'.format(self.entity))
-            lines.append('\nStatus: {}'.format(self.state))
+            lines.append('* Status: {}'.format(self.state))
+            lines.append('* Governance: {}'.format(self.governance))
             lines.extend(self.__add_table_header())
             ref_records = list()
             for item in self.table:
                 elements = list()
                 for key in self.headers:
-                    value = str(item.get(key, '-'))
-                    if '[]' in key or self.COL_SEP in value:  # these are encoded array elements
-                        value = ', '.join(value.split(self.COL_SEP))
+                    value = item.get(key)
+                    if '[]' in key or isinstance(value, list):  # encoded array elements
+                        if isinstance(value, list):
+                            value = ', <br>'.join(value)
+                        else:
+                            value = ', <br>'.join(str(value).split(self.COL_SEP))
+                    elif value is not None:
+                        value = str(value)
+                    else:
+                        value = '-'
                     elements.append(value)
                 ref_records.append(self.COL_SEP + self.COL_SEP.join(elements) + self.COL_SEP)
-                n += 1
-                if n > 100:
-                    last = '\n**_This reference value type contains more than 100 entries and is therefore ' \
-                           'truncated. See the reference-values repository for the complete list._**\n'
-                    break
+            if self.truncated:
+                last = '\n**_This reference value type contains more than 100 entries and is therefore ' \
+                       'truncated. See the reference-values repository for the complete list._**\n'
             lines.extend(sorted(ref_records))
             lines.append(last)
         return lines
 
     def __add_table_header(self) -> list:
-        for hdr in ReferenceValueProposalWorkbook.DEFAULT_PRP:
-            if hdr in self.header_set:
-                self.headers.append(hdr)
-        for hdr in sorted(self.header_set):
-            if hdr not in self.headers:
-                self.headers.append(hdr)
         lines = ['\n', self.COL_SEP + self.COL_SEP.join(self.headers) + self.COL_SEP]
         sep = ['-----' for _ in range(len(self.headers))]
         lines.append(self.COL_SEP + self.COL_SEP.join(sep) + self.COL_SEP)
         return lines
-
-    @staticmethod
-    def __create_columns_look_up(look_up: dict, row: tuple) -> bool:
-        for cell in row:
-            if cell.value is not None:
-                value = str(cell.value).strip()
-                if value in ReferenceValueWorkbookReader.DEFAULT_HDR:
-                    i = ReferenceValueWorkbookReader.DEFAULT_HDR.index(value)
-                    value = ReferenceValueWorkbookReader.DEFAULT_PRP[i]
-                look_up[value] = cell.column
-                look_up[cell.column] = value
-        ok = True
-        for header in ReferenceValueWorkbookReader.DEFAULT_PRP:
-            ok = ok and header in look_up
-            if not ok:
-                break
-        return ok
