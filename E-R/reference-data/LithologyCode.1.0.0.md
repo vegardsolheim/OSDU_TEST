@@ -111,8 +111,8 @@ Status: Authoring
 |CHK|Chalk|CHK|Shell|Add|Accepted|
 |CHT|Chert|CHT|SLB|Add|Accepted|
 |CLY|Clay|CLY|Shell|Add|Accepted|
-|COA |Coal, Anthracite|COA |Shell|Add|Accepted|
 |COAL|Coal|COAL|SLB|Add|Accepted|
+|COA|Coal, Anthracite|COA|Shell|Add|Accepted|
 |COB|Coal, Bituminous|COB|Shell|Add|Accepted|
 |COL|Coal, Lignite|COL|Shell|Add|Accepted|
 |CONG|Conglomerate|CONG|SLB|Add|Accepted|

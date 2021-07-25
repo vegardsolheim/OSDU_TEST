@@ -112,7 +112,7 @@ Status: Authoring
 |Clay-shale|CSH|SLB|Add|Accepted|
 |Claystone|CST|SLB|Add|Accepted|
 |Clay|CLY|Shell|Add|Accepted|
-|Coal, Anthracite|COA |Shell|Add|Accepted|
+|Coal, Anthracite|COA|Shell|Add|Accepted|
 |Coal, Bituminous|COB|Shell|Add|Accepted|
 |Coal, Lignite|COL|Shell|Add|Accepted|
 |Coal|COAL|SLB|Add|Accepted|

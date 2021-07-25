@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # PlannedCementJob [Status: Accepted]
-A single cement job description for plannification purpose
+A single cement job description for the purpose of planning.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--PlannedCementJob:1.0.0`
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook PlannedCementJob.1.0.0.xlsx](../../Proposals/master-data/PlannedCementJob.1.0.0.xlsx)
@@ -132,14 +132,14 @@ A single cement job description for plannification purpose
 |_data.CementStages[].CementingFluid_| |_object_|_optional_|_Cementing Fluid_|_Displaced Mud, washes and spacers, cements, displacement mud._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.CementStages[].CementingFluid.TypeFluid| |string|optional|Type Fluid|Fluid type: Mud, Wash, Spacer, Slurry.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CementStages[].CementingFluid.FluidIndex| |number|optional|Fluid Index|Fluid Index: 1: first fluid pumped (=original mud),       (last-1)=Tail cement, last= displacement mud|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.CementStages[].CementingFluid.DescFluid| |string|optional|Desc Fluid|Fluid description.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CementStages[].CementingFluid.FluidDescription| |string|optional|Fluid Description|Fluid description.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CementStages[].CementingFluid.Purpose| |string|optional|Purpose|Purpose description.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CementStages[].CementingFluid.ClassSlurryDryBlend| |string|optional|Class Slurry Dry Blend|Slurry class.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CementStages[].CementingFluid.FluidTopMeasuredDepth| |number|optional|Fluid Top Measured Depth|Estimated Measured depth at top of slurry placement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CementStages[].CementingFluid.FluidBaseMeasuredDepth| |number|optional|Fluid Base Measured Depth|Measured depth at bottom of slurry placement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CementStages[].CementingFluid.WaterVolume| |number|optional|Water Volume|Water volume.|(No pattern)|(No format)|UOM:volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CementStages[].CementingFluid.CementVolume| |number|optional|Cement Volume|Volume of cement.|(No pattern)|(No format)|UOM:volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.CementStages[].CementingFluid.RatioMixWater| |number|optional|Ratio Mix Water|Mix Water Ratio.|(No pattern)|(No format)|UOM:Dimensionless|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CementStages[].CementingFluid.RatioMixWater| |number|optional|Ratio Mix Water|Mix Water Ratio.|(No pattern)|(No format)|UOM:dimensionless|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CementStages[].CementingFluid.FluidVolume| |number|optional|Fluid Volume|Fluid/Slurry Volume.|(No pattern)|(No format)|UOM:volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.CementStages[].CementingFluid.CementPumpSchedule_| |_object_|_optional_|_Cement Pump Schedule_|_Set of (Time / Rate / Back Pressure)._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.CementStages[].CementingFluid.CementPumpSchedule.PumpRate| |number|optional|Pump Rate|Rate fluid is pumped. 0 means it is a pause.|(No pattern)|(No format)|UOM:volume per time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -154,8 +154,8 @@ A single cement job description for plannification purpose
 |data.CementStages[].CementingFluid.FluidRheologicalModelID &rarr; [FluidRheologicalModelType](../reference-data/FluidRheologicalModelType.1.0.0.md)| |string|optional|Fluid Rheological Model ID|Newtonian/Bingham/Power Law/Herschel Bulkley.|<code>^[\w\-\.]+:reference-data\-\-FluidRheologicalModelType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FluidRheologicalModelType](../reference-data/FluidRheologicalModelType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CementStages[].CementingFluid.Viscosity| |number|optional|Viscosity|Viscosity (Newtonian) or Plastic Viscosity if Bingham.|(No pattern)|(No format)|UOM:permeability rock|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CementStages[].CementingFluid.YieldPoint| |number|optional|Yield Point|Yield point (Bingham and Herschel Bulkley models).|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.CementStages[].CementingFluid.N| |number|optional|N|Power Law index (Power Law and HB).|(No pattern)|(No format)|UOM:Dimensionless|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.CementStages[].CementingFluid.K| |number|optional|K|Consistency index (Power Law and HB).|(No pattern)|(No format)|UOM:Dimensionless|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CementStages[].CementingFluid.N| |number|optional|N|Power Law index (Power Law and HB).|(No pattern)|(No format)|UOM:dimensionless|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CementStages[].CementingFluid.K| |number|optional|K|Consistency index (Power Law and HB).|(No pattern)|(No format)|UOM:dimensionless|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CementStages[].CementingFluid.Gel10SecReading| |number|optional|Gel10 Sec Reading|Gel reading after 10 seconds.|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CementStages[].CementingFluid.Gel10SecStrength| |number|optional|Gel10 Sec Strength|Gel strength after 10 seconds.|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CementStages[].CementingFluid.Gel1MinReading| |number|optional|Gel1 Min Reading|Gel reading after 1 minute.|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -166,9 +166,9 @@ A single cement job description for plannification purpose
 |data.CementStages[].CementingFluid.BaseFluidDensity| |number|optional|Base Fluid Density|Density of base fluid.|(No pattern)|(No format)|UOM:mass per volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CementStages[].CementingFluid.DryBlendName| |string|optional|Dry Blend Name|Name of dry blend.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CementStages[].CementingFluid.DryBlendDescription| |string|optional|Dry Blend Description|Description of dry blend.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.CementStages[].CementingFluid.DryBlendMass| |number|optional|Dry Blend Mass|Mass of dry blend: the blend is made of different solid additives: the volume is not constant.|(No pattern)|(No format)|UOM:Mass|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CementStages[].CementingFluid.DryBlendMass| |number|optional|Dry Blend Mass|Mass of dry blend: the blend is made of different solid additives: the volume is not constant.|(No pattern)|(No format)|UOM:mass|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CementStages[].CementingFluid.DryBlendDensity| |number|optional|Dry Blend Density|Density of Dry blend.|(No pattern)|(No format)|UOM:mass per volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.CementStages[].CementingFluid.DryBlendMassSack| |number|optional|Dry Blend MassSack|Weight of a sack of dry blend.|(No pattern)|(No format)|UOM:Mass|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CementStages[].CementingFluid.DryBlendMassSack| |number|optional|Dry Blend MassSack|Weight of a sack of dry blend.|(No pattern)|(No format)|UOM:mass|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.CementStages[].CementingFluid.CementAdditives[]_| |_object_|_optional_|_Cement Additive_|_Additives can be added in slurry but also in spacers, washes, mud. Fragment Description: Additives used during a cement job_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.CementStages[].CementingFluid.CementAdditives[].AdditiveName| |string|required|Additive Name|Additive name.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID &rarr; [AdditiveType](../reference-data/AdditiveType.1.0.0.md)| |string|optional|Additive Type ID|Identifier of additive type or Function (Retarder, Viscosifier, Weighting agent).|<code>^[\w\-\.]+:reference-data\-\-AdditiveType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AdditiveType](../reference-data/AdditiveType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

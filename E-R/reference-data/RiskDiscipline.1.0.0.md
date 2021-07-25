@@ -100,18 +100,18 @@ Status: Authoring
 
 |Name|Description|Code|AttributionAuthority|
 |-----|-----|-----|-----|
-|Cementing|Discpline with specific expertise in wellbore cement and cementing operations|CEM|OSDU|
-|Drilling Fluids|Discpline with specific expertise in the fluids used during wellbore construction and interventions|FLUD|OSDU|
-|Formation Evaluation|Discipline with specific expertise in downhole formation measurement, samling and evaluation|EVAL|OSDU|
-|Geology|Discpline with specific expertise in wellbore geology|GEOL|OSDU|
-|Geomatics|Discpline with specific expertise in geomatics|GEOMAT|OSDU|
-|Geomechanics|Discpline with specific expertise in wellbore stability and geomechnics|GEOMECH|OSDU|
-|Legal|Discpline with specific expertise in lagal matters|LEGAL|OSDU|
-|Logistics|Discpline with specific expertise in logistsis|LOGIST|OSDU|
-|Mud Logging|Discpline with specific expertise in surface data logging and rock cuttings sample analysis|MLOG|OSDU|
-|Pore Pressure|Discpline with specific expertise in formation pressures and their management|PP|OSDU|
-|Supply Chain|Discpline with specific expertise in supply chain|SCHAIN|OSDU|
-|Well Placement|Discpline with specific expertise in placement of the wellbore in 3d space and formation measurement/logging while drilling|DIRLWD|OSDU|
+|Cementing|discipline with specific expertise in wellbore cement and cementing operations|CEM|OSDU|
+|Drilling Fluids|discipline with specific expertise in the fluids used during wellbore construction and interventions|FLUID|OSDU|
+|Formation Evaluation|Discipline with specific expertise in downhole formation measurement, sampling and evaluation|EVAL|OSDU|
+|Geology|discipline with specific expertise in wellbore geology|GEOL|OSDU|
+|Geomatics|discipline with specific expertise in geomatics|GEOMAT|OSDU|
+|Geomechanics|discipline with specific expertise in wellbore stability and geomechanics|GEOMECH|OSDU|
+|Legal|discipline with specific expertise in legal matters|LEGAL|OSDU|
+|Logistics|discipline with specific expertise in logistics|LOGIST|OSDU|
+|Mud Logging|discipline with specific expertise in surface data logging and rock cuttings sample analysis|MLOG|OSDU|
+|Pore Pressure|discipline with specific expertise in formation pressures and their management|PP|OSDU|
+|Supply Chain|discipline with specific expertise in supply chain|SCHAIN|OSDU|
+|Well Placement|discipline with specific expertise in placement of the wellbore in 3d space and formation measurement/logging while drilling|DIRLWD|OSDU|
 
 
  

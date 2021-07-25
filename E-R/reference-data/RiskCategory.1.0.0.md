@@ -106,11 +106,11 @@ Status: Authoring
 |Directional Drilling|Use to categorize a risk as related to Directional Drilling with examples being excessive doglegs, well collision …|DirectionalDrilling|WITSML|
 |Equipment Failure|Use to categorize a risk as related to Equipment Failure with examples being BOP events, downhole tool failure …|EquipmentFailure|WITSML|
 |Health Safety and Environment|Use to categorize a risk as related to HSE with examples being personnel, information, environment …|HealthSafetyAndEnvironment|WITSML|
-|Hydraulics|Use to categorize a risk as related to Hydraulics with exampels being poor hole cleaning, drilling fluid stability …|Hyd|WITSML|
+|Hydraulics|Use to categorize a risk as related to Hydraulics with examples being poor hole cleaning, drilling fluid stability …|Hyd|WITSML|
 |Mechanical|Use to categorize a risk as related to Mechanical with examples being stuck pipe, drillstring fatigue, drilling dynamics …|Mech|WITSML|
 |Other|Use to categorize a risk as related to Other with an example being delay due to political unrest|Other|WITSML|
-|Time Related|Use to categorize a risk as Tme related with examples being waiting on resources, waiting on weather …|TimeRelated|WITSML|
-|Wellbore Stability|Use to categorize a risk as related to Wellbore Stability with examples being balloning, breakouts, drilling induced fractures …|WellboreStability|WITSML|
+|Time Related|Use to categorize a risk as Time related with examples being waiting on resources, waiting on weather …|TimeRelated|WITSML|
+|Wellbore Stability|Use to categorize a risk as related to Wellbore Stability with examples being ballooning, breakouts, drilling induced fractures …|WellboreStability|WITSML|
 
 
  

@@ -118,7 +118,7 @@ Status: Authoring
 |Callovian|Age|Phanerozoic_Mesozoic_Jurassic_MiddleJurassic_Callovian|stratigraphy.org|Add|Accepted|
 |Campanian|Age|Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Campanian|stratigraphy.org|Add|Accepted|
 |Capitanian|Age|Phanerozoic_Mesozoic_Permian_Guadalupian_Capitanian|stratigraphy.org|Add|Accepted|
-|Carboniferous |Period|Phanerozoic_Mesozoic_Carboniferous |stratigraphy.org|Add|Accepted|
+|Carboniferous|Period|Phanerozoic_Mesozoic_Carboniferous|stratigraphy.org|Add|Accepted|
 |Carnian|Age|Phanerozoic_Mesozoic_Triassic_UpperTriassic_Carnian|stratigraphy.org|Add|Accepted|
 |Cenomanian|Age|Phanerozoic_Mesozoic_Creataceous_UpperCreataceous_Cenomanian|stratigraphy.org|Add|Accepted|
 |Cenozoic|Era|Phanerozoic_Cenozoic|stratigraphy.org|Add|Accepted|
@@ -167,7 +167,7 @@ Status: Authoring
 |Oxfordian|Age|Phanerozoic_Mesozoic_Jurassic_UpperJurassic_Oxfordian|stratigraphy.org|Add|Accepted|
 |Paleocene|Epoch|Phanerozoic_Cenozoic_Paleogene_Paleocene|stratigraphy.org|Add|Accepted|
 |Paleogene|Period|Phanerozoic_Cenozoic_Paleogene|stratigraphy.org|Add|Accepted|
-|Permian |Period|Phanerozoic_Mesozoic_Permian |stratigraphy.org|Add|Accepted|
+|Permian|Period|Phanerozoic_Mesozoic_Permian|stratigraphy.org|Add|Accepted|
 |Phanerozoic|Eon|Phanerozoic|stratigraphy.org|Add|Accepted|
 |Piacenzian|Age|Phanerozoic_Cenozoic_Neogene_Pliocene_Piacenzian|stratigraphy.org|Add|Accepted|
 |Pleistocene|Epoch|Phanerozoic_Cenozoic_Quaternary_Pleistocene|stratigraphy.org|Add|Accepted|

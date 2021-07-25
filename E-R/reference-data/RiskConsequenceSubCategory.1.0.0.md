@@ -103,7 +103,7 @@ Status: Authoring
 |-----|-----|-----|-----|-----|-----|-----|
 |Asset - 3rd Party|Consequences related to Assets - 3rd Party, with examples of 3rd party: equipment leased from a 3rd party ...|Asset-3rdParty|Well Delivery Schema Group|-|Asset|Accepted|
 |Asset - Computer|Consequences related to Assets - Computer, with examples of computer: laptops, PC&#x27;s ...|Asset-Computer|Well Delivery Schema Group|-|Asset|Accepted|
-|Asset - Equipment|Consequences related to Assets - Equipment, with examples of equipment: facilities, drilling rig surface equipment, BOP&#x27;s …|Asseet-Equipment|Well Delivery Schema Group|-|Asset|Accepted|
+|Asset - Equipment|Consequences related to Assets - Equipment, with examples of equipment: facilities, drilling rig surface equipment, BOP&#x27;s …|Asset-Equipment|Well Delivery Schema Group|-|Asset|Accepted|
 |Asset - Products|Consequences related to Assets - Products, with examples of products: chemicals, drill bits …|Asset-Products|Well Delivery Schema Group|-|Asset|Accepted|
 |Automotive Heavy|Consequences related to Automotive Heavy, defined as vehicles weighing greater than 3.5 - 7 tonnes|AutomotiveHeavy|Well Delivery Schema Group|-|HealthAndSafety|Accepted|
 |Automotive Light|Consequences related to Automotive Light, defined as vehicles weighing less than 3.5 - 7 tonnes|AutomotiveLight|Well Delivery Schema Group|-|HealthAndSafety|Accepted|
@@ -128,8 +128,8 @@ Status: Authoring
 |NPT 3rd Party|Consequences related to NPT 3rd Party, with an example being financial loss associated with Non-Productive Time during operations|NPT3rdParty|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
 |NPT Client|Consequences related to NPT Client, with an example being financial loss associated with Non-Productive Time during operations|NPTClient|Well Delivery Schema Group|-|BusinessAndReputation|Accepted|
 |NPT Schlumberger|Consequences related to NPT Schlumberger, with an example being financial loss associated with Non-Productive Time during operations|NPTSchlumberger|Well Delivery Schema Group|GROUP: Not required. Covered by &#x27;NPT 3rd Party&#x27;|BusinessAndReputation|Rejected|
-|No immediate consequence|-|Production shutdown (oil and/or gas system)|-|-|-|Rejected|
-|Other|-|Reduced export/loading|-|-|-|Rejected|
+|No immediate consequence|-|NoImmediateConsequence|-|-|-|Rejected|
+|Other|-|Other|-|-|-|Rejected|
 |Personnel Injury|Consequences related to Personnel Injury, with examples being; time away from work, ability to perform a restricted scope of work|PersonnelInjury|Well Delivery Schema Group|-|HealthAndSafety|Accepted|
 |Personnel Non-Occupational Illness|Consequences related to Personnel Non-Occupational Illness, with examples being; heart disease, diabetes …|PersonnelNon-OccupationalIllness|Well Delivery Schema Group|-|HealthAndSafety|Accepted|
 |Personnel Occupational Illness|Consequences related to Personnel Occupational Illness, with examples being; skin or respiratory irritation from exposure to chemicals …|PersonnelOccupationalIllness|Well Delivery Schema Group|-|HealthAndSafety|Accepted|

@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # RiskSubCategory [Status: Accepted]
-Proposed reference values: gas kick, shallow water influx, other influx or kicks, loss circulation, poor hole cleaning, good hole cleaning at high ROP, high mud weight, special additives needed, gumbo problems, high ECD - rheology related, excessive circulation, performing a kill, mud weight change, excessive pipe cement scaling, pit gain or loss, mud stability problems, shallow gas flow, twist off, stuck pipe, wireline stuck in hole, stick and slip, vibration - axial, vibration - torsional, vibration - transverse, vibration unknown or rough drilling, uneven wear of BHA, uneven wear of drillstring, excessive torque, excessive drag, reaming greater than 2 hours, washouts, tight hole or overPull, failed inspections or fatigue wear, mechanical, drilling greater than 1000 feet/day, drilling greater than 2000 feet/day, drilling less than 20 feet/day, trips greater than 24 hours, excessive time for BHA makeup, waiting on decisions, waiting on weather, waiting on tools, sloughing or packoffs, ballooning, fracture problems, unstable zones, formation integrity test, leak-off test, tectonics, pore pressure, breakouts, bed parallel, wellbore stability, excessive doglegs, sidetrack, BHA change for directional, wrong total flow area, well collision - actual, well collision - technical, geosteering, abnormal tendency changes, resurveying, in-field referencing (IFR) actions, bit or BHA performance, drilling optimization, bit balling, lost cones or broken cutters, excessive bit wear or gauge, low rate of bit penetration, high rate of bit penetration, downhole tool, surface system, motor or rotary steerable system failure, topdrive failure, hoisting equipment failure, circulating equipment failure, electrical system failure, blow out preventer events, surface instrumentation problems, rig communications, completion equipment failure, miscellaneous rig equipment, tool or equipment failure, squeeze jobs, casing surge losses, stuck casing or completion, shoe failures, early cement setup, casing collapse, milling, excessive casing wear or cuttings, excessive formation damage or skin, casing rotation or reciprocation rqd, broaching, completion or casing, stratigraphy, fishing, junk in hole, delay due to political unrest, rig move, gas hydrates, pending analysis, riser disconnect, other, personnel, environmental, automotive, asset, information, time, HSE
+Proposed reference values: gas kick, shallow water influx, other influx or kicks, loss circulation, poor hole cleaning, good hole cleaning at high ROP, high mud weight, special additives needed, gumbo problems, high ECD - rheology related, excessive circulation, performing a kill, mud weight change, excessive pipe cement scaling, pit gain or loss, mud stability problems, shallow gas flow, twist off, stuck pipe, wireline stuck in hole, stick and slip, vibration - axial, vibration - torsional, vibration - transverse, vibration unknown or rough drilling, uneven wear of BHA, uneven wear of drillstring, excessive torque, excessive drag, reaming greater than 2 hours, washouts, tight hole or overPull, failed inspections or fatigue wear, mechanical, drilling greater than 1000 feet/day, drilling greater than 2000 feet/day, drilling less than 20 feet/day, trips greater than 24 hours, excessive time for BHA makeup, waiting on decisions, waiting on weather, waiting on tools, sloughing or packoffs, ballooning, fracture problems, unstable zones, formation integrity test, leak-off test, tectonics, pore pressure, breakouts, bed parallel, wellbore stability, excessive doglegs, sidetrack, BHA change for directional, wrong total flow area, well collision - actual, well collision - technical, geosteering, abnormal tendency changes, resurveying, in-field referencing (IFR) actions, bit or BHA performance, drilling optimization, bit balling, lost cones or broken cutters, excessive bit wear or gauge, low rate of bit penetration, high rate of bit penetration, downhole tool, surface system, motor or rotary steerable system failure, topdrive failure, hoisting equipment failure, circulating equipment failure, electrical system failure, blow out preventer events, surface instrumentation problems, rig communications, completion equipment failure, miscellaneous rig equipment, tool or equipment failure, squeeze jobs, casing surge losses, stuck casing or completion, shoe failures, early cement setup, casing collapse, milling, excessive casing wear or cuttings, excessive formation damage or skin, casing rotation or reciprocation required, broaching, completion or casing, stratigraphy, fishing, junk in hole, delay due to political unrest, rig move, gas hydrates, pending analysis, riser disconnect, other, personnel, environmental, automotive, asset, information, time, HSE
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskSubCategory:1.0.0`
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
@@ -113,7 +113,7 @@ Status: Authoring
 |Breakouts|Use to categorize a risk as related to breakouts|Breakouts|WITSML|
 |Broaching|Use to categorize a risk as related to broaching|Broaching|WITSML|
 |Casing Collapse|Use to categorize a risk as related to casing collapse|CasingCollapse|WITSML|
-|Casing Rotation Or Reciprocation Rqd|Use to categorize a risk as related to casing rotation or reciprocation rqd|CasingRotationOrReciprocationRqd|WITSML|
+|Casing Rotation Or Reciprocation Required|Use to categorize a risk as related to casing rotation or reciprocation required.|CasingRotationOrReciprocationRequired|WITSML|
 |Casing Surge Losses|Use to categorize a risk as related to casing surge losses|CasingSurgeLosses|WITSML|
 |Circulating Equipment Failure|Use to categorize a risk as related to circulating equipment failure|CirculatingEquipmentFailure|WITSML|
 |Completion Equipment Failure|Use to categorize a risk as related to completion equipment failure|CompletionEquipmentFailure|WITSML|
@@ -141,7 +141,7 @@ Status: Authoring
 |Formation Integrity Test|Use to categorize a risk as related to formation integrity test|FormationIntegrityTest|WITSML|
 |Fracture Problems|Use to categorize a risk as related to fracture problems|FractureProblems|WITSML|
 |Gas Hydrates|Use to categorize a risk as related to gas hydrates|GasHydrates|WITSML|
-|Gas Kick|Use to categorize a risk as related to the occurance of a gas kick|GasKick|WITSML|
+|Gas Kick|Use to categorize a risk as related to the occurrence of a gas kick|GasKick|WITSML|
 |Geosteering|Use to categorize a risk as related to geosteering|Geosteering|WITSML|
 |Good Hole Cleaning At High Rop|Use to categorize a risk as related to good hole cleaning at high ROP|GoodHoleCleaningAtHighRop|WITSML|
 |Gumbo Problems|Use to categorize a risk as related to gumbo problems|GumboProblems|WITSML|
@@ -154,7 +154,7 @@ Status: Authoring
 |Information|Use to categorize a risk as related to information|Information|WITSML|
 |Junk In Hole|Use to categorize a risk as related to junk in hole|JunkInHole|WITSML|
 |Leak-Off Test|Use to categorize a risk as related to leak-off test|Leak-OffTest|WITSML|
-|Loss Circulation|Use to categorize a risk as related to the occurance of lost circulation|LossCirculation|WITSML|
+|Loss Circulation|Use to categorize a risk as related to the occurrence of lost circulation|LossCirculation|WITSML|
 |Lost Cones Or Broken Cutters|Use to categorize a risk as related to lost cones or broken cutters|LostConesOrBrokenCutters|WITSML|
 |Low Rate Of Bit Penetration|Use to categorize a risk as related to low rate of bit penetration|LowRateOfBitPenetration|WITSML|
 |Mechanical|Use to categorize a risk as related to mechanical|Mechanical|WITSML|
@@ -163,13 +163,13 @@ Status: Authoring
 |Motor Or Rotary Steerable System Failure|Use to categorize a risk as related to motor or rotary steerable system failure|MotorOrRotarySteerableSystemFailure|WITSML|
 |Mud Stability Problems|Use to categorize a risk as related to mud stability problems|MudStabilityProblems|WITSML|
 |Mud Weight Change|Use to categorize a risk as related to mud weight change|MudWeightChange|WITSML|
-|Other Influx Or Kicks|Use to categorize a risk as related to the occurance of other influx or kicks|OtherInfluxOrKicks|WITSML|
+|Other Influx Or Kicks|Use to categorize a risk as related to the occurrence of other influx or kicks|OtherInfluxOrKicks|WITSML|
 |Other|Use to categorize a risk as related to other|Other|WITSML|
 |Pending Analysis|Use to categorize a risk as related to pending analysis|PendingAnalysis|WITSML|
 |Performing A Kill|Use to categorize a risk as related to performing a well kill|PerformingAKill|WITSML|
 |Personnel|Use to categorize a risk as related to personnel|Personnel|WITSML|
 |Pit Gain Or Loss|Use to categorize a risk as related to pit gain or loss|PitGainOrLoss|WITSML|
-|Poor Hole Cleaning|Use to categorize a risk as related to the occurance of poor hole cleaning|PoorHoleCleaning|WITSML|
+|Poor Hole Cleaning|Use to categorize a risk as related to the occurrence of poor hole cleaning|PoorHoleCleaning|WITSML|
 |Pore Pressure|Use to categorize a risk as related to pore pressure|PorePressure|WITSML|
 |Reaming Greater Than 2 Hours|Use to categorize a risk as related to reaming greater than 2 hours|ReamingGreaterThan2Hours|WITSML|
 |Resurveying|Use to categorize a risk as related to resurveying|Resurveying|WITSML|
@@ -177,7 +177,7 @@ Status: Authoring
 |Rig Move|Use to categorize a risk as related to rig move|RigMove|WITSML|
 |Riser Disconnect|Use to categorize a risk as related to riser disconnect|RiserDisconnect|WITSML|
 |Shallow Gas Flow|Use to categorize a risk as related to shallow gas flow|ShallowGasFlow|WITSML|
-|Shallow Water Influx|Use to categorize a risk as related to the occurance of a shallow water influx|ShallowWaterInflux|WITSML|
+|Shallow Water Influx|Use to categorize a risk as related to the occurrence of a shallow water influx|ShallowWaterInflux|WITSML|
 |Shoe Failures|Use to categorize a risk as related to shoe failures|ShoeFailures|WITSML|
 |Sidetrack|Use to categorize a risk as related to sidetrack|Sidetrack|WITSML|
 |Sloughing Or Packoffs|Use to categorize a risk as related to sloughing or packoffs|SloughingOrPackoffs|WITSML|
