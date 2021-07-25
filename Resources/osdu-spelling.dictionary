@@ -469,6 +469,7 @@ anhy
 anhydavg
 anhydavgbsmp
 anhydrite
+anhydrites
 anhydritic
 anis
 anisian
@@ -594,6 +595,7 @@ ardr
 aresacqtm
 arev
 argentime
+argillaceous
 arhf
 ariary
 arip
@@ -1378,6 +1380,7 @@ bufi
 bujqc
 bulkley
 bullnose
+bundstone
 bupr
 buqc
 burdigalian
@@ -1973,6 +1976,7 @@ clamper
 clastic
 clausius
 clayey
+claystone
 clb
 clbm
 clc
@@ -1997,6 +2001,7 @@ cltm
 cltp
 cltw
 clv
+cly
 cm
 cmag
 cmamp
@@ -2410,6 +2415,7 @@ csgp
 csgr
 csgt
 csgw
+csh
 cshk
 csho
 csic
@@ -3170,7 +3176,9 @@ dogt
 dogx
 dohd
 dohm
+dolerite
 doli
+dolomitic
 dolomitization
 donm
 dopk
@@ -4129,9 +4137,12 @@ eustatius
 eut
 evaltpmpvol
 evap
+evaporites
 evaporitic
 eventd
 eventu
+evg
+evh
 evlv
 evnt
 evr
@@ -4678,6 +4689,7 @@ formpres
 formprqual
 formprsrc
 fortunian
+fossiliferous
 fourrier
 fowr
 fp
@@ -5155,6 +5167,7 @@ gncb
 gncbf
 gncbn
 gncr
+gneiss
 gnf
 gnmn
 gnmx
@@ -5207,6 +5220,7 @@ gradm
 gradmode
 gradx
 grafm
+grainstone
 gral
 gralfm
 gralm
@@ -5270,6 +5284,7 @@ grdsurf
 grenadines
 grep
 grext
+greywacke
 grez
 grf
 grfc
@@ -5324,6 +5339,7 @@ grtu
 grtx
 gru
 grup
+grv
 grw
 grx
 grz
@@ -6789,6 +6805,7 @@ liax
 liberia
 liechtenstein
 lightintqlty
+lignite
 lilangeni
 lild
 limfb
@@ -6984,6 +7001,7 @@ lsdisc
 lsdr
 lsdt
 lsdtf
+lsf
 lsfr
 lsfreq
 lsgt
@@ -6991,6 +7009,7 @@ lshv
 lshx
 lsin
 lsl
+lsm
 lsn
 lsni
 lsnr
@@ -7011,8 +7030,10 @@ lspuls
 lsr
 lsrh
 lsrr
+lss
 lssp
 lssr
+lst
 lstc
 lstmp
 lsw
@@ -7204,6 +7225,7 @@ mdp
 mdqr
 mdr
 mdsb
+mdst
 mdsu
 mdt
 mdtf
@@ -7317,6 +7339,7 @@ mhvs
 mhyd
 miax
 mibyte
+micritic
 microampere
 microcline
 microcoulomb
@@ -7596,6 +7619,7 @@ mril
 mrilsid
 mrin
 mrk
+mrl
 mrm
 mrms
 mrod
@@ -7744,6 +7768,7 @@ mudlogging
 mudmotor
 mudpump
 mudrock
+mudstone
 mudw
 mudwgt
 mue
@@ -8465,6 +8490,7 @@ onlapping
 onv
 onver
 onvo
+ooilitic
 opb
 openxmlformats
 opg
@@ -8582,6 +8608,7 @@ pabp
 packerless
 packoff
 packoffs
+packstone
 pacp
 padb
 padc
@@ -10156,6 +10183,7 @@ radcen
 radi
 radially
 radians
+radiolarite
 radionuclide
 radmon
 radn
@@ -11805,6 +11833,7 @@ shaleres
 shaly
 sharc
 shc
+shd
 shdr
 shdt
 shdw
@@ -11847,8 +11876,11 @@ shpr
 shr
 shrc
 shrp
+shs
 shsa
 shsc
+shsi
+shsl
 shsp
 sht
 shtm
@@ -11902,7 +11934,9 @@ sigzse
 siha
 sii
 siir
+silestone
 sili
+silicious
 silu
 silv
 sincl
@@ -11958,7 +11992,9 @@ slsi
 slsp
 slspq
 slsr
+slst
 slsu
+slt
 slti
 sltm
 slv
@@ -12094,6 +12130,7 @@ spacecount
 spagw
 spap
 sparc
+sparitic
 sparsity
 spartek
 spatnu
@@ -12365,6 +12402,8 @@ ssdr
 ssdt
 ssdtf
 sseed
+ssf
+ssfo
 ssfrq
 ssg
 ssga
@@ -12379,6 +12418,7 @@ ssl
 sslipdx
 sslo
 sslt
+ssm
 ssmn
 ssmp
 ssmptim
@@ -12402,6 +12442,7 @@ ssptim
 ssr
 ssrh
 ssrr
+sss
 sssp
 ssspm
 sssv
@@ -12705,6 +12746,7 @@ sxur
 sxwi
 sylv
 sylvinite
+sylvite
 symmetrized
 synorogenic
 synthethic
@@ -14141,6 +14183,7 @@ vz
 w
 wagm
 wagn
+wakstone
 walb
 walkaway
 wangen
