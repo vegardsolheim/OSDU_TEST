@@ -22,10 +22,10 @@
       },
       "data": {
         "Name": "Hydraulics",
-        "Description": "Use to categorize a risk as related to Hydraulics with exampels being poor hole cleaning, drilling fluid stability \u2026",
+        "Description": "Use to categorize a risk as related to Hydraulics with examples being poor hole cleaning, drilling fluid stability \u2026",
         "Code": "Hyd",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c055fc9."
       }
     },
     {
@@ -76,10 +76,10 @@
       },
       "data": {
         "Name": "Time Related",
-        "Description": "Use to categorize a risk as Tme related with examples being waiting on resources, waiting on weather \u2026",
+        "Description": "Use to categorize a risk as Time related with examples being waiting on resources, waiting on weather \u2026",
         "Code": "TimeRelated",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c055fc9."
       }
     },
     {
@@ -103,10 +103,10 @@
       },
       "data": {
         "Name": "Wellbore Stability",
-        "Description": "Use to categorize a risk as related to Wellbore Stability with examples being balloning, breakouts, drilling induced fractures \u2026",
+        "Description": "Use to categorize a risk as related to Wellbore Stability with examples being ballooning, breakouts, drilling induced fractures \u2026",
         "Code": "WellboreStability",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c055fc9."
       }
     },
     {

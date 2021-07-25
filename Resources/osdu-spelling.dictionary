@@ -3206,6 +3206,7 @@ dmb
 dmc
 dmcd
 dmea
+dmf
 dmg
 dmgb
 dmgt
@@ -4736,6 +4737,7 @@ fluidtmp
 fluidtmpdf
 fluorapatite
 fluorite
+flushby
 flushstring
 flvolcorr
 flwi
@@ -7016,6 +7018,8 @@ lithof
 lithofacies
 litholog
 lithologic
+lithological
+lithologically
 lithology
 lithorop
 lithoset
@@ -7320,6 +7324,7 @@ manat
 mandrel
 mantissa
 mapflo
+mappable
 markdown
 marq
 marquardt
@@ -7891,6 +7896,7 @@ msec
 msf
 msfc
 msfd
+msfit
 msfl
 msfn
 msfo
@@ -8786,6 +8792,7 @@ osps
 ossw
 ostm
 otho
+othr
 otl
 otlr
 otor
@@ -9139,6 +9146,7 @@ pfms
 pfn
 pfo
 pfpg
+pfpt
 pfra
 pfre
 pfrq
@@ -11081,6 +11089,7 @@ rigdownslickline
 rigdownwireline
 righeave
 riginstrumentationcalibration
+rigless
 rigmoverouteassessment
 rigrelease
 rigup
@@ -13552,6 +13561,7 @@ tlgt
 tlgtc
 tlgtcf
 tll
+tlp
 tlps
 tlr
 tlst
