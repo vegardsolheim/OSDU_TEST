@@ -84,17 +84,17 @@ The observed wave mode type in this trace data set (P, Sv, etc).
 
 # Reference Values for SeismicWaveType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|P-Sh|Indicates that the seismic waves correspond to a mix of Pressure and Horizontal Shear waves|PSh|
-|P-Sv|Indicates that the seismic waves correspond to a mix of Pressure and Vertical Shear waves|PSv|
-|P|Indicates that the seismic waves correspond to Pressure or Primary waves|P|
-|Sh|Indicates that the seismic waves correspond to Horizontal Shear waves|Sh|
-|Sv|Indicates that the seismic waves correspond to Vertical Shear waves|Sv|
+|`id` with prefix `namespace:reference-data--SeismicWaveType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|PSh|P-Sh|Indicates that the seismic waves correspond to a mix of Pressure and Horizontal Shear waves|PSh|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|
+|PSv|P-Sv|Indicates that the seismic waves correspond to a mix of Pressure and Vertical Shear waves|PSv|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|
+|P|P|Indicates that the seismic waves correspond to Pressure or Primary waves|P|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|
+|Sh|Sh|Indicates that the seismic waves correspond to Horizontal Shear waves|Sh|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|
+|Sv|Sv|Indicates that the seismic waves correspond to Vertical Shear waves|Sv|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

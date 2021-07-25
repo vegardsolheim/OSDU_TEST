@@ -84,21 +84,21 @@ Name describing the statistic represented by the velocity model such as RMS, Ave
 
 # Reference Values for VelocityType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Apparent|Indicates that the Velocity type is an Apparent velocity|Apparent|
-|Average|Indicates that the Velocity type is an Average velocity|Average|
-|Dix|Indicates that the Velocity has been computed using Dix formula|Dix|
-|Instantaneous|Indicates that the Velocity type is an Instantaneous  velocity|Instantaneous|
-|Interval|Indicates that the Velocity type is an Interval velocity|Interval|
-|Migration|Indicates that the Velocity type is a Migration velocity|Migration|
-|NMO|Indicates that the Velocity type is a Normal Moveout velocity|NMO|
-|RMS|Indicates that the Velocity type is a Root Mean Square velocity|RMS|
-|Stacking|Indicates that the Velocity type is a Stacking velocity|Stacking|
+|`id` with prefix `namespace:reference-data--VelocityType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|Apparent|Apparent|Indicates that the Velocity type is an Apparent velocity|Apparent|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|
+|Average|Average|Indicates that the Velocity type is an Average velocity|Average|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|
+|Dix|Dix|Indicates that the Velocity has been computed using Dix formula|Dix|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|
+|Instantaneous|Instantaneous|Indicates that the Velocity type is an Instantaneous  velocity|Instantaneous|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|
+|Interval|Interval|Indicates that the Velocity type is an Interval velocity|Interval|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|
+|Migration|Migration|Indicates that the Velocity type is a Migration velocity|Migration|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|
+|NMO|NMO|Indicates that the Velocity type is a Normal Moveout velocity|NMO|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|
+|RMS|RMS|Indicates that the Velocity type is a Root Mean Square velocity|RMS|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|
+|Stacking|Stacking|Indicates that the Velocity type is a Stacking velocity|Stacking|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

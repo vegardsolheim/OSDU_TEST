@@ -84,19 +84,19 @@ Describes what main process or workflow manipulated the data before arriving at 
 
 # Reference Values for SeismicProcessingStageType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Field|Indicates that the Seismic processing is at the Field stage|Field|
-|Inversion|Indicates that the Seismic processing is at the Inversion stage|Inversion|
-|Migration|Indicates that the Seismic processing is at the Migration stage|Migration|
-|Modeling Result|Indicates that the Seismic processing is at the Modeling Result stage|ModelingResult|
-|Phase Rotation|Indicates that the Seismic processing is at the Phase Rotation stage|PhaseRotation|
-|Stack|Indicates that the Seismic processing is at the Stack stage|Stack|
-|Synthetic Model|Indicates that the Seismic processing is at the Synthetic modeling stage|SyntheticModel|
+|`id` with prefix `namespace:reference-data--SeismicProcessingStageType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|Field|Field|Indicates that the Seismic processing is at the Field stage|Field|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
+|Inversion|Inversion|Indicates that the Seismic processing is at the Inversion stage|Inversion|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
+|Migration|Migration|Indicates that the Seismic processing is at the Migration stage|Migration|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
+|ModelingResult|Modeling Result|Indicates that the Seismic processing is at the Modeling Result stage|ModelingResult|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
+|PhaseRotation|Phase Rotation|Indicates that the Seismic processing is at the Phase Rotation stage|PhaseRotation|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
+|Stack|Stack|Indicates that the Seismic processing is at the Stack stage|Stack|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
+|SyntheticModel|Synthetic Model|Indicates that the Seismic processing is at the Synthetic modeling stage|SyntheticModel|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

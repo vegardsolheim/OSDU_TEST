@@ -106,14 +106,14 @@ Used to describe the type of parameters.
 
 # Reference Values for ParameterType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Permit Number|Permit Number|PermitNumber|OSDU|
-|Slot Name|Slot Name|SlotName|OSDU|
+|`id` with prefix `namespace:reference-data--ParameterType:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|PermitNumber|Permit Number|Permit Number|PermitNumber|OSDU|Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|SlotName|Slot Name|Slot Name|SlotName|OSDU|Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

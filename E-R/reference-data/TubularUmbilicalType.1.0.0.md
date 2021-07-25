@@ -84,14 +84,14 @@ Used to describe the type of tubular umbilical.
 
 # Reference Values for TubularUmbilicalType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Code|
-|-----|-----|
-|Bottom to Top|BottomToTop|
-|Top to Bottom|TopToBottom|
+|`id` with prefix `namespace:reference-data--TubularUmbilicalType:`|Name|Code|Source|
+|-----|-----|-----|-----|
+|BottomToTop|Bottom to Top|BottomToTop|Workbook Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA c1d72417.|
+|TopToBottom|Top to Bottom|TopToBottom|Workbook Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
