@@ -545,6 +545,7 @@ apl
 aplc
 aplu
 aplw
+applicability
 apportionment
 apqg
 apqj
@@ -3143,6 +3144,7 @@ dipq
 dipr
 dipshape
 diptype
+dirlwd
 disconformity
 disconnectkillchokelines
 discretisation
@@ -5192,8 +5194,11 @@ geogcs
 geogmich
 geogram
 geogtran
+geol
 geomag
+geomat
 geomatics
+geomech
 geomechanical
 geomechanics
 geomechnanics
@@ -7109,6 +7114,7 @@ lofok
 lofst
 loga
 logcovariances
+logist
 logm
 logmeans
 lognames
@@ -7667,6 +7673,7 @@ mllt
 mlm
 mlmi
 mlmn
+mlog
 mlp
 mlr
 mlrm
@@ -11943,6 +11950,7 @@ scd
 scdc
 scdd
 sch
+schain
 schemas
 schi
 schl
