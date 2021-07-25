@@ -28,7 +28,8 @@
             }
           ]
         }
-      }
+      },
+      "title": "AbstractUnstructuredColumnLayerGridRepresentation"
     }
   ],
   "x-osdu-inheriting-from-kind": []

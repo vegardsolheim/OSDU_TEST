@@ -94,7 +94,8 @@
             "K"
           ]
         }
-      }
+      },
+      "title": "AbstractColumnLayerGridRepresentation"
     }
   ],
   "x-osdu-inheriting-from-kind": []

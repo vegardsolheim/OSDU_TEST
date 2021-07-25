@@ -46,7 +46,7 @@
 |&rarr; [`osdu:wks:AbstractGeologicUnitInterpretation:1.0.0`](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractGridRepresentation:1.0.0`](../abstract/AbstractGridRepresentation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractIjkGridRepresentation:1.0.0`](../abstract/AbstractIjkGridRepresentation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:AbstractInterpretation:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractInterpretation:1.0.0`](../abstract/AbstractInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractLegalParentList:1.0.0`](../abstract/AbstractLegalParentList.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractLegalTags:1.0.0`](../abstract/AbstractLegalTags.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractMaster:1.0.0`](../abstract/AbstractMaster.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -501,7 +501,7 @@
 |&rarr; [`osdu:wks:AbstractGeologicUnitInterpretation:1.0.0`](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractGridRepresentation:1.0.0`](../abstract/AbstractGridRepresentation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractIjkGridRepresentation:1.0.0`](../abstract/AbstractIjkGridRepresentation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:AbstractInterpretation:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractInterpretation:1.0.0`](../abstract/AbstractInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractProjectActivity:1.0.0`](../abstract/AbstractProjectActivity.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractPropertyType:1.0.0`](../abstract/AbstractPropertyType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractReferencePropertyType:1.0.0`](../abstract/AbstractReferencePropertyType.1.0.0.md)|**New schema**|DEVELOPMENT|-|

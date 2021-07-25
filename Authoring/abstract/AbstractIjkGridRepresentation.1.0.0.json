@@ -36,7 +36,8 @@
           "description": "TRUE if the grid is periodic in J, i.e., has the topology of a complete 360 degree circle.",
           "example": "False"
         }
-      }
+      },
+      "title": "AbstractIjkGridRepresentation"
     }
   ]
 }

@@ -30,7 +30,8 @@
           "example": "namespace:reference-data--CellShapeType:Polyhedral:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CellShapeType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
-      }
+      },
+      "title": "AbstractUnstructuredGridRepresentation"
     }
   ]
 }

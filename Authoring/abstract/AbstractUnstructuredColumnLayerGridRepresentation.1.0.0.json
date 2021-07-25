@@ -20,7 +20,8 @@
           "example": "namespace:reference-data--ColumnShapeType:Polygonal:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ColumnShapeType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
-      }
+      },
+      "title": "AbstractUnstructuredColumnLayerGridRepresentation"
     }
   ]
 }

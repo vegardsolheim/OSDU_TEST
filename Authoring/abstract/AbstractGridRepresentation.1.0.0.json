@@ -97,7 +97,8 @@
           "description": "Indicate that the grid has no geometry. It is common when one wants a grid only as a collection of cell connections (i.e. pipe network).",
           "example": "False"
         }
-      }
+      },
+      "title": "AbstractGridRepresentation"
     }
   ]
 }
