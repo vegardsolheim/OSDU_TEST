@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--PlannedCementJob:1.0.0",
   "title": "PlannedCementJob",
-  "description": "A single cement job description for plannification purpose",
+  "description": "A single cement job description for the purpose of planning.",
   "type": "object",
   "properties": {
     "id": {
@@ -319,9 +319,9 @@
                         "title": "Fluid Index",
                         "description": "Fluid Index: 1: first fluid pumped (=original mud), \n\t\t\t\t\t(last-1)=Tail cement, last= displacement mud"
                       },
-                      "DescFluid": {
+                      "FluidDescription": {
                         "type": "string",
-                        "title": "Desc Fluid",
+                        "title": "Fluid Description",
                         "description": "Fluid description."
                       },
                       "Purpose": {
@@ -362,7 +362,7 @@
                         "type": "number",
                         "title": "Ratio Mix Water",
                         "description": "Mix Water Ratio.",
-                        "x-osdu-frame-of-reference": "UOM:Dimensionless"
+                        "x-osdu-frame-of-reference": "UOM:dimensionless"
                       },
                       "FluidVolume": {
                         "type": "number",
@@ -457,13 +457,13 @@
                         "type": "number",
                         "title": "N",
                         "description": "Power Law index (Power Law and HB).",
-                        "x-osdu-frame-of-reference": "UOM:Dimensionless"
+                        "x-osdu-frame-of-reference": "UOM:dimensionless"
                       },
                       "K": {
                         "type": "number",
                         "title": "K",
                         "description": "Consistency index (Power Law and HB).",
-                        "x-osdu-frame-of-reference": "UOM:Dimensionless"
+                        "x-osdu-frame-of-reference": "UOM:dimensionless"
                       },
                       "Gel10SecReading": {
                         "type": "number",
@@ -526,7 +526,7 @@
                         "type": "number",
                         "title": "Dry Blend Mass",
                         "description": "Mass of dry blend: the blend is made of different solid additives: the volume is not constant.",
-                        "x-osdu-frame-of-reference": "UOM:Mass"
+                        "x-osdu-frame-of-reference": "UOM:mass"
                       },
                       "DryBlendDensity": {
                         "type": "number",
@@ -538,7 +538,7 @@
                         "type": "number",
                         "title": "Dry Blend MassSack",
                         "description": "Weight of a sack of dry blend.",
-                        "x-osdu-frame-of-reference": "UOM:Mass"
+                        "x-osdu-frame-of-reference": "UOM:mass"
                       },
                       "CementAdditives": {
                         "type": "array",

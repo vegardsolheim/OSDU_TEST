@@ -191,9 +191,9 @@
               "title": "Test Description",
               "description": "Description or summary text."
             },
-            "OperationalProcedureDesc": {
+            "OperationalProcedureDescription": {
               "type": "string",
-              "title": "Operational Procedure Desc",
+              "title": "Operational Procedure Description",
               "description": "Textual description of the operational procedure and decision points"
             },
             "TestSteps": {
@@ -369,7 +369,7 @@
                   "ComponentVolumesTestSystem": {
                     "type": "array",
                     "title": "Component Volumes Test System",
-                    "description": "A list of systems and their volumes (type: tbc)",
+                    "description": "A list of systems and their volumes.",
                     "items": {
                       "type": "object",
                       "title": "Component Volumes Test System",
@@ -395,7 +395,7 @@
                   "ExpectedVolumesPumped": {
                     "type": "array",
                     "title": "Expected Volumes Pumped",
-                    "description": "A list of pressures and the expected volume pumped at the given pressure (type: tbc)",
+                    "description": "A list of pressures and the expected volume pumped at the given pressure.",
                     "items": {
                       "type": "object",
                       "title": "Expected Volume",
@@ -446,7 +446,7 @@
                   "ExpectedVolumesBledBack": {
                     "type": "array",
                     "title": "Expected Volumes BledBack",
-                    "description": "A list of pressures and the expected volume bled back at the given pressure (type: tbc)",
+                    "description": "A list of pressures and the expected volume bled back at the given pressure.",
                     "items": {
                       "type": "object",
                       "title": "Expected Volume",
@@ -497,7 +497,7 @@
                   "TestFluids": {
                     "type": "array",
                     "title": "Test Fluids",
-                    "description": "A list of test fluids and their properties (type: tbc)",
+                    "description": "A list of test fluids and their properties.",
                     "items": {
                       "type": "object",
                       "title": "Test Fluid",

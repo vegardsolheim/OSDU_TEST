@@ -205,7 +205,7 @@
                   "ProductiveTimeStatistics": {
                     "type": "array",
                     "title": "Productive Time Statistics",
-                    "description": "Statistics that define the expected productivity time of this activity",
+                    "description": "Statistics that define the expected productivity time of this activity_x000D_",
                     "items": {
                       "type": "object",
                       "title": "Statistics",
@@ -312,7 +312,7 @@
                   "ObjectReferenceIDs": {
                     "type": "array",
                     "title": "Object Reference IDs",
-                    "description": "Reference to objects that is defined within the context of a wellbore. The WITSML 1.4.1 standard has only one objectreference, but a risk may related with multiple objects.",
+                    "description": "Reference to objects that is defined within the context of a wellbore. The WITSML 1.4.1 standard has only one object reference, but a risk may related with multiple objects.",
                     "items": {
                       "type": "string"
                     }
