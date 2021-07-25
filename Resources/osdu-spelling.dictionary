@@ -25,6 +25,7 @@ aafwcv
 aag
 aai
 aaifd
+aalenian
 aan
 aanalyzer
 aancr
@@ -207,6 +208,7 @@ aefl
 aehf
 aemd
 aemf
+aeronian
 aers
 aes
 afa
@@ -367,6 +369,7 @@ airb
 airk
 alat
 albi
+albian
 albite
 alhi
 alhix
@@ -468,6 +471,7 @@ anhydavgbsmp
 anhydrite
 anhydritic
 anis
+anisian
 aniso
 anisotropic
 anisotropy
@@ -551,6 +555,7 @@ apress
 aprs
 apsc
 apsw
+aptian
 apuw
 apwd
 apwr
@@ -576,12 +581,14 @@ aqtd
 aqtf
 aqti
 aqtm
+aquitanian
 arad
 arads
 aragonite
 arat
 arb
 arbsmp
+archean
 arctan
 ardr
 aresacqtm
@@ -616,6 +623,7 @@ arta
 artas
 artb
 artbs
+artinskian
 artk
 artm
 aruban
@@ -686,6 +694,7 @@ asqti
 asr
 asre
 assca
+asselian
 assfi
 assignee
 assignor
@@ -971,21 +980,26 @@ badhole
 badl
 baf
 bahraini
+bajocian
 bakcground
 bakken
 bandpass
 barbuda
 barite
+barremian
 barthélemy
+bartonian
 barycenter
 barytine
 baselap
 baseplate
 baserho
+bashkirian
 basicity
 basp
 bata
 batb
+bathonian
 batm
 batv
 baud
@@ -1077,6 +1091,7 @@ beb
 becquerel
 beggs
 bermudian
+berriasian
 bestfit
 bf
 bfa
@@ -1365,6 +1380,7 @@ bulkley
 bullnose
 bupr
 buqc
+burdigalian
 burkina
 burundi
 butanes
@@ -1426,6 +1442,7 @@ calib
 calibrator
 califlag
 callf
+callovian
 calmu
 calorific
 calpdc
@@ -1442,7 +1459,9 @@ caluf
 calw
 calx
 caly
+calymmian
 calyv
+campanian
 candela
 canp
 caop
@@ -1450,10 +1469,12 @@ capac
 capacintance
 capacitive
 capc
+capitanian
 capla
 caplacanada
 carbonates
 cardinality
+carnian
 caseid
 caseod
 casethink
@@ -1721,6 +1742,8 @@ cemr
 cemt
 cenelec
 cenfrq
+cenomanian
+cenozoic
 centang
 centesimal
 centiampere
@@ -1841,7 +1864,9 @@ chanacustsrc
 chanbcol
 chanbcust
 chanbcustsrc
+changhsingian
 chanselmode
+chattian
 chbf
 chc
 chccr
@@ -1922,6 +1947,7 @@ cirn
 cirr
 cirt
 ciss
+cisuralian
 citt
 cix
 cixd
@@ -2138,6 +2164,7 @@ concessionagreement
 concordance
 conductivities
 configurable
+coniacian
 conicity
 conll
 connate
@@ -2318,6 +2345,7 @@ crd
 crdf
 crdq
 crdr
+creataceous
 cref
 crer
 crfi
@@ -2356,6 +2384,7 @@ crv
 crvd
 crvi
 crvp
+cryogenian
 crystallographers
 cs
 csat
@@ -2603,8 +2632,11 @@ daines
 dalasi
 dalp
 dalt
+danian
 danpar
 danpax
+dapingian
+darriwilian
 darussalam
 dataden
 dataok
@@ -3312,6 +3344,7 @@ drta
 drtime
 drtsmx
 drud
+drumian
 drva
 drw
 drx
@@ -3690,6 +3723,7 @@ ecpr
 ecrp
 ecs
 ecst
+ectasian
 ecua
 ecxo
 ecyo
@@ -3702,6 +3736,7 @@ edcn
 edcp
 edct
 edef
+ediacaran
 edim
 edli
 edmf
@@ -3781,6 +3816,7 @@ ehmr
 ehmz
 ehr
 eiax
+eifelian
 eigenvalue
 eigenvectors
 eigval
@@ -3837,6 +3873,7 @@ emody
 emodz
 emon
 emrd
+emsian
 emsl
 emte
 emtrv
@@ -3878,7 +3915,9 @@ env
 envd
 envo
 envu
+eoarchean
 eobs
+eocene
 eocf
 eohd
 eohm
@@ -4171,6 +4210,7 @@ faed
 faeea
 faf
 falkland
+famennian
 famo
 famp
 fampc
@@ -4530,6 +4570,7 @@ flmap
 flmax
 floco
 flof
+floian
 florate
 florateavg
 flosetpnt
@@ -4636,6 +4677,7 @@ formationdensity
 formpres
 formprqual
 formprsrc
+fortunian
 fourrier
 fowr
 fp
@@ -4726,6 +4768,7 @@ fq
 fr
 frac
 frad
+frasnian
 fratioml
 fratioul
 fratioum
@@ -4879,6 +4922,7 @@ fuip
 fuit
 fullbore
 funi
+furongian
 fusl
 fusm
 futuna
@@ -5006,6 +5050,7 @@ gdsi
 gdtmp
 gdts
 gdv
+gelasian
 genv
 geochronologic
 geochronological
@@ -5078,6 +5123,7 @@ gigavolt
 gigaweber
 gincl
 gip
+givetian
 gj
 gl
 glaso
@@ -5129,6 +5175,7 @@ gorg
 gorq
 gorqi
 gorqid
+gorstian
 gost
 gourde
 governnment
@@ -5321,6 +5368,7 @@ gtsl
 gtsv
 gtvc
 gtvf
+guadalupian
 guadeloupe
 guage
 guarani
@@ -5329,6 +5377,7 @@ guiana
 guinean
 gunter
 guyana
+guzhangian
 gv
 gvel
 gvelc
@@ -5352,6 +5401,7 @@ gyps
 gyrocompass
 gyy
 gz
+gzhelian
 h
 habfd
 habk
@@ -5361,6 +5411,7 @@ hacdeq
 hacs
 hacseq
 hadc
+hadean
 haffd
 hafnd
 halc
@@ -5371,6 +5422,7 @@ hardhx
 harseq
 hasc
 haue
+hauterivian
 hazi
 hazim
 hazl
@@ -5467,6 +5519,7 @@ heptane
 herschel
 herzegovina
 heterogeneity
+hettangian
 hevi
 hexar
 hexarbsmp
@@ -5573,6 +5626,7 @@ hiqab
 hiqaf
 hiqri
 hiqti
+hirnantian
 hisca
 hisfi
 histo
@@ -5670,6 +5724,8 @@ hnpu
 hnrh
 hntdt
 holesize
+holocene
+homerian
 hooke
 hookload
 hord
@@ -6137,6 +6193,7 @@ indb
 indexadas
 indexer
 indic
+induan
 inductance
 indvar
 indx
@@ -6402,6 +6459,7 @@ jdev
 jfe
 jfehp
 jhp
+jiangshanian
 jiax
 jif
 jitm
@@ -6437,6 +6495,8 @@ kapic
 kappaj
 kapt
 karhunen
+kasimovian
+katian
 kb
 kbfv
 kbits
@@ -6498,6 +6558,7 @@ kilosiemens
 kilotesla
 kilovolt
 kiloweber
+kimmeridgian
 kinematics
 kint
 kirch
@@ -6564,6 +6625,7 @@ ktmr
 ktra
 kuf
 kuna
+kungurian
 kup
 kurtosis
 kuwaiti
@@ -6587,6 +6649,7 @@ laatmn
 laatmnr
 laatmx
 laatmxr
+ladinian
 laf
 lafreq
 lagcalc
@@ -6596,6 +6659,7 @@ lagtime
 lak
 laminations
 lamode
+langhian
 langmuir
 lapath
 lapcur
@@ -6759,6 +6823,7 @@ lk
 lkmx
 lkr
 ll
+llandovery
 llch
 llcl
 llco
@@ -6833,6 +6898,7 @@ lnv
 lnvo
 localtime
 locg
+lochkovian
 loff
 lofn
 lofok
@@ -6846,6 +6912,7 @@ logstatus
 logunits
 loopback
 lopc
+lopingian
 lossy
 lostseal
 loti
@@ -6969,7 +7036,9 @@ lts
 ltt
 ltvo
 lubricity
+ludfordian
 lurh
+lutetian
 lv
 lvds
 lvdv
@@ -6989,6 +7058,7 @@ lyd
 lz
 m
 maarten
+maastrichtian
 madepth
 maer
 magb
@@ -7170,6 +7240,10 @@ meno
 mercator
 merriam
 mesg
+mesoarchean
+mesoproterozoic
+mesozoic
+messinian
 mest
 metering
 methar
@@ -7326,9 +7400,11 @@ minumum
 minv
 minxe
 minxene
+miocene
 miquelon
 mises
 misp
+mississippian
 mitdev
 mitm
 mitrot
@@ -7455,6 +7531,7 @@ montmorillonite
 montserrat
 moog
 mopf
+moscovian
 mossotti
 motorâ
 motv
@@ -7936,8 +8013,11 @@ necs
 nedc
 negf
 nensum
+neoarchean
 neof
+neogene
 neopentane
+neoproterozoic
 nephelometric
 nerb
 neru
@@ -8080,6 +8160,7 @@ norbutane
 norc
 norges
 norhexane
+norian
 normalised
 normalizer
 norpentane
@@ -8361,7 +8442,9 @@ oiupa
 oiupb
 oiupc
 oiupd
+olenekian
 olf
+oligocene
 olty
 omani
 omdh
@@ -8415,6 +8498,7 @@ orit
 oritentation
 ormn
 orms
+orosirian
 orpf
 orsn
 orthoclase
@@ -8478,6 +8562,7 @@ ovrl
 ovrs
 owsg
 oxf
+oxfordian
 oxrf
 oxrl
 oxrn
@@ -8514,12 +8599,17 @@ pagap
 pagavm
 pagn
 pahp
+paibian
 paifr
 paist
 paiv
 paivo
 palau
 palcp
+paleoarchean
+paleocene
+paleogene
+paleoproterozoic
 paleozoic
 pamb
 pamc
@@ -8790,6 +8880,7 @@ pgw
 ph
 phab
 phac
+phanerozoic
 phasings
 phasor
 phc
@@ -8839,6 +8930,7 @@ phun
 phur
 phwa
 phyd
+piacenzian
 picerr
 pici
 picoampere
@@ -8929,8 +9021,11 @@ plc
 plcor
 plcors
 plds
+pleistocene
 plf
 plgr
+pliensbachian
+pliocene
 pll
 plld
 plls
@@ -9233,6 +9328,7 @@ pqsw
 pqva
 pr
 praa
+pragian
 pral
 pravgatsrc
 pravgatsrcbsmp
@@ -9281,6 +9377,8 @@ prgs
 prgx
 prh
 prho
+priabonian
+pridoli
 primem
 principe
 prinrcpt
@@ -9305,6 +9403,7 @@ pronys
 propeff
 proportioning
 proppant
+proterozoic
 prototyped
 prou
 prs
@@ -10499,6 +10598,7 @@ rgtp
 rgv
 rgx
 rh
+rhaetian
 rhba
 rhch
 rhd
@@ -10570,7 +10670,9 @@ rhs
 rhsa
 rhte
 rhu
+rhuddanian
 rhx
+rhyacian
 ricf
 ricl
 riclc
@@ -10765,6 +10867,7 @@ rnmx
 rnqc
 rnr
 rnt
+roadian
 roailf
 roaz
 roba
@@ -11110,6 +11213,7 @@ rumc
 ruml
 rumu
 runsum
+rupelian
 rupi
 rupiah
 rusoi
@@ -11244,6 +11348,7 @@ sacr
 sacv
 sadb
 sadc
+sakmarian
 salb
 salc
 salesandpurchase
@@ -11257,6 +11362,7 @@ samp
 sampint
 samps
 samx
+sandbian
 sandface
 sandreg
 sandres
@@ -11265,6 +11371,7 @@ sandtrap
 sanltim
 sanp
 santarelli
+santonian
 sapacom
 sapbtemp
 sapdpres
@@ -11465,6 +11572,7 @@ segam
 segm
 seismogram
 seismostratigraphic
+selandian
 seld
 semb
 sembalance
@@ -11480,6 +11588,8 @@ senst
 seq
 seqno
 sernum
+serpukhovian
+serravallian
 sesk
 sest
 setid
@@ -11698,6 +11808,7 @@ shc
 shdr
 shdt
 shdw
+sheinwoodian
 sheqel
 shff
 shgr
@@ -11759,6 +11870,7 @@ sibf
 sibh
 sicx
 sideforce
+siderian
 siderite
 sidetracking
 sieq
@@ -11794,6 +11906,7 @@ sili
 silu
 silv
 sincl
+sinemurian
 sinusoidal
 sisa
 sitc
@@ -12342,6 +12455,7 @@ st
 stamc
 stap
 starttime
+statherian
 statspnr
 stau
 staz
@@ -12362,6 +12476,7 @@ stdv
 steb
 steerable
 stemp
+stenian
 stepnbr
 stepnum
 stepwise
@@ -12703,6 +12818,7 @@ tdtp
 tedt
 telc
 teledrift
+telychian
 tempa
 temparature
 tempavg
@@ -12766,6 +12882,7 @@ teravolt
 teraweber
 terex
 terrawatt
+terreneuvian
 testability
 teta
 tetex
@@ -12818,6 +12935,7 @@ tgtcntmlvl
 tgtem
 th
 thabs
+thanetian
 thapi
 thapic
 thav
@@ -12877,6 +12995,7 @@ timv
 tisc
 tist
 tite
+tithonian
 titration
 tiv
 tj
@@ -12989,6 +13108,7 @@ tnud
 tnuu
 tnv
 tnwv
+toarcian
 tobago
 tobin
 todepth
@@ -13000,6 +13120,7 @@ tohm
 toj
 tokelau
 tonf
+tonian
 toolb
 toolbyz
 toolface
@@ -13016,6 +13137,7 @@ torcx
 torq
 torquer
 torr
+tortonian
 tortuosity
 torvib
 tosl
@@ -13028,6 +13150,7 @@ totol
 totsettim
 totvolpmpbsmp
 toug
+tournaisian
 towr
 tp
 tpcc
@@ -13107,6 +13230,7 @@ trd
 trdgn
 trdst
 trdwv
+tremadocian
 trendline
 trgr
 trgt
@@ -13298,6 +13422,7 @@ tura
 turbidite
 turbidity
 turkmenistan
+turonian
 turt
 turv
 tuspl
@@ -13682,6 +13807,7 @@ uzs
 v
 vaamp
 vafv
+valanginian
 valb
 vali
 vallourec
@@ -13811,6 +13937,7 @@ visc
 viscometer
 viscosibility
 viscosities
+visean
 vitr
 vitrinite
 vkao
@@ -14086,6 +14213,7 @@ welleye
 wellpath
 wellset
 wellsite
+wenlock
 wetea
 weti
 wettability
@@ -14209,6 +14337,7 @@ wobpresvolt
 wofti
 wonti
 wopt
+wordian
 workover
 wp
 wpal
@@ -14298,6 +14427,7 @@ wtt
 wtvc
 wtvf
 wtvs
+wuchiapingian
 wut
 wv
 wvcb
@@ -14546,6 +14676,7 @@ ynv
 ynvo
 yoc
 ypot
+ypresian
 yra
 yrad
 yrco
@@ -14575,6 +14706,7 @@ yzar
 z
 zadj
 zait
+zanclean
 zaq
 zavg
 zb
