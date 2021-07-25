@@ -7,7 +7,9 @@
 abcd
 accuracies
 affine
+anhydrite
 anisotropy
+annulus
 aou
 auth
 autotracked
@@ -22,8 +24,14 @@ biostratigraphy
 bipm
 bluware
 boolean
+bottomhole
+bsee
 bulkley
 bushing
+bwob
+bwobf
+bwoc
+bwow
 c
 cc
 cdpx
@@ -36,6 +44,7 @@ cmp
 cmpx
 cmpy
 codifies
+conc
 concatenated
 concatenating
 coord
@@ -65,10 +74,12 @@ discretisation
 discretised
 dotnet
 downhole
+drawworks
 drillstem
 drillstring
 drillstrings
 ds
+dst
 dtm
 dx
 easting
@@ -104,6 +115,7 @@ grouptype
 gyroscopic
 h
 h2s
+hb
 herschel
 hh
 hh24
@@ -148,6 +160,7 @@ lossy
 ls
 lwd
 m
+maasp
 mappings
 max
 md
@@ -164,6 +177,7 @@ monotonically
 msl
 mudline
 mwd
+mx
 n
 nad27
 namespace
@@ -189,6 +203,7 @@ pdf
 persistable
 petrophysical
 petrophysicist
+ph
 phv
 picklist
 pk
@@ -208,6 +223,7 @@ preventions
 proj
 projjson
 prototyped
+pv
 pwls
 raster
 regex
@@ -257,6 +273,7 @@ sv
 t
 tabular
 td
+templated
 tfm
 thr
 timestamp
@@ -295,13 +312,17 @@ vds
 versioning
 vertexes
 vibroseis
+visco
+viscosifier
 vol
+volcanics
 vp
 vs
 vti
 watergun
 wats
 wavelet
+wbe
 wellbore
 wellbores
 wellpath
@@ -324,6 +345,8 @@ www
 x
 x000d
 xline
+xlot
+yp
 z
 z0
 za
