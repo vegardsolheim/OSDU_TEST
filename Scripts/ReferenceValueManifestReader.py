@@ -1,23 +1,13 @@
 import os
 import html
-import datetime
-import openpyxl
 
 from Scripts.Utility import Utility
 from Scripts.Constants import Constants
 from Scripts.ReferenceValueRepoScanner import ReferenceValueRepoScanner
-from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
 
 
-class ReferenceValueWorkbookReader(object):
-    """given a filepath to a reference value workbook, read the workbook and prepare a in-memory table."""
-    DEFAULT_HDR = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1',
-                   'EffectiveDateTime_1', 'TerminationDateTime_1', 'ID',
-                   'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication', 'Revision', 'Action']
-    DEFAULT_PRP = ['Name', 'AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID',
-                   'EffectiveDateTime', 'TerminationDateTime', 'ID',
-                   'InactiveIndicator', 'Description', 'Code', 'AttributionAuthority', 'AttributionPublication',
-                   'AttributionRevision', 'Action']
+class ReferenceValueManifestReader(object):
+    """given a filepath to a reference value manifest, read the workbook and prepare a in-memory table."""
     COL_SEP = '|'
 
     def __init__(self, published_proposed_priority: list):
