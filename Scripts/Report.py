@@ -257,7 +257,8 @@ class Report(object):
         lines.append(Report.COL_SEP + Report.COL_SEP.join(sep) + Report.COL_SEP)
 
     def __reference_values(self, lines: list):
-        self.workbook_reader.read_by_entity_name(self.entity)
+        # self.workbook_reader.read_by_entity_name(self.entity)
+        self.workbook_reader.read_manifest(self.entity)
         if self.workbook_reader.is_ok():
             self.__back_to_overview(lines)
             lines.extend(self.workbook_reader.create_markdown())
