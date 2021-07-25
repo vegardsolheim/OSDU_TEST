@@ -26,7 +26,7 @@ A significant occurrence in the life of a facility, which often changes its stat
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityEvents | many (as array) |
+| Included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityEvents[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -40,9 +40,9 @@ General parameter value used in one instance of activity.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [AbstractProjectActivity.1.0.0](AbstractProjectActivity.1.0.0.md) | Parameters | many (as array) |
-| Included by | [AbstractWPCActivity.1.0.0](AbstractWPCActivity.1.0.0.md) | Parameters | many (as array) |
-| Included by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | Parameters.DefaultValue | many (as array) |
+| Included by | [AbstractProjectActivity.1.0.0](AbstractProjectActivity.1.0.0.md) | Parameters[] | many (as array) |
+| Included by | [AbstractWPCActivity.1.0.0](AbstractWPCActivity.1.0.0.md) | Parameters[] | many (as array) |
+| Included by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | Parameters[].DefaultValue | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -21,10 +21,10 @@ package "AbstractWPCGroupType.1.0.0 Entity" <<rectangle>>
 abstract class "AbstractWPCGroupType" <<abstract>>
    note top of "AbstractWPCGroupType" : Class evaluated\nin this E-R diagram
    class "dataset/AnyObject" <<dataset>>
-   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets"
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets[]"
    class "ArtefactRole" <<reference-data>>
-   "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts.RoleID"
-   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts.ResourceID"
+   "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts[].RoleID"
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts[].ResourceID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

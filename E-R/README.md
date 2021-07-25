@@ -228,6 +228,7 @@
 * [TubularUmbilicalServiceType.1.0.0](reference-data/TubularUmbilicalServiceType.1.0.0.md)
 * [TubularUmbilicalType.1.0.0](reference-data/TubularUmbilicalType.1.0.0.md)
 * [UnitOfMeasure.1.0.0](reference-data/UnitOfMeasure.1.0.0.md)
+* [UnitOfMeasureConfiguration.1.0.0](reference-data/UnitOfMeasureConfiguration.1.0.0.md)
 * [UnitQuantity.1.0.0](reference-data/UnitQuantity.1.0.0.md)
 * [VelocityAnalysisMethod.1.0.0](reference-data/VelocityAnalysisMethod.1.0.0.md)
 * [VelocityDirectionType.1.0.0](reference-data/VelocityDirectionType.1.0.0.md)

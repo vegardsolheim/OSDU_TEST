@@ -12,7 +12,7 @@ from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 from Scripts.WorkedExamples import WorkedExamples
 from Scripts.ChangeReport import ChangeReport
 from Scripts.EntityDependencies import EntityDependencies
-from Scripts.ReferenceValueWorkbookReader import ReferenceValueWorkbookReader
+from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 from Scripts.IndexerHintsReport import IndexerHintsReport
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
 from Scripts.ProposalInventory import ProposalInventory
@@ -46,7 +46,7 @@ class Report(object):
     NA = 'n/a'
     COL_SEP = '|'
 
-    def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueWorkbookReader,
+    def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueManifestReader,
                  generate_review_proposal: str, suppressed_items: list):
         self.group_type = ''
         self.generate_review_proposal = generate_review_proposal
@@ -105,18 +105,16 @@ class Report(object):
                                                               version))
         lines.append(' ')
         self.__add_table_header(lines, Report.COLUMN_HS)
-        prev = ''
         for item in all_properties:
-            cum_name = item[self.COLUMNS[self.CUM_NAME]]
-            parts = list()
-            for p in Report.COLUMNS:
-                parts.append(item[p])
-            if self.__data_block_begins(prev, cum_name):
+            if isinstance(item, str):  # new table
                 self.__back_to_overview(lines)
-                lines.append('\n## Table of {} Data Properties (Version {})\n'.format(title, version))
+                lines.append('\n## Table of {} Data Properties, Section {}\n'.format(title, item))
                 self.__add_table_header(lines, Report.COLUMN_HS)
-            lines.append(self.COL_SEP + self.COL_SEP.join(parts) + self.COL_SEP)
-            prev = cum_name
+            else:
+                parts = list()
+                for p in Report.COLUMNS:
+                    parts.append(item[p])
+                lines.append(self.COL_SEP + self.COL_SEP.join(parts) + self.COL_SEP)
 
         self.__reference_values(lines)
         self.__used_by_table(lines)
@@ -251,12 +249,6 @@ class Report(object):
         return title, schema_status
 
     @staticmethod
-    def __data_block_begins(prev_cum_id: str, current_cum_id: str) -> bool:
-        p = prev_cum_id.replace('_', '', 1).replace('~~', '')
-        c = current_cum_id.replace('_', '', 1).replace('~~', '')
-        return not p.startswith(Constants.SYS_DATA) and c.startswith(Constants.SYS_DATA)
-
-    @staticmethod
     def __add_table_header(lines, headers):
         lines.append(Report.COL_SEP + Report.COL_SEP.join(headers) + Report.COL_SEP)
         sep = ['-----']
@@ -265,7 +257,8 @@ class Report(object):
         lines.append(Report.COL_SEP + Report.COL_SEP.join(sep) + Report.COL_SEP)
 
     def __reference_values(self, lines: list):
-        self.workbook_reader.read_by_entity_name(self.entity)
+        # self.workbook_reader.read_by_entity_name(self.entity)
+        self.workbook_reader.read_manifest(self.entity)
         if self.workbook_reader.is_ok():
             self.__back_to_overview(lines)
             lines.extend(self.workbook_reader.create_markdown())
@@ -388,6 +381,8 @@ class Report(object):
 
     def __is_worth_it(self, schema: dict) -> bool:
         title = schema.get(Constants.TITLE)
+        if isinstance(title, str) and title == Constants.EXTENSION_PROPERTIES:
+            title = None  # ignore ExtensionProperties
         description = schema.get(Constants.DESCRIPTION, '')
         # -------description not empty----- title not empty ------------- description in context not empty
         worth_it = len(description) > 0 or title is not None or len(self.__description_in_context_cleaned()) > 0
@@ -416,7 +411,19 @@ class Report(object):
                             parts.append(pt)
                         parts.append(what_of)
                         pt = '{}[{}]'.format(' '.join(parts), str(i))
+                    self.__add_table_break_if_necessary(all_properties, cumulative_name, item)
                     self.__process_schema(item, cumulative_name, all_properties, pt, required=required)
+
+    @staticmethod
+    def __add_table_break_if_necessary(all_properties: list, cumulative_name: str, schema):
+        if isinstance(schema, dict):
+            d_ref = schema.get(Constants.D_REF)
+            title = schema.get(Constants.TITLE)
+            if cumulative_name == Constants.SYS_DATA:
+                if d_ref is not None:
+                    title = '.'.join(d_ref.split('/')[-1].split('.')[:-4])
+                if title is not None:
+                    all_properties.append(title)
 
     def __process_schema_type(self, all_properties, cumulative_name, parent_schema, parent_type, required, schema):
         typ = schema.get(Constants.TYPE, None)

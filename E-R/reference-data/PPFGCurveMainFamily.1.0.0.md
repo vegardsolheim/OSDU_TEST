@@ -41,11 +41,19 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PPFGCurveMainFamily Data Properties (Version 1.0.0)
+## Table of PPFGCurveMainFamily Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of PPFGCurveMainFamily Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of PPFGCurveMainFamily Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,33 +84,33 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 
 # Reference Values for PPFGCurveMainFamily.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Compaction Trendline|Curve describing The Normal Compaction Trend Line eg the sonic and resistivity values if the pore pressure were normal |CompactionTrendline|OSDU|
-|Effective Stress Gradient|Curve describing an Effective Stress test Gradient|EffectiveStressGradient|OSDU|
-|Effective Stress|Curve describing an Effective Stress test|EffectiveStress|OSDU|
-|Formation Pressure Gradient|Curve describing the values from a Formation Pressure Gradient|FormationPressureGradient|OSDU|
-|Formation Pressure|Curve describing the values from a Formation Pressure Analysis|FormationPressure|OSDU|
-|Fracture Pressure Gradient|Curve describing the values from a Fracture Pressure Gradient|FracturePressureGradient|OSDU|
-|Fracture Pressure|Curve describing the values from a Fracture Pressure Analysis|FracturePressure|OSDU|
-|Geomechnanics|Curve describing the value from a Geomechanical answer analysis|Geomechnanics|OSDU|
-|MPD |Curve displaying the Managed Pressure Drilling|MPD|OSDU|
-|Margin|Curve describing the margin used for the PPFG Study|Margin|OSDU|
-|Overpressure Gradient|Curve from an Overpressure Gradient|OverpressureGradient|OSDU|
-|Overpressure|Curve from an Overpressure analysis|Overpressure|OSDU|
-|Pore Pressure Gradient|Curve describing the values from a Pore Pressure Gradient|PorePressureGradient|OSDU|
-|Pore Pressure|Curve describing the values from a Pore Pressure Analysis|PorePressure|OSDU|
-|Reference |Reference curve|Reference|OSDU|
-|Sedimentation Rate|Curve describing the sedimentation rate|SedimentationRate|OSDU|
-|Stress Gradient|Curve describing a Stress test Gradient|StressGradient|OSDU|
-|Stress|Curve describing a Stress test|Stress|OSDU|
-|Temperature|Temperature values curve|Temperature|OSDU|
-|Transform Model Parameter|Curve describing the Transform Model applied to the data|TransformModelParameter|OSDU|
-|Window|Curve describing the Window of PPFG calculation|Window|OSDU|
+|`id` with prefix `namespace:reference-data--PPFGCurveMainFamily:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|CompactionTrendline|Compaction Trendline|Curve describing The Normal Compaction Trend Line eg the sonic and resistivity values if the pore pressure were normal |CompactionTrendline|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|EffectiveStressGradient|Effective Stress Gradient|Curve describing an Effective Stress test Gradient|EffectiveStressGradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|EffectiveStress|Effective Stress|Curve describing an Effective Stress test|EffectiveStress|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FormationPressureGradient|Formation Pressure Gradient|Curve describing the values from a Formation Pressure Gradient|FormationPressureGradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FormationPressure|Formation Pressure|Curve describing the values from a Formation Pressure Analysis|FormationPressure|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FracturePressureGradient|Fracture Pressure Gradient|Curve describing the values from a Fracture Pressure Gradient|FracturePressureGradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FracturePressure|Fracture Pressure|Curve describing the values from a Fracture Pressure Analysis|FracturePressure|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|Geomechnanics|Geomechnanics|Curve describing the value from a Geomechanical answer analysis|Geomechnanics|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|MPD|MPD |Curve displaying the Managed Pressure Drilling|MPD|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|Margin|Margin|Curve describing the margin used for the PPFG Study|Margin|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|OverpressureGradient|Overpressure Gradient|Curve from an Overpressure Gradient|OverpressureGradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|Overpressure|Overpressure|Curve from an Overpressure analysis|Overpressure|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureGradient|Pore Pressure Gradient|Curve describing the values from a Pore Pressure Gradient|PorePressureGradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressure|Pore Pressure|Curve describing the values from a Pore Pressure Analysis|PorePressure|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|Reference|Reference |Reference curve|Reference|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|SedimentationRate|Sedimentation Rate|Curve describing the sedimentation rate|SedimentationRate|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|StressGradient|Stress Gradient|Curve describing a Stress test Gradient|StressGradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|Stress|Stress|Curve describing a Stress test|Stress|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|Temperature|Temperature|Temperature values curve|Temperature|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|TransformModelParameter|Transform Model Parameter|Curve describing the Transform Model applied to the data|TransformModelParameter|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|Window|Window|Curve describing the Window of PPFG calculation|Window|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
@@ -105,9 +121,8 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
-| Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves.CurveMainFamilyID | many (as array) |
-| Referred to by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveMainFamilyID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

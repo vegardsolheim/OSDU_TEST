@@ -41,11 +41,19 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicFilteringType Data Properties (Version 1.0.0)
+## Table of SeismicFilteringType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of SeismicFilteringType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of SeismicFilteringType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,25 +84,25 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 
 # Reference Values for SeismicFilteringType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Bandpass|Lower and upper frequencies filtered out.|Bandpass|
-|F-K|Signal removal in frequency-wavenumber space.|FK|
-|High Cut|Upper frequencies filtered out (aka Low pass)|HighCut|
-|K-L|Karhunen–Loève filter.|KL|
-|Low Cut|Lower frequencies filtered out (aka High pass)|LowCut|
-|Maximum Entropy|Signal prediction with maximum uncertainty using burg method.|MaxEntropy|
-|Minimum Entropy|Signal prediction maximizing spikiness.|MinEntropy|
-|Multiple Elimination|General class of multiple removal.|Demultiple|
-|Notch|Specific, narrow band of frequencies filtered out.|Notch|
-|Predictive Deconvolution|Time domain, least squares prediction and removal of time shifted signal.|PredDecon|
-|Spiking Deconvolution|Time-domain, least squares prediction of flat spectrum..|Decon|
-|Tau-P|Signal removal in ray parameter-intercept time space.|TauP|
-|Wiener|General class least-squares filtering using wiener-levinson method.|Wiener|
+|`id` with prefix `namespace:reference-data--SeismicFilteringType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|Bandpass|Bandpass|Lower and upper frequencies filtered out.|Bandpass|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|Decon|Spiking Deconvolution|Time-domain, least squares prediction of flat spectrum..|Decon|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|Demultiple|Multiple Elimination|General class of multiple removal.|Demultiple|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|FK|F-K|Signal removal in frequency-wavenumber space.|FK|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|HighCut|High Cut|Upper frequencies filtered out (aka Low pass)|HighCut|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|KL|K-L|Karhunen–Loève filter.|KL|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|LowCut|Low Cut|Lower frequencies filtered out (aka High pass)|LowCut|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|MaxEntropy|Maximum Entropy|Signal prediction with maximum uncertainty using burg method.|MaxEntropy|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|MinEntropy|Minimum Entropy|Signal prediction maximizing spikiness.|MinEntropy|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|Notch|Notch|Specific, narrow band of frequencies filtered out.|Notch|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|PredDecon|Predictive Deconvolution|Time domain, least squares prediction and removal of time shifted signal.|PredDecon|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|TauP|Tau-P|Signal removal in ray parameter-intercept time space.|TauP|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|Wiener|Wiener|General class least-squares filtering using wiener-levinson method.|Wiener|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
 
 
  
@@ -97,8 +113,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
-| Referred to by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | SeismicFilteringTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

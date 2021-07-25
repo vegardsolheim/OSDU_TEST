@@ -24,7 +24,7 @@ class "GenericWorkProductComponent" <<manifest>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
    class "any-group-type/AnyObject" <<any-group-type>>
-   "AbstractLegalParentList" --> "*" "any-group-type/AnyObject" : "parents"
+   "AbstractLegalParentList" --> "*" "any-group-type/AnyObject" : "parents[]"
    abstract class "AbstractMetaItem" <<abstract>>
    class "UnitOfMeasure" <<reference-data>>
    "AbstractMetaItem" --> "1" "UnitOfMeasure" : "unitOfMeasureID"
@@ -36,7 +36,7 @@ class "GenericWorkProductComponent" <<manifest>>
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    class "CoordinateTransformation" <<reference-data>>
    "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
-   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations.TransformationID"
+   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations[].TransformationID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
@@ -47,7 +47,7 @@ class "GenericWorkProductComponent" <<manifest>>
    abstract class "AbstractCommonResources" <<abstract>>
    class "OSDURegion" <<reference-data>>
    "AbstractCommonResources" --> "1" "OSDURegion" : "ResourceHomeRegionID"
-   "AbstractCommonResources" --> "*" "OSDURegion" : "ResourceHostRegionIDs"
+   "AbstractCommonResources" --> "*" "OSDURegion" : "ResourceHostRegionIDs[]"
    class "ResourceCurationStatus" <<reference-data>>
    "AbstractCommonResources" --> "1" "ResourceCurationStatus" : "ResourceCurationStatus"
    class "ResourceLifecycleStatus" <<reference-data>>
@@ -59,10 +59,10 @@ class "GenericWorkProductComponent" <<manifest>>
    "GenericWorkProductComponent" *-- "1" "AbstractAccessControlList" : "acl"
    "GenericWorkProductComponent" *-- "1" "AbstractLegalTags" : "legal"
    "GenericWorkProductComponent" *-- "1" "AbstractLegalParentList" : "ancestry"
-   "GenericWorkProductComponent" *-- "*" "AbstractMetaItem" : "meta"
+   "GenericWorkProductComponent" *-- "*" "AbstractMetaItem" : "meta[]"
    "GenericWorkProductComponent" *-- "1" "AbstractCommonResources" : "allOf"
    class "ArtefactRole" <<reference-data>>
-   "GenericWorkProductComponent" --> "*" "ArtefactRole" : "Artefacts.RoleID"
+   "GenericWorkProductComponent" --> "*" "ArtefactRole" : "Artefacts[].RoleID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

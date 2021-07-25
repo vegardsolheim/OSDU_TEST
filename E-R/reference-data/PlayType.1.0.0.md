@@ -41,11 +41,19 @@ The focus or area conducive to hydrocarbon discovery and includes the related ac
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PlayType Data Properties (Version 1.0.0)
+## Table of PlayType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of PlayType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ The focus or area conducive to hydrocarbon discovery and includes the related ac
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of PlayType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,21 +84,21 @@ The focus or area conducive to hydrocarbon discovery and includes the related ac
 
 # Reference Values for PlayType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|
-|-----|-----|-----|-----|-----|-----|
-|Carbon Capture Storage|Carbon Capture and Storage, CCS, CCUS|An intention or development to sequester and/or store CO2 in the subsurface.|CarbonCaptureStorage|PPDM Well Status and Classification|www.ppdm.org|
-|Coalbed Methane|Coalbed Methane, CBM|An intention or development to produce hydrocarbons from an impermeable matrix of coal beds.|CoalbedMethane|PPDM Well Status and Classification|www.ppdm.org|
-|Conventional|Conventional|An intention or development to produce hydrocarbons from a typical, porous and permeable reservoir.|Conventional|PPDM Well Status and Classification|www.ppdm.org|
-|Gas Hydrate|Gas Hydrate|An intention or development to produce methane trapped within the molecular structure of solid water (ice.) Gas hydrates occur on some continental margins and polar regions.|GasHydrate|PPDM Well Status and Classification|www.ppdm.org|
-|Non-hydrocarbon|Non-hydrocarbon|This Play Type does not have hydrocarbons as the main objective. Examples are geothermal, potash, uranium and sulphur.|NonHydrocarbon|PPDM Well Status and Classification|www.ppdm.org|
-|Oil Sands|Oil Sands|An intention or development to produce bitumen or very heavy oil from a sand reservoir.|OilSands|PPDM Well Status and Classification|www.ppdm.org|
-|Shale|Shale|An intention or development to produce hydrocarbons from shale, using special methods to release the hydrocarbons from the very low permeability mudrock.|Shale|PPDM Well Status and Classification|www.ppdm.org|
-|Sub-salt|Sub-Salt|An intention or development to produce hydrocarbons from beneath a salt layer.|SubSalt|PPDM Well Status and Classification|www.ppdm.org|
-|Tight Sand|Tight Sand|An intention or development to produce hydrocarbons from a low-permeability reservoir using special completion techniques.|TightSand|PPDM Well Status and Classification|www.ppdm.org|
+|`id` with prefix `namespace:reference-data--PlayType:`|Name|NameAlias[].AliasName|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|CarbonCaptureStorage|Carbon Capture Storage|Carbon Capture and Storage, <br>CCS, <br>CCUS|An intention or development to sequester and/or store CO2 in the subsurface.|CarbonCaptureStorage|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
+|CoalbedMethane|Coalbed Methane|Coalbed Methane, <br>CBM|An intention or development to produce hydrocarbons from an impermeable matrix of coal beds.|CoalbedMethane|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
+|Conventional|Conventional|Conventional|An intention or development to produce hydrocarbons from a typical, porous and permeable reservoir.|Conventional|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
+|GasHydrate|Gas Hydrate|Gas Hydrate|An intention or development to produce methane trapped within the molecular structure of solid water (ice.) Gas hydrates occur on some continental margins and polar regions.|GasHydrate|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
+|NonHydrocarbon|Non-hydrocarbon|Non-hydrocarbon|This Play Type does not have hydrocarbons as the main objective. Examples are geothermal, potash, uranium and sulphur.|NonHydrocarbon|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
+|OilSands|Oil Sands|Oil Sands|An intention or development to produce bitumen or very heavy oil from a sand reservoir.|OilSands|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
+|Shale|Shale|Shale|An intention or development to produce hydrocarbons from shale, using special methods to release the hydrocarbons from the very low permeability mudrock.|Shale|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
+|SubSalt|Sub-salt|Sub-Salt|An intention or development to produce hydrocarbons from beneath a salt layer.|SubSalt|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
+|TightSand|Tight Sand|Tight Sand|An intention or development to produce hydrocarbons from a low-permeability reservoir using special completion techniques.|TightSand|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
@@ -94,7 +110,7 @@ Status: Published
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractGeoPlayContext.1.0.0](../abstract/AbstractGeoPlayContext.1.0.0.md) | GeoTypeID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [Play.1.0.0](../master-data/Play.1.0.0.md) | PlayTypeID | one |
 | Referred to by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | MemberIDs | many (as array) |
  

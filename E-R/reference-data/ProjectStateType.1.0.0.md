@@ -41,11 +41,19 @@ The Project life cycle state from planning to completion.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ProjectStateType Data Properties (Version 1.0.0)
+## Table of ProjectStateType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of ProjectStateType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ The Project life cycle state from planning to completion.
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of ProjectStateType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,20 +84,20 @@ The Project life cycle state from planning to completion.
 
 # Reference Values for ProjectStateType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Demobilization|Project goals completed or terminated and execution components getting removed.|Demob|
-|Execution|Project underway.|Exec|
-|Mobilization|Execution approved and getting staged.|Mob|
-|Planning|Provisionally accepted while details are fleshed out.|Plan|
-|Postmortem|Execution completed and under review.|Postmort|
-|Procurement|Funding approved and materiel and personnel getting acquired.|Proc|
-|Proposal|Under consideration for action.|Prop|
-|Regulatory|Government approvals in progress.|Reg|
+|`id` with prefix `namespace:reference-data--ProjectStateType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|Demob|Demobilization|Project goals completed or terminated and execution components getting removed.|Demob|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Exec|Execution|Project underway.|Exec|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Mob|Mobilization|Execution approved and getting staged.|Mob|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Plan|Planning|Provisionally accepted while details are fleshed out.|Plan|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Postmort|Postmortem|Execution completed and under review.|Postmort|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Proc|Procurement|Funding approved and materiel and personnel getting acquired.|Proc|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Prop|Proposal|Under consideration for action.|Prop|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Reg|Regulatory|Government approvals in progress.|Reg|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
 
 
  
@@ -92,9 +108,8 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | ProjectStates.ProjectStateTypeID | many (as array) |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
-| Referred to by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | ProjectStates[].ProjectStateTypeID | many (as array) |
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

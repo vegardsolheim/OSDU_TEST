@@ -41,11 +41,19 @@ The algorithm to determine the positional coordinates along a wellbore path.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of CalculationMethodType Data Properties (Version 1.0.0)
+## Table of CalculationMethodType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of CalculationMethodType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ The algorithm to determine the positional coordinates along a wellbore path.
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of CalculationMethodType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,18 +84,18 @@ The algorithm to determine the positional coordinates along a wellbore path.
 
 # Reference Values for CalculationMethodType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|
-|-----|-----|-----|-----|-----|-----|
-|Average Angle|-|The method uses the average of the inclination and hole-direction angles measured at the upper and lower ends of the course length. The average of the two sets of angles is assumed to be the inclination and the direction for the course length. The well path is then calculated with simple trigonometric functions.|AverageAngle|SPE|https://petrowiki.spe.org/Calculation_methods_for_directional_survey|
-|Balanced Tangential|trapezoidal|Modifying the tangential method by taking the direction of the top station for the first half of the course length, then that of the lower station for the second half can substantially reduce the errors in that method. This modification is known as the balanced-tangential method. This method is very simple to program on hand-held calculators and in spreadsheets and gives accuracy comparable to the minimum-curvature method.|BalancedTangential|SPE|https://petrowiki.spe.org/Calculation_methods_for_directional_survey|
-|Curvature Radius|-|With the inclination and hole direction measured at the upper and lower ends of the course length, this method generates a circular arc when viewed in both the vertical and horizontal planes. Curvature radius is one of the most accurate methods available.|CurvatureRadius|SPE|https://petrowiki.spe.org/Calculation_methods_for_directional_survey|
-|Mercury|-|So called because it was used at Mercury, Nevada at the U. S. nuclear test site. This directional survey calculation method combines the tangential and balanced tangential calculation methods, and takes into account the length of the survey tool (STL).It treats the portion of the course over the length of the survey tool as a straight line (i.e.tangential) and the rest of the course in a balanced tangential manner.|Mercury|SPE|https://www.drillingmanual.com/2017/10/directional-drilling-survey-calculations-excel-spreadsheet.html|
-|Minimum Curvature |-|Like the curvature-radius method, this method, the most accurate of all listed, uses the inclination and hole direction measured at the upper and lower ends of the course length to generate a smooth arc representing the well path. The difference between the curvature-radius and minimum-curvature methods is that curvature radius uses the inclination change for the course length to calculate displacement in the horizontal plane (the true vertical depth [TVD] is unaffected), whereas the minimum-curvature method uses the Dogleg Severity (DLS) to calculate displacements in both planes. Minimum curvature is considered to be the most accurate method, but it does not lend itself easily to normal, hand-calculation procedures.|MinimumCurvature |SPE|https://petrowiki.spe.org/Calculation_methods_for_directional_survey|
-|Tangential|-|The method uses the inclination and hole direction at the lower end of the course length to calculate a straight line representing the wellbore that passes through the lower end of the course length. Because the wellbore is assumed to be a straight line throughout the course length, it is the most inaccurate of the methods discussed and should be abandoned completely.|Tangential|SPE|https://petrowiki.spe.org/Calculation_methods_for_directional_survey|
+|`id` with prefix `namespace:reference-data--CalculationMethodType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|Source|NameAlias[].AliasName|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|AverageAngle|Average Angle|The method uses the average of the inclination and hole-direction angles measured at the upper and lower ends of the course length. The average of the two sets of angles is assumed to be the inclination and the direction for the course length. The well path is then calculated with simple trigonometric functions.|AverageAngle|SPE|https://petrowiki.spe.org/Calculation_methods_for_directional_survey|Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|BalancedTangential|Balanced Tangential|Modifying the tangential method by taking the direction of the top station for the first half of the course length, then that of the lower station for the second half can substantially reduce the errors in that method. This modification is known as the balanced-tangential method. This method is very simple to program on hand-held calculators and in spreadsheets and gives accuracy comparable to the minimum-curvature method.|BalancedTangential|SPE|https://petrowiki.spe.org/Calculation_methods_for_directional_survey|Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417.|trapezoidal|
+|CurvatureRadius|Curvature Radius|With the inclination and hole direction measured at the upper and lower ends of the course length, this method generates a circular arc when viewed in both the vertical and horizontal planes. Curvature radius is one of the most accurate methods available.|CurvatureRadius|SPE|https://petrowiki.spe.org/Calculation_methods_for_directional_survey|Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|Mercury|Mercury|So called because it was used at Mercury, Nevada at the U. S. nuclear test site. This directional survey calculation method combines the tangential and balanced tangential calculation methods, and takes into account the length of the survey tool (STL).It treats the portion of the course over the length of the survey tool as a straight line (i.e.tangential) and the rest of the course in a balanced tangential manner.|Mercury|SPE|https://www.drillingmanual.com/2017/10/directional-drilling-survey-calculations-excel-spreadsheet.html|Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|MinimumCurvature|Minimum Curvature |Like the curvature-radius method, this method, the most accurate of all listed, uses the inclination and hole direction measured at the upper and lower ends of the course length to generate a smooth arc representing the well path. The difference between the curvature-radius and minimum-curvature methods is that curvature radius uses the inclination change for the course length to calculate displacement in the horizontal plane (the true vertical depth [TVD] is unaffected), whereas the minimum-curvature method uses the Dogleg Severity (DLS) to calculate displacements in both planes. Minimum curvature is considered to be the most accurate method, but it does not lend itself easily to normal, hand-calculation procedures.|MinimumCurvature |SPE|https://petrowiki.spe.org/Calculation_methods_for_directional_survey|Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|Tangential|Tangential|The method uses the inclination and hole direction at the lower end of the course length to calculate a straight line representing the wellbore that passes through the lower end of the course length. Because the wellbore is assumed to be a straight line throughout the course length, it is the most inaccurate of the methods discussed and should be abandoned completely.|Tangential|SPE|https://petrowiki.spe.org/Calculation_methods_for_directional_survey|Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417.|None|
 
 
  
@@ -90,8 +106,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
-| Referred to by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | CalculationMethodType | one |
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | CalculationMethodType | one |
  

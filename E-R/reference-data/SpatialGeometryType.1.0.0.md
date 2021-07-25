@@ -41,11 +41,19 @@ Used to describe the type of spatial geometries.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SpatialGeometryType Data Properties (Version 1.0.0)
+## Table of SpatialGeometryType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of SpatialGeometryType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ Used to describe the type of spatial geometries.
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Table of SpatialGeometryType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,22 +84,22 @@ Used to describe the type of spatial geometries.
 
 # Reference Values for SpatialGeometryType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|InactiveIndicator|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Action|Comment (COMPANY: insert comment)|
+|`id` with prefix `namespace:reference-data--SpatialGeometryType:`|Name|InactiveIndicator|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|LineString|False|A LineString contains an array of two or  more 2D or 3D positions.|LineString|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|Add|-|
-|Line|True|Line, superseded by LineString.|Line|OSDU|-|-|Deprecate|Geomatics: use GeoJSON types|
-|MultiLine Segment|True|Geometry PolylineSegment defines a homogeneous segment of a Geometry Polyline. Each Geometry PolylineSegment shall be in, at most, one Geometry Polyline (adapted from ISO/TC 211). Superseded by LineString.|MultiLine Segment|OSDU|-|-|Deprecate|Geomatics: use GeoJSON types|
-|MultiLineString|False|A MultiLineString is an array of LineString, each containing an array of two or  more 2D or 3D positions.|MultiLineString|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|Add|-|
-|MultiLine|True|MultiLine, superseded by MultiLineString.|MultiLine|OSDU|-|-|Deprecate|Geomatics: use GeoJSON types|
-|MultiPoint|False|MultiPoint, representing a point set with 2D or 3D coordinates.|MultiPoint|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|-|-|
-|MultiPolygon|False|A MultiPolygon is an array of Polygon instances. A single Polygon is a closed LineString, also known as linear ring with four or more positions. The first and last positions are equivalent, and they MUST contain identical values; their representation SHOULD also be identical.  A linear ring MUST follow the right-hand rule with respect to the area it bounds, i.e., exterior rings are clockwise, and holes are counterclockwise. For Polygons with more than one of these rings, the first MUST be the exterior ring, and any others MUST be interior rings.  The exterior ring bounds the surface, and the interior rings (if present) bound holes within the surface.|MultiPolygon|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946, https://www.rfc-editor.org/errata/rfc7946|-|-|
-|Point|False|Point, representing a single position in 2D or 3D.|Point|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|-|-|
-|Polygon|False|A Polygon is a closed LineString, also known as linear ring with four or more positions. The first and last positions are equivalent, and they MUST contain identical values; their representation SHOULD also be identical.  A linear ring MUST follow the right-hand rule with respect to the area it bounds, i.e., exterior rings are clockwise, and holes are counterclockwise. For Polygons with more than one of these rings, the first MUST be the exterior ring, and any others MUST be interior rings.  The exterior ring bounds the surface, and the interior rings (if present) bound holes within the surface.|Polygon|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946, https://www.rfc-editor.org/errata/rfc7946|-|-|
-|Ring|True|A Geometry Ring is a closed curve made of one or several Geometry Polylines connected in a cycle. The EndPoint of each Geometry Polyline in the sequence is the StartPoint of the next Geometry Polyline in the sequence (adapted from ISO/TC 211). Geometry Polylines in a Geometry Ring do not intersect each other. Superseded by Polygon and MultiPolygon.|Ring|OSDU|-|-|Deprecate|Geomatics: use GeoJSON types|
+|LineString|LineString|False|A LineString contains an array of two or  more 2D or 3D positions.|LineString|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|
+|Line|Line|True|Line, superseded by LineString.|Line|OSDU|-|-|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|
+|MultiLine%20Segment|MultiLine Segment|True|Geometry PolylineSegment defines a homogeneous segment of a Geometry Polyline. Each Geometry PolylineSegment shall be in, at most, one Geometry Polyline (adapted from ISO/TC 211). Superseded by LineString.|MultiLine Segment|OSDU|-|-|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|
+|MultiLineString|MultiLineString|False|A MultiLineString is an array of LineString, each containing an array of two or  more 2D or 3D positions.|MultiLineString|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|
+|MultiLine|MultiLine|True|MultiLine, superseded by MultiLineString.|MultiLine|OSDU|-|-|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|
+|MultiPoint|MultiPoint|False|MultiPoint, representing a point set with 2D or 3D coordinates.|MultiPoint|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|
+|MultiPolygon|MultiPolygon|False|A MultiPolygon is an array of Polygon instances. A single Polygon is a closed LineString, also known as linear ring with four or more positions. The first and last positions are equivalent, and they MUST contain identical values; their representation SHOULD also be identical.  A linear ring MUST follow the right-hand rule with respect to the area it bounds, i.e., exterior rings are clockwise, and holes are counterclockwise. For Polygons with more than one of these rings, the first MUST be the exterior ring, and any others MUST be interior rings.  The exterior ring bounds the surface, and the interior rings (if present) bound holes within the surface.|MultiPolygon|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946, https://www.rfc-editor.org/errata/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|
+|Point|Point|False|Point, representing a single position in 2D or 3D.|Point|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|
+|Polygon|Polygon|False|A Polygon is a closed LineString, also known as linear ring with four or more positions. The first and last positions are equivalent, and they MUST contain identical values; their representation SHOULD also be identical.  A linear ring MUST follow the right-hand rule with respect to the area it bounds, i.e., exterior rings are clockwise, and holes are counterclockwise. For Polygons with more than one of these rings, the first MUST be the exterior ring, and any others MUST be interior rings.  The exterior ring bounds the surface, and the interior rings (if present) bound holes within the surface.|Polygon|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946, https://www.rfc-editor.org/errata/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|
+|Ring|Ring|True|A Geometry Ring is a closed curve made of one or several Geometry Polylines connected in a cycle. The EndPoint of each Geometry Polyline in the sequence is the StartPoint of the next Geometry Polyline in the sequence (adapted from ISO/TC 211). Geometry Polylines in a Geometry Ring do not intersect each other. Superseded by Polygon and MultiPolygon.|Ring|OSDU|-|-|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
@@ -95,8 +111,7 @@ Status: Published
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md) | SpatialGeometryTypeID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
-| Referred to by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
