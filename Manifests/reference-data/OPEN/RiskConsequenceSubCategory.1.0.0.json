@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Asseet-Equipment",
+      "id": "{{NAMESPACE}}:reference-data--RiskConsequenceSubCategory:Asset-Equipment",
       "kind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
       "acl": {
         "owners": [
@@ -23,10 +23,10 @@
       "data": {
         "Name": "Asset - Equipment",
         "Description": "Consequences related to Assets - Equipment, with examples of equipment: facilities, drilling rig surface equipment, BOP's \u2026",
-        "Code": "Asseet-Equipment",
+        "Code": "Asset-Equipment",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:Asset:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA fa835c49."
       }
     },
     {
@@ -54,7 +54,7 @@
         "Code": "Asset-Products",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:Asset:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -82,7 +82,7 @@
         "Code": "Asset-3rdParty",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:Asset:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -110,7 +110,7 @@
         "Code": "Asset-Computer",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:Asset:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -138,7 +138,7 @@
         "Code": "AutomotiveHeavy",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:HealthAndSafety:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -166,7 +166,7 @@
         "Code": "AutomotiveLight",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:HealthAndSafety:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -194,7 +194,7 @@
         "Code": "Environment-AccidentalDischarge",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:Environment:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -222,7 +222,7 @@
         "Code": "Environment-PhysicalDamage",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:Environment:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -250,7 +250,7 @@
         "Code": "Environment-SanctionsAndScrutiny",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:Environment:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -278,7 +278,7 @@
         "Code": "Environment-InappropriateDisposal",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:Environment:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -306,7 +306,7 @@
         "Code": "Fine-Penalties",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -334,7 +334,7 @@
         "Code": "Information-Client",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:Information:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -362,7 +362,7 @@
         "Code": "Information-Schlumberger",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:Information:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -390,7 +390,7 @@
         "Code": "Information-3rdParty",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:Information:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -418,7 +418,7 @@
         "Code": "NPTClient",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -446,7 +446,7 @@
         "Code": "NPT3rdParty",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -474,7 +474,7 @@
         "Code": "PersonnelInjury",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:HealthAndSafety:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -502,7 +502,7 @@
         "Code": "PersonnelOccupationalIllness",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:HealthAndSafety:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -530,7 +530,7 @@
         "Code": "PersonnelNon-OccupationalIllness",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:HealthAndSafety:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -558,7 +558,7 @@
         "Code": "BusinessProcess",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -586,7 +586,7 @@
         "Code": "Export-LoadingSystemShutdown",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -614,7 +614,7 @@
         "Code": "Flaring-NoProductionLoss",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:Environment:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -642,7 +642,7 @@
         "Code": "Flaring-ProductionLoss",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:Environment:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -670,7 +670,7 @@
         "Code": "InjectionShutdown-GasOrWaterInjection",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -698,7 +698,7 @@
         "Code": "ProductionShutdown-OilAnd-OrGasSystem",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -726,7 +726,7 @@
         "Code": "ReducedExport-Loading",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -754,7 +754,7 @@
         "Code": "ReducedInjection-GasOrWaterInjection",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -782,7 +782,7 @@
         "Code": "ReducedProduction-OilAnd-OrGasSystem",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -810,7 +810,7 @@
         "Code": "Redundancy-SpareCapacityReducedOrLost",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -838,7 +838,7 @@
         "Code": "ShutdownOfMultipleWells",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -866,7 +866,7 @@
         "Code": "ShutdownOfSingleWell",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -894,7 +894,7 @@
         "Code": "WorkforceHealthAndSafety",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:HealthAndSafety:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -922,7 +922,7 @@
         "Code": "PublicHealthAndSafety",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:HealthAndSafety:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -950,7 +950,7 @@
         "Code": "Business-Financial",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -978,7 +978,7 @@
         "Code": "Business-Non-Financial-AccountingAndControl",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -1006,7 +1006,7 @@
         "Code": "Business-Non-Financial-MediaAndPublicReaction",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -1034,7 +1034,7 @@
         "Code": "Business-Non-Financial-Government-Legal-RegulatoryEnforcement",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     },
     {
@@ -1062,7 +1062,7 @@
         "Code": "Business-Non-Financial-KeyStakeholderReaction",
         "AttributionAuthority": "Well Delivery Schema Group",
         "RiskConsequenceCategoryID": "{{NAMESPACE}}:reference-data--RiskConsequenceCategory:BusinessAndReputation:",
-        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA ce081240."
       }
     }
   ]
