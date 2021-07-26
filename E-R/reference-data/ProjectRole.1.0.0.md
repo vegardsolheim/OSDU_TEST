@@ -84,16 +84,16 @@ The role of an individual supporting a Project, such as Project Manager, Party C
 
 # Reference Values for ProjectRole.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Client Representative|Primary liason between contractor and operator.|ClientRep|
-|Party Chief|Leads crew responsible for execution.|PartyChief|
-|Project Manager|Leads project on behalf of operator.|ProjMgr|
-|Senior Observer|Leads team responsible for recording (data acquisition).|SnrObs|
+|`id` with prefix `namespace:reference-data--ProjectRole:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|ClientRep|Client Representative|Primary liason between contractor and operator.|ClientRep|Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.|
+|PartyChief|Party Chief|Leads crew responsible for execution.|PartyChief|Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.|
+|ProjMgr|Project Manager|Leads project on behalf of operator.|ProjMgr|Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.|
+|SnrObs|Senior Observer|Leads team responsible for recording (data acquisition).|SnrObs|Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.|
 
 
  

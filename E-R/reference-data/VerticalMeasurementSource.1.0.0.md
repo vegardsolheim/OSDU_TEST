@@ -85,14 +85,14 @@ Used to describe the type of vertical measurement sources.
 
 # Reference Values for VerticalMeasurementSource.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Driller|Measurement was taken by the Drilling company|DRL|
-|Logger|Measurement was taken by the Logging company|LOG|
+|`id` with prefix `namespace:reference-data--VerticalMeasurementSource:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|DRL|Driller|Measurement was taken by the Drilling company|DRL|Workbook Published/VerticalMeasurementSource.1.0.0.xlsx; commit SHA c1d72417.|
+|LOG|Logger|Measurement was taken by the Logging company|LOG|Workbook Published/VerticalMeasurementSource.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

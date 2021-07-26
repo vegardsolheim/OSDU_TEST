@@ -84,18 +84,18 @@ Geometry along which a velocity model is defined, such as line (could be checksh
 
 # Reference Values for DimensionType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|1D_TL|Unidimensional TimeLogged Dataset|1DTL|
-|1D|Unidimensional Dataset|1D|
-|2D_TL|Bidimensional TimeLogged Dataset|2DTL|
-|2D|Bidimensional Dataset|2D|
-|3D_TL|Tridimensional TimeLogged Dataset|3DTL|
-|3D|Tridimensional Dataset|3D|
+|`id` with prefix `namespace:reference-data--DimensionType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|1DTL|1D_TL|Unidimensional TimeLogged Dataset|1DTL|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|
+|1D|1D|Unidimensional Dataset|1D|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|
+|2DTL|2D_TL|Bidimensional TimeLogged Dataset|2DTL|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|
+|2D|2D|Bidimensional Dataset|2D|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|
+|3DTL|3D_TL|Tridimensional TimeLogged Dataset|3DTL|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|
+|3D|3D|Tridimensional Dataset|3D|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

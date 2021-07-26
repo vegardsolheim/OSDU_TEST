@@ -12,7 +12,7 @@ from Scripts.Report import Report
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.IndexerHintsReport import IndexerHintsReport
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
-from Scripts.ReferenceValueWorkbookReader import ReferenceValueWorkbookReader
+from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
 
 
@@ -76,7 +76,7 @@ class ErAnalyzer(object):
         Logger.report(report_spelling=False)
 
     def __create_reports(self, entities):
-        workbook_reader = ReferenceValueWorkbookReader(self.pub_proposed_priority)
+        workbook_reader = ReferenceValueManifestReader(self.pub_proposed_priority)
         for entity in entities:
             if not Constants.skip_this(entity):
                 print('Working on markdown for {}'.format(entity))
