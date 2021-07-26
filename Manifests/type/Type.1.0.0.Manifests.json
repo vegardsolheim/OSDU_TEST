@@ -3417,43 +3417,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:LithologyCode",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "LithologyCode",
-        "Description": "Code defining the type of lithology such as ANH for Anhydrite, BAS for Basalt, VOL for Volcanics",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LithologyCode.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--LithologyCode:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "osdu"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "OPEN"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:type--Type:LithologyType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {

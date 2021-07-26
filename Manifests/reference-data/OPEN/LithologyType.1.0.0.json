@@ -22,10 +22,10 @@
       },
       "data": {
         "Name": "Anhydrite",
+        "Description": "Lithology type for Anhydrite.",
         "Code": "ANH",
         "AttributionAuthority": "SLB",
-        "ID": "ANH",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -49,10 +49,10 @@
       },
       "data": {
         "Name": "Basalt",
+        "Description": "Lithology type for Basalt.",
         "Code": "BAS",
         "AttributionAuthority": "SLB",
-        "ID": "BAS",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -76,10 +76,10 @@
       },
       "data": {
         "Name": "Basalt, Dolerite",
+        "Description": "Lithology type for Basalt, Dolerite.",
         "Code": "BD",
         "AttributionAuthority": "SLB",
-        "ID": "BD",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -103,10 +103,10 @@
       },
       "data": {
         "Name": "Bitumen",
+        "Description": "Lithology type for Bitumen.",
         "Code": "BIT",
         "AttributionAuthority": "Shell",
-        "ID": "BIT",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -130,10 +130,10 @@
       },
       "data": {
         "Name": "Boulders",
+        "Description": "Lithology type for Boulders.",
         "Code": "BO",
         "AttributionAuthority": "SLB",
-        "ID": "BO",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -157,10 +157,10 @@
       },
       "data": {
         "Name": "Breccia",
+        "Description": "Lithology type for Breccia.",
         "Code": "BX",
         "AttributionAuthority": "SLB",
-        "ID": "BX",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -184,10 +184,10 @@
       },
       "data": {
         "Name": "Bundstone",
+        "Description": "Lithology type for Bundstone.",
         "Code": "BU",
         "AttributionAuthority": "SLB",
-        "ID": "BU",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -211,10 +211,10 @@
       },
       "data": {
         "Name": "Chalk",
+        "Description": "Lithology type for Chalk.",
         "Code": "CHK",
         "AttributionAuthority": "Shell",
-        "ID": "CHK",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -238,10 +238,10 @@
       },
       "data": {
         "Name": "Chert",
+        "Description": "Lithology type for Chert.",
         "Code": "CHT",
         "AttributionAuthority": "SLB",
-        "ID": "CHT",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -265,10 +265,10 @@
       },
       "data": {
         "Name": "Clay",
+        "Description": "Lithology type for Clay.",
         "Code": "CLY",
         "AttributionAuthority": "Shell",
-        "ID": "CLY",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -292,10 +292,10 @@
       },
       "data": {
         "Name": "Clay-shale",
+        "Description": "Lithology type for Clay-shale.",
         "Code": "CSH",
         "AttributionAuthority": "SLB",
-        "ID": "CSH",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -319,10 +319,10 @@
       },
       "data": {
         "Name": "Claystone",
+        "Description": "Lithology type for Claystone.",
         "Code": "CST",
         "AttributionAuthority": "SLB",
-        "ID": "CST",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -346,10 +346,10 @@
       },
       "data": {
         "Name": "Coal",
+        "Description": "Lithology type for Coal.",
         "Code": "COAL",
         "AttributionAuthority": "SLB",
-        "ID": "COAL",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -373,9 +373,10 @@
       },
       "data": {
         "Name": "Coal, Anthracite",
+        "Description": "Lithology type for Coal, Anthracite.",
         "Code": "COA",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA d3b1785c."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -399,10 +400,10 @@
       },
       "data": {
         "Name": "Coal, Bituminous",
+        "Description": "Lithology type for Coal, Bituminous.",
         "Code": "COB",
         "AttributionAuthority": "Shell",
-        "ID": "COB",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -426,10 +427,10 @@
       },
       "data": {
         "Name": "Coal, Lignite",
+        "Description": "Lithology type for Coal, Lignite.",
         "Code": "COL",
         "AttributionAuthority": "Shell",
-        "ID": "COL",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -453,10 +454,10 @@
       },
       "data": {
         "Name": "Cobbles",
+        "Description": "Lithology type for Cobbles.",
         "Code": "CB",
         "AttributionAuthority": "SLB",
-        "ID": "CB",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -480,10 +481,10 @@
       },
       "data": {
         "Name": "Conglomerate",
+        "Description": "Lithology type for Conglomerate.",
         "Code": "CONG",
         "AttributionAuthority": "SLB",
-        "ID": "CONG",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -507,10 +508,10 @@
       },
       "data": {
         "Name": "Diatomite",
+        "Description": "Lithology type for Diatomite.",
         "Code": "DIA",
         "AttributionAuthority": "SLB",
-        "ID": "DIA",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -534,10 +535,10 @@
       },
       "data": {
         "Name": "Dolomite",
+        "Description": "Lithology type for Dolomite.",
         "Code": "DOL",
         "AttributionAuthority": "SLB",
-        "ID": "DOL",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -561,10 +562,10 @@
       },
       "data": {
         "Name": "Evaporite",
+        "Description": "Lithology type for Evaporite.",
         "Code": "EV",
         "AttributionAuthority": "SLB",
-        "ID": "EV",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -588,10 +589,10 @@
       },
       "data": {
         "Name": "Evaporites, Anhydrites",
+        "Description": "Lithology type for Evaporites, Anhydrites.",
         "Code": "EVA",
         "AttributionAuthority": "Shell",
-        "ID": "EVA",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -615,10 +616,10 @@
       },
       "data": {
         "Name": "Evaporites, Gypsum",
+        "Description": "Lithology type for Evaporites, Gypsum.",
         "Code": "EVG",
         "AttributionAuthority": "Shell",
-        "ID": "EVG",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -642,10 +643,10 @@
       },
       "data": {
         "Name": "Evaporites, Halite",
+        "Description": "Lithology type for Evaporites, Halite.",
         "Code": "EVH",
         "AttributionAuthority": "Shell",
-        "ID": "EVH",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -669,10 +670,10 @@
       },
       "data": {
         "Name": "Glacial Till",
+        "Description": "Lithology type for Glacial Till.",
         "Code": "GLA",
         "AttributionAuthority": "Shell",
-        "ID": "GLA",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -696,10 +697,10 @@
       },
       "data": {
         "Name": "Gneiss",
+        "Description": "Lithology type for Gneiss.",
         "Code": "GN",
         "AttributionAuthority": "Shell",
-        "ID": "GN",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -723,10 +724,10 @@
       },
       "data": {
         "Name": "Grainstone",
+        "Description": "Lithology type for Grainstone.",
         "Code": "GRN",
         "AttributionAuthority": "SLB",
-        "ID": "GRN",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -750,10 +751,10 @@
       },
       "data": {
         "Name": "Granite",
+        "Description": "Lithology type for Granite.",
         "Code": "GRT",
         "AttributionAuthority": "SLB",
-        "ID": "GRT",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -777,10 +778,10 @@
       },
       "data": {
         "Name": "Gravel",
+        "Description": "Lithology type for Gravel.",
         "Code": "GRV",
         "AttributionAuthority": "Shell",
-        "ID": "GRV",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -804,10 +805,10 @@
       },
       "data": {
         "Name": "Greywacke",
+        "Description": "Lithology type for Greywacke.",
         "Code": "GRW",
         "AttributionAuthority": "Shell",
-        "ID": "GRW",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -831,10 +832,10 @@
       },
       "data": {
         "Name": "Gypsum",
+        "Description": "Lithology type for Gypsum.",
         "Code": "GYP",
         "AttributionAuthority": "SLB",
-        "ID": "GYP",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -858,10 +859,10 @@
       },
       "data": {
         "Name": "Halite",
+        "Description": "Lithology type for Halite.",
         "Code": "HAL",
         "AttributionAuthority": "SLB",
-        "ID": "HAL",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -885,10 +886,10 @@
       },
       "data": {
         "Name": "K/Mg Salt",
+        "Description": "Lithology type for K/Mg Salt.",
         "Code": "KMG",
         "AttributionAuthority": "Shell",
-        "ID": "KMG",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -912,10 +913,10 @@
       },
       "data": {
         "Name": "Lignite",
+        "Description": "Lithology type for Lignite.",
         "Code": "LIG",
         "AttributionAuthority": "Shell",
-        "ID": "LIG",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -939,10 +940,10 @@
       },
       "data": {
         "Name": "Limestone",
+        "Description": "Lithology type for Limestone.",
         "Code": "LST",
         "AttributionAuthority": "SLB",
-        "ID": "LST",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -966,10 +967,10 @@
       },
       "data": {
         "Name": "Limestone, Argillaceous",
+        "Description": "Lithology type for Limestone, Argillaceous.",
         "Code": "LSA",
         "AttributionAuthority": "Shell",
-        "ID": "LSA",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -993,10 +994,10 @@
       },
       "data": {
         "Name": "Limestone, Dolomitic",
+        "Description": "Lithology type for Limestone, Dolomitic.",
         "Code": "LSD",
         "AttributionAuthority": "Shell",
-        "ID": "LSD",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1020,10 +1021,10 @@
       },
       "data": {
         "Name": "Limestone, Fossiliferous",
+        "Description": "Lithology type for Limestone, Fossiliferous.",
         "Code": "LSF",
         "AttributionAuthority": "Shell",
-        "ID": "LSF",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1047,10 +1048,10 @@
       },
       "data": {
         "Name": "Limestone, Micritic",
+        "Description": "Lithology type for Limestone, Micritic.",
         "Code": "LSM",
         "AttributionAuthority": "Shell",
-        "ID": "LSM",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1074,10 +1075,10 @@
       },
       "data": {
         "Name": "Limestone, Ooilitic",
+        "Description": "Lithology type for Limestone, Ooilitic.",
         "Code": "LSO",
         "AttributionAuthority": "Shell",
-        "ID": "LSO",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1101,10 +1102,10 @@
       },
       "data": {
         "Name": "Limestone, Porous",
+        "Description": "Lithology type for Limestone, Porous.",
         "Code": "LSP",
         "AttributionAuthority": "Shell",
-        "ID": "LSP",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1128,10 +1129,10 @@
       },
       "data": {
         "Name": "Limestone, Sparitic",
+        "Description": "Lithology type for Limestone, Sparitic.",
         "Code": "LSS",
         "AttributionAuthority": "Shell",
-        "ID": "LSS",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1155,10 +1156,10 @@
       },
       "data": {
         "Name": "Marl",
+        "Description": "Lithology type for Marl.",
         "Code": "MRL",
         "AttributionAuthority": "SLB",
-        "ID": "MRL",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1182,10 +1183,10 @@
       },
       "data": {
         "Name": "Metamorphic rock",
+        "Description": "Lithology type for Metamorphic rock.",
         "Code": "MM",
         "AttributionAuthority": "SLB",
-        "ID": "MM",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1209,10 +1210,10 @@
       },
       "data": {
         "Name": "Mudstone",
+        "Description": "Lithology type for Mudstone.",
         "Code": "SMD",
         "AttributionAuthority": "SLB",
-        "ID": "SMD",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1236,10 +1237,10 @@
       },
       "data": {
         "Name": "Packstone",
+        "Description": "Lithology type for Packstone.",
         "Code": "MDST",
         "AttributionAuthority": "SLB",
-        "ID": "MDST",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1263,10 +1264,10 @@
       },
       "data": {
         "Name": "Pebbles",
+        "Description": "Lithology type for Pebbles.",
         "Code": "PAST",
         "AttributionAuthority": "SLB",
-        "ID": "PAST",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1290,10 +1291,10 @@
       },
       "data": {
         "Name": "Radiolarite",
+        "Description": "Lithology type for Radiolarite.",
         "Code": "RAD",
         "AttributionAuthority": "SLB",
-        "ID": "RAD",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1317,10 +1318,10 @@
       },
       "data": {
         "Name": "Salt",
+        "Description": "Lithology type for Salt.",
         "Code": "SA",
         "AttributionAuthority": "Shell",
-        "ID": "SA",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1344,10 +1345,10 @@
       },
       "data": {
         "Name": "Sand",
+        "Description": "Lithology type for Sand.",
         "Code": "SD",
         "AttributionAuthority": "SLB",
-        "ID": "SD",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1371,10 +1372,10 @@
       },
       "data": {
         "Name": "Sandstone",
+        "Description": "Lithology type for Sandstone.",
         "Code": "SST",
         "AttributionAuthority": "SLB",
-        "ID": "SST",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1398,10 +1399,10 @@
       },
       "data": {
         "Name": "Sandstone, Coarse",
+        "Description": "Lithology type for Sandstone, Coarse.",
         "Code": "SSC",
         "AttributionAuthority": "Shell",
-        "ID": "SSC",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1425,10 +1426,10 @@
       },
       "data": {
         "Name": "Sandstone, Fine",
+        "Description": "Lithology type for Sandstone, Fine.",
         "Code": "SSF",
         "AttributionAuthority": "Shell",
-        "ID": "SSF",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1452,10 +1453,10 @@
       },
       "data": {
         "Name": "Sandstone, Fossiliferous",
+        "Description": "Lithology type for Sandstone, Fossiliferous.",
         "Code": "SSFO",
         "AttributionAuthority": "Shell",
-        "ID": "SSFO",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1479,10 +1480,10 @@
       },
       "data": {
         "Name": "Sandstone, Medium",
+        "Description": "Lithology type for Sandstone, Medium.",
         "Code": "SSM",
         "AttributionAuthority": "Shell",
-        "ID": "SSM",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1506,10 +1507,10 @@
       },
       "data": {
         "Name": "Sandstone, Silty",
+        "Description": "Lithology type for Sandstone, Silty.",
         "Code": "SSS",
         "AttributionAuthority": "Shell",
-        "ID": "SSS",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1533,10 +1534,10 @@
       },
       "data": {
         "Name": "Schist",
+        "Description": "Lithology type for Schist.",
         "Code": "SCH",
         "AttributionAuthority": "Shell",
-        "ID": "SCH",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1560,10 +1561,10 @@
       },
       "data": {
         "Name": "Shale",
+        "Description": "Lithology type for Shale.",
         "Code": "SH",
         "AttributionAuthority": "SLB",
-        "ID": "SH",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1587,10 +1588,10 @@
       },
       "data": {
         "Name": "Shale, Calcareous",
+        "Description": "Lithology type for Shale, Calcareous.",
         "Code": "SHC",
         "AttributionAuthority": "Shell",
-        "ID": "SHC",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1614,10 +1615,10 @@
       },
       "data": {
         "Name": "Shale, Dolomitic",
+        "Description": "Lithology type for Shale, Dolomitic.",
         "Code": "SHD",
         "AttributionAuthority": "Shell",
-        "ID": "SHD",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1641,10 +1642,10 @@
       },
       "data": {
         "Name": "Shale, Sandy",
+        "Description": "Lithology type for Shale, Sandy.",
         "Code": "SHS",
         "AttributionAuthority": "Shell",
-        "ID": "SHS",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1668,10 +1669,10 @@
       },
       "data": {
         "Name": "Shale, Silicious",
+        "Description": "Lithology type for Shale, Silicious.",
         "Code": "SHSI",
         "AttributionAuthority": "Shell",
-        "ID": "SHSI",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1695,10 +1696,10 @@
       },
       "data": {
         "Name": "Shale, Silty",
+        "Description": "Lithology type for Shale, Silty.",
         "Code": "SHSL",
         "AttributionAuthority": "Shell",
-        "ID": "SHSL",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1722,10 +1723,10 @@
       },
       "data": {
         "Name": "Silestone",
+        "Description": "Lithology type for Silestone.",
         "Code": "SLST",
         "AttributionAuthority": "SLB",
-        "ID": "SLST",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1749,10 +1750,10 @@
       },
       "data": {
         "Name": "Silt",
+        "Description": "Lithology type for Silt.",
         "Code": "SLT",
         "AttributionAuthority": "SLB",
-        "ID": "SLT",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1776,10 +1777,10 @@
       },
       "data": {
         "Name": "Sylvite",
+        "Description": "Lithology type for Sylvite.",
         "Code": "SYL",
         "AttributionAuthority": "SLB",
-        "ID": "SYL",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1803,10 +1804,10 @@
       },
       "data": {
         "Name": "Tuff",
+        "Description": "Lithology type for Tuff.",
         "Code": "TUFF",
         "AttributionAuthority": "Shell",
-        "ID": "TUFF",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1830,10 +1831,10 @@
       },
       "data": {
         "Name": "Volcanic rock",
+        "Description": "Lithology type for Volcanic rock.",
         "Code": "VOL",
         "AttributionAuthority": "SLB",
-        "ID": "VOL",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     },
     {
@@ -1857,10 +1858,10 @@
       },
       "data": {
         "Name": "Wakstone",
+        "Description": "Lithology type for Wakstone.",
         "Code": "WAK",
         "AttributionAuthority": "SLB",
-        "ID": "WAK",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA a038150a."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA be2c95e9."
       }
     }
   ]
