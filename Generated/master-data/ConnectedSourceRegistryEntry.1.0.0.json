@@ -153,7 +153,7 @@
               "x-osdu-attribution-revision": "Evergreen",
               "items": {
                 "type": "object",
-                "title": "SecurtyScheme",
+                "title": "SecurityScheme",
                 "description": "Metadata used to retrieve or generate credentials needed for authorization.",
                 "properties": {
                   "Name": {

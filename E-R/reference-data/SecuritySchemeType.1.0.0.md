@@ -94,14 +94,14 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
 
 # Reference Values for SecuritySchemeType.1.0.0
 
+* Status: Authoring
+* Governance: OPEN
 
-Status: Authoring
 
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Bearer Token|Requests are authorized using an access key, such as a JSON Web Token (JWT).|Bearer|OSDU|
-|OAuth 2.0|Requests are authorized using open, industry-standard OAuth 2.0 authorization flows.|OAuth2|OSDU|
+|`id` with prefix `namespace:reference-data--SecuritySchemeType:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|Bearer|Bearer Token|Requests are authorized using an access key, such as a JSON Web Token (JWT).|Bearer|OSDU|Workbook Authoring/SecuritySchemeType.1.0.0.xlsx; commit SHA No SHA yet.|
+|OAuth2|OAuth 2.0|Requests are authorized using open, industry-standard OAuth 2.0 authorization flows.|OAuth2|OSDU|Workbook Authoring/SecuritySchemeType.1.0.0.xlsx; commit SHA No SHA yet.|
 
 
  

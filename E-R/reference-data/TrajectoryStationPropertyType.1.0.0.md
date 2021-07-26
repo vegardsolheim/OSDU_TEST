@@ -113,6 +113,7 @@ The trajectory station property catalog for e.g. WellboreTrajectory AvailableTra
 * Status: Published
 * Governance: OPEN
 
+
 |`id` with prefix `namespace:reference-data--TrajectoryStationPropertyType:`|Name|NameAlias[].AliasName|Description|Code|PropertyType.Name|PropertyType.PropertyTypeID|UnitQuantityID|ValueCount|ValueType|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |AzimuthGN|Azimuth Grid North|azimuthGN, <br>AzimGN, <br>Azim(GN), <br>Azim, <br>AZIM, <br>AZIMUTH|Grid North referenced hole azimuth measurement. The &#x27;grid&#x27; is defined by WellboreTrajectory data.ProjectedCRSID.|AzimuthGN|azimuth|{{NAMESPACE}}:reference-data--PropertyType:46943a75-5fa3-4acf-8d9f-d9c4c748b1c9:|{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:|1|number|Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e.|

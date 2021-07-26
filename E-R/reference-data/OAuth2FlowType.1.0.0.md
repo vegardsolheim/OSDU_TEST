@@ -94,17 +94,17 @@ Flows, or grants, supported within the OAuth 2.0 authorization framework.
 
 # Reference Values for OAuth2FlowType.1.0.0
 
+* Status: Authoring
+* Governance: OPEN
 
-Status: Authoring
 
-
-|Name|Description|Code|AttributionAuthority|AttributionPublication|
-|-----|-----|-----|-----|-----|
-|Authorization Code|The Authorization Code grant type is used by confidential and public clients to exchange an authorization code for an access token.|AuthorizationCode|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|
-|Client Credentials|The Client Credentials grant type is used by clients to obtain an access token outside of the context of a user.  This is typically used by clients to access resources about themselves rather than to access a user&#x27;s resources.|ClientCredentials|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|
-|PKCE|PKCE (RFC 7636) is an extension to the Authorization Code flow to prevent several attacks and to be able to securely perform the OAuth exchange from public clients.|PKCE|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|
-|Password Grant|The Password grant type is a way to exchange a user&#x27;s credentials for an access token. Because the client application has to collect the user&#x27;s password and send it to the authorization server, it is not recommended that this grant be used at all anymore. NOTE: The latest OAuth 2.0 Security Best Current Practice disallows the password grant entirely. |PasswordCredentials|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|
-|Refresh Token|The Refresh Token grant type is used by clients to exchange a refresh token for an access token when the access token has expired.  This allows clients to continue to have a valid access token without further interaction with the user.|RefreshToken|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|
+|`id` with prefix `namespace:reference-data--OAuth2FlowType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|AuthorizationCode|Authorization Code|The Authorization Code grant type is used by confidential and public clients to exchange an authorization code for an access token.|AuthorizationCode|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA No SHA yet.|
+|ClientCredentials|Client Credentials|The Client Credentials grant type is used by clients to obtain an access token outside of the context of a user.  This is typically used by clients to access resources about themselves rather than to access a user&#x27;s resources.|ClientCredentials|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA No SHA yet.|
+|PKCE|PKCE|PKCE (RFC 7636) is an extension to the Authorization Code flow to prevent several attacks and to be able to securely perform the OAuth exchange from public clients.|PKCE|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA No SHA yet.|
+|PasswordCredentials|Password Grant|The Password grant type is a way to exchange a user&#x27;s credentials for an access token. Because the client application has to collect the user&#x27;s password and send it to the authorization server, it is not recommended that this grant be used at all anymore. NOTE: The latest OAuth 2.0 Security Best Current Practice disallows the password grant entirely. |PasswordCredentials|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA No SHA yet.|
+|RefreshToken|Refresh Token|The Refresh Token grant type is used by clients to exchange a refresh token for an access token when the access token has expired.  This allows clients to continue to have a valid access token without further interaction with the user.|RefreshToken|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA No SHA yet.|
 
 
  
