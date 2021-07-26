@@ -230,8 +230,6 @@ class "WellPlanningWellbore" <<master-data>>
    class "ChronoStratigraphy" <<reference-data>>
    "PlannedLithology" --> "*" "ChronoStratigraphy" : "GeologyIntervals[].ChronostratigraphicIDs[]"
    "PlannedLithology" --> "*" "WellboreTrajectory" : "GeologyIntervals[].ReferenceWellboreTrajectoryID"
-   class "LithologyCode" <<reference-data>>
-   "PlannedLithology" --> "*" "LithologyCode" : "GeologyIntervals[].LithologyCodeIDs[]"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

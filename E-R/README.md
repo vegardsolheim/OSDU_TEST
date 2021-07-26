@@ -154,7 +154,6 @@
 * [LineageRelationshipType.1.0.0](reference-data/LineageRelationshipType.1.0.0.md)
 * [LinerType.1.0.0](reference-data/LinerType.1.0.0.md)
 * [LithoStratigraphy.1.0.0](reference-data/LithoStratigraphy.1.0.0.md)
-* [LithologyCode.1.0.0](reference-data/LithologyCode.1.0.0.md)
 * [LithologyType.1.0.0](reference-data/LithologyType.1.0.0.md)
 * [LogCurveBusinessValue.1.0.0](reference-data/LogCurveBusinessValue.1.0.0.md)
 * [LogCurveFamily.1.0.0](reference-data/LogCurveFamily.1.0.0.md)

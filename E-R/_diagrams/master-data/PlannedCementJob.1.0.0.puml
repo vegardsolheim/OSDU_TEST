@@ -241,8 +241,6 @@ class "PlannedCementJob" <<master-data>>
    class "ChronoStratigraphy" <<reference-data>>
    "PlannedLithology" --> "*" "ChronoStratigraphy" : "GeologyIntervals[].ChronostratigraphicIDs[]"
    "PlannedLithology" --> "*" "WellboreTrajectory" : "GeologyIntervals[].ReferenceWellboreTrajectoryID"
-   class "LithologyCode" <<reference-data>>
-   "PlannedLithology" --> "*" "LithologyCode" : "GeologyIntervals[].LithologyCodeIDs[]"
    class "TubularAssembly" <<work-product-component>>
    "PlannedCementJob" --> "1" "TubularAssembly" : "WorkStringID"
    "TubularAssembly" *-- "1" "AbstractWPCGroupType" : "allOf"

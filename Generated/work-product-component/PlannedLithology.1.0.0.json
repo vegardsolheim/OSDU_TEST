@@ -231,9 +231,9 @@
                     "title": "Reference Datum",
                     "description": "Description of the Reference Datum used for Depth Measurement"
                   },
-                  "LithologyType": {
+                  "LithologyTypeID": {
                     "type": "string",
-                    "title": "Lithology Type",
+                    "title": "Lithology Type IDs",
                     "description": "The geological name for the type of lithology from the enum table listing a \n\t\t\t\t\tsubset of the OneGeology / CGI defined formation types.",
                     "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LithologyType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
@@ -243,17 +243,17 @@
                       }
                     ]
                   },
-                  "LithologyCodeIDs": {
+                  "LithologyTypeIDs": {
                     "type": "array",
-                    "title": "Lithology Code IDs",
-                    "description": "Array of lithological codes - allowing for one or more lithological codes.",
+                    "title": "Lithology Type IDs",
+                    "description": "Array of lithological types - allowing for one or more lithological types.",
                     "items": {
                       "type": "string",
-                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LithologyCode:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LithologyType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                       "x-osdu-relationship": [
                         {
                           "GroupType": "reference-data",
-                          "EntityType": "LithologyCode"
+                          "EntityType": "LithologyType"
                         }
                       ]
                     }
@@ -262,7 +262,7 @@
                 "required": [
                   "IntervalMeasuredDepthTop",
                   "IntervalMeasuredDepthBase",
-                  "LithologyType"
+                  "LithologyTypeID"
                 ]
               }
             }

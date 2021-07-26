@@ -334,8 +334,6 @@ class "WellActivityProgram" <<master-data>>
    class "ChronoStratigraphy" <<reference-data>>
    "PlannedLithology" --> "*" "ChronoStratigraphy" : "GeologyIntervals[].ChronostratigraphicIDs[]"
    "PlannedLithology" --> "*" "WellboreTrajectory" : "GeologyIntervals[].ReferenceWellboreTrajectoryID"
-   class "LithologyCode" <<reference-data>>
-   "PlannedLithology" --> "*" "LithologyCode" : "GeologyIntervals[].LithologyCodeIDs[]"
    class "HoleSection" <<master-data>>
    "WellPlanningWellbore" --> "1" "HoleSection" : "HoleSectionID"
    "HoleSection" *-- "1" "AbstractMaster" : "allOf"

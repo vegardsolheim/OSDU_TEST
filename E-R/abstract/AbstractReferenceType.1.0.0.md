@@ -88,7 +88,6 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [LineageRelationshipType.1.0.0](../reference-data/LineageRelationshipType.1.0.0.md) | allOf | one |
 | Included by | [LinerType.1.0.0](../reference-data/LinerType.1.0.0.md) | allOf | one |
 | Included by | [LithoStratigraphy.1.0.0](../reference-data/LithoStratigraphy.1.0.0.md) | allOf | one |
-| Included by | [LithologyCode.1.0.0](../reference-data/LithologyCode.1.0.0.md) | allOf | one |
 | Included by | [LithologyType.1.0.0](../reference-data/LithologyType.1.0.0.md) | allOf | one |
 | Included by | [LogCurveBusinessValue.1.0.0](../reference-data/LogCurveBusinessValue.1.0.0.md) | allOf | one |
 | Included by | [LogCurveFamily.1.0.0](../reference-data/LogCurveFamily.1.0.0.md) | allOf | one |

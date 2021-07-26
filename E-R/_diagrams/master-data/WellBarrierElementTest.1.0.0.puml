@@ -255,8 +255,6 @@ class "WellBarrierElementTest" <<master-data>>
    class "ChronoStratigraphy" <<reference-data>>
    "PlannedLithology" --> "*" "ChronoStratigraphy" : "GeologyIntervals[].ChronostratigraphicIDs[]"
    "PlannedLithology" --> "*" "WellboreTrajectory" : "GeologyIntervals[].ReferenceWellboreTrajectoryID"
-   class "LithologyCode" <<reference-data>>
-   "PlannedLithology" --> "*" "LithologyCode" : "GeologyIntervals[].LithologyCodeIDs[]"
    class "WellActivityProgram" <<master-data>>
    "WellBarrierElementTest" --> "1" "WellActivityProgram" : "WellActivityProgramID"
    "WellActivityProgram" *-- "1" "AbstractMaster" : "allOf"
