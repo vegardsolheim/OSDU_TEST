@@ -22,11 +22,10 @@
       },
       "data": {
         "Name": "Project ",
-        "Description": "A Project is the highest\u00a0hierarchical level of collections. A Project\u00a0generally\u00a0contains one to multiple studies",
+        "Description": "A Project generally contains one to multiple collections. A Project is often the highest hierarchical level of collections.",
         "Code": "Project ",
-        "AttributionAuthority": "Energistics",
-        "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/CollectionPurpose.1.0.0.xlsx; commit SHA 8dac190a."
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf."
       }
     },
     {
@@ -50,11 +49,11 @@
       },
       "data": {
         "Name": "Study",
-        "Description": "A collection containing members of a same analysis context",
+        "Description": "A collection containing members of a same analysis context.",
         "Code": "Study",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/CollectionPurpose.1.0.0.xlsx; commit SHA 8dac190a."
+        "Source": "Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf."
       }
     },
     {
@@ -82,7 +81,7 @@
         "Code": "Scenario",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/CollectionPurpose.1.0.0.xlsx; commit SHA 8dac190a."
+        "Source": "Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf."
       }
     },
     {
@@ -106,11 +105,11 @@
       },
       "data": {
         "Name": "Realization",
-        "Description": "A collection of members within a case representing a given parameter combination",
+        "Description": "A collection of members within a case representing a given parameter combination.",
         "Code": "Realization",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/CollectionPurpose.1.0.0.xlsx; commit SHA 8dac190a."
+        "Source": "Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf."
       }
     },
     {
@@ -138,7 +137,7 @@
         "Code": "Folder",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/CollectionPurpose.1.0.0.xlsx; commit SHA 8dac190a."
+        "Source": "Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf."
       }
     }
   ]
