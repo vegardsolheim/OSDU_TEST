@@ -3854,7 +3854,7 @@
       }
     ]
   },
-  "OAuth2FlowType.0.1.0": {
+  "OAuth2FlowType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
     ],
@@ -3866,7 +3866,7 @@
         "name": "ReferenceType"
       }
     ],
-    "kind": "osdu:wks:reference-data--OAuth2FlowType:0.1.0",
+    "kind": "osdu:wks:reference-data--OAuth2FlowType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -4953,7 +4953,7 @@
       }
     ]
   },
-  "SecuritySchemeType.0.1.0": {
+  "SecuritySchemeType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
     ],
@@ -4965,7 +4965,7 @@
         "name": "ReferenceType"
       }
     ],
-    "kind": "osdu:wks:reference-data--SecuritySchemeType:0.1.0",
+    "kind": "osdu:wks:reference-data--SecuritySchemeType:1.0.0",
     "relations": [
       {
         "cardinality": "1",

@@ -84,7 +84,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [LogType.1.0.0](../reference-data/LogType.1.0.0.md) | allOf | one |
 | Included by | [MarkerType.1.0.0](../reference-data/MarkerType.1.0.0.md) | allOf | one |
 | Included by | [MaterialType.1.0.0](../reference-data/MaterialType.1.0.0.md) | allOf | one |
-| Included by | [OAuth2FlowType.0.1.0](../reference-data/OAuth2FlowType.0.1.0.md) | allOf | one |
+| Included by | [OAuth2FlowType.1.0.0](../reference-data/OAuth2FlowType.1.0.0.md) | allOf | one |
 | Included by | [OSDUJsonExtensions.1.0.0](../reference-data/OSDUJsonExtensions.1.0.0.md) | allOf | one |
 | Included by | [OSDURegion.1.0.0](../reference-data/OSDURegion.1.0.0.md) | allOf | one |
 | Included by | [ObjectiveType.1.0.0](../reference-data/ObjectiveType.1.0.0.md) | allOf | one |
@@ -119,7 +119,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ResourceSecurityClassification.1.0.0](../reference-data/ResourceSecurityClassification.1.0.0.md) | allOf | one |
 | Included by | [SchemaFormatType.1.0.0](../reference-data/SchemaFormatType.1.0.0.md) | allOf | one |
 | Included by | [SectionType.1.0.0](../reference-data/SectionType.1.0.0.md) | allOf | one |
-| Included by | [SecuritySchemeType.0.1.0](../reference-data/SecuritySchemeType.0.1.0.md) | allOf | one |
+| Included by | [SecuritySchemeType.1.0.0](../reference-data/SecuritySchemeType.1.0.0.md) | allOf | one |
 | Included by | [SeismicAttributeType.1.0.0](../reference-data/SeismicAttributeType.1.0.0.md) | allOf | one |
 | Included by | [SeismicBinGridType.1.0.0](../reference-data/SeismicBinGridType.1.0.0.md) | allOf | one |
 | Included by | [SeismicDomainType.1.0.0](../reference-data/SeismicDomainType.1.0.0.md) | allOf | one |

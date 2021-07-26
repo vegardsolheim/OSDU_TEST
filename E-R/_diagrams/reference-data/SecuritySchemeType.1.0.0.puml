@@ -16,7 +16,7 @@ skinparam class {
     BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
-package "SecuritySchemeType.0.1.0 Entity" <<rectangle>>
+package "SecuritySchemeType.1.0.0 Entity" <<rectangle>>
 {
 abstract class "Abstraction of ReferenceType" <<ReferenceType>>
 "Abstraction of ReferenceType" <|-- "SecuritySchemeType"

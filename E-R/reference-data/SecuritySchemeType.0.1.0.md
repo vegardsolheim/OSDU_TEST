@@ -8,7 +8,7 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SecuritySchemeType:0.1.0`
 * Governance Authorities: SomeAuthority
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Proposal workbook SecuritySchemeType.0.1.0.xlsx](../../Proposals/reference-data/SecuritySchemeType.0.1.0.xlsx)
+* Link to &rarr; [Proposal workbook SecuritySchemeType.0.1.0.xlsx](../../Proposals/reference-data/SecuritySchemeType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema SecuritySchemeType.0.1.0.json](../../Authoring/reference-data/SecuritySchemeType.0.1.0.json)
 * Link to &rarr; [Generated Schema SecuritySchemeType.0.1.0.json](../../Generated/reference-data/SecuritySchemeType.0.1.0.json)
 * Link to &rarr; [Example Record SecuritySchemeType.0.1.0.json](../../Examples/reference-data/SecuritySchemeType.0.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

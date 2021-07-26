@@ -1,6 +1,6 @@
 {
-  "id": "namespace:reference-data--SecuritySchemeType:f58cce10-b001-5354-af53-87c2bea9ac83",
-  "kind": "osdu:wks:reference-data--SecuritySchemeType:0.1.0",
+  "id": "namespace:reference-data--OAuth2FlowType:c3711035-382d-574f-85cc-5a9ad4093e9c",
+  "kind": "osdu:wks:reference-data--OAuth2FlowType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

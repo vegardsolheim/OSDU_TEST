@@ -8,7 +8,7 @@ Flows, or grants, supported within the OAuth 2.0 authorization framework.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OAuth2FlowType:0.1.0`
 * Governance Authorities: SomeAuthority
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Proposal workbook OAuth2FlowType.0.1.0.xlsx](../../Proposals/reference-data/OAuth2FlowType.0.1.0.xlsx)
+* Link to &rarr; [Proposal workbook OAuth2FlowType.0.1.0.xlsx](../../Proposals/reference-data/OAuth2FlowType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema OAuth2FlowType.0.1.0.json](../../Authoring/reference-data/OAuth2FlowType.0.1.0.json)
 * Link to &rarr; [Generated Schema OAuth2FlowType.0.1.0.json](../../Generated/reference-data/OAuth2FlowType.0.1.0.json)
 * Link to &rarr; [Example Record OAuth2FlowType.0.1.0.json](../../Examples/reference-data/OAuth2FlowType.0.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

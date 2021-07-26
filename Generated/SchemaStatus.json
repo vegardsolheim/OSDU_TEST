@@ -122,6 +122,7 @@
   "osdu:wks:reference-data--MarkerType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--MaterialType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--OAuth2FlowType:0.1.0": "DEVELOPMENT",
+  "osdu:wks:reference-data--OAuth2FlowType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--OSDUJsonExtensions:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--OSDURegion:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--ObjectiveType:1.0.0": "DEVELOPMENT",
@@ -158,6 +159,7 @@
   "osdu:wks:reference-data--SchemaFormatType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--SectionType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--SecuritySchemeType:0.1.0": "DEVELOPMENT",
+  "osdu:wks:reference-data--SecuritySchemeType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--SeismicAttributeType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--SeismicBinGridType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--SeismicDomainType:1.0.0": "DEVELOPMENT",
@@ -222,5 +224,5 @@
   "osdu:wks:work-product-component--WellLog:1.1.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": "DEVELOPMENT",
-  "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": "DEVELOPMENT",
+  "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": "DEVELOPMENT"
 }
