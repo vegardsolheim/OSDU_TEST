@@ -32,7 +32,7 @@
         "Code": "Sheet",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": 2,
+        "AttributionRevision": "2",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -67,7 +67,7 @@
         "Code": "Dyke",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": 2,
+        "AttributionRevision": "2",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -102,7 +102,7 @@
         "Code": "Dome",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": 2,
+        "AttributionRevision": "2",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -137,7 +137,7 @@
         "Code": "Mushroom",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": 2,
+        "AttributionRevision": "2",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -172,7 +172,7 @@
         "Code": "Channel",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": 2,
+        "AttributionRevision": "2",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -207,7 +207,7 @@
         "Code": "Delta",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": 2,
+        "AttributionRevision": "2",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -242,7 +242,7 @@
         "Code": "Dune",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": 2,
+        "AttributionRevision": "2",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -277,7 +277,7 @@
         "Code": "Fan",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": 2,
+        "AttributionRevision": "2",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -312,7 +312,7 @@
         "Code": "Reef",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": 2,
+        "AttributionRevision": "2",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -347,7 +347,7 @@
         "Code": "Wedge",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": 2,
+        "AttributionRevision": "2",
         "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
       }
     }

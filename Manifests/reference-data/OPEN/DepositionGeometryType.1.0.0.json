@@ -32,7 +32,7 @@
         "Code": "ProportionalBetweenTopAndBottom",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": 2,
+        "AttributionRevision": "2",
         "Source": "Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA 00862106."
       }
     },
@@ -67,7 +67,7 @@
         "Code": "ParallelToBottom",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": 2,
+        "AttributionRevision": "2",
         "Source": "Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA 00862106."
       }
     },
@@ -102,7 +102,7 @@
         "Code": "ParallelToTop",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": 2,
+        "AttributionRevision": "2",
         "Source": "Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA 00862106."
       }
     },
@@ -137,7 +137,7 @@
         "Code": "ParallelToAnotherBoundary",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": 2,
+        "AttributionRevision": "2",
         "Source": "Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA 00862106."
       }
     }

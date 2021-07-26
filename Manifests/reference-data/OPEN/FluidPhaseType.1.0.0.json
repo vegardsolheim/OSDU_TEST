@@ -32,7 +32,7 @@
         "Code": "Aquifer",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": 2,
+        "AttributionRevision": "2",
         "Source": "Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -67,7 +67,7 @@
         "Code": "GasCap",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": 2,
+        "AttributionRevision": "2",
         "Source": "Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -102,7 +102,7 @@
         "Code": "OilColumn",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": 2,
+        "AttributionRevision": "2",
         "Source": "Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f."
       }
     },
@@ -137,7 +137,7 @@
         "Code": "Seal",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": 2,
+        "AttributionRevision": "2",
         "Source": "Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f."
       }
     }

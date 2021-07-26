@@ -25,7 +25,6 @@
         "Description": "An isolated interval in the Wellbore that functions to produce or inject fluids. A Wellbore Completion must be capable of isolating a fluid flow for continuous measurement.",
         "Code": "WellboreCompletion",
         "AttributionAuthority": "OSDU",
-        "ID": "WellboreCompletion",
         "Source": "Workbook Authoring/WellComponentType.1.0.0.xlsx; commit SHA ad4b6615."
       }
     },
@@ -53,7 +52,6 @@
         "Description": "A measured depth range within a Wellbore that is intended to put the Wellbore in contact with one or more stratigraphic zones for the purpose of injection, production or service.\u00a0WellboreContactIntervals ranges are always stratigraphically aligned, regardless of type.",
         "Code": "WellboreContactInterval",
         "AttributionAuthority": "OSDU",
-        "ID": "WellboreContactInterval",
         "Source": "Workbook Authoring/WellComponentType.1.0.0.xlsx; commit SHA ad4b6615."
       }
     },
@@ -81,7 +79,6 @@
         "Description": "This object represents a flow of fluids through a conduit determined by an installed wellhead configuration.",
         "Code": "WellheadStream",
         "AttributionAuthority": "OSDU",
-        "ID": "WellheadStream",
         "Source": "Workbook Authoring/WellComponentType.1.0.0.xlsx; commit SHA ad4b6615."
       }
     },
@@ -109,7 +106,6 @@
         "Description": "This represents a segmented  stream of fluids to support the allocation and aggregation of volumes.",
         "Code": "WellReportingStream",
         "AttributionAuthority": "OSDU",
-        "ID": "WellReportingStream",
         "Source": "Workbook Authoring/WellComponentType.1.0.0.xlsx; commit SHA ad4b6615."
       }
     }
