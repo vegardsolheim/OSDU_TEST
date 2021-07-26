@@ -1,5 +1,6 @@
 import os
 import html
+import copy
 
 from Scripts.Utility import Utility
 from Scripts.Constants import Constants
@@ -15,6 +16,7 @@ class ReferenceValueManifestReader(object):
         self.wb = None
         self.scanner = ReferenceValueRepoScanner(published_proposed_priority)
         self.entity = ''
+        self.entity_name = ''
         self.headers = list()
         self.table = list()
         self.state = ''
@@ -30,8 +32,8 @@ class ReferenceValueManifestReader(object):
             file_path = self.scanner.manifests[entity]
             self.state, self.governance = self.scanner.get_state__and_governance_for_entity(entity)
             self.manifest_records = list()
-            id_name = '`id` with prefix `namespace:reference-data--{}:`'.format(
-                Constants.entity_name_from_entity_version(entity))
+            self.entity_name = Constants.entity_name_from_entity_version(entity)
+            id_name = '`id` with prefix `namespace:reference-data--{}:`'.format(self.entity_name)
             self.headers = [id_name]
             if os.path.isfile(file_path):
                 manifest = Utility.load_json(file_path)
@@ -41,13 +43,38 @@ class ReferenceValueManifestReader(object):
                     record = dict()
                     id_code = manifest_record.get(Constants.SYS_ID).split(':', 2)[-1]
                     record[id_name] = id_code
-                    for k, v in manifest_record.get(Constants.SYS_DATA, dict()).items():
-                        self.__flatten_manifest_record(record, k, v)
-                    self.table.append(record)
-                    n = n + 1
-                    if n > 100:
-                        self.truncated = True
+                    if self.entity_name == 'UnitOfMeasureConfiguration':
+                        n = self.__uom_configuration_reference_value(manifest_record, record, n)
+                    else:
+                        n = self.__default_reference_value(manifest_record, record, n)
+
+                    if self.truncated:
                         break
+
+    def __default_reference_value(self, manifest_record, record: dict, n: int) -> int:
+        for k, v in manifest_record.get(Constants.SYS_DATA, dict()).items():
+            self.__flatten_manifest_record(record, k, v)
+        self.table.append(record)
+        n = n + 1
+        if n > 100:
+            self.truncated = True
+        return n
+
+    def __uom_configuration_reference_value(self, manifest_record, record: dict, n: int) -> int:
+        config = 'Configurations'
+        for k, v in manifest_record.get(Constants.SYS_DATA, dict()).items():
+            if k != config:
+                self.__flatten_manifest_record(record, k, v)
+        proto_record = copy.deepcopy(record)
+        for item in manifest_record.get(Constants.SYS_DATA, dict()).get(config):
+            i_record = copy.deepcopy(proto_record)
+            self.__flatten_manifest_record(i_record, config, item)
+            self.table.append(i_record)
+            n = n + 1
+            if n > 100:
+                self.truncated = True
+                break
+        return n
 
     def __flatten_manifest_record(self, record: dict, key: str, value):
         if isinstance(value, dict):
