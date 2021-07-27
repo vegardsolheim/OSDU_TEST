@@ -185,9 +185,9 @@
                     "description": "The depth at which the Marker was noted.",
                     "x-osdu-frame-of-reference": "UOM:length"
                   },
-                  "MarkerTVDSubSea": {
+                  "MarkerSubSeaVerticalDepth": {
                     "type": "number",
-                    "description": "The derived, cross-wellbore relevant, true vertical depth below sub sea.",
+                    "description": "The Marker's TVD converted to a Sub-Sea Vertical depth, i.e., below Mean Sea Level. Note that TVD values above MSL are negative. This is the same as true vertical depth referenced to the vertical CRS \u201cMSL depth\u201d.",
                     "x-osdu-frame-of-reference": "UOM:length"
                   },
                   "MarkerDate": {
