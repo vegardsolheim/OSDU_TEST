@@ -84,17 +84,17 @@ Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HT
 
 # Reference Values for AnisotropyType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|HTI|Horizontal transverse isotropy.|HTI|
-|Isotropic|Media does not exhibit anisotropy.|Isotropic|
-|Orthorhombic|Three orthogonal planes of symmetry.|Orthorhombic|
-|TTI|Tilted transverse isotropy.|TTI|
-|VTI|Vertical transverse isotropy.|VTI|
+|`id` with prefix `namespace:reference-data--AnisotropyType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|HTI|HTI|Horizontal transverse isotropy.|HTI|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
+|Isotropic|Isotropic|Media does not exhibit anisotropy.|Isotropic|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
+|Orthorhombic|Orthorhombic|Three orthogonal planes of symmetry.|Orthorhombic|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
+|TTI|TTI|Tilted transverse isotropy.|TTI|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
+|VTI|VTI|Vertical transverse isotropy.|VTI|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
 
 
  

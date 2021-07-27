@@ -84,17 +84,17 @@ Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plu
 
 # Reference Values for SeismicHorizonType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Envelope|Picked on peak of energy envelope.|Env|
-|Minus to Plus Zero Crossing|Picked on zero crossing, low to high.|ZeroUp|
-|Peak|Picked on local maximum.|Peak|
-|Plus to Minus Zero Crossing|Picked on zero crossing, high to low.|ZeroDown|
-|Trough|Picked on local minimum.|Trough|
+|`id` with prefix `namespace:reference-data--SeismicHorizonType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|Env|Envelope|Picked on peak of energy envelope.|Env|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|
+|Peak|Peak|Picked on local maximum.|Peak|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|
+|Trough|Trough|Picked on local minimum.|Trough|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|
+|ZeroDown|Plus to Minus Zero Crossing|Picked on zero crossing, high to low.|ZeroDown|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|
+|ZeroUp|Minus to Plus Zero Crossing|Picked on zero crossing, low to high.|ZeroUp|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|
 
 
  

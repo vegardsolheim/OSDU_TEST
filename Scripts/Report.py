@@ -12,7 +12,7 @@ from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 from Scripts.WorkedExamples import WorkedExamples
 from Scripts.ChangeReport import ChangeReport
 from Scripts.EntityDependencies import EntityDependencies
-from Scripts.ReferenceValueWorkbookReader import ReferenceValueWorkbookReader
+from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 from Scripts.IndexerHintsReport import IndexerHintsReport
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
 from Scripts.ProposalInventory import ProposalInventory
@@ -46,7 +46,7 @@ class Report(object):
     NA = 'n/a'
     COL_SEP = '|'
 
-    def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueWorkbookReader,
+    def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueManifestReader,
                  generate_review_proposal: str, suppressed_items: list):
         self.group_type = ''
         self.generate_review_proposal = generate_review_proposal
@@ -257,7 +257,8 @@ class Report(object):
         lines.append(Report.COL_SEP + Report.COL_SEP.join(sep) + Report.COL_SEP)
 
     def __reference_values(self, lines: list):
-        self.workbook_reader.read_by_entity_name(self.entity)
+        # self.workbook_reader.read_by_entity_name(self.entity)
+        self.workbook_reader.read_manifest(self.entity)
         if self.workbook_reader.is_ok():
             self.__back_to_overview(lines)
             lines.extend(self.workbook_reader.create_markdown())

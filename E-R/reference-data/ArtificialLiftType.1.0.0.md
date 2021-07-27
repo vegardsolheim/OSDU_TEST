@@ -84,18 +84,18 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 
 # Reference Values for ArtificialLiftType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|AliasName|AliasNameTypeID|Description|Code|AttributionAuthority|Action|Comment|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Beam Pump|Sucker-Rod Pump|-|Artificial lift applied with beam (or sucker-rod) pump.|BeamPump|OSDU|-|-|
-|Electrical Submersible Pump|ESP|Abbreviation|Artificial lift applied with an electrical, submersible, pump.|ElectricalSubmersiblePump|OSDU|update|Acronym -&gt; Abbreviation|
-|Gas Lift|-|-|Artificial lift applied with gas.|GasLift|OSDU|-|-|
-|No Artificial Lift|-|-|No artificial lift used|NoArtificialLift|OSDU|-|-|
-|Other Lift Type|-|-|Artificial lift applied with an unreferenced method|OtherLiftType|OSDU|-|-|
-|Progressive Cavity Pump|PCP|Abbreviation|Artificial lift applied with a progressive cavity pump|ProgressiveCavityPump|OSDU|update|Acronym -&gt; Abbreviation|
+|`id` with prefix `namespace:reference-data--ArtificialLiftType:`|Name|Description|Code|AttributionAuthority|Source|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|Comment|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|BeamPump|Beam Pump|Artificial lift applied with beam (or sucker-rod) pump.|BeamPump|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|Sucker-Rod Pump|None|-|
+|ElectricalSubmersiblePump|Electrical Submersible Pump|Artificial lift applied with an electrical, submersible, pump.|ElectricalSubmersiblePump|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|ESP|{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:|Acronym -&gt; Abbreviation|
+|GasLift|Gas Lift|Artificial lift applied with gas.|GasLift|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|None|None|-|
+|NoArtificialLift|No Artificial Lift|No artificial lift used|NoArtificialLift|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|None|None|-|
+|OtherLiftType|Other Lift Type|Artificial lift applied with an unreferenced method|OtherLiftType|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|None|None|-|
+|ProgressiveCavityPump|Progressive Cavity Pump|Artificial lift applied with a progressive cavity pump|ProgressiveCavityPump|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|PCP|{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:|Acronym -&gt; Abbreviation|
 
 
  
