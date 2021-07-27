@@ -84,15 +84,15 @@ Object that describes the actual planning status of an object - such as Tubular 
 
 # Reference Values for ActualIndicatorType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Concrete|The described object is in place, delivered and finalized|Concrete|
-|Planned|The described object is in a planning phase|Planned|
-|Prototyped|The described object is in delivered but on a testing/prototype version|Prototyped|
+|`id` with prefix `namespace:reference-data--ActualIndicatorType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|Concrete|Concrete|The described object is in place, delivered and finalized|Concrete|Workbook Published/ActualIndicatorType.1.0.0.xlsx; commit SHA c1d72417.|
+|Planned|Planned|The described object is in a planning phase|Planned|Workbook Published/ActualIndicatorType.1.0.0.xlsx; commit SHA c1d72417.|
+|Prototyped|Prototyped|The described object is in delivered but on a testing/prototype version|Prototyped|Workbook Published/ActualIndicatorType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

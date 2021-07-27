@@ -84,16 +84,16 @@ The dimensionality of trace data sets (not as acquired but as in the dataset), s
 
 # Reference Values for SeismicTraceDataDimensionalityType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|1D|Trace dataset represents a single depth point (e.g. seismogram)|1D|
-|2D|Trace dataset represents depth points along a line (e.g. section)|2D|
-|3D|Trace dataset represents  depth points across a plane (e.g. volume)|3D|
-|4D|Trace dataset represents depth points with time lapse|4D|
+|`id` with prefix `namespace:reference-data--SeismicTraceDataDimensionalityType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|1D|1D|Trace dataset represents a single depth point (e.g. seismogram)|1D|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|
+|2D|2D|Trace dataset represents depth points along a line (e.g. section)|2D|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|
+|3D|3D|Trace dataset represents  depth points across a plane (e.g. volume)|3D|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|
+|4D|4D|Trace dataset represents depth points with time lapse|4D|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|
 
 
  

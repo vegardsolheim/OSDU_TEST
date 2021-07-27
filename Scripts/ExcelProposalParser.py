@@ -329,9 +329,13 @@ class ExcelProposalParser(object):
             self.schema[Constants.PROPERTIES] = dict()
             return self.schema, self.schema[Constants.PROPERTIES]
         else:
-            all_of.append({
+            obj = {
                 Constants.TYPE: Constants.OBJECT,
-                Constants.PROPERTIES: {}})
+                Constants.PROPERTIES: {}
+            }
+            if sheet_group_type == 'abstract':
+                obj[Constants.TITLE] = self.pps.entity_type  # no anonymous objects for abstracts, please
+            all_of.append(obj)
             self.schema[Constants.ALL_OF] = all_of
             return self.schema[Constants.ALL_OF][-1], self.schema[Constants.ALL_OF][-1][Constants.PROPERTIES]
 

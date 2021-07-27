@@ -84,16 +84,16 @@ The record's license state. Typical values are: "Proprietary", "Licensed", "Unli
 
 # Reference Values for LicenseState.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Licensed|The data usage is under control of a license agreement (owned by other)|Licensed|
-|Open|The data is under control of an open licensing|Open|
-|Proprietary|The data is owned by the company|Proprietary|
-|Unlicensed|The data is public - without any license usage right that apply|Unlicensed|
+|`id` with prefix `namespace:reference-data--LicenseState:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|Licensed|Licensed|The data usage is under control of a license agreement (owned by other)|Licensed|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|
+|Open|Open|The data is under control of an open licensing|Open|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|
+|Proprietary|Proprietary|The data is owned by the company|Proprietary|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|
+|Unlicensed|Unlicensed|The data is public - without any license usage right that apply|Unlicensed|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

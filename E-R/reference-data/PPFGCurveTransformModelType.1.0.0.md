@@ -84,20 +84,20 @@ Name of the empirical calibrated model used for pressure calculation from a petr
 
 # Reference Values for PPFGCurveTransformModelType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Apparent Poisson&#x27;s Ratio|PPFG curve computed based on an apparent Poisson&#x27;s Ratio calibrated model |ApparentPoissonsRatio|OSDU|
-|Bowers|PPFG curve computed based on a Bowers calibrated model |Bowers|OSDU|
-|Diagenetic|PPFG curve computed based on a Diagenetic calibrated model |Diagenetic|OSDU|
-|Eaton-Daines|PPFG curve computed based on an Eaton-Daines calibrated model |EatonDaines|OSDU|
-|Eaton|PPFG curve computed based on an Eaton calibrated model |Eaton|OSDU|
-|Equivalent Depth|PPFG curve computed based on an &quot;Equivalent Depth&quot; calibrated model |EquivalentDepth|OSDU|
-|K0|PPFG curve computed based on a K0 calibrated model |K0|OSDU|
-|Stress Path|PPFG curve computed based on a &quot;Stress Path&quot; calibrated model |StressPath|OSDU|
+|`id` with prefix `namespace:reference-data--PPFGCurveTransformModelType:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|ApparentPoissonsRatio|Apparent Poisson&#x27;s Ratio|PPFG curve computed based on an apparent Poisson&#x27;s Ratio calibrated model |ApparentPoissonsRatio|OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
+|Bowers|Bowers|PPFG curve computed based on a Bowers calibrated model |Bowers|OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
+|Diagenetic|Diagenetic|PPFG curve computed based on a Diagenetic calibrated model |Diagenetic|OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
+|EatonDaines|Eaton-Daines|PPFG curve computed based on an Eaton-Daines calibrated model |EatonDaines|OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
+|Eaton|Eaton|PPFG curve computed based on an Eaton calibrated model |Eaton|OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
+|EquivalentDepth|Equivalent Depth|PPFG curve computed based on an &quot;Equivalent Depth&quot; calibrated model |EquivalentDepth|OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
+|K0|K0|PPFG curve computed based on a K0 calibrated model |K0|OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
+|StressPath|Stress Path|PPFG curve computed based on a &quot;Stress Path&quot; calibrated model |StressPath|OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

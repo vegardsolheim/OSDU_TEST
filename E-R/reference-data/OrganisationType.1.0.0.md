@@ -84,17 +84,17 @@ Used to describe the type of organisations.
 
 # Reference Values for OrganisationType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Academic Institution|Institution of higher learning.|AcademicInstitution|OSDU|
-|Government Agency|An organization performing an official governmental function.  |GovernmentAgency|OSDU|
-|Industry Organization|Association of industry companies for benefit of common good.|IndustryOrganization|OSDU|
-|Non-Governmental Organization|Not-for-profit private agency.|NonGovernmentalOrganization|OSDU|
-|Organisation Unit|Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit). |OrganisationUnit|OSDU|
+|`id` with prefix `namespace:reference-data--OrganisationType:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|AcademicInstitution|Academic Institution|Institution of higher learning.|AcademicInstitution|OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34.|
+|GovernmentAgency|Government Agency|An organization performing an official governmental function.  |GovernmentAgency|OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34.|
+|IndustryOrganization|Industry Organization|Association of industry companies for benefit of common good.|IndustryOrganization|OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34.|
+|NonGovernmentalOrganization|Non-Governmental Organization|Not-for-profit private agency.|NonGovernmentalOrganization|OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34.|
+|OrganisationUnit|Organisation Unit|Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit). |OrganisationUnit|OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
