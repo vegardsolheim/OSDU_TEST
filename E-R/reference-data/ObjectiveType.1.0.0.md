@@ -84,16 +84,16 @@ Purpose or intended use of a work product component, such as Stacking, Depth Mig
 
 # Reference Values for ObjectiveType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Code|
-|-----|-----|
-|Depth Migration|DepthMigration|
-|Stacking|Stacking|
-|Time Depth Conversion|TimeDepthConversion|
-|Time Migration|TimeMigration|
+|`id` with prefix `namespace:reference-data--ObjectiveType:`|Name|Code|Source|
+|-----|-----|-----|-----|
+|DepthMigration|Depth Migration|DepthMigration|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|
+|Stacking|Stacking|Stacking|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|
+|TimeDepthConversion|Time Depth Conversion|TimeDepthConversion|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|
+|TimeMigration|Time Migration|TimeMigration|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

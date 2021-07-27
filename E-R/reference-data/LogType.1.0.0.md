@@ -84,17 +84,17 @@ Used to describe the type of logs.
 
 # Reference Values for LogType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|(COMPANY: insert comment)|
-|-----|-----|-----|-----|
-|Composite|A single log created by splicing together two logs of the same type run at different times in the well; or by splicing two different types of log run at the same time.|Composite|-|
-|Corrected|A log, which has been environmentally corrected.|Corrected|-|
-|Edited|Logs, which have undergone depth shift, merge and other operations.|Edited|-|
-|Interpreted|An interpreted log.|Interpreted|Removed the synonymous &quot;Evaluated&quot;.|
-|Raw|As acquired from Field.|Raw|-|
+|`id` with prefix `namespace:reference-data--LogType:`|Name|Description|Code|Source|(COMPANY: insert comment)|
+|-----|-----|-----|-----|-----|-----|
+|Composite|Composite|A single log created by splicing together two logs of the same type run at different times in the well; or by splicing two different types of log run at the same time.|Composite|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Corrected|Corrected|A log, which has been environmentally corrected.|Corrected|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Edited|Edited|Logs, which have undergone depth shift, merge and other operations.|Edited|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Interpreted|Interpreted|An interpreted log.|Interpreted|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|Removed the synonymous &quot;Evaluated&quot;.|
+|Raw|Raw|As acquired from Field.|Raw|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|-|
 
 
  

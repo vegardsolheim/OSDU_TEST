@@ -84,16 +84,16 @@ Used to describe the OSDU regions.
 
 # Reference Values for OSDURegion.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|AWSEastUSA|Amazon Web Services - Region for East USA (Ohio)|AWSEastUSA|
-|AWSEuropeMilano|Amazon Web Services - European Region for Milano area|AWSEuropeMilano|
-|AzureAustralia|Microsoft Azure region for Australia|AzureAustralia|
-|AzureNorthEurope|Microsoft Azure region for Northern Europe|AzureNorthEurope|
+|`id` with prefix `namespace:reference-data--OSDURegion:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|AWSEastUSA|AWSEastUSA|Amazon Web Services - Region for East USA (Ohio)|AWSEastUSA|Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.|
+|AWSEuropeMilano|AWSEuropeMilano|Amazon Web Services - European Region for Milano area|AWSEuropeMilano|Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.|
+|AzureAustralia|AzureAustralia|Microsoft Azure region for Australia|AzureAustralia|Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.|
+|AzureNorthEurope|AzureNorthEurope|Microsoft Azure region for Northern Europe|AzureNorthEurope|Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

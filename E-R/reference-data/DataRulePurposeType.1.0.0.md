@@ -94,15 +94,15 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 
 # Reference Values for DataRulePurposeType.1.0.0
 
+* Status: Published
+* Governance: FIXED
 
-Status: Published
 
-
-|Name|AliasName|ID|Description|Code|
-|-----|-----|-----|-----|-----|
-|Error|ERROR|Error|Failing to pass the QualityDataRule causes an error.|Error|
-|Information|INFORMATION|Information|Failing to pass the QualityDataRule is informational only.|Information|
-|Warning|WARN|Warning|Failing to pass the QualityDataRule causes a warning.|Warning|
+|`id` with prefix `namespace:reference-data--DataRulePurposeType:`|Name|NameAlias[].AliasName|ID|Description|Code|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|Error|Error|ERROR|Error|Failing to pass the QualityDataRule causes an error.|Error|Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.|
+|Information|Information|INFORMATION|Information|Failing to pass the QualityDataRule is informational only.|Information|Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.|
+|Warning|Warning|WARN|Warning|Failing to pass the QualityDataRule causes a warning.|Warning|Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

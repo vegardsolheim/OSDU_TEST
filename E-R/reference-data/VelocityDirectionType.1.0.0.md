@@ -84,14 +84,14 @@ Direction or orientation associated with the velocity model such as vertical, di
 
 # Reference Values for VelocityDirectionType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Dip-Azimuth|The velocity follows the Dip-Azimuth direction|DipAzimuth|
-|Vertical|The velocity follows the vertical direction|Vertical|
+|`id` with prefix `namespace:reference-data--VelocityDirectionType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|DipAzimuth|Dip-Azimuth|The velocity follows the Dip-Azimuth direction|DipAzimuth|Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34.|
+|Vertical|Vertical|The velocity follows the vertical direction|Vertical|Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
