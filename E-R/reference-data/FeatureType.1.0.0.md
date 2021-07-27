@@ -84,19 +84,19 @@ Used to describe the type of features.
 
 # Reference Values for FeatureType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Base|An intersection with the base or bottom of a layer or an interval.|Base|OSDU|
-|Fault|An intersection with a fault, fracture or discontinuity. |Fault|OSDU|
-|Gas-Oil Contact|The location where the pore fluid changes from gas to oil.|GasOilContact|OSDU|
-|Gas-Water Contact|The location where the pore fluid changes from gas to water.|GasWaterContact|OSDU|
-|Oil-Water Contact|The location where the pore fluid changes from oil to water.|OilWaterContact|OSDU|
-|Seafloor|Also known as seabed, is the bottom of the ocean.|Seafloor|OSDU|
-|Top|An intersection the top or bottom of a layer or an interval.|Top|OSDU|
+|`id` with prefix `namespace:reference-data--FeatureType:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|Base|Base|An intersection with the base or bottom of a layer or an interval.|Base|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|
+|Fault|Fault|An intersection with a fault, fracture or discontinuity. |Fault|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|
+|GasOilContact|Gas-Oil Contact|The location where the pore fluid changes from gas to oil.|GasOilContact|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|
+|GasWaterContact|Gas-Water Contact|The location where the pore fluid changes from gas to water.|GasWaterContact|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|
+|OilWaterContact|Oil-Water Contact|The location where the pore fluid changes from oil to water.|OilWaterContact|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|
+|Seafloor|Seafloor|Also known as seabed, is the bottom of the ocean.|Seafloor|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|
+|Top|Top|An intersection the top or bottom of a layer or an interval.|Top|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

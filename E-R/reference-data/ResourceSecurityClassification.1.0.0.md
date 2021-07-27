@@ -84,20 +84,20 @@ Used to describe the resource security classifications.
 
 # Reference Values for ResourceSecurityClassification.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
-|-----|-----|-----|-----|-----|-----|
-|CLASSIFIED|Original SDU classification label &#x27;classified&#x27;.|CLASSIFIED|The Open Group|SDU|R1|
-|CONFIDENTIAL|Original SDU classification label &#x27;confidential&#x27;.|CONFIDENTIAL|The Open Group|SDU|R1|
-|Confidential|Applies to information which, if disclosed, would be prejudicial to the interests of the company or would cause serious damage to the interest of the company or its employees. A security incident involving unauthorized access to Confidential information will have a severity level of Major or Catastrophic, depending on the financial or time-to-recover impact, but never less than Major.|Confidential|The Open Group|OSDU|R3|
-|MOST-CONFIDENTIAL|Original SDU classification label &#x27;most-confidential&#x27;.|MOST-CONFIDENTIAL|The Open Group|SDU|R1|
-|Private|Applies to information available to employees and authorized third parties (e.g. contractors, interns) as part of routine business. A security incident involving unauthorized access to private information will have a severity level of Serious or Major, depending on the financial or time-to-recover impact, but never less than Serious. Unlabeled Information Assets are considered private by default.|Private|The Open Group|OSDU|R3|
-|Public|Applies to information which the company or individual routinely makes available to customers and third parties. |Public|The Open Group|OSDU|R3|
-|RESTRICTED|Original SDU classification label &#x27;restricted&#x27;.|RESTRICTED|The Open Group|SDU|R1|
-|Secret|Information is classified as Secret when it provides the company with a significant competitive edge, or shows specific business strategies and organizational directions, or is essential to the technical or financial success of a specific product or service. Unauthorized disclosure would cause serious damage to the interests of the company. The severity of an information security incident involving unauthorized access to Secret information will be reported as Catastrophic or Multi-Catastrophic, depending on the financial or time-to-recover impact, but never less than Catastrophic. |Secret|The Open Group|OSDU|R3|
+|`id` with prefix `namespace:reference-data--ResourceSecurityClassification:`|Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|CLASSIFIED|CLASSIFIED|Original SDU classification label &#x27;classified&#x27;.|CLASSIFIED|The Open Group|SDU|R1|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|
+|CONFIDENTIAL|CONFIDENTIAL|Original SDU classification label &#x27;confidential&#x27;.|CONFIDENTIAL|The Open Group|SDU|R1|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|
+|Confidential|Confidential|Applies to information which, if disclosed, would be prejudicial to the interests of the company or would cause serious damage to the interest of the company or its employees. A security incident involving unauthorized access to Confidential information will have a severity level of Major or Catastrophic, depending on the financial or time-to-recover impact, but never less than Major.|Confidential|The Open Group|OSDU|R3|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|
+|MOST-CONFIDENTIAL|MOST-CONFIDENTIAL|Original SDU classification label &#x27;most-confidential&#x27;.|MOST-CONFIDENTIAL|The Open Group|SDU|R1|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|
+|Private|Private|Applies to information available to employees and authorized third parties (e.g. contractors, interns) as part of routine business. A security incident involving unauthorized access to private information will have a severity level of Serious or Major, depending on the financial or time-to-recover impact, but never less than Serious. Unlabeled Information Assets are considered private by default.|Private|The Open Group|OSDU|R3|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|
+|Public|Public|Applies to information which the company or individual routinely makes available to customers and third parties. |Public|The Open Group|OSDU|R3|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|
+|RESTRICTED|RESTRICTED|Original SDU classification label &#x27;restricted&#x27;.|RESTRICTED|The Open Group|SDU|R1|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|
+|Secret|Secret|Information is classified as Secret when it provides the company with a significant competitive edge, or shows specific business strategies and organizational directions, or is essential to the technical or financial success of a specific product or service. Unauthorized disclosure would cause serious damage to the interests of the company. The severity of an information security incident involving unauthorized access to Secret information will be reported as Catastrophic or Multi-Catastrophic, depending on the financial or time-to-recover impact, but never less than Catastrophic. |Secret|The Open Group|OSDU|R3|Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

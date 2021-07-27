@@ -84,15 +84,15 @@ Used to describe the resource curation statuses.
 
 # Reference Values for ResourceCurationStatus.1.0.0
 
+* Status: Published
+* Governance: FIXED
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|CREATED|The resource instance has been created, but ingestion has not yet started.|CREATED|OSDU|
-|CURATED|The curation process has completed.  |CURATED|OSDU|
-|CURATING|The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.|CURATING|OSDU|
+|`id` with prefix `namespace:reference-data--ResourceCurationStatus:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|CREATED|CREATED|The resource instance has been created, but ingestion has not yet started.|CREATED|OSDU|Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34.|
+|CURATED|CURATED|The curation process has completed.  |CURATED|OSDU|Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34.|
+|CURATING|CURATING|The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.|CURATING|OSDU|Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

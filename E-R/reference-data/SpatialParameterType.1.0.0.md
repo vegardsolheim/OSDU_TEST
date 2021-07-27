@@ -84,16 +84,16 @@ Used to describe the type of spatial parameters.
 
 # Reference Values for SpatialParameterType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Federal Offshore Outline|Federal Offshore Outline|FederalOffshoreOutline|
-|Onshore Outline|Onshore Outline|OnshoreOutline|
-|Outline|Outline|Outline|
-|State Offshore Outline|State Offshore Outline|StateOffshoreOutline|
+|`id` with prefix `namespace:reference-data--SpatialParameterType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|FederalOffshoreOutline|Federal Offshore Outline|Federal Offshore Outline|FederalOffshoreOutline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|OnshoreOutline|Onshore Outline|Onshore Outline|OnshoreOutline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|Outline|Outline|Outline|Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|StateOffshoreOutline|State Offshore Outline|State Offshore Outline|StateOffshoreOutline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

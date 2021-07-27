@@ -84,36 +84,36 @@ Reference data for header names of standard fields used in storage file formats,
 
 # Reference Values for HeaderKeyName.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|CMPX|X coordinate of bin center|CMPX|
-|CMPY|Y coordinate of bin center|CMPY|
-|CMP|Bin number for 2D|CMP|
-|Crossline|Crossline coordinate of bin center|Crossline|
-|Datum Elevation REC|Elevation of vertical datum at receiver, referenced to geodetic datum of CRS|DATUMELEVREC|
-|Datum Elevation SRC|Elevation of vertical datum at source, referenced to geodetic datum of CRS|DATUMELEVSRC|
-|Inline|Inline coordinate of bin center|Inline|
-|NSAMP|Number of samples|NSAMP|
-|REC-Elev|Receiver elevation|RECELEV|
-|REC-Water-Z|Receiver water depth|RECWATERZ|
-|RECX|X coordinate of receiver|RECX|
-|RECY|Y coordinate of receiver|RECY|
-|SAMPINT|Sample interval|SAMPINT|
-|SP-Scalar|Scalar for Shotpoint number|SPSCALAR|
-|SP|Shotpoint number|SP|
-|SRC-Elev|Source ground elevation|SRCELEV|
-|SRC-Water-Z|Source water depth|SRCWATERZ|
-|SRCX|X coordinate of energy source|SRCX|
-|SRCY|Y coordinate of energy source|SRCY|
-|SRCZ|Source depth|SRCZ|
-|Start Time|The time associated with the first sample, often the delay recording time.|STARTTIME|
-|Time Datum|Elevation at zero time, usually referenced to MSL.|TIMEDATUM|
-|XY-Scalar|Scalar for position coordinates|XYSCALAR|
-|Z-Scalar|Scalar for elevations|ZSCALAR|
+|`id` with prefix `namespace:reference-data--HeaderKeyName:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|CMPX|CMPX|X coordinate of bin center|CMPX|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|CMPY|CMPY|Y coordinate of bin center|CMPY|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|CMP|CMP|Bin number for 2D|CMP|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|Crossline|Crossline|Crossline coordinate of bin center|Crossline|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|DATUMELEVREC|Datum Elevation REC|Elevation of vertical datum at receiver, referenced to geodetic datum of CRS|DATUMELEVREC|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|DATUMELEVSRC|Datum Elevation SRC|Elevation of vertical datum at source, referenced to geodetic datum of CRS|DATUMELEVSRC|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|Inline|Inline|Inline coordinate of bin center|Inline|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|NSAMP|NSAMP|Number of samples|NSAMP|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|RECELEV|REC-Elev|Receiver elevation|RECELEV|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|RECWATERZ|REC-Water-Z|Receiver water depth|RECWATERZ|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|RECX|RECX|X coordinate of receiver|RECX|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|RECY|RECY|Y coordinate of receiver|RECY|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SAMPINT|SAMPINT|Sample interval|SAMPINT|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SPSCALAR|SP-Scalar|Scalar for Shotpoint number|SPSCALAR|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SP|SP|Shotpoint number|SP|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SRCELEV|SRC-Elev|Source ground elevation|SRCELEV|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SRCWATERZ|SRC-Water-Z|Source water depth|SRCWATERZ|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SRCX|SRCX|X coordinate of energy source|SRCX|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SRCY|SRCY|Y coordinate of energy source|SRCY|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SRCZ|SRCZ|Source depth|SRCZ|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|STARTTIME|Start Time|The time associated with the first sample, often the delay recording time.|STARTTIME|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|TIMEDATUM|Time Datum|Elevation at zero time, usually referenced to MSL.|TIMEDATUM|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|XYSCALAR|XY-Scalar|Scalar for position coordinates|XYSCALAR|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|ZSCALAR|Z-Scalar|Scalar for elevations|ZSCALAR|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
