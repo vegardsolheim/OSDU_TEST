@@ -22,10 +22,11 @@
       },
       "data": {
         "Name": "Abnormal Tendency Changes",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to abnormal tendency changes",
         "Code": "AbnormalTendencyChanges",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -49,10 +50,11 @@
       },
       "data": {
         "Name": "Asset",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to asset",
-        "AttributionAuthority": "WITSML",
         "Code": "Asset",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -76,10 +78,11 @@
       },
       "data": {
         "Name": "Automotive",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to automotive",
-        "AttributionAuthority": "WITSML",
         "Code": "Automotive",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -103,10 +106,11 @@
       },
       "data": {
         "Name": "Ballooning",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:WellboreStability:",
         "Description": "Use to categorize a risk as related to ballooning",
-        "AttributionAuthority": "WITSML",
         "Code": "Ballooning",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -130,10 +134,11 @@
       },
       "data": {
         "Name": "Bed Parallel",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:WellboreStability:",
         "Description": "Use to categorize a risk as related to bed parallel",
         "Code": "BedParallel",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -157,10 +162,11 @@
       },
       "data": {
         "Name": "Bha Change For Directional",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:DirectionalDrilling:",
         "Description": "Use to categorize a risk as related to BHA change for directional",
         "Code": "BhaChangeForDirectional",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -184,10 +190,11 @@
       },
       "data": {
         "Name": "Bit Balling",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Bit:",
         "Description": "Use to categorize a risk as related to bit balling",
         "Code": "BitBalling",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -211,10 +218,11 @@
       },
       "data": {
         "Name": "Bit Or Bha Performance",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Bit:",
         "Description": "Use to categorize a risk as related to bit or BHA performance",
         "Code": "BitOrBhaPerformance",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -238,10 +246,11 @@
       },
       "data": {
         "Name": "Blow Out Preventer Events",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to blow out preventer events",
         "Code": "BlowOutPreventerEvents",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -265,10 +274,11 @@
       },
       "data": {
         "Name": "Breakouts",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:WellboreStability:",
         "Description": "Use to categorize a risk as related to breakouts",
-        "AttributionAuthority": "WITSML",
         "Code": "Breakouts",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -292,10 +302,11 @@
       },
       "data": {
         "Name": "Broaching",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to broaching",
-        "AttributionAuthority": "WITSML",
         "Code": "Broaching",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -319,10 +330,11 @@
       },
       "data": {
         "Name": "Casing Collapse",
+        "RiskCategoryID": "Casing",
         "Description": "Use to categorize a risk as related to casing collapse",
         "Code": "CasingCollapse",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -346,10 +358,11 @@
       },
       "data": {
         "Name": "Casing Rotation Or Reciprocation Required",
+        "RiskCategoryID": "Casing",
         "Description": "Use to categorize a risk as related to casing rotation or reciprocation required.",
         "Code": "CasingRotationOrReciprocationRequired",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4358c09e."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -373,10 +386,11 @@
       },
       "data": {
         "Name": "Casing Surge Losses",
+        "RiskCategoryID": "Casing",
         "Description": "Use to categorize a risk as related to casing surge losses",
         "Code": "CasingSurgeLosses",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -400,10 +414,11 @@
       },
       "data": {
         "Name": "Circulating Equipment Failure",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:EquipmentFailure:",
         "Description": "Use to categorize a risk as related to circulating equipment failure",
         "Code": "CirculatingEquipmentFailure",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -427,10 +442,11 @@
       },
       "data": {
         "Name": "Completion Equipment Failure",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Completion:",
         "Description": "Use to categorize a risk as related to completion equipment failure",
         "Code": "CompletionEquipmentFailure",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -454,10 +470,11 @@
       },
       "data": {
         "Name": "Completion Or Casing",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Completion:",
         "Description": "Use to categorize a risk as related to completion or casing",
         "Code": "CompletionOrCasing",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -481,10 +498,11 @@
       },
       "data": {
         "Name": "Delay Due To Political Unrest",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to delay due to political unrest",
         "Code": "DelayDueToPoliticalUnrest",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -508,10 +526,11 @@
       },
       "data": {
         "Name": "Downhole Tool",
+        "RiskCategoryID": "Mechanical",
         "Description": "Use to categorize a risk as related to downhole tool",
         "Code": "DownholeTool",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -535,10 +554,11 @@
       },
       "data": {
         "Name": "Drilling Greater Than 1000 Feet/Day",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:TimeRelated:",
         "Description": "Use to categorize a risk as related to drilling greater than 1000 feet/day",
         "Code": "DrillingGreaterThan1000Feet/Day",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -562,10 +582,11 @@
       },
       "data": {
         "Name": "Drilling Greater Than 2000 Feet/Day",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:TimeRelated:",
         "Description": "Use to categorize a risk as related to drilling greater than 2000 feet/day",
         "Code": "DrillingGreaterThan2000Feet/Day",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -589,10 +610,11 @@
       },
       "data": {
         "Name": "Drilling Less Than 20 Feet/Day",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:TimeRelated:",
         "Description": "Use to categorize a risk as related to drilling less than 20 feet/day",
         "Code": "DrillingLessThan20Feet/Day",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -616,10 +638,11 @@
       },
       "data": {
         "Name": "Drilling Optimization",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to drilling optimization",
         "Code": "DrillingOptimization",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -643,10 +666,11 @@
       },
       "data": {
         "Name": "Early Cement Setup",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to early cement setup",
         "Code": "EarlyCementSetup",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -670,10 +694,11 @@
       },
       "data": {
         "Name": "Electrical System Failure",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:EquipmentFailure:",
         "Description": "Use to categorize a risk as related to electrical system failure",
         "Code": "ElectricalSystemFailure",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -697,10 +722,11 @@
       },
       "data": {
         "Name": "Environmental",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:HealthSafetyAndEnvironment:",
         "Description": "Use to categorize a risk as related to environmental",
-        "AttributionAuthority": "WITSML",
         "Code": "Environmental",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -724,10 +750,11 @@
       },
       "data": {
         "Name": "Excessive Bit Wear Or Gauge",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Bit:",
         "Description": "Use to categorize a risk as related to excessive bit wear or gauge",
         "Code": "ExcessiveBitWearOrGauge",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -751,10 +778,11 @@
       },
       "data": {
         "Name": "Excessive Casing Wear Or Cuttings",
+        "RiskCategoryID": "Casing",
         "Description": "Use to categorize a risk as related to excessive casing wear or cuttings",
         "Code": "ExcessiveCasingWearOrCuttings",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -778,10 +806,11 @@
       },
       "data": {
         "Name": "Excessive Circulation",
+        "RiskCategoryID": "Hydraulics",
         "Description": "Use to categorize a risk as related to excessive circulation",
         "Code": "ExcessiveCirculation",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -805,10 +834,11 @@
       },
       "data": {
         "Name": "Excessive Doglegs",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:DirectionalDrilling:",
         "Description": "Use to categorize a risk as related to excessive doglegs",
         "Code": "ExcessiveDoglegs",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -832,10 +862,11 @@
       },
       "data": {
         "Name": "Excessive Drag",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:WellboreStability:",
         "Description": "Use to categorize a risk as related to excessive drag",
         "Code": "ExcessiveDrag",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -859,10 +890,11 @@
       },
       "data": {
         "Name": "Excessive Formation Damage Or Skin",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:WellboreStability:",
         "Description": "Use to categorize a risk as related to excessive formation damage or skin",
         "Code": "ExcessiveFormationDamageOrSkin",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -886,10 +918,11 @@
       },
       "data": {
         "Name": "Excessive Pipe Cement Scaling",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to excessive pipe cement scaling",
         "Code": "ExcessivePipeCementScaling",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -913,10 +946,11 @@
       },
       "data": {
         "Name": "Excessive Time For Bha Makeup",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:TimeRelated:",
         "Description": "Use to categorize a risk as related to excessive time for BHA makeup",
         "Code": "ExcessiveTimeForBhaMakeup",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -940,10 +974,11 @@
       },
       "data": {
         "Name": "Excessive Torque",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:WellboreStability:",
         "Description": "Use to categorize a risk as related to excessive torque",
         "Code": "ExcessiveTorque",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -967,10 +1002,11 @@
       },
       "data": {
         "Name": "Failed Inspections Or Fatigue Wear",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:EquipmentFailure:",
         "Description": "Use to categorize a risk as related to failed inspections or fatigue wear",
         "Code": "FailedInspectionsOrFatigueWear",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -994,10 +1030,11 @@
       },
       "data": {
         "Name": "Fishing",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to fishing",
-        "AttributionAuthority": "WITSML",
         "Code": "Fishing",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1021,10 +1058,11 @@
       },
       "data": {
         "Name": "Formation Integrity Test",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to formation integrity test",
         "Code": "FormationIntegrityTest",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1048,10 +1086,11 @@
       },
       "data": {
         "Name": "Fracture Problems",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:WellboreStability:",
         "Description": "Use to categorize a risk as related to fracture problems",
         "Code": "FractureProblems",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1075,10 +1114,11 @@
       },
       "data": {
         "Name": "Gas Hydrates",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to gas hydrates",
         "Code": "GasHydrates",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1102,10 +1142,11 @@
       },
       "data": {
         "Name": "Gas Kick",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to the occurrence of a gas kick",
         "Code": "GasKick",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4358c09e."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1129,10 +1170,11 @@
       },
       "data": {
         "Name": "Geosteering",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:DirectionalDrilling:",
         "Description": "Use to categorize a risk as related to geosteering",
-        "AttributionAuthority": "WITSML",
         "Code": "Geosteering",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1156,10 +1198,11 @@
       },
       "data": {
         "Name": "Good Hole Cleaning At High Rop",
+        "RiskCategoryID": "Hydraulics",
         "Description": "Use to categorize a risk as related to good hole cleaning at high ROP",
         "Code": "GoodHoleCleaningAtHighRop",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1183,10 +1226,11 @@
       },
       "data": {
         "Name": "Gumbo Problems",
+        "RiskCategoryID": "Hydraulics",
         "Description": "Use to categorize a risk as related to gumbo problems",
         "Code": "GumboProblems",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1210,10 +1254,11 @@
       },
       "data": {
         "Name": "High Ecd - Rheology Related",
+        "RiskCategoryID": "Hydraulics",
         "Description": "Use to categorize a risk as related to high ECD rheology related",
         "Code": "HighEcd-RheologyRelated",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1237,10 +1282,11 @@
       },
       "data": {
         "Name": "High Mud Weight",
+        "RiskCategoryID": "Hydraulics",
         "Description": "Use to categorize a risk as related to high mud weight",
         "Code": "HighMudWeight",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1264,10 +1310,11 @@
       },
       "data": {
         "Name": "High Rate Of Bit Penetration",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:TimeRelated:",
         "Description": "Use to categorize a risk as related to high rate of bit penetration",
         "Code": "HighRateOfBitPenetration",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1291,10 +1338,11 @@
       },
       "data": {
         "Name": "Hoisting Equipment Failure",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:EquipmentFailure:",
         "Description": "Use to categorize a risk as related to hoisting equipment failure",
         "Code": "HoistingEquipmentFailure",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1318,10 +1366,11 @@
       },
       "data": {
         "Name": "Health Safety and Environment",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:HealthSafetyAndEnvironment:",
         "Description": "Use to categorize a risk as related to HSE",
         "Code": "HealthSafetyAndEnvironment",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1345,10 +1394,11 @@
       },
       "data": {
         "Name": "In-Field Referencing (Ifr) Actions",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:DirectionalDrilling:",
         "Description": "Use to categorize a risk as related to in-field referencing (IFR) actions",
         "Code": "In-FieldReferencing-Ifr-Actions",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1372,10 +1422,11 @@
       },
       "data": {
         "Name": "Information",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to information",
-        "AttributionAuthority": "WITSML",
         "Code": "Information",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1399,10 +1450,11 @@
       },
       "data": {
         "Name": "Junk In Hole",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:EquipmentFailure:",
         "Description": "Use to categorize a risk as related to junk in hole",
         "Code": "JunkInHole",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1426,10 +1478,11 @@
       },
       "data": {
         "Name": "Leak-Off Test",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to leak-off test",
         "Code": "Leak-OffTest",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1453,10 +1506,11 @@
       },
       "data": {
         "Name": "Loss Circulation",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to the occurrence of lost circulation",
         "Code": "LossCirculation",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4358c09e."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1480,10 +1534,11 @@
       },
       "data": {
         "Name": "Lost Cones Or Broken Cutters",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Bit:",
         "Description": "Use to categorize a risk as related to lost cones or broken cutters",
         "Code": "LostConesOrBrokenCutters",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1507,10 +1562,11 @@
       },
       "data": {
         "Name": "Low Rate Of Bit Penetration",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Bit:",
         "Description": "Use to categorize a risk as related to low rate of bit penetration",
         "Code": "LowRateOfBitPenetration",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1534,10 +1590,11 @@
       },
       "data": {
         "Name": "Mechanical",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:EquipmentFailure:",
         "Description": "Use to categorize a risk as related to mechanical",
-        "AttributionAuthority": "WITSML",
         "Code": "Mechanical",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1561,10 +1618,11 @@
       },
       "data": {
         "Name": "Milling",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to milling",
-        "AttributionAuthority": "WITSML",
         "Code": "Milling",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1588,10 +1646,11 @@
       },
       "data": {
         "Name": "Miscellaneous Rig Equipment",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:EquipmentFailure:",
         "Description": "Use to categorize a risk as related to miscellaneous rig equipment",
         "Code": "MiscellaneousRigEquipment",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1615,10 +1674,11 @@
       },
       "data": {
         "Name": "Motor Or Rotary Steerable System Failure",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:EquipmentFailure:",
         "Description": "Use to categorize a risk as related to motor or rotary steerable system failure",
         "Code": "MotorOrRotarySteerableSystemFailure",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1642,10 +1702,11 @@
       },
       "data": {
         "Name": "Mud Stability Problems",
+        "RiskCategoryID": "Hydraulics",
         "Description": "Use to categorize a risk as related to mud stability problems",
         "Code": "MudStabilityProblems",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1669,10 +1730,11 @@
       },
       "data": {
         "Name": "Mud Weight Change",
+        "RiskCategoryID": "Hydraulics",
         "Description": "Use to categorize a risk as related to mud weight change",
         "Code": "MudWeightChange",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1696,10 +1758,11 @@
       },
       "data": {
         "Name": "Other",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to other",
-        "AttributionAuthority": "WITSML",
         "Code": "Other",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1723,10 +1786,11 @@
       },
       "data": {
         "Name": "Other Influx Or Kicks",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to the occurrence of other influx or kicks",
         "Code": "OtherInfluxOrKicks",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4358c09e."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1750,10 +1814,11 @@
       },
       "data": {
         "Name": "Pending Analysis",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to pending analysis",
         "Code": "PendingAnalysis",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1777,10 +1842,11 @@
       },
       "data": {
         "Name": "Performing A Kill",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to performing a well kill",
         "Code": "PerformingAKill",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1804,10 +1870,11 @@
       },
       "data": {
         "Name": "Personnel",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to personnel",
-        "AttributionAuthority": "WITSML",
         "Code": "Personnel",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1831,10 +1898,11 @@
       },
       "data": {
         "Name": "Pit Gain Or Loss",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to pit gain or loss",
         "Code": "PitGainOrLoss",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1858,10 +1926,11 @@
       },
       "data": {
         "Name": "Poor Hole Cleaning",
+        "RiskCategoryID": "Hydraulics",
         "Description": "Use to categorize a risk as related to the occurrence of poor hole cleaning",
         "Code": "PoorHoleCleaning",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4358c09e."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1885,10 +1954,11 @@
       },
       "data": {
         "Name": "Pore Pressure",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:WellboreStability:",
         "Description": "Use to categorize a risk as related to pore pressure",
         "Code": "PorePressure",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1912,10 +1982,11 @@
       },
       "data": {
         "Name": "Reaming Greater Than 2 Hours",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:TimeRelated:",
         "Description": "Use to categorize a risk as related to reaming greater than 2 hours",
         "Code": "ReamingGreaterThan2Hours",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1939,10 +2010,11 @@
       },
       "data": {
         "Name": "Resurveying",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:DirectionalDrilling:",
         "Description": "Use to categorize a risk as related to resurveying",
-        "AttributionAuthority": "WITSML",
         "Code": "Resurveying",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1966,10 +2038,11 @@
       },
       "data": {
         "Name": "Rig Communications",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to rig communications",
         "Code": "RigCommunications",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -1993,10 +2066,11 @@
       },
       "data": {
         "Name": "Rig Move",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to rig move",
         "Code": "RigMove",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2020,10 +2094,11 @@
       },
       "data": {
         "Name": "Riser Disconnect",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to riser disconnect",
         "Code": "RiserDisconnect",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2047,10 +2122,11 @@
       },
       "data": {
         "Name": "Shallow Gas Flow",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to shallow gas flow",
         "Code": "ShallowGasFlow",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2074,10 +2150,11 @@
       },
       "data": {
         "Name": "Shallow Water Influx",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to the occurrence of a shallow water influx",
         "Code": "ShallowWaterInflux",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4358c09e."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2101,10 +2178,11 @@
       },
       "data": {
         "Name": "Shoe Failures",
+        "RiskCategoryID": "Mechanical",
         "Description": "Use to categorize a risk as related to shoe failures",
         "Code": "ShoeFailures",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2128,10 +2206,11 @@
       },
       "data": {
         "Name": "Sidetrack",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:DirectionalDrilling:",
         "Description": "Use to categorize a risk as related to sidetrack",
-        "AttributionAuthority": "WITSML",
         "Code": "Sidetrack",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2155,10 +2234,11 @@
       },
       "data": {
         "Name": "Sloughing Or Packoffs",
+        "RiskCategoryID": "Hydraulics",
         "Description": "Use to categorize a risk as related to sloughing or packoffs",
         "Code": "SloughingOrPackoffs",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2182,10 +2262,11 @@
       },
       "data": {
         "Name": "Special Additives Needed",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to the need for special fluid additives",
         "Code": "SpecialAdditivesNeeded",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2209,10 +2290,11 @@
       },
       "data": {
         "Name": "Squeeze Jobs",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to squeeze jobs",
         "Code": "SqueezeJobs",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2236,10 +2318,11 @@
       },
       "data": {
         "Name": "Stick And Slip",
+        "RiskCategoryID": "Mechanical",
         "Description": "Use to categorize a risk as related to stick and slip",
         "Code": "StickAndSlip",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2263,10 +2346,11 @@
       },
       "data": {
         "Name": "Stratigraphy",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Other:",
         "Description": "Use to categorize a risk as related to stratigraphy",
-        "AttributionAuthority": "WITSML",
         "Code": "Stratigraphy",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2290,10 +2374,11 @@
       },
       "data": {
         "Name": "Stuck Casing Or Completion",
+        "RiskCategoryID": "Mechanical",
         "Description": "Use to categorize a risk as related to stuck casing or completion",
         "Code": "StuckCasingOrCompletion",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2317,10 +2402,11 @@
       },
       "data": {
         "Name": "Stuck Pipe",
+        "RiskCategoryID": "Mechanical",
         "Description": "Use to categorize a risk as related to stuck pipe",
         "Code": "StuckPipe",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2344,10 +2430,11 @@
       },
       "data": {
         "Name": "Surface Instrumentation Problems",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:EquipmentFailure:",
         "Description": "Use to categorize a risk as related to surface instrumentation problems",
         "Code": "SurfaceInstrumentationProblems",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2371,10 +2458,11 @@
       },
       "data": {
         "Name": "Surface System",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:EquipmentFailure:",
         "Description": "Use to categorize a risk as related to surface system",
         "Code": "SurfaceSystem",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2398,10 +2486,11 @@
       },
       "data": {
         "Name": "Tectonics",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:WellboreStability:",
         "Description": "Use to categorize a risk as related to tectonics",
-        "AttributionAuthority": "WITSML",
         "Code": "Tectonics",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2425,10 +2514,11 @@
       },
       "data": {
         "Name": "Tight Hole Or Overpull",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:WellboreStability:",
         "Description": "Use to categorize a risk as related to tight hole or overpull",
         "Code": "TightHoleOrOverpull",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2452,10 +2542,11 @@
       },
       "data": {
         "Name": "Time",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:TimeRelated:",
         "Description": "Use to categorize a risk as related to time",
-        "AttributionAuthority": "WITSML",
         "Code": "Time",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2479,10 +2570,11 @@
       },
       "data": {
         "Name": "Tool Or Equipment Failure",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:EquipmentFailure:",
         "Description": "Use to categorize a risk as related to tool or equipment failure",
         "Code": "ToolOrEquipmentFailure",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2506,10 +2598,11 @@
       },
       "data": {
         "Name": "Topdrive Failure",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:EquipmentFailure:",
         "Description": "Use to categorize a risk as related to topdrive failure",
         "Code": "TopdriveFailure",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2533,10 +2626,11 @@
       },
       "data": {
         "Name": "Trips Greater Than 24 Hours",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:TimeRelated:",
         "Description": "Use to categorize a risk as related to trips greater than 24 hours",
         "Code": "TripsGreaterThan24Hours",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2560,10 +2654,11 @@
       },
       "data": {
         "Name": "Twist Off",
+        "RiskCategoryID": "Mechanical",
         "Description": "Use to categorize a risk as related to twist off",
         "Code": "TwistOff",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2587,10 +2682,11 @@
       },
       "data": {
         "Name": "Uneven Wear Of Bha",
+        "RiskCategoryID": "Mechanical",
         "Description": "Use to categorize a risk as related to uneven wear of BHA",
         "Code": "UnevenWearOfBha",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2614,10 +2710,11 @@
       },
       "data": {
         "Name": "Uneven Wear Of Drillstring",
+        "RiskCategoryID": "Mechanical",
         "Description": "Use to categorize a risk as related to uneven wear of drillstring",
         "Code": "UnevenWearOfDrillstring",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2641,10 +2738,11 @@
       },
       "data": {
         "Name": "Unstable Zones",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:WellboreStability:",
         "Description": "Use to categorize a risk as related to unstable zones",
         "Code": "UnstableZones",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2668,10 +2766,11 @@
       },
       "data": {
         "Name": "Vibration - Axial",
+        "RiskCategoryID": "Mechanical",
         "Description": "Use to categorize a risk as related to vibration - axial",
         "Code": "Vibration-Axial",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2695,10 +2794,11 @@
       },
       "data": {
         "Name": "Vibration - Torsional",
+        "RiskCategoryID": "Mechanical",
         "Description": "Use to categorize a risk as related to vibration - torsional",
         "Code": "Vibration-Torsional",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2722,10 +2822,11 @@
       },
       "data": {
         "Name": "Vibration - Transverse",
+        "RiskCategoryID": "Mechanical",
         "Description": "Use to categorize a risk as related to vibration - transverse",
         "Code": "Vibration-Transverse",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2749,10 +2850,11 @@
       },
       "data": {
         "Name": "Vibration Unknown Or Rough Drilling",
+        "RiskCategoryID": "Mechanical",
         "Description": "Use to categorize a risk as related to vibration unknown or rough drilling",
         "Code": "VibrationUnknownOrRoughDrilling",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2776,10 +2878,11 @@
       },
       "data": {
         "Name": "Waiting On Decisions",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:TimeRelated:",
         "Description": "Use to categorize a risk as related to waiting on decisions",
         "Code": "WaitingOnDecisions",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2803,10 +2906,11 @@
       },
       "data": {
         "Name": "Waiting On Tools",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:TimeRelated:",
         "Description": "Use to categorize a risk as related to waiting on tools",
         "Code": "WaitingOnTools",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2830,10 +2934,11 @@
       },
       "data": {
         "Name": "Waiting On Weather",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:TimeRelated:",
         "Description": "Use to categorize a risk as related to waiting on weather",
         "Code": "WaitingOnWeather",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2857,10 +2962,11 @@
       },
       "data": {
         "Name": "Washouts",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:EquipmentFailure:",
         "Description": "Use to categorize a risk as related to washouts",
-        "AttributionAuthority": "WITSML",
         "Code": "Washouts",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 1f82363a."
+        "AttributionAuthority": "WITSML",
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2884,10 +2990,11 @@
       },
       "data": {
         "Name": "Well Collision - Actual",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:DirectionalDrilling:",
         "Description": "Use to categorize a risk as related to well collision - actual",
         "Code": "WellCollision-Actual",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2911,10 +3018,11 @@
       },
       "data": {
         "Name": "Well Collision - Technical",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:DirectionalDrilling:",
         "Description": "Use to categorize a risk as related to well collision - technical",
         "Code": "WellCollision-Technical",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2938,10 +3046,11 @@
       },
       "data": {
         "Name": "Wellbore Stability",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:WellboreStability:",
         "Description": "Use to categorize a risk as related to wellbore stability",
         "Code": "WellboreStability",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2965,10 +3074,11 @@
       },
       "data": {
         "Name": "Wireline Stuck In Hole",
+        "RiskCategoryID": "Mechanical",
         "Description": "Use to categorize a risk as related to wireline stuck in hole",
         "Code": "WirelineStuckInHole",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     },
     {
@@ -2992,10 +3102,11 @@
       },
       "data": {
         "Name": "Wrong Total Flow Area",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Bit:",
         "Description": "Use to categorize a risk as related to wrong total flow area",
         "Code": "WrongTotalFlowArea",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskSubCategory.1.0.0.xlsx; commit SHA 5d50161e."
       }
     }
   ]
