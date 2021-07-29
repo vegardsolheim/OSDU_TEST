@@ -76,6 +76,11 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
    It allows defaulting, customizations and personalization (this is driven by application logic of course) and
    a common persistence mechanism.        See
    [`osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0`](../E-R/reference-data/UnitOfMeasureConfiguration.1.0.0.md).
+   
+
+# Snapshot 2021-07-29
+Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-2021-07-29.md).
+
 1. **Anonymous object fragments** 
    1. The up to now anonymous object in the data `allOf` array is programmatically named `IndividualProperties` to assist 
       the schema version validation. Objects will be identified via their `title` to perform matching and comparison for
@@ -97,4 +102,3 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
       1. `data.Markers[].MarkerSubSeaVerticalDepth` The Marker's TVD converted to a Sub-Sea Vertical depth, i.e., 
          below Mean Sea Level. Note that TVD values above MSL are negative. This is the same as true vertical 
          depth referenced to the vertical CRS “MSL depth”.
-   
