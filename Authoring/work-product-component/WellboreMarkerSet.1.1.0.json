@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-supported-file-formats": [
     "WITSML",
     "RESQML",
@@ -54,14 +54,14 @@
                 "type": "string",
                 "title": "Marker Property Unit ID",
                 "description": "Unit of Measure for the marker properties of type MarkerPropertyType.",
-                "example": "partition-id:reference-data--UnitOfMeasure:dega:",
+                "example": "partition-id:reference-data--UnitOfMeasure:ft:",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "Name": {
                 "type": "string",
                 "title": "Name",
-                "description": "The name of the curve (e.g. column in a CSV document) as originally found. If absent The name of the MarkerPropertyType is intended to be used.",
-                "example": "AzimuthTN"
+                "description": "The name of the marker property (e.g. column in a CSV document) as originally found. If absent The name of the MarkerPropertyType is intended to be used.",
+                "example": "MissingThickness"
               }
             }
           }
