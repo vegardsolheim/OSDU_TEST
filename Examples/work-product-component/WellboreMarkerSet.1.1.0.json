@@ -295,8 +295,8 @@
     "AvailableMarkerProperties": [
       {
         "MarkerPropertyTypeID": "partition-id:reference-data--MarkerPropertyType:MissingThickness:",
-        "MarkerPropertyUnitID": "partition-id:reference-data--UnitOfMeasure:dega:",
-        "Name": "AzimuthTN"
+        "MarkerPropertyUnitID": "partition-id:reference-data--UnitOfMeasure:ft:",
+        "Name": "MissingThickness"
       }
     ],
     "Markers": [
