@@ -40,7 +40,7 @@
           },
           "items": {
             "type": "object",
-            "title": "Curve",
+            "title": "MarkerProperty",
             "description": "A set of properties describing a marker property which is available for this instance of a WellboreMarkerSet.",
             "properties": {
               "MarkerPropertyTypeID": {
