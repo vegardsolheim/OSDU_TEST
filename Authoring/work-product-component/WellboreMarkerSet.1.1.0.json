@@ -46,7 +46,7 @@
               "MarkerPropertyTypeID": {
                 "type": "string",
                 "title": "Marker Property Type ID",
-                "description": "The reference to a marker property type - of if interpreted as channels, the curve or channel name type, identifying e.g. MD, Inclination, Azimuth. This is a relationship to a reference-data--MarkerPropertyType record id.",
+                "description": "The reference to a marker property type - or if interpreted as CSV columns, the 'well-known column type. It is a relationship to a reference-data--MarkerPropertyType record id.",
                 "example": "partition-id:reference-data--MarkerPropertyType:MissingThickness:",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-MarkerPropertyType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
