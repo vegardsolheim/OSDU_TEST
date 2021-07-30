@@ -25,7 +25,6 @@
         "Description": "Activities and/or expenditures specified in an agreement. These are usually associated with start and/or end dates.",
         "Code": "WorkCommitment",
         "AttributionAuthority": "PPDM Members",
-        "ID": "WorkCommitment",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -54,7 +53,6 @@
         "Code": "Offset",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
-        "ID": "Offset",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -83,7 +81,6 @@
         "Code": "Rental",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
-        "ID": "Rental",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -111,7 +108,6 @@
         "Description": "An application to the lessor (permittor) whereby the lessee (permittee) indicates the intention to terminate all or part of the lease.",
         "Code": "SurrenderNotice",
         "AttributionAuthority": "PPDM Members",
-        "ID": "SurrenderNotice",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -139,7 +135,6 @@
         "Description": "Notice given to the lessor that a previously completed well is no longer being produced.",
         "Code": "SuspensionNotice",
         "AttributionAuthority": "PPDM Members",
-        "ID": "SuspensionNotice",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -167,7 +162,6 @@
         "Description": "A requirement to submit interim, periodic or final reports to other parties in an agreement. ",
         "Code": "Reporting",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Reporting",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -195,7 +189,6 @@
         "Description": "As set out in an agreement, a requirement to spud or complete a well or wells before a specified date, in specified locations or according to other conditions in the agreement.",
         "Code": "Drilling",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Drilling",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -223,7 +216,6 @@
         "Description": "A requirement to submit data to another party to the agreement. The agreement may define the data types, formats, quality, timing of delivery, etc.",
         "Code": "ReportingData",
         "AttributionAuthority": "PPDM Members",
-        "ID": "ReportingData",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -251,7 +243,6 @@
         "Description": "A requirement to return all data, obtained through an agreement for data sharing or data subscription, after a specified period of time or other conditions.",
         "Code": "ReturningData",
         "AttributionAuthority": "PPDM Members",
-        "ID": "ReturningData",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -279,7 +270,6 @@
         "Description": "A requirement that data shared or delivered according to the agreement is used only for specified purposes.",
         "Code": "IntendedUseOfData",
         "AttributionAuthority": "PPDM Members",
-        "ID": "IntendedUseOfData",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -307,7 +297,6 @@
         "Description": "A requirement to destroy all data, obtained through an agreement for data sharing or data subscription, after a specified period of time or other conditions.",
         "Code": "DeleteData",
         "AttributionAuthority": "PPDM Members",
-        "ID": "DeleteData",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -335,7 +324,6 @@
         "Description": "A restriction on the use of certain products derived from data obtained through purchase or subscription from a third party.",
         "Code": "LimitationOnDerivatives",
         "AttributionAuthority": "PPDM Members",
-        "ID": "LimitationOnDerivatives",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -363,7 +351,6 @@
         "Description": "A requirement, specified in a data sale or data sharing agreement, or a joint venture agreement, to hold confidential all data obtained pursuant to the agreement.",
         "Code": "DataConfidentiality",
         "AttributionAuthority": "PPDM Members",
-        "ID": "DataConfidentiality",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -392,7 +379,6 @@
         "Code": "ExportRestriction",
         "AttributionAuthority": "Wikipedia",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Export_restriction",
-        "ID": "ExportRestriction",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -420,7 +406,6 @@
         "Description": "A requirement to give advance notice to the lessor (permittor) or partners whereby the lessee (permittee) indicates the intention to terminate all or part of the lease.",
         "Code": "LeaseTermination",
         "AttributionAuthority": "PPDM Members",
-        "ID": "LeaseTermination",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -448,7 +433,6 @@
         "Description": "A specified duty to secure the data against unauthorized or unlawful access.",
         "Code": "DataSecurity",
         "AttributionAuthority": "PPDM Members",
-        "ID": "DataSecurity",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -476,7 +460,6 @@
         "Description": "A duty, specified in a JOA or other agreement, to share with all parties the data obtained during the life the agreement.",
         "Code": "DataSharing",
         "AttributionAuthority": "PPDM Members",
-        "ID": "DataSharing",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -504,7 +487,6 @@
         "Description": "Obligations for financial payments and accounting are specified in a Joint Operating Agreement, Lease, Purchase and Sale Agreement or other contract.",
         "Code": "Financial",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Financial",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -532,7 +514,6 @@
         "Description": "A requirement to pay money to a lessor (government or private) or the holder of a non-working interest. The royalty is based on the value of the produced resource. The rate and payment schedule are set out in an agreement (e.g. lease.)",
         "Code": "Royalty",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Royalty",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -561,7 +542,6 @@
         "Code": "OperationsNotice",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
-        "ID": "OperationsNotice",
         "Source": "Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }

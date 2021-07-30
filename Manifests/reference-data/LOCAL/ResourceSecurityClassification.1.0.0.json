@@ -27,7 +27,6 @@
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "SDU",
         "AttributionRevision": "R1",
-        "ID": "RESTRICTED",
         "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -57,7 +56,6 @@
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "SDU",
         "AttributionRevision": "R1",
-        "ID": "CLASSIFIED",
         "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -87,7 +85,6 @@
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "SDU",
         "AttributionRevision": "R1",
-        "ID": "CONFIDENTIAL",
         "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -117,7 +114,6 @@
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "SDU",
         "AttributionRevision": "R1",
-        "ID": "MOST-CONFIDENTIAL",
         "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -147,7 +143,6 @@
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "OSDU",
         "AttributionRevision": "R3",
-        "ID": "Public",
         "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -177,7 +172,6 @@
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "OSDU",
         "AttributionRevision": "R3",
-        "ID": "Private",
         "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -207,7 +201,6 @@
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "OSDU",
         "AttributionRevision": "R3",
-        "ID": "Confidential",
         "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -237,7 +230,6 @@
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "OSDU",
         "AttributionRevision": "R3",
-        "ID": "Secret",
         "Source": "Workbook Published/ResourceSecurityClassification.1.0.0.xlsx; commit SHA c1d72417."
       }
     }

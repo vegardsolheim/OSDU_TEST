@@ -24,7 +24,6 @@
         "Name": "Full Stack",
         "Description": "All traces in depth point gather are summed",
         "Code": "Stk",
-        "ID": "Stk",
         "Source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "Partial Stack",
         "Description": "A limited range of traces in depth point gather are summed",
         "Code": "PartStk",
-        "ID": "PartStk",
         "Source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648."
       }
     },
@@ -78,7 +76,6 @@
         "Name": "Partial Stack - Offset",
         "Description": "A limited range of traces in depth point gather - defined by shot-receiver offset - are summed",
         "Code": "OffStk",
-        "ID": "OffStk",
         "Source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648."
       }
     },
@@ -105,7 +102,6 @@
         "Name": "Partial Stack - Angle",
         "Description": "A limited range of traces in depth point gather - defined by incident angle - are summed",
         "Code": "AngStk",
-        "ID": "AngStk",
         "Source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648."
       }
     },
@@ -132,7 +128,6 @@
         "Name": "Partial Stack - Azimuth",
         "Description": "A limited range of traces in depth point gather - defined by shot-receiver azimuth - are summed",
         "Code": "AzmStk",
-        "ID": "AzmStk",
         "Source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648."
       }
     },
@@ -159,7 +154,6 @@
         "Name": "Diversity Stack",
         "Description": "Traces are summed using diversity algorithm (weighting by inverse energy level)",
         "Code": "DivStk",
-        "ID": "DivStk",
         "Source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648."
       }
     },
@@ -186,7 +180,6 @@
         "Name": "Median Stack",
         "Description": "Trace average of gather based on median rather than mean",
         "Code": "MedStk",
-        "ID": "MedStk",
         "Source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648."
       }
     }

@@ -32,7 +32,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "energyml",
         "AttributionRevision": "2.1",
-        "ID": "Integer",
         "Source": "Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c."
       }
     },
@@ -67,7 +66,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "energyml",
         "AttributionRevision": "2.1",
-        "ID": "Double",
         "Source": "Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c."
       }
     },
@@ -102,7 +100,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "energyml",
         "AttributionRevision": "2.1",
-        "ID": "String",
         "Source": "Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c."
       }
     },
@@ -137,7 +134,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "energyml",
         "AttributionRevision": "2.1",
-        "ID": "Timestamp",
         "Source": "Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c."
       }
     },
@@ -172,7 +168,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "energyml",
         "AttributionRevision": "2.1",
-        "ID": "SubActivity",
         "Source": "Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c."
       }
     },
@@ -207,7 +202,6 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "energyml",
         "AttributionRevision": "2.1",
-        "ID": "DataObject",
         "Source": "Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c."
       }
     }

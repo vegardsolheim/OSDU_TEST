@@ -24,7 +24,6 @@
         "Name": "Recording",
         "Description": "Performs data acquisition.",
         "Code": "Record",
-        "ID": "Record",
         "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "Line Clearing",
         "Description": "Prepares onshore swath access.",
         "Code": "LineClearing",
-        "ID": "LineClearing",
         "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -78,7 +76,6 @@
         "Name": "Positioning",
         "Description": "Establishes location of surface equipment.",
         "Code": "Position",
-        "ID": "Position",
         "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -105,7 +102,6 @@
         "Name": "Data Processing",
         "Description": "Transforms data.",
         "Code": "DataProcessing",
-        "ID": "DataProcessing",
         "Source": "Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }

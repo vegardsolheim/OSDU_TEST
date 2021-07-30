@@ -24,7 +24,6 @@
         "Name": "Reservoir",
         "Description": "'Reservoir'  type element of the petroleum system description",
         "Code": "Reservoir",
-        "ID": "Reservoir",
         "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "Source",
         "Description": "Source'  type element of the petroleum system description",
         "Code": "Source",
-        "ID": "Source",
         "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -78,7 +76,6 @@
         "Name": "Seal",
         "Description": "Seal'  type element of the petroleum system description",
         "Code": "Seal",
-        "ID": "Seal",
         "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -105,7 +102,6 @@
         "Name": "Geometry",
         "Description": "Geometry'  type element of the petroleum system description",
         "Code": "Geometry",
-        "ID": "Geometry",
         "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }

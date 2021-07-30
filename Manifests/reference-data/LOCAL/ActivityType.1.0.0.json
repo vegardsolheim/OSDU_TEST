@@ -27,7 +27,6 @@
         "AttributionAuthority": "POSC",
         "AttributionPublication": "http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html",
         "AttributionRevision": "2.2.2",
-        "ID": "RunTubular",
         "Source": "Workbook Published/ActivityType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -57,7 +56,6 @@
         "AttributionAuthority": "POSC",
         "AttributionPublication": "http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html",
         "AttributionRevision": "2.2.2",
-        "ID": "PullTubular",
         "Source": "Workbook Published/ActivityType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }

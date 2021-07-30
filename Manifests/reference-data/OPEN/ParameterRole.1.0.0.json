@@ -27,7 +27,6 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "evergreen",
         "AttributionRevision": "R3",
-        "ID": "Input",
         "Source": "Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c."
       }
     },
@@ -57,7 +56,6 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "evergreen",
         "AttributionRevision": "R3",
-        "ID": "InputDirect",
         "Source": "Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c."
       }
     },
@@ -87,7 +85,6 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "evergreen",
         "AttributionRevision": "R3",
-        "ID": "InputIndirect",
         "Source": "Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c."
       }
     },
@@ -117,7 +114,6 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "evergreen",
         "AttributionRevision": "R3",
-        "ID": "InputReference",
         "Source": "Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c."
       }
     },
@@ -147,7 +143,6 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "evergreen",
         "AttributionRevision": "R3",
-        "ID": "Output",
         "Source": "Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c."
       }
     },
@@ -177,7 +172,6 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "evergreen",
         "AttributionRevision": "R3",
-        "ID": "Control",
         "Source": "Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c."
       }
     },
@@ -207,7 +201,6 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "evergreen",
         "AttributionRevision": "R3",
-        "ID": "Constraint",
         "Source": "Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c."
       }
     },
@@ -237,7 +230,6 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "evergreen",
         "AttributionRevision": "R3",
-        "ID": "Agent",
         "Source": "Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c."
       }
     },
@@ -267,7 +259,6 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "evergreen",
         "AttributionRevision": "R3",
-        "ID": "Predecessor",
         "Source": "Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c."
       }
     },
@@ -297,7 +288,6 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "evergreen",
         "AttributionRevision": "R3",
-        "ID": "Successor",
         "Source": "Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c."
       }
     }

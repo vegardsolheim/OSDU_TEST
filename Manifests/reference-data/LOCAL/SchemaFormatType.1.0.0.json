@@ -31,7 +31,6 @@
         "Code": "UKOOA P1/84",
         "AttributionAuthority": "UKOOA",
         "AttributionPublication": "https://32zn56499nov99m251h4e9t8-wpengine.netdna-ssl.com/wp-content/uploads/2016/12/UKOOA_P184.pdf",
-        "ID": "UKOOA%20P1%2F84",
         "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -66,7 +65,6 @@
         "AttributionAuthority": "UKOOA",
         "AttributionPublication": "https://www.iogp.org/wp-content/uploads/2016/12/P1.pdf",
         "AttributionRevision": "1990-06-28 00:00:00",
-        "ID": "UKOOA%20P1%2F90",
         "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -101,7 +99,6 @@
         "AttributionAuthority": "IOGP",
         "AttributionPublication": "https://www.iogp.org/bookstore/product/ogp-p111-geophysical-position-data-exchange-format/",
         "AttributionRevision": "2012-11-01 00:00:00",
-        "ID": "IOGP%20P1%2F11",
         "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -136,7 +133,6 @@
         "AttributionAuthority": "IOGP",
         "AttributionPublication": "https://www.iogp.org/bookstore/product/ogp-p611-seismic-bin-grid-data-exchange-format/",
         "AttributionRevision": "2017-07-01 00:00:00",
-        "ID": "IOGP%20P6%2F11",
         "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -171,7 +167,6 @@
         "AttributionAuthority": "CWLS",
         "AttributionPublication": "https://www.cwls.org/wp-content/uploads/2014/09/LAS_20_Update_Jan2014.pdf",
         "AttributionRevision": "2014-01-01 00:00:00",
-        "ID": "CWLS%20LAS2",
         "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -206,7 +201,6 @@
         "AttributionAuthority": "CWLS",
         "AttributionPublication": "https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf",
         "AttributionRevision": "June-01-01",
-        "ID": "CWLS%20LAS3",
         "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }

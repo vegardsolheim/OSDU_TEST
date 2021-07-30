@@ -24,7 +24,6 @@
         "Name": "Thrust",
         "Description": "Low angle dip-slip fault with hanging wall moving up relative to footwall.",
         "Code": "Thrust",
-        "ID": "Thrust",
         "Source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "Reverse",
         "Description": "High angle dip-slip fault with hanging wall moving up relative to footwall.",
         "Code": "Reverse",
-        "ID": "Reverse",
         "Source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32."
       }
     },
@@ -78,7 +76,6 @@
         "Name": "Normal",
         "Description": "Dip-slip fault with hanging wall moving down relative to foot wall.",
         "Code": "Normal",
-        "ID": "Normal",
         "Source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32."
       }
     },
@@ -105,7 +102,6 @@
         "Name": "Strike-slip",
         "Description": "Fault with lateral slip.",
         "Code": "Strikeslip",
-        "ID": "Strikeslip",
         "Source": "Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32."
       }
     }

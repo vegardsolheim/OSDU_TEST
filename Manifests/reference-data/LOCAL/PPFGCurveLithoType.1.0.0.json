@@ -25,7 +25,6 @@
         "Description": "Curve associated to a sand dominant lithology",
         "Code": "Sand",
         "AttributionAuthority": "OSDU",
-        "ID": "Sand",
         "Source": "Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -53,7 +52,6 @@
         "Description": "Curve associated to a shale dominant lithology",
         "Code": "Shale",
         "AttributionAuthority": "OSDU",
-        "ID": "Shale",
         "Source": "Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -81,7 +79,6 @@
         "Description": "Curve associated to a carbonate dominant lithology",
         "Code": "Carbonate",
         "AttributionAuthority": "OSDU",
-        "ID": "Carbonate",
         "Source": "Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -109,7 +106,6 @@
         "Description": "Curve associated to a salt dominant lithology",
         "Code": "Salt",
         "AttributionAuthority": "OSDU",
-        "ID": "Salt",
         "Source": "Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -137,7 +133,6 @@
         "Description": "Curve associated to a igneous rock dominant lithology",
         "Code": "Igneous",
         "AttributionAuthority": "OSDU",
-        "ID": "Igneous",
         "Source": "Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -165,7 +160,6 @@
         "Description": "Curve associated to a composite lithology",
         "Code": "Composite",
         "AttributionAuthority": "OSDU",
-        "ID": "Composite",
         "Source": "Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }

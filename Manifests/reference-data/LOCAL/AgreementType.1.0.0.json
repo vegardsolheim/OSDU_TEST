@@ -30,7 +30,6 @@
         "Description": "Broker company holds beneficial interest in an agreement acquired for Beneficiary until transfer occurs to Beneficiary.",
         "Code": "AgencyTrust",
         "AttributionAuthority": "PPDM Members",
-        "ID": "AgencyTrust",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -63,7 +62,6 @@
         "Description": "Used to clarify working interests when the chain of title interests in an agreement (e.g. JOA) cannot be accurately determined.",
         "Code": "AmendingWorkingInterestClarification",
         "AttributionAuthority": "PPDM Members",
-        "ID": "AmendingWorkingInterestClarification",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -100,7 +98,6 @@
         "Code": "AssetSalePurchase",
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
-        "ID": "AssetSalePurchase",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -137,7 +134,6 @@
         "Code": "PurchaseAndSale",
         "AttributionAuthority": "Wikipedia",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Purchase_and_sale_agreement",
-        "ID": "PurchaseAndSale",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -174,7 +170,6 @@
         "Code": "AssignmentNovation",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
-        "ID": "AssignmentNovation",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -207,7 +202,6 @@
         "Description": "Assigns and novates the interest of the Assignor to the Assignee with all other partners (Third Parties) consenting to the disposition of Assignor's interest to Assignee. Third Party(s) are signatories to this agreement.",
         "Code": "AssignmentNovationAmending",
         "AttributionAuthority": "PPDM Members",
-        "ID": "AssignmentNovationAmending",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -241,7 +235,6 @@
         "Code": "CommonStreamOperating",
         "AttributionAuthority": "PJVA",
         "AttributionPublication": "https://pjva.ca/agreements/summaries/commonstream.php",
-        "ID": "CommonStreamOperating",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -275,7 +268,6 @@
         "Code": "Concession",
         "AttributionAuthority": "Investopedia",
         "AttributionPublication": "https://www.investopedia.com/terms/c/concessionagreement.asp",
-        "ID": "Concession",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -310,7 +302,6 @@
         "Code": "ConfidentialDisclosure",
         "AttributionAuthority": "Wikipedia",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Non-disclosure_agreement",
-        "ID": "ConfidentialDisclosure",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -344,7 +335,6 @@
         "Code": "Confidentiality",
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
-        "ID": "Confidentiality",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -379,7 +369,6 @@
         "Code": "ConstructionOwnershipOperating",
         "AttributionAuthority": "PJVA",
         "AttributionPublication": "https://pjva.ca/agreements/summaries/coo.php",
-        "ID": "ConstructionOwnershipOperating",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -413,7 +402,6 @@
         "Code": "ConsultantBusinessDevelopment",
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
-        "ID": "ConsultantBusinessDevelopment",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -446,7 +434,6 @@
         "Description": "A contract between a party who has a few producing wells in an area with an operator who is very active in the same area.",
         "Code": "ContractWellOperating",
         "AttributionAuthority": "PPDM Members",
-        "ID": "ContractWellOperating",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -479,7 +466,6 @@
         "Description": "An agreement to combine land to complete a spacing unit for drilling and production whereby each party assigns an interest in its portion of the DSU to the other party.",
         "Code": "CrossconveyedPooling",
         "AttributionAuthority": "PPDM Members",
-        "ID": "CrossconveyedPooling",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -513,7 +499,6 @@
         "Code": "DataExchange",
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
-        "ID": "DataExchange",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -553,7 +538,6 @@
         "Code": "DataLicence",
         "AttributionAuthority": "CSEG",
         "AttributionPublication": "https://cseg.ca/resources/mla",
-        "ID": "DataLicence",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -586,7 +570,6 @@
         "Description": "A type of purchase and sale agreement for data (such as related to wells) in which the buyer is granted non-exclusive use of data delivered by the seller.",
         "Code": "DataPurchase",
         "AttributionAuthority": "PPDM Members",
-        "ID": "DataPurchase",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -619,7 +602,6 @@
         "Description": "A company offering an asset for sale grants to potential buyers access to the relevant data subject to terms including confidentiality and time. The data may not be copied or removed from the premises of the offering company.",
         "Code": "DataRoom",
         "AttributionAuthority": "PPDM Members",
-        "ID": "DataRoom",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -652,7 +634,6 @@
         "Description": "A type of purchase and sale agreement for data (such as related to wells) in which the buyer is granted non-exclusive use of data delivered periodically by subscription.",
         "Code": "DataSubscription",
         "AttributionAuthority": "PPDM Members",
-        "ID": "DataSubscription",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -688,7 +669,6 @@
         "Description": "A type of confidentiality agreement governing the mutual sharing of confidential data between parties.",
         "Code": "DataTrade",
         "AttributionAuthority": "PPDM Members",
-        "ID": "DataTrade",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -724,7 +704,6 @@
         "Description": "A type of confidentiality agreement governing the sharing of confidential data.",
         "Code": "DataTransfer",
         "AttributionAuthority": "PPDM Members",
-        "ID": "DataTransfer",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -760,7 +739,6 @@
         "Description": "A type of confidentiality agreement governing the sharing of confidential data.",
         "Code": "DataUse",
         "AttributionAuthority": "PPDM Members",
-        "ID": "DataUse",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -793,7 +771,6 @@
         "Description": "An arrangement with a Provider to handle/dispose of emulsions and water from the production of oil/gas from well(s) for a fee.",
         "Code": "EmulsionWaterHandling",
         "AttributionAuthority": "PPDM Members",
-        "ID": "EmulsionWaterHandling",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -829,7 +806,6 @@
         "Description": "A type of tenure agreement whereby a government give private developers certain rights to petroleum and natural gas resources for a period of time and subject to conditions.",
         "Code": "ExplorationLicense",
         "AttributionAuthority": "PPDM Members",
-        "ID": "ExplorationLicense",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -865,7 +841,6 @@
         "Description": "A type of  tenure agreement whereby a government give private developers certain rights to petroleum and natural gas resources for a period of time and subject to conditions.",
         "Code": "ExplorationPermit",
         "AttributionAuthority": "PPDM Members",
-        "ID": "ExplorationPermit",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -902,7 +877,6 @@
         "Code": "Farmin",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
-        "ID": "Farmin",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -939,7 +913,6 @@
         "Code": "Farmout",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
-        "ID": "Farmout",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -972,7 +945,6 @@
         "Description": "The operator of facility agrees to accept Substances at the Facility Inlet, handle them and deliver Producer Outlet Substances to the Facility Outlet acording to conditions and fees.",
         "Code": "GasHandling",
         "AttributionAuthority": "PPDM Members",
-        "ID": "GasHandling",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1005,7 +977,6 @@
         "Description": "A contract for processing raw gas at a facility. The facility operator is paid for it services by the owners of the gas. ",
         "Code": "GasProcessing",
         "AttributionAuthority": "PPDM Members",
-        "ID": "GasProcessing",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1041,7 +1012,6 @@
         "Description": "An exchange of natural gas at a delivery point for a sum of money. GSAs can also occur along multiple points in the value stream.",
         "Code": "GasSales",
         "AttributionAuthority": "PPDM Members",
-        "ID": "GasSales",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1074,7 +1044,6 @@
         "Description": "A gas storage agreement is an exchange of money for the right to store natural gas in a storage facility (typically a depleted salt dome reservoir or water aquifer) over a period of time. It includes payments to the gas storage operator for gas storage services.",
         "Code": "GasStorage",
         "AttributionAuthority": "PPDM Members",
-        "ID": "GasStorage",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1110,7 +1079,6 @@
         "Description": "An exchange of pipeline capacity or pipeline transporting services for money. The transporter will typically charge a tariff.",
         "Code": "GasTransportation",
         "AttributionAuthority": "PPDM Members",
-        "ID": "GasTransportation",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1143,7 +1111,6 @@
         "Description": "An an arrangement for common working interests in a drill spacing unit for a single well with no conveyance. A Production Allocation Unit Agreement (PAUA) or Royalty Allocation Agreement (RAA) may be needed.",
         "Code": "HorizontalWellPooling",
         "AttributionAuthority": "PPDM Members",
-        "ID": "HorizontalWellPooling",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1177,7 +1144,6 @@
         "Code": "InternationalDisputeResolution",
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
-        "ID": "InternationalDisputeResolution",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1214,7 +1180,6 @@
         "Code": "JointOperating",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
-        "ID": "JointOperating",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1248,7 +1213,6 @@
         "Code": "JointVentureBusiness",
         "AttributionAuthority": "PJVA",
         "AttributionPublication": "www.pjva.ca",
-        "ID": "JointVentureBusiness",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1281,7 +1245,6 @@
         "Description": "A lease agreement concerned rights to access and use of surface lands.",
         "Code": "LandLease",
         "AttributionAuthority": "PPDM Members",
-        "ID": "LandLease",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1314,7 +1277,6 @@
         "Description": "Sharing use of an existing surface lease area to conduct drill, completion, abandonment operations",
         "Code": "LeaseSharing",
         "AttributionAuthority": "PPDM Members",
-        "ID": "LeaseSharing",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1348,7 +1310,6 @@
         "Code": "Lifting",
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
-        "ID": "Lifting",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1385,7 +1346,6 @@
         "Code": "LNGMasterSales",
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
-        "ID": "LNGMasterSales",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1418,7 +1378,6 @@
         "Description": "Grants right to Grantee to use roads owned by the Grantor. ",
         "Code": "MasterRoadUse",
         "AttributionAuthority": "PPDM Members",
-        "ID": "MasterRoadUse",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1458,7 +1417,6 @@
         "Code": "MasterService",
         "AttributionAuthority": "Wikipedia",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Master_service_agreement",
-        "ID": "MasterService",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1495,7 +1453,6 @@
         "Code": "MemorandumOfUnderstanding",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Memorandum_of_understanding",
-        "ID": "MemorandumOfUnderstanding",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1529,7 +1486,6 @@
         "Code": "MineralLease",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
-        "ID": "MineralLease",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1562,7 +1518,6 @@
         "Description": "Tenure agreements with a governnment or private mineral right owners (Lessor) give private developers (Lessee) rights to natural gas resources. The agreement is for a period of time (term, usually renewable) and requires exploration or development, and payment of rents and royalties.",
         "Code": "NaturalGasLease",
         "AttributionAuthority": "PPDM Members",
-        "ID": "NaturalGasLease",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1596,7 +1551,6 @@
         "Code": "NonCrossconveyedPoolingAgreement",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
-        "ID": "NonCrossconveyedPoolingAgreement",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1633,7 +1587,6 @@
         "Code": "NonDisclosure",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Non-disclosure_agreement",
-        "ID": "NonDisclosure",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1670,7 +1623,6 @@
         "Code": "NoticeOfAssignment",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
-        "ID": "NoticeOfAssignment",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1704,7 +1656,6 @@
         "Code": "Option",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
-        "ID": "Option",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1737,7 +1688,6 @@
         "Description": "An arrangement to share well pads where wells and facilities are not held in common interests, usually to mitigate the environmental footprint and to optimize operating efficiencies.",
         "Code": "PadSiteSharing",
         "AttributionAuthority": "PPDM Members",
-        "ID": "PadSiteSharing",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1770,7 +1720,6 @@
         "Description": "Tenure agreements with a governnment or private mineral right owners (Lessor) give private developers (Lessee) rights to natural gas resources. The agreement is for a period of time (term, usually renewable) and requires exploration or development, and payment of rents and royalties.",
         "Code": "PetroleumNaturalGasLease",
         "AttributionAuthority": "PPDM Members",
-        "ID": "PetroleumNaturalGasLease",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1803,7 +1752,6 @@
         "Description": "Brings together two or more oil and gas leases covering separately-owned land. ",
         "Code": "Pooling",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Pooling",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1836,7 +1784,6 @@
         "Description": "An agreement to allow one company to do the Production Accounting for another company.",
         "Code": "ProductionAdministration",
         "AttributionAuthority": "PPDM Members",
-        "ID": "ProductionAdministration",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1872,7 +1819,6 @@
         "Description": "An agreement between an operator and a government or government agency on how to allocate production.",
         "Code": "ProductionSharing",
         "AttributionAuthority": "PPDM Members",
-        "ID": "ProductionSharing",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1909,7 +1855,6 @@
         "Code": "ProprietaryInformation",
         "AttributionAuthority": "Wikipedia",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Non-disclosure_agreement",
-        "ID": "ProprietaryInformation",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1942,7 +1887,6 @@
         "Description": "An agreement to divide the production from a particular well among the mineral leases in which it resides. ",
         "Code": "RoyaltyAllocationLeaseAmending",
         "AttributionAuthority": "PPDM Members",
-        "ID": "RoyaltyAllocationLeaseAmending",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -1979,7 +1923,6 @@
         "Code": "SalesPurchase",
         "AttributionAuthority": "Investopedia",
         "AttributionPublication": "https://www.investopedia.com/terms/s/salesandpurchase.asp",
-        "ID": "SalesPurchase",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -2013,7 +1956,6 @@
         "Code": "Secondment",
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
-        "ID": "Secondment",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -2046,7 +1988,6 @@
         "Description": "Seismic option agreements result from a party obtaining the right to purchase oil and gas interests, conditioned upon the results of a new seismic survey and/or evaluation of existing seismic. Sometimes a cash consideration must be paid for the option.",
         "Code": "SeismicOption",
         "AttributionAuthority": "PPDM Members",
-        "ID": "SeismicOption",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -2079,7 +2020,6 @@
         "Description": "An agreement covering the provision of services such as advice, information, analysis, maintenance or specialized capability.",
         "Code": "Service",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Service",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -2112,7 +2052,6 @@
         "Description": "Provides shared access to a pipeline right of way to conduct operations",
         "Code": "SharedRightWay",
         "AttributionAuthority": "PPDM Members",
-        "ID": "SharedRightWay",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -2145,7 +2084,6 @@
         "Description": "Surface owner (Lessor) grants Lessee access to lands required (outlined in red on an attached survey plan) for the purpose of operations",
         "Code": "SiteSurfaceLease",
         "AttributionAuthority": "PPDM Members",
-        "ID": "SiteSurfaceLease",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -2178,7 +2116,6 @@
         "Description": "Grants the exclusive right to use all or a portion of Grantor's road as specified.",
         "Code": "StandAloneRoadUse",
         "AttributionAuthority": "PPDM Members",
-        "ID": "StandAloneRoadUse",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -2212,7 +2149,6 @@
         "Code": "StudyBidGroup",
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
-        "ID": "StudyBidGroup",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -2249,7 +2185,6 @@
         "Code": "MasterRoadUse-Canada",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/",
-        "ID": "MasterRoadUse-Canada",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -2283,7 +2218,6 @@
         "Code": "TieIn",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/resources/resource-materials/contract",
-        "ID": "TieIn",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -2317,7 +2251,6 @@
         "Code": "TrustAgreement",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
-        "ID": "TrustAgreement",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -2351,7 +2284,6 @@
         "Code": "UnconventionalResourcesOperating",
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
-        "ID": "UnconventionalResourcesOperating",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -2385,7 +2317,6 @@
         "Code": "UnitAccountingProcedure",
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
-        "ID": "UnitAccountingProcedure",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -2422,7 +2353,6 @@
         "Code": "UnitOperating",
         "AttributionAuthority": "BSEE",
         "AttributionPublication": "https://www.bsee.gov/sites/bsee.gov/files/research-guidance-manuals-or-best-practices/safety/model-unit-agreement-for-exploration.pdf",
-        "ID": "UnitOperating",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -2459,7 +2389,6 @@
         "Code": "UnitizationUnitOperating",
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
-        "ID": "UnitizationUnitOperating",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -2493,7 +2422,6 @@
         "Code": "WellboreLiability",
         "AttributionAuthority": "CAPLA",
         "AttributionPublication": "https://caplacanada.org/",
-        "ID": "WellboreLiability",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     },
@@ -2530,7 +2458,6 @@
         "Code": "InternationalUnitizationUnitOperating",
         "AttributionAuthority": "AIPN",
         "AttributionPublication": "https://www.aipn.org/forms/store/ProductFormPublic/unitization-and-unit-operating-agreement-2006",
-        "ID": "InternationalUnitizationUnitOperating",
         "Source": "Workbook Published/AgreementType.1.0.0.xlsx; commit SHA 633c18d7."
       }
     }

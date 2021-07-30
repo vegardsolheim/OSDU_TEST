@@ -24,7 +24,6 @@
         "Name": "Isotropic",
         "Description": "Media does not exhibit anisotropy.",
         "Code": "Isotropic",
-        "ID": "Isotropic",
         "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "VTI",
         "Description": "Vertical transverse isotropy.",
         "Code": "VTI",
-        "ID": "VTI",
         "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5."
       }
     },
@@ -78,7 +76,6 @@
         "Name": "HTI",
         "Description": "Horizontal transverse isotropy.",
         "Code": "HTI",
-        "ID": "HTI",
         "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5."
       }
     },
@@ -105,7 +102,6 @@
         "Name": "TTI",
         "Description": "Tilted transverse isotropy.",
         "Code": "TTI",
-        "ID": "TTI",
         "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5."
       }
     },
@@ -132,7 +128,6 @@
         "Name": "Orthorhombic",
         "Description": "Three orthogonal planes of symmetry.",
         "Code": "Orthorhombic",
-        "ID": "Orthorhombic",
         "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5."
       }
     }

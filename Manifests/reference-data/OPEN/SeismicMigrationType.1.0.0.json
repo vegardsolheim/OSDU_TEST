@@ -24,7 +24,6 @@
         "Name": "Poststack Time",
         "Description": "Imaging with approximately flat earth assumption applied to stacked traces",
         "Code": "TimeMig",
-        "ID": "TimeMig",
         "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "Poststack Depth",
         "Description": "Imaging with lateral velocity gradients applied to stacked traces",
         "Code": "DepthMig",
-        "ID": "DepthMig",
         "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
       }
     },
@@ -78,7 +76,6 @@
         "Name": "Prestack Time",
         "Description": "Imaging with approximately flat earth assumption applied to gathers",
         "Code": "PSTM",
-        "ID": "PSTM",
         "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
       }
     },
@@ -105,7 +102,6 @@
         "Name": "Prestack Depth",
         "Description": "Imaging with lateral velocity gradients applied to gathers",
         "Code": "PSDM",
-        "ID": "PSDM",
         "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
       }
     },
@@ -132,7 +128,6 @@
         "Name": "Poststack Time - Kirchhoff",
         "Description": "Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm",
         "Code": "TimeMig-Kirch",
-        "ID": "TimeMig-Kirch",
         "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
       }
     },
@@ -159,7 +154,6 @@
         "Name": "Poststack Depth - Kirchhoff",
         "Description": "Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm",
         "Code": "DepthMig-Kirch",
-        "ID": "DepthMig-Kirch",
         "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
       }
     },
@@ -186,7 +180,6 @@
         "Name": "Prestack Time - Kirchhoff",
         "Description": "Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm",
         "Code": "PSTM-Kirch",
-        "ID": "PSTM-Kirch",
         "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
       }
     },
@@ -213,7 +206,6 @@
         "Name": "Prestack Depth - Kirchhoff",
         "Description": "Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm",
         "Code": "PSDM-Kirch",
-        "ID": "PSDM-Kirch",
         "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
       }
     }

@@ -25,7 +25,6 @@
         "Description": "Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit). ",
         "Code": "OrganisationUnit",
         "AttributionAuthority": "OSDU",
-        "ID": "OrganisationUnit",
         "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -53,7 +52,6 @@
         "Description": "An organization performing an official governmental function. \u00a0",
         "Code": "GovernmentAgency",
         "AttributionAuthority": "OSDU",
-        "ID": "GovernmentAgency",
         "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -81,7 +79,6 @@
         "Description": "Institution of higher learning.",
         "Code": "AcademicInstitution",
         "AttributionAuthority": "OSDU",
-        "ID": "AcademicInstitution",
         "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -109,7 +106,6 @@
         "Description": "Association of industry companies for benefit of common good.",
         "Code": "IndustryOrganization",
         "AttributionAuthority": "OSDU",
-        "ID": "IndustryOrganization",
         "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -137,7 +133,6 @@
         "Description": "Not-for-profit private agency.",
         "Code": "NonGovernmentalOrganization",
         "AttributionAuthority": "OSDU",
-        "ID": "NonGovernmentalOrganization",
         "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }

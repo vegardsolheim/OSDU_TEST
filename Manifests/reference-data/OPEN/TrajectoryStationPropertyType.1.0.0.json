@@ -37,12 +37,11 @@
         "Code": "MD",
         "PropertyType": {
           "Name": "measured depth",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c48c65d4-9680-4d10-903c-a1b2e30f66b5"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c48c65d4-9680-4d10-903c-a1b2e30f66b5:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "MD",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -91,12 +90,11 @@
         "Code": "Inclination",
         "PropertyType": {
           "Name": "inclination",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a0d1c821-c021-4a1b-b160-e8da142d4571"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a0d1c821-c021-4a1b-b160-e8da142d4571:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "Inclination",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -145,12 +143,11 @@
         "Code": "AzimuthTN",
         "PropertyType": {
           "Name": "azimuth",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:46943a75-5fa3-4acf-8d9f-d9c4c748b1c9"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:46943a75-5fa3-4acf-8d9f-d9c4c748b1c9:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "AzimuthTN",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -199,12 +196,11 @@
         "Code": "AzimuthGN",
         "PropertyType": {
           "Name": "azimuth",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:46943a75-5fa3-4acf-8d9f-d9c4c748b1c9"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:46943a75-5fa3-4acf-8d9f-d9c4c748b1c9:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "AzimuthGN",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -238,12 +234,11 @@
         "Code": "AzimuthMagN",
         "PropertyType": {
           "Name": "azimuth",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:46943a75-5fa3-4acf-8d9f-d9c4c748b1c9"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:46943a75-5fa3-4acf-8d9f-d9c4c748b1c9:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "AzimuthMagN",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -283,12 +278,11 @@
         "Code": "DX-GN",
         "PropertyType": {
           "Name": "x displacement",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:53cfa89a-d8b5-4fad-bce0-a484ed0ae41f"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:53cfa89a-d8b5-4fad-bce0-a484ed0ae41f:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "DX-GN",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -328,12 +322,11 @@
         "Code": "DY-GN",
         "PropertyType": {
           "Name": "y displacement",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:fcda5feb-6b69-4331-bf82-ae748b248796"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:fcda5feb-6b69-4331-bf82-ae748b248796:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "DY-GN",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -370,12 +363,11 @@
         "Code": "DX-TN",
         "PropertyType": {
           "Name": "east west distance",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:42af4d3f-41f3-4873-9b26-f79de2ebc1f5"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:42af4d3f-41f3-4873-9b26-f79de2ebc1f5:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "DX-TN",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -415,12 +407,11 @@
         "Code": "DY-TN",
         "PropertyType": {
           "Name": "north south distance",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:600bad69-52e9-405a-87e8-cf94ac05143d"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:600bad69-52e9-405a-87e8-cf94ac05143d:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "DY-TN",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -460,12 +451,11 @@
         "Code": "Wgs84Longitude",
         "PropertyType": {
           "Name": "longitude",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:b5cd3a89-daa6-4320-8243-67a8a55f1776"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:b5cd3a89-daa6-4320-8243-67a8a55f1776:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "Wgs84Longitude",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -505,12 +495,11 @@
         "Code": "Wgs84Latitude",
         "PropertyType": {
           "Name": "latitude",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8981c63c-43d5-4d94-8ec6-3dec0fae8d98"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8981c63c-43d5-4d94-8ec6-3dec0fae8d98:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "Wgs84Latitude",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -550,12 +539,11 @@
         "Code": "TVD",
         "PropertyType": {
           "Name": "true vertical depth",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c17d98b8-17f5-4a1b-9a1c-e95e06ea5628"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c17d98b8-17f5-4a1b-9a1c-e95e06ea5628:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "TVD",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -579,7 +567,7 @@
         ]
       },
       "data": {
-        "Name": "Ture Vertical Depth Sub Sea",
+        "Name": "True Vertical Depth Sub Sea",
         "NameAlias": [
           {
             "AliasName": "TVDSS"
@@ -592,13 +580,12 @@
         "Code": "TVDSS",
         "PropertyType": {
           "Name": "subsea vertical depth",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8f4fbd79-87c9-4232-8934-f663e2fbf538"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8f4fbd79-87c9-4232-8934-f663e2fbf538:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "TVDSS",
-        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
+        "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA d1d0e521."
       }
     },
     {
@@ -637,12 +624,11 @@
         "Code": "DLS",
         "PropertyType": {
           "Name": "dogleg severity",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:57ac5e2f-6147-4b9c-a197-bb15e2292852"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:57ac5e2f-6147-4b9c-a197-bb15e2292852:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:angle%20per%20length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "DLS",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -676,11 +662,10 @@
         "Code": "IsOriginal",
         "PropertyType": {
           "Name": "flag",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2138087f-8ba8-4893-9c77-41a8772268d6"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2138087f-8ba8-4893-9c77-41a8772268d6:"
         },
         "ValueCount": 1,
         "ValueType": "boolean",
-        "ID": "IsOriginal",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -714,11 +699,10 @@
         "Code": "StationID",
         "PropertyType": {
           "Name": "identifier",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:311dcaba-6512-4144-aa7c-79a9de19b4ab"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:311dcaba-6512-4144-aa7c-79a9de19b4ab:"
         },
         "ValueCount": 1,
         "ValueType": "string",
-        "ID": "StationID",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -752,12 +736,11 @@
         "Code": "RadiusOfUncertaintyDistance",
         "PropertyType": {
           "Name": "radius",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:977d5685-6021-4125-87f2-1cf1eae237cb"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:977d5685-6021-4125-87f2-1cf1eae237cb:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "RadiusOfUncertaintyDistance",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -791,12 +774,11 @@
         "Code": "X",
         "PropertyType": {
           "Name": "x coordinate",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:620cec71-5ce3-4ea5-9120-833756b427d7"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:620cec71-5ce3-4ea5-9120-833756b427d7:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "X",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -830,12 +812,11 @@
         "Code": "Y",
         "PropertyType": {
           "Name": "y coordinate",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:cfcfdb04-02c1-4262-b66b-459b0aab3e8e"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:cfcfdb04-02c1-4262-b66b-459b0aab3e8e:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "Y",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -869,12 +850,11 @@
         "Code": "DeltaLatitude",
         "PropertyType": {
           "Name": "latitude",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8981c63c-43d5-4d94-8ec6-3dec0fae8d98"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8981c63c-43d5-4d94-8ec6-3dec0fae8d98:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "DeltaLatitude",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -908,12 +888,11 @@
         "Code": "DeltaLongitude",
         "PropertyType": {
           "Name": "longitude",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:b5cd3a89-daa6-4320-8243-67a8a55f1776"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:b5cd3a89-daa6-4320-8243-67a8a55f1776:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "DeltaLongitude",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -950,12 +929,11 @@
         "Code": "OriginalLatitude",
         "PropertyType": {
           "Name": "latitude",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8981c63c-43d5-4d94-8ec6-3dec0fae8d98"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8981c63c-43d5-4d94-8ec6-3dec0fae8d98:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "OriginalLatitude",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -992,12 +970,11 @@
         "Code": "OriginalLongitude",
         "PropertyType": {
           "Name": "longitude",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:b5cd3a89-daa6-4320-8243-67a8a55f1776"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:b5cd3a89-daa6-4320-8243-67a8a55f1776:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "OriginalLongitude",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -1034,12 +1011,11 @@
         "Code": "ClosureDistanceTN",
         "PropertyType": {
           "Name": "displacement",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:967cfc1f-4995-42e8-9f64-912f247306a1"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:967cfc1f-4995-42e8-9f64-912f247306a1:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "ClosureDistanceTN",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -1076,12 +1052,11 @@
         "Code": "ClosureDistancePrj",
         "PropertyType": {
           "Name": "displacement",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:967cfc1f-4995-42e8-9f64-912f247306a1"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:967cfc1f-4995-42e8-9f64-912f247306a1:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "ClosureDistancePrj",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -1118,12 +1093,11 @@
         "Code": "ClosureDistanceDirectionTN",
         "PropertyType": {
           "Name": "azimuth",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:46943a75-5fa3-4acf-8d9f-d9c4c748b1c9"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:46943a75-5fa3-4acf-8d9f-d9c4c748b1c9:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "ClosureDistanceDirectionTN",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -1160,12 +1134,11 @@
         "Code": "ClosureDistanceDirectionPrj",
         "PropertyType": {
           "Name": "azimuth",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:46943a75-5fa3-4acf-8d9f-d9c4c748b1c9"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:46943a75-5fa3-4acf-8d9f-d9c4c748b1c9:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "ClosureDistanceDirectionPrj",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -1199,12 +1172,11 @@
         "Code": "ElevationMSL",
         "PropertyType": {
           "Name": "elevation",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8508cef4-0ade-454a-9ea4-e00d5905e677"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8508cef4-0ade-454a-9ea4-e00d5905e677:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "ElevationMSL",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -1233,12 +1205,11 @@
         "Code": "Wgs84DeltaLatitude",
         "PropertyType": {
           "Name": "latitude",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8981c63c-43d5-4d94-8ec6-3dec0fae8d98"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8981c63c-43d5-4d94-8ec6-3dec0fae8d98:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "Wgs84DeltaLatitude",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     },
@@ -1267,12 +1238,11 @@
         "Code": "Wgs84DeltaLongitude",
         "PropertyType": {
           "Name": "longitude",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:b5cd3a89-daa6-4320-8243-67a8a55f1776"
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:b5cd3a89-daa6-4320-8243-67a8a55f1776:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "ValueCount": 1,
         "ValueType": "number",
-        "ID": "Wgs84DeltaLongitude",
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e."
       }
     }

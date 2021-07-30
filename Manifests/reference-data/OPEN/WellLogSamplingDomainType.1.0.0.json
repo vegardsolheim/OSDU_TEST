@@ -27,7 +27,6 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU",
         "AttributionRevision": "M7",
-        "ID": "Depth",
         "Source": "Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72."
       }
     },
@@ -57,7 +56,6 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU",
         "AttributionRevision": "M7",
-        "ID": "SeismicOneWayTravelTime",
         "Source": "Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72."
       }
     },
@@ -87,7 +85,6 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU",
         "AttributionRevision": "M7",
-        "ID": "SeismicTwoWayTravelTime",
         "Source": "Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72."
       }
     },
@@ -117,7 +114,6 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU",
         "AttributionRevision": "M7",
-        "ID": "TimePast-1970-01-01",
         "Source": "Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72."
       }
     },
@@ -147,7 +143,6 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU",
         "AttributionRevision": "M7",
-        "ID": "TimePast-1900-01-01",
         "Source": "Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72."
       }
     },
@@ -177,7 +172,6 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "OSDU",
         "AttributionRevision": "M7",
-        "ID": "TimeUnreferenced",
         "Source": "Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72."
       }
     }

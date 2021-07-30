@@ -28,7 +28,6 @@
         "AttributionAuthority": "IETF",
         "AttributionPublication": "The GeoJSON Format",
         "AttributionRevision": "https://tools.ietf.org/html/rfc7946",
-        "ID": "Point",
         "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -59,7 +58,6 @@
         "AttributionAuthority": "IETF",
         "AttributionPublication": "The GeoJSON Format",
         "AttributionRevision": "https://tools.ietf.org/html/rfc7946",
-        "ID": "MultiPoint",
         "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -88,7 +86,6 @@
         "Description": "Line, superseded by LineString.",
         "Code": "Line",
         "AttributionAuthority": "OSDU",
-        "ID": "Line",
         "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -117,7 +114,6 @@
         "Description": "MultiLine, superseded by MultiLineString.",
         "Code": "MultiLine",
         "AttributionAuthority": "OSDU",
-        "ID": "MultiLine",
         "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -146,7 +142,6 @@
         "Description": "Geometry PolylineSegment defines a homogeneous segment of a Geometry Polyline. Each Geometry PolylineSegment shall be in, at most, one Geometry Polyline (adapted from ISO/TC 211). Superseded by LineString.",
         "Code": "MultiLine Segment",
         "AttributionAuthority": "OSDU",
-        "ID": "MultiLine%20Segment",
         "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -175,7 +170,6 @@
         "Description": "A Geometry Ring is a closed curve made of one or several Geometry Polylines connected in a cycle. The EndPoint of each Geometry Polyline in the sequence is the StartPoint of the next Geometry Polyline in the sequence (adapted from ISO/TC 211). Geometry Polylines in a Geometry Ring do not intersect each other. Superseded by Polygon and MultiPolygon.",
         "Code": "Ring",
         "AttributionAuthority": "OSDU",
-        "ID": "Ring",
         "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -206,7 +200,6 @@
         "AttributionAuthority": "IETF",
         "AttributionPublication": "The GeoJSON Format",
         "AttributionRevision": "https://tools.ietf.org/html/rfc7946, https://www.rfc-editor.org/errata/rfc7946",
-        "ID": "Polygon",
         "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -237,7 +230,6 @@
         "AttributionAuthority": "IETF",
         "AttributionPublication": "The GeoJSON Format",
         "AttributionRevision": "https://tools.ietf.org/html/rfc7946, https://www.rfc-editor.org/errata/rfc7946",
-        "ID": "MultiPolygon",
         "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -268,7 +260,6 @@
         "AttributionAuthority": "IETF",
         "AttributionPublication": "The GeoJSON Format",
         "AttributionRevision": "https://tools.ietf.org/html/rfc7946",
-        "ID": "LineString",
         "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -299,7 +290,6 @@
         "AttributionAuthority": "IETF",
         "AttributionPublication": "The GeoJSON Format",
         "AttributionRevision": "https://tools.ietf.org/html/rfc7946",
-        "ID": "MultiLineString",
         "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }

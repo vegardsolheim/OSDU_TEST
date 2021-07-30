@@ -60,9 +60,7 @@
         "SchemaKind": "osdu:wks:GenericDataset:1.0.0",
         "GroupType": "None",
         "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
+        "GovernanceAuthorities": []
       }
     },
     {
@@ -92,9 +90,7 @@
         "SchemaKind": "osdu:wks:GenericMasterData:1.0.0",
         "GroupType": "None",
         "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
+        "GovernanceAuthorities": []
       }
     },
     {
@@ -124,9 +120,7 @@
         "SchemaKind": "osdu:wks:GenericReferenceData:1.0.0",
         "GroupType": "None",
         "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
+        "GovernanceAuthorities": []
       }
     },
     {
@@ -156,9 +150,7 @@
         "SchemaKind": "osdu:wks:GenericWorkProduct:1.0.0",
         "GroupType": "None",
         "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
+        "GovernanceAuthorities": []
       }
     },
     {
@@ -188,9 +180,7 @@
         "SchemaKind": "osdu:wks:GenericWorkProductComponent:1.0.0",
         "GroupType": "None",
         "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
+        "GovernanceAuthorities": []
       }
     },
     {
@@ -570,6 +560,38 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Basin.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--Basin:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:Collection",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Collection",
+        "Description": "Collection of objects ingested in the data platform. The collection is persisted and can group objects of different nature, including master data, work-product-components and reference data. A Collection can also contain Collection(s).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Collection.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--Collection:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1373,6 +1395,43 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CalculationMethodType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:CollectionPurpose",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CollectionPurpose",
+        "Description": "A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CollectionPurpose.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--CollectionPurpose:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -4675,6 +4734,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:SurveyToolType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SurveyToolType",
+        "Description": "Used to describe The type of tool or equipment used to acquire this Directional Survey.  For example, gyroscopic, magnetic, MWD, TOTCO, acid bottle, etc. Follow OWSG reference data and support the ISCWSA survey tool definitions.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SurveyToolType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SurveyToolType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "None"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:TectonicSettingType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -4699,6 +4795,43 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TectonicSettingType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--TectonicSettingType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:TrajectoryStationPropertyType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TrajectoryStationPropertyType",
+        "Description": "The trajectory station property catalog for e.g. WellboreTrajectory AvailableTrajectoryStationProperties. Similar to LogCurveType the TrajectoryStationPropertyType describes well-known properties (or curves or channels in an array view), which can be accessed via the Wellbore Domain Data Management Services.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TrajectoryStationPropertyType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -5483,8 +5616,7 @@
         ],
         "NaturalKeys": [
           "data.Name"
-        ],
-        "GovernanceModel": "OPEN"
+        ]
       }
     },
     {
@@ -6022,8 +6154,8 @@
         "Name": "WellboreTrajectory",
         "Description": "Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreTrajectory.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreTrajectory:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreTrajectory.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellboreTrajectory:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

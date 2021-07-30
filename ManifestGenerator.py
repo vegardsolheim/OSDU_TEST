@@ -6,6 +6,7 @@ import re
 import pathlib
 import urllib
 import fnmatch
+import argparse
 from typing import Union, Tuple
 from git import Repo
 # noinspection PyPackageRequirements
@@ -57,13 +58,17 @@ class Constants(object):
     LEGAL = {'legaltags': [LEGAL_TAG], 'otherRelevantDataCountries': [ISO_3166_ALPHA_2_CODE]}
     UTF8 = 'utf-8'
     # exclusions
-    EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State']
+    EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State', '(COMMENTS: insert comment)']
     EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx']
+    ACTION = EXCLUDED_COLUMNS[0]
+    STATE = EXCLUDED_COLUMNS[2]
+    DO_NOT_ADD = ['Rejected', 'Deferred', 'Skip', 'Remove']
     #
     CODE = 'Code'
     NAME = 'Name'
     UNIT = 'Unit'
     ID = 'ID'
+    SYS_ID = 'id'
     SYMBOLS = [',', ';', '[', ']', '{', '}', '(', ')', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
                "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '~']
     RX = '[' + re.escape(''.join(SYMBOLS)) + ']'
@@ -97,6 +102,14 @@ class Constants(object):
                                      Constants.DATA_OWNERS_GROUP_VALUE, Constants.DATA_VIEWERS_GROUP_VALUE,
                                      Constants.ISO_3166_ALPHA_2_CODE_VALUE, Constants.LEGAL_TAG_VALUE]
         Constants.SPELL = OsduSpellChecker()
+
+    @staticmethod
+    def load_json(file_path: str):
+        result = None
+        if os.path.isfile(file_path):
+            with open(file_path, "r", encoding=Constants.UTF8) as text_file:
+                result = json.load(text_file)
+        return result
 
 
 class Logger(object):
@@ -207,8 +220,7 @@ class TypeCatalog(object):
     def __init__(self):
         root = os.path.abspath(os.path.dirname(__file__))
         path = os.path.join(root, Constants.MANIFESTS, self.TYPE, self.FILE_MANIFEST + Constants.JSON)
-        with open(path, "r", encoding=Constants.UTF8) as text_file:
-            types = json.load(text_file)
+        types = Constants.load_json(path)
         self.__types = self.__read(types.get('ReferenceData', list()))
 
     @staticmethod
@@ -237,6 +249,7 @@ class WorkbookReader(object):
                    'EffectiveDateTime', 'TerminationDateTime', 'ID',
                    'InactiveIndicator', 'Description', 'Code', 'AttributionAuthority', 'AttributionPublication',
                    'AttributionRevision', 'Action']
+    INACTIVE_INDICATOR = DEFAULT_PRP[7]
     CODE = 9
     ID = 6
     NAME = 0
@@ -259,9 +272,10 @@ class WorkbookReader(object):
         self.header_set = set()
         self.table = list()
         look_up = dict()
+        header_complete = False
         for i, row in enumerate(self.wb.active):
-            if i == 0:
-                self.__create_columns_look_up(look_up, row)
+            if i == 0 or not header_complete:
+                header_complete = self.__create_columns_look_up(look_up, row)
             else:
                 record = dict()
                 for cell in row:
@@ -269,6 +283,7 @@ class WorkbookReader(object):
                         col_name = look_up[cell.column].strip()
                         self.header_set.add(col_name)
                         val = self.__avoid_non_json_types(cell)
+                        val = self.__make_default_properties_schema_compliant(col_name, val)
                         record[col_name] = val
                 if len(record) > 0:
                     self.table.append(record)
@@ -285,15 +300,30 @@ class WorkbookReader(object):
         return ok
 
     @staticmethod
-    def __create_columns_look_up(look_up: dict, row: tuple):
+    def __create_columns_look_up(look_up: dict, row: tuple) -> bool:
         for cell in row:
             if cell.value is not None:
-                value = cell.value
+                value = str(cell.value).strip()
                 if value in WorkbookReader.DEFAULT_HDR:
-                    i = WorkbookReader.DEFAULT_HDR.index(cell.value)
+                    i = WorkbookReader.DEFAULT_HDR.index(value)
                     value = WorkbookReader.DEFAULT_PRP[i]
                 look_up[value] = cell.column
                 look_up[cell.column] = value
+        ok = True
+        for header in WorkbookReader.DEFAULT_PRP:
+            ok = ok and header in look_up
+            if not ok:
+                break
+        return ok
+
+    def __make_default_properties_schema_compliant(self, col_name: str, val):
+        result = val
+        if col_name in self.DEFAULT_PRP:
+            if col_name == self.INACTIVE_INDICATOR:
+                result = bool(val)
+            elif not isinstance(val, str):
+                result = str(val)
+        return result
 
 
 class ReferenceCatalogs(object):
@@ -313,30 +343,33 @@ class ReferenceCatalogs(object):
         result = value
         if catalog not in ReferenceCatalogs.IGNORE_PS and catalog.endswith('ID') and '|' not in value:
             ct = catalog.split('.')[-1][:-2]
+            if ct == 'PropertyType':
+                identifier = 'ID'  # this is the exceptional catalog
+            else:
+                identifier = 'Code'
             if ct in ReferenceCatalogs.FILES:
                 if ct not in ReferenceCatalogs.OTHER_CATALOGS:
-                    ReferenceCatalogs.OTHER_CATALOGS[ct] = ReferenceCatalogs.__load_manifest(
+                    ReferenceCatalogs.OTHER_CATALOGS[ct] = ReferenceCatalogs.load_manifest_records(
                         ReferenceCatalogs.FILES[ct])
-                identity = ReferenceCatalogs.__look_up(ReferenceCatalogs.OTHER_CATALOGS[ct], value)
+                identity = ReferenceCatalogs.__look_up(ReferenceCatalogs.OTHER_CATALOGS[ct], value, identifier)
                 if identity != '':
-                    result = identity
+                    result = identity + ':'  # this will be used as relationship: need a trailing : for last version
         return result
 
     @staticmethod
-    def __look_up(records: list, value: str) -> str:
+    def __look_up(records: list, value: str, identifier: str) -> str:
         result = ''
         for item in records:
-            the_id = item.get('data', dict()).get('ID', '')
+            the_id = item.get('data', dict()).get(identifier, '')
             if the_id == value:
                 return item.get('id', '')
         return result
 
     @staticmethod
-    def __load_manifest(path: str):
+    def load_manifest_records(path: str):
         if os.path.isfile(path):
             try:
-                with open(path, "r", encoding=Constants.UTF8) as text_file:
-                    j_obj = json.load(text_file)
+                j_obj = Constants.load_json(path)
                 records = j_obj.get('ReferenceData')
                 return records
             except json.decoder.JSONDecodeError as err:
@@ -359,11 +392,25 @@ class ReferenceCatalogs(object):
 
 
 class ManifestGenerator(object):
+    XLSX_EXTENSION = '.xlsx'
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'  # the schema version of the Manifest
     ALIAS_PRP = ['AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID', 'EffectiveDateTime', 'TerminationDateTime']
     NAME_ALIAS = 'NameAlias'
 
     def __init__(self):
+        parser = argparse.ArgumentParser(
+            description="Given Authoring and Published workbooks, create reference value load manifests.")
+        parser.add_argument('-r', type=str,
+                            help='The reference value type name to process; '
+                                 'no argument: generate all schemas',
+                            default=None)
+        arguments = parser.parse_args()
+        self.to_process = arguments.r
+        if arguments.r is not None and isinstance(arguments.r, str):
+            items = arguments.r.split(',')
+            self.to_process = list()
+            for item in items:
+                self.to_process.append(item.strip())
         Constants()  # initialize constants using the environment
         ReferenceCatalogs()
         self.entity = None
@@ -377,6 +424,8 @@ class ManifestGenerator(object):
 
     def process(self):
         for key, data in self.data.items():
+            if not self.__process_this_one(key):
+                continue
             d, folder = self.__get_folder_and_record(data)
             if d and Constants.PATH in d:
                 print('Reading {}...'.format(os.path.basename(d[Constants.PATH])))
@@ -397,7 +446,14 @@ class ManifestGenerator(object):
                 else:
                     print('No manifest created - empty workbook.')
 
+    def __process_this_one(self, ref_value_workbook: str) -> bool:
+        if self.to_process is None:
+            return True
+        t = ref_value_workbook.replace(self.XLSX_EXTENSION, '')
+        return t in self.to_process
+
     def __create_manifest_records(self, reader: WorkbookReader, file_path: str, sha: str):
+        look_up, previous_records = self.__read_previous_manifest_records(file_path)
         records = list()
         ids = list()
         n = 2
@@ -406,9 +462,11 @@ class ManifestGenerator(object):
             if identity is not None:
                 n += 1
             if identity is not None:
-                data, add_me = self.__create_data_block(row, identity)
+                data, add_me = self.__create_data_block(row)
                 if add_me:
-                    records.append(self.__create_manifest_record(reader.entity, identity, data, reader.path, sha))
+                    new_record = self.__create_manifest_record(reader.entity, identity, data, reader.path, sha)
+                    new_record = self.__check_record_for_change(look_up, previous_records, new_record)
+                    records.append(new_record)
                     if identity in ids:
                         Logger.log_error_or_warning('Error: duplicate id: {}'.format(identity))
                     else:
@@ -417,7 +475,17 @@ class ManifestGenerator(object):
         self.__save_json(file_path, {'kind': self.MANIFEST_KIND, 'ReferenceData': records})
 
     @staticmethod
-    def __create_data_block(row: dict, identity: str) -> Tuple[dict, bool]:
+    def __read_previous_manifest_records(file_path: str) -> Tuple[dict, list]:
+        records = ReferenceCatalogs.load_manifest_records(file_path)
+        look_up = dict()
+        for i, record in enumerate(records):
+            record_id = record.get(Constants.SYS_ID)
+            if record_id is not None:
+                look_up[record_id] = i
+        return look_up, records
+
+    @staticmethod
+    def __create_data_block(row: dict) -> Tuple[dict, bool]:
         result = dict()
         add_me = True
         for key, value in row.items():
@@ -431,9 +499,11 @@ class ManifestGenerator(object):
                     result[ManifestGenerator.NAME_ALIAS] = aliases
                 else:
                     ManifestGenerator.__add_nested_value(result, key, value)
-            elif key == Constants.EXCLUDED_COLUMNS[0] and value == 'Skip':
+            elif key == Constants.ACTION and value in Constants.DO_NOT_ADD:
                 add_me = False
-        ManifestGenerator.__consolidate(result, identity)
+            elif key == Constants.STATE and value in Constants.DO_NOT_ADD:
+                add_me = False
+        ManifestGenerator.__consolidate(result)
         ManifestGenerator.__check_spelling(result)
         return result, add_me
 
@@ -501,12 +571,12 @@ class ManifestGenerator(object):
         return aliases
 
     @staticmethod
-    def __consolidate(data: dict, identity: str):
+    def __consolidate(data: dict):
         code = data.get(Constants.CODE)
         name = data.get(Constants.NAME)
         internal_id = data.get(Constants.ID)
-        if internal_id is None:
-            data[Constants.ID] = identity.split(Constants.GROUP_TYPE_SEPARATOR, 1)[-1].split(':')[1]
+        if internal_id is not None:
+            data[Constants.ID] = internal_id
         if code is None and name is not None:
             data[Constants.CODE] = name
         if name is None and code is not None:
@@ -519,7 +589,7 @@ class ManifestGenerator(object):
             if isinstance(value, str) and key != Constants.ID:
                 errors.update(Constants.SPELL.check_text(value))
         if len(errors) > 0:
-            record_id = data.get(Constants.ID, 'No record ID found')
+            record_id = data.get(Constants.CODE, 'No record Code found')
             record_id = urllib.parse.unquote(record_id)
             Logger.log_spelling(
                 'Proposal {} Spelling [{}]: {}'.format(Constants.SPELL.context, record_id, ', '.join(errors)))
@@ -564,8 +634,7 @@ class ManifestGenerator(object):
             proposed = id_candidate
             id_candidate = ManifestGenerator.__make_id_make_storage_compliant(id_candidate, is_unit,
                                                                               row.get('AttributionAuthority', ''))
-            id_candidate = urllib.parse.quote(id_candidate, safe='', encoding=Constants.UTF8)
-            id_candidate = id_candidate.replace('%3A', ':')
+            id_candidate = urllib.parse.quote(id_candidate, safe=':', encoding=Constants.UTF8)
             regex = '^[\\w\\-\\.\\:\\%]+$'  # This is the pattern used in the schemas
             f = re.compile(regex)
             matches = f.search(str(id_candidate)) is not None
@@ -593,8 +662,7 @@ class ManifestGenerator(object):
         if is_unit and Constants.ADD_ENERGISTICS_PREFIX:
             value = '{}:{}'.format(attr_auth, value)
         if not Constants.KEEP_ORIGINAL_ID:
-            value = urllib.parse.quote(value, safe='', encoding=Constants.UTF8)
-            value = value.replace('%3A', ':')
+            value = urllib.parse.quote(value, safe=':', encoding=Constants.UTF8)
         elif Constants.FANCY_ID:
             value = re.sub(Constants.RX, ' ', value)  # replace fancy symbols with blanks
             value = value.replace('–', '-')  # pretty dash to simple dash
@@ -645,7 +713,7 @@ class ManifestGenerator(object):
 
     @staticmethod
     def __kind_fragment_from_file_name(file_name: str) -> str:
-        name = file_name.replace('.xlsx', '').replace(Constants.JSON, '')
+        name = file_name.replace(ManifestGenerator.XLSX_EXTENSION, '').replace(Constants.JSON, '')
         parts = name.split('.')
         if len(parts) > 3:
             version = '.'.join(parts[-3:])
@@ -692,8 +760,51 @@ class ManifestGenerator(object):
                 serialized = serialized.replace(tag, swap)
         return json.loads(serialized)
 
+    @staticmethod
+    def __check_record_for_change(look_up: dict, previous_records: list, new_record: dict) -> dict:
+        result = new_record
+        rid = new_record.get('id')
+        if rid in look_up:
+            record = previous_records[look_up[rid]]
+            same = ManifestGenerator.__compare_records(new_record, record)
+            if same:
+                return record
+        return result
+
+    @staticmethod
+    def __compare_records(new_record, old_record):
+        if isinstance(new_record, dict) and isinstance(old_record, dict):
+            for key, value in new_record.items():
+                if key == 'Source':
+                    o_value = old_record.get(key, '')
+                    if o_value[:-1].endswith(GitScanner.NO_SHA):
+                        return False  # This needs updating due to earlier uncommitted changes
+                    continue
+                if not ManifestGenerator.__compare_records(value, old_record.get(key)):
+                    return False
+            return True
+        elif isinstance(new_record, list) and isinstance(old_record, list):
+            if len(new_record) != len(old_record):
+                return False
+            else:
+                for i in range(len(new_record)):
+                    if not ManifestGenerator.__compare_records(new_record[i], old_record[i]):
+                        return False
+                return True
+        elif isinstance(new_record, str) and isinstance(old_record, str):
+            return new_record == old_record
+        elif isinstance(new_record, int) and isinstance(old_record, int):
+            return new_record == old_record
+        elif isinstance(new_record, float) and isinstance(old_record, float):
+            return new_record == old_record
+        else:
+            return False
+
 
 class GitScanner(object):
+    UNCOMMITTED_CHANGES = 'Uncommitted changes'
+    NO_SHA = 'No SHA yet'
+
     def __init__(self):
         print('Scanning repository', end='')
         self.data = dict()
@@ -711,7 +822,7 @@ class GitScanner(object):
                 data = self.data.get(workbook, dict())
                 data[folder] = dict()
                 if _path in self.uncommitted:
-                    status = 'Uncommitted changes'
+                    status = self.UNCOMMITTED_CHANGES
                 else:
                     status = 'Committed'
                 data[folder][Constants.COMMIT] = status
@@ -720,11 +831,14 @@ class GitScanner(object):
                     commit_id = self.repo.git.log(_path).splitlines()[0].split(' ')[-1]
                     commit = self.repo.commit(commit_id)
                     data[folder][Constants.DATE] = datetime.datetime.fromtimestamp(commit.committed_date)
-                    sha = self.repo.git.rev_parse(commit_id, short=8)
+                    if status == self.UNCOMMITTED_CHANGES:
+                        sha = self.NO_SHA
+                    else:
+                        sha = self.repo.git.rev_parse(commit_id, short=8)
                     data[folder][Constants.SHA] = sha
                 else:  # new or renamed
                     data[folder][Constants.DATE] = '-'
-                    data[folder][Constants.SHA] = 'No SHA yet'
+                    data[folder][Constants.SHA] = self.NO_SHA
                 data[folder][Constants.PATH] = _path
                 self.data[workbook] = data
         print('\nFinished scanning the repository.\n')
@@ -733,7 +847,7 @@ class GitScanner(object):
     def __get_folder_and_workbook(rel_path):
         folder = None
         workbook = None
-        if rel_path.endswith('.xlsx'):
+        if rel_path.endswith(ManifestGenerator.XLSX_EXTENSION):
             folder = os.path.dirname(rel_path)
             workbook = os.path.basename(rel_path)
         return folder, workbook

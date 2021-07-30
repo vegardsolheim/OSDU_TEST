@@ -24,7 +24,6 @@
         "Name": "Migration",
         "Description": "Indicates that the Seismic processing is at the Migration stage",
         "Code": "Migration",
-        "ID": "Migration",
         "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "Modeling Result",
         "Description": "Indicates that the Seismic processing is at the Modeling Result stage",
         "Code": "ModelingResult",
-        "ID": "ModelingResult",
         "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -78,7 +76,6 @@
         "Name": "Synthetic Model",
         "Description": "Indicates that the Seismic processing is at the Synthetic modeling stage",
         "Code": "SyntheticModel",
-        "ID": "SyntheticModel",
         "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -105,7 +102,6 @@
         "Name": "Inversion",
         "Description": "Indicates that the Seismic processing is at the Inversion stage",
         "Code": "Inversion",
-        "ID": "Inversion",
         "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -132,7 +128,6 @@
         "Name": "Phase Rotation",
         "Description": "Indicates that the Seismic processing is at the Phase Rotation stage",
         "Code": "PhaseRotation",
-        "ID": "PhaseRotation",
         "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -159,7 +154,6 @@
         "Name": "Stack",
         "Description": "Indicates that the Seismic processing is at the Stack stage",
         "Code": "Stack",
-        "ID": "Stack",
         "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -186,7 +180,6 @@
         "Name": "Field",
         "Description": "Indicates that the Seismic processing is at the Field stage",
         "Code": "Field",
-        "ID": "Field",
         "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }

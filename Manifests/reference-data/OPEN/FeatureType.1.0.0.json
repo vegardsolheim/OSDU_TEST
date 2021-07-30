@@ -25,7 +25,6 @@
         "Description": "An intersection with the base or bottom of a layer or an interval.",
         "Code": "Base",
         "AttributionAuthority": "OSDU",
-        "ID": "Base",
         "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -53,7 +52,6 @@
         "Description": "An intersection the top or bottom of a layer or an interval.",
         "Code": "Top",
         "AttributionAuthority": "OSDU",
-        "ID": "Top",
         "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -81,7 +79,6 @@
         "Description": "An intersection with a fault, fracture or discontinuity. ",
         "Code": "Fault",
         "AttributionAuthority": "OSDU",
-        "ID": "Fault",
         "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -109,7 +106,6 @@
         "Description": "Also known as seabed, is the bottom of the ocean.",
         "Code": "Seafloor",
         "AttributionAuthority": "OSDU",
-        "ID": "Seafloor",
         "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -137,7 +133,6 @@
         "Description": "The location where the pore fluid changes from oil to water.",
         "Code": "OilWaterContact",
         "AttributionAuthority": "OSDU",
-        "ID": "OilWaterContact",
         "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -165,7 +160,6 @@
         "Description": "The location where the pore fluid changes from gas to water.",
         "Code": "GasWaterContact",
         "AttributionAuthority": "OSDU",
-        "ID": "GasWaterContact",
         "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -193,7 +187,6 @@
         "Description": "The location where the pore fluid changes from gas to oil.",
         "Code": "GasOilContact",
         "AttributionAuthority": "OSDU",
-        "ID": "GasOilContact",
         "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }

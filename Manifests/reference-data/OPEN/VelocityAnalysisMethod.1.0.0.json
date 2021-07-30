@@ -24,7 +24,6 @@
         "Name": "NMO",
         "Description": "Indicates that the velocity analysis method uses NMO (Normal Moveout)",
         "Code": "NMO",
-        "ID": "NMO",
         "Source": "Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "Tomography",
         "Description": "Indicates that the velocity analysis method uses Tomography",
         "Code": "Tomography",
-        "ID": "Tomography",
         "Source": "Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34."
       }
     }

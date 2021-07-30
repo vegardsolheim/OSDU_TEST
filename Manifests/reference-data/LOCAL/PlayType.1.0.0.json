@@ -31,7 +31,6 @@
         "Code": "Conventional",
         "AttributionAuthority": "PPDM Well Status and Classification",
         "AttributionPublication": "www.ppdm.org",
-        "ID": "Conventional",
         "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -65,7 +64,6 @@
         "Code": "Shale",
         "AttributionAuthority": "PPDM Well Status and Classification",
         "AttributionPublication": "www.ppdm.org",
-        "ID": "Shale",
         "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -99,7 +97,6 @@
         "Code": "OilSands",
         "AttributionAuthority": "PPDM Well Status and Classification",
         "AttributionPublication": "www.ppdm.org",
-        "ID": "OilSands",
         "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -133,7 +130,6 @@
         "Code": "TightSand",
         "AttributionAuthority": "PPDM Well Status and Classification",
         "AttributionPublication": "www.ppdm.org",
-        "ID": "TightSand",
         "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -170,7 +166,6 @@
         "Code": "CoalbedMethane",
         "AttributionAuthority": "PPDM Well Status and Classification",
         "AttributionPublication": "www.ppdm.org",
-        "ID": "CoalbedMethane",
         "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -204,7 +199,6 @@
         "Code": "GasHydrate",
         "AttributionAuthority": "PPDM Well Status and Classification",
         "AttributionPublication": "www.ppdm.org",
-        "ID": "GasHydrate",
         "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -238,7 +232,6 @@
         "Code": "SubSalt",
         "AttributionAuthority": "PPDM Well Status and Classification",
         "AttributionPublication": "www.ppdm.org",
-        "ID": "SubSalt",
         "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -278,7 +271,6 @@
         "Code": "CarbonCaptureStorage",
         "AttributionAuthority": "PPDM Well Status and Classification",
         "AttributionPublication": "www.ppdm.org",
-        "ID": "CarbonCaptureStorage",
         "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -312,7 +304,6 @@
         "Code": "NonHydrocarbon",
         "AttributionAuthority": "PPDM Well Status and Classification",
         "AttributionPublication": "www.ppdm.org",
-        "ID": "NonHydrocarbon",
         "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }

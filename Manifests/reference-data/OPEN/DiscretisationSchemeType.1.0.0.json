@@ -24,7 +24,6 @@
         "Name": "Vertex",
         "Description": "Vertex-Centered Discretisation Schema",
         "Code": "Vertex",
-        "ID": "Vertex",
         "Source": "Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "Center",
         "Description": "Center Discretisation Scheme",
         "Code": "Center",
-        "ID": "Center",
         "Source": "Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -78,7 +76,6 @@
         "Name": "Average",
         "Description": "Average Based Discretisation Scheme",
         "Code": "Average",
-        "ID": "Average",
         "Source": "Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }

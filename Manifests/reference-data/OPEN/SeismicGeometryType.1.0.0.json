@@ -24,7 +24,6 @@
         "Name": "Borehole",
         "Description": "Receivers and/or energy sources in wellbore(s).",
         "Code": "Borehole",
-        "ID": "Borehole",
         "Source": "Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "2D",
         "Description": "Receivers and energy sources roughly colinear in single line near Earth's surface.",
         "Code": "2D",
-        "ID": "2D",
         "Source": "Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc."
       }
     },
@@ -78,7 +76,6 @@
         "Name": "3D",
         "Description": "Receivers and energy source distributed spatially near Earth's surface.",
         "Code": "3D",
-        "ID": "3D",
         "Source": "Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc."
       }
     },
@@ -105,7 +102,6 @@
         "Name": "4D",
         "Description": "Recorded intentionally with time lapse.",
         "Code": "4D",
-        "ID": "4D",
         "Source": "Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc."
       }
     }

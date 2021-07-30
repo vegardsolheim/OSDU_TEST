@@ -25,7 +25,6 @@
         "Description": "The location is validated directly by a trusted survey.",
         "Code": "Confirmed",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Confirmed",
         "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -53,7 +52,6 @@
         "Description": "The location is probably correct but has not been validated by independent data.",
         "Code": "Assumed",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Assumed",
         "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -81,7 +79,6 @@
         "Description": "The location is challenged by other information or interpretation.",
         "Code": "Questioned",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Questioned",
         "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -109,7 +106,6 @@
         "Description": "The location is probably incorrect but the evidence is incomplete.",
         "Code": "Doubtful",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Doubtful",
         "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -137,7 +133,6 @@
         "Description": "The location is known to be incorrect but the record has not been updated.",
         "Code": "Wrong",
         "AttributionAuthority": "PPDM Members",
-        "ID": "Wrong",
         "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417."
       }
     }

@@ -24,7 +24,6 @@
         "Name": "Vertical",
         "Description": "The velocity follows the vertical direction",
         "Code": "Vertical",
-        "ID": "Vertical",
         "Source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "Dip-Azimuth",
         "Description": "The velocity follows the Dip-Azimuth direction",
         "Code": "DipAzimuth",
-        "ID": "DipAzimuth",
         "Source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }

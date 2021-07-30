@@ -24,7 +24,6 @@
         "Name": "Primary Seed",
         "Description": "Primary Seed used as Seismic picking method ",
         "Code": "PrimarySeed",
-        "ID": "PrimarySeed",
         "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -51,7 +50,6 @@
         "Name": "Interpolated Seed",
         "Description": "Interpolated Seed used as Seismic picking method ",
         "Code": "InterpolatedSeed",
-        "ID": "InterpolatedSeed",
         "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -78,7 +76,6 @@
         "Name": "Autotracked",
         "Description": "Seismic picking performed using autotracking method ",
         "Code": "Autotracked",
-        "ID": "Autotracked",
         "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -105,7 +102,6 @@
         "Name": "Mixed",
         "Description": "Seismic picking method used mixed methods (Primary seed, Interpolated seed, Autotracking or Manual)",
         "Code": "Mixed",
-        "ID": "Mixed",
         "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34."
       }
     },
@@ -132,7 +128,6 @@
         "Name": "Manual",
         "Description": "Manual picking performed for Seismic Picking",
         "Code": "Manual",
-        "ID": "Manual",
         "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34."
       }
     }

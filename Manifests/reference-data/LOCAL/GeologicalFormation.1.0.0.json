@@ -31,7 +31,6 @@
         "Code": "Bakken",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://www.dmr.nd.gov/ndgs/documents/Publication_List/pdf/Strat-column-NDGS-(2009).pdf",
-        "ID": "Bakken",
         "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -65,7 +64,6 @@
         "Code": "EagleFord",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://pubs.usgs.gov/of/1994/0461/report.pdf",
-        "ID": "EagleFord",
         "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -99,7 +97,6 @@
         "Code": "Ekofisk",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://www.npd.no/en/facts/geology/lithostratigraphy/",
-        "ID": "Ekofisk",
         "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -133,7 +130,6 @@
         "Code": "Kingfisher.HeartMember",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://asud.ga.gov.au/search-stratigraphic-units",
-        "ID": "Kingfisher.HeartMember",
         "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -167,7 +163,6 @@
         "Code": "KingFisher",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://asud.ga.gov.au/search-stratigraphic-units",
-        "ID": "KingFisher",
         "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -201,7 +196,6 @@
         "Code": "KingFisher.Shale",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://asud.ga.gov.au/search-stratigraphic-units",
-        "ID": "KingFisher.Shale",
         "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -235,7 +229,6 @@
         "Code": "Lodgepole",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://www.dmr.nd.gov/ndgs/documents/Publication_List/pdf/Strat-column-NDGS-(2009).pdf",
-        "ID": "Lodgepole",
         "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -269,7 +262,6 @@
         "Code": "VikingGroup.Melke",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "http://nhm2.uio.no/norges/litho.html",
-        "ID": "VikingGroup.Melke",
         "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -303,7 +295,6 @@
         "Code": "VikingGroup.Rogn",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "http://nhm2.uio.no/norges/litho.html",
-        "ID": "VikingGroup.Rogn",
         "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -337,7 +328,6 @@
         "Code": "VikingGroup.Spekk",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "http://nhm2.uio.no/norges/litho.html",
-        "ID": "VikingGroup.Spekk",
         "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -366,7 +356,6 @@
         "Code": "VikingGroup",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "http://nhm2.uio.no/norges/litho.html",
-        "ID": "VikingGroup",
         "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -395,7 +384,6 @@
         "Code": "VikingFormation",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://ags.aer.ca/publication/alberta-table-formations",
-        "ID": "VikingFormation",
         "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -429,7 +417,6 @@
         "Code": "VikingASand",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://ags.aer.ca/publication/alberta-table-formations",
-        "ID": "VikingASand",
         "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
@@ -463,7 +450,6 @@
         "Code": "VikingBSand",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://ags.aer.ca/publication/alberta-table-formations",
-        "ID": "VikingBSand",
         "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
       }
     }
