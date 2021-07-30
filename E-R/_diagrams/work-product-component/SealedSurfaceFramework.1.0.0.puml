@@ -170,6 +170,13 @@ class "SealedSurfaceFramework" <<work-product-component>>
    "SealedSurfaceFramework" *-- "1" "AbstractWPCGroupType" : "allOf"
    "SealedSurfaceFramework" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "SealedSurfaceFramework" *-- "1" "AbstractRepresentation" : "allOf"
+   class "GenericRepresentation" <<work-product-component>>
+   "SealedSurfaceFramework" --> "*" "GenericRepresentation" : "GenericRepresentationIDs[]"
+   "GenericRepresentation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "GenericRepresentation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "GenericRepresentation" *-- "1" "AbstractRepresentation" : "allOf"
+   class "RepresentationRole" <<reference-data>>
+   "GenericRepresentation" --> "1" "RepresentationRole" : "Role"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

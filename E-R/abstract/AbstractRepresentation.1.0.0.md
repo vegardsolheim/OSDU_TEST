@@ -37,7 +37,6 @@ The group of properties shared by all different kinds of representations.
 | Included by | [GridConnectionSetRepresentation.1.0.0](../work-product-component/GridConnectionSetRepresentation.1.0.0.md) | allOf | one |
 | Included by | [SealedSurfaceFramework.1.0.0](../work-product-component/SealedSurfaceFramework.1.0.0.md) | allOf | one |
 | Included by | [SubRepresentation.1.0.0](../work-product-component/SubRepresentation.1.0.0.md) | allOf | one |
-| Included by | [SurfaceFramework.1.0.0](../work-product-component/SurfaceFramework.1.0.0.md) | allOf | one |
 | Included by | [UnsealedSurfaceFramework.1.0.0](../work-product-component/UnsealedSurfaceFramework.1.0.0.md) | allOf | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

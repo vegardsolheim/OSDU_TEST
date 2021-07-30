@@ -56,7 +56,10 @@
                 ]
               ],
               "items": {
-                "type": "array"
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
               }
             },
             "StratigraphicOrganizationInterpretationID": {

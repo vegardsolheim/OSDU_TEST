@@ -304,20 +304,19 @@
 |&rarr; [`osdu:wks:work-product-component--PPFGDataset:1.0.0`](../work-product-component/PPFGDataset.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0`](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0`](../work-product-component/RockFluidUnitInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0`](../work-product-component/SealedSurfaceFramework.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicBinGrid:1.0.0`](../work-product-component/SeismicBinGrid.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--SeismicHorizon:1.0.0`](../work-product-component/SeismicHorizon.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--SeismicLineGeometry:1.0.0`](../work-product-component/SeismicLineGeometry.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.0.0`](../work-product-component/SeismicTraceData.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.0.0`](../work-product-component/StratigraphicUnitInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.0.0`](../work-product-component/StructuralOrganizationInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--SubRepresentation:1.0.0`](../work-product-component/SubRepresentation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:work-product-component--SurfaceFramework:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--TimeSeries:1.0.0`](../work-product-component/TimeSeries.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--TubularAssembly:1.0.0`](../work-product-component/TubularAssembly.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--TubularComponent:1.0.0`](../work-product-component/TubularComponent.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--TubularUmbilical:1.0.0`](../work-product-component/TubularUmbilical.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
-|`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0`](../work-product-component/UnsealedSurfaceFramework.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0`](../work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--UnstructuredGridRepresentation:1.0.0`](../work-product-component/UnstructuredGridRepresentation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--VelocityModeling:1.0.0`](../work-product-component/VelocityModeling.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
@@ -507,7 +506,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 61**
+**Number of new Schemas: 60**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -562,13 +561,12 @@
 |&rarr; [`osdu:wks:work-product-component--LocalRockVolumeFeature:1.0.0`](../work-product-component/LocalRockVolumeFeature.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0`](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0`](../work-product-component/RockFluidUnitInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0`](../work-product-component/SealedSurfaceFramework.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.0.0`](../work-product-component/StratigraphicUnitInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.0.0`](../work-product-component/StructuralOrganizationInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--SubRepresentation:1.0.0`](../work-product-component/SubRepresentation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:work-product-component--SurfaceFramework:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--TimeSeries:1.0.0`](../work-product-component/TimeSeries.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0`](../work-product-component/UnsealedSurfaceFramework.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0`](../work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--UnstructuredGridRepresentation:1.0.0`](../work-product-component/UnstructuredGridRepresentation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../work-product-component/WellboreMarkerSet.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|

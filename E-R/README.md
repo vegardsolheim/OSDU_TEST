@@ -274,7 +274,6 @@
 * [StratigraphicUnitInterpretation.1.0.0](work-product-component/StratigraphicUnitInterpretation.1.0.0.md)
 * [StructuralOrganizationInterpretation.1.0.0](work-product-component/StructuralOrganizationInterpretation.1.0.0.md)
 * [SubRepresentation.1.0.0](work-product-component/SubRepresentation.1.0.0.md)
-* [SurfaceFramework.1.0.0](work-product-component/SurfaceFramework.1.0.0.md)
 * [TimeSeries.1.0.0](work-product-component/TimeSeries.1.0.0.md)
 * [TubularAssembly.1.0.0](work-product-component/TubularAssembly.1.0.0.md)
 * [TubularComponent.1.0.0](work-product-component/TubularComponent.1.0.0.md)

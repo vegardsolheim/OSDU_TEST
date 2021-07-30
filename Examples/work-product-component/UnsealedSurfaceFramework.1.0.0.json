@@ -267,9 +267,13 @@
         "IndexableElementID": "namespace:reference-data--IndexableElement:cells:"
       }
     ],
-    "GenericRepresentationIDs": "Fault sticks and triangulated surfaces, Horizon data points and triangulated surfaces, Geobody boundary triangulated surfaces",
-    "SeismicHorizonIDs": "List of SeismicHorizons used as input in the Structural model",
-    "MarkerCollection": "Collection of markers from different wells (potentially result of a query) used as input for the structural model.",
+    "GenericRepresentationIDs": [
+      "namespace:work-product-component--GenericRepresentation:GenericRepresentation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
+    ],
+    "SeismicHorizonIDs": [
+      "namespace:work-product-component--SeismicHorizon:SeismicHorizon-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
+    ],
+    "MarkerCollection": "namespace:master-data--Collection:SomeUniqueCollectionID:",
     "ExtensionProperties": {}
   }
 }

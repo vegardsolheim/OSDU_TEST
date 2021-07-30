@@ -146,7 +146,7 @@ Sealed structural model representations associated to geometric elements such as
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.GenericRepresentationIDs[]| |string|optional|Generic Representation I Ds|List of Generic Representations linked to structural model inputs and outputs|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Fault sticks and triangulated surfaces, Horizon data points and triangulated surfaces, Geobody boundary triangulated surfaces|
+|data.GenericRepresentationIDs[] &rarr; [GenericRepresentation](GenericRepresentation.1.0.0.md)| |string|optional|Generic Representation I Ds|List of Generic Representations linked to structural model inputs and outputs, for example fault sticks and triangulated surfaces, Horizon data points and triangulated surfaces, geobody boundary triangulated surfaces.|<code>^[\w\-\.]+:work-product-component\-\-GenericRepresentation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GenericRepresentation](GenericRepresentation.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

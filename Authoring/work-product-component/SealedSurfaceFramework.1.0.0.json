@@ -20,10 +20,10 @@
       "properties": {
         "GenericRepresentationIDs": {
           "type": "array",
-          "description": "List of Generic Representations linked to structural model inputs and outputs",
-          "example": "Fault sticks and triangulated surfaces, Horizon data points and triangulated surfaces, Geobody boundary triangulated surfaces",
+          "description": "List of Generic Representations linked to structural model inputs and outputs, for example fault sticks and triangulated surfaces, Horizon data points and triangulated surfaces, geobody boundary triangulated surfaces.",
           "items": {
-            "type": "string"
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-GenericRepresentation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         }
       }

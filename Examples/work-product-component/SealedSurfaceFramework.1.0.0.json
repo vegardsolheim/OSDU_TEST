@@ -267,7 +267,9 @@
         "IndexableElementID": "namespace:reference-data--IndexableElement:cells:"
       }
     ],
-    "GenericRepresentationIDs": "Fault sticks and triangulated surfaces, Horizon data points and triangulated surfaces, Geobody boundary triangulated surfaces",
+    "GenericRepresentationIDs": [
+      "namespace:work-product-component--GenericRepresentation:GenericRepresentation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
+    ],
     "ExtensionProperties": {}
   }
 }

@@ -269,7 +269,7 @@
     "GeobodyBoundaryInterpretationIDs": [
       "namespace:work-product-component--FaultInterpretation:FaultInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
     ],
-    "TectonicSettingTypeID": "Extensional",
+    "TectonicSettingTypeID": "namespace:reference-data--TectonicSettingType:Extensional:",
     "BasinName": "Example Basin Name",
     "ExtensionProperties": {}
   }

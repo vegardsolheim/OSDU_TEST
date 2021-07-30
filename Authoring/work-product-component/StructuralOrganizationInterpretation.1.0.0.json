@@ -50,7 +50,7 @@
           "title": "Tectonic Setting Type ID",
           "description": "Defines the tectonic setting of the structural model",
           "format": "uri-reference",
-          "example": "Extensional",
+          "example": "namespace:reference-data--TectonicSettingType:Extensional:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TectonicSettingType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "BasinName": {
