@@ -77,7 +77,7 @@
           },
           {
             "kind": "Unit",
-            "name": "m--s",
+            "name": "m/s",
             "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"USO\"}",
             "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:m%2Fs:",
             "propertyNames": [
