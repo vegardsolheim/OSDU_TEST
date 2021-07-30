@@ -122,6 +122,7 @@ Collection of objects ingested in the data platform. The collection is persisted
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Referred to by | [UnsealedSurfaceFramework.1.0.0](../work-product-component/UnsealedSurfaceFramework.1.0.0.md) | MarkerCollection | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

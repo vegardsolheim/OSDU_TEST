@@ -1,0 +1,32 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/SurfaceFramework.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SurfaceFramework",
+  "description": "Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractRepresentation.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "GenericRepresentationIDs": {
+          "type": "array",
+          "description": "List of Generic Representations linked to structural model inputs and outputs",
+          "example": "Fault sticks and triangulated surfaces, Horizon data points and triangulated surfaces, Geobody boundary triangulated surfaces",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}

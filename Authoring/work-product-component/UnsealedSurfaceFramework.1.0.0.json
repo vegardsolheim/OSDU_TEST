@@ -1,0 +1,48 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/UnsealedSurfaceFramework.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UnsealedSurfaceFramework",
+  "description": "Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers. Most of the data types",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractRepresentation.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "GenericRepresentationIDs": {
+          "type": "array",
+          "description": "List of Generic Representations linked to structural model inputs and outputs",
+          "example": "Fault sticks and triangulated surfaces, Horizon data points and triangulated surfaces, Geobody boundary triangulated surfaces",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-GenericRepresentation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "SeismicHorizonIDs": {
+          "type": "array",
+          "description": "List of SeismicHorizons part of structural model inputs",
+          "example": "List of SeismicHorizons used as input in the Structural model",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicHorizon:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "MarkerCollection": {
+          "type": "object",
+          "description": "List of horizon, fault and geo-boundary markers used as input for the structural model",
+          "example": "Collection of markers from different wells (potentially result of a query) used as input for the structural model.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Collection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      }
+    }
+  ]
+}
