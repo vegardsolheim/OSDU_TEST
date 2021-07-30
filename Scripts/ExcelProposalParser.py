@@ -2,7 +2,7 @@ import os
 import copy
 import json
 import openpyxl
-from typing import Union
+from typing import Union, Tuple
 
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
@@ -537,7 +537,21 @@ class ProposalRecord(object):
             prp_dict[Constants.ITEMS] = {}
             self.create_pattern_or_dollar_ref(schema=prp_dict[Constants.ITEMS])
             if len(prp_dict[Constants.ITEMS]) == 0:
-                prp_dict[Constants.ITEMS] = {Constants.TYPE: self.format}
+                typ, item = self.__item_type_and_item_from_format(self.format)
+                if item is not None:
+                    prp_dict[Constants.ITEMS] = {Constants.TYPE: typ, Constants.ITEMS: item}
+                else:
+                    prp_dict[Constants.ITEMS] = {Constants.TYPE: self.format}
+
+    @staticmethod
+    def __item_type_and_item_from_format(format: str) -> Tuple[str, Union[dict, None]]:
+        if format in ProposalConstants.PRIMITIVES:
+            return format, None
+        else:
+            typ = Constants.ARRAY
+            item_typ = format[format.find("(")+1:format.find(")")]
+            item = {Constants.TYPE: item_typ}
+            return typ, item
 
     def __add_nested_structure(self, excel_proposal_parser: ExcelProposalParser, prp_dict: dict, is_all_of=False):
         target = prp_dict
