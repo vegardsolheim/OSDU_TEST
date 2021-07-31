@@ -17,6 +17,7 @@ class ProposalConstants(object):
     HDR_PRP = ['Name', 'Title', 'Description', 'Type', 'Format', 'Constant', 'Example', 'Referenced Object',
                'RO Version', 'RO Group Type', 'Is Required?', 'Is Derived?', 'Is Indexed?', 'State', 'Action',
                'Frame of Reference', 'Authority', 'Publication', 'Revision', 'Existing Standard']
+    HDR_REVIEW = ['Proposal', 'Operators', 'Additional Comments']
     HDR_PRP_NAM = 0
     HDR_PRP_TIT = 1
     HDR_PRP_DSC = 2

@@ -543,14 +543,21 @@ class ProposalRecord(object):
                     prp_dict[Constants.ITEMS] = {Constants.TYPE: self.format}
 
     @staticmethod
-    def __item_type_and_item_from_format(format: str) -> Tuple[str, Union[dict, None]]:
-        if format in ProposalConstants.PRIMITIVES:
-            return format, None
-        else:
+    def __item_type_and_item_from_format(format_str: str) -> Tuple[str, Union[dict, None]]:
+        # This supports nested array(array(type)) which is not supported by the Proposal workbooks yet.
+        if format_str in ProposalConstants.PRIMITIVES:
+            return format_str, None
+        elif format_str.startswith(Constants.ARRAY):
             typ = Constants.ARRAY
-            item_typ = format[format.find("(")+1:format.find(")")]
-            item = {Constants.TYPE: item_typ}
+            item_typ = format_str[format_str.find("(")+1:format_str.rfind(")")]
+            item_typ, item_schema = ProposalRecord.__item_type_and_item_from_format(item_typ)
+            if item_schema is not None:
+                item = {Constants.TYPE: item_typ, Constants.ITEMS: item_schema}
+            else:
+                item = {Constants.TYPE: item_typ}
             return typ, item
+        else:
+            return format_str, None
 
     def __add_nested_structure(self, excel_proposal_parser: ExcelProposalParser, prp_dict: dict, is_all_of=False):
         target = prp_dict
