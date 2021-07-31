@@ -220,7 +220,8 @@ class ProposalGenerator(object):
 
     def __make_array(self, prp: dict, result: dict, parent_name: str):
         item = prp.get(Constants.ITEMS, dict())
-        result[Pgc.REC_FMT] = item.get(Constants.TYPE, '')
+        typ = self.__get_array_type_from_item(item)
+        result[Pgc.REC_FMT] = typ
         self.__make_relationship(item, result)
         sheet_name = self.__create_sheet_name(result)
         if Constants.PROPERTIES in item:
@@ -230,6 +231,15 @@ class ProposalGenerator(object):
             self.__set_up_nested_sheet(result, item, sheet_name, parent_name, Constants.NESTED_ALL_OF)
         if Constants.D_REF in item:
             self.__make_d_ref(item, result)
+
+    @staticmethod
+    def __get_array_type_from_item(item: dict) -> str:
+        typ = item.get(Constants.TYPE, '')
+        if typ == Constants.ARRAY:
+            inner_item = item.get(Constants.ITEMS, dict())
+            typ = ProposalGenerator.__get_array_type_from_item(inner_item)
+            typ = 'array({})'.format(typ)  # this allows nesting, which is not supported by the parser yet.
+        return typ
 
     def __set_up_nested_sheet(self, result: dict, item: dict, sheet_name: str, prp_name: str, group_type: str,
                               array=True):
