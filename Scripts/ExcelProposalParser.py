@@ -16,8 +16,7 @@ from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelati
 
 class ExcelProposalParser(object):
 
-    def __init__(self, spell_checker: OsduSpellChecker, parse_all=False, proposal_template=False):
-        self.do_template = proposal_template
+    def __init__(self, spell_checker: OsduSpellChecker, parse_all=False):
         self.spell = spell_checker
         self.parse_all = parse_all
         self.current_workbook = ''
