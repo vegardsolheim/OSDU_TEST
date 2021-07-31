@@ -196,7 +196,7 @@ class OsduProposalTemplate(object):
                                       'error_title': 'Unexpected, please check',
                                       'error_message': 'Unexpected choice'})
         for i in range(sr, sr + nr + 1):
-            formula = '=IF(E{}="string",Format,IF(E{}="array",Type,))'.format(i + 1, i + 1)
+            formula = '=IF(E{}="string",Format,IF(E{}="array",ArrayTypeInFormat,))'.format(i + 1, i + 1)
             cell = 'F{}'.format(i + 1)
             ws.data_validation(cell, {'validate': 'list',
                                       'input_title': 'Select a format:',
@@ -293,7 +293,10 @@ class OsduProposalTemplate(object):
             'Governance': {'options': ['Fixed', 'Open', 'Local'], 'column': 17},
             'IndexerHints': {'options': ['Y', '{"type":"object"}', '{"type":"nested"}', '{"type":"flattened"}'],
                              'column': 19},
-            'YesNo': {'options': ['Y'], 'column': 21}
+            'YesNo': {'options': ['Y'], 'column': 21},
+            'ArrayTypeInFormat': {'options': ['array(integer)', 'array(number)', 'array(string)', 'boolean',
+                                              'integer', 'number', 'object', 'string', 'None'],
+                                  'column': 23}
         }
         for name, definition in named_ranges.items():
             col = definition.get('column', 0)
