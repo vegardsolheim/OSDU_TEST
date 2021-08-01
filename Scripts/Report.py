@@ -4,6 +4,7 @@ import html
 import json
 import parse
 import pathlib
+from typing import Tuple
 
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
@@ -100,15 +101,18 @@ class Report(object):
         lines.extend(self.__report_type_meta(schema))
         self.__links_to_json_schemas(kind, entity, path, md_path, lines)
         self.__back_to_overview(lines)
+        cn, n = self.__count_number_of_headers(all_properties)
         lines.append(
-            '## Table of {}{} Properties (Version {})'.format(title, self.__system_or_not_system_properties(schema),
-                                                              version))
+            '## {}Table of {}{} Properties (Version {})'.format(cn, title,
+                                                                self.__system_or_not_system_properties(schema),
+                                                                version))
         lines.append(' ')
         self.__add_table_header(lines, Report.COLUMN_HS)
         for item in all_properties:
             if isinstance(item, str):  # new table
                 self.__back_to_overview(lines)
-                lines.append('\n## Table of {} Data Properties, Section {}\n'.format(title, item))
+                lines.append('\n## {}. Table of {} Data Properties, Section {}\n'.format(n, title, item))
+                n += 1
                 self.__add_table_header(lines, Report.COLUMN_HS)
             else:
                 parts = list()
@@ -137,6 +141,20 @@ class Report(object):
 
     def __need_review_proposal(self) -> bool:
         return self.generate_review_proposal and self.generate_review_proposal in self.entity
+
+    @staticmethod
+    def __count_number_of_headers(all_properties: list) -> Tuple[str, int]:
+        ch = ''
+        n = 0
+        for item in all_properties:
+            if isinstance(item, str):
+                n += 1
+        if n > 0:
+            ch = '1. '
+            n = 1
+        else:
+            pass
+        return ch, n
 
     @staticmethod
     def __report_proposal(entity: str, path: str, md_path: str, lines: list):
