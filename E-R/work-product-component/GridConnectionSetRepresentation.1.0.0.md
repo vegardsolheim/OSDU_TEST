@@ -14,7 +14,7 @@ A list of cell (and optionally local face) connections in a grid.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of GridConnectionSetRepresentation System Properties (Version 1.0.0)
+## 1. Table of GridConnectionSetRepresentation System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ A list of cell (and optionally local face) connections in a grid.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GridConnectionSetRepresentation Data Properties, Section AbstractCommonResources
+## 1. Table of GridConnectionSetRepresentation Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ A list of cell (and optionally local face) connections in a grid.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GridConnectionSetRepresentation Data Properties, Section AbstractWPCGroupType
+## 2. Table of GridConnectionSetRepresentation Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -66,7 +66,7 @@ A list of cell (and optionally local face) connections in a grid.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GridConnectionSetRepresentation Data Properties, Section AbstractWorkProductComponent
+## 3. Table of GridConnectionSetRepresentation Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -124,7 +124,7 @@ A list of cell (and optionally local face) connections in a grid.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GridConnectionSetRepresentation Data Properties, Section AbstractRepresentation
+## 4. Table of GridConnectionSetRepresentation Data Properties, Section AbstractRepresentation
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -141,7 +141,7 @@ A list of cell (and optionally local face) connections in a grid.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GridConnectionSetRepresentation Data Properties, Section IndividualProperties
+## 5. Table of GridConnectionSetRepresentation Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -153,7 +153,7 @@ A list of cell (and optionally local face) connections in a grid.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GridConnectionSetRepresentation Data Properties, Section ExtensionProperties
+## 6. Table of GridConnectionSetRepresentation Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

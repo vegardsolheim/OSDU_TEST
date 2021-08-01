@@ -12,7 +12,7 @@ The group of elements which all different kind of grids contain
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of AbstractGridRepresentation Properties (Version 1.0.0)
+## 1. Table of AbstractGridRepresentation Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -28,7 +28,7 @@ The group of elements which all different kind of grids contain
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of AbstractGridRepresentation Data Properties, Section AbstractGridRepresentation
+## 1. Table of AbstractGridRepresentation Data Properties, Section AbstractGridRepresentation
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

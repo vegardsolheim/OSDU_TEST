@@ -15,7 +15,7 @@ A generic representation for  SEGY dataset represented as set of files, e.g. rep
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of FileCollection.SEGY System Properties (Version SEGY.1.0.0)
+## 1. Table of FileCollection.SEGY System Properties (Version SEGY.1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ A generic representation for  SEGY dataset represented as set of files, e.g. rep
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FileCollection.SEGY Data Properties, Section AbstractCommonResources
+## 1. Table of FileCollection.SEGY Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ A generic representation for  SEGY dataset represented as set of files, e.g. rep
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FileCollection.SEGY Data Properties, Section AbstractDataset
+## 2. Table of FileCollection.SEGY Data Properties, Section AbstractDataset
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -68,7 +68,7 @@ A generic representation for  SEGY dataset represented as set of files, e.g. rep
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FileCollection.SEGY Data Properties, Section AbstractFileCollection
+## 3. Table of FileCollection.SEGY Data Properties, Section AbstractFileCollection
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -93,7 +93,7 @@ A generic representation for  SEGY dataset represented as set of files, e.g. rep
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FileCollection.SEGY Data Properties, Section AbstractVectorHeaderMapping
+## 4. Table of FileCollection.SEGY Data Properties, Section AbstractVectorHeaderMapping
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -110,7 +110,7 @@ A generic representation for  SEGY dataset represented as set of files, e.g. rep
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FileCollection.SEGY Data Properties, Section IndividualProperties
+## 5. Table of FileCollection.SEGY Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -120,7 +120,7 @@ A generic representation for  SEGY dataset represented as set of files, e.g. rep
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FileCollection.SEGY Data Properties, Section ExtensionProperties
+## 6. Table of FileCollection.SEGY Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

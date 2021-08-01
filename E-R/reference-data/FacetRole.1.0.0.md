@@ -15,7 +15,7 @@ The role of a facet, e.g. maximum threshold, cumulative, surface condition, rese
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of FacetRole System Properties (Version 1.0.0)
+## 1. Table of FacetRole System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ The role of a facet, e.g. maximum threshold, cumulative, surface condition, rese
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FacetRole Data Properties, Section AbstractCommonResources
+## 1. Table of FacetRole Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ The role of a facet, e.g. maximum threshold, cumulative, surface condition, rese
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FacetRole Data Properties, Section AbstractReferenceType
+## 2. Table of FacetRole Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -74,7 +74,7 @@ The role of a facet, e.g. maximum threshold, cumulative, surface condition, rese
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FacetRole Data Properties, Section IndividualProperties
+## 3. Table of FacetRole Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -83,7 +83,7 @@ The role of a facet, e.g. maximum threshold, cumulative, surface condition, rese
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FacetRole Data Properties, Section ExtensionProperties
+## 4. Table of FacetRole Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

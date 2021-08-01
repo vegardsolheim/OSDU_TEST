@@ -14,7 +14,7 @@ Structural Model Interpretations related to geometric elements such as faults, h
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of StructuralOrganizationInterpretation System Properties (Version 1.0.0)
+## 1. Table of StructuralOrganizationInterpretation System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Structural Model Interpretations related to geometric elements such as faults, h
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StructuralOrganizationInterpretation Data Properties, Section AbstractCommonResources
+## 1. Table of StructuralOrganizationInterpretation Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Structural Model Interpretations related to geometric elements such as faults, h
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StructuralOrganizationInterpretation Data Properties, Section AbstractWPCGroupType
+## 2. Table of StructuralOrganizationInterpretation Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -66,7 +66,7 @@ Structural Model Interpretations related to geometric elements such as faults, h
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StructuralOrganizationInterpretation Data Properties, Section AbstractWorkProductComponent
+## 3. Table of StructuralOrganizationInterpretation Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -124,7 +124,7 @@ Structural Model Interpretations related to geometric elements such as faults, h
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StructuralOrganizationInterpretation Data Properties, Section AbstractInterpretation
+## 4. Table of StructuralOrganizationInterpretation Data Properties, Section AbstractInterpretation
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -138,7 +138,7 @@ Structural Model Interpretations related to geometric elements such as faults, h
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StructuralOrganizationInterpretation Data Properties, Section IndividualProperties
+## 5. Table of StructuralOrganizationInterpretation Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -152,7 +152,7 @@ Structural Model Interpretations related to geometric elements such as faults, h
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StructuralOrganizationInterpretation Data Properties, Section ExtensionProperties
+## 6. Table of StructuralOrganizationInterpretation Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

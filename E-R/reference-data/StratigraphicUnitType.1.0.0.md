@@ -15,7 +15,7 @@ Classification values for stratigraphic units, e.g. chronostratigraphic, lithost
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of StratigraphicUnitType System Properties (Version 1.0.0)
+## 1. Table of StratigraphicUnitType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ Classification values for stratigraphic units, e.g. chronostratigraphic, lithost
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StratigraphicUnitType Data Properties, Section AbstractCommonResources
+## 1. Table of StratigraphicUnitType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ Classification values for stratigraphic units, e.g. chronostratigraphic, lithost
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StratigraphicUnitType Data Properties, Section AbstractReferenceType
+## 2. Table of StratigraphicUnitType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -74,7 +74,7 @@ Classification values for stratigraphic units, e.g. chronostratigraphic, lithost
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StratigraphicUnitType Data Properties, Section IndividualProperties
+## 3. Table of StratigraphicUnitType Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -83,7 +83,7 @@ Classification values for stratigraphic units, e.g. chronostratigraphic, lithost
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StratigraphicUnitType Data Properties, Section ExtensionProperties
+## 4. Table of StratigraphicUnitType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

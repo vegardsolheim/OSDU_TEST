@@ -12,7 +12,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of GeoJSON FeatureCollection Properties (Version 1.0.0)
+## 1. Table of GeoJSON FeatureCollection Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -24,7 +24,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON Point
+## 1. Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON Point
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -36,7 +36,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON LineString
+## 2. Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON LineString
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -48,7 +48,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON Polygon
+## 3. Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON Polygon
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -60,7 +60,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON MultiPoint
+## 4. Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON MultiPoint
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -72,7 +72,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON MultiLineString
+## 5. Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON MultiLineString
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,7 +84,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON MultiPolygon
+## 6. Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON MultiPolygon
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -96,7 +96,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON GeometryCollection
+## 7. Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON GeometryCollection
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -106,7 +106,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON Point
+## 8. Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON Point
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -118,7 +118,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON LineString
+## 9. Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON LineString
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -130,7 +130,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON Polygon
+## 10. Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON Polygon
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -142,7 +142,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON MultiPoint
+## 11. Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON MultiPoint
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -154,7 +154,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON MultiLineString
+## 12. Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON MultiLineString
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -166,7 +166,7 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON MultiPolygon
+## 13. Table of GeoJSON FeatureCollection Data Properties, Section GeoJSON MultiPolygon
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -16,7 +16,7 @@ A single unit quantity class representing a superclass of mutually comparable qu
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of UnitQuantity System Properties (Version 1.0.0)
+## 1. Table of UnitQuantity System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -43,7 +43,7 @@ A single unit quantity class representing a superclass of mutually comparable qu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of UnitQuantity Data Properties, Section AbstractCommonResources
+## 1. Table of UnitQuantity Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -52,7 +52,7 @@ A single unit quantity class representing a superclass of mutually comparable qu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of UnitQuantity Data Properties, Section AbstractReferenceType
+## 2. Table of UnitQuantity Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -75,7 +75,7 @@ A single unit quantity class representing a superclass of mutually comparable qu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of UnitQuantity Data Properties, Section IndividualProperties
+## 3. Table of UnitQuantity Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -89,7 +89,7 @@ A single unit quantity class representing a superclass of mutually comparable qu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of UnitQuantity Data Properties, Section ExtensionProperties
+## 4. Table of UnitQuantity Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

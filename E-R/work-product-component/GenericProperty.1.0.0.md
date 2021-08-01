@@ -14,7 +14,7 @@ The reservoir property representation record, derived from the RESQML AbstractPr
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of GenericProperty System Properties (Version 1.0.0)
+## 1. Table of GenericProperty System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ The reservoir property representation record, derived from the RESQML AbstractPr
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GenericProperty Data Properties, Section AbstractCommonResources
+## 1. Table of GenericProperty Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ The reservoir property representation record, derived from the RESQML AbstractPr
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GenericProperty Data Properties, Section AbstractWPCGroupType
+## 2. Table of GenericProperty Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -66,7 +66,7 @@ The reservoir property representation record, derived from the RESQML AbstractPr
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GenericProperty Data Properties, Section AbstractWorkProductComponent
+## 3. Table of GenericProperty Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -124,7 +124,7 @@ The reservoir property representation record, derived from the RESQML AbstractPr
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GenericProperty Data Properties, Section IndividualProperties
+## 4. Table of GenericProperty Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -150,7 +150,7 @@ The reservoir property representation record, derived from the RESQML AbstractPr
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GenericProperty Data Properties, Section ExtensionProperties
+## 5. Table of GenericProperty Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

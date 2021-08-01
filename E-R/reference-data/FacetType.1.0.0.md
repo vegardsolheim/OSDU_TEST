@@ -15,7 +15,7 @@ Enumerations of the type of qualifier that applies to a property type to provide
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of FacetType System Properties (Version 1.0.0)
+## 1. Table of FacetType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ Enumerations of the type of qualifier that applies to a property type to provide
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FacetType Data Properties, Section AbstractCommonResources
+## 1. Table of FacetType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ Enumerations of the type of qualifier that applies to a property type to provide
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FacetType Data Properties, Section AbstractReferenceType
+## 2. Table of FacetType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -74,7 +74,7 @@ Enumerations of the type of qualifier that applies to a property type to provide
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FacetType Data Properties, Section IndividualProperties
+## 3. Table of FacetType Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -83,7 +83,7 @@ Enumerations of the type of qualifier that applies to a property type to provide
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FacetType Data Properties, Section ExtensionProperties
+## 4. Table of FacetType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -15,7 +15,7 @@ One of potentially many boundary interpretations as a single consistent descript
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of StratigraphicUnitInterpretation System Properties (Version 1.0.0)
+## 1. Table of StratigraphicUnitInterpretation System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ One of potentially many boundary interpretations as a single consistent descript
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StratigraphicUnitInterpretation Data Properties, Section AbstractCommonResources
+## 1. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ One of potentially many boundary interpretations as a single consistent descript
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StratigraphicUnitInterpretation Data Properties, Section AbstractWPCGroupType
+## 2. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -67,7 +67,7 @@ One of potentially many boundary interpretations as a single consistent descript
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StratigraphicUnitInterpretation Data Properties, Section AbstractWorkProductComponent
+## 3. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -125,7 +125,7 @@ One of potentially many boundary interpretations as a single consistent descript
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StratigraphicUnitInterpretation Data Properties, Section AbstractGeologicUnitInterpretation
+## 4. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractGeologicUnitInterpretation
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -137,7 +137,7 @@ One of potentially many boundary interpretations as a single consistent descript
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StratigraphicUnitInterpretation Data Properties, Section AbstractInterpretation
+## 5. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractInterpretation
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -151,7 +151,7 @@ One of potentially many boundary interpretations as a single consistent descript
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StratigraphicUnitInterpretation Data Properties, Section IndividualProperties
+## 6. Table of StratigraphicUnitInterpretation Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -165,7 +165,7 @@ One of potentially many boundary interpretations as a single consistent descript
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StratigraphicUnitInterpretation Data Properties, Section ExtensionProperties
+## 7. Table of StratigraphicUnitInterpretation Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

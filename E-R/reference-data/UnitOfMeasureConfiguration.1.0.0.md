@@ -17,7 +17,7 @@ A UnitOfMeasure configuration allowing to associate preferred units and default 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of UnitOfMeasureConfiguration System Properties (Version 1.0.0)
+## 1. Table of UnitOfMeasureConfiguration System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -44,7 +44,7 @@ A UnitOfMeasure configuration allowing to associate preferred units and default 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of UnitOfMeasureConfiguration Data Properties, Section AbstractCommonResources
+## 1. Table of UnitOfMeasureConfiguration Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -53,7 +53,7 @@ A UnitOfMeasure configuration allowing to associate preferred units and default 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of UnitOfMeasureConfiguration Data Properties, Section AbstractReferenceType
+## 2. Table of UnitOfMeasureConfiguration Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -76,7 +76,7 @@ A UnitOfMeasure configuration allowing to associate preferred units and default 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of UnitOfMeasureConfiguration Data Properties, Section IndividualProperties
+## 3. Table of UnitOfMeasureConfiguration Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -97,7 +97,7 @@ A UnitOfMeasure configuration allowing to associate preferred units and default 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of UnitOfMeasureConfiguration Data Properties, Section ExtensionProperties
+## 4. Table of UnitOfMeasureConfiguration Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
