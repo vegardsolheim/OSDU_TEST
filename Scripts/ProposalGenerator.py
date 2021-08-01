@@ -16,6 +16,11 @@ from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelati
 
 
 class ProposalGenerator(object):
+    UPDATE_MESSAGE = '\n\nUpdated/Upgraded the {} proposal to\n{}\n\n' \
+                     'Please open the updated/upgraded proposal workbook in Excel and save it.\n' \
+                     'This will evaluate the formulae in the sheets, which would otherwise not\n' \
+                     'be populated and the OsduSchemaComposer would throw errors on it.\n' \
+                     'If everything appears correct, save the ".upd.xlsx" as the original proposal workbook.'
 
     def __init__(self):
         parser = argparse.ArgumentParser(
@@ -37,7 +42,8 @@ class ProposalGenerator(object):
                             help='Update the proposal to latest proposal version; no update.',
                             default=False)
         parser.add_argument('-update_no_override', action='store_true',
-                            help='Do not override the final values, use formula only.',
+                            help='Do not override the final values, use formula only. Default: keep overrides, '
+                                 'but mark them with red cell background for easy spotting.',
                             default=False)
         arguments = parser.parse_args()
         self.overwrite = arguments.overwrite
@@ -496,6 +502,7 @@ class ProposalGenerator(object):
         self.__read_workbook(source)
         os.makedirs(os.path.dirname(self.workbook_path), exist_ok=True)
         self.workbook.save()
+        print(self.UPDATE_MESSAGE.format(fn, self.workbook_path))
 
     def __read_workbook(self, source):
         wb = openpyxl.load_workbook(filename=source, data_only=True)
