@@ -1170,6 +1170,7 @@ bif
 bimodal
 binning
 binset
+biostratigraphy
 biot
 bioturbation
 biotx
@@ -1876,6 +1877,7 @@ chr
 chra
 chrex
 chromiumnickel
+chronostratigraphy
 chrp
 chrs
 chsc
@@ -5021,6 +5023,7 @@ geomechanical
 geomechanics
 geomechnanics
 geoshare
+geosteering
 geostress
 gete
 gf
@@ -7808,6 +7811,7 @@ natn
 natrojarosite
 nauru
 naut
+navd
 navp
 navw
 nb
@@ -8444,6 +8448,7 @@ oufx
 oufy
 oufz
 ouguiya
+ouom
 oura
 outet
 outp
@@ -8540,6 +8545,7 @@ paqs
 paqsg
 paqsx
 paqt
+paraconformable
 parf
 parh
 parq
@@ -9296,6 +9302,7 @@ producibility
 producible
 prodvol
 prodvolsrc
+prognosed
 proj
 projcs
 pron
@@ -13310,10 +13317,12 @@ tvda
 tvdc
 tvde
 tvdepth
+tvdouom
 tvdsd
 tvdss
 tvdsurf
 tvdt
+tvduom
 tvdx
 tvfth
 tvol
@@ -13583,6 +13592,7 @@ uoff
 uohm
 uoil
 uoim
+uom
 uon
 upav
 upaz
@@ -14165,6 +14175,7 @@ winv
 wireline
 wk
 wkao
+wks
 wkt
 wl
 wlen
@@ -14209,6 +14220,7 @@ wp
 wpal
 wpavel
 wpaveu
+wpc
 wpcit
 wpengine
 wpes
@@ -14493,6 +14505,7 @@ xxpat
 xxx
 xyai
 xyar
+xycrs
 xyscalar
 xyzb
 xz
