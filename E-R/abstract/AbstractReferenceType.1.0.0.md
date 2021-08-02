@@ -82,6 +82,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [LogCurveMainFamily.1.0.0](../reference-data/LogCurveMainFamily.1.0.0.md) | allOf | one |
 | Included by | [LogCurveType.1.0.0](../reference-data/LogCurveType.1.0.0.md) | allOf | one |
 | Included by | [LogType.1.0.0](../reference-data/LogType.1.0.0.md) | allOf | one |
+| Included by | [MarkerPropertyType.1.0.0](../reference-data/MarkerPropertyType.1.0.0.md) | allOf | one |
 | Included by | [MarkerType.1.0.0](../reference-data/MarkerType.1.0.0.md) | allOf | one |
 | Included by | [MaterialType.1.0.0](../reference-data/MaterialType.1.0.0.md) | allOf | one |
 | Included by | [OAuth2FlowType.1.0.0](../reference-data/OAuth2FlowType.1.0.0.md) | allOf | one |

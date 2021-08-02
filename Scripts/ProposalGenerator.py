@@ -1,19 +1,26 @@
 import os
 import json
 import argparse
-from typing import Union
+from typing import Union, Tuple
 # noinspection PyPep8Naming
 import xlsxwriter.worksheet as WS
+import openpyxl
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
 from Scripts.OsduProposalTemplate import OsduProposalTemplate
+from Scripts.ProposalConstants import ProposalConstants as Pc
 from Scripts.ProposalGeneratorConstants import ProposalGeneratorConstants as Pgc
 from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelationships
 
 
 class ProposalGenerator(object):
+    UPDATE_MESSAGE = '\n\nUpdated/Upgraded the {} proposal to\n{}\n\n' \
+                     'Please open the updated/upgraded proposal workbook in Excel and save it.\n' \
+                     'This will evaluate the formulae in the sheets, which would otherwise not\n' \
+                     'be populated and the OsduSchemaComposer would throw errors on it.\n' \
+                     'If everything appears correct, save the ".upd.xlsx" as the original proposal workbook.'
 
     def __init__(self):
         parser = argparse.ArgumentParser(
@@ -31,6 +38,13 @@ class ProposalGenerator(object):
         parser.add_argument('-overwrite', action='store_true',
                             help='Overwrite the proposal file; default: fail on overwrite.',
                             default=False)
+        parser.add_argument('-update', action='store_true',
+                            help='Update the proposal to latest proposal version; no update.',
+                            default=False)
+        parser.add_argument('-update_no_override', action='store_true',
+                            help='Do not override the final values, use formula only. Default: keep overrides, '
+                                 'but mark them with red cell background for easy spotting.',
+                            default=False)
         arguments = parser.parse_args()
         self.overwrite = arguments.overwrite
         self.folder = '<group-type>'
@@ -44,9 +58,15 @@ class ProposalGenerator(object):
         self.sheets = dict()
         self.nested_sheet_template = None
         self.sem_version = arguments.v
+        self.no_override = arguments.update_no_override  # only used with __update_proposal
 
         if isinstance(arguments.e, str):
-            source = Utility.get_generated_path(arguments.e, False)
+            if arguments.update:
+                source = Utility.get_proposal_path(arguments.e, False)
+                self.__update_proposal(source)
+                return  # done
+            else:
+                source = Utility.get_generated_path(arguments.e, False)
             if source is not None and os.path.isfile(source):
                 self.workbook_path = source
                 self.generated = Utility.load_json(source)
@@ -81,12 +101,15 @@ class ProposalGenerator(object):
         os.makedirs(os.path.dirname(self.workbook_path), exist_ok=True)
         self.workbook.save()
 
-    def __setup_main_sheet(self):
+    def __setup_main_sheet(self, schema=None) -> openpyxl.workbook.workbook.Worksheet:
         ws = self.workbook.add_main_sheet(self.entity_prp)
-        self.__scan_properties(ws)
+        self.__scan_properties(ws, schema)
         self.workbook.validation.hide()
         self.__set_auto_filters()
         return ws
+
+    def __setup_nested_sheet(self) -> openpyxl.workbook.workbook.Worksheet:
+        return self.workbook.add_nested_sheet(self.entity_prp)
 
     def __set_auto_filters(self):
         self.workbook.set_auto_filters_and_add_empty_records()
@@ -220,7 +243,8 @@ class ProposalGenerator(object):
 
     def __make_array(self, prp: dict, result: dict, parent_name: str):
         item = prp.get(Constants.ITEMS, dict())
-        result[Pgc.REC_FMT] = item.get(Constants.TYPE, '')
+        typ = self.__get_array_type_from_item(item)
+        result[Pgc.REC_FMT] = typ
         self.__make_relationship(item, result)
         sheet_name = self.__create_sheet_name(result)
         if Constants.PROPERTIES in item:
@@ -230,6 +254,15 @@ class ProposalGenerator(object):
             self.__set_up_nested_sheet(result, item, sheet_name, parent_name, Constants.NESTED_ALL_OF)
         if Constants.D_REF in item:
             self.__make_d_ref(item, result)
+
+    @staticmethod
+    def __get_array_type_from_item(item: dict) -> str:
+        typ = item.get(Constants.TYPE, '')
+        if typ == Constants.ARRAY:
+            inner_item = item.get(Constants.ITEMS, dict())
+            typ = ProposalGenerator.__get_array_type_from_item(inner_item)
+            typ = 'array({})'.format(typ)  # this allows nesting, which is not supported by the parser yet.
+        return typ
 
     def __set_up_nested_sheet(self, result: dict, item: dict, sheet_name: str, prp_name: str, group_type: str,
                               array=True):
@@ -460,3 +493,109 @@ class ProposalGenerator(object):
         else:
             result[Pgc.HDR_VER] = parent_name
         return result
+
+    def __update_proposal(self, source: str):
+        fn = os.path.splitext(os.path.basename(source))[0]
+        self.sem_version = '.'.join(fn.split('.')[-3:])
+        self.workbook_path = source.replace(Constants.EXCEL_EXTENSION, '.upd' + Constants.EXCEL_EXTENSION)
+        self.workbook = OsduProposalTemplate(self.workbook_path)
+        self.__read_workbook(source)
+        os.makedirs(os.path.dirname(self.workbook_path), exist_ok=True)
+        self.workbook.save()
+        print(self.UPDATE_MESSAGE.format(fn, self.workbook_path))
+
+    def __read_workbook(self, source):
+        wb = openpyxl.load_workbook(filename=source, data_only=True)
+        sheets = wb.sheetnames
+        for sheet in sheets:
+            if sheet != Pc.VALIDATION_SHEET:
+                self.__update_sheet(wb[sheet], sheet)
+        wb.close()
+
+    def __update_sheet(self, sheet: openpyxl.workbook.workbook.Worksheet, sheet_name: str):
+        self.entity_prp = self.__extract_header_properties_from_sheet(sheet)
+        if sheet_name == self.sem_version:
+            ws = self.__setup_main_sheet(dict())
+        else:
+            ws = self.__setup_nested_sheet()
+        headers, properties, override = self.__extract_properties_from_sheet(sheet)
+        self.__copy_sheet_values(ws, headers, properties, override)
+
+    def __copy_sheet_values(self, sheet: openpyxl.workbook.workbook.Worksheet, headers: dict, properties: list,
+                            override: bool):
+        start_idx = 0
+        for row in properties:
+            record = dict()
+            for col in Pc.HDR_PRP:
+                if col in headers and col in row:
+                    record[col] = row[col]
+            for col in Pc.HDR_REVIEW:
+                if col in headers and col in row:
+                    record[col] = row[col]
+            self.workbook.add_record_to_sheet(sheet, record, start_idx)
+            if override and not self.no_override:
+                for k, v in row.items():
+                    if isinstance(k, int):
+                        self.workbook.override_cell(sheet, start_idx, k, v)
+                        print('Override: {}: {}'.format(headers[k], v))
+            start_idx += 1
+        self.workbook.set_auto_filters_and_add_empty_records()
+
+    @staticmethod
+    def __extract_header_properties_from_sheet(sheet: openpyxl.workbook.workbook.Worksheet) -> dict:
+        result = dict()
+        headers = dict()
+        for row in sheet.iter_rows():
+            row_no = row[0].row
+            if row_no == Pc.HDR_OBJ_ROW:
+                for cell in row:
+                    if cell.value is not None:
+                        headers[cell.column] = cell.value
+                        if cell.value not in headers:
+                            headers[cell.value] = cell.column
+            elif row_no == Pc.HDR_OBJ_ROW + 1:
+                for cell in row:
+                    col = headers.get(cell.column)
+                    if col is not None:
+                        if col not in result:
+                            result[col] = cell.value
+                        else:
+                            if result[col] != cell.value:
+                                print('Overridden value?')
+            else:
+                return result
+        return result
+
+    def __extract_properties_from_sheet(self, sheet: openpyxl.workbook.workbook.Worksheet) -> Tuple[dict, list, bool]:
+        override = False
+        rows = list()
+        headers = dict()
+        for row in sheet.iter_rows():
+            row_no = row[0].row
+            if row_no == Pc.HDR_PRP_ROW:
+                for cell in row:
+                    if cell.value is not None:
+                        headers[cell.column] = cell.value
+                        if cell.value not in headers:
+                            headers[cell.value] = cell.column
+            elif row_no > Pc.HDR_PRP_ROW:
+                result = dict()
+                for cell in row:
+                    col = headers.get(cell.column)
+                    if col is not None and cell.value is not None:
+                        if col not in result:
+                            result[col] = cell.value
+                        else:
+                            if result[col] != cell.value:
+                                result[cell.column] = cell.value
+                                override = True
+                                if self.no_override:
+                                    action = 'Overrides removed'
+                                else:
+                                    action = 'Overrides kept and highlighted.'
+                                Logger.log_error_or_warning(
+                                    'Warning: final values were overridden: {} -> {}. '
+                                    'Action: {}'.format(result[col], cell.value, action))
+                if len(result) > 0:
+                    rows.append(result)
+        return headers, rows, override

@@ -14,7 +14,7 @@ Describes geometrically where in a discretised cell representation of a velocity
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of DiscretisationSchemeType System Properties (Version 1.0.0)
+## 1. Table of DiscretisationSchemeType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Describes geometrically where in a discretised cell representation of a velocity
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of DiscretisationSchemeType Data Properties, Section AbstractCommonResources
+## 1. Table of DiscretisationSchemeType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Describes geometrically where in a discretised cell representation of a velocity
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of DiscretisationSchemeType Data Properties, Section AbstractReferenceType
+## 2. Table of DiscretisationSchemeType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Describes geometrically where in a discretised cell representation of a velocity
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of DiscretisationSchemeType Data Properties, Section ExtensionProperties
+## 3. Table of DiscretisationSchemeType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

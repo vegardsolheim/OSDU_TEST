@@ -76,6 +76,11 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
    It allows defaulting, customizations and personalization (this is driven by application logic of course) and
    a common persistence mechanism.        See
    [`osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0`](../E-R/reference-data/UnitOfMeasureConfiguration.1.0.0.md).
+   
+
+# Snapshot 2021-07-29
+Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-2021-07-29.md).
+
 1. **Anonymous object fragments** 
    1. The up to now anonymous object in the data `allOf` array is programmatically named `IndividualProperties` to assist 
       the schema version validation. Objects will be identified via their `title` to perform matching and comparison for
@@ -83,5 +88,17 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
    1. Also added a `title` for Well and Wellbore's VerticalMeasurementID element.<br>
    1. Also improved: the large table describing the `data` properties in the E-R markdown are split into sections by `allOf`
       array members.
-
-   
+1. **WellboreMarkerSet** <br>
+   Similar modernization as for WellLog;1.1.0 and WellboreTrajectory:1.1.0. The content for the 'bulk' data 
+   (e.g., in the CSV file) ws worked out earlier by Chris Hough and Daniel Perna, 
+   [see here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/wikis/Principles-for-Creating-OSDU-CSV-Templates#approved-templates):
+   1. Added [`osdu:wks:reference-data--MarkerPropertyType:1.0.0`](../E-R/reference-data/MarkerPropertyType.1.0.0.md)
+      to hold the well-known marker property types - or in context of CSV files column definitions. This type is based 
+      on [`osdu:wks:AbstractReferencePropertyType:1.0.0`](../E-R/abstract/AbstractReferencePropertyType.1.0.0.md).
+   1. Created [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../E-R/work-product-component/WellboreMarkerSet.1.1.0.md)
+      to add 
+      1. `data.AvailableMarkerProperties[]` The array of MarkerProperty definitions describing the available 
+         properties for this instance of WellboreMarkerSet
+      1. `data.Markers[].MarkerSubSeaVerticalDepth` The Marker's TVD converted to a Sub-Sea Vertical depth, i.e., 
+         below Mean Sea Level. Note that TVD values above MSL are negative. This is the same as true vertical 
+         depth referenced to the vertical CRS “MSL depth”.
