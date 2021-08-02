@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # MarkerPropertyType [Status: Accepted]
-The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMarkerProperties. Similar to LogCurveType the TrajectoryStationPropertyType describes well-known properties (or curves or channels in an array view), which can be accessed via the Wellbore Domain Data Management Services.
+The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMarkerProperties. Similar to LogCurveType and the TrajectoryStationPropertyType which describes well-known properties (or curves or channels in an array view), which can be accessed via the Wellbore Domain Data Management Services.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--MarkerPropertyType:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
