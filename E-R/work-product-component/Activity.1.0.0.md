@@ -15,7 +15,7 @@ Instance of a given activity
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of Activity System Properties (Version 1.0.0)
+## 1. Table of Activity System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ Instance of a given activity
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Activity Data Properties, Section AbstractCommonResources
+## 1. Table of Activity Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ Instance of a given activity
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Activity Data Properties, Section AbstractWPCGroupType
+## 2. Table of Activity Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -67,7 +67,7 @@ Instance of a given activity
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Activity Data Properties, Section AbstractWorkProductComponent
+## 3. Table of Activity Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -125,7 +125,7 @@ Instance of a given activity
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Activity Data Properties, Section AbstractWPCActivity
+## 4. Table of Activity Data Properties, Section AbstractWPCActivity
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -157,7 +157,7 @@ Instance of a given activity
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Activity Data Properties, Section IndividualProperties
+## 5. Table of Activity Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -166,7 +166,7 @@ Instance of a given activity
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Activity Data Properties, Section ExtensionProperties
+## 6. Table of Activity Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

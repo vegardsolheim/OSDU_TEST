@@ -14,7 +14,7 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of OSDUJsonExtensions System Properties (Version 1.0.0)
+## 1. Table of OSDUJsonExtensions System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of OSDUJsonExtensions Data Properties, Section AbstractCommonResources
+## 1. Table of OSDUJsonExtensions Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of OSDUJsonExtensions Data Properties, Section AbstractReferenceType
+## 2. Table of OSDUJsonExtensions Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of OSDUJsonExtensions Data Properties, Section ExtensionProperties
+## 3. Table of OSDUJsonExtensions Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
