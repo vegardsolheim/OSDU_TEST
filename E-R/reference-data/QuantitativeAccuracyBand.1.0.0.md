@@ -41,7 +41,7 @@ A number to express the proximity of a measurement to the true value. (Adapted f
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of QuantitativeAccuracyBand Data Properties, Section AbstractCommonResources
+## 2. Table of QuantitativeAccuracyBand Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ A number to express the proximity of a measurement to the true value. (Adapted f
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of QuantitativeAccuracyBand Data Properties, Section AbstractReferenceType
+## 3. Table of QuantitativeAccuracyBand Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ A number to express the proximity of a measurement to the true value. (Adapted f
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of QuantitativeAccuracyBand Data Properties, Section ExtensionProperties
+## 4. Table of QuantitativeAccuracyBand Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

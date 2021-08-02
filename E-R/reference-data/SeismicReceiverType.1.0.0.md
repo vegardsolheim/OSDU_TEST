@@ -15,7 +15,7 @@ A catalog member defining a receiver type in seismic data acquisition.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of SeismicReceiverType System Properties (Version 1.0.0)
+## 1. Table of SeismicReceiverType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ A catalog member defining a receiver type in seismic data acquisition.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicReceiverType Data Properties, Section AbstractCommonResources
+## 2. Table of SeismicReceiverType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ A catalog member defining a receiver type in seismic data acquisition.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicReceiverType Data Properties, Section AbstractReferenceType
+## 3. Table of SeismicReceiverType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -74,7 +74,7 @@ A catalog member defining a receiver type in seismic data acquisition.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicReceiverType Data Properties, Section IndividualProperties
+## 4. Table of SeismicReceiverType Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -83,7 +83,7 @@ A catalog member defining a receiver type in seismic data acquisition.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicReceiverType Data Properties, Section ExtensionProperties
+## 5. Table of SeismicReceiverType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -94,18 +94,18 @@ A catalog member defining a receiver type in seismic data acquisition.
 
 # Reference Values for SeismicReceiverType.1.0.0
 
+* Status: Authoring
+* Governance: OPEN
 
-Status: Authoring
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|3-Component Geophone|Three-component (three mutually orthogonal) geophone.|3-ComponentGeophone|
-|Land Streamer|A towable geophone configuration for use on land.|LandStreamer|
-|Marine Streamer|A marine cable incorporating pressure sensors designed for continuous towing through the water.|MarineStreamer|
-|Ocean Bottom Cable|A cable designed to be laid or dragged on the sea floor containing receivers for several stations, usually 3- or 4-component usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone)..|OBC|
-|Ocean Bottom Seismometer|A seismometer designed for planting on the sea floor, usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone).|OBS|
-|Vertical Component Geophone|A simple, single (vertical) component geophone.|VerticalComponentGeophone|
+|`id` with prefix `namespace:reference-data--SeismicReceiverType:`|Name|Description|Code|ID|Source|
+|-----|-----|-----|-----|-----|-----|
+|3-ComponentGeophone|3-Component Geophone|Three-component (three mutually orthogonal) geophone.|3-ComponentGeophone|3-ComponentGeophone|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
+|LandStreamer|Land Streamer|A towable geophone configuration for use on land.|LandStreamer|LandStreamer|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
+|MarineStreamer|Marine Streamer|A marine cable incorporating pressure sensors designed for continuous towing through the water.|MarineStreamer|MarineStreamer|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
+|OBC|Ocean Bottom Cable|A cable designed to be laid or dragged on the sea floor containing receivers for several stations, usually 3- or 4-component usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone)..|OBC|OBC|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
+|OBS|Ocean Bottom Seismometer|A seismometer designed for planting on the sea floor, usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone).|OBS|OBS|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
+|VerticalComponentGeophone|Vertical Component Geophone|A simple, single (vertical) component geophone.|VerticalComponentGeophone|VerticalComponentGeophone|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
 
 
  

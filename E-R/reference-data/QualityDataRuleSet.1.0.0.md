@@ -40,7 +40,7 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of QualityDataRuleSet Data Properties, Section AbstractCommonResources
+## 2. Table of QualityDataRuleSet Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -49,7 +49,7 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of QualityDataRuleSet Data Properties, Section IndividualProperties
+## 3. Table of QualityDataRuleSet Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -63,7 +63,7 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of QualityDataRuleSet Data Properties, Section ExtensionProperties
+## 4. Table of QualityDataRuleSet Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

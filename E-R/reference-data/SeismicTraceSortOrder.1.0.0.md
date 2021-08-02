@@ -15,7 +15,7 @@ The types of sorting orders for pre-stack seismic datasets. It describes the tra
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of SeismicTraceSortOrder System Properties (Version 1.0.0)
+## 1. Table of SeismicTraceSortOrder System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ The types of sorting orders for pre-stack seismic datasets. It describes the tra
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicTraceSortOrder Data Properties, Section AbstractCommonResources
+## 2. Table of SeismicTraceSortOrder Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ The types of sorting orders for pre-stack seismic datasets. It describes the tra
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicTraceSortOrder Data Properties, Section AbstractReferenceType
+## 3. Table of SeismicTraceSortOrder Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -74,7 +74,7 @@ The types of sorting orders for pre-stack seismic datasets. It describes the tra
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicTraceSortOrder Data Properties, Section IndividualProperties
+## 4. Table of SeismicTraceSortOrder Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -83,7 +83,7 @@ The types of sorting orders for pre-stack seismic datasets. It describes the tra
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicTraceSortOrder Data Properties, Section ExtensionProperties
+## 5. Table of SeismicTraceSortOrder Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -94,18 +94,20 @@ The types of sorting orders for pre-stack seismic datasets. It describes the tra
 
 # Reference Values for SeismicTraceSortOrder.1.0.0
 
+* Status: Authoring
+* Governance: OPEN
 
-Status: Authoring
 
-
-|Name|AliasName|Description|Code|
-|-----|-----|-----|-----|
-|CMP/Absolute Offset|-|Traces are sorted by common mid or image point and increasing absolute source-receiver offset|CMP_AbsoluteOffset|
-|CMP/Azimuth/Offset|CACO|For a common mid or image point, traces are sorted by increasing common azimuth and increasing offset (requires azimuth binning)|CACO|
-|CMP/Offset/Azimuth|COCA|For a common mid or image point, traces are sorted by increasing common offset and increasing azimuth (requires offset binning)|COCA|
-|Cross Spread Sort|-|Traces are sorted by increasing source line and source point and increasing detect line and detect point |CrossSpreadSort|
-|Detect Point/Detect Line/Shot|-|Traces are sorted by detect point or receiver, detect line or cable and shot number, depending on land or marine acquisition|DetectPoint_DetectLine_Shot|
-|Shot/Detect Line/Detect Point|-|Traces are sorted by shot number, detect line or cable and detector point or receiver, depending on land or marine acquisition|Shot_DetectLine_DetectPoint|
+|`id` with prefix `namespace:reference-data--SeismicTraceSortOrder:`|Name|Description|Code|Source|NameAlias[].AliasName|
+|-----|-----|-----|-----|-----|-----|
+|CMP.AbsoluteOffset|CMP/Absolute Offset|Traces are sorted by common mid or image point and increasing absolute source-receiver offset.|CMP.AbsoluteOffset|Workbook Authoring/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 7085f22c.|None|
+|CMP.Azimuth.Offset|CMP/Azimuth/Offset|For a common mid or image point, traces are sorted by increasing common azimuth and increasing offset (requires azimuth binning).|CMP.Azimuth.Offset|Workbook Authoring/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 7085f22c.|CACO|
+|CMP.Offset.Azimuth|CMP/Offset/Azimuth|For a common mid or image point, traces are sorted by increasing common offset and increasing azimuth (requires offset binning).|CMP.Offset.Azimuth|Workbook Authoring/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 7085f22c.|COCA|
+|CrossSpreadSort|Cross Spread Sort|Traces are sorted by increasing source line and source point and increasing detect line and detect point.|CrossSpreadSort|Workbook Authoring/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 7085f22c.|None|
+|DetectLine.DetectPoint.SourceLine.SourcePoint|Detect Line/Detect Point/Source Line/Source Point|Traces are sorted by detect line, detect point, source line and source point for multiple common receiver gathers in land/OBS acquisition case.|DetectLine.DetectPoint.SourceLine.SourcePoint|Workbook Authoring/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 7085f22c.|None|
+|DetectPoint.SourceLine.SourcePoint|Detect Point/Source Line/Source Point|Traces are sorted by detect point, source line and source point for single common receiver gather in land/OBS acquisition case.|DetectPoint.SourceLine.SourcePoint|Workbook Authoring/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 7085f22c.|None|
+|Receiver.Cable.Shot|Receiver/Cable/Shot|Traces are sorted by receiver, cable and shot number in marine acquisition case.|Receiver.Cable.Shot|Workbook Authoring/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 7085f22c.|None|
+|Shot.DetectLine.DetectPoint|Shot/Detect Line/Detect Point|Traces are sorted by shot number, detect line or cable and detector point or receiver, depending on land or marine acquisition.|Shot.DetectLine.DetectPoint|Workbook Authoring/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 7085f22c.|None|
 
 
  

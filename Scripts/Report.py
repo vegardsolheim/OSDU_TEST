@@ -111,8 +111,8 @@ class Report(object):
         for item in all_properties:
             if isinstance(item, str):  # new table
                 self.__back_to_overview(lines)
-                lines.append('\n## {}. Table of {} Data Properties, Section {}\n'.format(n, title, item))
                 n += 1
+                lines.append('\n## {}. Table of {} Data Properties, Section {}\n'.format(n, title, item))
                 self.__add_table_header(lines, Report.COLUMN_HS)
             else:
                 parts = list()

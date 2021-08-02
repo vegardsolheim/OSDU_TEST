@@ -42,7 +42,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of Wellbore Data Properties, Section AbstractCommonResources
+## 2. Table of Wellbore Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of Wellbore Data Properties, Section AbstractMaster
+## 3. Table of Wellbore Data Properties, Section AbstractMaster
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -94,7 +94,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of Wellbore Data Properties, Section AbstractFacility
+## 4. Table of Wellbore Data Properties, Section AbstractFacility
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -138,7 +138,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of Wellbore Data Properties, Section IndividualProperties
+## 5. Table of Wellbore Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -149,7 +149,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 5. Table of Wellbore Data Properties, Section Vertical Measurement ID
+## 6. Table of Wellbore Data Properties, Section Vertical Measurement ID
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -205,7 +205,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 6. Table of Wellbore Data Properties, Section ExtensionProperties
+## 7. Table of Wellbore Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

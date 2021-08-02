@@ -15,7 +15,7 @@ The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of SeismicAcquisitionType System Properties (Version 1.0.0)
+## 1. Table of SeismicAcquisitionType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicAcquisitionType Data Properties, Section AbstractCommonResources
+## 2. Table of SeismicAcquisitionType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicAcquisitionType Data Properties, Section AbstractReferenceType
+## 3. Table of SeismicAcquisitionType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -74,7 +74,7 @@ The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicAcquisitionType Data Properties, Section IndividualProperties
+## 4. Table of SeismicAcquisitionType Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -83,7 +83,7 @@ The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicAcquisitionType Data Properties, Section ExtensionProperties
+## 5. Table of SeismicAcquisitionType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -94,27 +94,27 @@ The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.
 
 # Reference Values for SeismicAcquisitionType.1.0.0
 
+* Status: Authoring
+* Governance: OPEN
 
-Status: Authoring
 
-
-|Name|AliasName|ID|Description|
-|-----|-----|-----|-----|
-|4D Time Lapse|4D|4D|A 3D survey repeated over time in order to detect changes in overburden and reservoir. Time lapse survey.|
-|Land 2D|-|Land2D|A single line of receivers with a source recorded at a certain internal along the line, typically between the receivers|
-|Land 3D Orthogonal|-|Land3D_Orthogonal|Multiple receiver lines and source lines that are laid out according to specific survey design criteria (most common is orthogonal)|
-|Land 3D Receiver Grid|-|Land3D_ReceiverGrid|Grid of receivers into either multiple source lines or a source grid. |
-|Land 3D Shot Grid|-|Land3D_ShotGrid|Grid of shots into either multiple receiver lines or a receiver grid. |
-|Marine 2D|-|Marine2D|Single source and single boat with a single towed streamer |
-|Marine 3D Full Azimuth|FAZ|FAZ|Single boat with one or more sources and multiple towed streamers.  Data is aquired while following a circular path|
-|Marine 3D Multi-Azimuth|MAZ|MAZ|Single boat with one or more sources and multiple towed streamers.  Data is aquired in multiple shooting directions|
-|Marine 3D Narrow Azimuth|NAZ|NAZ|Single boat with one or more sources and multiple towed streamers.  Data is aquired in a single primary shooting direction|
-|Marine 3D Rich Azimuth|RAZ|RAZ|Multiple boats with one or more sources and/or multiple towed streamers.  Data is aquired in a multiple shooting directions|
-|Marine 3D Wide Azimuth|WAZ|WAZ|Multiple boats with one or more sources and/or multiple towed streamers.  Data is aquired in a single primary shooting direction|
-|Ocean Bottom Cable|OBC|OBC|Multi-component cables laid out on seabed attached to a recording vessel/buoy, with one or more source boats.Receiver and source lines are set out acording to specific survey design criteria.|
-|Ocean Bottom Node|OBN|OBN|Individual autonomous multi-component nodes deployed on the seabed.  Acquisition is conducted with one or more source boats, following which the nodes are retrieved.Receiver and source configurations are set out acording to specific survey design criteria.|
-|Ocean Bottom Seismic|OBS|OBS|General term encapsulating both Ocean Bottom Cable and Ocean Bottom Node|
-|Vertical Seismic Profile|VSP|VSP|Receivers are positioned in a well along a wireline with a source positioned close to the wellhead.  Walk-away VSP has multiple source positions at different distances from the well|
+|`id` with prefix `namespace:reference-data--SeismicAcquisitionType:`|Name|ID|Description|Code|Source|NameAlias[].AliasName|
+|-----|-----|-----|-----|-----|-----|-----|
+|4D|4D Time Lapse|4D|A 3D survey repeated over time in order to detect changes in overburden and reservoir. Time lapse survey.|4D Time Lapse|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|4D|
+|FAZ|Marine 3D Full Azimuth|FAZ|Single boat with one or more sources and multiple towed streamers.  Data is aquired while following a circular path|Marine 3D Full Azimuth|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|FAZ|
+|Land2D|Land 2D|Land2D|A single line of receivers with a source recorded at a certain internal along the line, typically between the receivers|Land 2D|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|None|
+|Land3D_Orthogonal|Land 3D Orthogonal|Land3D_Orthogonal|Multiple receiver lines and source lines that are laid out according to specific survey design criteria (most common is orthogonal)|Land 3D Orthogonal|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|None|
+|Land3D_ReceiverGrid|Land 3D Receiver Grid|Land3D_ReceiverGrid|Grid of receivers into either multiple source lines or a source grid. |Land 3D Receiver Grid|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|None|
+|Land3D_ShotGrid|Land 3D Shot Grid|Land3D_ShotGrid|Grid of shots into either multiple receiver lines or a receiver grid. |Land 3D Shot Grid|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|None|
+|MAZ|Marine 3D Multi-Azimuth|MAZ|Single boat with one or more sources and multiple towed streamers.  Data is aquired in multiple shooting directions|Marine 3D Multi-Azimuth|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|MAZ|
+|Marine2D|Marine 2D|Marine2D|Single source and single boat with a single towed streamer |Marine 2D|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|None|
+|NAZ|Marine 3D Narrow Azimuth|NAZ|Single boat with one or more sources and multiple towed streamers.  Data is aquired in a single primary shooting direction|Marine 3D Narrow Azimuth|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|NAZ|
+|OBC|Ocean Bottom Cable|OBC|Multi-component cables laid out on seabed attached to a recording vessel/buoy, with one or more source boats.Receiver and source lines are set out acording to specific survey design criteria.|Ocean Bottom Cable|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|OBC|
+|OBN|Ocean Bottom Node|OBN|Individual autonomous multi-component nodes deployed on the seabed.  Acquisition is conducted with one or more source boats, following which the nodes are retrieved.Receiver and source configurations are set out acording to specific survey design criteria.|Ocean Bottom Node|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|OBN|
+|OBS|Ocean Bottom Seismic|OBS|General term encapsulating both Ocean Bottom Cable and Ocean Bottom Node|Ocean Bottom Seismic|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|OBS|
+|RAZ|Marine 3D Rich Azimuth|RAZ|Multiple boats with one or more sources and/or multiple towed streamers.  Data is aquired in a multiple shooting directions|Marine 3D Rich Azimuth|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|RAZ|
+|VSP|Vertical Seismic Profile|VSP|Receivers are positioned in a well along a wireline with a source positioned close to the wellhead.  Walk-away VSP has multiple source positions at different distances from the well|Vertical Seismic Profile|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|VSP|
+|WAZ|Marine 3D Wide Azimuth|WAZ|Multiple boats with one or more sources and/or multiple towed streamers.  Data is aquired in a single primary shooting direction|Marine 3D Wide Azimuth|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|WAZ|
 
 
  

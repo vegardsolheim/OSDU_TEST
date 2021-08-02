@@ -88,7 +88,7 @@ Load manifest applicable for all types defined as 'kind', i.e. registered as sch
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of Load Manifest Schema Data Properties, Section WorkProduct
+## 2. Table of Load Manifest Schema Data Properties, Section WorkProduct
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -156,7 +156,7 @@ Load manifest applicable for all types defined as 'kind', i.e. registered as sch
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of Load Manifest Schema Data Properties, Section AbstractWPCGroupType
+## 3. Table of Load Manifest Schema Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -193,7 +193,7 @@ Load manifest applicable for all types defined as 'kind', i.e. registered as sch
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of Load Manifest Schema Data Properties, Section AbstractDataset
+## 4. Table of Load Manifest Schema Data Properties, Section AbstractDataset
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

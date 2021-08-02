@@ -42,7 +42,7 @@ The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMa
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of MarkerPropertyType Data Properties, Section AbstractCommonResources
+## 2. Table of MarkerPropertyType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMa
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of MarkerPropertyType Data Properties, Section AbstractReferenceType
+## 3. Table of MarkerPropertyType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -74,7 +74,7 @@ The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMa
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of MarkerPropertyType Data Properties, Section AbstractReferencePropertyType
+## 4. Table of MarkerPropertyType Data Properties, Section AbstractReferencePropertyType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -90,7 +90,7 @@ The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMa
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of MarkerPropertyType Data Properties, Section IndividualProperties
+## 5. Table of MarkerPropertyType Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -99,7 +99,7 @@ The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMa
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 5. Table of MarkerPropertyType Data Properties, Section ExtensionProperties
+## 6. Table of MarkerPropertyType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

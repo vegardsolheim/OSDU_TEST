@@ -481,6 +481,10 @@ class ExampleGenerator(object):
                     continue
                 elif key not in d:
                     d = self.__merge_add_dict(keys, key, i, d, value)
+                elif isinstance(value, str) and key in d and str(d[key]).startswith('Example '):
+                    # this is a special override for 'abstract' relationships appearing as simple strings, but
+                    # later here replaced by a proper relationship string
+                    d[key] = value
                 d = d[key]
 
     @staticmethod
