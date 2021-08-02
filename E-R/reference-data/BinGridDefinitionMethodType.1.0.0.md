@@ -14,7 +14,7 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of BinGridDefinitionMethodType System Properties (Version 1.0.0)
+## 1. Table of BinGridDefinitionMethodType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of BinGridDefinitionMethodType Data Properties, Section AbstractCommonResources
+## 1. Table of BinGridDefinitionMethodType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of BinGridDefinitionMethodType Data Properties, Section AbstractReferenceType
+## 2. Table of BinGridDefinitionMethodType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of BinGridDefinitionMethodType Data Properties, Section ExtensionProperties
+## 3. Table of BinGridDefinitionMethodType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,14 +84,14 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
 
 # Reference Values for BinGridDefinitionMethodType.1.0.0
 
+* Status: Published
+* Governance: FIXED
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|4 Corner Points|Grid defined in metadata by ABCD properties.|4Corner|
-|P6|Grid defined in metadata by SEG P6 properties.|P6|
+|`id` with prefix `namespace:reference-data--BinGridDefinitionMethodType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|4Corner|4 Corner Points|Grid defined in metadata by ABCD properties.|4Corner|Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.|
+|P6|P6|Grid defined in metadata by SEG P6 properties.|P6|Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.|
 
 
  

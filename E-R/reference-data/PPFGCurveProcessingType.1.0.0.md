@@ -14,7 +14,7 @@ Describes the level of processing each PPFG curve went through
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of PPFGCurveProcessingType System Properties (Version 1.0.0)
+## 1. Table of PPFGCurveProcessingType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Describes the level of processing each PPFG curve went through
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PPFGCurveProcessingType Data Properties, Section AbstractCommonResources
+## 1. Table of PPFGCurveProcessingType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Describes the level of processing each PPFG curve went through
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PPFGCurveProcessingType Data Properties, Section AbstractReferenceType
+## 2. Table of PPFGCurveProcessingType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Describes the level of processing each PPFG curve went through
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PPFGCurveProcessingType Data Properties, Section ExtensionProperties
+## 3. Table of PPFGCurveProcessingType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,20 +84,20 @@ Describes the level of processing each PPFG curve went through
 
 # Reference Values for PPFGCurveProcessingType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Calibrated|Applies to PPFG Dataset that has been calibrated|Calibrated|OSDU|
-|Corrected|Applies to PPFG Dataset that has been corrected|Corrected|OSDU|
-|Filtered|Applies to PPFG Dataset that has been filtered|Filtered|OSDU|
-|Interpolated|Applies to PPFG Dataset that has been interpolated|Interpolated|OSDU|
-|Interpreted|Applies to PPFG Dataset that has been interpreted|Interpreted|OSDU|
-|Normalized|Applies to PPFG Dataset that has been normalized|Normalized|OSDU|
-|Smoothed|Applies to PPFG Dataset that has been smoothed|Smoothed|OSDU|
-|Transformed|Applies to PPFG Dataset that has been transformed|Transformed|OSDU|
+|`id` with prefix `namespace:reference-data--PPFGCurveProcessingType:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|Calibrated|Calibrated|Applies to PPFG Dataset that has been calibrated|Calibrated|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Corrected|Corrected|Applies to PPFG Dataset that has been corrected|Corrected|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Filtered|Filtered|Applies to PPFG Dataset that has been filtered|Filtered|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Interpolated|Interpolated|Applies to PPFG Dataset that has been interpolated|Interpolated|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Interpreted|Interpreted|Applies to PPFG Dataset that has been interpreted|Interpreted|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Normalized|Normalized|Applies to PPFG Dataset that has been normalized|Normalized|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Smoothed|Smoothed|Applies to PPFG Dataset that has been smoothed|Smoothed|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Transformed|Transformed|Applies to PPFG Dataset that has been transformed|Transformed|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

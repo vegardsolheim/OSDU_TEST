@@ -14,7 +14,7 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of PPFGContextType System Properties (Version 1.0.0)
+## 1. Table of PPFGContextType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PPFGContextType Data Properties, Section AbstractCommonResources
+## 1. Table of PPFGContextType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PPFGContextType Data Properties, Section AbstractReferenceType
+## 2. Table of PPFGContextType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PPFGContextType Data Properties, Section ExtensionProperties
+## 3. Table of PPFGContextType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,20 +84,20 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 
 # Reference Values for PPFGContextType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Basin Model|Dataset resulting from a general basin modeling|BasinModel|OSDU|
-|Estimated|Dataset built as an estimation from other datasource|Estimated|OSDU|
-|Inferred|Dataset deducted from a parent data|Inferred|OSDU|
-|Interpretation- PostDrill|Dataset resulting from a PostDrill Interpretation|InterpretationPostDrill|OSDU|
-|Interpretation- PreDrill|Dataset resulting from a PreDrill Interpretation|InterpretationPreDrill|OSDU|
-|Measured|Dataset resulting from raw measurement on site|Measured|OSDU|
-|RealTime|Raw dataset resulting from a real time acquisition|RealTime|OSDU|
-|Transform|Dataset resulting from a transformation|Transform|OSDU|
+|`id` with prefix `namespace:reference-data--PPFGContextType:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|BasinModel|Basin Model|Dataset resulting from a general basin modeling|BasinModel|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
+|Estimated|Estimated|Dataset built as an estimation from other datasource|Estimated|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
+|Inferred|Inferred|Dataset deducted from a parent data|Inferred|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
+|InterpretationPostDrill|Interpretation- PostDrill|Dataset resulting from a PostDrill Interpretation|InterpretationPostDrill|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
+|InterpretationPreDrill|Interpretation- PreDrill|Dataset resulting from a PreDrill Interpretation|InterpretationPreDrill|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
+|Measured|Measured|Dataset resulting from raw measurement on site|Measured|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
+|RealTime|RealTime|Raw dataset resulting from a real time acquisition|RealTime|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
+|Transform|Transform|Dataset resulting from a transformation|Transform|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

@@ -15,7 +15,7 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of DataRulePurposeType System Properties (Version 1.0.0)
+## 1. Table of DataRulePurposeType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of DataRulePurposeType Data Properties, Section AbstractCommonResources
+## 1. Table of DataRulePurposeType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of DataRulePurposeType Data Properties, Section AbstractReferenceType
+## 2. Table of DataRulePurposeType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -74,7 +74,7 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of DataRulePurposeType Data Properties, Section IndividualProperties
+## 3. Table of DataRulePurposeType Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -83,7 +83,7 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of DataRulePurposeType Data Properties, Section ExtensionProperties
+## 4. Table of DataRulePurposeType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -94,15 +94,15 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 
 # Reference Values for DataRulePurposeType.1.0.0
 
+* Status: Published
+* Governance: FIXED
 
-Status: Published
 
-
-|Name|AliasName|ID|Description|Code|
-|-----|-----|-----|-----|-----|
-|Error|ERROR|Error|Failing to pass the QualityDataRule causes an error.|Error|
-|Information|INFORMATION|Information|Failing to pass the QualityDataRule is informational only.|Information|
-|Warning|WARN|Warning|Failing to pass the QualityDataRule causes a warning.|Warning|
+|`id` with prefix `namespace:reference-data--DataRulePurposeType:`|Name|NameAlias[].AliasName|ID|Description|Code|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|Error|Error|ERROR|Error|Failing to pass the QualityDataRule causes an error.|Error|Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.|
+|Information|Information|INFORMATION|Information|Failing to pass the QualityDataRule is informational only.|Information|Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.|
+|Warning|Warning|WARN|Warning|Failing to pass the QualityDataRule causes a warning.|Warning|Workbook Published/DataRulePurposeType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

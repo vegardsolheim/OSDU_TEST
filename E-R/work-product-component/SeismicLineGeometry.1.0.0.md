@@ -15,7 +15,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of SeismicLineGeometry System Properties (Version 1.0.0)
+## 1. Table of SeismicLineGeometry System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicLineGeometry Data Properties, Section AbstractCommonResources
+## 1. Table of SeismicLineGeometry Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicLineGeometry Data Properties, Section AbstractWPCGroupType
+## 2. Table of SeismicLineGeometry Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -67,7 +67,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicLineGeometry Data Properties, Section AbstractWorkProductComponent
+## 3. Table of SeismicLineGeometry Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -125,7 +125,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicLineGeometry Data Properties, Section IndividualProperties
+## 4. Table of SeismicLineGeometry Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -167,7 +167,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicLineGeometry Data Properties, Section ExtensionProperties
+## 5. Table of SeismicLineGeometry Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

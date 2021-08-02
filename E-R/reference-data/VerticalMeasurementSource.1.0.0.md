@@ -15,7 +15,7 @@ Used to describe the type of vertical measurement sources.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of VerticalMeasurementSource System Properties (Version 1.0.0)
+## 1. Table of VerticalMeasurementSource System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ Used to describe the type of vertical measurement sources.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of VerticalMeasurementSource Data Properties, Section AbstractCommonResources
+## 1. Table of VerticalMeasurementSource Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ Used to describe the type of vertical measurement sources.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of VerticalMeasurementSource Data Properties, Section AbstractReferenceType
+## 2. Table of VerticalMeasurementSource Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -74,7 +74,7 @@ Used to describe the type of vertical measurement sources.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of VerticalMeasurementSource Data Properties, Section ExtensionProperties
+## 3. Table of VerticalMeasurementSource Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -85,14 +85,14 @@ Used to describe the type of vertical measurement sources.
 
 # Reference Values for VerticalMeasurementSource.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Driller|Measurement was taken by the Drilling company|DRL|
-|Logger|Measurement was taken by the Logging company|LOG|
+|`id` with prefix `namespace:reference-data--VerticalMeasurementSource:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|DRL|Driller|Measurement was taken by the Drilling company|DRL|Workbook Published/VerticalMeasurementSource.1.0.0.xlsx; commit SHA c1d72417.|
+|LOG|Logger|Measurement was taken by the Logging company|LOG|Workbook Published/VerticalMeasurementSource.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

@@ -14,7 +14,7 @@ Used to describe the log curve business values.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of LogCurveBusinessValue System Properties (Version 1.0.0)
+## 1. Table of LogCurveBusinessValue System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Used to describe the log curve business values.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of LogCurveBusinessValue Data Properties, Section AbstractCommonResources
+## 1. Table of LogCurveBusinessValue Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Used to describe the log curve business values.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of LogCurveBusinessValue Data Properties, Section AbstractReferenceType
+## 2. Table of LogCurveBusinessValue Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Used to describe the log curve business values.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of LogCurveBusinessValue Data Properties, Section ExtensionProperties
+## 3. Table of LogCurveBusinessValue Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,16 +84,16 @@ Used to describe the log curve business values.
 
 # Reference Values for LogCurveBusinessValue.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|AttributionPublication|
-|-----|-----|-----|-----|-----|
-|High|Those Curves that are commonly used for standard petrophysical analyses.|High|Energistics|V3.0|
-|Low|These are Curves that are used early in the acquisition process and require specialised (usually acquisition) software to handle them.|Low|Energistics|V3.0|
-|Medium|Those Curves that are direct pre-cursors of the primary (or High value) curves.|Med|Energistics|V3.0|
-|Undefined|Curves that are of little or no interest beyond the acquisition phase.|Undefined|Energistics|V3.0|
+|`id` with prefix `namespace:reference-data--LogCurveBusinessValue:`|Name|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|High|High|Those Curves that are commonly used for standard petrophysical analyses.|High|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|
+|Low|Low|These are Curves that are used early in the acquisition process and require specialised (usually acquisition) software to handle them.|Low|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|
+|Med|Medium|Those Curves that are direct pre-cursors of the primary (or High value) curves.|Med|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|
+|Undefined|Undefined|Curves that are of little or no interest beyond the acquisition phase.|Undefined|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

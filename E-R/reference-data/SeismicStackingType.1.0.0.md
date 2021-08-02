@@ -14,7 +14,7 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of SeismicStackingType System Properties (Version 1.0.0)
+## 1. Table of SeismicStackingType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicStackingType Data Properties, Section AbstractCommonResources
+## 1. Table of SeismicStackingType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicStackingType Data Properties, Section AbstractReferenceType
+## 2. Table of SeismicStackingType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicStackingType Data Properties, Section ExtensionProperties
+## 3. Table of SeismicStackingType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,19 +84,19 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
 
 # Reference Values for SeismicStackingType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Diversity Stack|Traces are summed using diversity algorithm (weighting by inverse energy level)|DivStk|
-|Full Stack|All traces in depth point gather are summed|Stk|
-|Median Stack|Trace average of gather based on median rather than mean|MedStk|
-|Partial Stack - Angle|A limited range of traces in depth point gather - defined by incident angle - are summed|AngStk|
-|Partial Stack - Azimuth|A limited range of traces in depth point gather - defined by shot-receiver azimuth - are summed|AzmStk|
-|Partial Stack - Offset|A limited range of traces in depth point gather - defined by shot-receiver offset - are summed|OffStk|
-|Partial Stack|A limited range of traces in depth point gather are summed|PartStk|
+|`id` with prefix `namespace:reference-data--SeismicStackingType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|AngStk|Partial Stack - Angle|A limited range of traces in depth point gather - defined by incident angle - are summed|AngStk|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|
+|AzmStk|Partial Stack - Azimuth|A limited range of traces in depth point gather - defined by shot-receiver azimuth - are summed|AzmStk|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|
+|DivStk|Diversity Stack|Traces are summed using diversity algorithm (weighting by inverse energy level)|DivStk|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|
+|MedStk|Median Stack|Trace average of gather based on median rather than mean|MedStk|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|
+|OffStk|Partial Stack - Offset|A limited range of traces in depth point gather - defined by shot-receiver offset - are summed|OffStk|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|
+|PartStk|Partial Stack|A limited range of traces in depth point gather are summed|PartStk|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|
+|Stk|Full Stack|All traces in depth point gather are summed|Stk|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|
 
 
  

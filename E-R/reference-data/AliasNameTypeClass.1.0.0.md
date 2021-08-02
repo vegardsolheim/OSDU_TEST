@@ -14,7 +14,7 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of AliasNameTypeClass System Properties (Version 1.0.0)
+## 1. Table of AliasNameTypeClass System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of AliasNameTypeClass Data Properties, Section AbstractCommonResources
+## 1. Table of AliasNameTypeClass Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of AliasNameTypeClass Data Properties, Section AbstractReferenceType
+## 2. Table of AliasNameTypeClass Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of AliasNameTypeClass Data Properties, Section ExtensionProperties
+## 3. Table of AliasNameTypeClass Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,17 +84,17 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 
 # Reference Values for AliasNameTypeClass.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|ID|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|-----|
-|Abbreviation|Abbreviation|A shortened form of a word or phrase.|-|OSDU|
-|Acronym|Acronym|An abbreviation formed from the initial letters of the full name and pronounced as a word.|-|OSDU|
-|Moniker|Moniker|A nickname or an informal label, often drawing attention to a particular attribute.|-|OSDU|
-|Standard Identifier|StandardIdentifier|General purpose type for standard identifier.|StandardIdentifier|OSDU|
-|System Identifier|SystemIdentifier|General purpose type for System Identifier.|SystemIdentifier|OSDU|
+|`id` with prefix `namespace:reference-data--AliasNameTypeClass:`|Name|ID|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|Abbreviation|Abbreviation|Abbreviation|A shortened form of a word or phrase.|Abbreviation|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
+|Acronym|Acronym|Acronym|An abbreviation formed from the initial letters of the full name and pronounced as a word.|Acronym|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
+|Moniker|Moniker|Moniker|A nickname or an informal label, often drawing attention to a particular attribute.|Moniker|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
+|StandardIdentifier|Standard Identifier|StandardIdentifier|General purpose type for standard identifier.|StandardIdentifier|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
+|SystemIdentifier|System Identifier|SystemIdentifier|General purpose type for System Identifier.|SystemIdentifier|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
 
 
  

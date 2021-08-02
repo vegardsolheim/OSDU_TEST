@@ -14,7 +14,7 @@ A scheme for packing data into a smaller digital space.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of CompressionMethodType System Properties (Version 1.0.0)
+## 1. Table of CompressionMethodType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ A scheme for packing data into a smaller digital space.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of CompressionMethodType Data Properties, Section AbstractCommonResources
+## 1. Table of CompressionMethodType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ A scheme for packing data into a smaller digital space.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of CompressionMethodType Data Properties, Section AbstractReferenceType
+## 2. Table of CompressionMethodType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ A scheme for packing data into a smaller digital space.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of CompressionMethodType Data Properties, Section ExtensionProperties
+## 3. Table of CompressionMethodType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,41 +84,41 @@ A scheme for packing data into a smaller digital space.
 
 # Reference Values for CompressionMethodType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|
-|-----|-----|-----|-----|-----|-----|
-|2-Dimensional Pattern Matching|2D PMC|A lossy data compression framework based on an approximate two-dimensional (2D) pattern matching (2D-PMC) extension of the Lempel-Ziv (1977, 1978) lossless scheme.|Lossy.DimensionalPatternMatching|PPDM Members|https://pubmed.ncbi.nlm.nih.gov/18244634/|
-|7z|-|7-Zip|7z|Apache Commons|http://commons.apache.org/proper/commons-compress/|
-|ARC|ARC|ARC is a lossless data compression and archival format. The file format and the program were both called ARC.|Lossless.ARC|PPDM Members|https://en.wikipedia.org/wiki/ARC_(file_format)|
-|Advanced Video Coding|AVC, H.264|A video compression standard based on block-oriented, motion-compensated integer-DCT coding. It is by far the most commonly used format for the recording, compression, and distribution of video content.|Lossy.AdvancedVideoCoding|Wikipedia|https://en.wikipedia.org/wiki/Advanced_Video_Coding|
-|Analogous Time-domain|-|Compression of the signal in the time domain|-|PPDM Members|https://library.seg.org/doi/10.1190/1.1440443|
-|Bit Resolution Compression.16-bit|-|Bit resolution compression - 16 bit.|BitResolutionCompression.16bit|PPDM Members|http://help.dugeo.com/m/faq/l/652200-what-should-i-know-about-insight-s-16-bit-data-compression|
-|Bit Resolution Compression.32-bit Floating Point|-|Bit resolution compression - 32 bit floating point.|BitResolutionCompression.32bitFloatingPoint|PPDM Members|-|
-|Bit Resolution Compression.32-bit Integer|-|Bit resolution compression - 32 bit integer.|BitResolutionCompression.32bitInteger|PPDM Members|-|
-|Bit Resolution Compression.8-bit Floating Point|-|Bit resolution compression - 8 bit floating point.|BitResolutionCompression.8bitFloatingPoint|PPDM Members|-|
-|Bit Resolution Compression.8-bit|-|Bit resolution compression - 8 bit.|BitResolutionCompression.8bit|PPDM Members|-|
-|Bit Resolution Compression|-|In digital audio using pulse-code modulation (PCM), bit depth is the number of bits of information in each sample, and it directly corresponds to the resolution of each sample.|-|Wikipedia|https://en.wikipedia.org/wiki/Audio_bit_depth|
-|Burrows–Wheeler Transform |BWT, Block-sorting Compression|BWT rearranges a character string into runs of similar characters. The process is reversible.|Lossless.BurrowsWheelerTransform|PPDM Members|https://en.wikipedia.org/wiki/Burrows%E2%80%93Wheeler_transform|
-|Byte-Pair Encoding|Digram Coding|A simple form of data compression in which the most common pair of consecutive bytes of data is replaced with a byte that does not occur within that data.|Lossless.BytePairEncoding|PPDM Members|https://en.wikipedia.org/wiki/Byte_pair_encoding|
-|Data Differencing|Differential Compression|A data differencing algorithm takes as input source data and target data, and produces difference data such that given the source data and the difference data, one can reconstruct the target data|Lossless.DataDifferencing|Wikipedia|https://en.wikipedia.org/wiki/Data_differencing|
-|Deep Neural Networks|DNN|Various compression methods employing artifical neural networks (machine learning) applied to layers.|DeepNeuralNetworks|PPDM Members|https://onepetro.org/SEGAM/proceedings-abstract/SEG19/4-SEG19/D043S112R004/105628|
-|Dictionary Learning|-|Dictionary learning has shown to provide representations with high level of sparsity. It stores the shape of the redundant events once, and represents each occurrence of these events with a single sparse coefficient.|Lossless.DictionaryLearning|PPDM Members|https://www.earthdoc.org/content/papers/10.3997/2214-4609.202034036|
-|Discrete Cosine Transform|DCT|DCT expresses a finite sequence of data points in terms of a sum of cosine functions oscillating at different frequencies. The DCT, first proposed by Nasir Ahmed in 1972, is a widely used transformation technique in signal processing and data compression|Lossy.DiscreteCosineTransform|PPDM Members|https://en.wikipedia.org/wiki/Discrete_cosine_transform|
-|GZip|GZIP|Compression and decompression file format|GZip|Apache Commons|http://commons.apache.org/proper/commons-compress/|
-|Jar|-|Java compression archive|Jar|Apache Commons|http://commons.apache.org/proper/commons-compress/|
-|LZ77|Lempel-Ziv 77, LZ1|A dictionary coder, LZ77 maintains a sliding window during compression.|Lossless.LZ77|PPDM Members|https://en.wikipedia.org/wiki/LZ77_and_LZ78|
-|LZ78|Lempel-Ziv 78, LZ2|Conceptually, LZ78 decompression could allow random access to the input if the entire dictionary were known in advance. However, in practice the dictionary is created during encoding and decoding by creating a new phrase whenever a token is output|Lossless.LZ78|PPDM Members|https://en.wikipedia.org/wiki/LZ77_and_LZ78|
-|Lempel-Ziv|LZ|LZ77 and LZ78 are the two lossless data compression algorithms published in papers by Abraham Lempel and Jacob Ziv in 1977[1] and 1978...They are both theoretically dictionary coders.|Lossless.LempelZiv|PPDM Members|https://en.wikipedia.org/wiki/LZ77_and_LZ78|
-|Linear Predictive Coding|Linear Predictive compression, LPC|LPC is a method used mostly in audio signal processing and speech processing for representing the spectral envelope of a digital signal of speech in compressed form, using the information of a linear predictive model.|Lossy.LinearPredictiveCoding|PPDM Members|https://en.wikipedia.org/wiki/Linear_predictive_coding|
-|Lossless|-|Lossless data compression algorithms use statistical data redundancy to represent data without losing any information, so that the process is reversible.|Lossless|PPDM Members|-|
-|Lossy|-|Lossy data compression (a general category of methods) eliminates data perceived to be less important or relevant in favor of reducing file size.  Lossy compressions cannot be reversed. |Lossy|PPDM Members|-|
-|Sub-band Coding|SBC|SBC is any form of transform coding that breaks a signal into a number of different frequency bands, typically by using a fast Fourier transform, and encodes each one independently. This decomposition is often the first step in data compression for audio and video signals.|Lossy.SubbandCoding|PPDM Members|https://en.wikipedia.org/wiki/Sub-band_coding|
-|Walsh Transform|Hadamard Transform|A class of Fourier transforms.|-|PPDM Members|https://library.seg.org/doi/10.1190/1.1440443|
-|Wavelet Packet|WPC, Sub-band Tree|A wavelet transform where the discrete-time (sampled) signal is passed through more filters than the discrete wavelet transform (DWT).|Lossy.WaveletPacket|OSDU Data Definitions subcommittee|https://www.ep.total.com/en/innovations/best-innovators-2019/using-wavelet-packet-compression-seismic-data|
-|Zip|ZIP|Archive format that supports lossless data compression|Lossless.Zip|Apache Commons|http://commons.apache.org/proper/commons-compress/|
+|`id` with prefix `namespace:reference-data--CompressionMethodType:`|Name|NameAlias[].AliasName|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|7z|7z|None|7-Zip|7z|Apache Commons|http://commons.apache.org/proper/commons-compress/|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Analogous%20Time-domain|Analogous Time-domain|None|Compression of the signal in the time domain|Analogous Time-domain|PPDM Members|https://library.seg.org/doi/10.1190/1.1440443|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Bit%20Resolution%20Compression|Bit Resolution Compression|None|In digital audio using pulse-code modulation (PCM), bit depth is the number of bits of information in each sample, and it directly corresponds to the resolution of each sample.|Bit Resolution Compression|Wikipedia|https://en.wikipedia.org/wiki/Audio_bit_depth|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|BitResolutionCompression.16bit|Bit Resolution Compression.16-bit|None|Bit resolution compression - 16 bit.|BitResolutionCompression.16bit|PPDM Members|http://help.dugeo.com/m/faq/l/652200-what-should-i-know-about-insight-s-16-bit-data-compression|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|BitResolutionCompression.32bitFloatingPoint|Bit Resolution Compression.32-bit Floating Point|None|Bit resolution compression - 32 bit floating point.|BitResolutionCompression.32bitFloatingPoint|PPDM Members|-|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|BitResolutionCompression.32bitInteger|Bit Resolution Compression.32-bit Integer|None|Bit resolution compression - 32 bit integer.|BitResolutionCompression.32bitInteger|PPDM Members|-|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|BitResolutionCompression.8bitFloatingPoint|Bit Resolution Compression.8-bit Floating Point|None|Bit resolution compression - 8 bit floating point.|BitResolutionCompression.8bitFloatingPoint|PPDM Members|-|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|BitResolutionCompression.8bit|Bit Resolution Compression.8-bit|None|Bit resolution compression - 8 bit.|BitResolutionCompression.8bit|PPDM Members|-|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|DeepNeuralNetworks|Deep Neural Networks|DNN|Various compression methods employing artifical neural networks (machine learning) applied to layers.|DeepNeuralNetworks|PPDM Members|https://onepetro.org/SEGAM/proceedings-abstract/SEG19/4-SEG19/D043S112R004/105628|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|GZip|GZip|GZIP|Compression and decompression file format|GZip|Apache Commons|http://commons.apache.org/proper/commons-compress/|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Jar|Jar|None|Java compression archive|Jar|Apache Commons|http://commons.apache.org/proper/commons-compress/|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Lossless.ARC|ARC|ARC|ARC is a lossless data compression and archival format. The file format and the program were both called ARC.|Lossless.ARC|PPDM Members|https://en.wikipedia.org/wiki/ARC_(file_format)|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Lossless.BurrowsWheelerTransform|Burrows–Wheeler Transform |BWT, <br>Block-sorting Compression|BWT rearranges a character string into runs of similar characters. The process is reversible.|Lossless.BurrowsWheelerTransform|PPDM Members|https://en.wikipedia.org/wiki/Burrows%E2%80%93Wheeler_transform|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Lossless.BytePairEncoding|Byte-Pair Encoding|Digram Coding|A simple form of data compression in which the most common pair of consecutive bytes of data is replaced with a byte that does not occur within that data.|Lossless.BytePairEncoding|PPDM Members|https://en.wikipedia.org/wiki/Byte_pair_encoding|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Lossless.DataDifferencing|Data Differencing|Differential Compression|A data differencing algorithm takes as input source data and target data, and produces difference data such that given the source data and the difference data, one can reconstruct the target data|Lossless.DataDifferencing|Wikipedia|https://en.wikipedia.org/wiki/Data_differencing|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Lossless.DictionaryLearning|Dictionary Learning|None|Dictionary learning has shown to provide representations with high level of sparsity. It stores the shape of the redundant events once, and represents each occurrence of these events with a single sparse coefficient.|Lossless.DictionaryLearning|PPDM Members|https://www.earthdoc.org/content/papers/10.3997/2214-4609.202034036|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Lossless.LZ77|LZ77|Lempel-Ziv 77, <br>LZ1|A dictionary coder, LZ77 maintains a sliding window during compression.|Lossless.LZ77|PPDM Members|https://en.wikipedia.org/wiki/LZ77_and_LZ78|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Lossless.LZ78|LZ78|Lempel-Ziv 78, <br>LZ2|Conceptually, LZ78 decompression could allow random access to the input if the entire dictionary were known in advance. However, in practice the dictionary is created during encoding and decoding by creating a new phrase whenever a token is output|Lossless.LZ78|PPDM Members|https://en.wikipedia.org/wiki/LZ77_and_LZ78|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Lossless.LempelZiv|Lempel-Ziv|LZ|LZ77 and LZ78 are the two lossless data compression algorithms published in papers by Abraham Lempel and Jacob Ziv in 1977[1] and 1978...They are both theoretically dictionary coders.|Lossless.LempelZiv|PPDM Members|https://en.wikipedia.org/wiki/LZ77_and_LZ78|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Lossless.Zip|Zip|ZIP|Archive format that supports lossless data compression|Lossless.Zip|Apache Commons|http://commons.apache.org/proper/commons-compress/|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Lossless|Lossless|None|Lossless data compression algorithms use statistical data redundancy to represent data without losing any information, so that the process is reversible.|Lossless|PPDM Members|-|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Lossy.AdvancedVideoCoding|Advanced Video Coding|AVC, <br>H.264|A video compression standard based on block-oriented, motion-compensated integer-DCT coding. It is by far the most commonly used format for the recording, compression, and distribution of video content.|Lossy.AdvancedVideoCoding|Wikipedia|https://en.wikipedia.org/wiki/Advanced_Video_Coding|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Lossy.DimensionalPatternMatching|2-Dimensional Pattern Matching|2D PMC|A lossy data compression framework based on an approximate two-dimensional (2D) pattern matching (2D-PMC) extension of the Lempel-Ziv (1977, 1978) lossless scheme.|Lossy.DimensionalPatternMatching|PPDM Members|https://pubmed.ncbi.nlm.nih.gov/18244634/|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Lossy.DiscreteCosineTransform|Discrete Cosine Transform|DCT|DCT expresses a finite sequence of data points in terms of a sum of cosine functions oscillating at different frequencies. The DCT, first proposed by Nasir Ahmed in 1972, is a widely used transformation technique in signal processing and data compression|Lossy.DiscreteCosineTransform|PPDM Members|https://en.wikipedia.org/wiki/Discrete_cosine_transform|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Lossy.LinearPredictiveCoding|Linear Predictive Coding|Linear Predictive compression, <br>LPC|LPC is a method used mostly in audio signal processing and speech processing for representing the spectral envelope of a digital signal of speech in compressed form, using the information of a linear predictive model.|Lossy.LinearPredictiveCoding|PPDM Members|https://en.wikipedia.org/wiki/Linear_predictive_coding|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Lossy.SubbandCoding|Sub-band Coding|SBC|SBC is any form of transform coding that breaks a signal into a number of different frequency bands, typically by using a fast Fourier transform, and encodes each one independently. This decomposition is often the first step in data compression for audio and video signals.|Lossy.SubbandCoding|PPDM Members|https://en.wikipedia.org/wiki/Sub-band_coding|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Lossy.WaveletPacket|Wavelet Packet|WPC, <br>Sub-band Tree|A wavelet transform where the discrete-time (sampled) signal is passed through more filters than the discrete wavelet transform (DWT).|Lossy.WaveletPacket|OSDU Data Definitions subcommittee|https://www.ep.total.com/en/innovations/best-innovators-2019/using-wavelet-packet-compression-seismic-data|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Lossy|Lossy|None|Lossy data compression (a general category of methods) eliminates data perceived to be less important or relevant in favor of reducing file size.  Lossy compressions cannot be reversed. |Lossy|PPDM Members|-|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
+|Walsh%20Transform|Walsh Transform|Hadamard Transform|A class of Fourier transforms.|Walsh Transform|PPDM Members|https://library.seg.org/doi/10.1190/1.1440443|Workbook Published/CompressionMethodType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

@@ -14,7 +14,7 @@ Describes the physical dimension a curve index is defined from - can be Depth, T
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of CurveIndexDimensionType System Properties (Version 1.0.0)
+## 1. Table of CurveIndexDimensionType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Describes the physical dimension a curve index is defined from - can be Depth, T
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of CurveIndexDimensionType Data Properties, Section AbstractCommonResources
+## 1. Table of CurveIndexDimensionType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Describes the physical dimension a curve index is defined from - can be Depth, T
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of CurveIndexDimensionType Data Properties, Section AbstractReferenceType
+## 2. Table of CurveIndexDimensionType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Describes the physical dimension a curve index is defined from - can be Depth, T
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of CurveIndexDimensionType Data Properties, Section ExtensionProperties
+## 3. Table of CurveIndexDimensionType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,15 +84,15 @@ Describes the physical dimension a curve index is defined from - can be Depth, T
 
 # Reference Values for CurveIndexDimensionType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Depth|Curve describing depth series|Depth|
-|Time |Curve describing time series|Time |
-|Unitless|Curve describing series which sequence being not associated to any physical growth|Unitless|
+|`id` with prefix `namespace:reference-data--CurveIndexDimensionType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|Depth|Depth|Curve describing depth series|Depth|Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|
+|Time|Time |Curve describing time series|Time |Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|
+|Unitless|Unitless|Curve describing series which sequence being not associated to any physical growth|Unitless|Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

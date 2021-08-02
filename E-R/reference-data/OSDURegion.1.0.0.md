@@ -14,7 +14,7 @@ Used to describe the OSDU regions.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of OSDURegion System Properties (Version 1.0.0)
+## 1. Table of OSDURegion System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Used to describe the OSDU regions.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of OSDURegion Data Properties, Section AbstractCommonResources
+## 1. Table of OSDURegion Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Used to describe the OSDU regions.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of OSDURegion Data Properties, Section AbstractReferenceType
+## 2. Table of OSDURegion Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Used to describe the OSDU regions.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of OSDURegion Data Properties, Section ExtensionProperties
+## 3. Table of OSDURegion Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,16 +84,16 @@ Used to describe the OSDU regions.
 
 # Reference Values for OSDURegion.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|AWSEastUSA|Amazon Web Services - Region for East USA (Ohio)|AWSEastUSA|
-|AWSEuropeMilano|Amazon Web Services - European Region for Milano area|AWSEuropeMilano|
-|AzureAustralia|Microsoft Azure region for Australia|AzureAustralia|
-|AzureNorthEurope|Microsoft Azure region for Northern Europe|AzureNorthEurope|
+|`id` with prefix `namespace:reference-data--OSDURegion:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|AWSEastUSA|AWSEastUSA|Amazon Web Services - Region for East USA (Ohio)|AWSEastUSA|Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.|
+|AWSEuropeMilano|AWSEuropeMilano|Amazon Web Services - European Region for Milano area|AWSEuropeMilano|Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.|
+|AzureAustralia|AzureAustralia|Microsoft Azure region for Australia|AzureAustralia|Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.|
+|AzureNorthEurope|AzureNorthEurope|Microsoft Azure region for Northern Europe|AzureNorthEurope|Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

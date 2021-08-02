@@ -14,7 +14,7 @@ Used to describe the type of sections.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of SectionType System Properties (Version 1.0.0)
+## 1. Table of SectionType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Used to describe the type of sections.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SectionType Data Properties, Section AbstractCommonResources
+## 1. Table of SectionType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Used to describe the type of sections.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SectionType Data Properties, Section AbstractReferenceType
+## 2. Table of SectionType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Used to describe the type of sections.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SectionType Data Properties, Section ExtensionProperties
+## 3. Table of SectionType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,20 +84,20 @@ Used to describe the type of sections.
 
 # Reference Values for SectionType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Code|
-|-----|-----|
-|Casing Scraper|CasingScraper|
-|Casing|Casing|
-|Float Collar|FloatCollar|
-|Hangers|Hangers|
-|Packer|Packer|
-|Polished Bore Receptacles|PolishedBoreReceptacles|
-|Unknown|Unknown|
-|Wellbore Equipment|WellboreEquipment|
+|`id` with prefix `namespace:reference-data--SectionType:`|Name|Code|Source|
+|-----|-----|-----|-----|
+|CasingScraper|Casing Scraper|CasingScraper|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|Casing|Casing|Casing|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|FloatCollar|Float Collar|FloatCollar|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|Hangers|Hangers|Hangers|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|Packer|Packer|Packer|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|PolishedBoreReceptacles|Polished Bore Receptacles|PolishedBoreReceptacles|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|Unknown|Unknown|Unknown|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|WellboreEquipment|Wellbore Equipment|WellboreEquipment|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

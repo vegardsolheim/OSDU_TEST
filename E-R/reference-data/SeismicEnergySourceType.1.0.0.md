@@ -14,7 +14,7 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of SeismicEnergySourceType System Properties (Version 1.0.0)
+## 1. Table of SeismicEnergySourceType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicEnergySourceType Data Properties, Section AbstractCommonResources
+## 1. Table of SeismicEnergySourceType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicEnergySourceType Data Properties, Section AbstractReferenceType
+## 2. Table of SeismicEnergySourceType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicEnergySourceType Data Properties, Section ExtensionProperties
+## 3. Table of SeismicEnergySourceType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,16 +84,16 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 
 # Reference Values for SeismicEnergySourceType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Airgun|Uses impulsive release of compressed gas within water column.|Airgun|
-|Dynamite|Uses chemical explosives.|Dynamite|
-|Vibroseis|Uses oscillating mass coupled to Earth&#x27;s surface onshore.|Vibroseis|
-|Watergun|Uses impulsive release of water within water column.|Watergun|
+|`id` with prefix `namespace:reference-data--SeismicEnergySourceType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|Airgun|Airgun|Uses impulsive release of compressed gas within water column.|Airgun|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|
+|Dynamite|Dynamite|Uses chemical explosives.|Dynamite|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|
+|Vibroseis|Vibroseis|Uses oscillating mass coupled to Earth&#x27;s surface onshore.|Vibroseis|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|
+|Watergun|Watergun|Uses impulsive release of water within water column.|Watergun|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|
 
 
  

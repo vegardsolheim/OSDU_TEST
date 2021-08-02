@@ -14,7 +14,7 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of SeismicFaultType System Properties (Version 1.0.0)
+## 1. Table of SeismicFaultType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicFaultType Data Properties, Section AbstractCommonResources
+## 1. Table of SeismicFaultType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicFaultType Data Properties, Section AbstractReferenceType
+## 2. Table of SeismicFaultType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicFaultType Data Properties, Section ExtensionProperties
+## 3. Table of SeismicFaultType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,16 +84,16 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 
 # Reference Values for SeismicFaultType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Normal|Dip-slip fault with hanging wall moving down relative to foot wall.|Normal|
-|Reverse|High angle dip-slip fault with hanging wall moving up relative to footwall.|Reverse|
-|Strike-slip|Fault with lateral slip.|Strikeslip|
-|Thrust|Low angle dip-slip fault with hanging wall moving up relative to footwall.|Thrust|
+|`id` with prefix `namespace:reference-data--SeismicFaultType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|Normal|Normal|Dip-slip fault with hanging wall moving down relative to foot wall.|Normal|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|
+|Reverse|Reverse|High angle dip-slip fault with hanging wall moving up relative to footwall.|Reverse|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|
+|Strikeslip|Strike-slip|Fault with lateral slip.|Strikeslip|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|
+|Thrust|Thrust|Low angle dip-slip fault with hanging wall moving up relative to footwall.|Thrust|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|
 
 
  

@@ -14,7 +14,7 @@ Activity responsible for creating node list such as Acquisition, Processing, Vel
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of SeismicBinGridType System Properties (Version 1.0.0)
+## 1. Table of SeismicBinGridType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Activity responsible for creating node list such as Acquisition, Processing, Vel
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicBinGridType Data Properties, Section AbstractCommonResources
+## 1. Table of SeismicBinGridType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Activity responsible for creating node list such as Acquisition, Processing, Vel
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicBinGridType Data Properties, Section AbstractReferenceType
+## 2. Table of SeismicBinGridType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Activity responsible for creating node list such as Acquisition, Processing, Vel
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicBinGridType Data Properties, Section ExtensionProperties
+## 3. Table of SeismicBinGridType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,15 +84,15 @@ Activity responsible for creating node list such as Acquisition, Processing, Vel
 
 # Reference Values for SeismicBinGridType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Acquisition|Created based on nominal acquisition design.|Acq|
-|Processing|Created by data processing activity.|Proc|
-|Velocity|Created from velocity modeling.|Vel|
+|`id` with prefix `namespace:reference-data--SeismicBinGridType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|Acq|Acquisition|Created based on nominal acquisition design.|Acq|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|
+|Proc|Processing|Created by data processing activity.|Proc|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|
+|Vel|Velocity|Created from velocity modeling.|Vel|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|
 
 
  

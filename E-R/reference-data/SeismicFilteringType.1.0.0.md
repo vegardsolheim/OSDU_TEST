@@ -14,7 +14,7 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of SeismicFilteringType System Properties (Version 1.0.0)
+## 1. Table of SeismicFilteringType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicFilteringType Data Properties, Section AbstractCommonResources
+## 1. Table of SeismicFilteringType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicFilteringType Data Properties, Section AbstractReferenceType
+## 2. Table of SeismicFilteringType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicFilteringType Data Properties, Section ExtensionProperties
+## 3. Table of SeismicFilteringType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,25 +84,25 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 
 # Reference Values for SeismicFilteringType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Bandpass|Lower and upper frequencies filtered out.|Bandpass|
-|F-K|Signal removal in frequency-wavenumber space.|FK|
-|High Cut|Upper frequencies filtered out (aka Low pass)|HighCut|
-|K-L|Karhunen–Loève filter.|KL|
-|Low Cut|Lower frequencies filtered out (aka High pass)|LowCut|
-|Maximum Entropy|Signal prediction with maximum uncertainty using burg method.|MaxEntropy|
-|Minimum Entropy|Signal prediction maximizing spikiness.|MinEntropy|
-|Multiple Elimination|General class of multiple removal.|Demultiple|
-|Notch|Specific, narrow band of frequencies filtered out.|Notch|
-|Predictive Deconvolution|Time domain, least squares prediction and removal of time shifted signal.|PredDecon|
-|Spiking Deconvolution|Time-domain, least squares prediction of flat spectrum..|Decon|
-|Tau-P|Signal removal in ray parameter-intercept time space.|TauP|
-|Wiener|General class least-squares filtering using wiener-levinson method.|Wiener|
+|`id` with prefix `namespace:reference-data--SeismicFilteringType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|Bandpass|Bandpass|Lower and upper frequencies filtered out.|Bandpass|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|Decon|Spiking Deconvolution|Time-domain, least squares prediction of flat spectrum..|Decon|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|Demultiple|Multiple Elimination|General class of multiple removal.|Demultiple|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|FK|F-K|Signal removal in frequency-wavenumber space.|FK|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|HighCut|High Cut|Upper frequencies filtered out (aka Low pass)|HighCut|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|KL|K-L|Karhunen–Loève filter.|KL|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|LowCut|Low Cut|Lower frequencies filtered out (aka High pass)|LowCut|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|MaxEntropy|Maximum Entropy|Signal prediction with maximum uncertainty using burg method.|MaxEntropy|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|MinEntropy|Minimum Entropy|Signal prediction maximizing spikiness.|MinEntropy|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|Notch|Notch|Specific, narrow band of frequencies filtered out.|Notch|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|PredDecon|Predictive Deconvolution|Time domain, least squares prediction and removal of time shifted signal.|PredDecon|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|TauP|Tau-P|Signal removal in ray parameter-intercept time space.|TauP|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|Wiener|Wiener|General class least-squares filtering using wiener-levinson method.|Wiener|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
 
 
  

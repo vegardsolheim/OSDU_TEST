@@ -14,7 +14,7 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ExistenceKind System Properties (Version 1.0.0)
+## 1. Table of ExistenceKind System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ExistenceKind Data Properties, Section AbstractCommonResources
+## 1. Table of ExistenceKind Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ExistenceKind Data Properties, Section AbstractReferenceType
+## 2. Table of ExistenceKind Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ExistenceKind Data Properties, Section ExtensionProperties
+## 3. Table of ExistenceKind Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,20 +84,20 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 
 # Reference Values for ExistenceKind.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|Comment|
-|-----|-----|-----|-----|-----|
-|Actual|The data describes a concrete, real implementation currently setup on field.|Actual|OSDU|Proposed for Tubular (Well Delivery Schema)|
-|Inactive|The data described are no longer active.|Inactive|OSDU|-|
-|Marked for Disposal|The data are marked for disposal.|MarkedForDisposal|OSDU|-|
-|Planned|The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed.|Planned|OSDU|Proposed for Tubular (Well Delivery Schema)|
-|Predicted|The data describes a prediction or forecast.|Predicted|OSDU|-|
-|Proposed|The data describes a proposed implementation of object under study and/or analysis, subject to evolve - prior to being planned.|Proposed|OSDU|-|
-|Prototype|The data describes a concrete implementation currently setup on field for TEST purpose.|Prototype|OSDU|Proposed for Tubular (Well Delivery Schema)|
-|Simulated|The data is generated as a result of a simulation.|Simulated|OSDU|-|
+|`id` with prefix `namespace:reference-data--ExistenceKind:`|Name|Description|Code|AttributionAuthority|Comment|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|Actual|Actual|The data describes a concrete, real implementation currently setup on field.|Actual|OSDU|Proposed for Tubular (Well Delivery Schema)|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|
+|Inactive|Inactive|The data described are no longer active.|Inactive|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|
+|MarkedForDisposal|Marked for Disposal|The data are marked for disposal.|MarkedForDisposal|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|
+|Planned|Planned|The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed.|Planned|OSDU|Proposed for Tubular (Well Delivery Schema)|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|
+|Predicted|Predicted|The data describes a prediction or forecast.|Predicted|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|
+|Proposed|Proposed|The data describes a proposed implementation of object under study and/or analysis, subject to evolve - prior to being planned.|Proposed|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|
+|Prototype|Prototype|The data describes a concrete implementation currently setup on field for TEST purpose.|Prototype|OSDU|Proposed for Tubular (Well Delivery Schema)|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|
+|Simulated|Simulated|The data is generated as a result of a simulation.|Simulated|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

@@ -14,7 +14,7 @@ Used to describe the type of tubular umbilical.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of TubularUmbilicalType System Properties (Version 1.0.0)
+## 1. Table of TubularUmbilicalType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Used to describe the type of tubular umbilical.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TubularUmbilicalType Data Properties, Section AbstractCommonResources
+## 1. Table of TubularUmbilicalType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Used to describe the type of tubular umbilical.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TubularUmbilicalType Data Properties, Section AbstractReferenceType
+## 2. Table of TubularUmbilicalType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Used to describe the type of tubular umbilical.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TubularUmbilicalType Data Properties, Section ExtensionProperties
+## 3. Table of TubularUmbilicalType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,14 +84,14 @@ Used to describe the type of tubular umbilical.
 
 # Reference Values for TubularUmbilicalType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Code|
-|-----|-----|
-|Bottom to Top|BottomToTop|
-|Top to Bottom|TopToBottom|
+|`id` with prefix `namespace:reference-data--TubularUmbilicalType:`|Name|Code|Source|
+|-----|-----|-----|-----|
+|BottomToTop|Bottom to Top|BottomToTop|Workbook Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA c1d72417.|
+|TopToBottom|Top to Bottom|TopToBottom|Workbook Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

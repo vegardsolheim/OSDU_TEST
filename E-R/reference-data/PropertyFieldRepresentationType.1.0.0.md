@@ -14,7 +14,7 @@ The type of topology used to represent the discrete velocity observations, such 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of PropertyFieldRepresentationType System Properties (Version 1.0.0)
+## 1. Table of PropertyFieldRepresentationType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ The type of topology used to represent the discrete velocity observations, such 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PropertyFieldRepresentationType Data Properties, Section AbstractCommonResources
+## 1. Table of PropertyFieldRepresentationType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ The type of topology used to represent the discrete velocity observations, such 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PropertyFieldRepresentationType Data Properties, Section AbstractReferenceType
+## 2. Table of PropertyFieldRepresentationType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ The type of topology used to represent the discrete velocity observations, such 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PropertyFieldRepresentationType Data Properties, Section ExtensionProperties
+## 3. Table of PropertyFieldRepresentationType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,15 +84,15 @@ The type of topology used to represent the discrete velocity observations, such 
 
 # Reference Values for PropertyFieldRepresentationType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Grid|Regularized set of nodes positioned with constant spacing along every cartesian axis.|Grid|
-|Mesh|Irregular cloud of discrete velocity nodes.|Mesh|
-|Profile|Velocities specified at set of spatial locations and velocities vertically below this may be irregularly spaced, and different from each location.|Profile|
+|`id` with prefix `namespace:reference-data--PropertyFieldRepresentationType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|Grid|Grid|Regularized set of nodes positioned with constant spacing along every cartesian axis.|Grid|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|
+|Mesh|Mesh|Irregular cloud of discrete velocity nodes.|Mesh|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|
+|Profile|Profile|Velocities specified at set of spatial locations and velocities vertically below this may be irregularly spaced, and different from each location.|Profile|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|
 
 
  

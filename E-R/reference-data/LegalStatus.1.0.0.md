@@ -14,7 +14,7 @@ The status of a legal status evaluation. Typical values are "compliant" and "inc
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of LegalStatus System Properties (Version 1.0.0)
+## 1. Table of LegalStatus System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ The status of a legal status evaluation. Typical values are "compliant" and "inc
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of LegalStatus Data Properties, Section AbstractCommonResources
+## 1. Table of LegalStatus Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ The status of a legal status evaluation. Typical values are "compliant" and "inc
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of LegalStatus Data Properties, Section AbstractReferenceType
+## 2. Table of LegalStatus Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ The status of a legal status evaluation. Typical values are "compliant" and "inc
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of LegalStatus Data Properties, Section ExtensionProperties
+## 3. Table of LegalStatus Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,14 +84,14 @@ The status of a legal status evaluation. Typical values are "compliant" and "inc
 
 # Reference Values for LegalStatus.1.0.0
 
+* Status: Published
+* Governance: FIXED
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|AttributionRevision|
-|-----|-----|-----|-----|-----|
-|Compliant|The Storage record status is compliant.|compliant|OSDU|R3|
-|Incompliant|The record fails to comply with the legal rules associated with the record&#x27;s legal tag, see Compliance Service.|incompliant|OSDU|R3|
+|`id` with prefix `namespace:reference-data--LegalStatus:`|Name|Description|Code|AttributionAuthority|AttributionRevision|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|compliant|Compliant|The Storage record status is compliant.|compliant|OSDU|R3|Workbook Published/LegalStatus.1.0.0.xlsx; commit SHA c1d72417.|
+|incompliant|Incompliant|The record fails to comply with the legal rules associated with the record&#x27;s legal tag, see Compliance Service.|incompliant|OSDU|R3|Workbook Published/LegalStatus.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

@@ -14,7 +14,7 @@ The Project life cycle state from planning to completion.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ProjectStateType System Properties (Version 1.0.0)
+## 1. Table of ProjectStateType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ The Project life cycle state from planning to completion.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ProjectStateType Data Properties, Section AbstractCommonResources
+## 1. Table of ProjectStateType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ The Project life cycle state from planning to completion.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ProjectStateType Data Properties, Section AbstractReferenceType
+## 2. Table of ProjectStateType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ The Project life cycle state from planning to completion.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ProjectStateType Data Properties, Section ExtensionProperties
+## 3. Table of ProjectStateType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,20 +84,20 @@ The Project life cycle state from planning to completion.
 
 # Reference Values for ProjectStateType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Demobilization|Project goals completed or terminated and execution components getting removed.|Demob|
-|Execution|Project underway.|Exec|
-|Mobilization|Execution approved and getting staged.|Mob|
-|Planning|Provisionally accepted while details are fleshed out.|Plan|
-|Postmortem|Execution completed and under review.|Postmort|
-|Procurement|Funding approved and materiel and personnel getting acquired.|Proc|
-|Proposal|Under consideration for action.|Prop|
-|Regulatory|Government approvals in progress.|Reg|
+|`id` with prefix `namespace:reference-data--ProjectStateType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|Demob|Demobilization|Project goals completed or terminated and execution components getting removed.|Demob|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Exec|Execution|Project underway.|Exec|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Mob|Mobilization|Execution approved and getting staged.|Mob|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Plan|Planning|Provisionally accepted while details are fleshed out.|Plan|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Postmort|Postmortem|Execution completed and under review.|Postmort|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Proc|Procurement|Funding approved and materiel and personnel getting acquired.|Proc|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Prop|Proposal|Under consideration for action.|Prop|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Reg|Regulatory|Government approvals in progress.|Reg|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
 
 
  

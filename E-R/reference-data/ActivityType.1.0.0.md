@@ -14,7 +14,7 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ActivityType System Properties (Version 1.0.0)
+## 1. Table of ActivityType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ActivityType Data Properties, Section AbstractCommonResources
+## 1. Table of ActivityType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ActivityType Data Properties, Section AbstractReferenceType
+## 2. Table of ActivityType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ActivityType Data Properties, Section ExtensionProperties
+## 3. Table of ActivityType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,14 +84,14 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
 
 # Reference Values for ActivityType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
-|-----|-----|-----|-----|-----|-----|
-|Pull Tubular|Pull tubular (casing, liner, production tubing or tie back string) out of hole and lay down joints. A tubular normally includes drillstring, but drillstring is not included in this activity, nor coiled tubing.|PullTubular|POSC|http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html|2.2.2|
-|Run Tubular|Pick up casing/liner joints, make it up to a string and run in hole. Includes casing, liner, tie back string, centre pillar and production tubing Does not include drillstring or coiled tubing.|RunTubular|POSC|http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html|2.2.2|
+|`id` with prefix `namespace:reference-data--ActivityType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|PullTubular|Pull Tubular|Pull tubular (casing, liner, production tubing or tie back string) out of hole and lay down joints. A tubular normally includes drillstring, but drillstring is not included in this activity, nor coiled tubing.|PullTubular|POSC|http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html|2.2.2|Workbook Published/ActivityType.1.0.0.xlsx; commit SHA c1d72417.|
+|RunTubular|Run Tubular|Pick up casing/liner joints, make it up to a string and run in hole. Includes casing, liner, tie back string, centre pillar and production tubing Does not include drillstring or coiled tubing.|RunTubular|POSC|http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html|2.2.2|Workbook Published/ActivityType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

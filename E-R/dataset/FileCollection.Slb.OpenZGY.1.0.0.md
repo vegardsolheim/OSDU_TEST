@@ -15,7 +15,7 @@ The dataset representation for optimized seismic access to the OpenZGY framework
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of FileCollection.Slb.OpenZGY System Properties (Version Slb.OpenZGY.1.0.0)
+## 1. Table of FileCollection.Slb.OpenZGY System Properties (Version Slb.OpenZGY.1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ The dataset representation for optimized seismic access to the OpenZGY framework
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FileCollection.Slb.OpenZGY Data Properties, Section AbstractCommonResources
+## 1. Table of FileCollection.Slb.OpenZGY Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ The dataset representation for optimized seismic access to the OpenZGY framework
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FileCollection.Slb.OpenZGY Data Properties, Section AbstractDataset
+## 2. Table of FileCollection.Slb.OpenZGY Data Properties, Section AbstractDataset
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -68,7 +68,7 @@ The dataset representation for optimized seismic access to the OpenZGY framework
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FileCollection.Slb.OpenZGY Data Properties, Section AbstractFileCollection
+## 3. Table of FileCollection.Slb.OpenZGY Data Properties, Section AbstractFileCollection
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -93,7 +93,7 @@ The dataset representation for optimized seismic access to the OpenZGY framework
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FileCollection.Slb.OpenZGY Data Properties, Section IndividualProperties
+## 4. Table of FileCollection.Slb.OpenZGY Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -102,7 +102,7 @@ The dataset representation for optimized seismic access to the OpenZGY framework
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FileCollection.Slb.OpenZGY Data Properties, Section ExtensionProperties
+## 5. Table of FileCollection.Slb.OpenZGY Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

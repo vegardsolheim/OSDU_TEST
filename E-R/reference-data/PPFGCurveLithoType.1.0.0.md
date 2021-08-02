@@ -14,7 +14,7 @@ Reflects the lithological unit a PPFG curve is representing
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of PPFGCurveLithoType System Properties (Version 1.0.0)
+## 1. Table of PPFGCurveLithoType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Reflects the lithological unit a PPFG curve is representing
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PPFGCurveLithoType Data Properties, Section AbstractCommonResources
+## 1. Table of PPFGCurveLithoType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Reflects the lithological unit a PPFG curve is representing
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PPFGCurveLithoType Data Properties, Section AbstractReferenceType
+## 2. Table of PPFGCurveLithoType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Reflects the lithological unit a PPFG curve is representing
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PPFGCurveLithoType Data Properties, Section ExtensionProperties
+## 3. Table of PPFGCurveLithoType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,18 +84,18 @@ Reflects the lithological unit a PPFG curve is representing
 
 # Reference Values for PPFGCurveLithoType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Carbonate|Curve associated to a carbonate dominant lithology|Carbonate|OSDU|
-|Composite|Curve associated to a composite lithology|Composite|OSDU|
-|Igneous|Curve associated to a igneous rock dominant lithology|Igneous|OSDU|
-|Salt|Curve associated to a salt dominant lithology|Salt|OSDU|
-|Sand|Curve associated to a sand dominant lithology|Sand|OSDU|
-|Shale|Curve associated to a shale dominant lithology|Shale|OSDU|
+|`id` with prefix `namespace:reference-data--PPFGCurveLithoType:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|Carbonate|Carbonate|Curve associated to a carbonate dominant lithology|Carbonate|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|
+|Composite|Composite|Curve associated to a composite lithology|Composite|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|
+|Igneous|Igneous|Curve associated to a igneous rock dominant lithology|Igneous|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|
+|Salt|Salt|Curve associated to a salt dominant lithology|Salt|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|
+|Sand|Sand|Curve associated to a sand dominant lithology|Sand|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|
+|Shale|Shale|Curve associated to a shale dominant lithology|Shale|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

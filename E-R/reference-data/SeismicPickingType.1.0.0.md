@@ -14,7 +14,7 @@ Picking method used for horizons, faults, and other feature types, such as Prima
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of SeismicPickingType System Properties (Version 1.0.0)
+## 1. Table of SeismicPickingType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Picking method used for horizons, faults, and other feature types, such as Prima
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicPickingType Data Properties, Section AbstractCommonResources
+## 1. Table of SeismicPickingType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Picking method used for horizons, faults, and other feature types, such as Prima
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicPickingType Data Properties, Section AbstractReferenceType
+## 2. Table of SeismicPickingType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Picking method used for horizons, faults, and other feature types, such as Prima
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicPickingType Data Properties, Section ExtensionProperties
+## 3. Table of SeismicPickingType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,17 +84,17 @@ Picking method used for horizons, faults, and other feature types, such as Prima
 
 # Reference Values for SeismicPickingType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Autotracked|Seismic picking performed using autotracking method |Autotracked|
-|Interpolated Seed|Interpolated Seed used as Seismic picking method |InterpolatedSeed|
-|Manual|Manual picking performed for Seismic Picking|Manual|
-|Mixed|Seismic picking method used mixed methods (Primary seed, Interpolated seed, Autotracking or Manual)|Mixed|
-|Primary Seed|Primary Seed used as Seismic picking method |PrimarySeed|
+|`id` with prefix `namespace:reference-data--SeismicPickingType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|Autotracked|Autotracked|Seismic picking performed using autotracking method |Autotracked|Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.|
+|InterpolatedSeed|Interpolated Seed|Interpolated Seed used as Seismic picking method |InterpolatedSeed|Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.|
+|Manual|Manual|Manual picking performed for Seismic Picking|Manual|Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.|
+|Mixed|Mixed|Seismic picking method used mixed methods (Primary seed, Interpolated seed, Autotracking or Manual)|Mixed|Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.|
+|PrimarySeed|Primary Seed|Primary Seed used as Seismic picking method |PrimarySeed|Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

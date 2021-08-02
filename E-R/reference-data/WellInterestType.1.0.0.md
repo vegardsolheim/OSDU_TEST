@@ -14,7 +14,7 @@ Used to describe the type of well interests.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of WellInterestType System Properties (Version 1.0.0)
+## 1. Table of WellInterestType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Used to describe the type of well interests.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellInterestType Data Properties, Section AbstractCommonResources
+## 1. Table of WellInterestType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Used to describe the type of well interests.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellInterestType Data Properties, Section AbstractReferenceType
+## 2. Table of WellInterestType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Used to describe the type of well interests.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellInterestType Data Properties, Section ExtensionProperties
+## 3. Table of WellInterestType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,15 +84,15 @@ Used to describe the type of well interests.
 
 # Reference Values for WellInterestType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|AttributionAuthority|
-|-----|-----|-----|
-|Competitor|Competitor|OSDU|
-|Non Operated Joint Venture|NonOperatedJointVenture|OSDU|
-|Operated|Operated|OSDU|
+|`id` with prefix `namespace:reference-data--WellInterestType:`|Name|Description|AttributionAuthority|Code|Source|
+|-----|-----|-----|-----|-----|-----|
+|Competitor|Competitor|Competitor|OSDU|Competitor|Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34.|
+|Non%20Operated%20Joint%20Venture|Non Operated Joint Venture|NonOperatedJointVenture|OSDU|Non Operated Joint Venture|Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34.|
+|Operated|Operated|Operated|OSDU|Operated|Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

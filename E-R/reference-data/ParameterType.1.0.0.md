@@ -14,7 +14,7 @@ Used to describe the type of parameters.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ParameterType System Properties (Version 1.0.0)
+## 1. Table of ParameterType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Used to describe the type of parameters.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ParameterType Data Properties, Section AbstractCommonResources
+## 1. Table of ParameterType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Used to describe the type of parameters.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ParameterType Data Properties, Section AbstractReferenceType
+## 2. Table of ParameterType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Used to describe the type of parameters.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ParameterType Data Properties, Section IndividualProperties
+## 3. Table of ParameterType Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -95,7 +95,7 @@ Used to describe the type of parameters.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ParameterType Data Properties, Section ExtensionProperties
+## 4. Table of ParameterType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -106,14 +106,14 @@ Used to describe the type of parameters.
 
 # Reference Values for ParameterType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Permit Number|Permit Number|PermitNumber|OSDU|
-|Slot Name|Slot Name|SlotName|OSDU|
+|`id` with prefix `namespace:reference-data--ParameterType:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|PermitNumber|Permit Number|Permit Number|PermitNumber|OSDU|Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|SlotName|Slot Name|Slot Name|SlotName|OSDU|Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

@@ -14,7 +14,7 @@ The dimensionality of trace data sets (not as acquired but as in the dataset), s
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of SeismicTraceDataDimensionalityType System Properties (Version 1.0.0)
+## 1. Table of SeismicTraceDataDimensionalityType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ The dimensionality of trace data sets (not as acquired but as in the dataset), s
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicTraceDataDimensionalityType Data Properties, Section AbstractCommonResources
+## 1. Table of SeismicTraceDataDimensionalityType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ The dimensionality of trace data sets (not as acquired but as in the dataset), s
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicTraceDataDimensionalityType Data Properties, Section AbstractReferenceType
+## 2. Table of SeismicTraceDataDimensionalityType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ The dimensionality of trace data sets (not as acquired but as in the dataset), s
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicTraceDataDimensionalityType Data Properties, Section ExtensionProperties
+## 3. Table of SeismicTraceDataDimensionalityType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,16 +84,16 @@ The dimensionality of trace data sets (not as acquired but as in the dataset), s
 
 # Reference Values for SeismicTraceDataDimensionalityType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|1D|Trace dataset represents a single depth point (e.g. seismogram)|1D|
-|2D|Trace dataset represents depth points along a line (e.g. section)|2D|
-|3D|Trace dataset represents  depth points across a plane (e.g. volume)|3D|
-|4D|Trace dataset represents depth points with time lapse|4D|
+|`id` with prefix `namespace:reference-data--SeismicTraceDataDimensionalityType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|1D|1D|Trace dataset represents a single depth point (e.g. seismogram)|1D|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|
+|2D|2D|Trace dataset represents depth points along a line (e.g. section)|2D|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|
+|3D|3D|Trace dataset represents  depth points across a plane (e.g. volume)|3D|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|
+|4D|4D|Trace dataset represents depth points with time lapse|4D|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|
 
 
  

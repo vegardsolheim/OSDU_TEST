@@ -14,7 +14,7 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of PropertyNameType System Properties (Version 1.0.0)
+## 1. Table of PropertyNameType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PropertyNameType Data Properties, Section AbstractCommonResources
+## 1. Table of PropertyNameType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PropertyNameType Data Properties, Section AbstractReferenceType
+## 2. Table of PropertyNameType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PropertyNameType Data Properties, Section ExtensionProperties
+## 3. Table of PropertyNameType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,19 +84,19 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 
 # Reference Values for PropertyNameType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Delta|Anisotropy parameter - near offset |Delta|
-|Epsilon|Anisotropy parameter - horizontal versus vertical difference|Epsilon|
-|Eta|Anisotropy parameter - long offset deviation from nmo|Eta|
-|V0|Velocity parameter - zero offset|V0|
-|Vnmo|Velocity parameter - hyperbolic moveout|Vnmo|
-|Vp|Velocity parameter - primary wave group velocity|Vp|
-|Vs|Velocity parameter - shear wave group velocity|Vs|
+|`id` with prefix `namespace:reference-data--PropertyNameType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|Delta|Delta|Anisotropy parameter - near offset |Delta|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
+|Epsilon|Epsilon|Anisotropy parameter - horizontal versus vertical difference|Epsilon|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
+|Eta|Eta|Anisotropy parameter - long offset deviation from nmo|Eta|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
+|V0|V0|Velocity parameter - zero offset|V0|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
+|Vnmo|Vnmo|Velocity parameter - hyperbolic moveout|Vnmo|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
+|Vp|Vp|Velocity parameter - primary wave group velocity|Vp|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
+|Vs|Vs|Velocity parameter - shear wave group velocity|Vs|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
 
 
  

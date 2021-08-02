@@ -14,7 +14,7 @@ A general classification of the functional capability of a constructed object at
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of FacilityStateType System Properties (Version 1.0.0)
+## 1. Table of FacilityStateType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ A general classification of the functional capability of a constructed object at
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FacilityStateType Data Properties, Section AbstractCommonResources
+## 1. Table of FacilityStateType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ A general classification of the functional capability of a constructed object at
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FacilityStateType Data Properties, Section AbstractReferenceType
+## 2. Table of FacilityStateType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ A general classification of the functional capability of a constructed object at
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of FacilityStateType Data Properties, Section ExtensionProperties
+## 3. Table of FacilityStateType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,17 +84,17 @@ A general classification of the functional capability of a constructed object at
 
 # Reference Values for FacilityStateType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|AttributionPublication|
-|-----|-----|-----|-----|-----|
-|Closed|The phase of the Life Cycle when the well [or facility] is permanently incapable of performing any Role.|Closed|PPDM Well Status and Classification|https://ppdm.org/|
-|Closing|The set of activities of the Life Cycle to make the well or [other facility] permanently incapable of any Role.|Closing|PPDM Well Status and Classification|https://ppdm.org/|
-|Constructing|The approved activities of the Life Cycle prior to operation.|Constructing|PPDM Well Status and Classification|https://ppdm.org/|
-|Operating|The activities of the Life Cycle while the well [or facility] is capable of performing its intended Role. It includes periods where it is temporarily shut in [not active.]|Operating|PPDM Well Status and Classification|https://ppdm.org/|
-|Planning|All the activities of the Life Cycle before construction has commenced. It includes designing a well [or other facility] and obtaining management and regulatory approvals.|Planning|PPDM Well Status and Classification|https://ppdm.org/|
+|`id` with prefix `namespace:reference-data--FacilityStateType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|Closed|Closed|The phase of the Life Cycle when the well [or facility] is permanently incapable of performing any Role.|Closed|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
+|Closing|Closing|The set of activities of the Life Cycle to make the well or [other facility] permanently incapable of any Role.|Closing|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
+|Constructing|Constructing|The approved activities of the Life Cycle prior to operation.|Constructing|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
+|Operating|Operating|The activities of the Life Cycle while the well [or facility] is capable of performing its intended Role. It includes periods where it is temporarily shut in [not active.]|Operating|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
+|Planning|Planning|All the activities of the Life Cycle before construction has commenced. It includes designing a well [or other facility] and obtaining management and regulatory approvals.|Planning|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

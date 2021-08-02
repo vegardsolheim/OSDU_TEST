@@ -14,7 +14,7 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of TectonicSettingType System Properties (Version 1.0.0)
+## 1. Table of TectonicSettingType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TectonicSettingType Data Properties, Section AbstractCommonResources
+## 1. Table of TectonicSettingType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TectonicSettingType Data Properties, Section AbstractReferenceType
+## 2. Table of TectonicSettingType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TectonicSettingType Data Properties, Section ExtensionProperties
+## 3. Table of TectonicSettingType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,17 +84,17 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
 
 # Reference Values for TectonicSettingType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Compressional|Dataset computed within a compressional tectonic context|Compressional|OSDU|
-|Extensional|Dataset computed within an extensional tectonic context|Extensional|OSDU|
-|Strike Slip|Dataset computed within a StrikeSlip tectonic context|StrikeSlip|OSDU|
-|Transpressional|Dataset computed within a transpressional tectonic context|Transpressional|OSDU|
-|Transtensional|Dataset computed within a transtensional tectonic context|Transtensional|OSDU|
+|`id` with prefix `namespace:reference-data--TectonicSettingType:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|Compressional|Compressional|Dataset computed within a compressional tectonic context|Compressional|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Extensional|Extensional|Dataset computed within an extensional tectonic context|Extensional|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
+|StrikeSlip|Strike Slip|Dataset computed within a StrikeSlip tectonic context|StrikeSlip|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Transpressional|Transpressional|Dataset computed within a transpressional tectonic context|Transpressional|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Transtensional|Transtensional|Dataset computed within a transtensional tectonic context|Transtensional|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

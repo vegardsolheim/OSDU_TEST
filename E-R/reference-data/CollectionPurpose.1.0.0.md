@@ -15,7 +15,7 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of CollectionPurpose System Properties (Version 1.0.0)
+## 1. Table of CollectionPurpose System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of CollectionPurpose Data Properties, Section AbstractCommonResources
+## 1. Table of CollectionPurpose Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of CollectionPurpose Data Properties, Section AbstractReferenceType
+## 2. Table of CollectionPurpose Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -74,7 +74,7 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of CollectionPurpose Data Properties, Section IndividualProperties
+## 3. Table of CollectionPurpose Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -83,11 +83,30 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of CollectionPurpose Data Properties, Section ExtensionProperties
+## 4. Table of CollectionPurpose Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for CollectionPurpose.1.0.0
+
+* Status: Published
+* Governance: OPEN
+
+
+|`id` with prefix `namespace:reference-data--CollectionPurpose:`|Name|Description|Code|AttributionAuthority|Source|AttributionPublication|
+|-----|-----|-----|-----|-----|-----|-----|
+|Folder|Folder|A collection which a human being has created to arbitrarily differentiate some data especially in a UI tree view of its data.|Folder|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
+|Project|Project |A Project generally contains one to multiple collections. A Project is often the highest hierarchical level of collections.|Project |OSDU|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|-|
+|Realization|Realization|A collection of members within a case representing a given parameter combination.|Realization|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
+|Scenario|Scenario|A collection containing members of scenario, which is a group of realizations, often based on multiple hypothesis. A scenario may be modelled all the way to one or multiple cases (that differ in the values drawn from the same statistical distributions of parameters). |Scenario|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
+|Study|Study|A collection containing members of a same analysis context.|Study|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

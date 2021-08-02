@@ -14,7 +14,7 @@ Used to describe the operating environments, e.g. for well facilities or seismic
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of OperatingEnvironment System Properties (Version 1.0.0)
+## 1. Table of OperatingEnvironment System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Used to describe the operating environments, e.g. for well facilities or seismic
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of OperatingEnvironment Data Properties, Section AbstractCommonResources
+## 1. Table of OperatingEnvironment Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Used to describe the operating environments, e.g. for well facilities or seismic
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of OperatingEnvironment Data Properties, Section AbstractReferenceType
+## 2. Table of OperatingEnvironment Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Used to describe the operating environments, e.g. for well facilities or seismic
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of OperatingEnvironment Data Properties, Section ExtensionProperties
+## 3. Table of OperatingEnvironment Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,15 +84,15 @@ Used to describe the operating environments, e.g. for well facilities or seismic
 
 # Reference Values for OperatingEnvironment.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Midshore|Transitional marine environment|Midshore|OSDU|
-|Offshore|At sea with some distance from the shore|Offshore|OSDU|
-|Onshore|On land|Onshore|OSDU|
+|`id` with prefix `namespace:reference-data--OperatingEnvironment:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|Midshore|Midshore|Transitional marine environment|Midshore|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 38615b34.|
+|Offshore|Offshore|At sea with some distance from the shore|Offshore|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 38615b34.|
+|Onshore|Onshore|On land|Onshore|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

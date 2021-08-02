@@ -14,7 +14,7 @@ Direction or orientation associated with the velocity model such as vertical, di
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of VelocityDirectionType System Properties (Version 1.0.0)
+## 1. Table of VelocityDirectionType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Direction or orientation associated with the velocity model such as vertical, di
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of VelocityDirectionType Data Properties, Section AbstractCommonResources
+## 1. Table of VelocityDirectionType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Direction or orientation associated with the velocity model such as vertical, di
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of VelocityDirectionType Data Properties, Section AbstractReferenceType
+## 2. Table of VelocityDirectionType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Direction or orientation associated with the velocity model such as vertical, di
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of VelocityDirectionType Data Properties, Section ExtensionProperties
+## 3. Table of VelocityDirectionType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,14 +84,14 @@ Direction or orientation associated with the velocity model such as vertical, di
 
 # Reference Values for VelocityDirectionType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Dip-Azimuth|The velocity follows the Dip-Azimuth direction|DipAzimuth|
-|Vertical|The velocity follows the vertical direction|Vertical|
+|`id` with prefix `namespace:reference-data--VelocityDirectionType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|DipAzimuth|Dip-Azimuth|The velocity follows the Dip-Azimuth direction|DipAzimuth|Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34.|
+|Vertical|Vertical|The velocity follows the vertical direction|Vertical|Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

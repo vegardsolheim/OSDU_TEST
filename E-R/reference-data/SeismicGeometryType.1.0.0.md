@@ -14,7 +14,7 @@ Standard values for the general geometrical layout of the seismic acquisition su
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of SeismicGeometryType System Properties (Version 1.0.0)
+## 1. Table of SeismicGeometryType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Standard values for the general geometrical layout of the seismic acquisition su
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicGeometryType Data Properties, Section AbstractCommonResources
+## 1. Table of SeismicGeometryType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Standard values for the general geometrical layout of the seismic acquisition su
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicGeometryType Data Properties, Section AbstractReferenceType
+## 2. Table of SeismicGeometryType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Standard values for the general geometrical layout of the seismic acquisition su
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicGeometryType Data Properties, Section IndividualProperties
+## 3. Table of SeismicGeometryType Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -83,7 +83,7 @@ Standard values for the general geometrical layout of the seismic acquisition su
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicGeometryType Data Properties, Section ExtensionProperties
+## 4. Table of SeismicGeometryType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -94,16 +94,16 @@ Standard values for the general geometrical layout of the seismic acquisition su
 
 # Reference Values for SeismicGeometryType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|2D|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface.|2D|
-|3D|Receivers and energy source distributed spatially near Earth&#x27;s surface.|3D|
-|4D|Recorded intentionally with time lapse.|4D|
-|Borehole|Receivers and/or energy sources in wellbore(s).|Borehole|
+|`id` with prefix `namespace:reference-data--SeismicGeometryType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|2D|2D|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface.|2D|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|
+|3D|3D|Receivers and energy source distributed spatially near Earth&#x27;s surface.|3D|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|
+|4D|4D|Recorded intentionally with time lapse.|4D|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|
+|Borehole|Borehole|Receivers and/or energy sources in wellbore(s).|Borehole|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|
 
 
  

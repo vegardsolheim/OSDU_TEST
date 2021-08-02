@@ -14,7 +14,7 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ResourceLifecycleStatus System Properties (Version 1.0.0)
+## 1. Table of ResourceLifecycleStatus System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ResourceLifecycleStatus Data Properties, Section AbstractCommonResources
+## 1. Table of ResourceLifecycleStatus Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ResourceLifecycleStatus Data Properties, Section AbstractReferenceType
+## 2. Table of ResourceLifecycleStatus Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ResourceLifecycleStatus Data Properties, Section ExtensionProperties
+## 3. Table of ResourceLifecycleStatus Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,16 +84,16 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 
 # Reference Values for ResourceLifecycleStatus.1.0.0
 
+* Status: Published
+* Governance: FIXED
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|ACCEPTED|When the ingestion process has completed successfully.|ACCEPTED|OSDU|
-|LOADING|When the ingestion process received a request to create a resource.|LOADING|OSDU|
-|RECIEVED|After RECEIVED, the resource records are created and the content file is placed into storage. |RECIEVED|OSDU|
-|RESCINDED|When a resource is logically deleted from the data platform.  This means that the data, metadata, and content file(s) should not be used. |RESCINDED|OSDU|
+|`id` with prefix `namespace:reference-data--ResourceLifecycleStatus:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|ACCEPTED|ACCEPTED|When the ingestion process has completed successfully.|ACCEPTED|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|
+|LOADING|LOADING|When the ingestion process received a request to create a resource.|LOADING|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|
+|RECIEVED|RECIEVED|After RECEIVED, the resource records are created and the content file is placed into storage. |RECIEVED|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|
+|RESCINDED|RESCINDED|When a resource is logically deleted from the data platform.  This means that the data, metadata, and content file(s) should not be used. |RESCINDED|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

@@ -131,6 +131,7 @@
 * [LogCurveMainFamily.1.0.0](reference-data/LogCurveMainFamily.1.0.0.md)
 * [LogCurveType.1.0.0](reference-data/LogCurveType.1.0.0.md)
 * [LogType.1.0.0](reference-data/LogType.1.0.0.md)
+* [MarkerPropertyType.1.0.0](reference-data/MarkerPropertyType.1.0.0.md)
 * [MarkerType.1.0.0](reference-data/MarkerType.1.0.0.md)
 * [MaterialType.1.0.0](reference-data/MaterialType.1.0.0.md)
 * [OSDUJsonExtensions.1.0.0](reference-data/OSDUJsonExtensions.1.0.0.md)
@@ -235,6 +236,7 @@
 * [WellLog.1.0.0](work-product-component/WellLog.1.0.0.md)
 * [WellLog.1.1.0](work-product-component/WellLog.1.1.0.md)
 * [WellboreMarkerSet.1.0.0](work-product-component/WellboreMarkerSet.1.0.0.md)
+* [WellboreMarkerSet.1.1.0](work-product-component/WellboreMarkerSet.1.1.0.md)
 * [WellboreTrajectory.1.0.0](work-product-component/WellboreTrajectory.1.0.0.md)
 * [WellboreTrajectory.1.1.0](work-product-component/WellboreTrajectory.1.1.0.md)
 ## "work-product" Schemas

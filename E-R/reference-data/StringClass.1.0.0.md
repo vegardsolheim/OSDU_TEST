@@ -14,7 +14,7 @@ Used to describe the string classes.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of StringClass System Properties (Version 1.0.0)
+## 1. Table of StringClass System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Used to describe the string classes.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StringClass Data Properties, Section AbstractCommonResources
+## 1. Table of StringClass Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Used to describe the string classes.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StringClass Data Properties, Section AbstractReferenceType
+## 2. Table of StringClass Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Used to describe the string classes.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StringClass Data Properties, Section ExtensionProperties
+## 3. Table of StringClass Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,19 +84,19 @@ Used to describe the string classes.
 
 # Reference Values for StringClass.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Code|
-|-----|-----|
-|Conductor|Conductor|
-|Drilling|Drilling|
-|Intermediate|Intermediate|
-|Production|Production|
-|Protective|Protective|
-|Surface|Surface|
-|Tubing|Tubing|
+|`id` with prefix `namespace:reference-data--StringClass:`|Name|Code|Source|
+|-----|-----|-----|-----|
+|Conductor|Conductor|Conductor|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|
+|Drilling|Drilling|Drilling|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|
+|Intermediate|Intermediate|Intermediate|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|
+|Production|Production|Production|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|
+|Protective|Protective|Protective|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|
+|Surface|Surface|Surface|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|
+|Tubing|Tubing|Tubing|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

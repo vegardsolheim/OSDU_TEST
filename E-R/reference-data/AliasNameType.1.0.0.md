@@ -14,7 +14,7 @@ Used to describe the type of name aliases.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of AliasNameType System Properties (Version 1.0.0)
+## 1. Table of AliasNameType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Used to describe the type of name aliases.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of AliasNameType Data Properties, Section AbstractCommonResources
+## 1. Table of AliasNameType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Used to describe the type of name aliases.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of AliasNameType Data Properties, Section AbstractReferenceType
+## 2. Table of AliasNameType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Used to describe the type of name aliases.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of AliasNameType Data Properties, Section IndividualProperties
+## 3. Table of AliasNameType Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,7 +84,7 @@ Used to describe the type of name aliases.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of AliasNameType Data Properties, Section ExtensionProperties
+## 4. Table of AliasNameType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -95,27 +95,27 @@ Used to describe the type of name aliases.
 
 # Reference Values for AliasNameType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|Action|AliasNameTypeClassID|AliasNameUniqueValueIndicator|
-|-----|-----|-----|-----|-----|-----|-----|
-|Abbreviation|A shortened form of a word or phrase.|Abbreviation|OSDU|added|{{NAMESPACE}}:reference-data--AliasNameTypeClass:Abbreviation:|False|
-|Acronym|An abbreviation formed from the initial letters of the full name and pronounced as a word.|Acronym|OSDU|added|{{NAMESPACE}}:reference-data--AliasNameTypeClass:Acronym:|False|
-|Common Name|A common name by which a person, company, or other entity is known.|CommonName|OSDU|-|-|False|
-|Industry Code|Short identifier from industry standard register|IndustryCode|OSDU|-|-|False|
-|Industry Name|Name from industry standard register. |IndustryName|OSDU|-|-|False|
-|Lease Identifier|A name usually associated with the lease or block, the leaseholder, or other entity associated with the lease.|LeaseIdentifier|OSDU|-|-|False|
-|Local Language Name|An alias name in local language.|LocalLanguageName|OSDU|-|-|False|
-|Preferred Name|Preferred name assigned by the firm. |PreferredName|OSDU|-|-|False|
-|Project Number|This is the number by which a project is known.|ProjectNumber|OSDU|-|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|True|
-|Regulatory Identifier |The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).|RegulatoryIdentifier |OSDU|-|{{NAMESPACE}}:reference-data--AliasNameTypeClass:StandardIdentifier:|True|
-|Regulatory Name|The name assigned and used by the regulatory agency that permitted the facility (e.g. well).|RegulatoryName|OSDU|-|-|False|
-|Short Name|A short name or abbreviated name.|ShortName|OSDU|-|-|False|
-|Subscription Well Name|Well name supplied by subscription organisation. |SubscriptionWellName|OSDU|-|-|False|
-|Unique Identifier|Unique company identifier tagged to an object throughout it&#x27;s lifecycle. (e.g. well, wellbore) |UniqueIdentifier|OSDU|-|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|True|
-|Wellbore Number|A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.|WellboreNumber|OSDU|-|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|True|
+|`id` with prefix `namespace:reference-data--AliasNameType:`|Name|Description|Code|AttributionAuthority|AliasNameUniqueValueIndicator|AliasNameTypeClassID|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Abbreviation|Abbreviation|A shortened form of a word or phrase.|Abbreviation|OSDU|False|{{NAMESPACE}}:reference-data--AliasNameTypeClass:Abbreviation:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|Acronym|Acronym|An abbreviation formed from the initial letters of the full name and pronounced as a word.|Acronym|OSDU|False|{{NAMESPACE}}:reference-data--AliasNameTypeClass:Acronym:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|CommonName|Common Name|A common name by which a person, company, or other entity is known.|CommonName|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|IndustryCode|Industry Code|Short identifier from industry standard register|IndustryCode|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|IndustryName|Industry Name|Name from industry standard register. |IndustryName|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|LeaseIdentifier|Lease Identifier|A name usually associated with the lease or block, the leaseholder, or other entity associated with the lease.|LeaseIdentifier|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|LocalLanguageName|Local Language Name|An alias name in local language.|LocalLanguageName|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|PreferredName|Preferred Name|Preferred name assigned by the firm. |PreferredName|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|ProjectNumber|Project Number|This is the number by which a project is known.|ProjectNumber|OSDU|True|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|RegulatoryIdentifier|Regulatory Identifier |The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).|RegulatoryIdentifier |OSDU|True|{{NAMESPACE}}:reference-data--AliasNameTypeClass:StandardIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|RegulatoryName|Regulatory Name|The name assigned and used by the regulatory agency that permitted the facility (e.g. well).|RegulatoryName|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|ShortName|Short Name|A short name or abbreviated name.|ShortName|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|SubscriptionWellName|Subscription Well Name|Well name supplied by subscription organisation. |SubscriptionWellName|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|UniqueIdentifier|Unique Identifier|Unique company identifier tagged to an object throughout it&#x27;s lifecycle. (e.g. well, wellbore) |UniqueIdentifier|OSDU|True|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|WellboreNumber|Wellbore Number|A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.|WellboreNumber|OSDU|True|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
 
 
  

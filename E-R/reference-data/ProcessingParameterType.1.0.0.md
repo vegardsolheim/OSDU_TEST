@@ -14,7 +14,7 @@ A variable that can be changed independently and often arbitrarily between calcu
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ProcessingParameterType System Properties (Version 1.0.0)
+## 1. Table of ProcessingParameterType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ A variable that can be changed independently and often arbitrarily between calcu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ProcessingParameterType Data Properties, Section AbstractCommonResources
+## 1. Table of ProcessingParameterType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ A variable that can be changed independently and often arbitrarily between calcu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ProcessingParameterType Data Properties, Section AbstractReferenceType
+## 2. Table of ProcessingParameterType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ A variable that can be changed independently and often arbitrarily between calcu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ProcessingParameterType Data Properties, Section ExtensionProperties
+## 3. Table of ProcessingParameterType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,31 +84,31 @@ A variable that can be changed independently and often arbitrarily between calcu
 
 # Reference Values for ProcessingParameterType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|
-|-----|-----|-----|-----|-----|-----|
-|Bin Size|Bin Size|The dimensions (length x width) of a subdivision of a 3-D seismic dataset.|BinSize|PPDM Members|-|
-|CMP interval|Common midpoint interval|The distance between common midpoints.|CMPInterval|SEG|https://wiki.seg.org/wiki/|
-|Datum Time|-|A calculation of the time required for a seismic pulse to travel from the source to the datum plane and from the datum plane to the geophone. This value is subtracted from observed reflection times to give the arrival time as if sources and geophones had been located on the datum surface without any low or irregular velocities below the datum. (derived from SEG.org)|DatumTime|PPDM Members|-|
-|Gain applied point|-|The point in the gain window to which the gain is applied (mid point, one third from start etc.)|GainAppliedPoint|PPDM Members|-|
-|Gain correction|-|The method or value applied to the gain.|GainCorrection|PPDM Members|-|
-|Gain derivation gate length|-|The length of the gate to which gain is applied|GainDerivationGateLength|PPDM Members|-|
-|Group Interval|Group Interval|The horizontal distance between the centers of adjacent geophone groups.|GroupInterval|SEG|https://wiki.seg.org/wiki/|
-|Max Offset|Maximum Offset|The maximum source-receiver offset distance.|MaxOffset|PPDM Members|-|
-|Max Time|Maximum Time|The maximum recording time (milliseconds)|MaxTime|PPDM Members|-|
-|Min Offset|Minimum Offset|The minimum source-receiver offset distance.|MinOffset|PPDM Members|-|
-|NMO Velocity|Normal Moveout Velocity|Velocity calculated from normal-moveout measurements and a constant-velocity model. Also called stacking velocity.|NMOVelocity|SEG|https://wiki.seg.org/wiki/|
-|Num CMP|Number of Common Midpoints|The number of traces having the same distance between source and detector or gathered into one processing bin|NumCMP|SEG|https://wiki.seg.org/wiki/|
-|Processing Fold|Fold|The multiplicity of common-midpoint data or the number of midpoints per bin.|Fold|SEG|https://wiki.seg.org/wiki/|
-|Sampling Interval|Sampling Interval|In digital recording, the continuous (analog) seismic signal is sampled at a fixed rate in time, called the sampling interval (or sampling rate).|SamplingInterval|SEG|https://wiki.seg.org/wiki/|
-|Static Method|-|The method used to determine static corrections (residual, subsurface)|StaticMethod|PPDM Members|-|
-|Static Time Variant trace correction|-|The correction value applied to each time interval on each trace|StaticTimeVariantTraceCorrection|PPDM Members|-|
-|Static bulk trace correction|-|The correction value applied to each specified trace|StaticBulkTraceCorrection|PPDM Members|-|
-|Sub-weathering velocity|Datum correction velocity|The velocity in the deeper surface of the earth, typically 1500 m/s or more.  Derived from SEG.org|SubWeatheringVelocity|PPDM Members|-|
-|Weathering velocity|-|The velocity in the surface of the earth, usually where air rather than water fills the pore spaces of rocks or unconsolidated earth. Weathering velocities are typically 500 to 800 m/s (although weathering velocity may be 150 m/s for the first few cm).  Derived from SEG.org|WeatheringVelocity|PPDM Members|-|
+|`id` with prefix `namespace:reference-data--ProcessingParameterType:`|Name|NameAlias[].AliasName|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|BinSize|Bin Size|Bin Size|The dimensions (length x width) of a subdivision of a 3-D seismic dataset.|BinSize|PPDM Members|-|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|CMPInterval|CMP interval|Common midpoint interval|The distance between common midpoints.|CMPInterval|SEG|https://wiki.seg.org/wiki/|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|DatumTime|Datum Time|None|A calculation of the time required for a seismic pulse to travel from the source to the datum plane and from the datum plane to the geophone. This value is subtracted from observed reflection times to give the arrival time as if sources and geophones had been located on the datum surface without any low or irregular velocities below the datum. (derived from SEG.org)|DatumTime|PPDM Members|-|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|Fold|Processing Fold|Fold|The multiplicity of common-midpoint data or the number of midpoints per bin.|Fold|SEG|https://wiki.seg.org/wiki/|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|GainAppliedPoint|Gain applied point|None|The point in the gain window to which the gain is applied (mid point, one third from start etc.)|GainAppliedPoint|PPDM Members|-|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|GainCorrection|Gain correction|None|The method or value applied to the gain.|GainCorrection|PPDM Members|-|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|GainDerivationGateLength|Gain derivation gate length|None|The length of the gate to which gain is applied|GainDerivationGateLength|PPDM Members|-|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|GroupInterval|Group Interval|Group Interval|The horizontal distance between the centers of adjacent geophone groups.|GroupInterval|SEG|https://wiki.seg.org/wiki/|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|MaxOffset|Max Offset|Maximum Offset|The maximum source-receiver offset distance.|MaxOffset|PPDM Members|-|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|MaxTime|Max Time|Maximum Time|The maximum recording time (milliseconds)|MaxTime|PPDM Members|-|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|MinOffset|Min Offset|Minimum Offset|The minimum source-receiver offset distance.|MinOffset|PPDM Members|-|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|NMOVelocity|NMO Velocity|Normal Moveout Velocity|Velocity calculated from normal-moveout measurements and a constant-velocity model. Also called stacking velocity.|NMOVelocity|SEG|https://wiki.seg.org/wiki/|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|NumCMP|Num CMP|Number of Common Midpoints|The number of traces having the same distance between source and detector or gathered into one processing bin|NumCMP|SEG|https://wiki.seg.org/wiki/|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|SamplingInterval|Sampling Interval|Sampling Interval|In digital recording, the continuous (analog) seismic signal is sampled at a fixed rate in time, called the sampling interval (or sampling rate).|SamplingInterval|SEG|https://wiki.seg.org/wiki/|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|StaticBulkTraceCorrection|Static bulk trace correction|None|The correction value applied to each specified trace|StaticBulkTraceCorrection|PPDM Members|-|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|StaticMethod|Static Method|None|The method used to determine static corrections (residual, subsurface)|StaticMethod|PPDM Members|-|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|StaticTimeVariantTraceCorrection|Static Time Variant trace correction|None|The correction value applied to each time interval on each trace|StaticTimeVariantTraceCorrection|PPDM Members|-|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|SubWeatheringVelocity|Sub-weathering velocity|Datum correction velocity|The velocity in the deeper surface of the earth, typically 1500 m/s or more.  Derived from SEG.org|SubWeatheringVelocity|PPDM Members|-|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|WeatheringVelocity|Weathering velocity|None|The velocity in the surface of the earth, usually where air rather than water fills the pore spaces of rocks or unconsolidated earth. Weathering velocities are typically 500 to 800 m/s (although weathering velocity may be 150 m/s for the first few cm).  Derived from SEG.org|WeatheringVelocity|PPDM Members|-|Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

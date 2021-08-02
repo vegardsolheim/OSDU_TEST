@@ -14,7 +14,7 @@ Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HT
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of AnisotropyType System Properties (Version 1.0.0)
+## 1. Table of AnisotropyType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HT
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of AnisotropyType Data Properties, Section AbstractCommonResources
+## 1. Table of AnisotropyType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HT
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of AnisotropyType Data Properties, Section AbstractReferenceType
+## 2. Table of AnisotropyType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HT
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of AnisotropyType Data Properties, Section ExtensionProperties
+## 3. Table of AnisotropyType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,17 +84,17 @@ Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HT
 
 # Reference Values for AnisotropyType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|HTI|Horizontal transverse isotropy.|HTI|
-|Isotropic|Media does not exhibit anisotropy.|Isotropic|
-|Orthorhombic|Three orthogonal planes of symmetry.|Orthorhombic|
-|TTI|Tilted transverse isotropy.|TTI|
-|VTI|Vertical transverse isotropy.|VTI|
+|`id` with prefix `namespace:reference-data--AnisotropyType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|HTI|HTI|Horizontal transverse isotropy.|HTI|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
+|Isotropic|Isotropic|Media does not exhibit anisotropy.|Isotropic|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
+|Orthorhombic|Orthorhombic|Three orthogonal planes of symmetry.|Orthorhombic|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
+|TTI|TTI|Tilted transverse isotropy.|TTI|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
+|VTI|VTI|Vertical transverse isotropy.|VTI|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
 
 
  

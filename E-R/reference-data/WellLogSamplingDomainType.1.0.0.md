@@ -16,7 +16,7 @@ The reference type for the well log, e.g. the domain of the reference curve. The
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of WellLogSamplingDomainType System Properties (Version 1.0.0)
+## 1. Table of WellLogSamplingDomainType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -43,7 +43,7 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellLogSamplingDomainType Data Properties, Section AbstractCommonResources
+## 1. Table of WellLogSamplingDomainType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -52,7 +52,7 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellLogSamplingDomainType Data Properties, Section AbstractReferenceType
+## 2. Table of WellLogSamplingDomainType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -75,7 +75,7 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellLogSamplingDomainType Data Properties, Section IndividualProperties
+## 3. Table of WellLogSamplingDomainType Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,7 +84,7 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellLogSamplingDomainType Data Properties, Section ExtensionProperties
+## 4. Table of WellLogSamplingDomainType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -95,18 +95,18 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 
 # Reference Values for WellLogSamplingDomainType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
-|-----|-----|-----|-----|-----|-----|
-|Depth|Sampling is along the wellbore from the vertical reference point as defined in WellLog data.VerticalMeasurement.|Depth|OSDU|OSDU|M7|
-|Seismic One-Way Travel Time|Sampling is in seismic one-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|SeismicOneWayTravelTime|OSDU|OSDU|M7|
-|Seismic Two Way Travel Time|Sampling is in seismic two-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|SeismicTwoWayTravelTime|OSDU|OSDU|M7|
-|Time Unreferenced|Sampling is in non-absolute time, e.g. a simulated calendar time.|TimeUnreferenced|OSDU|OSDU|M7|
-|Time past Jan 1, 1900|Sampling is  in time past the Network Time Protocol epoch January 1, 1900. If WellLog data.ZeroTime is populated, it is measured relative to data.ZeroTime.|TimePast-1900-01-01|OSDU|OSDU|M7|
-|Time past Jan 1, 1970|Sampling is in time past 1970-01-01T00:00:00, the UNIX epoch. If WellLog data.ZeroTime is populated, it is measured relative to data.ZeroTime.|TimePast-1970-01-01|OSDU|OSDU|M7|
+|`id` with prefix `namespace:reference-data--WellLogSamplingDomainType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Depth|Depth|Sampling is along the wellbore from the vertical reference point as defined in WellLog data.VerticalMeasurement.|Depth|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
+|SeismicOneWayTravelTime|Seismic One-Way Travel Time|Sampling is in seismic one-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|SeismicOneWayTravelTime|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
+|SeismicTwoWayTravelTime|Seismic Two Way Travel Time|Sampling is in seismic two-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|SeismicTwoWayTravelTime|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
+|TimePast-1900-01-01|Time past Jan 1, 1900|Sampling is  in time past the Network Time Protocol epoch January 1, 1900. If WellLog data.ZeroTime is populated, it is measured relative to data.ZeroTime.|TimePast-1900-01-01|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
+|TimePast-1970-01-01|Time past Jan 1, 1970|Sampling is in time past 1970-01-01T00:00:00, the UNIX epoch. If WellLog data.ZeroTime is populated, it is measured relative to data.ZeroTime.|TimePast-1970-01-01|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
+|TimeUnreferenced|Time Unreferenced|Sampling is in non-absolute time, e.g. a simulated calendar time.|TimeUnreferenced|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
 
 
  

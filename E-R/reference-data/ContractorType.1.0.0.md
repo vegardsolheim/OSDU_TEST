@@ -14,7 +14,7 @@ The role of a contractor providing services, such as Recording, Line Clearing, P
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ContractorType System Properties (Version 1.0.0)
+## 1. Table of ContractorType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ The role of a contractor providing services, such as Recording, Line Clearing, P
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ContractorType Data Properties, Section AbstractCommonResources
+## 1. Table of ContractorType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ The role of a contractor providing services, such as Recording, Line Clearing, P
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ContractorType Data Properties, Section AbstractReferenceType
+## 2. Table of ContractorType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ The role of a contractor providing services, such as Recording, Line Clearing, P
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ContractorType Data Properties, Section ExtensionProperties
+## 3. Table of ContractorType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,16 +84,16 @@ The role of a contractor providing services, such as Recording, Line Clearing, P
 
 # Reference Values for ContractorType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Data Processing|Transforms data.|DataProcessing|
-|Line Clearing|Prepares onshore swath access.|LineClearing|
-|Positioning|Establishes location of surface equipment.|Position|
-|Recording|Performs data acquisition.|Record|
+|`id` with prefix `namespace:reference-data--ContractorType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|DataProcessing|Data Processing|Transforms data.|DataProcessing|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|
+|LineClearing|Line Clearing|Prepares onshore swath access.|LineClearing|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|
+|Position|Positioning|Establishes location of surface equipment.|Position|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|
+|Record|Recording|Performs data acquisition.|Record|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

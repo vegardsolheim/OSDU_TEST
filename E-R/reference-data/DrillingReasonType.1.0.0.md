@@ -14,7 +14,7 @@ Used to describe the type of drilling reasons.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of DrillingReasonType System Properties (Version 1.0.0)
+## 1. Table of DrillingReasonType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Used to describe the type of drilling reasons.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of DrillingReasonType Data Properties, Section AbstractCommonResources
+## 1. Table of DrillingReasonType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Used to describe the type of drilling reasons.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of DrillingReasonType Data Properties, Section AbstractReferenceType
+## 2. Table of DrillingReasonType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Used to describe the type of drilling reasons.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of DrillingReasonType Data Properties, Section ExtensionProperties
+## 3. Table of DrillingReasonType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,20 +84,20 @@ Used to describe the type of drilling reasons.
 
 # Reference Values for DrillingReasonType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Deeper Pool Test|Exploratory well within known production but deeper than deepest test|DeeperPoolTest|AAPG|
-|Development |A wellbore drilled in a zone in an area already proved productive. (POSC definition – Development)|Development|AAPG|
-|Extension|Well to significantly extend partly developed pool|Extension|AAPG|
-|New-field Wildcat|Exploratory well on untested structure|NewFieldWildcat|AAPG|
-|New-pool Wildcat|Exploratory well on tested structure outside known production|NewPoolWildcat|AAPG|
-|Service|Well to support production (injection, disposal, observation)|Service|AAPG|
-|Shallower Pool Test|Exploratory well within known production but shallower than deepest test|ShallowerPoolTest|AAPG|
-|Stratigraphic Test |Wellbore drilled to test geology.|StratigraphicTest|AAPG|
+|`id` with prefix `namespace:reference-data--DrillingReasonType:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|DeeperPoolTest|Deeper Pool Test|Exploratory well within known production but deeper than deepest test|DeeperPoolTest|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
+|Development|Development |A wellbore drilled in a zone in an area already proved productive. (POSC definition – Development)|Development|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
+|Extension|Extension|Well to significantly extend partly developed pool|Extension|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
+|NewFieldWildcat|New-field Wildcat|Exploratory well on untested structure|NewFieldWildcat|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
+|NewPoolWildcat|New-pool Wildcat|Exploratory well on tested structure outside known production|NewPoolWildcat|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
+|Service|Service|Well to support production (injection, disposal, observation)|Service|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
+|ShallowerPoolTest|Shallower Pool Test|Exploratory well within known production but shallower than deepest test|ShallowerPoolTest|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
+|StratigraphicTest|Stratigraphic Test |Wellbore drilled to test geology.|StratigraphicTest|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

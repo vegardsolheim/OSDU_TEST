@@ -13,7 +13,7 @@ A legal or administrative body, institution, or company, or any of its divisions
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of Organisation System Properties (Version 1.0.0)
+## 1. Table of Organisation System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -40,7 +40,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Organisation Data Properties, Section AbstractCommonResources
+## 1. Table of Organisation Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -49,7 +49,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Organisation Data Properties, Section AbstractMaster
+## 2. Table of Organisation Data Properties, Section AbstractMaster
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -92,7 +92,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Organisation Data Properties, Section IndividualProperties
+## 3. Table of Organisation Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -115,7 +115,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Organisation Data Properties, Section ExtensionProperties
+## 4. Table of Organisation Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

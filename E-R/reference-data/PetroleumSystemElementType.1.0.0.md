@@ -14,7 +14,7 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of PetroleumSystemElementType System Properties (Version 1.0.0)
+## 1. Table of PetroleumSystemElementType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PetroleumSystemElementType Data Properties, Section AbstractCommonResources
+## 1. Table of PetroleumSystemElementType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PetroleumSystemElementType Data Properties, Section AbstractReferenceType
+## 2. Table of PetroleumSystemElementType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PetroleumSystemElementType Data Properties, Section ExtensionProperties
+## 3. Table of PetroleumSystemElementType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,16 +84,16 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
 
 # Reference Values for PetroleumSystemElementType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|Geometry|Geometry&#x27;  type element of the petroleum system description|Geometry|
-|Reservoir|&#x27;Reservoir&#x27;  type element of the petroleum system description|Reservoir|
-|Seal|Seal&#x27;  type element of the petroleum system description|Seal|
-|Source|Source&#x27;  type element of the petroleum system description|Source|
+|`id` with prefix `namespace:reference-data--PetroleumSystemElementType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|Geometry|Geometry|Geometry&#x27;  type element of the petroleum system description|Geometry|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|
+|Reservoir|Reservoir|&#x27;Reservoir&#x27;  type element of the petroleum system description|Reservoir|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|
+|Seal|Seal|Seal&#x27;  type element of the petroleum system description|Seal|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|
+|Source|Source|Source&#x27;  type element of the petroleum system description|Source|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

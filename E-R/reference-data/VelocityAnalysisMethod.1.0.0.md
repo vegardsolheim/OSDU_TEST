@@ -14,7 +14,7 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of VelocityAnalysisMethod System Properties (Version 1.0.0)
+## 1. Table of VelocityAnalysisMethod System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of VelocityAnalysisMethod Data Properties, Section AbstractCommonResources
+## 1. Table of VelocityAnalysisMethod Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of VelocityAnalysisMethod Data Properties, Section AbstractReferenceType
+## 2. Table of VelocityAnalysisMethod Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of VelocityAnalysisMethod Data Properties, Section ExtensionProperties
+## 3. Table of VelocityAnalysisMethod Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,14 +84,14 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 
 # Reference Values for VelocityAnalysisMethod.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|NMO|Indicates that the velocity analysis method uses NMO (Normal Moveout)|NMO|
-|Tomography|Indicates that the velocity analysis method uses Tomography|Tomography|
+|`id` with prefix `namespace:reference-data--VelocityAnalysisMethod:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|NMO|NMO|Indicates that the velocity analysis method uses NMO (Normal Moveout)|NMO|Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34.|
+|Tomography|Tomography|Indicates that the velocity analysis method uses Tomography|Tomography|Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

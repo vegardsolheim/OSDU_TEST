@@ -4,6 +4,7 @@ import html
 import json
 import parse
 import pathlib
+from typing import Tuple
 
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
@@ -12,7 +13,7 @@ from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 from Scripts.WorkedExamples import WorkedExamples
 from Scripts.ChangeReport import ChangeReport
 from Scripts.EntityDependencies import EntityDependencies
-from Scripts.ReferenceValueWorkbookReader import ReferenceValueWorkbookReader
+from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 from Scripts.IndexerHintsReport import IndexerHintsReport
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
 from Scripts.ProposalInventory import ProposalInventory
@@ -46,7 +47,7 @@ class Report(object):
     NA = 'n/a'
     COL_SEP = '|'
 
-    def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueWorkbookReader,
+    def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueManifestReader,
                  generate_review_proposal: str, suppressed_items: list):
         self.group_type = ''
         self.generate_review_proposal = generate_review_proposal
@@ -100,15 +101,18 @@ class Report(object):
         lines.extend(self.__report_type_meta(schema))
         self.__links_to_json_schemas(kind, entity, path, md_path, lines)
         self.__back_to_overview(lines)
+        cn, n = self.__count_number_of_headers(all_properties)
         lines.append(
-            '## Table of {}{} Properties (Version {})'.format(title, self.__system_or_not_system_properties(schema),
-                                                              version))
+            '## {}Table of {}{} Properties (Version {})'.format(cn, title,
+                                                                self.__system_or_not_system_properties(schema),
+                                                                version))
         lines.append(' ')
         self.__add_table_header(lines, Report.COLUMN_HS)
         for item in all_properties:
             if isinstance(item, str):  # new table
                 self.__back_to_overview(lines)
-                lines.append('\n## Table of {} Data Properties, Section {}\n'.format(title, item))
+                lines.append('\n## {}. Table of {} Data Properties, Section {}\n'.format(n, title, item))
+                n += 1
                 self.__add_table_header(lines, Report.COLUMN_HS)
             else:
                 parts = list()
@@ -137,6 +141,20 @@ class Report(object):
 
     def __need_review_proposal(self) -> bool:
         return self.generate_review_proposal and self.generate_review_proposal in self.entity
+
+    @staticmethod
+    def __count_number_of_headers(all_properties: list) -> Tuple[str, int]:
+        ch = ''
+        n = 0
+        for item in all_properties:
+            if isinstance(item, str):
+                n += 1
+        if n > 0:
+            ch = '1. '
+            n = 1
+        else:
+            pass
+        return ch, n
 
     @staticmethod
     def __report_proposal(entity: str, path: str, md_path: str, lines: list):
@@ -257,7 +275,8 @@ class Report(object):
         lines.append(Report.COL_SEP + Report.COL_SEP.join(sep) + Report.COL_SEP)
 
     def __reference_values(self, lines: list):
-        self.workbook_reader.read_by_entity_name(self.entity)
+        # self.workbook_reader.read_by_entity_name(self.entity)
+        self.workbook_reader.read_manifest(self.entity)
         if self.workbook_reader.is_ok():
             self.__back_to_overview(lines)
             lines.extend(self.workbook_reader.create_markdown())
@@ -316,14 +335,14 @@ class Report(object):
             self.__add_object_description(schema, cumulative_name, all_properties, parent_type, parent_schema, required)
             if Constants.PROPERTIES in schema:
                 self.__process_schema_properties(all_properties, cumulative_name, parent_type, schema)
+            elif 'allOf' in schema or 'oneOf' in schema or 'anyOf' in schema:
+                self.__process_schema_of(all_properties, cumulative_name, parent_type, required, schema)
             elif Constants.TYPE in schema or 'const' in schema:
                 self.__watch_deprecation(cumulative_name, schema)
                 self.__process_schema_type(all_properties, cumulative_name, parent_schema, parent_type, required,
                                            schema)
                 self.__description_in_context_pop()  # reset
                 self.is_deprecated = False  # reset
-            elif 'allOf' in schema or 'oneOf' in schema or 'anyOf' in schema:
-                self.__process_schema_of(all_properties, cumulative_name, parent_type, required, schema)
             elif Constants.D_REF in schema:
                 self.__watch_deprecation(cumulative_name, schema)
                 ref_schema = self.__get_referenced_schema(schema[Constants.D_REF])
@@ -342,9 +361,11 @@ class Report(object):
 
     def __description_in_context_cleaned(self) -> list:
         non_blanks = list()
+        previous = ''
         for d in self.description_in_context:
-            if len(d) > 0:
+            if len(d) > 0 and d != previous:
                 non_blanks.append(d)
+                previous = d
         return non_blanks
 
     def __record_indexer_hints(self, cumulative_name: str, parent_schema):
@@ -423,6 +444,8 @@ class Report(object):
                     title = '.'.join(d_ref.split('/')[-1].split('.')[:-4])
                 if title is not None:
                     all_properties.append(title)
+            elif title is not None:
+                all_properties.append(title)
 
     def __process_schema_type(self, all_properties, cumulative_name, parent_schema, parent_type, required, schema):
         typ = schema.get(Constants.TYPE, None)
@@ -433,6 +456,8 @@ class Report(object):
                 Logger.log_error_or_warning('Error {} No schema defined {}.'.format(self.CONTEXT, cumulative_name))
             else:
                 items = schema[Constants.ITEMS]
+                if Constants.DESCRIPTION not in items:
+                    items[Constants.DESCRIPTION] = schema.get(Constants.DESCRIPTION, '-')
                 cumulative_name = '{}[]'.format(cumulative_name).strip()
                 self.__process_schema(items, cumulative_name, all_properties, parent_type, schema,
                                       required=required)

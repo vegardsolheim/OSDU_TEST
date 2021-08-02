@@ -14,7 +14,7 @@ A representation of some or all of an original product adapted to a purpose.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ArtefactRole System Properties (Version 1.0.0)
+## 1. Table of ArtefactRole System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ A representation of some or all of an original product adapted to a purpose.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ArtefactRole Data Properties, Section AbstractCommonResources
+## 1. Table of ArtefactRole Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ A representation of some or all of an original product adapted to a purpose.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ArtefactRole Data Properties, Section AbstractReferenceType
+## 2. Table of ArtefactRole Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ A representation of some or all of an original product adapted to a purpose.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ArtefactRole Data Properties, Section ExtensionProperties
+## 3. Table of ArtefactRole Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,28 +84,28 @@ A representation of some or all of an original product adapted to a purpose.
 
 # Reference Values for ArtefactRole.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|AliasName|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|-----|
-|Adapted Content|-|Original content modified for a new purpose.|AdaptedContent|PPDM Members|
-|Alternate Format|-|A full representation of the orginal content|AlternateFormat|OSDU Data Definitions subcommittee|
-|Content Metadata|-|Information about the content, e.g. format, date, storage location.|ContentMetadata|PPDM Members|
-|Content Overview|Thumbnail|Used for preview of a map, core photograph, satellite image, etc.|ContentOverview|OSDU Data Definitions subcommittee|
-|Content Summary|-|Original content reduced to its essentials.|ContentSummary|PPDM Members|
-|Converted Content|-|A different presentation of the original content, e.g. OVDS or OpenZGY for SEG Y data|ConvertedContent|OSDU Data Definitions subcommittee|
-|Digitized Content|-|Original analog record converted to a digital record, e.g. well log|DigitizedContent|OSDU Data Definitions subcommittee|
-|Embedded Caption|-|A description added to a document to explain some content, e.g. chart or photograph.|EmbeddedCaption|OSDU Data Definitions subcommittee|
-|Embedded Image|-|Image from another source placed in a document|EmbeddedImage|OSDU Data Definitions subcommittee|
-|Embedded Text|-|Text content from another source placed in a document|EmbeddedText|OSDU Data Definitions subcommittee|
-|Extracted Content|-|A portion of the original content, e.g. trace header from a large SEG Y file|ExtractedContent|PPDM Members|
-|Full Index|-|Index created for or extracted from a document|FullIndex|OSDU Data Definitions subcommittee|
-|Projected Image|-|Original image displayed in a different projection.|ProjectedImage|OSDU Data Definitions subcommittee|
-|Projected Map|-|Original map content displayed in a different projection.|ProjectedMap|OSDU Data Definitions subcommittee|
-|Scaled Image|-|Original image displayed at a different scale.|ScaledImage|OSDU Data Definitions subcommittee|
-|Scaled Map|-|Original map content displayed at a different scale.|ScaledMap|OSDU Data Definitions subcommittee|
+|`id` with prefix `namespace:reference-data--ArtefactRole:`|Name|Description|Code|AttributionAuthority|Source|NameAlias[].AliasName|
+|-----|-----|-----|-----|-----|-----|-----|
+|AdaptedContent|Adapted Content|Original content modified for a new purpose.|AdaptedContent|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|AlternateFormat|Alternate Format|A full representation of the orginal content|AlternateFormat|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ContentMetadata|Content Metadata|Information about the content, e.g. format, date, storage location.|ContentMetadata|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ContentOverview|Content Overview|Used for preview of a map, core photograph, satellite image, etc.|ContentOverview|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|Thumbnail|
+|ContentSummary|Content Summary|Original content reduced to its essentials.|ContentSummary|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ConvertedContent|Converted Content|A different presentation of the original content, e.g. OVDS or OpenZGY for SEG Y data|ConvertedContent|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|DigitizedContent|Digitized Content|Original analog record converted to a digital record, e.g. well log|DigitizedContent|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|EmbeddedCaption|Embedded Caption|A description added to a document to explain some content, e.g. chart or photograph.|EmbeddedCaption|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|EmbeddedImage|Embedded Image|Image from another source placed in a document|EmbeddedImage|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|EmbeddedText|Embedded Text|Text content from another source placed in a document|EmbeddedText|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ExtractedContent|Extracted Content|A portion of the original content, e.g. trace header from a large SEG Y file|ExtractedContent|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|FullIndex|Full Index|Index created for or extracted from a document|FullIndex|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ProjectedImage|Projected Image|Original image displayed in a different projection.|ProjectedImage|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ProjectedMap|Projected Map|Original map content displayed in a different projection.|ProjectedMap|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ScaledImage|Scaled Image|Original image displayed at a different scale.|ScaledImage|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ScaledMap|Scaled Map|Original map content displayed at a different scale.|ScaledMap|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
 
 
  

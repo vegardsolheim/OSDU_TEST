@@ -14,7 +14,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of DataQuality System Properties (Version 1.0.0)
+## 1. Table of DataQuality System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of DataQuality Data Properties, Section AbstractCommonResources
+## 1. Table of DataQuality Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of DataQuality Data Properties, Section AbstractWPCGroupType
+## 2. Table of DataQuality Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -66,7 +66,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of DataQuality Data Properties, Section AbstractWorkProductComponent
+## 3. Table of DataQuality Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -124,7 +124,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of DataQuality Data Properties, Section IndividualProperties
+## 4. Table of DataQuality Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -153,7 +153,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of DataQuality Data Properties, Section ExtensionProperties
+## 5. Table of DataQuality Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
