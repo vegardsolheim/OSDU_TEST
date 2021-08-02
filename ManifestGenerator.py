@@ -249,6 +249,7 @@ class WorkbookReader(object):
                    'EffectiveDateTime', 'TerminationDateTime', 'ID',
                    'InactiveIndicator', 'Description', 'Code', 'AttributionAuthority', 'AttributionPublication',
                    'AttributionRevision', 'Action']
+    INACTIVE_INDICATOR = DEFAULT_PRP[7]
     CODE = 9
     ID = 6
     NAME = 0
@@ -282,6 +283,7 @@ class WorkbookReader(object):
                         col_name = look_up[cell.column].strip()
                         self.header_set.add(col_name)
                         val = self.__avoid_non_json_types(cell)
+                        val = self.__make_default_properties_schema_compliant(col_name, val)
                         record[col_name] = val
                 if len(record) > 0:
                     self.table.append(record)
@@ -314,6 +316,15 @@ class WorkbookReader(object):
                 break
         return ok
 
+    def __make_default_properties_schema_compliant(self, col_name: str, val):
+        result = val
+        if col_name in self.DEFAULT_PRP:
+            if col_name == self.INACTIVE_INDICATOR:
+                result = bool(val)
+            elif not isinstance(val, str):
+                result = str(val)
+        return result
+
 
 class ReferenceCatalogs(object):
     FILES = dict()
@@ -332,20 +343,24 @@ class ReferenceCatalogs(object):
         result = value
         if catalog not in ReferenceCatalogs.IGNORE_PS and catalog.endswith('ID') and '|' not in value:
             ct = catalog.split('.')[-1][:-2]
+            if ct == 'PropertyType':
+                identifier = 'ID'  # this is the exceptional catalog
+            else:
+                identifier = 'Code'
             if ct in ReferenceCatalogs.FILES:
                 if ct not in ReferenceCatalogs.OTHER_CATALOGS:
                     ReferenceCatalogs.OTHER_CATALOGS[ct] = ReferenceCatalogs.load_manifest_records(
                         ReferenceCatalogs.FILES[ct])
-                identity = ReferenceCatalogs.__look_up(ReferenceCatalogs.OTHER_CATALOGS[ct], value)
+                identity = ReferenceCatalogs.__look_up(ReferenceCatalogs.OTHER_CATALOGS[ct], value, identifier)
                 if identity != '':
                     result = identity + ':'  # this will be used as relationship: need a trailing : for last version
         return result
 
     @staticmethod
-    def __look_up(records: list, value: str) -> str:
+    def __look_up(records: list, value: str, identifier: str) -> str:
         result = ''
         for item in records:
-            the_id = item.get('data', dict()).get('ID', '')
+            the_id = item.get('data', dict()).get(identifier, '')
             if the_id == value:
                 return item.get('id', '')
         return result
