@@ -26,7 +26,7 @@
         "Code": "AuthorizationCode",
         "AttributionAuthority": "Internet Engineering Task Force (IETF)",
         "AttributionPublication": "https://datatracker.ietf.org/doc/html/rfc6749",
-        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c."
       }
     },
     {
@@ -54,7 +54,7 @@
         "Code": "PKCE",
         "AttributionAuthority": "Internet Engineering Task Force (IETF)",
         "AttributionPublication": "https://datatracker.ietf.org/doc/html/rfc6749",
-        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c."
       }
     },
     {
@@ -82,7 +82,7 @@
         "Code": "ClientCredentials",
         "AttributionAuthority": "Internet Engineering Task Force (IETF)",
         "AttributionPublication": "https://datatracker.ietf.org/doc/html/rfc6749",
-        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c."
       }
     },
     {
@@ -110,7 +110,7 @@
         "Code": "PasswordCredentials",
         "AttributionAuthority": "Internet Engineering Task Force (IETF)",
         "AttributionPublication": "https://datatracker.ietf.org/doc/html/rfc6749",
-        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c."
       }
     },
     {
@@ -138,7 +138,7 @@
         "Code": "RefreshToken",
         "AttributionAuthority": "Internet Engineering Task Force (IETF)",
         "AttributionPublication": "https://datatracker.ietf.org/doc/html/rfc6749",
-        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c."
       }
     }
   ]
