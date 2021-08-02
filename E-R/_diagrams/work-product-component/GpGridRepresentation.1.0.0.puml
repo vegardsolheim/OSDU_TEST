@@ -126,14 +126,7 @@ class "GpGridRepresentation" <<work-product-component>>
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    abstract class "AbstractInterpretation" <<abstract>>
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
-   "AbstractInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
-   class "LocalRockVolumeFeature" <<work-product-component>>
-   "GeobodyBoundaryInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
-   "LocalRockVolumeFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "LocalRockVolumeFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "RockVolumeFeature" <<master-data>>
-   "LocalRockVolumeFeature" --> "1" "RockVolumeFeature" : "RockVolumeFeatureID"
-   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
+   "GeobodyBoundaryInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
    class "GeobodyInterpretation" <<work-product-component>>
    "AbstractRepresentation" --> "1" "GeobodyInterpretation" : "InterpretationID"
    "GeobodyInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
@@ -141,7 +134,13 @@ class "GpGridRepresentation" <<work-product-component>>
    abstract class "AbstractGeologicUnitInterpretation" <<abstract>>
    "GeobodyInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
    "GeobodyInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
-   "GeobodyInterpretation" --> "1" "LocalRockVolumeFeature" : "LocalRockVolumeFeatureID"
+   class "LocalRockVolumeFeature" <<work-product-component>>
+   "GeobodyInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
+   "LocalRockVolumeFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalRockVolumeFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "RockVolumeFeature" <<master-data>>
+   "LocalRockVolumeFeature" --> "1" "RockVolumeFeature" : "RockVolumeFeatureID"
+   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
    class "HorizonInterpretation" <<work-product-component>>
    "AbstractRepresentation" --> "1" "HorizonInterpretation" : "InterpretationID"
    "HorizonInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
@@ -154,14 +153,14 @@ class "GpGridRepresentation" <<work-product-component>>
    "RockFluidUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "RockFluidUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
    "RockFluidUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
-   "RockFluidUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "LocalRockVolumeFeatureID"
+   "RockFluidUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    class "StratigraphicUnitInterpretation" <<work-product-component>>
    "AbstractRepresentation" --> "1" "StratigraphicUnitInterpretation" : "InterpretationID"
    "StratigraphicUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "StratigraphicUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "StratigraphicUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
    "StratigraphicUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
-   "StratigraphicUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "LocalRockVolumeFeatureID"
+   "StratigraphicUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    class "TimeSeries" <<work-product-component>>
    "AbstractRepresentation" --> "1" "TimeSeries" : "TimeSeriesID"
    "TimeSeries" *-- "1" "AbstractWPCGroupType" : "allOf"

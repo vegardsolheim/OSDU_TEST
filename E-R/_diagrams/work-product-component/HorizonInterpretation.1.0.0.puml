@@ -108,17 +108,16 @@ class "HorizonInterpretation" <<work-product-component>>
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
    abstract class "AbstractInterpretation" <<abstract>>
+   "HorizonInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "HorizonInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "HorizonInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
    class "LocalBoundaryFeature" <<work-product-component>>
-   "AbstractInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
+   "HorizonInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
    "LocalBoundaryFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
    "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "BoundaryFeature" <<master-data>>
    "LocalBoundaryFeature" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
    "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
-   "HorizonInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "HorizonInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   "HorizonInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
-   "HorizonInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

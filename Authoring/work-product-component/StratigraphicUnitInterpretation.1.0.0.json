@@ -27,7 +27,7 @@
     {
       "type": "object",
       "properties": {
-        "LocalRockVolumeFeatureID": {
+        "FeatureID": {
           "type": "string",
           "title": "Local Rock Volume Feature ID",
           "description": "The reference to a local rock volume feature, wto which this interpretation is associated.",

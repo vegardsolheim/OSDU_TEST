@@ -42,7 +42,7 @@ A set of picks related to seismic processing geometry which define a surface.  T
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of SeismicHorizon Data Properties, Section AbstractCommonResources
+## 2. Table of SeismicHorizon Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ A set of picks related to seismic processing geometry which define a surface.  T
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of SeismicHorizon Data Properties, Section AbstractWPCGroupType
+## 3. Table of SeismicHorizon Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -67,7 +67,7 @@ A set of picks related to seismic processing geometry which define a surface.  T
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of SeismicHorizon Data Properties, Section AbstractWorkProductComponent
+## 4. Table of SeismicHorizon Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -125,7 +125,7 @@ A set of picks related to seismic processing geometry which define a surface.  T
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of SeismicHorizon Data Properties, Section IndividualProperties
+## 5. Table of SeismicHorizon Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -164,7 +164,7 @@ A set of picks related to seismic processing geometry which define a surface.  T
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 5. Table of SeismicHorizon Data Properties, Section ExtensionProperties
+## 6. Table of SeismicHorizon Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

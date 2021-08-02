@@ -42,7 +42,7 @@ A collection of work product components such as might be produced by a business 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of WorkProduct Data Properties, Section AbstractCommonResources
+## 2. Table of WorkProduct Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ A collection of work product components such as might be produced by a business 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of WorkProduct Data Properties, Section IndividualProperties
+## 3. Table of WorkProduct Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -98,7 +98,7 @@ A collection of work product components such as might be produced by a business 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of WorkProduct Data Properties, Section ExtensionProperties
+## 4. Table of WorkProduct Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

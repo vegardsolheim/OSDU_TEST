@@ -892,13 +892,6 @@
         "targetEntity": "DomainType",
         "targetGroup": "reference-data",
         "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "FeatureID",
-        "targetEntity": "LocalBoundaryFeature",
-        "targetGroup": "work-product-component",
-        "type": "relation"
       }
     ]
   },
@@ -4091,7 +4084,7 @@
       {
         "cardinality": "1",
         "name": "FeatureID",
-        "targetEntity": "LocalRockVolumeFeature",
+        "targetEntity": "LocalBoundaryFeature",
         "targetGroup": "work-product-component",
         "type": "relation"
       }
@@ -4144,7 +4137,7 @@
       },
       {
         "cardinality": "1",
-        "name": "LocalRockVolumeFeatureID",
+        "name": "FeatureID",
         "targetEntity": "LocalRockVolumeFeature",
         "targetGroup": "work-product-component",
         "type": "relation"
@@ -6366,7 +6359,7 @@
       },
       {
         "cardinality": "1",
-        "name": "LocalRockVolumeFeatureID",
+        "name": "FeatureID",
         "targetEntity": "LocalRockVolumeFeature",
         "targetGroup": "work-product-component",
         "type": "relation"
@@ -7538,7 +7531,7 @@
       },
       {
         "cardinality": "1",
-        "name": "LocalRockVolumeFeatureID",
+        "name": "FeatureID",
         "targetEntity": "LocalRockVolumeFeature",
         "targetGroup": "work-product-component",
         "type": "relation"
@@ -7668,6 +7661,13 @@
         "name": "TectonicSettingTypeID",
         "targetEntity": "TectonicSettingType",
         "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "LocalModelFeature",
+        "targetGroup": "work-product-component",
         "type": "relation"
       }
     ]

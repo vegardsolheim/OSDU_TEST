@@ -168,6 +168,19 @@
               "type": "string",
               "title": "Basin Name",
               "description": "Name of the sedimentary basin the structural model belongs to"
+            },
+            "FeatureID": {
+              "type": "string",
+              "title": "Local Model Feature ID",
+              "description": "The local model feature this interpretation belongs to",
+              "format": "uri-reference",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalModelFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "work-product-component",
+                  "EntityType": "LocalModelFeature"
+                }
+              ]
             }
           },
           "required": [

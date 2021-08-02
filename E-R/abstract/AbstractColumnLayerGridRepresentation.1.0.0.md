@@ -28,7 +28,7 @@ The group of elements which all colum layer grids (ijk or unstructured) contain
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of AbstractColumnLayerGridRepresentation Data Properties, Section AbstractGridRepresentation
+## 2. Table of AbstractColumnLayerGridRepresentation Data Properties, Section AbstractGridRepresentation
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -45,7 +45,7 @@ The group of elements which all colum layer grids (ijk or unstructured) contain
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of AbstractColumnLayerGridRepresentation Data Properties, Section AbstractColumnLayerGridRepresentation
+## 3. Table of AbstractColumnLayerGridRepresentation Data Properties, Section AbstractColumnLayerGridRepresentation
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -41,7 +41,7 @@ Object that describes the actual planning status of an object - such as Tubular 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of ActualIndicatorType Data Properties, Section AbstractCommonResources
+## 2. Table of ActualIndicatorType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Object that describes the actual planning status of an object - such as Tubular 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of ActualIndicatorType Data Properties, Section AbstractReferenceType
+## 3. Table of ActualIndicatorType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Object that describes the actual planning status of an object - such as Tubular 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of ActualIndicatorType Data Properties, Section ExtensionProperties
+## 4. Table of ActualIndicatorType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

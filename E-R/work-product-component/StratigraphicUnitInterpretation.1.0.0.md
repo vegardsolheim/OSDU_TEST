@@ -42,7 +42,7 @@ One of potentially many boundary interpretations as a single consistent descript
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractCommonResources
+## 2. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ One of potentially many boundary interpretations as a single consistent descript
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractWPCGroupType
+## 3. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -67,7 +67,7 @@ One of potentially many boundary interpretations as a single consistent descript
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractWorkProductComponent
+## 4. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -125,7 +125,7 @@ One of potentially many boundary interpretations as a single consistent descript
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractGeologicUnitInterpretation
+## 5. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractGeologicUnitInterpretation
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -137,26 +137,26 @@ One of potentially many boundary interpretations as a single consistent descript
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 5. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractInterpretation
+## 6. Table of StratigraphicUnitInterpretation Data Properties, Section AbstractInterpretation
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)_|_object_|_optional_|_AbstractInterpretation_|_The group of properties shared by different kinds of interpretations_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.OlderPossibleAge|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|integer|optional|OlderPossibleAge|Represents the older possible age for the horizon deposition. Expressed in Geological time, and value muse be positive.|(No pattern)|(No format)|UOM:geologic time|(No indexing hint)|(Not derived)|(No natural key)|100000000|
 |data.YoungerPossibleAge|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|integer|optional|YoungerPossibleAge|Represents the younger possible age for the horizon deposition. Expressed in Geological time, and value muse be positive.|(No pattern)|(No format)|UOM:geologic time|(No indexing hint)|(Not derived)|(No natural key)|80000000|
-|data.DomainTypeID &rarr; [DomainType](../reference-data/DomainType.1.0.0.md)|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|string|optional|DomainTypeID|Describes the domain of the horizon interpretation: Depth, Time, Mixed|<code>^[\w\-\.]+:reference-data\-\-DomainType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DomainType](../reference-data/DomainType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.FeatureID &rarr; [LocalBoundaryFeature](LocalBoundaryFeature.1.0.0.md)|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|string|optional|FeatureID|Reference to the Feature the Interpretation refers to|<code>^[\w\-\.]+:work-product-component\-\-LocalBoundaryFeature:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LocalBoundaryFeature](LocalBoundaryFeature.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DomainTypeID &rarr; [DomainType](../reference-data/DomainType.1.0.0.md)|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|string|optional|DomainTypeID|Describes the domain of the horizon interpretation: Depth, Time, Mixed|<code>^[\w\-\.]+:reference-data\-\-DomainType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DomainType](../reference-data/DomainType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--DomainType:Time:|
+|data.FeatureID &rarr; [LocalRockVolumeFeature](LocalRockVolumeFeature.1.0.0.md)|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|string|optional|FeatureID|Reference to the Feature the Interpretation refers to. The actual type of the target is specified in the specialisation, i.e. the type, which includes this schema fragment.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FeatureName|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|string|optional|FeatureName|Name of the feature the Interpretation refers to|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 6. Table of StratigraphicUnitInterpretation Data Properties, Section IndividualProperties
+## 7. Table of StratigraphicUnitInterpretation Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.LocalRockVolumeFeatureID &rarr; [LocalRockVolumeFeature](LocalRockVolumeFeature.1.0.0.md)| |string|optional|Local Rock Volume Feature ID|The reference to a local rock volume feature, wto which this interpretation is associated.|<code>^[\w\-\.]+:work-product-component\-\-LocalRockVolumeFeature:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LocalRockVolumeFeature](LocalRockVolumeFeature.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.FeatureID &rarr; [LocalRockVolumeFeature](LocalRockVolumeFeature.1.0.0.md)| |string|optional|Local Rock Volume Feature ID|The reference to a local rock volume feature, wto which this interpretation is associated.|<code>^[\w\-\.]+:work-product-component\-\-LocalRockVolumeFeature:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LocalRockVolumeFeature](LocalRockVolumeFeature.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DepositionGeometryTypeID &rarr; [DepositionGeometryType](../reference-data/DepositionGeometryType.1.0.0.md)| |string|optional|Deposition Geometry Type ID|The reference to the deposition geometry type (Energistics RESQML DepositionMode) of this StratigraphicUnitInterpretation. RESQML BUSINESS RULE: The deposition mode for a geological unit MUST be consistent with the boundary relations of a genetic boundary. If it is not, then the boundary relation declaration is retained.|<code>^[\w\-\.]+:reference-data\-\-DepositionGeometryType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DepositionGeometryType](../reference-data/DepositionGeometryType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StratigraphicUnitTypeID &rarr; [StratigraphicUnitType](../reference-data/StratigraphicUnitType.1.0.0.md)| |string|optional|Stratigraphic Unit Type ID|The reference to the stratigraphic unit type (Energistics RESQML StratigraphicUnitKind) for this StratigraphicUnitInterpretation.|<code>^[\w\-\.]+:reference-data\-\-StratigraphicUnitType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StratigraphicUnitType](../reference-data/StratigraphicUnitType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.MinimumThickness| |number|optional|Minimum Thickness|The minimum thickness of the StratigraphicUnitInterpretation.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -165,7 +165,7 @@ One of potentially many boundary interpretations as a single consistent descript
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 7. Table of StratigraphicUnitInterpretation Data Properties, Section ExtensionProperties
+## 8. Table of StratigraphicUnitInterpretation Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

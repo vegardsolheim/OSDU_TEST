@@ -109,19 +109,12 @@ class "GeobodyInterpretation" <<work-product-component>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
    abstract class "AbstractGeologicUnitInterpretation" <<abstract>>
    abstract class "AbstractInterpretation" <<abstract>>
-   class "LocalBoundaryFeature" <<work-product-component>>
-   "AbstractInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
-   "LocalBoundaryFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "BoundaryFeature" <<master-data>>
-   "LocalBoundaryFeature" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
-   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
    "GeobodyInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "GeobodyInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "GeobodyInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
    "GeobodyInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
    class "LocalRockVolumeFeature" <<work-product-component>>
-   "GeobodyInterpretation" --> "1" "LocalRockVolumeFeature" : "LocalRockVolumeFeatureID"
+   "GeobodyInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    "LocalRockVolumeFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
    "LocalRockVolumeFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "RockVolumeFeature" <<master-data>>

@@ -41,7 +41,7 @@ A File type carrying compression and vector header mapping information.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of File.CompressedVectorHeaders Data Properties, Section AbstractCommonResources
+## 2. Table of File.CompressedVectorHeaders Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ A File type carrying compression and vector header mapping information.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of File.CompressedVectorHeaders Data Properties, Section AbstractDataset
+## 3. Table of File.CompressedVectorHeaders Data Properties, Section AbstractDataset
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -67,7 +67,7 @@ A File type carrying compression and vector header mapping information.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of File.CompressedVectorHeaders Data Properties, Section AbstractFile
+## 4. Table of File.CompressedVectorHeaders Data Properties, Section AbstractFile
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -90,7 +90,7 @@ A File type carrying compression and vector header mapping information.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of File.CompressedVectorHeaders Data Properties, Section AbstractCompressionInfo
+## 5. Table of File.CompressedVectorHeaders Data Properties, Section AbstractCompressionInfo
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -102,7 +102,7 @@ A File type carrying compression and vector header mapping information.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 5. Table of File.CompressedVectorHeaders Data Properties, Section AbstractVectorHeaderMapping
+## 6. Table of File.CompressedVectorHeaders Data Properties, Section AbstractVectorHeaderMapping
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -119,7 +119,7 @@ A File type carrying compression and vector header mapping information.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 6. Table of File.CompressedVectorHeaders Data Properties, Section IndividualProperties
+## 7. Table of File.CompressedVectorHeaders Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -128,7 +128,7 @@ A File type carrying compression and vector header mapping information.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 7. Table of File.CompressedVectorHeaders Data Properties, Section ExtensionProperties
+## 8. Table of File.CompressedVectorHeaders Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

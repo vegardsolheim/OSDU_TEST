@@ -41,7 +41,7 @@ A volume of rock that is identified based on some specific attribute, like its m
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of LocalRockVolumeFeature Data Properties, Section AbstractCommonResources
+## 2. Table of LocalRockVolumeFeature Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ A volume of rock that is identified based on some specific attribute, like its m
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of LocalRockVolumeFeature Data Properties, Section AbstractWPCGroupType
+## 3. Table of LocalRockVolumeFeature Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -66,7 +66,7 @@ A volume of rock that is identified based on some specific attribute, like its m
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of LocalRockVolumeFeature Data Properties, Section AbstractWorkProductComponent
+## 4. Table of LocalRockVolumeFeature Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -124,7 +124,7 @@ A volume of rock that is identified based on some specific attribute, like its m
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of LocalRockVolumeFeature Data Properties, Section IndividualProperties
+## 5. Table of LocalRockVolumeFeature Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -134,7 +134,7 @@ A volume of rock that is identified based on some specific attribute, like its m
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 5. Table of LocalRockVolumeFeature Data Properties, Section ExtensionProperties
+## 6. Table of LocalRockVolumeFeature Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -150,11 +150,10 @@ A volume of rock that is identified based on some specific attribute, like its m
 | Referred to by | [AbstractGridRepresentation.1.0.0](../abstract/AbstractGridRepresentation.1.0.0.md) | StratigraphicOrganizationInterpretationID | one |
 | Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
-| Referred to by | [GeobodyBoundaryInterpretation.1.0.0](GeobodyBoundaryInterpretation.1.0.0.md) | FeatureID | one |
-| Referred to by | [GeobodyInterpretation.1.0.0](GeobodyInterpretation.1.0.0.md) | LocalRockVolumeFeatureID | one |
+| Referred to by | [GeobodyInterpretation.1.0.0](GeobodyInterpretation.1.0.0.md) | FeatureID | one |
 | Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |
-| Referred to by | [RockFluidUnitInterpretation.1.0.0](RockFluidUnitInterpretation.1.0.0.md) | LocalRockVolumeFeatureID | one |
-| Referred to by | [StratigraphicUnitInterpretation.1.0.0](StratigraphicUnitInterpretation.1.0.0.md) | LocalRockVolumeFeatureID | one |
+| Referred to by | [RockFluidUnitInterpretation.1.0.0](RockFluidUnitInterpretation.1.0.0.md) | FeatureID | one |
+| Referred to by | [StratigraphicUnitInterpretation.1.0.0](StratigraphicUnitInterpretation.1.0.0.md) | FeatureID | one |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) |
  

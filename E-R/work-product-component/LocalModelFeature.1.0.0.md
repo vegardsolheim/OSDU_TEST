@@ -41,7 +41,7 @@ A LocalModelFeature is an explicit description of the relationships between geol
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of LocalModelFeature Data Properties, Section AbstractCommonResources
+## 2. Table of LocalModelFeature Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ A LocalModelFeature is an explicit description of the relationships between geol
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of LocalModelFeature Data Properties, Section AbstractWPCGroupType
+## 3. Table of LocalModelFeature Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -66,7 +66,7 @@ A LocalModelFeature is an explicit description of the relationships between geol
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of LocalModelFeature Data Properties, Section AbstractWorkProductComponent
+## 4. Table of LocalModelFeature Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -124,7 +124,7 @@ A LocalModelFeature is an explicit description of the relationships between geol
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of LocalModelFeature Data Properties, Section IndividualProperties
+## 5. Table of LocalModelFeature Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -134,7 +134,7 @@ A LocalModelFeature is an explicit description of the relationships between geol
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 5. Table of LocalModelFeature Data Properties, Section ExtensionProperties
+## 6. Table of LocalModelFeature Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -152,6 +152,7 @@ A LocalModelFeature is an explicit description of the relationships between geol
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |
 | Referred to by | [RockFluidOrganizationInterpretation.1.0.0](RockFluidOrganizationInterpretation.1.0.0.md) | FeatureID | one |
+| Referred to by | [StructuralOrganizationInterpretation.1.0.0](StructuralOrganizationInterpretation.1.0.0.md) | FeatureID | one |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) |
  

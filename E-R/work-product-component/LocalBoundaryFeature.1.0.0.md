@@ -41,7 +41,7 @@ An interface between two geological objects, such as horizons and faults in the 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of LocalBoundaryFeature Data Properties, Section AbstractCommonResources
+## 2. Table of LocalBoundaryFeature Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ An interface between two geological objects, such as horizons and faults in the 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of LocalBoundaryFeature Data Properties, Section AbstractWPCGroupType
+## 3. Table of LocalBoundaryFeature Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -66,7 +66,7 @@ An interface between two geological objects, such as horizons and faults in the 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of LocalBoundaryFeature Data Properties, Section AbstractWorkProductComponent
+## 4. Table of LocalBoundaryFeature Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -124,7 +124,7 @@ An interface between two geological objects, such as horizons and faults in the 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of LocalBoundaryFeature Data Properties, Section IndividualProperties
+## 5. Table of LocalBoundaryFeature Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -134,7 +134,7 @@ An interface between two geological objects, such as horizons and faults in the 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 5. Table of LocalBoundaryFeature Data Properties, Section ExtensionProperties
+## 6. Table of LocalBoundaryFeature Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -148,10 +148,10 @@ An interface between two geological objects, such as horizons and faults in the 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractGridRepresentation.1.0.0](../abstract/AbstractGridRepresentation.1.0.0.md) | StratigraphicOrganizationInterpretationID | one |
-| Referred to by | [AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md) | FeatureID | one |
 | Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [FaultInterpretation.1.0.0](FaultInterpretation.1.0.0.md) | FeatureID | one |
+| Referred to by | [GeobodyBoundaryInterpretation.1.0.0](GeobodyBoundaryInterpretation.1.0.0.md) | FeatureID | one |
 | Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |
 | Referred to by | [HorizonInterpretation.1.0.0](HorizonInterpretation.1.0.0.md) | FeatureID | one |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) |

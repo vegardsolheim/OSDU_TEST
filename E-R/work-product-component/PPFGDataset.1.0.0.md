@@ -41,7 +41,7 @@ Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predict
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of PPFGDataset Data Properties, Section AbstractCommonResources
+## 2. Table of PPFGDataset Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predict
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of PPFGDataset Data Properties, Section AbstractWPCGroupType
+## 3. Table of PPFGDataset Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -66,7 +66,7 @@ Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predict
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of PPFGDataset Data Properties, Section AbstractWorkProductComponent
+## 4. Table of PPFGDataset Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -124,7 +124,7 @@ Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predict
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of PPFGDataset Data Properties, Section IndividualProperties
+## 5. Table of PPFGDataset Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -169,7 +169,7 @@ Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predict
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 5. Table of PPFGDataset Data Properties, Section ExtensionProperties
+## 6. Table of PPFGDataset Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

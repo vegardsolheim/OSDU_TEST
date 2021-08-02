@@ -108,13 +108,6 @@ class "StructuralOrganizationInterpretation" <<work-product-component>>
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
    abstract class "AbstractInterpretation" <<abstract>>
-   class "LocalBoundaryFeature" <<work-product-component>>
-   "AbstractInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
-   "LocalBoundaryFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "BoundaryFeature" <<master-data>>
-   "LocalBoundaryFeature" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
-   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
    "StructuralOrganizationInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "StructuralOrganizationInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "StructuralOrganizationInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
@@ -123,24 +116,31 @@ class "StructuralOrganizationInterpretation" <<work-product-component>>
    "HorizonInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "HorizonInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "HorizonInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   class "LocalBoundaryFeature" <<work-product-component>>
    "HorizonInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
+   "LocalBoundaryFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "BoundaryFeature" <<master-data>>
+   "LocalBoundaryFeature" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
+   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
    class "GeobodyBoundaryInterpretation" <<work-product-component>>
    "StructuralOrganizationInterpretation" --> "*" "GeobodyBoundaryInterpretation" : "FaultInterpretationIDs[]"
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
-   class "LocalRockVolumeFeature" <<work-product-component>>
-   "GeobodyBoundaryInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
-   "LocalRockVolumeFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "LocalRockVolumeFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "RockVolumeFeature" <<master-data>>
-   "LocalRockVolumeFeature" --> "1" "RockVolumeFeature" : "RockVolumeFeatureID"
-   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
+   "GeobodyBoundaryInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
    class "FaultInterpretation" <<work-product-component>>
    "StructuralOrganizationInterpretation" --> "*" "FaultInterpretation" : "GeobodyBoundaryInterpretationIDs[]"
    "FaultInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "FaultInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "FaultInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
+   class "LocalModelFeature" <<work-product-component>>
+   "StructuralOrganizationInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
+   "LocalModelFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalModelFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "ModelFeature" <<master-data>>
+   "LocalModelFeature" --> "1" "ModelFeature" : "ModelFeatureID"
+   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>
