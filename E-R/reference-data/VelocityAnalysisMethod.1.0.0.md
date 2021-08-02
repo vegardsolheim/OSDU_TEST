@@ -14,7 +14,7 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of VelocityAnalysisMethod System Properties (Version 1.0.0)
+## 1. Table of VelocityAnalysisMethod System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of VelocityAnalysisMethod Data Properties, Section AbstractCommonResources
+## 1. Table of VelocityAnalysisMethod Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of VelocityAnalysisMethod Data Properties, Section AbstractReferenceType
+## 2. Table of VelocityAnalysisMethod Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of VelocityAnalysisMethod Data Properties, Section ExtensionProperties
+## 3. Table of VelocityAnalysisMethod Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

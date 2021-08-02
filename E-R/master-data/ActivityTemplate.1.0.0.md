@@ -15,7 +15,7 @@ Description of one type of activity.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ActivityTemplate System Properties (Version 1.0.0)
+## 1. Table of ActivityTemplate System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ Description of one type of activity.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ActivityTemplate Data Properties, Section AbstractCommonResources
+## 1. Table of ActivityTemplate Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ Description of one type of activity.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ActivityTemplate Data Properties, Section AbstractMaster
+## 2. Table of ActivityTemplate Data Properties, Section AbstractMaster
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -94,7 +94,7 @@ Description of one type of activity.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ActivityTemplate Data Properties, Section IndividualProperties
+## 3. Table of ActivityTemplate Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -133,7 +133,7 @@ Description of one type of activity.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ActivityTemplate Data Properties, Section ExtensionProperties
+## 4. Table of ActivityTemplate Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

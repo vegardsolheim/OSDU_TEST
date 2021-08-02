@@ -16,7 +16,7 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of CoordinateTransformation System Properties (Version 1.0.0)
+## 1. Table of CoordinateTransformation System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -43,7 +43,7 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of CoordinateTransformation Data Properties, Section AbstractCommonResources
+## 1. Table of CoordinateTransformation Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -52,7 +52,7 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of CoordinateTransformation Data Properties, Section AbstractReferenceType
+## 2. Table of CoordinateTransformation Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -75,7 +75,7 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of CoordinateTransformation Data Properties, Section IndividualProperties
+## 3. Table of CoordinateTransformation Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -157,7 +157,7 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of CoordinateTransformation Data Properties, Section ExtensionProperties
+## 4. Table of CoordinateTransformation Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

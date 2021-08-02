@@ -35,15 +35,11 @@ class OsduSchemaComposer(object):
         parser.add_argument('-force', action='store_true',
                             help='Force the re-parsing of all proposal workbooks, independent of timestamps.',
                             default=False)
-        parser.add_argument('-proposal_template', action='store_true',
-                            help='Force the creation of a dummy schema from the Template_Proposal.xlsx. '
-                                 '(Internal use only!)',
-                            default=False)
         arguments = parser.parse_args()
         # create schema properties independent of review state?
         Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION = arguments.speculative
         self.spell = OsduSpellChecker()
-        ExcelProposalParser(self.spell, arguments.force, arguments.proposal_template)
+        ExcelProposalParser(self.spell, arguments.force)
         self.assert_file_name_uniqueness()
         self.entity_dependencies = dict()
         self.example_matches = self.__get_fixed_example_matches()

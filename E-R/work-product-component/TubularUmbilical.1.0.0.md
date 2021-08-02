@@ -15,7 +15,7 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of TubularUmbilical System Properties (Version 1.0.0)
+## 1. Table of TubularUmbilical System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TubularUmbilical Data Properties, Section AbstractCommonResources
+## 1. Table of TubularUmbilical Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TubularUmbilical Data Properties, Section AbstractWPCGroupType
+## 2. Table of TubularUmbilical Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -67,7 +67,7 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TubularUmbilical Data Properties, Section AbstractWorkProductComponent
+## 3. Table of TubularUmbilical Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -125,7 +125,7 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TubularUmbilical Data Properties, Section IndividualProperties
+## 4. Table of TubularUmbilical Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -143,7 +143,7 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TubularUmbilical Data Properties, Section ExtensionProperties
+## 5. Table of TubularUmbilical Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

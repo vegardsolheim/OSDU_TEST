@@ -2,7 +2,7 @@ import os
 import copy
 import json
 import openpyxl
-from typing import Union
+from typing import Union, Tuple
 
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
@@ -16,8 +16,7 @@ from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelati
 
 class ExcelProposalParser(object):
 
-    def __init__(self, spell_checker: OsduSpellChecker, parse_all=False, proposal_template=False):
-        self.do_template = proposal_template
+    def __init__(self, spell_checker: OsduSpellChecker, parse_all=False):
         self.spell = spell_checker
         self.parse_all = parse_all
         self.current_workbook = ''
@@ -537,7 +536,28 @@ class ProposalRecord(object):
             prp_dict[Constants.ITEMS] = {}
             self.create_pattern_or_dollar_ref(schema=prp_dict[Constants.ITEMS])
             if len(prp_dict[Constants.ITEMS]) == 0:
-                prp_dict[Constants.ITEMS] = {Constants.TYPE: self.format}
+                typ, item = self.__item_type_and_item_from_format(self.format)
+                if item is not None:
+                    prp_dict[Constants.ITEMS] = {Constants.TYPE: typ, Constants.ITEMS: item}
+                else:
+                    prp_dict[Constants.ITEMS] = {Constants.TYPE: self.format}
+
+    @staticmethod
+    def __item_type_and_item_from_format(format_str: str) -> Tuple[str, Union[dict, None]]:
+        # This supports nested array(array(type)) which is not supported by the Proposal workbooks yet.
+        if format_str in ProposalConstants.PRIMITIVES:
+            return format_str, None
+        elif format_str.startswith(Constants.ARRAY):
+            typ = Constants.ARRAY
+            item_typ = format_str[format_str.find("(")+1:format_str.rfind(")")]
+            item_typ, item_schema = ProposalRecord.__item_type_and_item_from_format(item_typ)
+            if item_schema is not None:
+                item = {Constants.TYPE: item_typ, Constants.ITEMS: item_schema}
+            else:
+                item = {Constants.TYPE: item_typ}
+            return typ, item
+        else:
+            return format_str, None
 
     def __add_nested_structure(self, excel_proposal_parser: ExcelProposalParser, prp_dict: dict, is_all_of=False):
         target = prp_dict
