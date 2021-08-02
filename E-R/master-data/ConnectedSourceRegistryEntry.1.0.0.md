@@ -14,7 +14,7 @@ System-level object containing business and technical metadata for an external O
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ConnectedSourceRegistryEntry System Properties (Version 1.0.0)
+## 1. Table of ConnectedSourceRegistryEntry System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ System-level object containing business and technical metadata for an external O
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ConnectedSourceRegistryEntry Data Properties, Section AbstractCommonResources
+## 1. Table of ConnectedSourceRegistryEntry Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ System-level object containing business and technical metadata for an external O
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ConnectedSourceRegistryEntry Data Properties, Section AbstractMaster
+## 2. Table of ConnectedSourceRegistryEntry Data Properties, Section AbstractMaster
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -93,7 +93,7 @@ System-level object containing business and technical metadata for an external O
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ConnectedSourceRegistryEntry Data Properties, Section IndividualProperties
+## 3. Table of ConnectedSourceRegistryEntry Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -123,7 +123,7 @@ System-level object containing business and technical metadata for an external O
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ConnectedSourceRegistryEntry Data Properties, Section ExtensionProperties
+## 4. Table of ConnectedSourceRegistryEntry Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

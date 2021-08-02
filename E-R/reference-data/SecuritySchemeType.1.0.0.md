@@ -15,7 +15,7 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of SecuritySchemeType System Properties (Version 1.0.0)
+## 1. Table of SecuritySchemeType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SecuritySchemeType Data Properties, Section AbstractCommonResources
+## 1. Table of SecuritySchemeType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SecuritySchemeType Data Properties, Section AbstractReferenceType
+## 2. Table of SecuritySchemeType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -74,7 +74,7 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SecuritySchemeType Data Properties, Section IndividualProperties
+## 3. Table of SecuritySchemeType Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -83,7 +83,7 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SecuritySchemeType Data Properties, Section ExtensionProperties
+## 4. Table of SecuritySchemeType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -100,8 +100,8 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
 
 |`id` with prefix `namespace:reference-data--SecuritySchemeType:`|Name|Description|Code|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|Bearer|Bearer Token|Requests are authorized using an access key, such as a JSON Web Token (JWT).|Bearer|OSDU|Workbook Authoring/SecuritySchemeType.1.0.0.xlsx; commit SHA No SHA yet.|
-|OAuth2|OAuth 2.0|Requests are authorized using open, industry-standard OAuth 2.0 authorization flows.|OAuth2|OSDU|Workbook Authoring/SecuritySchemeType.1.0.0.xlsx; commit SHA No SHA yet.|
+|Bearer|Bearer Token|Requests are authorized using an access key, such as a JSON Web Token (JWT).|Bearer|OSDU|Workbook Authoring/SecuritySchemeType.1.0.0.xlsx; commit SHA 1688df5c.|
+|OAuth2|OAuth 2.0|Requests are authorized using open, industry-standard OAuth 2.0 authorization flows.|OAuth2|OSDU|Workbook Authoring/SecuritySchemeType.1.0.0.xlsx; commit SHA 1688df5c.|
 
 
  
