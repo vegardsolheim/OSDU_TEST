@@ -39,7 +39,7 @@ An auto-generated placeholder schema representing work-product group-type record
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of GenericWorkProduct Data Properties, Section AbstractCommonResources
+## 2. Table of GenericWorkProduct Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -48,7 +48,7 @@ An auto-generated placeholder schema representing work-product group-type record
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of GenericWorkProduct Data Properties, Section WorkProduct
+## 3. Table of GenericWorkProduct Data Properties, Section WorkProduct
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

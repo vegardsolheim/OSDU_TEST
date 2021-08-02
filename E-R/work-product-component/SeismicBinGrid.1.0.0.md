@@ -41,7 +41,7 @@ A representation of the surface positions for each subsurface node in a set of p
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of SeismicBinGrid Data Properties, Section AbstractCommonResources
+## 2. Table of SeismicBinGrid Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ A representation of the surface positions for each subsurface node in a set of p
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of SeismicBinGrid Data Properties, Section AbstractWPCGroupType
+## 3. Table of SeismicBinGrid Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -66,7 +66,7 @@ A representation of the surface positions for each subsurface node in a set of p
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of SeismicBinGrid Data Properties, Section AbstractWorkProductComponent
+## 4. Table of SeismicBinGrid Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -124,7 +124,7 @@ A representation of the surface positions for each subsurface node in a set of p
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of SeismicBinGrid Data Properties, Section AbstractBinGrid
+## 5. Table of SeismicBinGrid Data Properties, Section AbstractBinGrid
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -165,7 +165,7 @@ A representation of the surface positions for each subsurface node in a set of p
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 5. Table of SeismicBinGrid Data Properties, Section ExtensionProperties
+## 6. Table of SeismicBinGrid Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -178,9 +178,9 @@ A representation of the surface positions for each subsurface node in a set of p
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [FaultSystem.1.0.0](FaultSystem.1.0.0.md) | BinGridID | one |
+| Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [Seismic3DInterpretationSet.1.0.0](../master-data/Seismic3DInterpretationSet.1.0.0.md) | SeismicBinGridID | one |
 | Referred to by | [SeismicHorizon.1.0.0](SeismicHorizon.1.0.0.md) | BinGridID | one |
 | Referred to by | [SeismicTraceData.1.0.0](SeismicTraceData.1.0.0.md) | BinGridID | one |
