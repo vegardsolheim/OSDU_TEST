@@ -113,6 +113,7 @@
   "osdu:wks:reference-data--LogCurveMainFamily:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--LogCurveType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--LogType:1.0.0": "DEVELOPMENT",
+  "osdu:wks:reference-data--MarkerPropertyType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--MarkerType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--MaterialType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--OSDUJsonExtensions:1.0.0": "DEVELOPMENT",
@@ -213,6 +214,7 @@
   "osdu:wks:work-product-component--WellLog:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellLog:1.1.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0": "DEVELOPMENT",
+  "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": "DEVELOPMENT",
   "schema-namespace:source-context:entity-type:0.0.0": "DEVELOPMENT"

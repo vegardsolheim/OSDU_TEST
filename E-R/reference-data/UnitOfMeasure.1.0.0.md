@@ -250,6 +250,7 @@ Used to describe the unit of measures.
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves[].CurveUnit | many (as array) |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | Curves[].DepthUnit | many (as array) |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | Curves[].CurveUnit | many (as array) |
+| Referred to by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | AvailableMarkerProperties[].MarkerPropertyUnitID | many (as array) |
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | AvailableTrajectoryStationProperties[].StationPropertyUnitID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
