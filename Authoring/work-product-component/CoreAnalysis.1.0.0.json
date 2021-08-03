@@ -46,7 +46,7 @@
               "type": "string",
               "title": "Core Sample ID",
               "description": "The relationship to the CoreSample to which this core analysis belongs.",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-CoreSample:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-RockSample:[\\w\\-\\.\\:\\%]+:[0-9]*$"
             },
             "CoreIntervalID": {
               "type": "string",

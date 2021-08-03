@@ -1029,6 +1029,22 @@
       }
     ]
   },
+  "AbstractSample.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractSample",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractSample:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "SampleTypeID",
+        "targetEntity": "CoreSampleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractSpatialLocation.1.0.0": {
     "dependencies": [
       "AbstractAnyCrsFeatureCollection.1.0.0",
@@ -2052,7 +2068,7 @@
       {
         "cardinality": "1",
         "name": "CoreSampleID",
-        "targetEntity": "CoreSample",
+        "targetEntity": "RockSample",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -3101,6 +3117,32 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "FluidSample.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractSample.1.0.0"
+    ],
+    "entity_name": "FluidSample",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--FluidSample:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractSample.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -5001,6 +5043,32 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "RockSample.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractSample.1.0.0"
+    ],
+    "entity_name": "RockSample",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--RockSample:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractSample.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
