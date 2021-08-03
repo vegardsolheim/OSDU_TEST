@@ -122,7 +122,7 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md) | GeoTypeID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | ProspectTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

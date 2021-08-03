@@ -68,7 +68,7 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
    1. Added support for a generic collection entity, which can refer to any master-data, reference-data, work-product and/or
       work-product-component group-type member. Collection is not to be confused with the transient 
       [DataCollection](../E-R/data-collection/DataCollection.1.0.0.md). The new entity is documented here:
-      [`osdu:wks:master-data--Collection:1.0.0`](../E-R/master-data/Collection.1.0.0.md).
+      [`osdu:wks:master-data--Collection:1.0.0`](work-product-component/PersistedCollection.1.0.0.md).
    1. The collection purpose or intent is classified by a new reference value type
       [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../E-R/reference-data/CollectionPurpose.1.0.0.md).
 1. **UnitOfMeasureConfiguration** <br>

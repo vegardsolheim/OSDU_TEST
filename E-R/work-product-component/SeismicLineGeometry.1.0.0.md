@@ -180,14 +180,11 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [AbstractGridRepresentation.1.0.0](../abstract/AbstractGridRepresentation.1.0.0.md) | StratigraphicOrganizationInterpretationID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
-| Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [Seismic2DInterpretationSet.1.0.0](../master-data/Seismic2DInterpretationSet.1.0.0.md) | SeismicLineGeometries[].SeismicLineGeometryID | many (as array) |
 | Referred to by | [SeismicHorizon.1.0.0](SeismicHorizon.1.0.0.md) | SeismicLineGeometryIDs[] | many (as array) |
 | Referred to by | [SeismicTraceData.1.0.0](SeismicTraceData.1.0.0.md) | SeismicLineGeometryID | one |
-| Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

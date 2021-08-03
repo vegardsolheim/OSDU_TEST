@@ -123,7 +123,7 @@ A number to express the proximity of a measurement to the true value. (Adapted f
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md) | QuantitativeAccuracyBandID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

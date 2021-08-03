@@ -117,7 +117,7 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | SamplingDomainTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
