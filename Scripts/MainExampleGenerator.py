@@ -106,10 +106,9 @@ class MainExampleGenerator(object):
         if kind is None:
             Logger.log_error_or_warning('Error: kind not found in record.')
             return
-        entity = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
-        paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, entity + '.*')
-        if len(paths) > 0:
-            MainExampleGenerator.__validate_one(paths[0], record)
+        path = MainExampleGenerator.__get_schema_path(kind)
+        if path is not None:
+            MainExampleGenerator.__validate_one(path, record)
         else:
             MainExampleGenerator.__log_resolution_error_for_kind(kind)
 
@@ -176,13 +175,19 @@ class MainExampleGenerator(object):
             MainExampleGenerator.__validate_one(path, record)
 
     @staticmethod
-    def __get_schema_path(kind: str) -> str:
+    def __get_schema_path(kind: str) -> Union[str, None]:
         entity = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
         paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, entity + '.*')
         if len(paths) > 0:
             return paths[0]
         else:
-            exit('Error: kind {} did not resolve into an OSDU canonical kind.'.format(kind))
+            group = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+            entity = Constants.get_generic_entity_name_for_group_type(group) + '*.*'
+            paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, entity)
+            if len(paths) > 0:
+                return paths[0]
+            Logger.log_error_or_warning('Warning: kind {} did not resolve into an OSDU canonical kind.'.format(kind))
+        return None
 
     @staticmethod
     def __extract_entity_name(arguments, kind):

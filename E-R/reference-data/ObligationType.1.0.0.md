@@ -14,7 +14,7 @@ A kind of commitment or duty that in specific scenarios requires a particular co
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ObligationType System Properties (Version 1.0.0)
+## 1. Table of ObligationType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ A kind of commitment or duty that in specific scenarios requires a particular co
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ObligationType Data Properties (Version 1.0.0)
+## 2. Table of ObligationType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of ObligationType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ A kind of commitment or duty that in specific scenarios requires a particular co
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of ObligationType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,32 +84,32 @@ A kind of commitment or duty that in specific scenarios requires a particular co
 
 # Reference Values for ObligationType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|AttributionPublication|
-|-----|-----|-----|-----|-----|
-|Data Confidentiality|A requirement, specified in a data sale or data sharing agreement, or a joint venture agreement, to hold confidential all data obtained pursuant to the agreement.|DataConfidentiality|PPDM Members|-|
-|Data Security|A specified duty to secure the data against unauthorized or unlawful access.|DataSecurity|PPDM Members|-|
-|Data Sharing|A duty, specified in a JOA or other agreement, to share with all parties the data obtained during the life the agreement.|DataSharing|PPDM Members|-|
-|Delete Data|A requirement to destroy all data, obtained through an agreement for data sharing or data subscription, after a specified period of time or other conditions.|DeleteData|PPDM Members|-|
-|Drilling|As set out in an agreement, a requirement to spud or complete a well or wells before a specified date, in specified locations or according to other conditions in the agreement.|Drilling|PPDM Members|-|
-|Export Restriction|A limitation on the quantity of product exported to a specific country or countries by a Government.|ExportRestriction|Wikipedia|https://en.wikipedia.org/wiki/Export_restriction|
-|Financial|Obligations for financial payments and accounting are specified in a Joint Operating Agreement, Lease, Purchase and Sale Agreement or other contract.|Financial|PPDM Members|-|
-|Intended Use of Data|A requirement that data shared or delivered according to the agreement is used only for specified purposes.|IntendedUseOfData|PPDM Members|-|
-|Lease Termination|A requirement to give advance notice to the lessor (permittor) or partners whereby the lessee (permittee) indicates the intention to terminate all or part of the lease.|LeaseTermination|PPDM Members|-|
-|Limitation On Derivatives|A restriction on the use of certain products derived from data obtained through purchase or subscription from a third party.|LimitationOnDerivatives|PPDM Members|-|
-|Offset|An obligation in some leases that requires the holder of the mineral rights, by virtue of the terms of lease, to drill or take some other action on lands that offset [are adjacent to] acreage found to be productive. The lessor usually issues this obligation.|Offset|CAPLA|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
-|Operations Notice|[A requirement to issue advance notice] of a proposed operation by a party in writing (usually the Operator) pursuant to an operating agreement to participate or not in the joint operation. The notice has a date in which responses must be received.|OperationsNotice|CAPLA|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
-|Rental|[Period payments, usually] including royalties, dues, fees, rates or charges other than money... but does not include money payable as the whole or part of a purchase price.|Rental|CAPLA|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
-|Reporting Data|A requirement to submit data to another party to the agreement. The agreement may define the data types, formats, quality, timing of delivery, etc.|ReportingData|PPDM Members|-|
-|Reporting|A requirement to submit interim, periodic or final reports to other parties in an agreement. |Reporting|PPDM Members|-|
-|Returning Data|A requirement to return all data, obtained through an agreement for data sharing or data subscription, after a specified period of time or other conditions.|ReturningData|PPDM Members|-|
-|Royalty|A requirement to pay money to a lessor (government or private) or the holder of a non-working interest. The royalty is based on the value of the produced resource. The rate and payment schedule are set out in an agreement (e.g. lease.)|Royalty|PPDM Members|-|
-|Surrender Notice|An application to the lessor (permittor) whereby the lessee (permittee) indicates the intention to terminate all or part of the lease.|SurrenderNotice|PPDM Members|-|
-|Suspension Notice|Notice given to the lessor that a previously completed well is no longer being produced.|SuspensionNotice|PPDM Members|-|
-|Work Commitment|Activities and/or expenditures specified in an agreement. These are usually associated with start and/or end dates.|WorkCommitment|PPDM Members|-|
+|`id` with prefix `namespace:reference-data--ObligationType:`|Name|Description|Code|AttributionAuthority|Source|AttributionPublication|
+|-----|-----|-----|-----|-----|-----|-----|
+|DataConfidentiality|Data Confidentiality|A requirement, specified in a data sale or data sharing agreement, or a joint venture agreement, to hold confidential all data obtained pursuant to the agreement.|DataConfidentiality|PPDM Members|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|DataSecurity|Data Security|A specified duty to secure the data against unauthorized or unlawful access.|DataSecurity|PPDM Members|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|DataSharing|Data Sharing|A duty, specified in a JOA or other agreement, to share with all parties the data obtained during the life the agreement.|DataSharing|PPDM Members|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|DeleteData|Delete Data|A requirement to destroy all data, obtained through an agreement for data sharing or data subscription, after a specified period of time or other conditions.|DeleteData|PPDM Members|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Drilling|Drilling|As set out in an agreement, a requirement to spud or complete a well or wells before a specified date, in specified locations or according to other conditions in the agreement.|Drilling|PPDM Members|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|ExportRestriction|Export Restriction|A limitation on the quantity of product exported to a specific country or countries by a Government.|ExportRestriction|Wikipedia|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|https://en.wikipedia.org/wiki/Export_restriction|
+|Financial|Financial|Obligations for financial payments and accounting are specified in a Joint Operating Agreement, Lease, Purchase and Sale Agreement or other contract.|Financial|PPDM Members|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|IntendedUseOfData|Intended Use of Data|A requirement that data shared or delivered according to the agreement is used only for specified purposes.|IntendedUseOfData|PPDM Members|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|LeaseTermination|Lease Termination|A requirement to give advance notice to the lessor (permittor) or partners whereby the lessee (permittee) indicates the intention to terminate all or part of the lease.|LeaseTermination|PPDM Members|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|LimitationOnDerivatives|Limitation On Derivatives|A restriction on the use of certain products derived from data obtained through purchase or subscription from a third party.|LimitationOnDerivatives|PPDM Members|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Offset|Offset|An obligation in some leases that requires the holder of the mineral rights, by virtue of the terms of lease, to drill or take some other action on lands that offset [are adjacent to] acreage found to be productive. The lessor usually issues this obligation.|Offset|CAPLA|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
+|OperationsNotice|Operations Notice|[A requirement to issue advance notice] of a proposed operation by a party in writing (usually the Operator) pursuant to an operating agreement to participate or not in the joint operation. The notice has a date in which responses must be received.|OperationsNotice|CAPLA|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
+|Rental|Rental|[Period payments, usually] including royalties, dues, fees, rates or charges other than money... but does not include money payable as the whole or part of a purchase price.|Rental|CAPLA|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
+|ReportingData|Reporting Data|A requirement to submit data to another party to the agreement. The agreement may define the data types, formats, quality, timing of delivery, etc.|ReportingData|PPDM Members|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Reporting|Reporting|A requirement to submit interim, periodic or final reports to other parties in an agreement. |Reporting|PPDM Members|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|ReturningData|Returning Data|A requirement to return all data, obtained through an agreement for data sharing or data subscription, after a specified period of time or other conditions.|ReturningData|PPDM Members|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Royalty|Royalty|A requirement to pay money to a lessor (government or private) or the holder of a non-working interest. The royalty is based on the value of the produced resource. The rate and payment schedule are set out in an agreement (e.g. lease.)|Royalty|PPDM Members|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|SurrenderNotice|Surrender Notice|An application to the lessor (permittor) whereby the lessee (permittee) indicates the intention to terminate all or part of the lease.|SurrenderNotice|PPDM Members|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|SuspensionNotice|Suspension Notice|Notice given to the lessor that a previously completed well is no longer being produced.|SuspensionNotice|PPDM Members|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|WorkCommitment|Work Commitment|Activities and/or expenditures specified in an agreement. These are usually associated with start and/or end dates.|WorkCommitment|PPDM Members|Workbook Published/ObligationType.1.0.0.xlsx; commit SHA c1d72417.|-|
 
 
  
@@ -104,7 +120,8 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | Terms.ObligationTypeID | many (as array) |
+| Referred to by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | Terms[].ObligationTypeID | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

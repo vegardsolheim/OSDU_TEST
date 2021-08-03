@@ -15,7 +15,7 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of StandardsOrganisation System Properties (Version 1.0.0)
+## 1. Table of StandardsOrganisation System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,11 +42,19 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of StandardsOrganisation Data Properties (Version 1.0.0)
+## 2. Table of StandardsOrganisation Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of StandardsOrganisation Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -62,6 +70,23 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of StandardsOrganisation Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 5. Table of StandardsOrganisation Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -69,29 +94,29 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
 
 # Reference Values for StandardsOrganisation.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|AliasName|AliasNameTypeID|DefinitionOrganisationID|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|ASTM International|American Society for Testing and Materials|-|-|ASTM International, formerly known as American Society for Testing and Materials, is an international standards organization that develops and publishes voluntary consensus technical standards for a wide range of materials, products, systems, and services. |ASTM|OSDU|-|-|
-|Baker Atlas|150, Dresser Atlas|IndustryCode, IndustryCode|Energistics PWLS 3, Energistics PWLS 3|Baker Atlas (formerly Dresser Atlas)|BakerAtlas|Energistics|PWLS|V3.0|
-|Baker Hughes Inteq|15|IndustryCode|Energistics PWLS 3|Baker Hughes Inteq|BakerHughesInteq|Energistics|PWLS|V3.0|
-|Energistics PWLS 1|-|-|-|Energistics Practical Well Log Standard version 1.0.1, February 27, 2001.|Energistics PWLS 1|Energistics|http://w3.energistics.org/PWLS/pwls_10.htm|1.0.1|
-|Energistics PWLS 2|-|-|-|Energistics Practical Well Log Standard version 2.0, September 30, 2003.|Energistics PWLS 2|Energistics|http://w3.energistics.org/PWLS/pwls_20.htm|2.0|
-|Energistics PWLS 3|-|-|-|Energistics Practical Well Log Standard version 3, February 25, 2021.|Energistics PWLS 3|Energistics|https://www.energistics.org/practical-well-log-standard-v3/|3.0|
-|Energistics RESQML 201|-|-|-|Energistics RESQML Standard version 2.0.1, September 11, 2015.|Energistics RESQML 201|Energistics|https://www.energistics.org/wp-content/uploads/2017/03/RESQML_TECHNICAL_REFERENCE_Guide_v201.pdf|2.0.1|
-|Energistics|-|-|-|Energistics an interprofessional standard-setting body composed of representatives from various Oil &amp; Gas Producers and Services companies aiming to provide standardized format and protocols for Data Exchanges |Energistics|OSDU|-|-|
-|European Petroleum Survey Group|-|-|-|EPSG was a scientific organization with ties to the European petroleum industry consisting of specialists working in applied geodesy, surveying, and cartography related to oil exploration.|EPSG|OSDU|-|-|
-|Halliburton Logging|280|IndustryCode|Energistics PWLS 3|Halliburton Logging|Halliburton|Energistics|PWLS|V3.0|
-|Industry|-|-|-|Used for so-called industry standard aliases.|Industry|OSDU|-|-|
-|International Organization for Standardization|-|-|-|The International Organization for Standardization is an international standard-setting body composed of representatives from various national standards organizations.|ISO|OSDU|-|-|
-|PPDM|-|-|-|The Professional Petroleum Data Management  is an interprofessional standard-setting body composed of representatives from various Oil &amp; Gas Producers and Services companies aiming to provide a unified data model, reference value lists, and standardized data management practices for Oil &amp; Gas activities|PPDM|OSDU|-|-|
-|Schlumberger:LIS|-|-|-|Schlumberger LIS Log Information Standard (1979)|Schlumberger:LIS|Schlumberger|http://w3.energistics.org/LIS/lis-79.pdf|1986|
-|Schlumberger|440|IndustryCode|Energistics PWLS 3|Schlumberger|Schlumberger|Energistics|PWLS|V3.0|
-|The American Petroleum Institute |-|-|-|The American Petroleum Institute (API) is the largest U.S. trade association for the oil and natural gas industry. Its mission is to promote safety across the industry globally and influence public policy in support of a strong, viable U.S. oil and natural gas industry.|API|OSDU|-|-|
-|The International Association of Oil &amp; Gas Producers|-|-|-|The International Association of Oil &amp; Gas Producers (IOGP) is the petroleum industry&#x27;s global forum in which members identify and share best practices to achieve improvements in health, safety, the environment, security, social responsibility, engineering and operations|IOGP|OSDU|-|-|
+|`id` with prefix `namespace:reference-data--StandardsOrganisation:`|Name|Description|Code|AttributionAuthority|Source|AttributionPublication|AttributionRevision|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|API|The American Petroleum Institute |The American Petroleum Institute (API) is the largest U.S. trade association for the oil and natural gas industry. Its mission is to promote safety across the industry globally and influence public policy in support of a strong, viable U.S. oil and natural gas industry.|API|OSDU|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417.|-|-|None|None|None|
+|ASTM|ASTM International|ASTM International, formerly known as American Society for Testing and Materials, is an international standards organization that develops and publishes voluntary consensus technical standards for a wide range of materials, products, systems, and services. |ASTM|OSDU|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417.|-|-|American Society for Testing and Materials|None|None|
+|BakerAtlas|Baker Atlas|Baker Atlas (formerly Dresser Atlas)|BakerAtlas|Energistics|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417.|PWLS|V3.0|150, <br>Dresser Atlas|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:, <br>{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:, <br>{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:|
+|BakerHughesInteq|Baker Hughes Inteq|Baker Hughes Inteq|BakerHughesInteq|Energistics|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417.|PWLS|V3.0|15|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:|
+|EPSG|European Petroleum Survey Group|EPSG was a scientific organization with ties to the European petroleum industry consisting of specialists working in applied geodesy, surveying, and cartography related to oil exploration.|EPSG|OSDU|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417.|-|-|None|None|None|
+|Energistics%20PWLS%201|Energistics PWLS 1|Energistics Practical Well Log Standard version 1.0.1, February 27, 2001.|Energistics PWLS 1|Energistics|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417.|http://w3.energistics.org/PWLS/pwls_10.htm|1.0.1|None|None|None|
+|Energistics%20PWLS%202|Energistics PWLS 2|Energistics Practical Well Log Standard version 2.0, September 30, 2003.|Energistics PWLS 2|Energistics|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417.|http://w3.energistics.org/PWLS/pwls_20.htm|2.0|None|None|None|
+|Energistics%20PWLS%203|Energistics PWLS 3|Energistics Practical Well Log Standard version 3, February 25, 2021.|Energistics PWLS 3|Energistics|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417.|https://www.energistics.org/practical-well-log-standard-v3/|3.0|None|None|None|
+|Energistics%20RESQML%20201|Energistics RESQML 201|Energistics RESQML Standard version 2.0.1, September 11, 2015.|Energistics RESQML 201|Energistics|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417.|https://www.energistics.org/wp-content/uploads/2017/03/RESQML_TECHNICAL_REFERENCE_Guide_v201.pdf|2.0.1|None|None|None|
+|Energistics|Energistics|Energistics an interprofessional standard-setting body composed of representatives from various Oil &amp; Gas Producers and Services companies aiming to provide standardized format and protocols for Data Exchanges |Energistics|OSDU|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417.|-|-|None|None|None|
+|Halliburton|Halliburton Logging|Halliburton Logging|Halliburton|Energistics|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417.|PWLS|V3.0|280|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:|
+|IOGP|The International Association of Oil &amp; Gas Producers|The International Association of Oil &amp; Gas Producers (IOGP) is the petroleum industry&#x27;s global forum in which members identify and share best practices to achieve improvements in health, safety, the environment, security, social responsibility, engineering and operations|IOGP|OSDU|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417.|-|-|None|None|None|
+|ISO|International Organization for Standardization|The International Organization for Standardization is an international standard-setting body composed of representatives from various national standards organizations.|ISO|OSDU|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417.|-|-|None|None|None|
+|Industry|Industry|Used for so-called industry standard aliases.|Industry|OSDU|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417.|-|-|None|None|None|
+|PPDM|PPDM|The Professional Petroleum Data Management  is an interprofessional standard-setting body composed of representatives from various Oil &amp; Gas Producers and Services companies aiming to provide a unified data model, reference value lists, and standardized data management practices for Oil &amp; Gas activities|PPDM|OSDU|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417.|-|-|None|None|None|
+|Schlumberger:LIS|Schlumberger:LIS|Schlumberger LIS Log Information Standard (1979)|Schlumberger:LIS|Schlumberger|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417.|http://w3.energistics.org/LIS/lis-79.pdf|1986|None|None|None|
+|Schlumberger|Schlumberger|Schlumberger|Schlumberger|Energistics|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417.|PWLS|V3.0|440|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:|
 
 
  
@@ -103,6 +128,7 @@ Status: Published
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md) | DefinitionOrganisationID | one |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -14,7 +14,7 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ExistenceKind System Properties (Version 1.0.0)
+## 1. Table of ExistenceKind System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ExistenceKind Data Properties (Version 1.0.0)
+## 2. Table of ExistenceKind Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of ExistenceKind Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of ExistenceKind Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,20 +84,20 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 
 # Reference Values for ExistenceKind.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|Comment|
-|-----|-----|-----|-----|-----|
-|Actual|The data describes a concrete, real implementation currently setup on field.|Actual|OSDU|Proposed for Tubular (Well Delivery Schema)|
-|Inactive|The data described are no longer active.|Inactive|OSDU|-|
-|Marked for Disposal|The data are marked for disposal.|MarkedForDisposal|OSDU|-|
-|Planned|The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed.|Planned|OSDU|Proposed for Tubular (Well Delivery Schema)|
-|Predicted|The data describes a prediction or forecast.|Predicted|OSDU|-|
-|Proposed|The data describes a proposed implementation of object under study and/or analysis, subject to evolve - prior to being planned.|Proposed|OSDU|-|
-|Prototype|The data describes a concrete implementation currently setup on field for TEST purpose.|Prototype|OSDU|Proposed for Tubular (Well Delivery Schema)|
-|Simulated|The data is generated as a result of a simulation.|Simulated|OSDU|-|
+|`id` with prefix `namespace:reference-data--ExistenceKind:`|Name|Description|Code|AttributionAuthority|Comment|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|Actual|Actual|The data describes a concrete, real implementation currently setup on field.|Actual|OSDU|Proposed for Tubular (Well Delivery Schema)|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|
+|Inactive|Inactive|The data described are no longer active.|Inactive|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|
+|MarkedForDisposal|Marked for Disposal|The data are marked for disposal.|MarkedForDisposal|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|
+|Planned|Planned|The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed.|Planned|OSDU|Proposed for Tubular (Well Delivery Schema)|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|
+|Predicted|Predicted|The data describes a prediction or forecast.|Predicted|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|
+|Proposed|Proposed|The data describes a proposed implementation of object under study and/or analysis, subject to evolve - prior to being planned.|Proposed|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|
+|Prototype|Prototype|The data describes a concrete implementation currently setup on field for TEST purpose.|Prototype|OSDU|Proposed for Tubular (Well Delivery Schema)|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|
+|Simulated|Simulated|The data is generated as a result of a simulation.|Simulated|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
@@ -93,6 +109,7 @@ Status: Published
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) | ExistenceKind | one |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -14,7 +14,7 @@ Used to describe the type of materials.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of MaterialType System Properties (Version 1.0.0)
+## 1. Table of MaterialType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ Used to describe the type of materials.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of MaterialType Data Properties (Version 1.0.0)
+## 2. Table of MaterialType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of MaterialType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ Used to describe the type of materials.
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of MaterialType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,60 +84,60 @@ Used to describe the type of materials.
 
 # Reference Values for MaterialType.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|DefinitionOrganisationID|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Action|Comment|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|13Cr1Ni|-|Tubular Component made from &#x27;13Cr1Ni&#x27; based material|13Cr1Ni|OSDU|-|-|-|TubularComponentValue|
-|13CrL80Casing&amp;Tubing|-|Tubular Component made from &#x27;13CrL80Casing&amp;Tubing&#x27; based material|13CrL80Casing&amp;Tubing|OSDU|-|-|-|TubularComponentValue|
-|13Cr|-|Tubular Component made from &#x27;13Cr&#x27; based material|13Cr|OSDU|-|-|-|TubularComponentValue|
-|1515LCDrillCollar|-|Tubular Component made from &#x27;1515LCDrillCollar&#x27; based material|1515LCDrillCollar|OSDU|-|-|-|TubularComponentValue|
-|1515LC|-|Tubular Component made from &#x27;1515LC&#x27; based material|1515LC|OSDU|-|-|-|TubularComponentValue|
-|174PH|-|Tubular Component made from &#x27;174PH&#x27; based material|174PH|OSDU|-|-|-|TubularComponentValue|
-|203522Cr35Ni4Mo|-|Tubular Component made from &#x27;203522Cr35Ni4Mo&#x27; based material|203522Cr35Ni4Mo|OSDU|-|-|-|TubularComponentValue|
-|253525Cr32Ni3Mo|-|Tubular Component made from &#x27;253525Cr32Ni3Mo&#x27; based material|253525Cr32Ni3Mo|OSDU|-|-|-|TubularComponentValue|
-|255025Cr50Ni6Mo|-|Tubular Component made from &#x27;255025Cr50Ni6Mo&#x27; based material|255025Cr50Ni6Mo|OSDU|-|-|-|TubularComponentValue|
-|4140110|-|Tubular Component made from &#x27;4140110&#x27; based material|4140110|OSDU|-|-|-|TubularComponentValue|
-|4140|-|Tubular Component made from &#x27;4140&#x27; based material|4140|OSDU|-|-|-|TubularComponentValue|
-|42Cr4Mo|-|Tubular Component made from &#x27;42Cr4Mo&#x27; based material|42Cr4Mo|OSDU|-|-|-|TubularComponentValue|
-|718|-|Tubular Component made from &#x27;718&#x27; based material|718|OSDU|-|-|-|TubularComponentValue|
-|82521Cr42Ni3Mo|-|Tubular Component made from &#x27;82521Cr42Ni3Mo&#x27; based material|82521Cr42Ni3Mo|OSDU|-|-|-|TubularComponentValue|
-|925|-|Tubular Component made from &#x27;925&#x27; based material|925|OSDU|-|-|-|TubularComponentValue|
-|9Cr1Mo|-|Tubular Component made from &#x27;9Cr1Mo&#x27; based material|9Cr1Mo|OSDU|-|-|-|TubularComponentValue|
-|9CrL80Casing&amp;Tubing|-|Tubular Component made from &#x27;9CrL80Casing&amp;Tubing&#x27; based material|9CrL80Casing&amp;Tubing|OSDU|-|-|-|TubularComponentValue|
-|Alloy25DrillCollar|-|Tubular Component made from &#x27;Alloy25DrillCollar&#x27; based material|Alloy25DrillCollar|OSDU|-|-|-|TubularComponentValue|
-|Alloy2827Cr31Ni4Mo|-|Tubular Component made from &#x27;Alloy2827Cr31Ni4Mo&#x27; based material|Alloy2827Cr31Ni4Mo|OSDU|-|-|-|TubularComponentValue|
-|Brass|-|Tubular Component made from &#x27;Brass&#x27; based material|Brass|OSDU|-|-|-|TubularComponentValue|
-|CRAC27615Cr60Ni16Mo|-|Tubular Component made from &#x27;CRAC27615Cr60Ni16Mo&#x27; based material|CRAC27615Cr60Ni16Mo|OSDU|-|-|-|TubularComponentValue|
-|CS|-|Tubular Component made from &#x27;CS&#x27; based material|CS|OSDU|-|-|-|TubularComponentValue|
-|Condensate|PPDM|The Condensate Product Kind is a natural gas mixture that exists in a gas phase at reservoir conditions but condenses to a liquid phase as the gas temperature drops during production and processing.|Condensate|The Open Group|OSDU Data Platform|Evergreen|Add|Dropped &quot;Gas&quot; prefix from the name|
-|Duplex22Cr5Ni3Mo|-|Tubular Component made from &#x27;Duplex22Cr5Ni3Mo&#x27; based material|Duplex22Cr5Ni3Mo|OSDU|-|-|-|TubularComponentValue|
-|Duplex25Cr7Ni3Mo|-|Tubular Component made from &#x27;Duplex25Cr7Ni3Mo&#x27; based material|Duplex25Cr7Ni3Mo|OSDU|-|-|-|TubularComponentValue|
-|G322Cr50Ni7Mo|-|Tubular Component made from &#x27;G322Cr50Ni7Mo&#x27; based material|G322Cr50Ni7Mo|OSDU|-|-|-|TubularComponentValue|
-|Gas|PPDM|The Gas Product Kind is a hydrocarbon substance that exists as a vapor at reservoir conditions or flashes into a vapor during subsequent processing.|Gas|The Open Group|OSDU Data Platform|Evergreen|Add|-|
-|Monel|-|Tubular Component made from &#x27;Monel&#x27; based material|Monel|OSDU|-|-|-|TubularComponentValue|
-|Nonhydrocarbon Gas|PPDM|The Nonhydrocarbon Gas Product Kind is a non-hydrocarbon substance that exists as a vapor at reservoir conditions or flashes into a vapor during subsequent processing.|NonhydrocarbonGas|The Open Group|OSDU Data Platform|Evergreen|Add|-|
-|Oil|PPDM|The Oil Product Kind is a mixture of hydrocarbon substances that occurs as a liquid at stock tank conditions.|Oil|The Open Group|OSDU Data Platform|Evergreen|Add|-|
-|SST|-|Tubular Component made from &#x27;SST&#x27; based material|SST|OSDU|-|-|-|TubularComponentValue|
-|StainlessSteel|-|Tubular Component made from &#x27;StainlessSteel&#x27; based material|StainlessSteel|OSDU|-|-|-|TubularComponentValue|
-|Steam|PPDM|The Steam Product Kind is water in the gas phase.|Steam|PPDM|Well Status &amp; Classification|v3|Add|Replaced &quot;type&quot; with &quot;kind&quot;|
-|SteelCasing&amp;Tubing|-|Tubular Component made from &#x27;SteelCasing&amp;Tubing&#x27; based material|SteelCasing&amp;Tubing|OSDU|-|-|-|TubularComponentValue|
-|SteelCoiledTubing|-|Tubular Component made from &#x27;SteelCoiledTubing&#x27; based material|SteelCoiledTubing|OSDU|-|-|-|TubularComponentValue|
-|SteelDrillCollar|-|Tubular Component made from &#x27;SteelDrillCollar&#x27; based material|SteelDrillCollar|OSDU|-|-|-|TubularComponentValue|
-|SteelDrillPipe|-|Tubular Component made from &#x27;SteelDrillPipe&#x27; based material|SteelDrillPipe|OSDU|-|-|-|TubularComponentValue|
-|SteelLinePipeASTM|-|Tubular Component made from &#x27;SteelLinePipeASTM&#x27; based material|SteelLinePipeASTM|OSDU|-|-|-|TubularComponentValue|
-|SteelLinePipe|-|Tubular Component made from &#x27;SteelLinePipe&#x27; based material|SteelLinePipe|OSDU|-|-|-|TubularComponentValue|
-|SteelLowAlloySteel|-|Tubular Component made from &#x27;SteelLowAlloySteel&#x27; based material|SteelLowAlloySteel|OSDU|-|-|-|TubularComponentValue|
-|Steel|-|Tubular Component made from &#x27;Steel&#x27; based material|Steel|OSDU|-|-|-|TubularComponentValue|
-|Super13Cr4Ni1Mo|-|Tubular Component made from &#x27;Super13Cr4Ni1Mo&#x27; based material|Super13Cr4Ni1Mo|OSDU|-|-|-|TubularComponentValue|
-|Super13Cr5Ni1Mo|-|Tubular Component made from &#x27;Super13Cr5Ni1Mo&#x27; based material|Super13Cr5Ni1Mo|OSDU|-|-|-|TubularComponentValue|
-|Super13Cr5Ni2Mo|-|Tubular Component made from &#x27;Super13Cr5Ni2Mo&#x27; based material|Super13Cr5Ni2Mo|OSDU|-|-|-|TubularComponentValue|
-|Super13Cr5Ni3Mo|-|Tubular Component made from &#x27;Super13Cr5Ni3Mo&#x27; based material|Super13Cr5Ni3Mo|OSDU|-|-|-|TubularComponentValue|
-|SuperDuplex25Cr7Ni4Mo|-|Tubular Component made from &#x27;SuperDuplex25Cr7Ni4Mo&#x27; based material|SuperDuplex25Cr7Ni4Mo|OSDU|-|-|-|TubularComponentValue|
-|SuperDuplex26Cr6Ni3Mo|-|Tubular Component made from &#x27;SuperDuplex26Cr6Ni3Mo&#x27; based material|SuperDuplex26Cr6Ni3Mo|OSDU|-|-|-|TubularComponentValue|
-|Water|PPDM|The Water Product Kind is a chemical substance of hydrogen and oxygen (H2O). In common usage, water is the liquid phase.|Water|PPDM|Well Status &amp; Classification|v3|Add|Remove last sentence &quot;Water is denser than oil or gas.&quot; Replaced &quot;type&quot; with &quot;kind&quot;|
+|`id` with prefix `namespace:reference-data--MaterialType:`|Name|Description|Code|AttributionAuthority|Comment|Source|NameAlias[].DefinitionOrganisationID|AttributionPublication|AttributionRevision|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|13Cr1Ni|13Cr1Ni|Tubular Component made from &#x27;13Cr1Ni&#x27; based material|13Cr1Ni|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|13CrL80Casing%26Tubing|13CrL80Casing&amp;Tubing|Tubular Component made from &#x27;13CrL80Casing&amp;Tubing&#x27; based material|13CrL80Casing&amp;Tubing|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|13Cr|13Cr|Tubular Component made from &#x27;13Cr&#x27; based material|13Cr|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|1515LCDrillCollar|1515LCDrillCollar|Tubular Component made from &#x27;1515LCDrillCollar&#x27; based material|1515LCDrillCollar|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|1515LC|1515LC|Tubular Component made from &#x27;1515LC&#x27; based material|1515LC|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|174PH|174PH|Tubular Component made from &#x27;174PH&#x27; based material|174PH|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|203522Cr35Ni4Mo|203522Cr35Ni4Mo|Tubular Component made from &#x27;203522Cr35Ni4Mo&#x27; based material|203522Cr35Ni4Mo|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|253525Cr32Ni3Mo|253525Cr32Ni3Mo|Tubular Component made from &#x27;253525Cr32Ni3Mo&#x27; based material|253525Cr32Ni3Mo|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|255025Cr50Ni6Mo|255025Cr50Ni6Mo|Tubular Component made from &#x27;255025Cr50Ni6Mo&#x27; based material|255025Cr50Ni6Mo|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|4140110|4140110|Tubular Component made from &#x27;4140110&#x27; based material|4140110|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|4140|4140|Tubular Component made from &#x27;4140&#x27; based material|4140|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|42Cr4Mo|42Cr4Mo|Tubular Component made from &#x27;42Cr4Mo&#x27; based material|42Cr4Mo|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|718|718|Tubular Component made from &#x27;718&#x27; based material|718|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|82521Cr42Ni3Mo|82521Cr42Ni3Mo|Tubular Component made from &#x27;82521Cr42Ni3Mo&#x27; based material|82521Cr42Ni3Mo|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|925|925|Tubular Component made from &#x27;925&#x27; based material|925|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|9Cr1Mo|9Cr1Mo|Tubular Component made from &#x27;9Cr1Mo&#x27; based material|9Cr1Mo|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|9CrL80Casing%26Tubing|9CrL80Casing&amp;Tubing|Tubular Component made from &#x27;9CrL80Casing&amp;Tubing&#x27; based material|9CrL80Casing&amp;Tubing|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|Alloy25DrillCollar|Alloy25DrillCollar|Tubular Component made from &#x27;Alloy25DrillCollar&#x27; based material|Alloy25DrillCollar|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|Alloy2827Cr31Ni4Mo|Alloy2827Cr31Ni4Mo|Tubular Component made from &#x27;Alloy2827Cr31Ni4Mo&#x27; based material|Alloy2827Cr31Ni4Mo|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|Brass|Brass|Tubular Component made from &#x27;Brass&#x27; based material|Brass|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|CRAC27615Cr60Ni16Mo|CRAC27615Cr60Ni16Mo|Tubular Component made from &#x27;CRAC27615Cr60Ni16Mo&#x27; based material|CRAC27615Cr60Ni16Mo|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|CS|CS|Tubular Component made from &#x27;CS&#x27; based material|CS|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|Condensate|Condensate|The Condensate Product Kind is a natural gas mixture that exists in a gas phase at reservoir conditions but condenses to a liquid phase as the gas temperature drops during production and processing.|Condensate|The Open Group|Dropped &quot;Gas&quot; prefix from the name|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:|OSDU Data Platform|Evergreen|
+|Duplex22Cr5Ni3Mo|Duplex22Cr5Ni3Mo|Tubular Component made from &#x27;Duplex22Cr5Ni3Mo&#x27; based material|Duplex22Cr5Ni3Mo|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|Duplex25Cr7Ni3Mo|Duplex25Cr7Ni3Mo|Tubular Component made from &#x27;Duplex25Cr7Ni3Mo&#x27; based material|Duplex25Cr7Ni3Mo|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|G322Cr50Ni7Mo|G322Cr50Ni7Mo|Tubular Component made from &#x27;G322Cr50Ni7Mo&#x27; based material|G322Cr50Ni7Mo|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|Gas|Gas|The Gas Product Kind is a hydrocarbon substance that exists as a vapor at reservoir conditions or flashes into a vapor during subsequent processing.|Gas|The Open Group|-|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:|OSDU Data Platform|Evergreen|
+|Monel|Monel|Tubular Component made from &#x27;Monel&#x27; based material|Monel|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|NonhydrocarbonGas|Nonhydrocarbon Gas|The Nonhydrocarbon Gas Product Kind is a non-hydrocarbon substance that exists as a vapor at reservoir conditions or flashes into a vapor during subsequent processing.|NonhydrocarbonGas|The Open Group|-|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:|OSDU Data Platform|Evergreen|
+|Oil|Oil|The Oil Product Kind is a mixture of hydrocarbon substances that occurs as a liquid at stock tank conditions.|Oil|The Open Group|-|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:|OSDU Data Platform|Evergreen|
+|SST|SST|Tubular Component made from &#x27;SST&#x27; based material|SST|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|StainlessSteel|StainlessSteel|Tubular Component made from &#x27;StainlessSteel&#x27; based material|StainlessSteel|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|Steam|Steam|The Steam Product Kind is water in the gas phase.|Steam|PPDM|Replaced &quot;type&quot; with &quot;kind&quot;|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:|Well Status &amp; Classification|v3|
+|SteelCasing%26Tubing|SteelCasing&amp;Tubing|Tubular Component made from &#x27;SteelCasing&amp;Tubing&#x27; based material|SteelCasing&amp;Tubing|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|SteelCoiledTubing|SteelCoiledTubing|Tubular Component made from &#x27;SteelCoiledTubing&#x27; based material|SteelCoiledTubing|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|SteelDrillCollar|SteelDrillCollar|Tubular Component made from &#x27;SteelDrillCollar&#x27; based material|SteelDrillCollar|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|SteelDrillPipe|SteelDrillPipe|Tubular Component made from &#x27;SteelDrillPipe&#x27; based material|SteelDrillPipe|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|SteelLinePipeASTM|SteelLinePipeASTM|Tubular Component made from &#x27;SteelLinePipeASTM&#x27; based material|SteelLinePipeASTM|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|SteelLinePipe|SteelLinePipe|Tubular Component made from &#x27;SteelLinePipe&#x27; based material|SteelLinePipe|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|SteelLowAlloySteel|SteelLowAlloySteel|Tubular Component made from &#x27;SteelLowAlloySteel&#x27; based material|SteelLowAlloySteel|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|Steel|Steel|Tubular Component made from &#x27;Steel&#x27; based material|Steel|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|Super13Cr4Ni1Mo|Super13Cr4Ni1Mo|Tubular Component made from &#x27;Super13Cr4Ni1Mo&#x27; based material|Super13Cr4Ni1Mo|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|Super13Cr5Ni1Mo|Super13Cr5Ni1Mo|Tubular Component made from &#x27;Super13Cr5Ni1Mo&#x27; based material|Super13Cr5Ni1Mo|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|Super13Cr5Ni2Mo|Super13Cr5Ni2Mo|Tubular Component made from &#x27;Super13Cr5Ni2Mo&#x27; based material|Super13Cr5Ni2Mo|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|Super13Cr5Ni3Mo|Super13Cr5Ni3Mo|Tubular Component made from &#x27;Super13Cr5Ni3Mo&#x27; based material|Super13Cr5Ni3Mo|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|SuperDuplex25Cr7Ni4Mo|SuperDuplex25Cr7Ni4Mo|Tubular Component made from &#x27;SuperDuplex25Cr7Ni4Mo&#x27; based material|SuperDuplex25Cr7Ni4Mo|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|SuperDuplex26Cr6Ni3Mo|SuperDuplex26Cr6Ni3Mo|Tubular Component made from &#x27;SuperDuplex26Cr6Ni3Mo&#x27; based material|SuperDuplex26Cr6Ni3Mo|OSDU|TubularComponentValue|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|None|-|-|
+|Water|Water|The Water Product Kind is a chemical substance of hydrogen and oxygen (H2O). In common usage, water is the liquid phase.|Water|PPDM|Remove last sentence &quot;Water is denser than oil or gas.&quot; Replaced &quot;type&quot; with &quot;kind&quot;|Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.|{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:|Well Status &amp; Classification|v3|
 
 
  
@@ -132,6 +148,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentMaterialTypeID | one |
 | Referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | PrimaryMaterialID | one |
  

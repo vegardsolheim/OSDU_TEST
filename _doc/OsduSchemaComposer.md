@@ -49,11 +49,8 @@ optional arguments:
   -speculative        Create speculative schema definitions from proposals,
                       independent of review status.
   -force              Force the re-parsing of all proposal workbooks,
-                      independent of timestamps.
-  -proposal_template  Force the creation of a dummy schema from the
-                      Template_Proposal.xlsx. (Internal use only!)
+                      independent of git modified state.
 ```
-TODO: Update -proposal_template
 
 # Environment Variables
 

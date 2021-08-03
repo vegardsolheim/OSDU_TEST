@@ -21,10 +21,10 @@ package "AbstractBusinessRule.1.0.0 Entity" <<rectangle>>
 abstract class "AbstractBusinessRule" <<abstract>>
    note top of "AbstractBusinessRule" : Class evaluated\nin this E-R diagram
    class "QualityDataRuleSet" <<reference-data>>
-   "AbstractBusinessRule" --> "*" "QualityDataRuleSet" : "DataRuleSets.DataRuleSetID"
+   "AbstractBusinessRule" --> "*" "QualityDataRuleSet" : "DataRuleSets[].DataRuleSetID"
    class "QualityDataRule" <<reference-data>>
-   "QualityDataRuleSet" --> "*" "QualityDataRule" : "DataRules.DataRuleID"
-   "AbstractBusinessRule" --> "*" "QualityDataRule" : "DataRules.DataRuleID"
+   "QualityDataRuleSet" --> "*" "QualityDataRule" : "DataRules[].DataRuleID"
+   "AbstractBusinessRule" --> "*" "QualityDataRule" : "DataRules[].DataRuleID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

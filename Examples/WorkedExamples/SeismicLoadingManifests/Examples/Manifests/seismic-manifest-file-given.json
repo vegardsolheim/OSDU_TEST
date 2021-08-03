@@ -94,7 +94,7 @@
             "partition-id:dataset--FileCollection.SEGY:eba9adc4-f274-4cea-9df8-abc9916bb4fd:"
           ],
           "BinGridID": "partition-id:work-product-component--SeismicBinGrid:ExampleSeismicBinGrid-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-          "HorizontalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:BoundCRS:SLB:23031:1613:",
+          "HorizontalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031024:",
           "Preferred3DInterpretationSurveyID": "partition-id:master-data--Seismic3DInterpretationSurvey:ExampleSeismic3DInterpretationSurvey:",
           "Preferred2DInterpretationSurveyID": "partition-id:master-data--Seismic2DInterpretationSurvey:ExampleSeismic2DInterpretationSurvey:",
           "SeismicAttributeTypeID": "partition-id:reference-data--SeismicAttributeType:ExampleSeismicAttributeType:",

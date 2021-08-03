@@ -40,7 +40,7 @@ class OsduProposalTemplate(object):
 
     def __make_formats(self):
         self.bold = self.wb.add_format({'bold': True})
-        self.ty_hdr_fmt = self.wb.add_format({'bold': True, 'bg_color': '#d9d9d9', 'border': 1})
+        self.ty_hdr_fmt = self.wb.add_format({'bold': True, 'bg_color': '#d9d9d9', 'border': 1, 'text_wrap': True})
         self.r_hdr_blu = self.wb.add_format({'bold': True, 'bg_color': '#ddebf7', 'border': 1})
         self.r_hdr_grn = self.wb.add_format({'bold': True, 'bg_color': '#e2efda', 'border': 1})
         self.r_hdr_red = self.wb.add_format({'bold': True, 'bg_color': '#ffcccc', 'border': 1})
@@ -196,7 +196,7 @@ class OsduProposalTemplate(object):
                                       'error_title': 'Unexpected, please check',
                                       'error_message': 'Unexpected choice'})
         for i in range(sr, sr + nr + 1):
-            formula = '=IF(E{}="string",Format,IF(E{}="array",Type,))'.format(i + 1, i + 1)
+            formula = '=IF(E{}="string",Format,IF(E{}="array",ArrayTypeInFormat,))'.format(i + 1, i + 1)
             cell = 'F{}'.format(i + 1)
             ws.data_validation(cell, {'validate': 'list',
                                       'input_title': 'Select a format:',
@@ -293,7 +293,11 @@ class OsduProposalTemplate(object):
             'Governance': {'options': ['Fixed', 'Open', 'Local'], 'column': 17},
             'IndexerHints': {'options': ['Y', '{"type":"object"}', '{"type":"nested"}', '{"type":"flattened"}'],
                              'column': 19},
-            'YesNo': {'options': ['Y'], 'column': 21}
+            'YesNo': {'options': ['Y'], 'column': 21},
+            'ArrayTypeInFormat': {
+                'options': ['boolean', 'integer', 'number', 'object', 'string', 'None',
+                            'array(integer)', 'array(number)', 'array(string)'],
+                'column': 23}
         }
         for name, definition in named_ranges.items():
             col = definition.get('column', 0)
@@ -441,6 +445,13 @@ class OsduProposalTemplate(object):
         if sheet_item:
             sheet_item['records'].append(record)
             sheet_item[self.LAST_ROW] = row
+
+    def override_cell(self, ws: WS, idx: int, col: int, override_value):
+        col = col - 1
+        for item in self.headers.values():
+            if item.get('no', -1) == col:
+                row = self.start_row + idx
+                ws.write(row, col, override_value, self.r_hdr_red)
 
     def __find_item_in_sheets(self, ws: WS) -> dict:
         sheet_item = None

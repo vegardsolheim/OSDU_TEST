@@ -87,6 +87,7 @@ class Constants(object):
     DICTIONARY = 'osdu-spelling' + DICTIONARY_EXT
     DICTIONARY_NEW_WORDS_EXT = '.new' + DICTIONARY_EXT
     SPELLING_ERROR_REPORT = 'osdu-spelling-error-report.txt'
+    EXTENSION_PROPERTIES = 'ExtensionProperties'
     STRING_FORMATS = ['date-time', 'date', 'time', 'email', 'idn-email', 'hostname', 'idn-hostname', 'ipv4', 'ipv6',
                       'uri', 'uri-reference', 'iri', 'iri-reference', 'uri-template', 'json-pointer',
                       'relative-json-pointer', 'regex']
@@ -128,6 +129,7 @@ class Constants(object):
     DEFAULT_AUTHORITY = ['OSDU']
     DEFAULT_SRN_NAMESPACE = 'namespace'
     DEFAULT_KIND_AUTHORITY = 'osdu'
+    SYSTEM_PROPERTIES_KIND = 'schema-namespace:source-context:entity-type:0.0.0'
     DATA_COLLECTION_KIND = '{}:{}:DataCollection'.format(DEFAULT_KIND_AUTHORITY, WKS)
     MANIFEST_KIND = '{}:{}:Manifest'.format(DEFAULT_KIND_AUTHORITY, WKS)
     DATA_OWNERS_GROUP = '{{DATA_OWNERS_GROUP}}'
@@ -355,7 +357,7 @@ class Constants(object):
         return ''
 
     @staticmethod
-    def is_storage_kind(schema: dict)-> bool:
+    def is_storage_kind(schema: dict) -> bool:
         try:
             group = Constants.get_group_type(schema)
             if group != '':
@@ -378,10 +380,9 @@ class Constants(object):
         try:
             kind = Constants.get_kind(schema)
             group = Constants.get_group_type(schema)
-            generic = '{}:{}:{}{}Generic'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS, group,
-                                                 Constants.SEPARATOR_UNESCAPED)
-            for part in group.split('-'):
-                generic += part.title()
+            generic = '{}:{}:{}{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS, group,
+                                          Constants.SEPARATOR_UNESCAPED)
+            generic += Constants.get_generic_entity_name_for_group_type(group)
             if Constants.is_storage_kind(schema) and not kind.startswith(generic):
                 return schema.get(Constants.X_GOVERNANCE_AUTHORITIES, Constants.DEFAULT_AUTHORITY)
             elif kind.startswith(Constants.DATA_COLLECTION_KIND) or kind.startswith(Constants.MANIFEST_KIND):
@@ -389,3 +390,18 @@ class Constants(object):
         except KeyError:
             pass
         return []
+
+    @staticmethod
+    def get_generic_entity_name_for_group_type(group: str) -> str:
+        generic = 'Generic'
+        for part in group.split('-'):
+            generic += part.title()
+        return generic
+
+    @staticmethod
+    def entity_name_from_entity_version(entity_version: str) -> str:
+        result = entity_version
+        parts = entity_version.split('.')
+        if len(parts) > 3:
+            result = '.'.join(parts[:-3])
+        return result
