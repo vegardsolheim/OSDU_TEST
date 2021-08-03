@@ -21,7 +21,8 @@
           "description": "The srn of the topology the property refers to (WPC srn)",
           "format": "json-pointer",
           "x-osdu-attribution-authority": "The Open Group",
-          "x-osdu-attribution-publication": "The OSDU Data Platform"
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "pattern": "^[\\w\\-\\.]+:(work-product-component\\-\\-GenericRepresentation|work-product-component\\-\\-GpGridRepresentation|work-product-component\\-\\-GridConnectionSetRepresentation|work-product-component\\-\\-IjkGridRepresentation|work-product-component\\-\\-SubRepresentation|work-product-component\\-\\-UnstructuredColumnLayerGridRepresentation|work-product-component\\-\\-UnstructuredGridRepresentation):[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "IndexableElementID": {
           "type": "string",

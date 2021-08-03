@@ -109,7 +109,142 @@ class "GenericProperty" <<work-product-component>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
    "GenericProperty" *-- "1" "AbstractWPCGroupType" : "allOf"
    "GenericProperty" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "GenericRepresentation" <<work-product-component>>
+   "GenericProperty" --> "1" "GenericRepresentation" : "PropertyTopologyID"
+   "GenericRepresentation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "GenericRepresentation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   abstract class "AbstractRepresentation" <<abstract>>
+   "GenericRepresentation" *-- "1" "AbstractRepresentation" : "allOf"
+   class "FaultInterpretation" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "FaultInterpretation" : "InterpretationID"
+   "FaultInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "FaultInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "LocalBoundaryFeature" <<work-product-component>>
+   "FaultInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
+   "LocalBoundaryFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "BoundaryFeature" <<master-data>>
+   "LocalBoundaryFeature" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
+   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "GeobodyBoundaryInterpretation" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "GeobodyBoundaryInterpretation" : "InterpretationID"
+   "GeobodyBoundaryInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "GeobodyBoundaryInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   abstract class "AbstractInterpretation" <<abstract>>
+   "GeobodyBoundaryInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "GeobodyBoundaryInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
+   class "GeobodyInterpretation" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "GeobodyInterpretation" : "InterpretationID"
+   "GeobodyInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "GeobodyInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   abstract class "AbstractGeologicUnitInterpretation" <<abstract>>
+   "GeobodyInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
+   "GeobodyInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   class "LocalRockVolumeFeature" <<work-product-component>>
+   "GeobodyInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
+   "LocalRockVolumeFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalRockVolumeFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "RockVolumeFeature" <<master-data>>
+   "LocalRockVolumeFeature" --> "1" "RockVolumeFeature" : "RockVolumeFeatureID"
+   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "HorizonInterpretation" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "HorizonInterpretation" : "InterpretationID"
+   "HorizonInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "HorizonInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "HorizonInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "HorizonInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
+   class "RockFluidUnitInterpretation" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "RockFluidUnitInterpretation" : "InterpretationID"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "RockFluidUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
+   class "StratigraphicUnitInterpretation" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "StratigraphicUnitInterpretation" : "InterpretationID"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "StratigraphicUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
+   class "TimeSeries" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "TimeSeries" : "TimeSeriesID"
+   "TimeSeries" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "TimeSeries" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "IndexableElement" <<reference-data>>
+   "AbstractRepresentation" --> "*" "IndexableElement" : "IndexableElementCount[].IndexableElementID"
+   class "RepresentationRole" <<reference-data>>
+   "GenericRepresentation" --> "1" "RepresentationRole" : "Role"
+   class "GpGridRepresentation" <<work-product-component>>
+   "GenericProperty" --> "1" "GpGridRepresentation" : "PropertyTopologyID"
+   "GpGridRepresentation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "GpGridRepresentation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   abstract class "AbstractGridRepresentation" <<abstract>>
+   "GpGridRepresentation" *-- "1" "AbstractGridRepresentation" : "allOf"
+   "AbstractGridRepresentation" *-- "1" "AbstractRepresentation" : "allOf"
+   "AbstractGridRepresentation" --> "1" "GpGridRepresentation" : "ParentGridID"
+   abstract class "AbstractIjkGridRepresentation" <<abstract>>
+   "GpGridRepresentation" *-- "*" "AbstractIjkGridRepresentation" : "IjkGridPatches[]"
+   abstract class "AbstractColumnLayerGridRepresentation" <<abstract>>
+   "AbstractIjkGridRepresentation" *-- "1" "AbstractColumnLayerGridRepresentation" : "allOf"
+   "AbstractColumnLayerGridRepresentation" *-- "1" "AbstractGridRepresentation" : "allOf"
+   class "IjkGridRepresentation" <<work-product-component>>
+   "AbstractGridRepresentation" --> "1" "IjkGridRepresentation" : "ParentGridID"
+   "IjkGridRepresentation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "IjkGridRepresentation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "IjkGridRepresentation" *-- "1" "AbstractIjkGridRepresentation" : "allOf"
+   class "UnstructuredColumnLayerGridRepresentation" <<work-product-component>>
+   "AbstractGridRepresentation" --> "1" "UnstructuredColumnLayerGridRepresentation" : "ParentGridID"
+   "UnstructuredColumnLayerGridRepresentation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "UnstructuredColumnLayerGridRepresentation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   abstract class "AbstractUnstructuredColumnLayerGridRepresentation" <<abstract>>
+   "UnstructuredColumnLayerGridRepresentation" *-- "1" "AbstractUnstructuredColumnLayerGridRepresentation" : "allOf"
+   "AbstractUnstructuredColumnLayerGridRepresentation" *-- "1" "AbstractColumnLayerGridRepresentation" : "allOf"
+   class "UnstructuredGridRepresentation" <<work-product-component>>
+   "AbstractGridRepresentation" --> "1" "UnstructuredGridRepresentation" : "ParentGridID"
+   "UnstructuredGridRepresentation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "UnstructuredGridRepresentation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   abstract class "AbstractUnstructuredGridRepresentation" <<abstract>>
+   "UnstructuredGridRepresentation" *-- "1" "AbstractUnstructuredGridRepresentation" : "allOf"
+   "AbstractUnstructuredGridRepresentation" *-- "1" "AbstractGridRepresentation" : "allOf"
+   class "work-product-component/AnyObject" <<work-product-component>>
+   "AbstractGridRepresentation" --> "1" "work-product-component/AnyObject" : "StratigraphicOrganizationInterpretationID"
+   class "RockFluidOrganizationInterpretation" <<work-product-component>>
+   "AbstractGridRepresentation" --> "*" "RockFluidOrganizationInterpretation" : "RockFluidOrganizationInterpretationIDS[]"
+   "RockFluidOrganizationInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "RockFluidOrganizationInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "RockFluidOrganizationInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "RockFluidOrganizationInterpretation" --> "*" "RockFluidUnitInterpretation" : "MemberIDs[]"
+   class "LocalModelFeature" <<work-product-component>>
+   "RockFluidOrganizationInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
+   "LocalModelFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalModelFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "ModelFeature" <<master-data>>
+   "LocalModelFeature" --> "1" "ModelFeature" : "ModelFeatureID"
+   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
+   "GpGridRepresentation" *-- "*" "AbstractUnstructuredColumnLayerGridRepresentation" : "UnstructuredColumnLayerGridPatches[]"
+   "GpGridRepresentation" *-- "*" "AbstractUnstructuredGridRepresentation" : "UnstructuredGridPatches[]"
+   class "GridConnectionSetRepresentation" <<work-product-component>>
+   "GenericProperty" --> "1" "GridConnectionSetRepresentation" : "PropertyTopologyID"
+   "GridConnectionSetRepresentation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "GridConnectionSetRepresentation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "GridConnectionSetRepresentation" *-- "1" "AbstractRepresentation" : "allOf"
+   "GridConnectionSetRepresentation" --> "*" "GpGridRepresentation" : "GridRepresentationIDs[]"
+   "GridConnectionSetRepresentation" --> "*" "IjkGridRepresentation" : "GridRepresentationIDs[]"
+   "GridConnectionSetRepresentation" --> "*" "UnstructuredColumnLayerGridRepresentation" : "GridRepresentationIDs[]"
+   "GridConnectionSetRepresentation" --> "*" "UnstructuredGridRepresentation" : "GridRepresentationIDs[]"
+   "GridConnectionSetRepresentation" --> "*" "work-product-component/AnyObject" : "InterpretationIDs[]"
+   "GenericProperty" --> "1" "IjkGridRepresentation" : "PropertyTopologyID"
+   class "SubRepresentation" <<work-product-component>>
+   "GenericProperty" --> "1" "SubRepresentation" : "PropertyTopologyID"
+   "SubRepresentation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "SubRepresentation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "SubRepresentation" *-- "1" "AbstractRepresentation" : "allOf"
+   "SubRepresentation" --> "1" "IndexableElement" : "IndexableElementID"
+   "SubRepresentation" --> "1" "IndexableElement" : "NestedIndexableElementID"
+   "SubRepresentation" --> "*" "work-product-component/AnyObject" : "SupportingRepresentationIDs[]"
+   "GenericProperty" --> "1" "UnstructuredColumnLayerGridRepresentation" : "PropertyTopologyID"
+   "GenericProperty" --> "1" "UnstructuredGridRepresentation" : "PropertyTopologyID"
    "GenericProperty" --> "1" "IndexableElement" : "IndexableElementID"
    class "PropertyCategory" <<reference-data>>
    "GenericProperty" --> "1" "PropertyCategory" : "CategoryID"
@@ -120,10 +255,7 @@ class "GenericProperty" <<work-product-component>>
    "ClassificationTable" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "FacetRole" <<reference-data>>
    "GenericProperty" --> "*" "FacetRole" : "FacetIDs[].FacetRoleID"
-   class "TimeSeries" <<work-product-component>>
    "GenericProperty" --> "1" "TimeSeries" : "TimeSeriesID"
-   "TimeSeries" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "TimeSeries" *-- "1" "AbstractWorkProductComponent" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>
