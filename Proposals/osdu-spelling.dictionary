@@ -14,11 +14,14 @@ autotracked
 avg
 azr
 b
+baid
 bbox
 bha
 bicubic
 binning
+biodegraded
 bioevent
+biostratigraphic
 biostratigraphy
 bipm
 bluware
@@ -55,6 +58,7 @@ datasets
 datums
 ddmmyyyy
 deconvolution
+denormalized
 depositional
 deprecated
 descriptors
@@ -86,6 +90,7 @@ fiber
 finalization
 freetext
 g
+geochemical
 geochronological
 geoco
 geodetic
@@ -136,6 +141,7 @@ lossy
 lpsa
 ls
 m
+maceral
 mappings
 md
 md5
@@ -226,8 +232,11 @@ srn
 ss
 st
 stratigraphic
+stratigraphy
 stringified
 submitter
+subsample
+subsamples
 subsea
 superclass
 sv
@@ -253,6 +262,7 @@ uad
 uint
 underbalance
 unitless
+unordered
 uo
 uom
 uomi

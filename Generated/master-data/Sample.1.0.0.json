@@ -200,14 +200,14 @@
               "title": "Sample Quality",
               "description": "SAMPLE QUALITY: The overall quality of the sample taken, such as good, fair, poor. Generally, quality decreases in this order: whole core, sidewall core, cuttings or outcrop samples."
             },
-            "SampleQualityDesc": {
+            "SampleQualityDescription": {
               "type": "string",
-              "title": "Sample Quality Desc",
-              "description": "SAMPLE QUALITY DESCRIPTION: Narrative description of the quality of the sample in general. Note that this observation may or may not be the same as the observation noted during a particular analysis, as the sample itself may have different properties, or the observer may be noting different aspects of the condition of the sample. For example, a sample that is noted to be in good condition in general (approproate for analysis) may be qualified as biodegraded during geochemical analysis."
+              "title": "Sample Quality Description",
+              "description": "SAMPLE QUALITY DESCRIPTION: Narrative description of the quality of the sample in general. Note that this observation may or may not be the same as the observation noted during a particular analysis, as the sample itself may have different properties, or the observer may be noting different aspects of the condition of the sample. For example, a sample that is noted to be in good condition in general (appropriate for analysis) may be qualified as biodegraded during geochemical analysis."
             },
-            "SampleRefNum": {
+            "SampleReferenceNum": {
               "type": "string",
-              "title": "Sample Ref Num",
+              "title": "Sample Reference Num",
               "description": "REFERENCE NUMBER: the number or identifier given to this sample portion in the field for identification purposes. For legal reasons, this number accompanies the sample together with a chain of custody (in the RM module) to show provenance."
             },
             "SampleTypeID": {
@@ -319,7 +319,7 @@
                     "InitialLengthPercent": {
                       "type": "number",
                       "title": "Initial Length Percent",
-                      "description": "INITIAL LENGTH PERCENT: The initial length percent is the SAMPLE_LENGTH divided by the TOTAL_LENGTH multiplied by 100%. In core drilling, the samples collected are only a small portion of the total length as it would be unreasonable to collect theentire core.",
+                      "description": "INITIAL LENGTH PERCENT: The initial length percent is the SAMPLE_LENGTH divided by the TOTAL_LENGTH multiplied by 100%. In core drilling, the samples collected are only a small portion of the total length as it would be unreasonable to collect the entire core.",
                       "x-osdu-frame-of-reference": "UOM:length per length"
                     },
                     "InitialWeight": {
@@ -450,15 +450,15 @@
                       "title": "Initial Volume Percent",
                       "description": "INITIAL VOLUME PERCENT: The initial volume percent is initial volume divided by the total volume multiplied by 100%."
                     },
-                    "ReportedMudDesc": {
+                    "ReportedMudDescription": {
                       "type": "string",
-                      "title": "Reported Mud Desc",
+                      "title": "Reported Mud Description",
                       "description": "REPORTED MUD DESCRIPTION: A description of the drilling mud, taking into account the type of mud(clay, polymer or foam), any chemicals used on the mud(Sodium carbonate, sodium hydroxide, lime, etc), viscosity of the mud, etc."
                     },
                     "ReportedResPress": {
                       "type": "number",
                       "title": "Reported Res Press",
-                      "description": "REPORTED RESEVOIR PRESSURE: The pressure of the reservoir that is reported at the time of collection, there are various methods to measure the pressure. The best measurement is made by bottomhole testing with adequate shut-in time.",
+                      "description": "REPORTED reservoir PRESSURE: The pressure of the reservoir that is reported at the time of collection, there are various methods to measure the pressure. The best measurement is made by bottom-hole testing with adequate shut-in time.",
                       "x-osdu-frame-of-reference": "UOM:pressure"
                     },
                     "SeparatorPress": {
@@ -476,7 +476,7 @@
                     "StoredPhaseType": {
                       "type": "string",
                       "title": "Stored Phase Type",
-                      "description": "SAMPLE PHASE TYPE: The phase of a sample during storage, usually solid, gas or liquid. The phase of a sample may change from its original location as it is collected, stored and analyzed (e.g. methane, ethane, propane). Note: During well depletion the pressure will drop which can result in a phase change, this is a phase change at collection. C1 to C3 hydrocarbons may phase change during storage if the temperature and pressure are different from that of the well, this is phase change at storage. Pyrolysis results in a phase change of the sampleduring analysis."
+                      "description": "SAMPLE PHASE TYPE: The phase of a sample during storage, usually solid, gas or liquid. The phase of a sample may change from its original location as it is collected, stored and analyzed (e.g. methane, ethane, propane). Note: During well depletion the pressure will drop which can result in a phase change, this is a phase change at collection. C1 to C3 hydrocarbons may phase change during storage if the temperature and pressure are different from that of the well, this is phase change at storage. Pyrolysis results in a phase change of the sample during analysis."
                     },
                     "TotalVolume": {
                       "type": "number",

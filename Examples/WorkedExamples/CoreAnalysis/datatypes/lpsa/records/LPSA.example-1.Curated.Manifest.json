@@ -189,7 +189,7 @@
           "MinGeologicalAge": "Example MinGeologicalAge",
           "MaxGeologicalAge": "Example MaxGeologicalAge",
           "Sample": {
-            "CoreSampleID": "namespace:master-data--CoreSample:d050fef8-0b0e-53ca-92a7-29de5e673946:",
+            "CoreSampleID": "namespace:master-data--RockSample:d050fef8-0b0e-53ca-92a7-29de5e673946:",
             "CoreIntervalID": "namespace:master-data--CoreInterval:SomeUniqueCoreIntervalID:",
             "CoreAnalysisTypeID": "namespace:reference-data--CoreAnalysisType:LPSA:",
             "DateOfCollection": "13-04-2010",
