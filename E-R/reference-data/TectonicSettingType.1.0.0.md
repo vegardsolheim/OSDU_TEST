@@ -92,6 +92,8 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
 |-----|-----|-----|-----|-----|-----|
 |Compressional|Compressional|Dataset computed within a compressional tectonic context|Compressional|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
 |Extensional|Extensional|Dataset computed within an extensional tectonic context|Extensional|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Inversion|Inversion|Dataset computed within a inversion tectonic context|Inversion|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d.|
+|SaltTectonics|Salt Tectonics|Dataset computed within a salt-tectonic context|SaltTectonics|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d.|
 |StrikeSlip|Strike Slip|Dataset computed within a StrikeSlip tectonic context|StrikeSlip|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
 |Transpressional|Transpressional|Dataset computed within a transpressional tectonic context|Transpressional|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
 |Transtensional|Transtensional|Dataset computed within a transtensional tectonic context|Transtensional|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
@@ -107,6 +109,7 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
 |-----|-----|-----|-----|
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | TectonicSetting | one |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [StructuralOrganizationInterpretation.1.0.0](../work-product-component/StructuralOrganizationInterpretation.1.0.0.md) | TectonicSettingTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

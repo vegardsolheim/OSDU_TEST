@@ -20,6 +20,7 @@
       "properties": {
         "GenericRepresentationIDs": {
           "type": "array",
+          "title": "Generic Representation IDs",
           "description": "List of Generic Representations linked to structural model inputs and outputs, for example fault sticks and triangulated surfaces, Horizon data points and triangulated surfaces, geobody boundary triangulated surfaces.",
           "items": {
             "type": "string",
@@ -28,6 +29,7 @@
         },
         "SeismicHorizonIDs": {
           "type": "array",
+          "title": "Seismic Horizon IDs",
           "description": "List of SeismicHorizons part of structural model inputs .",
           "items": {
             "type": "string",
@@ -36,8 +38,9 @@
         },
         "MarkerCollection": {
           "type": "string",
+          "title": "Marker Collection",
           "description": "List of horizon, fault and geo-boundary markers from different wellbores (potentially the result of a query) used as input for the structural model.",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Collection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PersistedCollection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

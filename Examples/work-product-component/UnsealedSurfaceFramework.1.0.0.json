@@ -273,7 +273,7 @@
     "SeismicHorizonIDs": [
       "namespace:work-product-component--SeismicHorizon:SeismicHorizon-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
     ],
-    "MarkerCollection": "namespace:master-data--Collection:SomeUniqueCollectionID:",
+    "MarkerCollection": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ExtensionProperties": {}
   }
 }

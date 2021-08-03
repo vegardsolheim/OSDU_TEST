@@ -146,9 +146,9 @@ Unsealed structural model representations associated to geometric elements such 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.GenericRepresentationIDs[] &rarr; [GenericRepresentation](GenericRepresentation.1.0.0.md)| |string|optional|Generic Representation I Ds|List of Generic Representations linked to structural model inputs and outputs, for example fault sticks and triangulated surfaces, Horizon data points and triangulated surfaces, geobody boundary triangulated surfaces.|<code>^[\w\-\.]+:work-product-component\-\-GenericRepresentation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GenericRepresentation](GenericRepresentation.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SeismicHorizonIDs[] &rarr; [SeismicHorizon](SeismicHorizon.1.0.0.md)| |string|optional|Seismic Horizon I Ds|List of SeismicHorizons part of structural model inputs .|<code>^[\w\-\.]+:work-product-component\-\-SeismicHorizon:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicHorizon](SeismicHorizon.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.MarkerCollection &rarr; [Collection](../master-data/Collection.1.0.0.md)| |string|optional|Marker Collection|List of horizon, fault and geo-boundary markers from different wellbores (potentially the result of a query) used as input for the structural model.|<code>^[\w\-\.]+:master-data\-\-Collection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Collection](../master-data/Collection.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.GenericRepresentationIDs[] &rarr; [GenericRepresentation](GenericRepresentation.1.0.0.md)| |string|optional|Generic Representation IDs|List of Generic Representations linked to structural model inputs and outputs, for example fault sticks and triangulated surfaces, Horizon data points and triangulated surfaces, geobody boundary triangulated surfaces.|<code>^[\w\-\.]+:work-product-component\-\-GenericRepresentation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GenericRepresentation](GenericRepresentation.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SeismicHorizonIDs[] &rarr; [SeismicHorizon](SeismicHorizon.1.0.0.md)| |string|optional|Seismic Horizon IDs|List of SeismicHorizons part of structural model inputs .|<code>^[\w\-\.]+:work-product-component\-\-SeismicHorizon:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicHorizon](SeismicHorizon.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.MarkerCollection &rarr; [PersistedCollection](PersistedCollection.1.0.0.md)| |string|optional|Marker Collection|List of horizon, fault and geo-boundary markers from different wellbores (potentially the result of a query) used as input for the structural model.|<code>^[\w\-\.]+:work-product-component\-\-PersistedCollection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PersistedCollection](PersistedCollection.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -167,9 +167,9 @@ Unsealed structural model representations associated to geometric elements such 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractGridRepresentation.1.0.0](../abstract/AbstractGridRepresentation.1.0.0.md) | StratigraphicOrganizationInterpretationID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) |
  

@@ -138,8 +138,8 @@ IndexableElement follows the RESQML pattern. IndexableElement is used to 1) cont
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md) | IndexableElementCount[].IndexableElementID | many (as array) |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | IndexableElementID | one |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [SubRepresentation.1.0.0](../work-product-component/SubRepresentation.1.0.0.md) | IndexableElementID | one |
 | Referred to by | [SubRepresentation.1.0.0](../work-product-component/SubRepresentation.1.0.0.md) | NestedIndexableElementID | one |
  

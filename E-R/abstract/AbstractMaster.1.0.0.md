@@ -62,11 +62,14 @@ Properties shared with all master-data schema instances.
 | Included by | [ActivityTemplateArc.1.0.0](../master-data/ActivityTemplateArc.1.0.0.md) | allOf | one |
 | Included by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | allOf | one |
 | Included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | allOf | one |
+| Included by | [BoundaryFeature.1.0.0](../master-data/BoundaryFeature.1.0.0.md) | allOf | one |
 | Included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | allOf | one |
 | Included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | allOf | one |
+| Included by | [ModelFeature.1.0.0](../master-data/ModelFeature.1.0.0.md) | allOf | one |
 | Included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | allOf | one |
 | Included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | allOf | one |
 | Included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | allOf | one |
+| Included by | [RockVolumeFeature.1.0.0](../master-data/RockVolumeFeature.1.0.0.md) | allOf | one |
 | Included by | [Seismic2DInterpretationSet.1.0.0](../master-data/Seismic2DInterpretationSet.1.0.0.md) | allOf | one |
 | Included by | [Seismic3DInterpretationSet.1.0.0](../master-data/Seismic3DInterpretationSet.1.0.0.md) | allOf | one |
 | Included by | [SeismicAcquisitionSurvey.1.0.0](../master-data/SeismicAcquisitionSurvey.1.0.0.md) | allOf | one |

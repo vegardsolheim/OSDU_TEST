@@ -114,7 +114,7 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractColumnLayerGridRepresentation.1.0.0](../abstract/AbstractColumnLayerGridRepresentation.1.0.0.md) | KDirectionID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

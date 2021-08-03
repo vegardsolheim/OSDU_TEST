@@ -113,7 +113,7 @@ Classification values for stratigraphic units, e.g. chronostratigraphic, lithost
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [StratigraphicUnitInterpretation.1.0.0](../work-product-component/StratigraphicUnitInterpretation.1.0.0.md) | StratigraphicUnitTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
