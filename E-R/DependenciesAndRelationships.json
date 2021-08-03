@@ -2093,14 +2093,14 @@
       },
       {
         "cardinality": "*",
-        "name": "Measurements.DepthUnitID",
+        "name": "Measurements[].DepthUnitID",
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "Measurements.MeasurementUnitID",
+        "name": "Measurements[].MeasurementUnitID",
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
