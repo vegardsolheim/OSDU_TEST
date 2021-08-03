@@ -1814,66 +1814,6 @@
       }
     ]
   },
-  "Collection.1.0.0": {
-    "dependencies": [
-      "AbstractMaster.1.0.0"
-    ],
-    "entity_name": "Collection",
-    "group": "master-data",
-    "inherited_from": [],
-    "kind": "osdu:wks:master-data--Collection:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "MemberIDs[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "MemberIDs[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "MemberIDs[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "MemberIDs[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "work-product",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "PurposeID",
-        "targetEntity": "CollectionPurpose",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ParentCollectionID",
-        "targetEntity": "Collection",
-        "targetGroup": "master-data",
-        "type": "relation"
-      }
-    ]
-  },
   "CollectionPurpose.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -4293,6 +4233,79 @@
         "name": "DefaultUnitOfMeasureID",
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "PersistedCollection.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
+    ],
+    "entity_name": "PersistedCollection",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--PersistedCollection:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "MemberIDs[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "MemberIDs[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "MemberIDs[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "MemberIDs[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PurposeID",
+        "targetEntity": "CollectionPurpose",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentCollectionID",
+        "targetEntity": "PersistedCollection",
+        "targetGroup": "work-product-component",
         "type": "relation"
       }
     ]

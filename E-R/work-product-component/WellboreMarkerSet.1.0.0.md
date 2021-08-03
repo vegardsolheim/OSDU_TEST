@@ -43,7 +43,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of WellboreMarkerSet Data Properties, Section AbstractCommonResources
+## 2. Table of WellboreMarkerSet Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -52,7 +52,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of WellboreMarkerSet Data Properties, Section AbstractWPCGroupType
+## 3. Table of WellboreMarkerSet Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -68,7 +68,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of WellboreMarkerSet Data Properties, Section AbstractWorkProductComponent
+## 4. Table of WellboreMarkerSet Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -126,7 +126,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of WellboreMarkerSet Data Properties, Section IndividualProperties
+## 5. Table of WellboreMarkerSet Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -163,7 +163,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 5. Table of WellboreMarkerSet Data Properties, Section ExtensionProperties
+## 6. Table of WellboreMarkerSet Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -176,8 +176,8 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
