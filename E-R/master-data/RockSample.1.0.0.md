@@ -118,7 +118,7 @@ The sample table is used to store the physical properties and the most primary i
 |data.SampleCount|[AbstractSample.1.0.0](../abstract/AbstractSample.1.0.0.md)|integer|optional|Sample Count|SAMPLE COUNT: The quantity of samples collected that the total sample is comprised of.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SampleQuality|[AbstractSample.1.0.0](../abstract/AbstractSample.1.0.0.md)|string|optional|Sample Quality|SAMPLE QUALITY: The overall quality of the sample taken, such as good, fair, poor. Generally, quality decreases in this order: whole core, sidewall core, cuttings or outcrop samples.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SampleQualityDescription|[AbstractSample.1.0.0](../abstract/AbstractSample.1.0.0.md)|string|optional|Sample Quality Description|SAMPLE QUALITY DESCRIPTION: Narrative description of the quality of the sample in general. Note that this observation may or may not be the same as the observation noted during a particular analysis, as the sample itself may have different properties, or the observer may be noting different aspects of the condition of the sample. For example, a sample that is noted to be in good condition in general (appropriate for analysis) may be qualified as biodegraded during geochemical analysis.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SampleReferenceNum|[AbstractSample.1.0.0](../abstract/AbstractSample.1.0.0.md)|string|optional|Sample Reference Num|REFERENCE NUMBER: the number or identifier given to this sample portion in the field for identification purposes. For legal reasons, this number accompanies the sample together with a chain of custody (in the RM module) to show provenance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SampleReferenceNum|[AbstractSample.1.0.0](../abstract/AbstractSample.1.0.0.md)|string|optional|Sample Reference Num|REFERENCE NUMBER: the number or identifier given to this sample portion in the field for identification purposes. For legal reasons, this number accompanies the sample together with a chain of custody (in PPDM's Record Management module) to show provenance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SampleTypeID &rarr; [CoreSampleType](../reference-data/CoreSampleType.1.0.0.md)|[AbstractSample.1.0.0](../abstract/AbstractSample.1.0.0.md)|string|optional|Sample Type ID|SAMPLE TYPE: The type of sample that is described. For example, whole core, sidewall core, cuttings or outcrop samples.|<code>^[\w\-\.]+:reference-data\-\-CoreSampleType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoreSampleType](../reference-data/CoreSampleType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Source|[AbstractSample.1.0.0](../abstract/AbstractSample.1.0.0.md)|string|optional|Source|SOURCE: The individual, company, state, or government agency designated as the source of information for this row.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StoredEquipID|[AbstractSample.1.0.0](../abstract/AbstractSample.1.0.0.md)|string|optional|Stored Equip ID|STORED EQUIPMENT IDENTIFIER: A unique identifier for the equipment used to store the samples. For example, fridge, cylinder, tank, etc.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -180,6 +180,14 @@ The sample table is used to store the physical properties and the most primary i
 | Referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | CoreSampleID | one |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram RockSample
+ 
+![RockSample.1.0.0](../_diagrams/master-data/RockSample.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

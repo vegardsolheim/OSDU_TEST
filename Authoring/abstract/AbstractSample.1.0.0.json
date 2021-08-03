@@ -114,7 +114,7 @@
     "SampleReferenceNum": {
       "type": "string",
       "title": "Sample Reference Num",
-      "description": "REFERENCE NUMBER: the number or identifier given to this sample portion in the field for identification purposes. For legal reasons, this number accompanies the sample together with a chain of custody (in the RM module) to show provenance."
+      "description": "REFERENCE NUMBER: the number or identifier given to this sample portion in the field for identification purposes. For legal reasons, this number accompanies the sample together with a chain of custody (in PPDM's Record Management module) to show provenance."
     },
     "SampleTypeID": {
       "type": "string",
