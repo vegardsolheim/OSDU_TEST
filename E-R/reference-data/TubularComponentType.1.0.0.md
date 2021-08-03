@@ -14,7 +14,7 @@ Specifies the types of components that can be used in a tubular string. These ar
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of TubularComponentType System Properties (Version 1.0.0)
+## 1. Table of TubularComponentType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ Specifies the types of components that can be used in a tubular string. These ar
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TubularComponentType Data Properties (Version 1.0.0)
+## 2. Table of TubularComponentType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of TubularComponentType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ Specifies the types of components that can be used in a tubular string. These ar
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of TubularComponentType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,113 +84,113 @@ Specifies the types of components that can be used in a tubular string. These ar
 
 # Reference Values for TubularComponentType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Code|(COMPANY: insert comment)|Action|
+|`id` with prefix `namespace:reference-data--TubularComponentType:`|Name|Code|Source|
 |-----|-----|-----|-----|
-|Annular Safety Valve Packer|-|-|-|
-|Annulus Barrier|-|-|-|
-|Blind Pipe|-|-|-|
-|Boll Weevil|-|-|-|
-|Casing Collar|-|-|-|
-|Casing External Packer|-|-|-|
-|Casing Head Housing|-|-|-|
-|Casing MLS Hanger|-|-|-|
-|Casing MLS Running Tool|-|-|-|
-|Casing Patch|-|-|-|
-|Casing Scraper|-|-|-|
-|Casing Swivel|-|-|-|
-|Casing|-|-|-|
-|Casing|-|SLB-tg: duplicate|Skip|
-|Circulating Sleeve|-|-|-|
-|Circulating String|-|-|-|
-|Conductor. Stove Pipe|-|-|-|
-|Connector. Collar. Coupling|-|-|-|
-|Crossover (diameter change) down|-|-|-|
-|Crossover (diameter change) up|-|-|-|
-|Crossover (thread change)|-|-|-|
-|Debra Seal Packer|-|-|-|
-|Dual Pack Off Tubing Hanger|-|-|-|
-|Dual Packer|-|-|-|
-|Dual Tubing|-|-|-|
-|ESP Packer|-|-|-|
-|Exit Sub|-|-|-|
-|Expandable Solid Casing|-|-|-|
-|Extenda|-|-|-|
-|Extended neck|-|-|-|
-|External casing Patch|-|-|-|
-|Extra Long Tubing Seal Receptacle|-|-|-|
-|Flag Joint|-|-|-|
-|Flex Lock Tubing Hanger|-|-|-|
-|Float Collar|-|-|-|
-|Gravel Packer|-|-|-|
-|Holed Casing|-|-|-|
-|Hot Oil Circulating String|-|-|-|
-|Hydraulic Packer|-|-|-|
-|Inflatable Packer|-|-|-|
-|Inject through Packer|-|-|-|
-|Landing Collar|-|-|-|
-|Lateral Window|-|-|-|
-|Launcher|-|-|-|
-|Liner (WWS)|-|-|-|
-|Liner Ball catcher Sub|-|-|-|
-|Liner Bullnose|-|-|-|
-|Liner Collar|-|-|-|
-|Liner Drop-off Tool|-|-|-|
-|Liner Flapper Valve|-|-|-|
-|Liner Funnel|-|-|-|
-|Liner Hanger Packer|-|-|-|
-|Liner Hanger/Nipple Sub-Assy|-|-|-|
-|Liner Hanger|-|-|-|
-|Liner Non Return Valve|-|-|-|
-|Liner Overshot|-|-|-|
-|Liner Packer|-|-|-|
-|Liner Plug Bushing Holder|-|-|-|
-|Liner Reverse Plug Cutter|-|-|-|
-|Liner Setting Sleeve|-|-|-|
-|Liner Shear Sub|-|-|-|
-|Liner Slotted Telltale|-|-|-|
-|Liner Swivel|-|-|-|
-|Liner Tie Back Packer|-|-|-|
-|Liner Tie Back Seal|-|-|-|
-|Liner Tieback Receptacle|-|-|-|
-|Liner Tieback Seal Assembly|-|-|-|
-|Liner Tieback Sleeve|-|-|-|
-|Liner WWS Telltale|-|-|-|
-|Liner X/O Bushing|-|-|-|
-|Mandrel Insert|-|-|-|
-|Mechanical Packer|-|-|-|
-|Milled Window|-|-|-|
-|Mud Line Suspension Cap|-|-|-|
-|Mud-Line Tubing Hanger|-|-|-|
-|Open Hole Packer|-|-|-|
-|PBR Female|-|-|-|
-|PBR Traveller|-|-|-|
-|PBR With Seal Stem|-|-|-|
-|Pack Off Tubing Hanger|-|-|-|
-|Packer|-|-|-|
-|Perforated Joint(s)|-|-|-|
-|Permanent Packer|-|-|-|
-|Polished Bore Receptacles|-|-|-|
-|Pup Joint With Centralizer|-|-|-|
-|Pup Joint|-|-|-|
-|Retrievable Packer|-|-|-|
-|Slip and Seal|-|-|-|
-|Slotted Casing|-|-|-|
-|Split|-|-|-|
-|Squeeze Packer|-|-|-|
-|Stage Collar|-|-|-|
-|Straddle Packer|-|-|-|
-|Swelling Packer|-|-|-|
-|Tail End (For Pipe w/o shoe)|-|-|-|
-|Tail Joint|-|-|-|
-|Tubing Drain|-|-|-|
-|Tubing Hanger (bowl weevil)|-|-|-|
-|Tubing Hanger (tension)|-|-|-|
-|Tubing Hanger|-|-|-|
-|Unknown|-|-|-|
+|Annular%20Safety%20Valve%20Packer|Annular Safety Valve Packer|Annular Safety Valve Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Annulus%20Barrier|Annulus Barrier|Annulus Barrier|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Blind%20Pipe|Blind Pipe|Blind Pipe|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Boll%20Weevil|Boll Weevil|Boll Weevil|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Casing%20Collar|Casing Collar|Casing Collar|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Casing%20External%20Packer|Casing External Packer|Casing External Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Casing%20Head%20Housing|Casing Head Housing|Casing Head Housing|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Casing%20MLS%20Hanger|Casing MLS Hanger|Casing MLS Hanger|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Casing%20MLS%20Running%20Tool|Casing MLS Running Tool|Casing MLS Running Tool|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Casing%20Patch|Casing Patch|Casing Patch|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Casing%20Scraper|Casing Scraper|Casing Scraper|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Casing%20Swivel|Casing Swivel|Casing Swivel|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Casing|Casing|Casing|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Circulating%20Sleeve|Circulating Sleeve|Circulating Sleeve|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Circulating%20String|Circulating String|Circulating String|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Conductor.%20Stove%20Pipe|Conductor. Stove Pipe|Conductor. Stove Pipe|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Connector.%20Collar.%20Coupling|Connector. Collar. Coupling|Connector. Collar. Coupling|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Crossover%20%28diameter%20change%29%20down|Crossover (diameter change) down|Crossover (diameter change) down|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Crossover%20%28diameter%20change%29%20up|Crossover (diameter change) up|Crossover (diameter change) up|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Crossover%20%28thread%20change%29|Crossover (thread change)|Crossover (thread change)|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Debra%20Seal%20Packer|Debra Seal Packer|Debra Seal Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Dual%20Pack%20Off%20Tubing%20Hanger|Dual Pack Off Tubing Hanger|Dual Pack Off Tubing Hanger|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Dual%20Packer|Dual Packer|Dual Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Dual%20Tubing|Dual Tubing|Dual Tubing|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|ESP%20Packer|ESP Packer|ESP Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Exit%20Sub|Exit Sub|Exit Sub|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Expandable%20Solid%20Casing|Expandable Solid Casing|Expandable Solid Casing|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Extenda|Extenda|Extenda|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Extended%20neck|Extended neck|Extended neck|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|External%20casing%20Patch|External casing Patch|External casing Patch|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Extra%20Long%20Tubing%20Seal%20Receptacle|Extra Long Tubing Seal Receptacle|Extra Long Tubing Seal Receptacle|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Flag%20Joint|Flag Joint|Flag Joint|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Flex%20Lock%20Tubing%20Hanger|Flex Lock Tubing Hanger|Flex Lock Tubing Hanger|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Float%20Collar|Float Collar|Float Collar|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Gravel%20Packer|Gravel Packer|Gravel Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Holed%20Casing|Holed Casing|Holed Casing|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Hot%20Oil%20Circulating%20String|Hot Oil Circulating String|Hot Oil Circulating String|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Hydraulic%20Packer|Hydraulic Packer|Hydraulic Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Inflatable%20Packer|Inflatable Packer|Inflatable Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Inject%20through%20Packer|Inject through Packer|Inject through Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Landing%20Collar|Landing Collar|Landing Collar|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Lateral%20Window|Lateral Window|Lateral Window|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Launcher|Launcher|Launcher|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20%28WWS%29|Liner (WWS)|Liner (WWS)|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Ball%20catcher%20Sub|Liner Ball catcher Sub|Liner Ball catcher Sub|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Bullnose|Liner Bullnose|Liner Bullnose|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Collar|Liner Collar|Liner Collar|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Drop-off%20Tool|Liner Drop-off Tool|Liner Drop-off Tool|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Flapper%20Valve|Liner Flapper Valve|Liner Flapper Valve|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Funnel|Liner Funnel|Liner Funnel|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Hanger%20Packer|Liner Hanger Packer|Liner Hanger Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Hanger%2FNipple%20Sub-Assy|Liner Hanger/Nipple Sub-Assy|Liner Hanger/Nipple Sub-Assy|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Hanger|Liner Hanger|Liner Hanger|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Non%20Return%20Valve|Liner Non Return Valve|Liner Non Return Valve|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Overshot|Liner Overshot|Liner Overshot|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Packer|Liner Packer|Liner Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Plug%20Bushing%20Holder|Liner Plug Bushing Holder|Liner Plug Bushing Holder|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Reverse%20Plug%20Cutter|Liner Reverse Plug Cutter|Liner Reverse Plug Cutter|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Setting%20Sleeve|Liner Setting Sleeve|Liner Setting Sleeve|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Shear%20Sub|Liner Shear Sub|Liner Shear Sub|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Slotted%20Telltale|Liner Slotted Telltale|Liner Slotted Telltale|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Swivel|Liner Swivel|Liner Swivel|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Tie%20Back%20Packer|Liner Tie Back Packer|Liner Tie Back Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Tie%20Back%20Seal|Liner Tie Back Seal|Liner Tie Back Seal|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Tieback%20Receptacle|Liner Tieback Receptacle|Liner Tieback Receptacle|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Tieback%20Seal%20Assembly|Liner Tieback Seal Assembly|Liner Tieback Seal Assembly|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20Tieback%20Sleeve|Liner Tieback Sleeve|Liner Tieback Sleeve|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20WWS%20Telltale|Liner WWS Telltale|Liner WWS Telltale|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Liner%20X%2FO%20Bushing|Liner X/O Bushing|Liner X/O Bushing|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Mandrel%20Insert|Mandrel Insert|Mandrel Insert|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Mechanical%20Packer|Mechanical Packer|Mechanical Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Milled%20Window|Milled Window|Milled Window|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Mud%20Line%20Suspension%20Cap|Mud Line Suspension Cap|Mud Line Suspension Cap|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Mud-Line%20Tubing%20Hanger|Mud-Line Tubing Hanger|Mud-Line Tubing Hanger|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Open%20Hole%20Packer|Open Hole Packer|Open Hole Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|PBR%20Female|PBR Female|PBR Female|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|PBR%20Traveller|PBR Traveller|PBR Traveller|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|PBR%20With%20Seal%20Stem|PBR With Seal Stem|PBR With Seal Stem|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Pack%20Off%20Tubing%20Hanger|Pack Off Tubing Hanger|Pack Off Tubing Hanger|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Packer|Packer|Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Perforated%20Joint%28s%29|Perforated Joint(s)|Perforated Joint(s)|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Permanent%20Packer|Permanent Packer|Permanent Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Polished%20Bore%20Receptacles|Polished Bore Receptacles|Polished Bore Receptacles|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Pup%20Joint%20With%20Centralizer|Pup Joint With Centralizer|Pup Joint With Centralizer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Pup%20Joint|Pup Joint|Pup Joint|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Retrievable%20Packer|Retrievable Packer|Retrievable Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Slip%20and%20Seal|Slip and Seal|Slip and Seal|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Slotted%20Casing|Slotted Casing|Slotted Casing|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Split|Split|Split|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Squeeze%20Packer|Squeeze Packer|Squeeze Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Stage%20Collar|Stage Collar|Stage Collar|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Straddle%20Packer|Straddle Packer|Straddle Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Swelling%20Packer|Swelling Packer|Swelling Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Tail%20End%20%28For%20Pipe%20w%2Fo%20shoe%29|Tail End (For Pipe w/o shoe)|Tail End (For Pipe w/o shoe)|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Tail%20Joint|Tail Joint|Tail Joint|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Tubing%20Drain|Tubing Drain|Tubing Drain|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Tubing%20Hanger%20%28bowl%20weevil%29|Tubing Hanger (bowl weevil)|Tubing Hanger (bowl weevil)|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Tubing%20Hanger%20%28tension%29|Tubing Hanger (tension)|Tubing Hanger (tension)|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Tubing%20Hanger|Tubing Hanger|Tubing Hanger|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Unknown|Unknown|Unknown|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
+|Wellbore%20Equipment|Wellbore Equipment|Wellbore Equipment|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
 
 **_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
 
@@ -186,7 +202,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

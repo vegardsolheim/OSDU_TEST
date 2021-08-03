@@ -104,4 +104,5 @@ Error: invalid record path. | The `-v` path does not lead to an existing file.
 Error: kind not found in record. | The record supplied with `-v` does not contain a `kind`.
 Error: invalid kind format, must be {namespace}:{context}:{entity}:{semantic-version} | The `kind` does not follow the expected pattern.
 Error in {path}; record id: {id} | Schema validation failed for the record in {path}. See the detailed schema validation error printout above.
+Warning: Warning {kind}: Anonymous Object with properties: {list} | Schema validation has challenges with `allOf`, `oneOf`and `anyOf` array element matching. Anonymous objects are to be avoided. Please add a unique `title` to the object (unique within the `allOf`, `oneOf`, `anyOf` array). 
 Warning: kind {kind} did not resolve to a schema definition. | Validation could not be performed since the {kind} is not one of the OSDU defined canonical kinds.

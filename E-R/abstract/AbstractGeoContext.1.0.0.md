@@ -33,8 +33,8 @@ A geographic context to an entity. It can be either a reference to a GeoPolitica
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [AbstractMaster.1.0.0](AbstractMaster.1.0.0.md) | GeoContexts | many (as array) |
-| Included by | [AbstractWorkProductComponent.1.0.0](AbstractWorkProductComponent.1.0.0.md) | GeoContexts | many (as array) |
+| Included by | [AbstractMaster.1.0.0](AbstractMaster.1.0.0.md) | GeoContexts[] | many (as array) |
+| Included by | [AbstractWorkProductComponent.1.0.0](AbstractWorkProductComponent.1.0.0.md) | GeoContexts[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

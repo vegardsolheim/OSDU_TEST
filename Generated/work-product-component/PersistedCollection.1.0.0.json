@@ -1,25 +1,25 @@
 {
   "x-osdu-license": "Copyright 2021, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
-  "$id": "https://schema.osdu.opengroup.org/json/master-data/Collection.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/PersistedCollection.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "x-osdu-schema-source": "osdu:wks:master-data--Collection:1.0.0",
-  "title": "Collection",
-  "description": "Collection of objects ingested in the data platform. The collection is persisted and can group objects of different nature, including master data, work-product-components and reference data. A Collection can also contain Collection(s).",
+  "x-osdu-schema-source": "osdu:wks:work-product-component--PersistedCollection:1.0.0",
+  "title": "PersistedCollection",
+  "description": "A persisted collection of objects ingested in the data platform. The collection can aggregate objects of different nature, including master data, work-product-components and reference data. A PersistedCollection can also contain other PersistedCollection(s).",
   "type": "object",
   "properties": {
     "id": {
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Collection:[\\w\\-\\.\\:\\%]+$",
-      "example": "namespace:master-data--Collection:2a40d3ce-52cd-59de-b037-ff320b2d4569"
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PersistedCollection:[\\w\\-\\.\\:\\%]+$",
+      "example": "namespace:work-product-component--PersistedCollection:f3e451d1-9d49-559f-93d8-2e36722016fb"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "osdu:wks:master-data--Collection:1.0.0"
+      "example": "osdu:wks:work-product-component--PersistedCollection:1.0.0"
     },
     "version": {
       "description": "The version number of this OSDU resource; set by the framework.",
@@ -94,7 +94,10 @@
           "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
         },
         {
-          "$ref": "../abstract/AbstractMaster.1.0.0.json"
+          "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+        },
+        {
+          "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
         },
         {
           "type": "object",
@@ -146,12 +149,12 @@
             "ParentCollectionID": {
               "type": "string",
               "title": "ParentCollectionID",
-              "description": "If this Collection is nested within another Collection, this property points to the Parent Collection ID. Otherwise, leave empty.",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Collection:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "description": "If this PersistedCollection is nested within another PersistedCollection, this property points to the Parent Collection ID. Otherwise, leave it absent.",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PersistedCollection:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
-                  "GroupType": "master-data",
-                  "EntityType": "Collection"
+                  "GroupType": "work-product-component",
+                  "EntityType": "PersistedCollection"
                 }
               ]
             },
@@ -166,7 +169,8 @@
               "title": "Author",
               "description": "The author responsible to the collection content."
             }
-          }
+          },
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -174,7 +178,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }
@@ -186,5 +191,10 @@
   ],
   "additionalProperties": false,
   "x-osdu-review-status": "Accepted",
-  "x-osdu-inheriting-from-kind": []
+  "x-osdu-inheriting-from-kind": [
+    {
+      "name": "WorkProductComponent",
+      "kind": "osdu:wks:AbstractWPCGroupType:1.0.0"
+    }
+  ]
 }

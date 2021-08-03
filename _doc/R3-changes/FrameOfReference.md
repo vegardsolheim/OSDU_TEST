@@ -50,7 +50,7 @@ frame of reference context is carried forward.
    
 # Implementation [Proposal]
 ## Overview
-![Sketch](FrameOfReference.png)
+![Sketch](../../Examples/WorkedExamples/FrameOfReference/Illustrations/FrameOfReference.png)
 1. Schemas contain tags, which identify properties that are subject to frame of 
    reference conversions. The __Normalizer__ consumes the tags to ensure completeness.
 1. The record contains a `meta` block outside the `data` block, which aggregates 
@@ -185,7 +185,7 @@ The purpose of this schema component is to enable the association of a
 unit, CRS, date-time or azimuth to a named property in the record.
 
 This schema fragment is included as part of the 
-[SystemProperties](../../Templates/_TemplatesUsedByScripts/SystemProperties.json),
+[SystemProperties](../../E-R/abstract/AbstractSystemProperties.1.0.0.md),
 which is included in _all_ entity schemas.
 
 The `meta` property (Frame of Reference) refers to an array of 
@@ -279,7 +279,7 @@ found mentioned in one of the `AbstractMetaItem` members in
 Example in words:
 1. The `Porosity` value 12.3 gets its context from `meta[0]` 
    and would appear normalized as 0.123 Euc.
-1. The `MeasurementTime` value "2019-04-02  17:25 gets its context from
+1. The `MeasurementTime` value "2019-04-02  17:25" gets its context from
    `meta[4]` 
    and would appear normalized as "2019-04-02T17:25:00Z"
 1. The `Dip` value 5 gets its context from
@@ -335,7 +335,7 @@ The Geodetic API response contains the following audit log:
    Frame of Reference, which means the definition can be externalized.
    This can be achieved by creating reference-data type, e.g.
    `reference-data/FrameOfReference.1.0.0` and create an alternative 
-   reference from [SystemProperties](../../Templates/_TemplatesUsedByScripts/SystemProperties.json), 
+   reference from [SystemProperties](../../E-R/abstract/AbstractSystemProperties.1.0.0.md), 
    as described below:
    
 ```json

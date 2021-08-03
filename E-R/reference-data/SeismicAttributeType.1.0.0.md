@@ -14,7 +14,7 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of SeismicAttributeType System Properties (Version 1.0.0)
+## 1. Table of SeismicAttributeType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SeismicAttributeType Data Properties (Version 1.0.0)
+## 2. Table of SeismicAttributeType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of SeismicAttributeType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of SeismicAttributeType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,65 +84,65 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 
 # Reference Values for SeismicAttributeType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
-|-----|-----|-----|-----|-----|-----|
-|AVO - Gradient|Slope of amplitude-versus-offset trend.|AVOGradient|OSDU|-|-|
-|AVO - Intercept|Zero offset amplitude projection of amplitude-versus-offset trend.|AVOIntercept|OSDU|-|-|
-|Amplitude - Average|Mean amplitude over some window.|AmpAvg|OSDU|-|-|
-|Amplitude - Envelope|Magnitude of a smoothed representation of the signal.|AmpEnv|OSDU|-|-|
-|Amplitude - Instantaneous|Magnitude of analytic signal.|AmpInst|OSDU|-|-|
-|Amplitude - Peak|Nearest maximum amplitude.|AmpPeak|OSDU|-|-|
-|Amplitude - RMS|Root-mean-square over some window.|AmpRMS|OSDU|-|-|
-|Amplitude|Undifferentiated seismic data.|Amplitude|OSDU|-|-|
-|Azimuth|Compass direction of dipping inferred event.|Azimuth|OSDU|-|-|
-|Coherence|Measure of similarity.|Coherence|OSDU|-|-|
-|Curvature|Rate of direction change of inferred surface.|Curvature|OSDU|-|-|
-|Depth domain seismic data|Undifferentiated seismic data in depth.|DepthDomain|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Depth-velocity pairs|Velocities in depth.|DepthVeloc|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Dip|Slope of inferred event.|Dip|OSDU|-|-|
-|Electric field – Cross-line component|Measurement of electric field, horizontal dimension, oriented crossline.|ElecCrosslineComp|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Electric field – In-line component|Measurement of electric field, horizontal dimension, oriented inline.|ElecInlineComp|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Electric field – Vertical component|Measurement of electric field, vertical dimension.|ElecVerticalComp|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Far-field gun signature|Signal from distant water-column gun phone.|GunSigFar|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Frequency - Instantaneous|Rate of change of phase of analytic signal.|FreqInst|OSDU|-|-|
-|Gravity potential|Undifferentiated measurement of gravity field.|Gravity|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Magnetic field – Cross-line component|Measurement of magnetic field, horizontal dimension, oriented crossline.|MagCrosslineComp|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Magnetic field – In-line component|Measurement of magnetic field, horizontal dimension, oriented inline.|MagInlineComp|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Magnetic field – Vertical component|Measurement of electric field, vertical dimension.|MagVerticalComp|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Multicomponent seismic sensor – Cross-line component|Signal from velocity phone, horizontal particle motion, crossline orientation.|CrosslineComp|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Multicomponent seismic sensor – In-line component|Signal from velocity phone, horizontal particle motion, inline orientation.|InlineComp|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Multicomponent seismic sensor – Vertical component|Signal from velocity phone, vertical particle motion.|VerticalComp|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Near-field gun signature|Signal from near water-column gun phone.|GunSigNear|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Phase - Instantaneous|Polar position of analytic signal.|PhaseInst|OSDU|-|-|
-|Phase|Undifferentiated phase vector data.|Phase|OSDU|-|-|
-|Rotated electric field – Radial component|Computed electric signal, oriented inline to transducers.|ElecRadialRotated|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotated electric field – Transverse component|Computed electric signal, oriented perpendicular to transducers.|ElecTransverseRotated|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotated electric field – Vertical component|Computed electric signal, vertical dimension.|ElecVerticalRotated|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotated magnetic field – Radial component|Computed magnetic signal, oriented inline to transducers.|MagRadialRotated|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotated magnetic field – Transverse component|Computed magnetic signal, oriented perpendicular to transducers.|MagTransverseRotated|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotated magnetic field – Vertical component|Computed magnetic signal, vertical dimension.|MagVerticalRotated|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotated multicomponent seismic sensor – Radial component|Computed multicomponent signal, motion inline to shot-receiver.|RadialRotated|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotated multicomponent seismic sensor – Transverse component|Computed multicomponent signal, motion perpendicular to shot-receiver.|TransverseRotated|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotated multicomponent seismic sensor – Vertical component|Computed multicomponent signal, vertical motion.|VerticalRotated|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotational sensor – Pitch|Vessel motion signal, pitch orientation.|Pitch|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotational sensor – Roll|Vessel motion signal, roll orientation.|Roll|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Rotational sensor – Yaw|Vessel motion signal, yaw orientation.|Yaw|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Seismic pressure sensor|Signal from hydrophone.|Pressure|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Sweep|Ideal pilot signal for vibrator.|Sweep|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Time domain seismic data|Undifferentiated seismic data in time.|Seismic|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Time-depth pairs|Time-to-depth correspondence.|TimeDepth|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Time-velocity pairs|Velocities in time.|TimeVeloc|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Timing|Clock signal.|Timing|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Uphole|Signal measured on dynamite uphole geophone.|Uphole|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Vibrator baseplate|Accelerometer signal on vibrator baseplate.|AccelBaseplate|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Vibrator estimated ground force|Computed net ground force from vibrator.|GroundForce|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Vibrator reaction mass|Accelerometer signal on vibrator mass.|AccelReactionMass|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Vibrator reference|Filtered vibrator pilot.|VibRef|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
-|Waterbreak|Signal from waterbreak detector.|Waterbreak|SEG|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|`id` with prefix `namespace:reference-data--SeismicAttributeType:`|Name|Description|Code|AttributionAuthority|Source|AttributionPublication|AttributionRevision|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|AVOGradient|AVO - Gradient|Slope of amplitude-versus-offset trend.|AVOGradient|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|-|-|
+|AVOIntercept|AVO - Intercept|Zero offset amplitude projection of amplitude-versus-offset trend.|AVOIntercept|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|-|-|
+|AccelBaseplate|Vibrator baseplate|Accelerometer signal on vibrator baseplate.|AccelBaseplate|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|AccelReactionMass|Vibrator reaction mass|Accelerometer signal on vibrator mass.|AccelReactionMass|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|AmpAvg|Amplitude - Average|Mean amplitude over some window.|AmpAvg|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|-|-|
+|AmpEnv|Amplitude - Envelope|Magnitude of a smoothed representation of the signal.|AmpEnv|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|-|-|
+|AmpInst|Amplitude - Instantaneous|Magnitude of analytic signal.|AmpInst|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|-|-|
+|AmpPeak|Amplitude - Peak|Nearest maximum amplitude.|AmpPeak|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|-|-|
+|AmpRMS|Amplitude - RMS|Root-mean-square over some window.|AmpRMS|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|-|-|
+|Amplitude|Amplitude|Undifferentiated seismic data.|Amplitude|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|-|-|
+|Azimuth|Azimuth|Compass direction of dipping inferred event.|Azimuth|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|-|-|
+|Coherence|Coherence|Measure of similarity.|Coherence|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|-|-|
+|CrosslineComp|Multicomponent seismic sensor – Cross-line component|Signal from velocity phone, horizontal particle motion, crossline orientation.|CrosslineComp|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Curvature|Curvature|Rate of direction change of inferred surface.|Curvature|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|-|-|
+|DepthDomain|Depth domain seismic data|Undifferentiated seismic data in depth.|DepthDomain|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|DepthVeloc|Depth-velocity pairs|Velocities in depth.|DepthVeloc|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Dip|Dip|Slope of inferred event.|Dip|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|-|-|
+|ElecCrosslineComp|Electric field – Cross-line component|Measurement of electric field, horizontal dimension, oriented crossline.|ElecCrosslineComp|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|ElecInlineComp|Electric field – In-line component|Measurement of electric field, horizontal dimension, oriented inline.|ElecInlineComp|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|ElecRadialRotated|Rotated electric field – Radial component|Computed electric signal, oriented inline to transducers.|ElecRadialRotated|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|ElecTransverseRotated|Rotated electric field – Transverse component|Computed electric signal, oriented perpendicular to transducers.|ElecTransverseRotated|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|ElecVerticalComp|Electric field – Vertical component|Measurement of electric field, vertical dimension.|ElecVerticalComp|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|ElecVerticalRotated|Rotated electric field – Vertical component|Computed electric signal, vertical dimension.|ElecVerticalRotated|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|FreqInst|Frequency - Instantaneous|Rate of change of phase of analytic signal.|FreqInst|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|-|-|
+|Gravity|Gravity potential|Undifferentiated measurement of gravity field.|Gravity|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|GroundForce|Vibrator estimated ground force|Computed net ground force from vibrator.|GroundForce|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|GunSigFar|Far-field gun signature|Signal from distant water-column gun phone.|GunSigFar|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|GunSigNear|Near-field gun signature|Signal from near water-column gun phone.|GunSigNear|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|InlineComp|Multicomponent seismic sensor – In-line component|Signal from velocity phone, horizontal particle motion, inline orientation.|InlineComp|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|MagCrosslineComp|Magnetic field – Cross-line component|Measurement of magnetic field, horizontal dimension, oriented crossline.|MagCrosslineComp|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|MagInlineComp|Magnetic field – In-line component|Measurement of magnetic field, horizontal dimension, oriented inline.|MagInlineComp|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|MagRadialRotated|Rotated magnetic field – Radial component|Computed magnetic signal, oriented inline to transducers.|MagRadialRotated|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|MagTransverseRotated|Rotated magnetic field – Transverse component|Computed magnetic signal, oriented perpendicular to transducers.|MagTransverseRotated|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|MagVerticalComp|Magnetic field – Vertical component|Measurement of electric field, vertical dimension.|MagVerticalComp|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|MagVerticalRotated|Rotated magnetic field – Vertical component|Computed magnetic signal, vertical dimension.|MagVerticalRotated|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|PhaseInst|Phase - Instantaneous|Polar position of analytic signal.|PhaseInst|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|-|-|
+|Phase|Phase|Undifferentiated phase vector data.|Phase|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|-|-|
+|Pitch|Rotational sensor – Pitch|Vessel motion signal, pitch orientation.|Pitch|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Pressure|Seismic pressure sensor|Signal from hydrophone.|Pressure|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|RadialRotated|Rotated multicomponent seismic sensor – Radial component|Computed multicomponent signal, motion inline to shot-receiver.|RadialRotated|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Roll|Rotational sensor – Roll|Vessel motion signal, roll orientation.|Roll|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Seismic|Time domain seismic data|Undifferentiated seismic data in time.|Seismic|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Sweep|Sweep|Ideal pilot signal for vibrator.|Sweep|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|TimeDepth|Time-depth pairs|Time-to-depth correspondence.|TimeDepth|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|TimeVeloc|Time-velocity pairs|Velocities in time.|TimeVeloc|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Timing|Timing|Clock signal.|Timing|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|TransverseRotated|Rotated multicomponent seismic sensor – Transverse component|Computed multicomponent signal, motion perpendicular to shot-receiver.|TransverseRotated|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Uphole|Uphole|Signal measured on dynamite uphole geophone.|Uphole|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|VerticalComp|Multicomponent seismic sensor – Vertical component|Signal from velocity phone, vertical particle motion.|VerticalComp|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|VerticalRotated|Rotated multicomponent seismic sensor – Vertical component|Computed multicomponent signal, vertical motion.|VerticalRotated|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|VibRef|Vibrator reference|Filtered vibrator pilot.|VibRef|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Waterbreak|Waterbreak|Signal from waterbreak detector.|Waterbreak|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|Yaw|Rotational sensor – Yaw|Vessel motion signal, yaw orientation.|Yaw|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 
 
  
@@ -137,8 +153,8 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
-| Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicAttributes.SeismicAttributeTypeID | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicAttributes[].SeismicAttributeTypeID | many (as array) |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | SeismicAttributeTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
