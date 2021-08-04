@@ -14,7 +14,7 @@ A document can be any document that is required to be stored in an electronic fo
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of Document System Properties (Version 1.0.0)
+## 1. Table of Document System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ A document can be any document that is required to be stored in an electronic fo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Document Data Properties, Section AbstractCommonResources
+## 2. Table of Document Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ A document can be any document that is required to be stored in an electronic fo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Document Data Properties, Section AbstractWPCGroupType
+## 3. Table of Document Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -66,7 +66,7 @@ A document can be any document that is required to be stored in an electronic fo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Document Data Properties, Section AbstractWorkProductComponent
+## 4. Table of Document Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -124,7 +124,7 @@ A document can be any document that is required to be stored in an electronic fo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Document Data Properties, Section IndividualProperties
+## 5. Table of Document Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -140,7 +140,7 @@ A document can be any document that is required to be stored in an electronic fo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Document Data Properties, Section ExtensionProperties
+## 6. Table of Document Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -153,9 +153,8 @@ A document can be any document that is required to be stored in an electronic fo
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
-| Referred to by | [WellBarrierElementTest.1.0.0](../master-data/WellBarrierElementTest.1.0.0.md) | TestSteps[].SchematicID | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

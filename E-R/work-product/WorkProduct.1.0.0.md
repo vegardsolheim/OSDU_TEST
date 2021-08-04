@@ -15,7 +15,7 @@ A collection of work product components such as might be produced by a business 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of WorkProduct System Properties (Version 1.0.0)
+## 1. Table of WorkProduct System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ A collection of work product components such as might be produced by a business 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WorkProduct Data Properties, Section AbstractCommonResources
+## 2. Table of WorkProduct Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ A collection of work product components such as might be produced by a business 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WorkProduct Data Properties, Section IndividualProperties
+## 3. Table of WorkProduct Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -98,7 +98,7 @@ A collection of work product components such as might be produced by a business 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WorkProduct Data Properties, Section ExtensionProperties
+## 4. Table of WorkProduct Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -111,8 +111,8 @@ A collection of work product components such as might be produced by a business 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

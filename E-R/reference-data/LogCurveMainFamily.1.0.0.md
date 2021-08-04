@@ -14,7 +14,7 @@ LogCurveMainFamily is the Geological Physical Quantity Measured - such as porosi
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of LogCurveMainFamily System Properties (Version 1.0.0)
+## 1. Table of LogCurveMainFamily System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ LogCurveMainFamily is the Geological Physical Quantity Measured - such as porosi
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of LogCurveMainFamily Data Properties, Section AbstractCommonResources
+## 2. Table of LogCurveMainFamily Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ LogCurveMainFamily is the Geological Physical Quantity Measured - such as porosi
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of LogCurveMainFamily Data Properties, Section AbstractReferenceType
+## 3. Table of LogCurveMainFamily Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ LogCurveMainFamily is the Geological Physical Quantity Measured - such as porosi
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of LogCurveMainFamily Data Properties, Section ExtensionProperties
+## 4. Table of LogCurveMainFamily Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -152,7 +152,7 @@ LogCurveMainFamily is the Geological Physical Quantity Measured - such as porosi
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves[].LogCurveMainFamilyID | many (as array) |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | Curves[].LogCurveMainFamilyID | many (as array) |
  

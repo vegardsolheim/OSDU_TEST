@@ -14,7 +14,7 @@ A geologic region where an accumulation of deposited sediments has depressed or 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of BasinType System Properties (Version 1.0.0)
+## 1. Table of BasinType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ A geologic region where an accumulation of deposited sediments has depressed or 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of BasinType Data Properties, Section AbstractCommonResources
+## 2. Table of BasinType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ A geologic region where an accumulation of deposited sediments has depressed or 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of BasinType Data Properties, Section AbstractReferenceType
+## 3. Table of BasinType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ A geologic region where an accumulation of deposited sediments has depressed or 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of BasinType Data Properties, Section ExtensionProperties
+## 4. Table of BasinType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -132,7 +132,7 @@ A geologic region where an accumulation of deposited sediments has depressed or 
 |-----|-----|-----|-----|
 | Referred to by | [AbstractGeoBasinContext.1.0.0](../abstract/AbstractGeoBasinContext.1.0.0.md) | GeoTypeID | one |
 | Referred to by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | BasinTypeID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

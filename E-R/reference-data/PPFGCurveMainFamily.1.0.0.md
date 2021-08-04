@@ -14,7 +14,7 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of PPFGCurveMainFamily System Properties (Version 1.0.0)
+## 1. Table of PPFGCurveMainFamily System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PPFGCurveMainFamily Data Properties, Section AbstractCommonResources
+## 2. Table of PPFGCurveMainFamily Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PPFGCurveMainFamily Data Properties, Section AbstractReferenceType
+## 3. Table of PPFGCurveMainFamily Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PPFGCurveMainFamily Data Properties, Section ExtensionProperties
+## 4. Table of PPFGCurveMainFamily Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -121,8 +121,8 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveMainFamilyID | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

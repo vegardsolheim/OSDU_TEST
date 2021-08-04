@@ -13,7 +13,7 @@ A contract or other covenant between Company and counterparties which is relevan
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of Agreement System Properties (Version 1.0.0)
+## 1. Table of Agreement System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -40,7 +40,7 @@ A contract or other covenant between Company and counterparties which is relevan
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Agreement Data Properties, Section AbstractCommonResources
+## 2. Table of Agreement Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -49,7 +49,7 @@ A contract or other covenant between Company and counterparties which is relevan
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Agreement Data Properties, Section AbstractMaster
+## 3. Table of Agreement Data Properties, Section AbstractMaster
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -92,7 +92,7 @@ A contract or other covenant between Company and counterparties which is relevan
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Agreement Data Properties, Section IndividualProperties
+## 4. Table of Agreement Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -116,7 +116,7 @@ A contract or other covenant between Company and counterparties which is relevan
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Agreement Data Properties, Section ExtensionProperties
+## 5. Table of Agreement Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -130,8 +130,8 @@ A contract or other covenant between Company and counterparties which is relevan
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | ContractIDs[] | many (as array) |
-| Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

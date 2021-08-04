@@ -12,7 +12,7 @@ An auto-generated placeholder schema representing reference-data group-type reco
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of GenericReferenceData System Properties (Version 1.0.0)
+## 1. Table of GenericReferenceData System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -39,7 +39,7 @@ An auto-generated placeholder schema representing reference-data group-type reco
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GenericReferenceData Data Properties, Section AbstractCommonResources
+## 2. Table of GenericReferenceData Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

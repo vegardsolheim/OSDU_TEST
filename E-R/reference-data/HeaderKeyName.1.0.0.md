@@ -14,7 +14,7 @@ Reference data for header names of standard fields used in storage file formats,
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of HeaderKeyName System Properties (Version 1.0.0)
+## 1. Table of HeaderKeyName System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Reference data for header names of standard fields used in storage file formats,
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of HeaderKeyName Data Properties, Section AbstractCommonResources
+## 2. Table of HeaderKeyName Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Reference data for header names of standard fields used in storage file formats,
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of HeaderKeyName Data Properties, Section AbstractReferenceType
+## 3. Table of HeaderKeyName Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Reference data for header names of standard fields used in storage file formats,
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of HeaderKeyName Data Properties, Section ExtensionProperties
+## 4. Table of HeaderKeyName Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -125,7 +125,7 @@ Reference data for header names of standard fields used in storage file formats,
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping[].KeyName | many (as array) |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

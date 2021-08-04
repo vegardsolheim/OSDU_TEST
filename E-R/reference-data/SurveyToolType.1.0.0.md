@@ -3,19 +3,18 @@
 
 [[_TOC_]]
 
-# SurveyToolType [Status: NOT APPROVED!]
-Standardized Type of tool used
+# SurveyToolType 
+Used to describe The type of tool or equipment used to acquire this Directional Survey.  For example, gyroscopic, magnetic, MWD, TOTCO, acid bottle, etc. Follow OWSG reference data and support the ISCWSA survey tool definitions.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SurveyToolType:1.0.0`
-* Governance Authorities: osdu
+* Governance Authorities: None
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook SurveyToolType.1.0.0.xlsx](../../Proposals/reference-data/SurveyToolType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema SurveyToolType.1.0.0.json](../../Authoring/reference-data/SurveyToolType.1.0.0.json)
 * Link to &rarr; [Generated Schema SurveyToolType.1.0.0.json](../../Generated/reference-data/SurveyToolType.1.0.0.json)
 * Link to &rarr; [Example Record SurveyToolType.1.0.0.json](../../Examples/reference-data/SurveyToolType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of SurveyToolType System Properties (Version 1.0.0)
+## 1. Table of SurveyToolType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +41,7 @@ Standardized Type of tool used
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SurveyToolType Data Properties, Section AbstractCommonResources
+## 2. Table of SurveyToolType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +50,7 @@ Standardized Type of tool used
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SurveyToolType Data Properties, Section AbstractReferenceType
+## 3. Table of SurveyToolType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -74,16 +73,7 @@ Standardized Type of tool used
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SurveyToolType Data Properties, Section IndividualProperties
-
-|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Table of SurveyToolType Data Properties, Section ExtensionProperties
+## 4. Table of SurveyToolType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -212,8 +202,7 @@ Standardized Type of tool used
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
-| Referred to by | [SurveyProgram.1.0.0](../master-data/SurveyProgram.1.0.0.md) | SurveySections[].SurveyToolTypeID | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | SurveyToolTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

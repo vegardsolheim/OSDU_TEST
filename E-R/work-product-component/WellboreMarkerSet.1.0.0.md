@@ -16,7 +16,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of WellboreMarkerSet System Properties (Version 1.0.0)
+## 1. Table of WellboreMarkerSet System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -43,7 +43,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellboreMarkerSet Data Properties, Section AbstractCommonResources
+## 2. Table of WellboreMarkerSet Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -52,7 +52,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellboreMarkerSet Data Properties, Section AbstractWPCGroupType
+## 3. Table of WellboreMarkerSet Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -68,7 +68,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellboreMarkerSet Data Properties, Section AbstractWorkProductComponent
+## 4. Table of WellboreMarkerSet Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -126,7 +126,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellboreMarkerSet Data Properties, Section IndividualProperties
+## 5. Table of WellboreMarkerSet Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -144,6 +144,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 |data.VerticalMeasurement.VerticalCRSID &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Crsid|A vertical coordinate reference system defines the origin for height or depth values. It is expected that either VerticalCRSID or VerticalReferenceID reference is provided in a given vertical measurement array object, but not both.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurement.VerticalReferenceID|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Reference Id|The reference point from which the relative vertical measurement is made. This is only populated if the measurement has no VerticalCRSID specified. The value entered must be the VerticalMeasurementID for another vertical measurement array element in this resource or its parent facility, and as a chain of measurements, they must resolve ultimately to a Vertical CRS. It is expected that a VerticalCRSID or a VerticalReferenceID is provided in a given vertical measurement array object, but not both.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurement.VerticalMeasurementDescription|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Measurement Description|Text which describes a vertical measurement in detail.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|_data.Markers[]_| |_object_|_optional_|_Markers_|_-_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Markers[].MarkerName| |string|optional|Marker Name|Name of the Marker|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Markers[].MarkerMeasuredDepth| |number|optional|Marker Measured Depth|The depth at which the Marker was noted.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Markers[].MarkerDate| |string|optional|Marker Date|Timestamp of the date and time when the when the Marker was interpreted.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -162,7 +163,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellboreMarkerSet Data Properties, Section ExtensionProperties
+## 6. Table of WellboreMarkerSet Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -175,9 +176,8 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
-| Referred to by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | WellboreMarkerSetID | one |
+| Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

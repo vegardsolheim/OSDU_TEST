@@ -11,10 +11,11 @@ The Generic File template.
 * Link to &rarr; [Authoring Schema File.Generic.1.0.0.json](../../Authoring/dataset/File.Generic.1.0.0.json)
 * Link to &rarr; [Generated Schema File.Generic.1.0.0.json](../../Generated/dataset/File.Generic.1.0.0.json)
 * Link to &rarr; [Example Record File.Generic.1.0.0.json](../../Examples/dataset/File.Generic.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellboreMarkerSet:1.1.0`](../../Examples/WorkedExamples/WellboreMarkerSet.1.1.0/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of File.Generic System Properties (Version Generic.1.0.0)
+## 1. Table of File.Generic System Properties (Version Generic.1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +42,7 @@ The Generic File template.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of File.Generic Data Properties, Section AbstractCommonResources
+## 2. Table of File.Generic Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +51,7 @@ The Generic File template.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of File.Generic Data Properties, Section AbstractDataset
+## 3. Table of File.Generic Data Properties, Section AbstractDataset
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -67,7 +68,7 @@ The Generic File template.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of File.Generic Data Properties, Section AbstractFile
+## 4. Table of File.Generic Data Properties, Section AbstractFile
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -90,7 +91,7 @@ The Generic File template.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of File.Generic Data Properties, Section IndividualProperties
+## 5. Table of File.Generic Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -99,7 +100,7 @@ The Generic File template.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of File.Generic Data Properties, Section ExtensionProperties
+## 6. Table of File.Generic Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -14,7 +14,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of TubularAssembly System Properties (Version 1.0.0)
+## 1. Table of TubularAssembly System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TubularAssembly Data Properties, Section AbstractCommonResources
+## 2. Table of TubularAssembly Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TubularAssembly Data Properties, Section AbstractWPCGroupType
+## 3. Table of TubularAssembly Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -66,7 +66,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TubularAssembly Data Properties, Section AbstractWorkProductComponent
+## 4. Table of TubularAssembly Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -124,7 +124,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TubularAssembly Data Properties, Section IndividualProperties
+## 5. Table of TubularAssembly Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -160,7 +160,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TubularAssembly Data Properties, Section ExtensionProperties
+## 6. Table of TubularAssembly Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -173,16 +173,10 @@ Well Tubular data contains information on the tubular assemblies and their compo
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [BHARun.1.0.0](../master-data/BHARun.1.0.0.md) | TubularID | one |
-| Referred to by | [CasingDesign.1.0.0](../master-data/CasingDesign.1.0.0.md) | TubularID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
-| Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].InstalledTubularAssemblyID | many (as array) |
-| Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | WorkStringID | one |
-| Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | TubularAssemblyID | one |
+| Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [TubularComponent.1.0.0](TubularComponent.1.0.0.md) | ParentAssemblyID | one |
 | Referred to by | [TubularUmbilical.1.0.0](TubularUmbilical.1.0.0.md) | ParentAssemblyID | one |
-| Referred to by | [WellboreArchitecture.1.0.0](../master-data/WellboreArchitecture.1.0.0.md) | InstalledTubulars[].TubularAssemblyID | many (as array) |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -14,7 +14,7 @@ Reference data for primitive data format types which describe the computer inter
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of WordFormatType System Properties (Version 1.0.0)
+## 1. Table of WordFormatType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ Reference data for primitive data format types which describe the computer inter
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WordFormatType Data Properties, Section AbstractCommonResources
+## 2. Table of WordFormatType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Reference data for primitive data format types which describe the computer inter
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WordFormatType Data Properties, Section AbstractReferenceType
+## 3. Table of WordFormatType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Reference data for primitive data format types which describe the computer inter
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WordFormatType Data Properties, Section ExtensionProperties
+## 4. Table of WordFormatType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -114,7 +114,7 @@ Reference data for primitive data format types which describe the computer inter
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping[].WordFormat | many (as array) |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | WordFormat | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
