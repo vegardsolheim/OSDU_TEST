@@ -14,7 +14,7 @@ A section of a wellbore of a constant diameter
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of HoleSection System Properties (Version 1.0.0)
+## 1. Table of HoleSection System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,7 +41,7 @@ A section of a wellbore of a constant diameter
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of HoleSection Data Properties, Section AbstractCommonResources
+## 2. Table of HoleSection Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ A section of a wellbore of a constant diameter
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of HoleSection Data Properties, Section AbstractMaster
+## 3. Table of HoleSection Data Properties, Section AbstractMaster
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -93,7 +93,7 @@ A section of a wellbore of a constant diameter
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of HoleSection Data Properties, Section IndividualProperties
+## 4. Table of HoleSection Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -108,7 +108,7 @@ A section of a wellbore of a constant diameter
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of HoleSection Data Properties, Section ExtensionProperties
+## 5. Table of HoleSection Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -122,10 +122,10 @@ A section of a wellbore of a constant diameter
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [CasingDesign.1.0.0](CasingDesign.1.0.0.md) | HoleSectionID | one |
-| Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [EvaluationPlan.1.0.0](EvaluationPlan.1.0.0.md) | ReservoirEvaluations[].HoleSectionID | many (as array) |
 | Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | FluidIntervals[].HoleSectionID | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [RigUtilization.1.0.0](RigUtilization.1.0.0.md) | HoleSectionId | one |
 | Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | HoleSectionID | one |
 | Referred to by | [WellboreArchitecture.1.0.0](WellboreArchitecture.1.0.0.md) | HoleSectionIDs[] | many (as array) |

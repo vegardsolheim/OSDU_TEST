@@ -173,10 +173,16 @@ Well Tubular data contains information on the tubular assemblies and their compo
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [BHARun.1.0.0](../master-data/BHARun.1.0.0.md) | TubularID | one |
+| Referred to by | [CasingDesign.1.0.0](../master-data/CasingDesign.1.0.0.md) | TubularID | one |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].InstalledTubularAssemblyID | many (as array) |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | WorkStringID | one |
+| Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | TubularAssemblyID | one |
 | Referred to by | [TubularComponent.1.0.0](TubularComponent.1.0.0.md) | ParentAssemblyID | one |
 | Referred to by | [TubularUmbilical.1.0.0](TubularUmbilical.1.0.0.md) | ParentAssemblyID | one |
+| Referred to by | [WellboreArchitecture.1.0.0](../master-data/WellboreArchitecture.1.0.0.md) | InstalledTubulars[].TubularAssemblyID | many (as array) |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

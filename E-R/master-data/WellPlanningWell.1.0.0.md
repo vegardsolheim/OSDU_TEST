@@ -16,7 +16,7 @@ Information about a single well. A well is a unique surface location from which 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of WellPlanningWell System Properties (Version 1.0.0)
+## 1. Table of WellPlanningWell System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -43,7 +43,7 @@ Information about a single well. A well is a unique surface location from which 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellPlanningWell Data Properties, Section AbstractCommonResources
+## 2. Table of WellPlanningWell Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -52,7 +52,7 @@ Information about a single well. A well is a unique surface location from which 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellPlanningWell Data Properties, Section IndividualProperties
+## 3. Table of WellPlanningWell Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -69,7 +69,7 @@ Information about a single well. A well is a unique surface location from which 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellPlanningWell Data Properties, Section ExtensionProperties
+## 4. Table of WellPlanningWell Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -82,8 +82,8 @@ Information about a single well. A well is a unique surface location from which 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | WellID | one |
 | Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | WellPlanningWellID | one |
  

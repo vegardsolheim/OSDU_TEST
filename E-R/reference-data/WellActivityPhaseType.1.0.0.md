@@ -15,7 +15,7 @@ Key milestones in a well activity program, usually based on the major sections o
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of WellActivityPhaseType System Properties (Version 1.0.0)
+## 1. Table of WellActivityPhaseType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ Key milestones in a well activity program, usually based on the major sections o
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellActivityPhaseType Data Properties, Section AbstractCommonResources
+## 2. Table of WellActivityPhaseType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ Key milestones in a well activity program, usually based on the major sections o
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellActivityPhaseType Data Properties, Section AbstractReferenceType
+## 3. Table of WellActivityPhaseType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -74,7 +74,7 @@ Key milestones in a well activity program, usually based on the major sections o
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellActivityPhaseType Data Properties, Section IndividualProperties
+## 4. Table of WellActivityPhaseType Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -83,7 +83,7 @@ Key milestones in a well activity program, usually based on the major sections o
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of WellActivityPhaseType Data Properties, Section ExtensionProperties
+## 5. Table of WellActivityPhaseType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -133,7 +133,7 @@ Key milestones in a well activity program, usually based on the major sections o
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [WellActivityProgram.1.0.0](../master-data/WellActivityProgram.1.0.0.md) | Phases[].TypeID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -199,12 +199,12 @@
             "ResidualSeverity": {
               "type": "number",
               "title": "Residual Severity",
-              "description": "Severity Level of the Risk. \n\t\t\t\t\tValues of 1 through 5 with 1 being the lowest."
+              "description": "Severity Level of the Risk. _x000D_\t\t\t\t\tValues of 1 through 5 with 1 being the lowest."
             },
             "ResidualProbability": {
               "type": "number",
               "title": "Residual Probability",
-              "description": "Probability Level of the Risk.\n\t\t\t\t\tValues of 1 through 5 with 1 being the lowest."
+              "description": "Probability Level of the Risk._x000D_\t\t\t\t\tValues of 1 through 5 with 1 being the lowest."
             },
             "RiskAssociatedObjectIDs": {
               "type": "array",
@@ -224,22 +224,22 @@
             "InitialSeverity": {
               "type": "number",
               "title": "Initial Severity",
-              "description": "Initial Severity Level of the Risk. \n\t\t\t\t\tValues of 1 through 5 with 1 being the lowest."
+              "description": "Initial Severity Level of the Risk. _x000D_\t\t\t\t\tValues of 1 through 5 with 1 being the lowest."
             },
             "InitialProbability": {
               "type": "number",
               "title": "Initial Probability",
-              "description": "Initial Probability Level of the Risk.\n\t\t\t\t\tValues of 1 through 5 with 1 being the lowest."
+              "description": "Initial Probability Level of the Risk._x000D_\t\t\t\t\tValues of 1 through 5 with 1 being the lowest."
             },
             "InitialRiskScore": {
               "type": "number",
               "title": "Initial Risk Score",
-              "description": "Score computed as of \"Pre-Mitigation\" which is the combination of : \nInitial Severity * Initial Probability \nValues of 1 through 25 with 1 being the lowest."
+              "description": "Score computed as of \"Pre-Mitigation\" which is the combination of : _x000D_Initial Severity * Initial Probability _x000D_Values of 1 through 25 with 1 being the lowest."
             },
             "ResidualRiskScore": {
               "type": "number",
               "title": "Residual Risk",
-              "description": "Score computed as of \"Post-Mitigation\" which is the combination of : \nCombination of Residual Severity * Residual Probability\nValues of 1 through 25 with 1 being the lowest."
+              "description": "Score computed as of \"Post-Mitigation\" which is the combination of : _x000D_Combination of Residual Severity * Residual Probability_x000D_Values of 1 through 25 with 1 being the lowest."
             },
             "RiskHierarchyLevelID": {
               "type": "string",
@@ -427,17 +427,17 @@
             "NetRiskScore": {
               "type": "number",
               "title": "Net Score",
-              "description": "Assumes PREVENTION AND MITIGATION barriers are in place to manage the risk event  which is the combination of : \nNet Severity * Net Probability"
+              "description": "Assumes PREVENTION AND MITIGATION barriers are in place to manage the risk event  which is the combination of : _x000D_Net Severity * Net Probability"
             },
             "RelatedRiskSetID": {
               "type": "string",
               "title": "Related RiskSet ID",
               "description": "Identifier of the Related Risks collection",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Collection:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PersistedCollection:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
-                  "GroupType": "master-data",
-                  "EntityType": "Collection"
+                  "GroupType": "work-product-component",
+                  "EntityType": "PersistedCollection"
                 }
               ]
             }

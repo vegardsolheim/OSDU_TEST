@@ -115,20 +115,33 @@ abstract class "AbstractWellRisk" <<abstract>>
    "Risk" *-- "*" "AbstractContact" : "Mitigations[].Responsibles[]"
    "Risk" --> "1" "Organisation" : "AffectedPersonnel"
    "Risk" *-- "*" "AbstractContact" : "RiskResponsibles[]"
-   class "Collection" <<master-data>>
-   "Risk" --> "1" "Collection" : "RelatedRiskSetID"
-   "Collection" *-- "1" "AbstractMaster" : "allOf"
+   class "PersistedCollection" <<work-product-component>>
+   "Risk" --> "1" "PersistedCollection" : "RelatedRiskSetID"
+   abstract class "AbstractWPCGroupType" <<abstract>>
+   "PersistedCollection" *-- "1" "AbstractWPCGroupType" : "allOf"
+   class "dataset/AnyObject" <<dataset>>
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets[]"
+   class "ArtefactRole" <<reference-data>>
+   "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts[].RoleID"
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts[].ResourceID"
+   abstract class "AbstractWorkProductComponent" <<abstract>>
+   "PersistedCollection" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+   "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
+   class "any-group-type/AnyObject" <<any-group-type>>
+   "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
    class "master-data/AnyObject" <<master-data>>
-   "Collection" --> "*" "master-data/AnyObject" : "MemberIDs[]"
+   "PersistedCollection" --> "*" "master-data/AnyObject" : "MemberIDs[]"
    class "reference-data/AnyObject" <<reference-data>>
-   "Collection" --> "*" "reference-data/AnyObject" : "MemberIDs[]"
+   "PersistedCollection" --> "*" "reference-data/AnyObject" : "MemberIDs[]"
    class "work-product-component/AnyObject" <<work-product-component>>
-   "Collection" --> "*" "work-product-component/AnyObject" : "MemberIDs[]"
+   "PersistedCollection" --> "*" "work-product-component/AnyObject" : "MemberIDs[]"
    class "work-product/AnyObject" <<work-product>>
-   "Collection" --> "*" "work-product/AnyObject" : "MemberIDs[]"
+   "PersistedCollection" --> "*" "work-product/AnyObject" : "MemberIDs[]"
    class "CollectionPurpose" <<reference-data>>
-   "Collection" --> "1" "CollectionPurpose" : "PurposeID"
-   "Collection" --> "1" "Collection" : "ParentCollectionID"
+   "PersistedCollection" --> "1" "CollectionPurpose" : "PurposeID"
+   "PersistedCollection" --> "1" "PersistedCollection" : "ParentCollectionID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

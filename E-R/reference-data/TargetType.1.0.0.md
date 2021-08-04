@@ -15,7 +15,7 @@ Target Category such as geological target or driller target
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of TargetType System Properties (Version 1.0.0)
+## 1. Table of TargetType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,7 +42,7 @@ Target Category such as geological target or driller target
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TargetType Data Properties, Section AbstractCommonResources
+## 2. Table of TargetType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ Target Category such as geological target or driller target
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TargetType Data Properties, Section AbstractReferenceType
+## 3. Table of TargetType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -74,7 +74,7 @@ Target Category such as geological target or driller target
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TargetType Data Properties, Section IndividualProperties
+## 4. Table of TargetType Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -83,7 +83,7 @@ Target Category such as geological target or driller target
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TargetType Data Properties, Section ExtensionProperties
+## 5. Table of TargetType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -115,8 +115,8 @@ Target Category such as geological target or driller target
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [GeometricTargetSet.1.0.0](../master-data/GeometricTargetSet.1.0.0.md) | Targets[].Type | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

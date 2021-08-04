@@ -207,6 +207,7 @@ class "PlannedCementJob" <<master-data>>
    "WellboreMarkerSet" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "WellboreMarkerSet" --> "1" "Wellbore" : "WellboreID"
    "WellboreMarkerSet" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   "WellboreMarkerSet" --> "*" "UnitOfMeasure" : "AvailableMarkerProperties[].MarkerPropertyUnitID"
    class "PlannedLithology" <<work-product-component>>
    "WellPlanningWellbore" --> "1" "PlannedLithology" : "PlannedLithologyID"
    "PlannedLithology" *-- "1" "AbstractWPCGroupType" : "allOf"
