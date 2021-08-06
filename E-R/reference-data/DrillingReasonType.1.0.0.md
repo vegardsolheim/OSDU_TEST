@@ -41,7 +41,7 @@ Used to describe the type of drilling reasons.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of DrillingReasonType Data Properties, Section AbstractCommonResources
+## 2. Table of DrillingReasonType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Used to describe the type of drilling reasons.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of DrillingReasonType Data Properties, Section AbstractReferenceType
+## 3. Table of DrillingReasonType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Used to describe the type of drilling reasons.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of DrillingReasonType Data Properties, Section ExtensionProperties
+## 4. Table of DrillingReasonType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -109,7 +109,7 @@ Used to describe the type of drilling reasons.
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractWellboreDrillingReason.1.0.0](../abstract/AbstractWellboreDrillingReason.1.0.0.md) | DrillingReasonTypeID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

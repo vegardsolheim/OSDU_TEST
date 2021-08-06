@@ -41,7 +41,7 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of PropertyNameType Data Properties, Section AbstractCommonResources
+## 2. Table of PropertyNameType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of PropertyNameType Data Properties, Section AbstractReferenceType
+## 3. Table of PropertyNameType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -73,7 +73,7 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of PropertyNameType Data Properties, Section ExtensionProperties
+## 4. Table of PropertyNameType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -107,7 +107,7 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | PropertyNameTypes[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
