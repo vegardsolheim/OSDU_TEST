@@ -64,13 +64,13 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
 1. **master-data `XxxID` and reference-data `ID`** <br>
    Updated title and description of the ID properties in master-data and reference-data group-types. These are 
    intended to refer to _external IDs_ in e.g., in external master data management systems.
-1. **Collection** <br>
-   1. Added support for a generic collection entity, which can refer to any master-data, reference-data, work-product and/or
+1. ~~**Collection**~~ see PersistedCollection below<br>
+   1. ~~Added support for a generic collection entity, which can refer to any master-data, reference-data, work-product and/or
       work-product-component group-type member. Collection is not to be confused with the transient 
       [DataCollection](../E-R/data-collection/DataCollection.1.0.0.md). The new entity is documented here:
-      [`osdu:wks:master-data--Collection:1.0.0`](../E-R/master-data/Collection.1.0.0.md).
-   1. The collection purpose or intent is classified by a new reference value type
-      [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../E-R/reference-data/CollectionPurpose.1.0.0.md).
+      [`osdu:wks:master-data--Collection:1.0.0`](work-product-component/PersistedCollection.1.0.0.md).~~
+   1. ~~The collection purpose or intent is classified by a new reference value type
+      [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../E-R/reference-data/CollectionPurpose.1.0.0.md).~~
 1. **UnitOfMeasureConfiguration** <br>
    A new LOCAL reference value type holding UnitOfMeasure and numeric presentation details - mainly for applications.
    It allows defaulting, customizations and personalization (this is driven by application logic of course) and
@@ -88,7 +88,7 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
    1. Also added a `title` for Well and Wellbore's VerticalMeasurementID element.<br>
    1. Also improved: the large table describing the `data` properties in the E-R markdown are split into sections by `allOf`
       array members.
-1. **WellboreMarkerSet** <br>
+2. **WellboreMarkerSet** <br>
    Similar modernization as for WellLog;1.1.0 and WellboreTrajectory:1.1.0. The content for the 'bulk' data 
    (e.g., in the CSV file) ws worked out earlier by Chris Hough and Daniel Perna, 
    [see here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/wikis/Principles-for-Creating-OSDU-CSV-Templates#approved-templates):
@@ -102,3 +102,12 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
       1. `data.Markers[].MarkerSubSeaVerticalDepth` The Marker's TVD converted to a Sub-Sea Vertical depth, i.e., 
          below Mean Sea Level. Note that TVD values above MSL are negative. This is the same as true vertical 
          depth referenced to the vertical CRS “MSL depth”.
+3. **PersistedCollection** <br>
+   Moved `master-data--Collection` (created earlier above) to the work-product-component group-type as 
+   `osdu:wks:work-product-component--PersistedCollection:1.0.0`.
+   1. Added support for a generic collection entity, which can refer to any master-data, reference-data, work-product and/or
+      work-product-component group-type member. PersistedCollection is not to be confused with the transient 
+      [DataCollection](../E-R/data-collection/DataCollection.1.0.0.md). The new entity is documented here:
+      [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](work-product-component/PersistedCollection.1.0.0.md).
+   2. The collection purpose or intent is classified by a new reference value type
+      [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../E-R/reference-data/CollectionPurpose.1.0.0.md).
