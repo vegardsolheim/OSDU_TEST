@@ -47,6 +47,7 @@
   "osdu:wks:Manifest:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--File.Generic:1.0.0": "DEVELOPMENT",
+  "osdu:wks:dataset--File.GeoJSON:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--File.WITSML:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0": "DEVELOPMENT",

@@ -55,6 +55,7 @@
 ## "dataset" Schemas
 * [File.CompressedVectorHeaders.1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md)
 * [File.Generic.1.0.0](dataset/File.Generic.1.0.0.md)
+* [File.GeoJSON.1.0.0](dataset/File.GeoJSON.1.0.0.md)
 * [File.WITSML.1.0.0](dataset/File.WITSML.1.0.0.md)
 * [FileCollection.Bluware.OpenVDS.1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)
 * [FileCollection.Esri.Shape.1.0.0](dataset/FileCollection.Esri.Shape.1.0.0.md)
