@@ -203,6 +203,63 @@
         "AttributionRevision": "June-01-01",
         "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417."
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:Esri.ShapeFile",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Esri Shapefile",
+        "Description": "The format specification for Esri shape files, a vector data format for geographic information systems.",
+        "Code": "Esri.ShapeFile",
+        "AttributionAuthority": "Esri",
+        "AttributionPublication": "https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf",
+        "AttributionRevision": "ESRI Shapefile Technical Description, July 1998",
+        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA b218521c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:GeoJSON",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GeoJSON",
+        "Description": "The format definition for GeoJSON as JSON schema for draft-07.",
+        "Code": "GeoJSON",
+        "AttributionAuthority": "geojson.org",
+        "AttributionPublication": "https://geojson.org/schema/FeatureCollection.json",
+        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA b218521c."
+      }
     }
   ]
 }

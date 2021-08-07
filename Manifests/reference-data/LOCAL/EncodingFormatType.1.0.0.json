@@ -134,6 +134,74 @@
         "AttributionRevision": "MURATA Makoto, 2011-03-16",
         "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417."
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:x-gis%2Fx-shapefile",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "x-gis/x-shapefile",
+        "NameAlias": [
+          {
+            "AliasName": "shapefile"
+          }
+        ],
+        "Description": "The media type for Esri shapefiles, a vector data format for geographic information systems.",
+        "Code": "x-gis/x-shapefile",
+        "AttributionAuthority": "Esri",
+        "AttributionPublication": "https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf",
+        "AttributionRevision": "ESRI Shapefile Technical Description, July 1998",
+        "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA b218521c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:application%2Fgeo%2Bjson",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "application/geo+json",
+        "NameAlias": [
+          {
+            "AliasName": "GeoJSON"
+          }
+        ],
+        "Description": "GeoJSON is an open standard format designed for representing simple geographical features, along with their non-spatial attributes. It is based on the JSON format.",
+        "Code": "application/geo+json",
+        "AttributionAuthority": "geojson.org",
+        "AttributionPublication": "https://datatracker.ietf.org/doc/html/rfc7946",
+        "AttributionRevision": "RFC 7946, August 2016 (with errata)",
+        "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA b218521c."
+      }
     }
   ]
 }
