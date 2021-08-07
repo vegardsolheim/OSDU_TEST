@@ -11,6 +11,7 @@ System-level object containing business and technical metadata for an external O
 * Link to &rarr; [Authoring Schema ConnectedSourceRegistryEntry.1.0.0.json](../../Authoring/master-data/ConnectedSourceRegistryEntry.1.0.0.json)
 * Link to &rarr; [Generated Schema ConnectedSourceRegistryEntry.1.0.0.json](../../Generated/master-data/ConnectedSourceRegistryEntry.1.0.0.json)
 * Link to &rarr; [Example Record ConnectedSourceRegistryEntry.1.0.0.json](../../Examples/master-data/ConnectedSourceRegistryEntry.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

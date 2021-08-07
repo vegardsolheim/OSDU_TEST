@@ -11,6 +11,7 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 * Link to &rarr; [Authoring Schema ConnectedSourceDataJob.1.0.0.json](../../Authoring/master-data/ConnectedSourceDataJob.1.0.0.json)
 * Link to &rarr; [Generated Schema ConnectedSourceDataJob.1.0.0.json](../../Generated/master-data/ConnectedSourceDataJob.1.0.0.json)
 * Link to &rarr; [Example Record ConnectedSourceDataJob.1.0.0.json](../../Examples/master-data/ConnectedSourceDataJob.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
