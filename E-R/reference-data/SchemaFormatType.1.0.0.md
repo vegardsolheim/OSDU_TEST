@@ -84,7 +84,7 @@ Used to describe the type of schema formats.
 
 # Reference Values for SchemaFormatType.1.0.0
 
-* Status: Published
+* Status: Authoring
 * Governance: LOCAL
 
 
@@ -92,6 +92,8 @@ Used to describe the type of schema formats.
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |CWLS%20LAS2|CWLS LAS2|LAS 2|Log ASCII Standard version 2.0|CWLS LAS2|CWLS|https://www.cwls.org/wp-content/uploads/2014/09/LAS_20_Update_Jan2014.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2014-01-01 00:00:00|
 |CWLS%20LAS3|CWLS LAS3|LAS 3|Log ASCII Standard version 3.0|CWLS LAS3|CWLS|https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|June-01-01|
+|Esri.ShapeFile|Esri Shapefile|None|The format specification for Esri shape files, a vector data format for geographic information systems.|Esri.ShapeFile|Esri|https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf|Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA b218521c.|ESRI Shapefile Technical Description, July 1998|
+|GeoJSON|GeoJSON|None|The format definition for GeoJSON as JSON schema for draft-07.|GeoJSON|geojson.org|https://geojson.org/schema/FeatureCollection.json|Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA b218521c.|-|
 |IOGP%20P1%2F11|IOGP P1/11|P1/11|Seismic line navigation format P1/11.|IOGP P1/11|IOGP|https://www.iogp.org/bookstore/product/ogp-p111-geophysical-position-data-exchange-format/|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2012-11-01 00:00:00|
 |IOGP%20P6%2F11|IOGP P6/11|P6/11|Seismic bin grid exchange format.|IOGP P6/11|IOGP|https://www.iogp.org/bookstore/product/ogp-p611-seismic-bin-grid-data-exchange-format/|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2017-07-01 00:00:00|
 |UKOOA%20P1%2F84|UKOOA P1/84|P1/84|Seismic line navigation format P1/84.|UKOOA P1/84|UKOOA|https://32zn56499nov99m251h4e9t8-wpengine.netdna-ssl.com/wp-content/uploads/2016/12/UKOOA_P184.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|-|

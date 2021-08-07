@@ -84,16 +84,18 @@ Used to describe the type of encoding formats.
 
 # Reference Values for EncodingFormatType.1.0.0
 
-* Status: Published
+* Status: Authoring
 * Governance: LOCAL
 
 
 |`id` with prefix `namespace:reference-data--EncodingFormatType:`|Name|NameAlias[].AliasName|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|application%2Fgeo%2Bjson|application/geo+json|GeoJSON|GeoJSON is an open standard format designed for representing simple geographical features, along with their non-spatial attributes. It is based on the JSON format.|application/geo+json|geojson.org|https://datatracker.ietf.org/doc/html/rfc7946|RFC 7946, August 2016 (with errata)|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA b218521c.|
 |application%2Fvnd.openxmlformats-officedocument.spreadsheetml.sheet|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|XLSX|Excel or OpenOffice spreadsheets.|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|IANA|https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|MURATA Makoto, 2011-03-16|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
 |text%2Fcsv|text/csv|CSV|Text with comma-separated values.|text/csv|IANA|https://tools.ietf.org/html/rfc4180|RFC 4180, October 2005|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
 |text%2Fmarkdown|text/markdown|MD|Text as markdown.|text/markdown|-|https://tools.ietf.org/html/rfc7763|RFC 7763, March 2016|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
 |text%2Fxml|text/xml|XML|Text as Extensible Markup Language (XML).|text/xml|-|https://tools.ietf.org/html/rfc7303|RFC 7303, July 2014|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
+|x-gis%2Fx-shapefile|x-gis/x-shapefile|shapefile|The media type for Esri shapefiles, a vector data format for geographic information systems.|x-gis/x-shapefile|Esri|https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf|ESRI Shapefile Technical Description, July 1998|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA b218521c.|
 
 
  
