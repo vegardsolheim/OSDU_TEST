@@ -2076,16 +2076,23 @@
       },
       {
         "cardinality": "*",
-        "name": "SecuritySchemes[].Type",
+        "name": "SecuritySchemes[].TypeID",
         "targetEntity": "SecuritySchemeType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "SecuritySchemes[].Flow",
+        "name": "SecuritySchemes[].FlowTypeID",
         "targetEntity": "OAuth2FlowType",
         "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SourceOrganisationID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
         "type": "relation"
       }
     ]

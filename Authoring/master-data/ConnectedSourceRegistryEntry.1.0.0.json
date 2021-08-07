@@ -72,9 +72,9 @@
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "Evergreen"
               },
-              "Type": {
+              "TypeID": {
                 "type": "string",
-                "title": "Scheme type",
+                "title": "Scheme Type Identifier",
                 "description": "Type of security schema",
                 "example": "namespace:reference-data--SecuritySchemeType:OAuth2:",
                 "x-osdu-attribution-authority": "The Open Group",
@@ -82,9 +82,9 @@
                 "x-osdu-attribution-revision": "Evergreen",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SecuritySchemeType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
-              "Flow": {
+              "FlowTypeID": {
                 "type": "string",
-                "title": "OAuth2 flow type",
+                "title": "OAuth2 Flow Type Identifier",
                 "description": "OAuth2 flow, or grant type",
                 "example": "namespace:reference-data--OAuth2FlowType:client_credentials:",
                 "x-osdu-attribution-authority": "The Open Group",
@@ -211,10 +211,16 @@
             },
             "required": [
               "Name",
-              "Type",
+              "TypeID",
               "SecretRepoUrl"
             ]
           }
+        },
+        "SourceOrganisationID": {
+          "type": "string",
+          "title": "Source Organisation ID",
+          "description": "Identifier of the organisation that the registered source belongs to.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       },
       "required": [

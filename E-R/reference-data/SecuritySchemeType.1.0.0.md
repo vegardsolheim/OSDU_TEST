@@ -113,7 +113,7 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
-| Referred to by | [ConnectedSourceRegistryEntry.1.0.0](../master-data/ConnectedSourceRegistryEntry.1.0.0.md) | SecuritySchemes[].Type | many (as array) |
+| Referred to by | [ConnectedSourceRegistryEntry.1.0.0](../master-data/ConnectedSourceRegistryEntry.1.0.0.md) | SecuritySchemes[].TypeID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

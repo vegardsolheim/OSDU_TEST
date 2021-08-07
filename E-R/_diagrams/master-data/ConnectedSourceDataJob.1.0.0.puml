@@ -111,6 +111,7 @@ class "ConnectedSourceDataJob" <<master-data>>
    "Agreement" --> "*" "Organisation" : "Counterparties[]"
    class "any-group-type/AnyObject" <<any-group-type>>
    "Agreement" --> "*" "any-group-type/AnyObject" : "RestrictedResources[].ResourceID"
+   "ConnectedSourceRegistryEntry" --> "1" "Organisation" : "SourceOrganisationID"
    "ConnectedSourceDataJob" *-- "1" "AbstractLegalTags" : "OnIngestionLegalTags"
    "ConnectedSourceDataJob" *-- "1" "AbstractAccessControlList" : "OnIngestionAcl"
 }

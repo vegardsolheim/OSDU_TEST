@@ -106,6 +106,7 @@ class "ConnectedSourceRegistryEntry" <<master-data>>
    "Agreement" --> "*" "Organisation" : "Counterparties[]"
    class "any-group-type/AnyObject" <<any-group-type>>
    "Agreement" --> "*" "any-group-type/AnyObject" : "RestrictedResources[].ResourceID"
+   "ConnectedSourceRegistryEntry" --> "1" "Organisation" : "SourceOrganisationID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

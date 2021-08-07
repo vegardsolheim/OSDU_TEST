@@ -103,6 +103,7 @@ class "ConnectedSource:Generic" <<dataset>>
    "Agreement" --> "*" "Organisation" : "Counterparties[]"
    class "any-group-type/AnyObject" <<any-group-type>>
    "Agreement" --> "*" "any-group-type/AnyObject" : "RestrictedResources[].ResourceID"
+   "ConnectedSourceRegistryEntry" --> "1" "Organisation" : "SourceOrganisationID"
    class "ConnectedSourceDataJob" <<master-data>>
    "ConnectedSource:Generic" --> "1" "ConnectedSourceDataJob" : "ConnectedSourceDataJobID"
    "ConnectedSourceDataJob" *-- "1" "AbstractMaster" : "allOf"
