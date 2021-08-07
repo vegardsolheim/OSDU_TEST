@@ -98,7 +98,6 @@
 |&rarr; [`osdu:wks:master-data--ActivityTemplateArc:1.0.0`](../master-data/ActivityTemplateArc.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Agreement:1.0.0`](../master-data/Agreement.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Basin:1.0.0`](../master-data/Basin.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:master-data--Collection:1.0.0`](../master-data/Collection.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.0.0`](../master-data/ConnectedSourceDataJob.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0`](../master-data/ConnectedSourceRegistryEntry.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Field:1.0.0`](../master-data/Field.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
@@ -261,6 +260,7 @@
 |&rarr; [`osdu:wks:work-product-component--FaultSystem:1.0.0`](../work-product-component/FaultSystem.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--NotionalSeismicLine:1.0.0`](../work-product-component/NotionalSeismicLine.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--PPFGDataset:1.0.0`](../work-product-component/PPFGDataset.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](../work-product-component/PersistedCollection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicBinGrid:1.0.0`](../work-product-component/SeismicBinGrid.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--SeismicHorizon:1.0.0`](../work-product-component/SeismicHorizon.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--SeismicLineGeometry:1.0.0`](../work-product-component/SeismicLineGeometry.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
@@ -283,7 +283,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of Changed Schemas
-**Number of changed Schemas: 166**
+**Number of changed Schemas: 165**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -298,7 +298,6 @@
 |&rarr; [`osdu:wks:master-data--ActivityTemplateArc:1.0.0`](../master-data/ActivityTemplateArc.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Agreement:1.0.0`](../master-data/Agreement.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Basin:1.0.0`](../master-data/Basin.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:master-data--Collection:1.0.0`](../master-data/Collection.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Field:1.0.0`](../master-data/Field.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`](../master-data/GeoPoliticalEntity.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Organisation:1.0.0`](../master-data/Organisation.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
@@ -455,7 +454,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 9**
+**Number of new Schemas: 10**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -467,4 +466,5 @@
 |&rarr; [`osdu:wks:reference-data--MarkerPropertyType:1.0.0`](../reference-data/MarkerPropertyType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--OAuth2FlowType:1.0.0`](../reference-data/OAuth2FlowType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--SecuritySchemeType:1.0.0`](../reference-data/SecuritySchemeType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](../work-product-component/PersistedCollection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../work-product-component/WellboreMarkerSet.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|

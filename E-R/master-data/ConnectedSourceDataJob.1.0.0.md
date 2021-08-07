@@ -41,7 +41,7 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of ConnectedSourceDataJob Data Properties, Section AbstractCommonResources
+## 2. Table of ConnectedSourceDataJob Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of ConnectedSourceDataJob Data Properties, Section AbstractMaster
+## 3. Table of ConnectedSourceDataJob Data Properties, Section AbstractMaster
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -93,7 +93,7 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of ConnectedSourceDataJob Data Properties, Section IndividualProperties
+## 4. Table of ConnectedSourceDataJob Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -128,7 +128,7 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of ConnectedSourceDataJob Data Properties, Section ExtensionProperties
+## 5. Table of ConnectedSourceDataJob Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -141,9 +141,9 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [ConnectedSource.Generic.1.0.0](../dataset/ConnectedSource.Generic.1.0.0.md) | ConnectedSourceDataJobID | one |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

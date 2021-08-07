@@ -41,7 +41,7 @@ The dataset linked to a connected source.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 1. Table of ConnectedSource.Generic Data Properties, Section AbstractCommonResources
+## 2. Table of ConnectedSource.Generic Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ The dataset linked to a connected source.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of ConnectedSource.Generic Data Properties, Section AbstractDataset
+## 3. Table of ConnectedSource.Generic Data Properties, Section AbstractDataset
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -67,7 +67,7 @@ The dataset linked to a connected source.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of ConnectedSource.Generic Data Properties, Section IndividualProperties
+## 4. Table of ConnectedSource.Generic Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -81,7 +81,7 @@ The dataset linked to a connected source.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of ConnectedSource.Generic Data Properties, Section ExtensionProperties
+## 5. Table of ConnectedSource.Generic Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
