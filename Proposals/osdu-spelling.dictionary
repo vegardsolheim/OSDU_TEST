@@ -118,6 +118,7 @@ iso19111
 j
 jaxis
 jcgm
+jgw
 jobpro
 jobset
 json
@@ -157,6 +158,7 @@ nmo
 nondisclosure
 northing
 noscale
+ogc
 optionally
 orthorhombic
 osdu
@@ -171,12 +173,14 @@ pb
 pdf
 persistable
 petrophysical
+pgw
 phv
 picklist
 pk
 placeholder
 plugback
 pm
+png
 polyline
 poststack
 pp
@@ -231,6 +235,7 @@ t
 tabular
 td
 tfm
+tfw
 thr
 tif
 timestamp
