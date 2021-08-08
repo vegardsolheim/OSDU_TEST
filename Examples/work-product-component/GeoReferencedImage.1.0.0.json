@@ -267,24 +267,16 @@
       }
     ],
     "IsGeoReferenced": true,
-    "HasCompanionFile": true,
     "DataCRS": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
-    "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
     "SourceBinGridID": "Example Source BinGridID",
     "BinGridID": "namespace:work-product-component--SeismicBinGrid:SeismicBinGrid-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "SeismicReferenceDatum": {
       "SeismicDatumName": "Example Name",
       "SeismicDatumDescription": "Example Description",
-      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031018:",
+      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
       "SeismicDatumOffset": 12345.6,
       "SeismicReplacementVelocity": 12345.6
     },
-    "ImageFileCoordinates": [
-      {
-        "X": 12345.6,
-        "Y": 12345.6
-      }
-    ],
     "ExtensionProperties": {}
   }
 }
