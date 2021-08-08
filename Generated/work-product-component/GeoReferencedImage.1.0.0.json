@@ -107,29 +107,11 @@
               "title": "Is Geo-Referenced",
               "description": "a flag that determines if the image file is geo-referenced or a conventional file."
             },
-            "HasCompanionFile": {
-              "type": "boolean",
-              "title": "Has Companion File",
-              "description": "a flag that determines if the geo-referencing information is captured in a 'world' file."
-            },
             "DataCRS": {
               "type": "string",
               "title": "Data CRS",
               "description": "The horizontal CRS of the data as stored in the WPC in either a geographic or projected CRS.",
               "example": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "CoordinateReferenceSystem"
-                }
-              ]
-            },
-            "VerticalCRSID": {
-              "type": "string",
-              "title": "Vertical CRS ID",
-              "description": "Vertical CRS used by the image file.",
-              "example": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -159,16 +141,9 @@
               "$ref": "../abstract/AbstractSeismicReferenceDatum.1.0.0.json",
               "title": "Seismic Reference Datum",
               "description": "Seismic Reference Datum for image file."
-            },
-            "ImageFileCoordinates": {
-              "type": "array",
-              "title": "Image File Coordinates",
-              "description": "An array of four corner points image file coordinates in the sequence of lower-left-corner-point (X0Y0), upper-left-corner-point (X0Y1), lower-right-corner-point (X1Y0), and upper-right-corner-point (X1Y1)",
-              "items": {
-                "$ref": "../abstract/AbstractCoordinates.1.0.0.json"
-              }
             }
-          }
+          },
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -176,7 +151,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }

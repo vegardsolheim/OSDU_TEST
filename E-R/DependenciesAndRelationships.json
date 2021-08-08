@@ -3241,8 +3241,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
       "AbstractWorkProductComponent.1.0.0",
-      "AbstractSeismicReferenceDatum.1.0.0",
-      "AbstractCoordinates.1.0.0"
+      "AbstractSeismicReferenceDatum.1.0.0"
     ],
     "entity_name": "GeoReferencedImage",
     "group": "work-product-component",
@@ -3277,13 +3276,6 @@
       },
       {
         "cardinality": "1",
-        "name": "VerticalCRSID",
-        "targetEntity": "CoordinateReferenceSystem",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "BinGridID",
         "targetEntity": "SeismicBinGrid",
         "targetGroup": "work-product-component",
@@ -3293,13 +3285,6 @@
         "cardinality": "1",
         "name": "SeismicReferenceDatum",
         "targetEntity": "AbstractSeismicReferenceDatum.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "ImageFileCoordinates",
-        "targetEntity": "AbstractCoordinates.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -5204,7 +5189,7 @@
     "relations": [
       {
         "cardinality": "*",
-        "name": "Components",
+        "name": "Components[]",
         "targetEntity": "AnyObject",
         "targetGroup": "work-product-component",
         "type": "relation"
@@ -5225,21 +5210,21 @@
       },
       {
         "cardinality": "*",
-        "name": "LineageAssertions.ID",
+        "name": "LineageAssertions[].ID",
         "targetEntity": "AnyObject",
         "targetGroup": "any-group-type",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "LineageAssertions.LineageRelationshipType",
+        "name": "LineageAssertions[].LineageRelationshipType",
         "targetEntity": "LineageRelationshipType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "SeismicTraceDataIDs",
+        "name": "SeismicTraceDataIDs[]",
         "targetEntity": "SeismicTraceData",
         "targetGroup": "work-product-component",
         "type": "relation"
