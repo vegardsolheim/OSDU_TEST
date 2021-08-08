@@ -260,6 +260,160 @@
         "AttributionPublication": "https://geojson.org/schema/FeatureCollection.json",
         "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA b218521c."
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:Image.TIFF",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TIFF Image",
+        "NameAlias": [
+          {
+            "AliasName": "tif"
+          },
+          {
+            "AliasName": "tiff"
+          },
+          {
+            "AliasName": "TIF"
+          },
+          {
+            "AliasName": "TIFF"
+          }
+        ],
+        "Description": "The format of a tagged image file (TIFF).",
+        "Code": "Image.TIFF",
+        "AttributionPublication": "https://www.adobe.io/content/dam/udp/en/open/standards/tiff/TIFF6.pdf",
+        "AttributionRevision": "TIFF Revision 6.0, 1992-06-03",
+        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA d91c6796."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:Image.OGC.TIFF",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "OGC TIFF Image",
+        "Description": "The tagged image file format (TIFF), which includes embedded OGC standard metadata for the geo-reference. The OSDU preferred format got GeoTIFF.",
+        "Code": "Image.OGC.TIFF",
+        "AttributionPublication": "https://www.ogc.org/standards/geotiff",
+        "AttributionRevision": "OGC GeoTIFF 1.1 2019-09-14",
+        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA d91c6796."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:Image.JPEG",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "JPEG Image",
+        "NameAlias": [
+          {
+            "AliasName": "jpg"
+          },
+          {
+            "AliasName": "JPG"
+          },
+          {
+            "AliasName": "jpeg"
+          },
+          {
+            "AliasName": "JPEG"
+          },
+          {
+            "AliasName": "jif"
+          },
+          {
+            "AliasName": "JIF"
+          }
+        ],
+        "Description": "The most widely used digital image format using a lossy compression method introduced by the Joint Photography Experts Group in 1992.",
+        "Code": "Image.JPEG",
+        "AttributionPublication": "http://www.jpeg.org/jpeg/",
+        "AttributionRevision": "JPEG 1, 1994",
+        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA d91c6796."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:Image.PNG",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PNG Image",
+        "NameAlias": [
+          {
+            "AliasName": "png"
+          },
+          {
+            "AliasName": "PNG"
+          }
+        ],
+        "Description": "PNG, portable network graphics, is a raster-graphics file format that supports lossless data compression. PNG was developed as an improved, non-patented replacement for Graphics Interchange Format (GIF).",
+        "Code": "Image.PNG",
+        "AttributionPublication": "https://www.rfc-editor.org/info/rfc2083",
+        "AttributionRevision": "PNG Version 1.0, 1997-06",
+        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA d91c6796."
+      }
     }
   ]
 }

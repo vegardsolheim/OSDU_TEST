@@ -5027,6 +5027,7 @@ geomechnanics
 geoshare
 geosteering
 geostress
+geotiff
 gete
 gf
 gfbm
@@ -8320,6 +8321,7 @@ ofpres
 ofrac
 oftemp
 oga
+ogc
 ogp
 ohdi
 ohf
@@ -10081,6 +10083,7 @@ rancheria
 rankine
 rann
 rapres
+raster
 ratch
 ratdev
 ratebsmp
@@ -13448,6 +13451,7 @@ ucsv
 ucve
 udep
 udi
+udp
 ueak
 uean
 ueav

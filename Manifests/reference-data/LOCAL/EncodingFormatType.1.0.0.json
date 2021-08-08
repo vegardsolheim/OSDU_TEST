@@ -202,6 +202,135 @@
         "AttributionRevision": "RFC 7946, August 2016 (with errata)",
         "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA b218521c."
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:image%2Ftiff",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "image/tiff",
+        "NameAlias": [
+          {
+            "AliasName": "tif"
+          },
+          {
+            "AliasName": "tiff"
+          },
+          {
+            "AliasName": "TIF"
+          },
+          {
+            "AliasName": "TIFF"
+          }
+        ],
+        "Description": "Media type for TIFF (Tag Image File Format) Revision 6.0 is defined in detail by  Adobe.  The documentation can be obtained from Adobe at http://partners.adobe.com/asn/developer/PDFS/TN/TIFF6.pdf.",
+        "Code": "image/tiff",
+        "AttributionAuthority": "IANA",
+        "AttributionPublication": "https://www.rfc-editor.org/rfc/rfc3302.html",
+        "AttributionRevision": "RFC 3302, September 2002",
+        "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:image%2Fjpeg",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "image/jpeg",
+        "NameAlias": [
+          {
+            "AliasName": "jpg"
+          },
+          {
+            "AliasName": "JPG"
+          },
+          {
+            "AliasName": "jpeg"
+          },
+          {
+            "AliasName": "JPEG"
+          },
+          {
+            "AliasName": "jif"
+          },
+          {
+            "AliasName": "JIF"
+          }
+        ],
+        "Description": "Media type (previously mime type) for JPEG images.",
+        "Code": "image/jpeg",
+        "AttributionAuthority": "IANA",
+        "AttributionPublication": "https://www.rfc-editor.org/rfc/rfc2046.html",
+        "AttributionRevision": "RFC 2046, November 1996",
+        "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:image%2Fpng",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "image/png",
+        "NameAlias": [
+          {
+            "AliasName": "png"
+          },
+          {
+            "AliasName": "PNG"
+          }
+        ],
+        "Description": "Media type for portable network graphic images.",
+        "Code": "image/png",
+        "AttributionAuthority": "W3C",
+        "AttributionPublication": "https://www.w3.org/TR/PNG/#A-Media-type",
+        "AttributionRevision": "PNG Specification W3C, Recommendation 10 November 2003",
+        "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796."
+      }
     }
   ]
 }
