@@ -414,6 +414,42 @@
         "AttributionRevision": "PNG Version 1.0, 1997-06",
         "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA d91c6796."
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:PDF",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Portable Document Format",
+        "NameAlias": [
+          {
+            "AliasName": "PDF"
+          },
+          {
+            "AliasName": "pdf"
+          }
+        ],
+        "Description": "Portable Document Format (PDF), standardized as ISO 32000, is a file format developed by Adobe in 1993 to present documents, including text formatting and images, in a manner independent of application software, hardware, and operating systems.",
+        "Code": "PDF",
+        "AttributionPublication": "www.iso.org/standard/75839.html",
+        "AttributionRevision": "ISO 32000-2:2020, December 2020",
+        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA e8de6951."
+      }
     }
   ]
 }

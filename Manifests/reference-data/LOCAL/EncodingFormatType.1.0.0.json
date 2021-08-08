@@ -331,6 +331,43 @@
         "AttributionRevision": "PNG Specification W3C, Recommendation 10 November 2003",
         "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796."
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:application%2Fpdf",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "application/pdf",
+        "NameAlias": [
+          {
+            "AliasName": "pdf"
+          },
+          {
+            "AliasName": "PDF"
+          }
+        ],
+        "Description": "Media type for portable document format (PDF).",
+        "Code": "application/pdf",
+        "AttributionAuthority": "IANA",
+        "AttributionPublication": "https://www.rfc-editor.org/rfc/rfc8118.html",
+        "AttributionRevision": "RFC 8118, March 2017",
+        "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA e8de6951."
+      }
     }
   ]
 }
