@@ -73,7 +73,7 @@
 |----|----|----|----|
 |&rarr; [`osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0`](../dataset/File.CompressedVectorHeaders.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:dataset--File.Generic:1.0.0`](../dataset/File.Generic.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
-|`osdu:wks:dataset--File.GeoJSON:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:dataset--File.GeoJSON:1.0.0`](../dataset/File.GeoJSON.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--File.WITSML:1.0.0`](../dataset/File.WITSML.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0`](../dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0`](../dataset/FileCollection.Esri.Shape.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -455,7 +455,7 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractSpatialReference:1.0.0`](../abstract/AbstractSpatialReference.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:dataset--File.GeoJSON:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:dataset--File.GeoJSON:1.0.0`](../dataset/File.GeoJSON.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0`](../dataset/FileCollection.Esri.Shape.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--MarkerPropertyType:1.0.0`](../reference-data/MarkerPropertyType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](../work-product-component/PersistedCollection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
