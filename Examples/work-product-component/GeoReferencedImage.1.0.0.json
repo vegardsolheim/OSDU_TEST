@@ -41,9 +41,9 @@
     },
     {
       "kind": "Unit",
-      "name": "knot",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1852.0,\"c\":3600.0,\"d\":0.0},\"symbol\":\"knot\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:knot:",
+      "name": "m/s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
       "propertyNames": [
         "SeismicReferenceDatum.SeismicReplacementVelocity"
       ]
