@@ -9,6 +9,7 @@ Schema fragment describing the seismic reference datum, specifically the level, 
 * Link to &rarr; [Proposal workbook AbstractSeismicReferenceDatum.1.0.0.xlsx](../../Proposals/abstract/AbstractSeismicReferenceDatum.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractSeismicReferenceDatum.1.0.0.json](../../Authoring/abstract/AbstractSeismicReferenceDatum.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractSeismicReferenceDatum.1.0.0.json](../../Generated/abstract/AbstractSeismicReferenceDatum.1.0.0.json)
+* Link to worked examples in context &rarr; [Topic: Geo-References Images](../../Examples/WorkedExamples/GeoReferencedImage.1.0.0/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -20,7 +21,7 @@ Schema fragment describing the seismic reference datum, specifically the level, 
 |SeismicDatumDescription| |string|optional|Description|Description of Seismic Datum.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |VerticalCRSID &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)| |string|optional|Vertical CRS ID|The Vertical CRS, from which the SeismicDatumOffset is measured.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |SeismicDatumOffset| |number|optional|Seismic Datum Offset|Amount shift from geodetic vertical reference surface (Vertical CRS id) to seismic datum, positive up.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|SeismicReplacementVelocity| |number|optional|Seismic Replacement Velocity|Value used to produce vertical static shifts in data|(No pattern)|(No format)|UOM:velocity|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|SeismicReplacementVelocity| |number|optional|Seismic Replacement Velocity|Value used to produce vertical static shifts in data|(No pattern)|(No format)|UOM:length per time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

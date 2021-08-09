@@ -84,7 +84,7 @@ Used to describe the type of schema formats.
 
 # Reference Values for SchemaFormatType.1.0.0
 
-* Status: Published
+* Status: Authoring
 * Governance: LOCAL
 
 
@@ -92,8 +92,15 @@ Used to describe the type of schema formats.
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |CWLS%20LAS2|CWLS LAS2|LAS 2|Log ASCII Standard version 2.0|CWLS LAS2|CWLS|https://www.cwls.org/wp-content/uploads/2014/09/LAS_20_Update_Jan2014.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2014-01-01 00:00:00|
 |CWLS%20LAS3|CWLS LAS3|LAS 3|Log ASCII Standard version 3.0|CWLS LAS3|CWLS|https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|June-01-01|
+|Esri.ShapeFile|Esri Shapefile|None|The format specification for Esri shape files, a vector data format for geographic information systems.|Esri.ShapeFile|Esri|https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf|Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA b218521c.|ESRI Shapefile Technical Description, July 1998|
+|GeoJSON|GeoJSON|None|The format definition for GeoJSON as JSON schema for draft-07.|GeoJSON|geojson.org|https://geojson.org/schema/FeatureCollection.json|Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA b218521c.|-|
 |IOGP%20P1%2F11|IOGP P1/11|P1/11|Seismic line navigation format P1/11.|IOGP P1/11|IOGP|https://www.iogp.org/bookstore/product/ogp-p111-geophysical-position-data-exchange-format/|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2012-11-01 00:00:00|
 |IOGP%20P6%2F11|IOGP P6/11|P6/11|Seismic bin grid exchange format.|IOGP P6/11|IOGP|https://www.iogp.org/bookstore/product/ogp-p611-seismic-bin-grid-data-exchange-format/|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2017-07-01 00:00:00|
+|Image.JPEG|JPEG Image|jpg, <br>JPG, <br>jpeg, <br>JPEG, <br>jif, <br>JIF|The most widely used digital image format using a lossy compression method introduced by the Joint Photography Experts Group in 1992.|Image.JPEG|-|http://www.jpeg.org/jpeg/|Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA d91c6796.|JPEG 1, 1994|
+|Image.OGC.TIFF|OGC TIFF Image|None|The tagged image file format (TIFF), which includes embedded OGC standard metadata for the geo-reference. The OSDU preferred format got GeoTIFF.|Image.OGC.TIFF|-|https://www.ogc.org/standards/geotiff|Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA d91c6796.|OGC GeoTIFF 1.1 2019-09-14|
+|Image.PNG|PNG Image|png, <br>PNG|PNG, portable network graphics, is a raster-graphics file format that supports lossless data compression. PNG was developed as an improved, non-patented replacement for Graphics Interchange Format (GIF).|Image.PNG|-|https://www.rfc-editor.org/info/rfc2083|Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA d91c6796.|PNG Version 1.0, 1997-06|
+|Image.TIFF|TIFF Image|tif, <br>tiff, <br>TIF, <br>TIFF|The format of a tagged image file (TIFF).|Image.TIFF|-|https://www.adobe.io/content/dam/udp/en/open/standards/tiff/TIFF6.pdf|Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA d91c6796.|TIFF Revision 6.0, 1992-06-03|
+|PDF|Portable Document Format|PDF, <br>pdf|Portable Document Format (PDF), standardized as ISO 32000, is a file format developed by Adobe in 1993 to present documents, including text formatting and images, in a manner independent of application software, hardware, and operating systems.|PDF|-|www.iso.org/standard/75839.html|Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA e8de6951.|ISO 32000-2:2020, December 2020|
 |UKOOA%20P1%2F84|UKOOA P1/84|P1/84|Seismic line navigation format P1/84.|UKOOA P1/84|UKOOA|https://32zn56499nov99m251h4e9t8-wpengine.netdna-ssl.com/wp-content/uploads/2016/12/UKOOA_P184.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|-|
 |UKOOA%20P1%2F90|UKOOA P1/90|P1/90|Seismic line navigation format P1/90.|UKOOA P1/90|UKOOA|https://www.iogp.org/wp-content/uploads/2016/12/P1.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|1990-06-28 00:00:00|
 

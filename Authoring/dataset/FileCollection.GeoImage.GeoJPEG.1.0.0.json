@@ -1,0 +1,26 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.GeoImage.GeoJPEG.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FileCollection.GeoImage.GeoJPEG",
+  "description": "FileCollection.GeoImage.GeoJPEG represents a JPEG image file associated with a 'world' file containing the mapping of pixels into 'world coordinates' referring to a Coordinate Reference System. The latter is expected to be augmented by the record's SpatialReference so that it can be made generally available on world maps.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractDataset.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractFileCollection.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "SpatialReference": {
+          "$ref": "../abstract/AbstractSpatialReference.1.0.0.json",
+          "title": "Spatial Reference",
+          "description": "The geo-spatial reference for the data in the geo-referenced JPEG file. The definition typically augments the information provided in the .jgw 'world file'. Augmentation examples: 1) The designated CRS identified by CoordinateReferenceSystemID can be an early BoundCRS providing the selected transformation to WGS 84. 2) If the dataset represents 3-dimensional coordinates, the VerticalCoordinateReferenceSystemID provides the vertical reference. 3) If no vertical CRS is defined, the vertical unit is given by PersistableReferenceUnitZ."
+        }
+      }
+    }
+  ]
+}

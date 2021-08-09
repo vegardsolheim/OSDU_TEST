@@ -236,9 +236,15 @@ Used to describe any kind of coordinate reference system. The type is identified
 | Referred to by | [AbstractAnyCrsFeatureCollection.1.0.0](../abstract/AbstractAnyCrsFeatureCollection.1.0.0.md) | VerticalCoordinateReferenceSystemID | one |
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalCRSID | one |
 | Referred to by | [AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) | coordinateReferenceSystemID | one |
+| Referred to by | [AbstractSeismicReferenceDatum.1.0.0](../abstract/AbstractSeismicReferenceDatum.1.0.0.md) | VerticalCRSID | one |
+| Referred to by | [AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md) | CoordinateReferenceSystemID | one |
+| Referred to by | [AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md) | VerticalCoordinateReferenceSystemID | one |
 | Referred to by | [CoordinateTransformation.1.0.0](CoordinateTransformation.1.0.0.md) | SourceCRSID | one |
 | Referred to by | [CoordinateTransformation.1.0.0](CoordinateTransformation.1.0.0.md) | TargetCRSID | one |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | HorizontalCRSID | one |
+| Referred to by | [File.OGC.GeoTIFF.1.0.0](../dataset/File.OGC.GeoTIFF.1.0.0.md) | CoordinateReferenceSystemID | one |
+| Referred to by | [File.OGC.GeoTIFF.1.0.0](../dataset/File.OGC.GeoTIFF.1.0.0.md) | VerticalCoordinateReferenceSystemID | one |
+| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | DataCRS | one |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | HorizontalCRSID | one |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | HorizontalCRSID | one |

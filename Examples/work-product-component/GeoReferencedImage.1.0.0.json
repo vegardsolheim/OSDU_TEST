@@ -36,7 +36,15 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "SeismicReferenceDatum.SeismicDatumOffset",
+        "SeismicReferenceDatum.SeismicDatumOffset"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "knot",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1852.0,\"c\":3600.0,\"d\":0.0},\"symbol\":\"knot\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:knot:",
+      "propertyNames": [
         "SeismicReferenceDatum.SeismicReplacementVelocity"
       ]
     }

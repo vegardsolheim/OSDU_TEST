@@ -84,16 +84,22 @@ Used to describe the type of encoding formats.
 
 # Reference Values for EncodingFormatType.1.0.0
 
-* Status: Published
+* Status: Authoring
 * Governance: LOCAL
 
 
 |`id` with prefix `namespace:reference-data--EncodingFormatType:`|Name|NameAlias[].AliasName|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|application%2Fgeo%2Bjson|application/geo+json|GeoJSON|GeoJSON is an open standard format designed for representing simple geographical features, along with their non-spatial attributes. It is based on the JSON format.|application/geo+json|geojson.org|https://datatracker.ietf.org/doc/html/rfc7946|RFC 7946, August 2016 (with errata)|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA b218521c.|
+|application%2Fpdf|application/pdf|pdf, <br>PDF|Media type for portable document format (PDF).|application/pdf|IANA|https://www.rfc-editor.org/rfc/rfc8118.html|RFC 8118, March 2017|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA e8de6951.|
 |application%2Fvnd.openxmlformats-officedocument.spreadsheetml.sheet|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|XLSX|Excel or OpenOffice spreadsheets.|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|IANA|https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|MURATA Makoto, 2011-03-16|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
+|image%2Fjpeg|image/jpeg|jpg, <br>JPG, <br>jpeg, <br>JPEG, <br>jif, <br>JIF|Media type (previously mime type) for JPEG images.|image/jpeg|IANA|https://www.rfc-editor.org/rfc/rfc2046.html|RFC 2046, November 1996|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796.|
+|image%2Fpng|image/png|png, <br>PNG|Media type for portable network graphic images.|image/png|W3C|https://www.w3.org/TR/PNG/#A-Media-type|PNG Specification W3C, Recommendation 10 November 2003|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796.|
+|image%2Ftiff|image/tiff|tif, <br>tiff, <br>TIF, <br>TIFF|Media type for TIFF (Tag Image File Format) Revision 6.0 is defined in detail by  Adobe.  The documentation can be obtained from Adobe at http://partners.adobe.com/asn/developer/PDFS/TN/TIFF6.pdf.|image/tiff|IANA|https://www.rfc-editor.org/rfc/rfc3302.html|RFC 3302, September 2002|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796.|
 |text%2Fcsv|text/csv|CSV|Text with comma-separated values.|text/csv|IANA|https://tools.ietf.org/html/rfc4180|RFC 4180, October 2005|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
 |text%2Fmarkdown|text/markdown|MD|Text as markdown.|text/markdown|-|https://tools.ietf.org/html/rfc7763|RFC 7763, March 2016|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
 |text%2Fxml|text/xml|XML|Text as Extensible Markup Language (XML).|text/xml|-|https://tools.ietf.org/html/rfc7303|RFC 7303, July 2014|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
+|x-gis%2Fx-shapefile|x-gis/x-shapefile|shapefile|The media type for Esri shapefiles, a vector data format for geographic information systems.|x-gis/x-shapefile|Esri|https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf|ESRI Shapefile Technical Description, July 1998|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA b218521c.|
 
 
  

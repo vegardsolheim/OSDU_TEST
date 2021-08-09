@@ -32,7 +32,7 @@
       "type": "number",
       "title": "Seismic Replacement Velocity",
       "description": "Value used to produce vertical static shifts in data",
-      "x-osdu-frame-of-reference": "UOM:velocity"
+      "x-osdu-frame-of-reference": "UOM:length per time"
     }
   }
 }
