@@ -8,6 +8,7 @@ class ReferenceValueExamples(object):
     INITIALIZED = False
     EXAMPLE = dict()
     UOM = dict()
+    UQ = dict()
 
     def __init__(self):
         pass  # static
@@ -17,10 +18,23 @@ class ReferenceValueExamples(object):
         if not ReferenceValueExamples.INITIALIZED and Constants.REFERENCE_VALUES_REPO:
             folder = 'Manifests/reference-data'.split('/')
             path = os.path.join(Constants.REFERENCE_VALUES_REPO, *folder)
-            files = Utility.find_files(directory_parts=None, root=path, search_expression='*.json')
+            files = ReferenceValueExamples.__find_manifest_files(path)
             for file in files:
                 ReferenceValueExamples.__parse_one_file(file)
         ReferenceValueExamples.INITIALIZED = True
+
+    @staticmethod
+    def __find_manifest_files(path: str) -> list:
+        all_files = Utility.find_files(directory_parts=None, root=path, search_expression='*.json')
+        files = ['', '']
+        for file in all_files:
+            if 'UnitQuantity' in file:
+                files[0] = file
+            elif 'UnitOfMeasure' in file:
+                files[1] = file
+            else:
+                files.append(file)
+        return files
 
     @staticmethod
     def __parse_one_file(file: str):
@@ -33,21 +47,38 @@ class ReferenceValueExamples(object):
                                                          Constants.SRN_NAMESPACE_PREFIX)
                 if et not in ReferenceValueExamples.EXAMPLE:
                     ReferenceValueExamples.EXAMPLE[et] = dict()
-                if et != 'UnitOfMeasure':
+                if et not in ['UnitOfMeasure', 'UnitQuantity']:
                     ReferenceValueExamples.EXAMPLE[et]['default'] = iid
                     break
-                else:
-                    ReferenceValueExamples.__built_uom_references(et, item, iid)
+                elif et == 'UnitQuantity':
+                    ReferenceValueExamples.__built_uq_references(et, item, iid)
+            if et == 'UnitOfMeasure':
+                ReferenceValueExamples.__built_uom_references(items)
 
     @staticmethod
-    def __built_uom_references(et: str, item: dict, iid: str):
-        um = item.get('data', dict()).get('UnitDimensionName')
-        if um and um not in ReferenceValueExamples.EXAMPLE[et]:
-            ReferenceValueExamples.EXAMPLE[et][um] = iid
-            pr = item.get(Constants.SYS_DATA, dict()).get('PersistableReference')
-            name = item.get(Constants.SYS_DATA, dict()).get('Code')
-            ReferenceValueExamples.UOM[um] = {Constants.SYS_ID: iid,
-                                              'persistableReference': pr,
-                                              'name': name}
-            if 'default' not in ReferenceValueExamples.EXAMPLE[et] and um == 'length':
-                ReferenceValueExamples.EXAMPLE[et]['default'] = iid
+    def __built_uq_references(et: str, item: dict, iid: str):
+        if et == 'UnitQuantity':
+            ReferenceValueExamples.EXAMPLE[et]['default'] = iid
+            dim = item.get(Constants.SYS_DATA, dict()).get('UnitDimension')
+            uqs = ReferenceValueExamples.UQ.get(dim, dict())
+            name = item.get(Constants.SYS_DATA, dict()).get('Name', 'Error')
+            if name not in uqs:
+                uqs[name] = item.get(Constants.SYS_DATA, dict()).get('BaseForConversion', 'Error')
+            ReferenceValueExamples.UQ[dim] = uqs
+
+    @staticmethod
+    def __built_uom_references(items: list):
+        et = 'UnitOfMeasure'
+        for dim, uqs in ReferenceValueExamples.UQ.items():
+            for uq, unit_code in uqs.items():
+                for item in items:
+                    code = item.get(Constants.SYS_DATA, dict()).get('Code')
+                    if code == unit_code:
+                        iid = item.get(Constants.SYS_ID).replace(Constants.MANIFEST_SRN_NAMESPACE,
+                                                                 Constants.SRN_NAMESPACE_PREFIX)
+                        pr = item.get(Constants.SYS_DATA, dict()).get('PersistableReference')
+                        ReferenceValueExamples.UOM[uq] = {Constants.SYS_ID: iid,
+                                                          'persistableReference': pr,
+                                                          'name': code}
+                        if 'default' not in ReferenceValueExamples.EXAMPLE[et] and uq == 'length':
+                            ReferenceValueExamples.EXAMPLE[et]['default'] = iid
