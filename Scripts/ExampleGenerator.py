@@ -3,6 +3,7 @@ import copy
 from typing import Union, Tuple
 
 from Scripts.Constants import Constants
+from Scripts.Logger import Logger
 from Scripts.ReferenceValueExamples import ReferenceValueExamples
 from Scripts.SelfContainedSchema import SelfContainedSchema
 
@@ -526,7 +527,15 @@ class ExampleGenerator(object):
         if for_hint is not None and for_hint.startswith('UOM:'):
             key = key.replace('.data.', '')
             um = for_hint.split(':')[-1]
-            uom = ReferenceValueExamples.UOM.get(um, ReferenceValueExamples.UOM.get('length'))
+            uom = ReferenceValueExamples.UOM.get(um)
+            if uom is None:
+                entity = os.path.splitext(os.path.basename(self.__schema_id))[0]
+                if len(um) > 0:
+                    Logger.log_error_or_warning(
+                        'Error in {}: {} uses an x-osdu-frame-of-reference "UOM:{}" - no match in UnitQuantity'.format(
+                            entity, key, um))
+                um = 'dimensionless'
+                uom = ReferenceValueExamples.UOM.get(um)
             if uom:
                 found = False
                 for m_item in self.meta_items:

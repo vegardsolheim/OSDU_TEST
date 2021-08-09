@@ -57,7 +57,7 @@
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
-    "QuantityTypeID": "namespace:reference-data--UnitQuantity:1:",
+    "QuantityTypeID": "namespace:reference-data--UnitQuantity:API%20neutron:",
     "DefaultUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
     "ParameterTypeDefaultValueQuantity": 12345.6,
     "ParameterTypeDefaultValueText": "Example ParameterTypeDefaultValueText",
