@@ -326,9 +326,10 @@
         "Name": "OGC TIFF Image",
         "Description": "The tagged image file format (TIFF), which includes embedded OGC standard metadata for the geo-reference. The OSDU preferred format got GeoTIFF.",
         "Code": "Image.OGC.TIFF",
+        "AttributionAuthority": "OGC",
         "AttributionPublication": "https://www.ogc.org/standards/geotiff",
         "AttributionRevision": "OGC GeoTIFF 1.1 2019-09-14",
-        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA d91c6796."
+        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA cd45e7bf."
       }
     },
     {
@@ -446,9 +447,10 @@
         ],
         "Description": "Portable Document Format (PDF), standardized as ISO 32000, is a file format developed by Adobe in 1993 to present documents, including text formatting and images, in a manner independent of application software, hardware, and operating systems.",
         "Code": "PDF",
+        "AttributionAuthority": "Adobe",
         "AttributionPublication": "www.iso.org/standard/75839.html",
         "AttributionRevision": "ISO 32000-2:2020, December 2020",
-        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA e8de6951."
+        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA cd45e7bf."
       }
     }
   ]
