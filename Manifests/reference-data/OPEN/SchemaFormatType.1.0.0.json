@@ -234,7 +234,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:GeoJSON",
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:GeoJSON.FeatureCollection",
       "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
       "acl": {
         "owners": [
@@ -253,12 +253,12 @@
         ]
       },
       "data": {
-        "Name": "GeoJSON",
-        "Description": "The format definition for GeoJSON as JSON schema for draft-07.",
-        "Code": "GeoJSON",
+        "Name": "GeoJSON.FeatureCollection",
+        "Description": "The format definition for GeoJSON FeatureCollection as JSON schema for draft-07: https://geojson.org/schema/FeatureCollection.json.",
+        "Code": "GeoJSON.FeatureCollection",
         "AttributionAuthority": "geojson.org",
         "AttributionPublication": "https://geojson.org/schema/FeatureCollection.json",
-        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA b218521c."
+        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA 374c26cc."
       }
     },
     {
