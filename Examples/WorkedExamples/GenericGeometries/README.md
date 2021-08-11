@@ -5,14 +5,28 @@
 As a simple geometry we use a circle-shaped 17-point polygon with the center at 
 Easting=500,000 and Northing=5,000,000 m in a ED50 UTM zone 31 projection.
 
-![img.png](Illustrations/CircleinFraOnMap.png)
+![CircleInFraOnMap.png](Illustrations/CircleInFraOnMap.png)
 
 ## GeoJSON  
 An introduction to the GeoJSON format is available in [Wikipedia](https://en.wikipedia.org/wiki/GeoJSON). 
-OSDU promotes the highest level `FeatureCollection` in for example `AbstractSpatialLocation`, with schema
-fragment [`AbstractFeatureCollection`](../../../E-R/abstract/AbstractFeatureCollection.1.0.0.md). The use
-of GeoJSON in Storage records is however limited. Arbitrary sizes of GeoJSON geometries must be handles via 
-`datasets`, either `dataset--File` or `dataset--FileCollection` variants.
+OSDU promotes the highest level `FeatureCollection` in for example 
+[AbstractSpatialLocation](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/abstract/AbstractSpatialLocation.1.0.0.md) 
+`Wgs84Coordinates`, with schema fragment [`AbstractFeatureCollection`](../../../E-R/abstract/AbstractFeatureCollection.1.0.0.md). 
+
+### Embedded GeoJSON versus `dataset--File.GeoJSON`
+
+OSDU master-data, work-product and work-product-component group-type support embedded GeoJSON for
+small, simple geometries. Larger geometries must be kept outside the work-product-component Storage record.
+This is where `dataset--File.GeoJSON` offers the solution:
+
+![EmbeddedGJvsFileGJ.png](Illustrations/EmbeddedGJvsFileGJ.png)
+
+The use of GeoJSON in Storage records is limited due to the size limitation of Storage records. 
+The embedded GeoJSON is intended as a low-resolution geometry approximation 'good enough' for the spatial 
+search capabilities on Storage records via Elastic. Large, arbitrary sizes of GeoJSON geometries must be 
+handled via [`dataset--File.GeoJSON`](../../../E-R/dataset/File.GeoJSON.1.0.0.md) with SchemaFormatTypeID 
+`partition-id:reference-data--SchemaFormatType:GeoJSON.FeatureCollection:`. GIS applications should prefer 
+the full resolution `dataset--File.GeoJSON` over the embedded, approximated GeoJSON.
 
 The GeoJSON file as content example is available [here](./GeoJSON/CircleInFra.json). In the interest of
 the example the size is minimal - and could easily be represented _inside_ a Storage record. Here, however,
@@ -22,7 +36,7 @@ The file is ingested/uploaded using the File Service or Dataset Service.
 GeoJSON is by definition always based on the WGS 84 geographic CRS. Therefore, the
 dataset does not include the [`AbstractSpatialReference`](../../../E-R/abstract/AbstractSpatialReference.1.0.0.md)
 
-The existence of a GeoJSON data set is advertised via the 
+The existence of GeoJSON content is advertised via the 
 [following record](./datasets/File.GeoJSON.json) (typically created by the 
 File/Dataset service using the Storage service). 
 
