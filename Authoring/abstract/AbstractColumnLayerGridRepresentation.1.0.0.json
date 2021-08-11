@@ -40,10 +40,10 @@
           "example": "namespace:reference-data--PillarShapeType:Straight:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PillarShapeType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "HasIJGaps": {
+        "HasLateralGaps": {
           "type": "boolean",
-          "title": "Has I and/or J Gaps",
-          "description": "Indicate that it exists at least one gap in the whole I and/or J direction of the grid. A gap is really a hole, it is not a slice of dead cells.",
+          "title": "Has Lateral Gaps",
+          "description": "Indicate that it exists at least one gap in the lateral direction of the grid. A gap is really a hole, it is not a slice of dead cells.",
           "example": "False"
         },
         "HasKGaps": {
