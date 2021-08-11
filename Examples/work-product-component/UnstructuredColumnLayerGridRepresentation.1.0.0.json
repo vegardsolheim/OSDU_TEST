@@ -296,7 +296,7 @@
     "KDirectionID": "namespace:reference-data--KDirectionType:Down:",
     "HasCollocatedNodeInKDirection": true,
     "PillarShapeID": "namespace:reference-data--PillarShapeType:Straight:",
-    "HasIJGaps": true,
+    "HasLateralGaps": true,
     "HasKGaps": true,
     "HasParametricGeometry": true,
     "HasSplitNode": true,

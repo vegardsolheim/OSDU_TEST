@@ -36,10 +36,10 @@
             "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicHorizon:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
-        "MarkerCollection": {
+        "MarkerSetCollectionID": {
           "type": "string",
-          "title": "Marker Collection",
-          "description": "List of horizon, fault and geo-boundary markers from different wellbores (potentially the result of a query) used as input for the structural model.",
+          "title": "Marker Set Collection ID",
+          "description": "List of marker set where horizon, fault and geo-boundary markers from different wellbores (potentially the result of a query) are used as input for the structural model.",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PersistedCollection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }

@@ -156,7 +156,7 @@ A persisted collection of objects ingested in the data platform. The collection 
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) |
-| Referred to by | [UnsealedSurfaceFramework.1.0.0](UnsealedSurfaceFramework.1.0.0.md) | MarkerCollection | one |
+| Referred to by | [UnsealedSurfaceFramework.1.0.0](UnsealedSurfaceFramework.1.0.0.md) | MarkerSetCollectionID | one |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

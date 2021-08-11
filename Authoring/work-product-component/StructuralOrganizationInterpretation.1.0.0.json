@@ -33,7 +33,7 @@
           "description": "Lists the fault interpretation IDs belonging to the structural model",
           "items": {
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-GeobodyBoundaryInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-FaultInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
         "GeobodyBoundaryInterpretationIDs": {
@@ -42,7 +42,7 @@
           "description": "Lists the fault interpretation IDs belonging to the structural model",
           "items": {
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-FaultInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-GeobodyBoundaryInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
         "TectonicSettingTypeID": {
@@ -52,11 +52,6 @@
           "format": "uri-reference",
           "example": "namespace:reference-data--TectonicSettingType:Extensional:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TectonicSettingType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
-        "BasinName": {
-          "type": "string",
-          "title": "Basin Name",
-          "description": "Name of the sedimentary basin the structural model belongs to"
         },
         "FeatureID": {
           "type": "string",

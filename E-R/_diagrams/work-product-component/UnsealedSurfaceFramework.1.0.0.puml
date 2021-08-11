@@ -265,7 +265,7 @@ class "UnsealedSurfaceFramework" <<work-product-component>>
    "SeismicHorizon" --> "1" "SeismicBinGrid" : "BinGridID"
    "SeismicHorizon" --> "*" "SeismicLineGeometry" : "SeismicLineGeometryIDs[]"
    class "PersistedCollection" <<work-product-component>>
-   "UnsealedSurfaceFramework" --> "1" "PersistedCollection" : "MarkerCollection"
+   "UnsealedSurfaceFramework" --> "1" "PersistedCollection" : "MarkerSetCollectionID"
    "PersistedCollection" *-- "1" "AbstractWPCGroupType" : "allOf"
    "PersistedCollection" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "master-data/AnyObject" <<master-data>>

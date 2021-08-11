@@ -264,13 +264,12 @@
       "namespace:work-product-component--HorizonInterpretation:HorizonInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
     ],
     "FaultInterpretationIDs": [
-      "namespace:work-product-component--GeobodyBoundaryInterpretation:GeobodyBoundaryInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
-    ],
-    "GeobodyBoundaryInterpretationIDs": [
       "namespace:work-product-component--FaultInterpretation:FaultInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
     ],
+    "GeobodyBoundaryInterpretationIDs": [
+      "namespace:work-product-component--GeobodyBoundaryInterpretation:GeobodyBoundaryInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
+    ],
     "TectonicSettingTypeID": "namespace:reference-data--TectonicSettingType:Extensional:",
-    "BasinName": "Example Basin Name",
     "ExtensionProperties": {}
   }
 }

@@ -7707,14 +7707,14 @@
       {
         "cardinality": "*",
         "name": "FaultInterpretationIDs[]",
-        "targetEntity": "GeobodyBoundaryInterpretation",
+        "targetEntity": "FaultInterpretation",
         "targetGroup": "work-product-component",
         "type": "relation"
       },
       {
         "cardinality": "*",
         "name": "GeobodyBoundaryInterpretationIDs[]",
-        "targetEntity": "FaultInterpretation",
+        "targetEntity": "GeobodyBoundaryInterpretation",
         "targetGroup": "work-product-component",
         "type": "relation"
       },
@@ -8520,7 +8520,7 @@
       },
       {
         "cardinality": "1",
-        "name": "MarkerCollection",
+        "name": "MarkerSetCollectionID",
         "targetEntity": "PersistedCollection",
         "targetGroup": "work-product-component",
         "type": "relation"

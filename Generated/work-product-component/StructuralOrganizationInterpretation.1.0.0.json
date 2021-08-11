@@ -126,11 +126,11 @@
               "description": "Lists the fault interpretation IDs belonging to the structural model",
               "items": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-GeobodyBoundaryInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-FaultInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "x-osdu-relationship": [
                   {
                     "GroupType": "work-product-component",
-                    "EntityType": "GeobodyBoundaryInterpretation"
+                    "EntityType": "FaultInterpretation"
                   }
                 ]
               }
@@ -141,11 +141,11 @@
               "description": "Lists the fault interpretation IDs belonging to the structural model",
               "items": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-FaultInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-GeobodyBoundaryInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "x-osdu-relationship": [
                   {
                     "GroupType": "work-product-component",
-                    "EntityType": "FaultInterpretation"
+                    "EntityType": "GeobodyBoundaryInterpretation"
                   }
                 ]
               }
@@ -163,11 +163,6 @@
                   "EntityType": "TectonicSettingType"
                 }
               ]
-            },
-            "BasinName": {
-              "type": "string",
-              "title": "Basin Name",
-              "description": "Name of the sedimentary basin the structural model belongs to"
             },
             "FeatureID": {
               "type": "string",

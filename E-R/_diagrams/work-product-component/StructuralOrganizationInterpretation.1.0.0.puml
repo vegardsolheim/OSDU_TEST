@@ -123,17 +123,17 @@ class "StructuralOrganizationInterpretation" <<work-product-component>>
    class "BoundaryFeature" <<master-data>>
    "LocalBoundaryFeature" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
    "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "FaultInterpretation" <<work-product-component>>
+   "StructuralOrganizationInterpretation" --> "*" "FaultInterpretation" : "FaultInterpretationIDs[]"
+   "FaultInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "FaultInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "FaultInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
    class "GeobodyBoundaryInterpretation" <<work-product-component>>
-   "StructuralOrganizationInterpretation" --> "*" "GeobodyBoundaryInterpretation" : "FaultInterpretationIDs[]"
+   "StructuralOrganizationInterpretation" --> "*" "GeobodyBoundaryInterpretation" : "GeobodyBoundaryInterpretationIDs[]"
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
    "GeobodyBoundaryInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
-   class "FaultInterpretation" <<work-product-component>>
-   "StructuralOrganizationInterpretation" --> "*" "FaultInterpretation" : "GeobodyBoundaryInterpretationIDs[]"
-   "FaultInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "FaultInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   "FaultInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
    class "LocalModelFeature" <<work-product-component>>
    "StructuralOrganizationInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
    "LocalModelFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
