@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# File.GeoJSON [Status: Pending]
+# File.GeoJSON [Status: Accepted]
 GeoJSON is an open standard format designed for representing simple geographical features, optionally along with their non-spatial attributes. It is based on the JSON format; the schema is available via https://geojson.org/schema/FeatureCollection.json. The features include points, line strings, polygons, and multi-part collections of these types. Coordinates are exclusively expressed in EPSG::4326.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.GeoJSON:1.0.0`
 * Governance Authorities: OSDU

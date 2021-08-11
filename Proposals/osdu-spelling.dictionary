@@ -52,6 +52,7 @@ curation
 d
 datasets
 datums
+dbf
 ddmmyyyy
 deconvolution
 depositional
@@ -212,6 +213,8 @@ semver
 serialized
 shapefile
 shotpoint
+shp
+shx
 slb
 southing
 sp

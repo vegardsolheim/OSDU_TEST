@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractSpatialReference.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractSpatialReference",
@@ -9,14 +9,14 @@
     "CoordinateReferenceSystemID": {
       "type": "string",
       "title": "Coordinate Reference System ID",
-      "description": "The CRS reference into the CoordinateReferenceSystem catalog.",
+      "description": "The CRS reference into the CoordinateReferenceSystem reference list.",
       "example": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS.OSDU::32021::15851:",
       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
     "VerticalCoordinateReferenceSystemID": {
       "type": "string",
       "title": "Vertical Coordinate Reference System ID",
-      "description": "The explicit VerticalCRS reference into the CoordinateReferenceSystem catalog. This property stays empty for 2D geometries. Absent or empty values for 3D geometries mean the context may be provided by a CompoundCRS in 'CoordinateReferenceSystemID' or implicitly EPSG:5714 MSL height",
+      "description": "The explicit VerticalCRS reference into the CoordinateReferenceSystem reference list. This property stays empty for 2D geometries. Absent or empty values for 3D geometries mean the context may be provided by a CompoundCRS in 'CoordinateReferenceSystemID' or implicitly EPSG:5714 MSL height",
       "example": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
