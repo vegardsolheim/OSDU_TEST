@@ -57,7 +57,7 @@
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
-    "UnitQuantityID": "namespace:reference-data--UnitQuantity:1:",
+    "UnitQuantityID": "namespace:reference-data--UnitQuantity:API%20neutron:",
     "UnitDimensionCode": "K",
     "IsBaseUnit": false,
     "UnitDimensionName": "thermodynamic temperature",
