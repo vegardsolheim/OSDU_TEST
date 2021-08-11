@@ -200,8 +200,8 @@
         "Code": "CWLS LAS3",
         "AttributionAuthority": "CWLS",
         "AttributionPublication": "https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf",
-        "AttributionRevision": "June-01-01",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417."
+        "AttributionRevision": "2000-06-06 00:00:00",
+        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA ccb71049."
       }
     },
     {
@@ -324,12 +324,12 @@
       },
       "data": {
         "Name": "OGC TIFF Image",
-        "Description": "The tagged image file format (TIFF), which includes embedded OGC standard metadata for the geo-reference. The OSDU preferred format got GeoTIFF.",
+        "Description": "The tagged image file format (TIFF), which includes embedded OGC standard metadata for the geo-reference. OGC GeoTIFF is the OSDU preferred format for GeoTIFF.",
         "Code": "Image.OGC.TIFF",
         "AttributionAuthority": "OGC",
         "AttributionPublication": "https://www.ogc.org/standards/geotiff",
         "AttributionRevision": "OGC GeoTIFF 1.1 2019-09-14",
-        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA cd45e7bf."
+        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA ccb71049."
       }
     },
     {
