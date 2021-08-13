@@ -43,6 +43,7 @@
 * [AbstractReferencePropertyType.1.0.0](abstract/AbstractReferencePropertyType.1.0.0.md)
 * [AbstractReferenceType.1.0.0](abstract/AbstractReferenceType.1.0.0.md)
 * [AbstractSpatialLocation.1.0.0](abstract/AbstractSpatialLocation.1.0.0.md)
+* [AbstractSpatialReference.1.0.0](abstract/AbstractSpatialReference.1.0.0.md)
 * [AbstractSystemProperties.1.0.0](abstract/AbstractSystemProperties.1.0.0.md)
 * [AbstractVectorHeaderMapping.1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md)
 * [AbstractWPCActivity.1.0.0](abstract/AbstractWPCActivity.1.0.0.md)
@@ -54,8 +55,10 @@
 ## "dataset" Schemas
 * [File.CompressedVectorHeaders.1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md)
 * [File.Generic.1.0.0](dataset/File.Generic.1.0.0.md)
+* [File.GeoJSON.1.0.0](dataset/File.GeoJSON.1.0.0.md)
 * [File.WITSML.1.0.0](dataset/File.WITSML.1.0.0.md)
 * [FileCollection.Bluware.OpenVDS.1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)
+* [FileCollection.Esri.Shape.1.0.0](dataset/FileCollection.Esri.Shape.1.0.0.md)
 * [FileCollection.Generic.1.0.0](dataset/FileCollection.Generic.1.0.0.md)
 * [FileCollection.SEGY.1.0.0](dataset/FileCollection.SEGY.1.0.0.md)
 * [FileCollection.Slb.OpenZGY.1.0.0](dataset/FileCollection.Slb.OpenZGY.1.0.0.md)
