@@ -280,6 +280,38 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:File.GeoJSON",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "File.GeoJSON",
+        "Description": "GeoJSON is an open standard format designed for representing simple geographical features, optionally along with their non-spatial attributes. It is based on the JSON format; the schema is available via https://geojson.org/schema/FeatureCollection.json. The features include points, line strings, polygons, and multi-part collections of these types. Coordinates are exclusively expressed in EPSG::4326.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.GeoJSON.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.GeoJSON:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:File.WITSML",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -340,6 +372,38 @@
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
           "Bluware"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FileCollection.Esri.Shape",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FileCollection.Esri.Shape",
+        "Description": "A dataset representing a shapefile format, i.e. a collection of files with specific extensions. A shapefile is a geospatial vector data format for geographic information system (GIS) software. It is developed and regulated by Esri as a mostly open specification for data interoperability among Esri and other GIS software products. The shapefile format can spatially describe vector features: points, lines, and polygons, representing, for example, water wells, rivers, and lakes. Each item usually has attributes that describe it, such as name or properties. The role of the files in the collection is identified by the standard file extension, e.g. '.dbf', '.shp', '.shx', etc._x000D__x000D_",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Esri.Shape.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
         ]
       }
     },
@@ -664,6 +728,38 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:FluidSample",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FluidSample",
+        "Description": "The sample table is used to store the physical properties and the most primary information about the sample. A row in this table may be a complete initial sample or a portion of that sample that is used for analysis. A sample may be collected during onshore or offshore well drilling operations, from a stratigraphic field station (i.e., outcrop), measured section or from any other location. These samples are used in a variety of technical analysis, including chemical, biostratigraphic, geochemical and radiometric.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/FluidSample.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--FluidSample:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:GeoPoliticalEntity",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -784,6 +880,38 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Prospect.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--Prospect:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:RockSample",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RockSample",
+        "Description": "The sample table is used to store the physical properties and the most primary information about the sample. A row in this table may be a complete initial sample or a portion of that sample that is used for analysis. A sample may be collected during onshore or offshore well drilling operations, from a stratigraphic field station (i.e., outcrop), measured section or from any other location. These samples are used in a variety of technical analysis, including chemical, biostratigraphic, geochemical and radiometric.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/RockSample.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--RockSample:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -2060,7 +2188,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "LOCAL"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -4091,7 +4219,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "LOCAL"
+        "GovernanceModel": "OPEN"
       }
     },
     {
