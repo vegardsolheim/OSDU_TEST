@@ -1,0 +1,42 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/ColumnBasedTable.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ColumnBasedTable",
+  "description": "A columns based table allows to exchange table where the values are arranged against columns which are defined by Property Kind, uom and Facet. Examples are KrPc table and Facies tables among others.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "KeyColumns": {
+          "type": "array",
+          "title": "Key columns",
+          "description": "A columns whose values are considered as keys/indices.",
+          "items": {
+            "$ref": "../abstract/AbstractReferencePropertyType.1.0.0.json"
+          }
+        },
+        "Columns": {
+          "type": "array",
+          "title": "Common columns",
+          "description": "A common colum storing values of a particular property kind.",
+          "items": {
+            "$ref": "../abstract/AbstractReferencePropertyType.1.0.0.json"
+          }
+        },
+        "ColumnSize": {
+          "type": "integer",
+          "title": "Size of columns",
+          "description": "The count of elements in each column"
+        }
+      }
+    }
+  ]
+}

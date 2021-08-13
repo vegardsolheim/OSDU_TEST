@@ -57,7 +57,7 @@
         "ReplacementVelocity": {
           "type": "number",
           "description": "Value used to produce vertical static shifts in data",
-          "x-osdu-frame-of-reference": "UOM:length per time"
+          "x-osdu-frame-of-reference": "UOM:velocity"
         },
         "SeismicHorizonTypeID": {
           "type": "string",

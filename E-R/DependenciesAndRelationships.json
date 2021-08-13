@@ -353,6 +353,29 @@
       }
     ]
   },
+  "AbstractFacet.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractFacet",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractFacet:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "FacetTypeID",
+        "targetEntity": "FacetType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FacetRoleID",
+        "targetEntity": "FacetRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractFacility.1.0.0": {
     "dependencies": [
       "AbstractFacilityOperator.1.0.0",
@@ -1137,7 +1160,8 @@
   },
   "AbstractReferencePropertyType.1.0.0": {
     "dependencies": [
-      "AbstractPropertyType.1.0.0"
+      "AbstractPropertyType.1.0.0",
+      "AbstractFacet.1.0.0"
     ],
     "entity_name": "AbstractReferencePropertyType",
     "group": "abstract",
@@ -1155,6 +1179,13 @@
         "cardinality": "1",
         "name": "PropertyType",
         "targetEntity": "AbstractPropertyType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "FacetIDs[]",
+        "targetEntity": "AbstractFacet.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -2198,6 +2229,52 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "ColumnBasedTable.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractReferencePropertyType.1.0.0"
+    ],
+    "entity_name": "ColumnBasedTable",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--ColumnBasedTable:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "KeyColumns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Columns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -3584,7 +3661,8 @@
   "GenericProperty.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractFacet.1.0.0"
     ],
     "entity_name": "GenericProperty",
     "group": "work-product-component",
@@ -3696,17 +3774,10 @@
       },
       {
         "cardinality": "*",
-        "name": "FacetIDs[].FacetTypeID",
-        "targetEntity": "FacetType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "FacetIDs[].FacetRoleID",
-        "targetEntity": "FacetRole",
-        "targetGroup": "reference-data",
-        "type": "relation"
+        "name": "FacetIDs[]",
+        "targetEntity": "AbstractFacet.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       },
       {
         "cardinality": "1",
