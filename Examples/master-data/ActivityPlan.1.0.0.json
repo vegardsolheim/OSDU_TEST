@@ -271,11 +271,7 @@
         "PlannedEndTime": "Example Planned End Time",
         "PlannedDuration": "Example Planned Duration",
         "RiskIDs": [
-          {
-            "RiskID": "namespace:master-data--Risk:SomeUniqueRiskID:",
-            "RiskStartDepth": "Example Risk Start Depth",
-            "RiskEndDepth": "Example Risk End Depth"
-          }
+          "namespace:master-data--Risk:SomeUniqueRiskID:"
         ],
         "IsOptional": true
       }

@@ -215,12 +215,8 @@
       }
     ],
     "RigID": "namespace:master-data--Rig:SomeUniqueRigID:",
-    "RisksIDs": [
-      {
-        "RiskID": "namespace:master-data--Risk:SomeUniqueRiskID:",
-        "RiskStartDepth": "Example Risk Start Depth",
-        "RiskEndDepth": "Example Risk End Depth"
-      }
+    "RiskIDs": [
+      "namespace:master-data--Risk:SomeUniqueRiskID:"
     ],
     "Phases": [
       {
@@ -229,11 +225,7 @@
         "SequenceNo": 12345.6,
         "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
         "RiskIDs": [
-          {
-            "RiskID": "namespace:master-data--Risk:SomeUniqueRiskID:",
-            "RiskStartDepth": "Example Risk Start Depth",
-            "RiskEndDepth": "Example Risk End Depth"
-          }
+          "namespace:master-data--Risk:SomeUniqueRiskID:"
         ],
         "Objective": "Example Objective",
         "BHARunIDs": [

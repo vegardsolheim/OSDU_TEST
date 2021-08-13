@@ -29,7 +29,18 @@
   "ancestry": {
     "parents": []
   },
-  "meta": [],
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "RiskStartDepth",
+        "RiskEndDepth"
+      ]
+    }
+  ],
   "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
@@ -223,6 +234,8 @@
     "NetProbability": 12345.6,
     "NetRiskScore": 12345.6,
     "RelatedRiskSetID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "RiskStartDepth": 12345.6,
+    "RiskEndDepth": 12345.6,
     "ExtensionProperties": {}
   }
 }

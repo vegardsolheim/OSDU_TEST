@@ -160,7 +160,7 @@ class ChangeReport(object):
         with open(path, "w", encoding='utf-8') as text_file:
             text_file.writelines('\n'.join(self.lines))
         path = self.get_change_report_path()
-        with open(path) as f:
+        with open(path, encoding="utf8") as f:
             content = f.readlines()
         search_hdr = '# Snapshot {}'.format(self.last_upd)
         search_lnk = 'Detailed report of changes _after_ ' \

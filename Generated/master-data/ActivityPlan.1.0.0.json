@@ -205,7 +205,7 @@
                   "ProductiveTimeStatistics": {
                     "type": "array",
                     "title": "Productive Time Statistics",
-                    "description": "Statistics that define the expected productivity time of this activity_x000D_",
+                    "description": "Statistics that define the expected productivity time of this activity",
                     "items": {
                       "type": "object",
                       "title": "Statistics",
@@ -357,10 +357,17 @@
                   },
                   "RiskIDs": {
                     "type": "array",
-                    "title": "Risk Identifiers",
+                    "title": "Risk IDs",
                     "description": "A reference to the object that holds the information about the risks that apply to the activity",
                     "items": {
-                      "$ref": "../abstract/AbstractWellRisk.1.0.0.json"
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Risk:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "master-data",
+                          "EntityType": "Risk"
+                        }
+                      ]
                     }
                   },
                   "IsOptional": {

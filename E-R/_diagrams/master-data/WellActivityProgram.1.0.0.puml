@@ -118,9 +118,32 @@ class "WellActivityProgram" <<master-data>>
    class "ProjectRole" <<reference-data>>
    "AbstractProject" --> "*" "ProjectRole" : "Personnel[].ProjectRoleID"
    "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecifications[].UnitOfMeasureID"
-   abstract class "AbstractWellRisk" <<abstract>>
+   "WellActivityProgram" *-- "1" "AbstractMaster" : "allOf"
+   "WellActivityProgram" *-- "1" "AbstractProject" : "allOf"
+   class "Rig" <<master-data>>
+   "WellActivityProgram" --> "1" "Rig" : "RigID"
+   "Rig" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractFacility" <<abstract>>
+   "Rig" *-- "1" "AbstractFacility" : "allOf"
+   abstract class "AbstractFacilityOperator" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperators[]"
+   "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
+   "AbstractFacility" --> "1" "Organisation" : "InitialOperatorID"
+   "AbstractFacility" --> "1" "Organisation" : "CurrentOperatorID"
+   "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
+   class "OperatingEnvironment" <<reference-data>>
+   "AbstractFacility" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
+   "AbstractFacility" *-- "*" "AbstractAliasNames" : "FacilityNameAliases[]"
+   abstract class "AbstractFacilityState" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityStates[]"
+   abstract class "AbstractFacilityEvent" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvents[]"
+   abstract class "AbstractFacilitySpecification" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications[]"
+   "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
+   "Rig" --> "1" "Organisation" : "OwnerID"
    class "Risk" <<master-data>>
-   "AbstractWellRisk" --> "1" "Risk" : "RiskID"
+   "WellActivityProgram" --> "*" "Risk" : "RiskIDs[]"
    "Risk" *-- "1" "AbstractMaster" : "allOf"
    class "RiskResponseStatus" <<reference-data>>
    "Risk" --> "*" "RiskResponseStatus" : "Preventions[].Status"
@@ -171,31 +194,6 @@ class "WellActivityProgram" <<master-data>>
    class "CollectionPurpose" <<reference-data>>
    "PersistedCollection" --> "1" "CollectionPurpose" : "PurposeID"
    "PersistedCollection" --> "1" "PersistedCollection" : "ParentCollectionID"
-   "WellActivityProgram" *-- "1" "AbstractMaster" : "allOf"
-   "WellActivityProgram" *-- "1" "AbstractProject" : "allOf"
-   class "Rig" <<master-data>>
-   "WellActivityProgram" --> "1" "Rig" : "RigID"
-   "Rig" *-- "1" "AbstractMaster" : "allOf"
-   abstract class "AbstractFacility" <<abstract>>
-   "Rig" *-- "1" "AbstractFacility" : "allOf"
-   abstract class "AbstractFacilityOperator" <<abstract>>
-   "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperators[]"
-   "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
-   "AbstractFacility" --> "1" "Organisation" : "InitialOperatorID"
-   "AbstractFacility" --> "1" "Organisation" : "CurrentOperatorID"
-   "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
-   class "OperatingEnvironment" <<reference-data>>
-   "AbstractFacility" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
-   "AbstractFacility" *-- "*" "AbstractAliasNames" : "FacilityNameAliases[]"
-   abstract class "AbstractFacilityState" <<abstract>>
-   "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityStates[]"
-   abstract class "AbstractFacilityEvent" <<abstract>>
-   "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvents[]"
-   abstract class "AbstractFacilitySpecification" <<abstract>>
-   "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications[]"
-   "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
-   "Rig" --> "1" "Organisation" : "OwnerID"
-   "WellActivityProgram" *-- "*" "AbstractWellRisk" : "RisksIDs[]"
    class "ActivityPlan" <<master-data>>
    "WellActivityProgram" --> "*" "ActivityPlan" : "Phases[].WellActivityPlanID"
    "ActivityPlan" *-- "1" "AbstractMaster" : "allOf"
@@ -245,9 +243,9 @@ class "WellActivityProgram" <<master-data>>
    "ActivityPlan" --> "*" "PPFGCurveProbability" : "WellPlanningActivities[].RateOfPenetrationStatistics[].ProbabilityTypeID"
    class "ActivityLevel" <<reference-data>>
    "ActivityPlan" --> "*" "ActivityLevel" : "WellPlanningActivities[].ActivityLevel"
-   "ActivityPlan" *-- "*" "AbstractWellRisk" : "WellPlanningActivities[].RiskIDs[]"
+   "ActivityPlan" --> "*" "Risk" : "WellPlanningActivities[].RiskIDs[]"
    "WellActivityProgram" --> "*" "Wellbore" : "Phases[].WellboreID"
-   "WellActivityProgram" *-- "*" "AbstractWellRisk" : "Phases[].RiskIDs[]"
+   "WellActivityProgram" --> "*" "Risk" : "Phases[].RiskIDs[]"
    class "BHARun" <<master-data>>
    "WellActivityProgram" --> "*" "BHARun" : "Phases[].BHARunIDs[]"
    "BHARun" *-- "1" "AbstractMaster" : "allOf"

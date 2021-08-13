@@ -1261,22 +1261,6 @@
       }
     ]
   },
-  "AbstractWellRisk.1.0.0": {
-    "dependencies": [],
-    "entity_name": "AbstractWellRisk",
-    "group": "abstract",
-    "inherited_from": [],
-    "kind": "osdu:wks:AbstractWellRisk:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "RiskID",
-        "targetEntity": "Risk",
-        "targetGroup": "master-data",
-        "type": "relation"
-      }
-    ]
-  },
   "AbstractWellboreDrillingReason.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractWellboreDrillingReason",
@@ -1432,8 +1416,7 @@
   "ActivityPlan.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.0.0",
-      "AbstractProject.1.0.0",
-      "AbstractWellRisk.1.0.0"
+      "AbstractProject.1.0.0"
     ],
     "entity_name": "ActivityPlan",
     "group": "master-data",
@@ -1504,9 +1487,9 @@
       {
         "cardinality": "*",
         "name": "WellPlanningActivities[].RiskIDs[]",
-        "targetEntity": "AbstractWellRisk.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
+        "targetEntity": "Risk",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ]
   },
@@ -8624,8 +8607,7 @@
   "WellActivityProgram.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.0.0",
-      "AbstractProject.1.0.0",
-      "AbstractWellRisk.1.0.0"
+      "AbstractProject.1.0.0"
     ],
     "entity_name": "WellActivityProgram",
     "group": "master-data",
@@ -8660,10 +8642,10 @@
       },
       {
         "cardinality": "*",
-        "name": "RisksIDs[]",
-        "targetEntity": "AbstractWellRisk.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
+        "name": "RiskIDs[]",
+        "targetEntity": "Risk",
+        "targetGroup": "master-data",
+        "type": "relation"
       },
       {
         "cardinality": "*",
@@ -8689,9 +8671,9 @@
       {
         "cardinality": "*",
         "name": "Phases[].RiskIDs[]",
-        "targetEntity": "AbstractWellRisk.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
+        "targetEntity": "Risk",
+        "targetGroup": "master-data",
+        "type": "relation"
       },
       {
         "cardinality": "*",

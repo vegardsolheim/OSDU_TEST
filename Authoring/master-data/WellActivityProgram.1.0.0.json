@@ -24,12 +24,13 @@
           "x-osdu-attribution-revision": "evergreen",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Rig:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "RisksIDs": {
+        "RiskIDs": {
           "type": "array",
-          "title": "Risks ID",
+          "title": "Risk IDs",
           "description": "A reference to the object that holds the information about the risks that apply to this drilling program (may be too high level for this)",
           "items": {
-            "$ref": "../abstract/AbstractWellRisk.1.0.0.json"
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Risk:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
         "Phases": {
@@ -69,7 +70,8 @@
                 "title": "Risk IDs",
                 "description": "Reference to the objects that holds the information about the risks that apply to this drilling program (may be too high level for this)",
                 "items": {
-                  "$ref": "../abstract/AbstractWellRisk.1.0.0.json"
+                  "type": "string",
+                  "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Risk:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                 }
               },
               "Objective": {
