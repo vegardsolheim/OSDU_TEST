@@ -31,6 +31,7 @@ The purpose of this schema is best understood in the context of a columnar datas
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Included by | [MarkerPropertyType.1.0.0](../reference-data/MarkerPropertyType.1.0.0.md) | allOf | one |
 | Included by | [TrajectoryStationPropertyType.1.0.0](../reference-data/TrajectoryStationPropertyType.1.0.0.md) | allOf | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

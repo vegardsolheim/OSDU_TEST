@@ -1,5 +1,6 @@
 import os
 import copy
+from typing import Tuple
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
@@ -9,6 +10,7 @@ from Scripts.Logger import Logger
 class ReferenceValueRepoScanner(object):
     def __init__(self, priority_list: list):
         self.books = dict()
+        self.manifests = dict()
         self.type_catalog = dict()
         if Constants.REFERENCE_VALUES_REPO is not None:
             self.type_catalog = self.__load_type_catalog()
@@ -21,9 +23,24 @@ class ReferenceValueRepoScanner(object):
                 for file in files:
                     entity = os.path.splitext(os.path.basename(file))[0]
                     self.books[entity] = file
+            files = Utility.find_files(['Manifests', 'reference-data'], Constants.REFERENCE_VALUES_REPO,
+                                       search_expression='*' + Constants.JSON_EXTENSION)
+            for file in files:
+                entity = os.path.splitext(os.path.basename(file))[0]
+                self.manifests[entity] = file
         else:
             Logger.log_error_or_warning('Warning: Environment setting "REFERENCE_VALUES_REPO" to connect to the '
                                         'reference-data repository is missing ')
+
+    def get_state__and_governance_for_entity(self, entity: str) -> Tuple[str, str]:
+        state = 'Unknown'
+        governance = state
+        if entity in self.books and entity in self.manifests:
+            book_path = self.books[entity]
+            manifest_path = self.manifests[entity]
+            state = os.path.basename( os.path.dirname(book_path))
+            governance = os.path.basename( os.path.dirname(manifest_path))
+        return state, governance
 
     @staticmethod
     def __load_type_catalog() -> dict:
@@ -53,6 +70,11 @@ class ReferenceValueRepoScanner(object):
     def find_reference_value_workbook(self, entity: str) -> str:
         if entity in self.books:
             return self.books[entity]
+        return ''
+
+    def find_reference_value_manifest(self, entity: str) -> str:
+        if entity in self.manifests:
+            return self.manifests[entity]
         return ''
 
     def find_type_catalog_entry(self, kind: str) -> dict:

@@ -11,6 +11,7 @@ class ProposalSheet(object):
     NO_VERSION = 'NoVersion'
     IGNORE_PROPERTY = [NO_STATE, 'Rejected', 'Deferred', 'Move', 'Remove']
     REJECTED = IGNORE_PROPERTY[1]
+    DEFERRED = IGNORE_PROPERTY[2]
 
     def __init__(self, sheet, sheet_name, group_type):
         self.sheet = sheet
@@ -81,8 +82,9 @@ class ProposalSheet(object):
                         self.properties.append(prp)
 
     def __add_this_property(self, prp):
-        add = Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION or \
-              prp.get(ProposalConstants.STATE, self.NO_STATE) not in self.IGNORE_PROPERTY
+        current_state = prp.get(ProposalConstants.STATE, self.NO_STATE)
+        add = (current_state != self.DEFERRED and Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION) or \
+              current_state not in self.IGNORE_PROPERTY
         if add:  # change was approved, now see whether it was removed/moved, then don't add
             add = prp.get(ProposalConstants.ACTION, self.NO_STATE) not in self.IGNORE_PROPERTY
         return add

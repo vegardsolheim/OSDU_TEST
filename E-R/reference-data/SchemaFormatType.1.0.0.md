@@ -7,14 +7,14 @@
 Used to describe the type of schema formats.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SchemaFormatType:1.0.0`
 * Governance Authorities: None
-* Reference value type, governance model: LOCAL
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema SchemaFormatType.1.0.0.json](../../Authoring/reference-data/SchemaFormatType.1.0.0.json)
 * Link to &rarr; [Generated Schema SchemaFormatType.1.0.0.json](../../Generated/reference-data/SchemaFormatType.1.0.0.json)
 * Link to &rarr; [Example Record SchemaFormatType.1.0.0.json](../../Examples/reference-data/SchemaFormatType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of SchemaFormatType System Properties (Version 1.0.0)
+## 1. Table of SchemaFormatType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ Used to describe the type of schema formats.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of SchemaFormatType Data Properties (Version 1.0.0)
+## 2. Table of SchemaFormatType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of SchemaFormatType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ Used to describe the type of schema formats.
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of SchemaFormatType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,18 +84,25 @@ Used to describe the type of schema formats.
 
 # Reference Values for SchemaFormatType.1.0.0
 
+* Status: Authoring
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
-|-----|-----|-----|-----|-----|-----|-----|
-|CWLS LAS2|LAS 2|Log ASCII Standard version 2.0|CWLS LAS2|CWLS|https://www.cwls.org/wp-content/uploads/2014/09/LAS_20_Update_Jan2014.pdf|2014-01-01 00:00:00|
-|CWLS LAS3|LAS 3|Log ASCII Standard version 3.0|CWLS LAS3|CWLS|https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf|June-01-01|
-|IOGP P1/11|P1/11|Seismic line navigation format P1/11.|IOGP P1/11|IOGP|https://www.iogp.org/bookstore/product/ogp-p111-geophysical-position-data-exchange-format/|2012-11-01 00:00:00|
-|IOGP P6/11|P6/11|Seismic bin grid exchange format.|IOGP P6/11|IOGP|https://www.iogp.org/bookstore/product/ogp-p611-seismic-bin-grid-data-exchange-format/|2017-07-01 00:00:00|
-|UKOOA P1/84|P1/84|Seismic line navigation format P1/84.|UKOOA P1/84|UKOOA|https://32zn56499nov99m251h4e9t8-wpengine.netdna-ssl.com/wp-content/uploads/2016/12/UKOOA_P184.pdf|-|
-|UKOOA P1/90|P1/90|Seismic line navigation format P1/90.|UKOOA P1/90|UKOOA|https://www.iogp.org/wp-content/uploads/2016/12/P1.pdf|1990-06-28 00:00:00|
+|`id` with prefix `namespace:reference-data--SchemaFormatType:`|Name|NameAlias[].AliasName|Description|Code|AttributionAuthority|AttributionPublication|Source|AttributionRevision|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|CWLS%20LAS2|CWLS LAS2|LAS 2|Log ASCII Standard version 2.0|CWLS LAS2|CWLS|https://www.cwls.org/wp-content/uploads/2014/09/LAS_20_Update_Jan2014.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2014-01-01 00:00:00|
+|CWLS%20LAS3|CWLS LAS3|LAS 3|Log ASCII Standard version 3.0|CWLS LAS3|CWLS|https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf|Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA ccb71049.|2000-06-06 00:00:00|
+|Esri.ShapeFile|Esri Shapefile|None|The format specification for Esri shape files, a vector data format for geographic information systems.|Esri.ShapeFile|Esri|https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf|Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA b218521c.|ESRI Shapefile Technical Description, July 1998|
+|GeoJSON.FeatureCollection|GeoJSON.FeatureCollection|None|The format definition for GeoJSON FeatureCollection as JSON schema for draft-07: https://geojson.org/schema/FeatureCollection.json.|GeoJSON.FeatureCollection|geojson.org|https://geojson.org/schema/FeatureCollection.json|Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA 374c26cc.|-|
+|IOGP%20P1%2F11|IOGP P1/11|P1/11|Seismic line navigation format P1/11.|IOGP P1/11|IOGP|https://www.iogp.org/bookstore/product/ogp-p111-geophysical-position-data-exchange-format/|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2012-11-01 00:00:00|
+|IOGP%20P6%2F11|IOGP P6/11|P6/11|Seismic bin grid exchange format.|IOGP P6/11|IOGP|https://www.iogp.org/bookstore/product/ogp-p611-seismic-bin-grid-data-exchange-format/|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2017-07-01 00:00:00|
+|Image.JPEG|JPEG Image|jpg, <br>JPG, <br>jpeg, <br>JPEG, <br>jif, <br>JIF|The most widely used digital image format using a lossy compression method introduced by the Joint Photography Experts Group in 1992.|Image.JPEG|-|http://www.jpeg.org/jpeg/|Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA d91c6796.|JPEG 1, 1994|
+|Image.OGC.TIFF|OGC TIFF Image|None|The tagged image file format (TIFF), which includes embedded OGC standard metadata for the geo-reference. OGC GeoTIFF is the OSDU preferred format for GeoTIFF.|Image.OGC.TIFF|OGC|https://www.ogc.org/standards/geotiff|Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA ccb71049.|OGC GeoTIFF 1.1 2019-09-14|
+|Image.PNG|PNG Image|png, <br>PNG|PNG, portable network graphics, is a raster-graphics file format that supports lossless data compression. PNG was developed as an improved, non-patented replacement for Graphics Interchange Format (GIF).|Image.PNG|-|https://www.rfc-editor.org/info/rfc2083|Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA d91c6796.|PNG Version 1.0, 1997-06|
+|Image.TIFF|TIFF Image|tif, <br>tiff, <br>TIF, <br>TIFF|The format of a tagged image file (TIFF).|Image.TIFF|-|https://www.adobe.io/content/dam/udp/en/open/standards/tiff/TIFF6.pdf|Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA d91c6796.|TIFF Revision 6.0, 1992-06-03|
+|PDF|Portable Document Format|PDF, <br>pdf|Portable Document Format (PDF), standardized as ISO 32000, is a file format developed by Adobe in 1993 to present documents, including text formatting and images, in a manner independent of application software, hardware, and operating systems.|PDF|Adobe|www.iso.org/standard/75839.html|Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA cd45e7bf.|ISO 32000-2:2020, December 2020|
+|UKOOA%20P1%2F84|UKOOA P1/84|P1/84|Seismic line navigation format P1/84.|UKOOA P1/84|UKOOA|https://32zn56499nov99m251h4e9t8-wpengine.netdna-ssl.com/wp-content/uploads/2016/12/UKOOA_P184.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|UKOOA%20P1%2F90|UKOOA P1/90|P1/90|Seismic line navigation format P1/90.|UKOOA P1/90|UKOOA|https://www.iogp.org/wp-content/uploads/2016/12/P1.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|1990-06-28 00:00:00|
 
 
  
@@ -91,8 +114,8 @@ Status: Published
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractDataset.1.0.0](../abstract/AbstractDataset.1.0.0.md) | SchemaFormatTypeID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | SchemaFormatTypeID | one |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

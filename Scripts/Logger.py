@@ -13,12 +13,14 @@ class Logger(object):
 
     @staticmethod
     def log_spelling(text: str):
-        Logger.SPELLING.append(text)
+        if text not in Logger.SPELLING:
+            Logger.SPELLING.append(text)
 
     @staticmethod
     def log_error_or_warning(text: str):
         print(text)
-        Logger.ERRORS.append(text)
+        if text not in Logger.ERRORS:
+            Logger.ERRORS.append(text)
 
     @staticmethod
     def report(report_spelling=True):

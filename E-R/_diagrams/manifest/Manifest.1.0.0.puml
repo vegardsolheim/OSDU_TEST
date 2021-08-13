@@ -52,7 +52,7 @@ class "Manifest" <<manifest>>
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    class "CoordinateTransformation" <<reference-data>>
    "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
-   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations.TransformationID"
+   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations[].TransformationID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
@@ -75,7 +75,7 @@ class "Manifest" <<manifest>>
    "GenericWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
    "GenericWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
    class "any-group-type/AnyObject" <<any-group-type>>
-   "GenericWorkProduct" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
+   "GenericWorkProduct" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
    class "GenericWorkProductComponent" <<manifest>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
@@ -86,7 +86,7 @@ class "Manifest" <<manifest>>
    "GenericWorkProductComponent" *-- "1" "AbstractLegalTags" : "legal"
    "GenericWorkProductComponent" *-- "1" "AbstractCommonResources" : "allOf"
    class "ArtefactRole" <<reference-data>>
-   "GenericWorkProductComponent" --> "*" "ArtefactRole" : "Artefacts.RoleID"
+   "GenericWorkProductComponent" --> "*" "ArtefactRole" : "Artefacts[].RoleID"
    class "GenericDataset" <<manifest>>
    abstract class "AbstractAccessControlList" <<abstract>>
    abstract class "AbstractLegalTags" <<abstract>>
@@ -96,11 +96,11 @@ class "Manifest" <<manifest>>
    "GenericDataset" *-- "1" "AbstractAccessControlList" : "acl"
    "GenericDataset" *-- "1" "AbstractLegalTags" : "legal"
    "GenericDataset" *-- "1" "AbstractCommonResources" : "allOf"
-   "Manifest" *-- "*" "GenericReferenceData" : "ReferenceData"
-   "Manifest" *-- "*" "GenericMasterData" : "MasterData"
+   "Manifest" *-- "*" "GenericReferenceData" : "ReferenceData[]"
+   "Manifest" *-- "*" "GenericMasterData" : "MasterData[]"
    "Manifest" *-- "1" "GenericWorkProduct" : "WorkProduct"
-   "Manifest" *-- "*" "GenericWorkProductComponent" : "WorkProductComponents"
-   "Manifest" *-- "*" "GenericDataset" : "Datasets"
+   "Manifest" *-- "*" "GenericWorkProductComponent" : "WorkProductComponents[]"
+   "Manifest" *-- "*" "GenericDataset" : "Datasets[]"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

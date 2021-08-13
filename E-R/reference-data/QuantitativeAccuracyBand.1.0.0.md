@@ -14,7 +14,7 @@ A number to express the proximity of a measurement to the true value. (Adapted f
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of QuantitativeAccuracyBand System Properties (Version 1.0.0)
+## 1. Table of QuantitativeAccuracyBand System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ A number to express the proximity of a measurement to the true value. (Adapted f
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of QuantitativeAccuracyBand Data Properties (Version 1.0.0)
+## 2. Table of QuantitativeAccuracyBand Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of QuantitativeAccuracyBand Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ A number to express the proximity of a measurement to the true value. (Adapted f
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of QuantitativeAccuracyBand Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,34 +84,34 @@ A number to express the proximity of a measurement to the true value. (Adapted f
 
 # Reference Values for QuantitativeAccuracyBand.1.0.0
 
+* Status: Published
+* Governance: OPEN
 
-Status: Published
 
-
-|Name|AliasName|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|-----|
-|1 Gram|1 g|Quantitative accuracy for mass|Mass.1g|PPDM Members|
-|1 Kilogram|1 kg|Quantitative accuracy for mass|Mass.1kg|PPDM Members|
-|1 Millisecond|1 ms|Quantitative accuracy for time|Time.1ms|PPDM Members|
-|1 Minute|1 min|Quantitative accuracy for time|Time.1min|PPDM Members|
-|1 Second|1 s|Quantitative accuracy for time|Time.1s|PPDM Members|
-|10 Grams|10 g|Quantitative accuracy for mass|Mass.10gr|PPDM Members|
-|10 Milliseconds|10 ms|Quantitative accuracy for time|Time.10ms|PPDM Members|
-|10 Seconds|10 s|Quantitative accuracy for time|Time.10s|PPDM Members|
-|2 Milliseconds|2 ms|Quantitative accuracy for time|Time.2ms|PPDM Members|
-|2 Seconds|2 s|Quantitative accuracy for time|Time.2s|PPDM Members|
-|Greater than 500 m|&gt;500 m|Applicable to coordinates of which accuracy and quality cannot be verified.|Length.GreaterThan500m|-|
-|Less than 1 Minute|&lt; 1 min|Quantitative accuracy for time|Time.LessThan1min|PPDM Members|
-|Less than 1 Second|&lt; 1 s|Quantitative accuracy for time|Time.LessThan1s|PPDM Members|
-|Less than 1 m|&lt;1 m|Modern onshore wells, positioned with GPS; homogeneous geodetic control network.|Length.LessThan1m|-|
-|Less than 10 m|&lt;10 m|Unambiguous CRS, with inhomogeneous geodetic control network, but uncertainty of applied transformation. Or for example a GPS surface tie of the rig, but wellhead coordinates on seabed have a lower accuracy. Or for example USBL (ultra-short baseline) at 2000 m water depth (~ 0.5% of depth).|Length.LessThan10m|-|
-|Less than 100 m|&lt;100 m|Legacy well surveyed with e.g. offshore radio positioning for an exploration well in 1970. Well locations digitized from a map scale 1:200,000.|Length.LessThan100m|-|
-|Less than 2 m|&lt;2 m|Accurate offshore wells.|Length.LessThan2m|-|
-|Less than 25 m|&lt;25 m|Unambiguous CRS, but uncertainty of applied transformation. Well locations digitized from a map scale 1:50,000.|Length.LessThan25m|-|
-|Less than 250 m|&lt;250 m|Well survey with less accurate methods, e.g., offshore radio positioning for an exploration well early 1970s (e.g. Decca Main Chain). Ambiguity in CRS.|Length.LessThan250m|-|
-|Less than 5 m|&lt;5 m|Modern onshore wells, positioned with GPS; traditional, inhomogeneous geodetic control network. Deepwater wells.|Length.LessThan5m|-|
-|Less than 50 m|&lt;50 m|Well survey e.g. in past with less accurate methods, e.g., offshore radio positioning for an exploration well in 1970.Well locations digitized from a map scale 1:100,000.|Length.LessThan50m|-|
-|Less than 500 m|&lt;500 m|Ambiguity in CRSs, e.g. typical assigned to IHS data if not further confirmed.|Length.LessThan500m|-|
+|`id` with prefix `namespace:reference-data--QuantitativeAccuracyBand:`|Name|NameAlias[].AliasName|Description|Code|Source|AttributionAuthority|
+|-----|-----|-----|-----|-----|-----|-----|
+|Length.GreaterThan500m|Greater than 500 m|&gt;500 m|Applicable to coordinates of which accuracy and quality cannot be verified.|Length.GreaterThan500m|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Length.LessThan100m|Less than 100 m|&lt;100 m|Legacy well surveyed with e.g. offshore radio positioning for an exploration well in 1970. Well locations digitized from a map scale 1:200,000.|Length.LessThan100m|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Length.LessThan10m|Less than 10 m|&lt;10 m|Unambiguous CRS, with inhomogeneous geodetic control network, but uncertainty of applied transformation. Or for example a GPS surface tie of the rig, but wellhead coordinates on seabed have a lower accuracy. Or for example USBL (ultra-short baseline) at 2000 m water depth (~ 0.5% of depth).|Length.LessThan10m|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Length.LessThan1m|Less than 1 m|&lt;1 m|Modern onshore wells, positioned with GPS; homogeneous geodetic control network.|Length.LessThan1m|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Length.LessThan250m|Less than 250 m|&lt;250 m|Well survey with less accurate methods, e.g., offshore radio positioning for an exploration well early 1970s (e.g. Decca Main Chain). Ambiguity in CRS.|Length.LessThan250m|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Length.LessThan25m|Less than 25 m|&lt;25 m|Unambiguous CRS, but uncertainty of applied transformation. Well locations digitized from a map scale 1:50,000.|Length.LessThan25m|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Length.LessThan2m|Less than 2 m|&lt;2 m|Accurate offshore wells.|Length.LessThan2m|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Length.LessThan500m|Less than 500 m|&lt;500 m|Ambiguity in CRSs, e.g. typical assigned to IHS data if not further confirmed.|Length.LessThan500m|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Length.LessThan50m|Less than 50 m|&lt;50 m|Well survey e.g. in past with less accurate methods, e.g., offshore radio positioning for an exploration well in 1970.Well locations digitized from a map scale 1:100,000.|Length.LessThan50m|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Length.LessThan5m|Less than 5 m|&lt;5 m|Modern onshore wells, positioned with GPS; traditional, inhomogeneous geodetic control network. Deepwater wells.|Length.LessThan5m|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Mass.10gr|10 Grams|10 g|Quantitative accuracy for mass|Mass.10gr|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|PPDM Members|
+|Mass.1g|1 Gram|1 g|Quantitative accuracy for mass|Mass.1g|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|PPDM Members|
+|Mass.1kg|1 Kilogram|1 kg|Quantitative accuracy for mass|Mass.1kg|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|PPDM Members|
+|Time.10ms|10 Milliseconds|10 ms|Quantitative accuracy for time|Time.10ms|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|PPDM Members|
+|Time.10s|10 Seconds|10 s|Quantitative accuracy for time|Time.10s|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|PPDM Members|
+|Time.1min|1 Minute|1 min|Quantitative accuracy for time|Time.1min|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|PPDM Members|
+|Time.1ms|1 Millisecond|1 ms|Quantitative accuracy for time|Time.1ms|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|PPDM Members|
+|Time.1s|1 Second|1 s|Quantitative accuracy for time|Time.1s|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|PPDM Members|
+|Time.2ms|2 Milliseconds|2 ms|Quantitative accuracy for time|Time.2ms|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|PPDM Members|
+|Time.2s|2 Seconds|2 s|Quantitative accuracy for time|Time.2s|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|PPDM Members|
+|Time.LessThan1min|Less than 1 Minute|&lt; 1 min|Quantitative accuracy for time|Time.LessThan1min|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|PPDM Members|
+|Time.LessThan1s|Less than 1 Second|&lt; 1 s|Quantitative accuracy for time|Time.LessThan1s|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|PPDM Members|
 
 
  
@@ -107,7 +123,7 @@ Status: Published
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md) | QuantitativeAccuracyBandID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

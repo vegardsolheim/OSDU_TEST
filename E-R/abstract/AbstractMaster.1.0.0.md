@@ -62,9 +62,6 @@ Properties shared with all master-data schema instances.
 | Included by | [ActivityTemplateArc.1.0.0](../master-data/ActivityTemplateArc.1.0.0.md) | allOf | one |
 | Included by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | allOf | one |
 | Included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | allOf | one |
-| Included by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | allOf | one |
-| Included by | [CoreInterval.1.0.0](../master-data/CoreInterval.1.0.0.md) | allOf | one |
-| Included by | [CoreSample.1.0.0](../master-data/CoreSample.1.0.0.md) | allOf | one |
 | Included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | allOf | one |
 | Included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | allOf | one |
 | Included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | allOf | one |
