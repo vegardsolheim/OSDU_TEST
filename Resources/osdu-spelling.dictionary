@@ -2729,6 +2729,7 @@ datapages
 dataq
 datasets
 datasource
+datatracker
 datn
 datumelevrec
 datumelevsrc
@@ -4163,6 +4164,8 @@ esps
 espstf
 esptim
 esra
+esri
+esrisites
 essp
 essr
 essz
@@ -5206,6 +5209,7 @@ geogmich
 geogram
 geogtran
 geol
+geojson
 geomag
 geomat
 geomatics
@@ -5216,6 +5220,7 @@ geomechnanics
 geoshare
 geosteering
 geostress
+geotiff
 gete
 gf
 gfbm
@@ -8678,6 +8683,7 @@ ofpres
 ofrac
 oftemp
 oga
+ogc
 ogp
 ohdi
 ohf
@@ -9028,6 +9034,7 @@ pdep
 pder
 pdev
 pdf
+pdfs
 pdgt
 pdia
 pdif
@@ -10537,6 +10544,7 @@ rancheria
 rankine
 rann
 rapres
+raster
 ratch
 ratdev
 ratebsmp
@@ -12319,6 +12327,8 @@ sh
 shalereg
 shaleres
 shaly
+shapefile
+shapefiles
 sharc
 shc
 shd
@@ -12433,6 +12443,7 @@ singlestringcompletionrunotheractivities
 sinusoidal
 sisa
 sitc
+sitecore
 siv
 siw
 siwa
@@ -14148,6 +14159,7 @@ ucsv
 ucve
 udep
 udi
+udp
 ueak
 uean
 ueav
@@ -14891,6 +14903,7 @@ whipstock
 whirldr
 whirldx
 whitehouse
+whitepapers
 whndx
 whp
 whsr
