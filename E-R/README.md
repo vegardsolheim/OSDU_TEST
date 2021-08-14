@@ -48,7 +48,6 @@
 * [AbstractVectorHeaderMapping.1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md)
 * [AbstractWPCActivity.1.0.0](abstract/AbstractWPCActivity.1.0.0.md)
 * [AbstractWPCGroupType.1.0.0](abstract/AbstractWPCGroupType.1.0.0.md)
-* [AbstractWellRisk.1.0.0](abstract/AbstractWellRisk.1.0.0.md)
 * [AbstractWellboreDrillingReason.1.0.0](abstract/AbstractWellboreDrillingReason.1.0.0.md)
 * [AbstractWorkProductComponent.1.0.0](abstract/AbstractWorkProductComponent.1.0.0.md)
 ## "data-collection" Schemas

@@ -41,7 +41,6 @@
   "osdu:wks:AbstractVectorHeaderMapping:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractWPCActivity:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractWPCGroupType:1.0.0": "DEVELOPMENT",
-  "osdu:wks:AbstractWellRisk:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractWellboreDrillingReason:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractWorkProductComponent:1.0.0": "DEVELOPMENT",
   "osdu:wks:DataCollection:1.0.0": "DEVELOPMENT",
