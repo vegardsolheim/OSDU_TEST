@@ -46,9 +46,9 @@
     },
     {
       "kind": "Unit",
-      "name": "ct",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.0002,\"c\":1.0,\"d\":0.0},\"symbol\":\"ct\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ct:",
+      "name": "kg",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg:",
       "propertyNames": [
         "Sample.MeasuredWeight"
       ]

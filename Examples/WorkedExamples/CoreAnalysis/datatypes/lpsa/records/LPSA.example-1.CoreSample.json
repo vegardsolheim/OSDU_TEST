@@ -58,7 +58,7 @@
       }
     ],
     "WellboreID": "namespace:master-data--Wellbore:HQ3000:",
-    "CoreIntervalID": "namespace:master-data--IsolatedInterval:492ac26b-2e7b-5e64-b4da-fe2688a1e1e8:",
+    "CoreIntervalID": "namespace:master-data--CoreInterval:492ac26b-2e7b-5e64-b4da-fe2688a1e1e8:",
     "CoreSampleTypeID": "namespace:reference-data--CoreSampleType:Barrel:",
     "ParentCoreSampleID": "namespace:master-data--CoreSample:SomeUniqueCoreSampleID:",
     "ExtensionProperties": {}
