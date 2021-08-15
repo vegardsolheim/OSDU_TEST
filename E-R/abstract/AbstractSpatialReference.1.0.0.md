@@ -31,6 +31,9 @@ A schema fragment providing a spatial reference context, i.e. relationship(s) to
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Included by | [FileCollection.Esri.Shape.1.0.0](../dataset/FileCollection.Esri.Shape.1.0.0.md) | SpatialReference | one |
+| Included by | [FileCollection.GeoImage.GeoJPEG.1.0.0](../dataset/FileCollection.GeoImage.GeoJPEG.1.0.0.md) | SpatialReference | one |
+| Included by | [FileCollection.GeoImage.GeoPNG.1.0.0](../dataset/FileCollection.GeoImage.GeoPNG.1.0.0.md) | SpatialReference | one |
+| Included by | [FileCollection.GeoImage.GeoTIFF.1.0.0](../dataset/FileCollection.GeoImage.GeoTIFF.1.0.0.md) | SpatialReference | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

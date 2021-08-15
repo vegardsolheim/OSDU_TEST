@@ -33,6 +33,12 @@
       "title": "Seismic Replacement Velocity",
       "description": "Value used to produce vertical static shifts in data",
       "x-osdu-frame-of-reference": "UOM:length per time"
+    },
+    "VerticalMeasurementTypeID": {
+      "type": "string",
+      "title": "Vertical Measurement Type ID",
+      "description": "Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline.",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-VerticalMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     }
   }
 }

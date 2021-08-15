@@ -283,7 +283,8 @@
       "SeismicDatumDescription": "Example Description",
       "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
       "SeismicDatumOffset": 12345.6,
-      "SeismicReplacementVelocity": 12345.6
+      "SeismicReplacementVelocity": 12345.6,
+      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:"
     },
     "ExtensionProperties": {}
   }
