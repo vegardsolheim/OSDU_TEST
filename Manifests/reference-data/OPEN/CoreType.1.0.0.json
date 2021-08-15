@@ -1,0 +1,180 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreType:CONV",
+      "kind": "osdu:wks:reference-data--CoreType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Conventional Core",
+        "NameAlias": [
+          {
+            "AliasName": "CONV"
+          }
+        ],
+        "ID": "CONV",
+        "Description": "Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths.",
+        "Code": "Conventional Core",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/CoreType.1.0.0.xlsx; commit SHA bb8a5ae9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreType:MSWC",
+      "kind": "osdu:wks:reference-data--CoreType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mechanical Sidewall Core",
+        "NameAlias": [
+          {
+            "AliasName": "MSWC"
+          }
+        ],
+        "ID": "MSWC",
+        "Description": "Cylindrical sidewall core acquired using wireline logging tool.  Cores are mechanically extracted and thus generally less damaged.  Cores are typically up to 5cm long and 2.5cm wide.",
+        "Code": "MechanicalSidewallCore",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/CoreType.1.0.0.xlsx; commit SHA bb8a5ae9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreType:RSWC",
+      "kind": "osdu:wks:reference-data--CoreType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rotary Sidewall Core",
+        "NameAlias": [
+          {
+            "AliasName": "RSWC"
+          }
+        ],
+        "ID": "RSWC",
+        "Description": "Cylindrical sidewall core acquired using wireline logging tool.  Cores are explosively cut and thus generally more damaged.  Cores are typically up to 4.5cm long and 2.5cm wide.",
+        "Code": "RotarySidewallCore",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/CoreType.1.0.0.xlsx; commit SHA bb8a5ae9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreType:DROP",
+      "kind": "osdu:wks:reference-data--CoreType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drop Cores",
+        "NameAlias": [
+          {
+            "AliasName": "DROP"
+          }
+        ],
+        "ID": "DROP",
+        "Description": "Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.",
+        "Code": "DropCores",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/CoreType.1.0.0.xlsx; commit SHA bb8a5ae9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoreType:ORIENT",
+      "kind": "osdu:wks:reference-data--CoreType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Oriented Core",
+        "NameAlias": [
+          {
+            "AliasName": "ORIENT"
+          }
+        ],
+        "ID": "ORIENT",
+        "Description": "Standard or conventional continuous core which has diamond needle on inside of coring barrel that allows core to be re-oriented to True North, once on surface.",
+        "Code": "OrientedCore",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/CoreType.1.0.0.xlsx; commit SHA bb8a5ae9."
+      }
+    }
+  ]
+}

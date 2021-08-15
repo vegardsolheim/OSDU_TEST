@@ -1,0 +1,63 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoringFluidType:OilBased",
+      "kind": "osdu:wks:reference-data--CoringFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Oil Based",
+        "Description": "Oil-based mud.",
+        "Code": "OilBased",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/CoringFluidType.1.0.0.xlsx; commit SHA c2c2f72c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoringFluidType:WaterBased",
+      "kind": "osdu:wks:reference-data--CoringFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Water Based",
+        "Description": "Water-based mud.",
+        "Code": "WaterBased",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/CoringFluidType.1.0.0.xlsx; commit SHA c2c2f72c."
+      }
+    }
+  ]
+}

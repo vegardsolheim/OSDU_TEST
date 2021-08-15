@@ -1,0 +1,179 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--CorePreservationType:Standard",
+      "kind": "osdu:wks:reference-data--CorePreservationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Standard ",
+        "Description": "Non-preserved, standard core.",
+        "Code": "Standard",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA c2c2f72c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CorePreservationType:WaxSealed",
+      "kind": "osdu:wks:reference-data--CorePreservationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wax-sealed",
+        "Description": "Core sealed in wax, either with or without inner barrel.",
+        "Code": "WaxSealed",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA c2c2f72c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CorePreservationType:Gypsum",
+      "kind": "osdu:wks:reference-data--CorePreservationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gypsum",
+        "Description": "Core injected with Gypsum.",
+        "Code": "Gypsum",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA c2c2f72c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CorePreservationType:ClingWrap",
+      "kind": "osdu:wks:reference-data--CorePreservationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cling-wrap",
+        "Description": "Core wrapped in plastic or cling wrap",
+        "Code": "ClingWrap",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA c2c2f72c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CorePreservationType:FoamInjected",
+      "kind": "osdu:wks:reference-data--CorePreservationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Foam-injected",
+        "Description": "Core injected with foam",
+        "Code": "FoamInjected",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA c2c2f72c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CorePreservationType:ResinCoated",
+      "kind": "osdu:wks:reference-data--CorePreservationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Resin-coated",
+        "Description": "Core coated in resin",
+        "Code": "ResinCoated",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA c2c2f72c."
+      }
+    }
+  ]
+}
