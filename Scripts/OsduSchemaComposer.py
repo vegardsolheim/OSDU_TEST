@@ -693,11 +693,12 @@ class OsduSchemaComposer(object):
         for p in property_candidates:
             if p.endswith(uom):
                 double_check = prp.replace(prp.split('.')[-1], uom) == p
-                if not double_check:
-                    Logger.log_error_or_warning(
-                        'Warning: {}: UOM_via_property reference not same level for "{}" "{}". '
-                        'The normalizer may not support that.'.format(self.entity_info.entity_type, prp, p))
-                found = True
+                if double_check:
+                    found = True
+        if not found:
+            Logger.log_error_or_warning(
+                'Warning: {}: UOM_via_property reference not same level for "{}" "{}". '
+                'The normalizer may not support that.'.format(self.entity_info.entity_type, prp, uom))
         return found
 
     def __check_spelling(self):
