@@ -1,0 +1,26 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractSampleStorageLocation.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractSampleStorageLocation",
+  "description": "A schema fragment holding the reference to the sample storage facility and dates when the sample went into and left the storage facility.",
+  "type": "object",
+  "properties": {
+    "SampleStorageFacilityID": {
+      "type": "string",
+      "title": "Rock Storage Facility ID",
+      "description": "The reference to the Rock Storage Facility, where the sample is stored.",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SampleStorageFacility:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    },
+    "EffectiveDateTime": {
+      "type": "string",
+      "description": "The date and time when the sample went into this storage facility.",
+      "format": "date-time"
+    },
+    "TerminationDateTime": {
+      "type": "string",
+      "description": "The data and time when the sample left the storage facility.",
+      "format": "date-time"
+    }
+  }
+}

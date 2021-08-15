@@ -1,0 +1,20 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/SampleStorageFacility.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SampleStorageFacility",
+  "description": "The digital reference to a storage facility for rock and/or fluid samples.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractFacility.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {}
+    }
+  ]
+}

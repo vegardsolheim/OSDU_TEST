@@ -21,15 +21,15 @@
           "title": "Collection Phase Type",
           "description": "COLLECTION PHASE TYPE: The phase of a sample at collection time, usually solid, gas or liquid. The phase of a sample may change from its original location as it is collected, stored and analyzed (e.g. methane, ethane, propane). Note: During well depletion the pressure will drop which can result in a phase change, this is a phase change at collection. C1 to C3 hydrocarbons may phase change during storage if the temperature and pressure are different from that of the well, this is phase change at storage. Pyrolysis results in a phase change of the sample during analysis."
         },
-        "CollectionPress": {
+        "CollectionPressure": {
           "type": "number",
-          "title": "Collection Press",
+          "title": "Collection Pressure",
           "description": "COLLECTION PRESSURE: The pressure at which the sample is collected. In well drilling this would be the well pressure.",
           "x-osdu-frame-of-reference": "UOM:pressure"
         },
-        "CollectionTemp": {
+        "CollectionTemperature": {
           "type": "number",
-          "title": "Collection Temp",
+          "title": "Collection Temperature",
           "description": "COLLECTION TEMPERATURE: The temperature at which the sample is collected. In well drilling this would be the well temperature.",
           "x-osdu-frame-of-reference": "UOM:thermodynamic temperature"
         },
@@ -45,15 +45,15 @@
           "description": "CURRENT VOLUME PERCENT: The percentage of volume remaining from the total volume. This is calculated using the current volume divided by the total volume multiplied by 100%. This percentage should be updated every time the current volume changes. This can be compared to the INITIAL_VOLUME_PERCENT for a quick reference to how much sample is left.",
           "x-osdu-frame-of-reference": "UOM:volume per volume"
         },
-        "CylinderPress": {
+        "CylinderPressure": {
           "type": "number",
-          "title": "Cylinder Press",
+          "title": "Cylinder Pressure",
           "description": "CYLINDER PRESSURE: Pressure of the sample storage cylinder. This plays a role in the phase change of the sample.",
           "x-osdu-frame-of-reference": "UOM:pressure"
         },
-        "CylinderTemp": {
+        "CylinderTemperature": {
           "type": "number",
-          "title": "Cylinder Temp",
+          "title": "Cylinder Temperature",
           "description": "CYLINDER TEMPERATURE: Temperature of the storage cylinder. This plays a role in the phase change of the sample.",
           "x-osdu-frame-of-reference": "UOM:thermodynamic temperature"
         },
@@ -73,21 +73,21 @@
           "title": "Reported Mud Description",
           "description": "REPORTED MUD DESCRIPTION: A description of the drilling mud, taking into account the type of mud(clay, polymer or foam), any chemicals used on the mud(Sodium carbonate, sodium hydroxide, lime, etc), viscosity of the mud, etc."
         },
-        "ReportedResPress": {
+        "ReportedReservoirPressure": {
           "type": "number",
-          "title": "Reported Res Press",
+          "title": "Reported Reservoir Pressure",
           "description": "REPORTED reservoir PRESSURE: The pressure of the reservoir that is reported at the time of collection, there are various methods to measure the pressure. The best measurement is made by bottom-hole testing with adequate shut-in time.",
           "x-osdu-frame-of-reference": "UOM:pressure"
         },
-        "SeparatorPress": {
+        "SeparatorPressure": {
           "type": "number",
-          "title": "Separator Press",
+          "title": "Separator Pressure",
           "description": "SEPARATOR PRESSURE: The pressure inside the separator drum. Manipulation of the pressure in the separator could be used to separate the different hydrocarbons in the crude mixture.",
           "x-osdu-frame-of-reference": "UOM:pressure"
         },
-        "SeparatorTemp": {
+        "SeparatorTemperature": {
           "type": "number",
-          "title": "Separator Temp",
+          "title": "Separator Temperature",
           "description": "SEPARATOR TEMPERATURE: The temperature inside the separator drum. Manipulation of the temperature in the separator could be used to separate the different hydrocarbons in the crude mixture.",
           "x-osdu-frame-of-reference": "UOM:thermodynamic temperature"
         },
@@ -101,6 +101,11 @@
           "title": "Total Volume",
           "description": "TOTAL VOLUME: The total volume is the volume of the entire sample before the representative sample is procured from it. The representative sample data is collected as the INITIAL_VOLUME. In liquid sampling, the TOTAL_VOLUME is the volume of the entire extracted fluid. In this case the total volume can be very large. The INITIAL_VOLUME is the volume of the samples that are removed at the sample intervals. These are analyzed or stored.",
           "x-osdu-frame-of-reference": "UOM:volume"
+        },
+        "CollectionTestType": {
+          "type": "string",
+          "title": "Collection Test Type",
+          "description": "COLLECTION TEST TYPE: Various tests are used in the collection process. For example true isokinetic sample capture at the middle of the pipeline, or sample collection from the bottom of the pipeline, or bottom hole pressure test."
         }
       }
     },
