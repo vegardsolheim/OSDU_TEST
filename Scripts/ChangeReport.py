@@ -157,10 +157,10 @@ class ChangeReport(object):
     def __save_report(self):
         path = self.__get_change_report_path_with_date()
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding='utf-8') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(self.lines))
         path = self.get_change_report_path()
-        with open(path) as f:
+        with open(path, encoding=Constants.UTF8) as f:
             content = f.readlines()
         search_hdr = '# Snapshot {}'.format(self.last_upd)
         search_lnk = 'Detailed report of changes _after_ ' \
@@ -173,7 +173,7 @@ class ChangeReport(object):
                 return  # we found a header already
         content.extend(
             ['\n', '\n', search_hdr + '\n', search_lnk + '\n'])  # add a header and link to the new change report
-        with open(path, "w", encoding='utf-8') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines(''.join(content))
 
     def __load_schema_status(self) -> dict:
