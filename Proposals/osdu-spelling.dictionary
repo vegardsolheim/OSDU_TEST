@@ -208,6 +208,7 @@ reprojected
 resistivity
 resolvable
 rev2
+rm
 rms
 rop
 rs
@@ -227,6 +228,7 @@ shapefile
 shotpoint
 shp
 shx
+slabbed
 slb
 southing
 sp
@@ -280,6 +282,7 @@ utc
 utils
 utm
 uuid
+uwbi
 v
 v0
 vds
@@ -300,6 +303,7 @@ wgs
 wgs84
 wiki
 wikipedia
+wireline
 witsml
 wkt
 wlbr
