@@ -99,6 +99,31 @@ class "FluidSample" <<master-data>>
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
    abstract class "AbstractFeatureCollection" <<abstract>>
    abstract class "AbstractSample" <<abstract>>
+   abstract class "AbstractSampleStorageLocation" <<abstract>>
+   class "SampleStorageFacility" <<master-data>>
+   "AbstractSampleStorageLocation" --> "1" "SampleStorageFacility" : "SampleStorageFacilityID"
+   "SampleStorageFacility" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractFacility" <<abstract>>
+   "SampleStorageFacility" *-- "1" "AbstractFacility" : "allOf"
+   abstract class "AbstractFacilityOperator" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperators[]"
+   "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
+   "AbstractFacility" --> "1" "Organisation" : "InitialOperatorID"
+   "AbstractFacility" --> "1" "Organisation" : "CurrentOperatorID"
+   "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
+   class "OperatingEnvironment" <<reference-data>>
+   "AbstractFacility" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
+   "AbstractFacility" *-- "*" "AbstractAliasNames" : "FacilityNameAliases[]"
+   abstract class "AbstractFacilityState" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityStates[]"
+   abstract class "AbstractFacilityEvent" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvents[]"
+   abstract class "AbstractFacilitySpecification" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications[]"
+   "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
+   "AbstractSample" --> "1" "Organisation" : "CollectedByOrganisationID"
+   "AbstractSample" --> "1" "Organisation" : "CollectedForOrganisationID"
+   "AbstractSample" *-- "*" "AbstractSampleStorageLocation" : "SampleStorageLocations[]"
    "FluidSample" *-- "1" "AbstractMaster" : "allOf"
    "FluidSample" *-- "1" "AbstractSample" : "allOf"
 }

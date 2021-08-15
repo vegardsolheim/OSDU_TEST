@@ -229,6 +229,9 @@ Used to describe the unit of measures.
 | Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping[].UoM | many (as array) |
 | Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | HorizontalAxisUnitID | one |
 | Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | VerticalAxisUnitID | one |
+| Referred to by | [Core.1.0.0](../master-data/Core.1.0.0.md) | CoreSections[].RecoveredAmountUOM | many (as array) |
+| Referred to by | [Core.1.0.0](../master-data/Core.1.0.0.md) | CoreSections[].DepthUOM | many (as array) |
+| Referred to by | [Core.1.0.0](../master-data/Core.1.0.0.md) | CoreShifts[].DepthUOM | many (as array) |
 | Referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | Measurements[].DepthUnitID | many (as array) |
 | Referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | Measurements[].MeasurementUnitID | many (as array) |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | SeismicDomainUOM | one |

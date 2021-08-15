@@ -62,6 +62,7 @@ Properties shared with all master-data schema instances.
 | Included by | [ActivityTemplateArc.1.0.0](../master-data/ActivityTemplateArc.1.0.0.md) | allOf | one |
 | Included by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | allOf | one |
 | Included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | allOf | one |
+| Included by | [Core.1.0.0](../master-data/Core.1.0.0.md) | allOf | one |
 | Included by | [CoreInterval.1.0.0](../master-data/CoreInterval.1.0.0.md) | allOf | one |
 | Included by | [CoreSample.1.0.0](../master-data/CoreSample.1.0.0.md) | allOf | one |
 | Included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | allOf | one |
@@ -72,6 +73,7 @@ Properties shared with all master-data schema instances.
 | Included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | allOf | one |
 | Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | allOf | one |
 | Included by | [Sample.1.0.0](../master-data/Sample.1.0.0.md) | allOf | one |
+| Included by | [SampleStorageFacility.1.0.0](../master-data/SampleStorageFacility.1.0.0.md) | allOf | one |
 | Included by | [Seismic2DInterpretationSet.1.0.0](../master-data/Seismic2DInterpretationSet.1.0.0.md) | allOf | one |
 | Included by | [Seismic3DInterpretationSet.1.0.0](../master-data/Seismic3DInterpretationSet.1.0.0.md) | allOf | one |
 | Included by | [SeismicAcquisitionSurvey.1.0.0](../master-data/SeismicAcquisitionSurvey.1.0.0.md) | allOf | one |

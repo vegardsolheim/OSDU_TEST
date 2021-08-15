@@ -218,6 +218,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Core.1.0.0](Core.1.0.0.md) | WellboreID | one |
 | Referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | WellboreID | one |
 | Referred to by | [CoreInterval.1.0.0](CoreInterval.1.0.0.md) | WellboreID | one |
 | Referred to by | [CoreSample.1.0.0](CoreSample.1.0.0.md) | WellboreID | one |

@@ -168,6 +168,14 @@ class "CoreAnalysis" <<work-product-component>>
    "RockSample" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractSample" <<abstract>>
    "RockSample" *-- "1" "AbstractSample" : "allOf"
+   "AbstractSample" --> "1" "Organisation" : "CollectedByOrganisationID"
+   "AbstractSample" --> "1" "Organisation" : "CollectedForOrganisationID"
+   abstract class "AbstractSampleStorageLocation" <<abstract>>
+   "AbstractSample" *-- "*" "AbstractSampleStorageLocation" : "SampleStorageLocations[]"
+   class "SampleStorageFacility" <<master-data>>
+   "AbstractSampleStorageLocation" --> "1" "SampleStorageFacility" : "SampleStorageFacilityID"
+   "SampleStorageFacility" *-- "1" "AbstractMaster" : "allOf"
+   "SampleStorageFacility" *-- "1" "AbstractFacility" : "allOf"
    class "CoreInterval" <<master-data>>
    "CoreAnalysis" --> "1" "CoreInterval" : "CoreIntervalID"
    "CoreInterval" *-- "1" "AbstractMaster" : "allOf"

@@ -117,7 +117,6 @@ The type of CoreSample, e.g. Core, Cutting, MudLog.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [AbstractSample.1.0.0](../abstract/AbstractSample.1.0.0.md) | SampleTypeID | one |
 | Referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | SampleType | one |
 | Referred to by | [CoreSample.1.0.0](../master-data/CoreSample.1.0.0.md) | CoreSampleTypeID | one |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |

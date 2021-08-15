@@ -56,7 +56,10 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [CoordinateTransformation.1.0.0](../reference-data/CoordinateTransformation.1.0.0.md) | allOf | one |
 | Included by | [CoreAnalysisType.1.0.0](../reference-data/CoreAnalysisType.1.0.0.md) | allOf | one |
 | Included by | [CorePlugType.1.0.0](../reference-data/CorePlugType.1.0.0.md) | allOf | one |
+| Included by | [CorePreservationType.1.0.0](../reference-data/CorePreservationType.1.0.0.md) | allOf | one |
 | Included by | [CoreSampleType.1.0.0](../reference-data/CoreSampleType.1.0.0.md) | allOf | one |
+| Included by | [CoreType.1.0.0](../reference-data/CoreType.1.0.0.md) | allOf | one |
+| Included by | [CoringFluidType.1.0.0](../reference-data/CoringFluidType.1.0.0.md) | allOf | one |
 | Included by | [Currency.1.0.0](../reference-data/Currency.1.0.0.md) | allOf | one |
 | Included by | [CurveIndexDimensionType.1.0.0](../reference-data/CurveIndexDimensionType.1.0.0.md) | allOf | one |
 | Included by | [DataRulePurposeType.1.0.0](../reference-data/DataRulePurposeType.1.0.0.md) | allOf | one |
@@ -118,6 +121,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ResourceCurationStatus.1.0.0](../reference-data/ResourceCurationStatus.1.0.0.md) | allOf | one |
 | Included by | [ResourceLifecycleStatus.1.0.0](../reference-data/ResourceLifecycleStatus.1.0.0.md) | allOf | one |
 | Included by | [ResourceSecurityClassification.1.0.0](../reference-data/ResourceSecurityClassification.1.0.0.md) | allOf | one |
+| Included by | [SampleType.1.0.0](../reference-data/SampleType.1.0.0.md) | allOf | one |
 | Included by | [SchemaFormatType.1.0.0](../reference-data/SchemaFormatType.1.0.0.md) | allOf | one |
 | Included by | [SectionType.1.0.0](../reference-data/SectionType.1.0.0.md) | allOf | one |
 | Included by | [SeismicAttributeType.1.0.0](../reference-data/SeismicAttributeType.1.0.0.md) | allOf | one |

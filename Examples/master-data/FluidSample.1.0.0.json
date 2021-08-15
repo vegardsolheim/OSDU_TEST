@@ -42,14 +42,23 @@
     },
     {
       "kind": "Unit",
+      "name": "Euc",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
+      "propertyNames": [
+        "SampleAmount"
+      ]
+    },
+    {
+      "kind": "Unit",
       "name": "Pa",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Pa\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Pa:",
       "propertyNames": [
-        "CollectionPress",
-        "CylinderPress",
-        "ReportedResPress",
-        "SeparatorPress"
+        "CollectionPressure",
+        "CylinderPressure",
+        "ReportedReservoirPressure",
+        "SeparatorPressure"
       ]
     },
     {
@@ -58,9 +67,9 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"K\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:K:",
       "propertyNames": [
-        "CollectionTemp",
-        "CylinderTemp",
-        "SeparatorTemp"
+        "CollectionTemperature",
+        "CylinderTemperature",
+        "SeparatorTemperature"
       ]
     },
     {
@@ -200,14 +209,13 @@
     },
     "VersionCreationReason": "Example VersionCreationReason",
     "SampleID": "Example Sample ID",
-    "ActiveInd": "Example Active Ind",
+    "IsActive": true,
     "BaseMD": 12345.6,
     "BaseStratUnitID": "Example Base Strat Unit ID",
-    "CollectedByBAID": "Example Collected By BA ID",
+    "CollectedByOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "CollectedDate": "Example Collected Date",
-    "CollectedEquipID": "Example Collected Equip ID",
-    "CollectedForBAID": "Example Collected For BA ID",
-    "CollectionTestType": "Example Collection Test Type",
+    "CollectedEquipmentID": "Example Collected Equipment ID",
+    "CollectedForOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "CollectedTime": "Example Collected Time",
     "CollectionType": "Example Collection Type",
     "CompositeSampleCount": 2,
@@ -220,28 +228,45 @@
     "SampleQuality": "Example Sample Quality",
     "SampleQualityDescription": "Example Sample Quality Description",
     "SampleReferenceNum": "Example Sample Reference Num",
-    "SampleTypeID": "namespace:reference-data--CoreSampleType:Barrel:",
-    "StoredEquipID": "Example Stored Equip ID",
+    "StoredEquipmentID": "Example Stored Equipment ID",
     "StratNameSetID": "Example Strat Name Set ID",
-    "SubSampleInd": "Example Sub Sample Ind",
+    "IsSubSample": true,
     "TopMD": 12345.6,
     "TopStratUnitID": "Example Top Strat Unit ID",
     "WellDatumType": "Example Well Datum Type",
+    "IsDigitallyAvailable": true,
+    "SampleAmount": 12345.6,
+    "SampleAcquiredDate": "Example Sample Acquired Date",
+    "SampleStorageLocations": [
+      {
+        "SampleStorageFacilityID": "namespace:master-data--SampleStorageFacility:SomeUniqueSampleStorageFacilityID:",
+        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
+      }
+    ],
+    "SampleRemarks": [
+      {
+        "RemarkObservationNo": 2,
+        "Remark": "Example Remark",
+        "DataSource": "Example DataSource"
+      }
+    ],
     "CollectionPhaseType": "Example Collection Phase Type",
-    "CollectionPress": 12345.6,
-    "CollectionTemp": 12345.6,
+    "CollectionPressure": 12345.6,
+    "CollectionTemperature": 12345.6,
     "CurrentVolume": 12345.6,
     "CurrentVolumePercent": 12345.6,
-    "CylinderPress": 12345.6,
-    "CylinderTemp": 12345.6,
+    "CylinderPressure": 12345.6,
+    "CylinderTemperature": 12345.6,
     "InitialVolume": 12345.6,
     "InitialVolumePercent": 12345.6,
     "ReportedMudDescription": "Example Reported Mud Description",
-    "ReportedResPress": 12345.6,
-    "SeparatorPress": 12345.6,
-    "SeparatorTemp": 12345.6,
+    "ReportedReservoirPressure": 12345.6,
+    "SeparatorPressure": 12345.6,
+    "SeparatorTemperature": 12345.6,
     "StoredPhaseType": "Example Stored Phase Type",
     "TotalVolume": 12345.6,
+    "CollectionTestType": "Example Collection Test Type",
     "ExtensionProperties": {}
   }
 }
