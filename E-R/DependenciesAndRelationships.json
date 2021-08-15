@@ -1029,22 +1029,6 @@
       }
     ]
   },
-  "AbstractSeismicReferenceDatum.1.0.0": {
-    "dependencies": [],
-    "entity_name": "AbstractSeismicReferenceDatum",
-    "group": "abstract",
-    "inherited_from": [],
-    "kind": "osdu:wks:AbstractSeismicReferenceDatum:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "VerticalCRSID",
-        "targetEntity": "CoordinateReferenceSystem",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      }
-    ]
-  },
   "AbstractSpatialLocation.1.0.0": {
     "dependencies": [
       "AbstractAnyCrsFeatureCollection.1.0.0",
@@ -2714,19 +2698,24 @@
       }
     ]
   },
-  "File.OGC.GeoTIFF.1.0.0": {
+  "File.GeoJSON.1.0.0": {
     "dependencies": [
-      "AbstractDataset.1.0.0"
+      "AbstractDataset.1.0.0",
+      "AbstractFile.1.0.0"
     ],
-    "entity_name": "File.OGC.GeoTIFF",
+    "entity_name": "File.GeoJSON",
     "group": "dataset",
     "inherited_from": [
       {
         "kind": "osdu:wks:AbstractDataset:1.0.0",
         "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.0",
+        "name": "File"
       }
     ],
-    "kind": "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0",
+    "kind": "osdu:wks:dataset--File.GeoJSON:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -2737,17 +2726,10 @@
       },
       {
         "cardinality": "1",
-        "name": "CoordinateReferenceSystemID",
-        "targetEntity": "CoordinateReferenceSystem",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "VerticalCoordinateReferenceSystemID",
-        "targetEntity": "CoordinateReferenceSystem",
-        "targetGroup": "reference-data",
-        "type": "relation"
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -2821,6 +2803,49 @@
       }
     ]
   },
+  "FileCollection.Esri.Shape.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractFileCollection.1.0.0",
+      "AbstractSpatialReference.1.0.0"
+    ],
+    "entity_name": "FileCollection.Esri.Shape",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.0",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SpatialReference",
+        "targetEntity": "AbstractSpatialReference.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "FileCollection.Generic.1.0.0": {
     "dependencies": [
       "AbstractDataset.1.0.0",
@@ -2851,135 +2876,6 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFileCollection.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "FileCollection.GeoImage.GeoJPEG.1.0.0": {
-    "dependencies": [
-      "AbstractDataset.1.0.0",
-      "AbstractFileCollection.1.0.0",
-      "AbstractSpatialReference.1.0.0"
-    ],
-    "entity_name": "FileCollection.GeoImage.GeoJPEG",
-    "group": "dataset",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractDataset:1.0.0",
-        "name": "Dataset"
-      },
-      {
-        "kind": "osdu:wks:AbstractFileCollection:1.0.0",
-        "name": "FileCollection"
-      }
-    ],
-    "kind": "osdu:wks:dataset--FileCollection.GeoImage.GeoJPEG:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractDataset.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractFileCollection.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "SpatialReference",
-        "targetEntity": "AbstractSpatialReference.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "FileCollection.GeoImage.GeoPNG.1.0.0": {
-    "dependencies": [
-      "AbstractDataset.1.0.0",
-      "AbstractFileCollection.1.0.0",
-      "AbstractSpatialReference.1.0.0"
-    ],
-    "entity_name": "FileCollection.GeoImage.GeoPNG",
-    "group": "dataset",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractDataset:1.0.0",
-        "name": "Dataset"
-      },
-      {
-        "kind": "osdu:wks:AbstractFileCollection:1.0.0",
-        "name": "FileCollection"
-      }
-    ],
-    "kind": "osdu:wks:dataset--FileCollection.GeoImage.GeoPNG:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractDataset.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractFileCollection.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "SpatialReference",
-        "targetEntity": "AbstractSpatialReference.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "FileCollection.GeoImage.GeoTIFF.1.0.0": {
-    "dependencies": [
-      "AbstractDataset.1.0.0",
-      "AbstractFileCollection.1.0.0",
-      "AbstractSpatialReference.1.0.0"
-    ],
-    "entity_name": "FileCollection.GeoImage.GeoTIFF",
-    "group": "dataset",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractDataset:1.0.0",
-        "name": "Dataset"
-      },
-      {
-        "kind": "osdu:wks:AbstractFileCollection:1.0.0",
-        "name": "FileCollection"
-      }
-    ],
-    "kind": "osdu:wks:dataset--FileCollection.GeoImage.GeoTIFF:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractDataset.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractFileCollection.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "SpatialReference",
-        "targetEntity": "AbstractSpatialReference.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -3421,59 +3317,6 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "GeoReferencedImage.1.0.0": {
-    "dependencies": [
-      "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0",
-      "AbstractSeismicReferenceDatum.1.0.0"
-    ],
-    "entity_name": "GeoReferencedImage",
-    "group": "work-product-component",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
-        "name": "WorkProductComponent"
-      }
-    ],
-    "kind": "osdu:wks:work-product-component--GeoReferencedImage:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractWPCGroupType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractWorkProductComponent.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "DataCRS",
-        "targetEntity": "CoordinateReferenceSystem",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "BinGridID",
-        "targetEntity": "SeismicBinGrid",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "SeismicReferenceDatum",
-        "targetEntity": "AbstractSeismicReferenceDatum.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -5364,59 +5207,6 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      }
-    ]
-  },
-  "SeismicGeoRefImageWorkProduct.1.0.0": {
-    "dependencies": [
-      "AbstractSpatialLocation.1.0.0"
-    ],
-    "entity_name": "SeismicGeoRefImageWorkProduct",
-    "group": "work-product",
-    "inherited_from": [],
-    "kind": "osdu:wks:work-product--SeismicGeoRefImageWorkProduct:1.0.0",
-    "relations": [
-      {
-        "cardinality": "*",
-        "name": "Components[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "SpatialPoint",
-        "targetEntity": "AbstractSpatialLocation.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "SpatialArea",
-        "targetEntity": "AbstractSpatialLocation.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "LineageAssertions[].ID",
-        "targetEntity": "AnyObject",
-        "targetGroup": "any-group-type",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "LineageAssertions[].LineageRelationshipType",
-        "targetEntity": "LineageRelationshipType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "SeismicTraceDataIDs[]",
-        "targetEntity": "SeismicTraceData",
-        "targetGroup": "work-product-component",
-        "type": "relation"
       }
     ]
   },

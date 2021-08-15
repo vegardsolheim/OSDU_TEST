@@ -41,6 +41,7 @@ The schema fragment representing file collections.
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Included by | [FileCollection.Bluware.OpenVDS.1.0.0](../dataset/FileCollection.Bluware.OpenVDS.1.0.0.md) | allOf | one |
+| Included by | [FileCollection.Esri.Shape.1.0.0](../dataset/FileCollection.Esri.Shape.1.0.0.md) | allOf | one |
 | Included by | [FileCollection.Generic.1.0.0](../dataset/FileCollection.Generic.1.0.0.md) | allOf | one |
 | Included by | [FileCollection.GeoImage.GeoJPEG.1.0.0](../dataset/FileCollection.GeoImage.GeoJPEG.1.0.0.md) | allOf | one |
 | Included by | [FileCollection.GeoImage.GeoPNG.1.0.0](../dataset/FileCollection.GeoImage.GeoPNG.1.0.0.md) | allOf | one |

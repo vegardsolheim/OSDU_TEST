@@ -54,6 +54,7 @@ curation
 d
 datasets
 datums
+dbf
 ddmmyyyy
 deconvolution
 depositional
@@ -113,6 +114,7 @@ inline
 inlines
 int32
 interdependencies
+interoperability
 interpolated
 iogp
 iscwsa
@@ -192,6 +194,7 @@ preferred2d
 preferred3d
 preload
 prestack
+prj
 proj
 projjson
 prototyped
@@ -216,7 +219,10 @@ seismic3d
 seismicdomaintype
 semver
 serialized
+shapefile
 shotpoint
+shp
+shx
 slb
 southing
 sp
