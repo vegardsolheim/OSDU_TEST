@@ -98,7 +98,7 @@ class WorkedExamples(object):
     @staticmethod
     def __get_readme_title(md_path: str) -> str:
         if os.path.isfile(md_path):
-            with open(md_path) as f:
+            with open(md_path, encoding=Constants.UTF8) as f:
                 content = f.readlines()
             for line in content:
                 if line.startswith('#'):
