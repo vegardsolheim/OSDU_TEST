@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--PressureTestType:FIT",
-      "kind": "osdu:wks:reference-data--PressureTestType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FormationPressureTestType:FIT",
+      "kind": "osdu:wks:reference-data--FormationPressureTestType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -25,13 +25,12 @@
         "Description": "Standard Formation Integrity Test",
         "Code": "FIT",
         "AttributionAuthority": "OSDU",
-        "ID": "FIT",
-        "Source": "Workbook Authoring/PressureTestType.1.0.0.xlsx; commit SHA 7ae431ba."
+        "Source": "Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PressureTestType:LOT",
-      "kind": "osdu:wks:reference-data--PressureTestType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FormationPressureTestType:LOT",
+      "kind": "osdu:wks:reference-data--FormationPressureTestType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -53,13 +52,12 @@
         "Description": "Leak Off Test",
         "Code": "LOT",
         "AttributionAuthority": "OSDU",
-        "ID": "LOT",
-        "Source": "Workbook Authoring/PressureTestType.1.0.0.xlsx; commit SHA 7ae431ba."
+        "Source": "Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PressureTestType:XLOT",
-      "kind": "osdu:wks:reference-data--PressureTestType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FormationPressureTestType:XLOT",
+      "kind": "osdu:wks:reference-data--FormationPressureTestType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -81,13 +79,12 @@
         "Description": "Extended Leak Off Test",
         "Code": "XLOT",
         "AttributionAuthority": "OSDU",
-        "ID": "XLOT",
-        "Source": "Workbook Authoring/PressureTestType.1.0.0.xlsx; commit SHA 7ae431ba."
+        "Source": "Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PressureTestType:LFIT",
-      "kind": "osdu:wks:reference-data--PressureTestType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FormationPressureTestType:LFIT",
+      "kind": "osdu:wks:reference-data--FormationPressureTestType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -109,13 +106,12 @@
         "Description": "Leaky Formation Integrity/Leak Off Test",
         "Code": "LFIT",
         "AttributionAuthority": "Shell",
-        "ID": "LFIT",
-        "Source": "Workbook Authoring/PressureTestType.1.0.0.xlsx; commit SHA 7ae431ba."
+        "Source": "Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PressureTestType:MSFIT",
-      "kind": "osdu:wks:reference-data--PressureTestType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FormationPressureTestType:MSFIT",
+      "kind": "osdu:wks:reference-data--FormationPressureTestType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -137,13 +133,12 @@
         "Description": "Multi-slope Formation Integrity Test",
         "Code": "MSFIT",
         "AttributionAuthority": "Shell",
-        "ID": "MSFIT",
-        "Source": "Workbook Authoring/PressureTestType.1.0.0.xlsx; commit SHA 7ae431ba."
+        "Source": "Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PressureTestType:PFPT",
-      "kind": "osdu:wks:reference-data--PressureTestType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FormationPressureTestType:PFPT",
+      "kind": "osdu:wks:reference-data--FormationPressureTestType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -165,13 +160,12 @@
         "Description": "Pore Fluid Pressure Test",
         "Code": "PFPT",
         "AttributionAuthority": "Shell",
-        "ID": "PFPT",
-        "Source": "Workbook Authoring/PressureTestType.1.0.0.xlsx; commit SHA 7ae431ba."
+        "Source": "Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PressureTestType:OFIT",
-      "kind": "osdu:wks:reference-data--PressureTestType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FormationPressureTestType:OFIT",
+      "kind": "osdu:wks:reference-data--FormationPressureTestType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -193,13 +187,12 @@
         "Description": "Open Hole Formation Integrity Test",
         "Code": "OFIT",
         "AttributionAuthority": "Shell",
-        "ID": "OFIT",
-        "Source": "Workbook Authoring/PressureTestType.1.0.0.xlsx; commit SHA 7ae431ba."
+        "Source": "Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PressureTestType:OTHR",
-      "kind": "osdu:wks:reference-data--PressureTestType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--FormationPressureTestType:OTHR",
+      "kind": "osdu:wks:reference-data--FormationPressureTestType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -221,8 +214,7 @@
         "Description": "Other type of test not listed",
         "Code": "OTHR",
         "AttributionAuthority": "Shell",
-        "ID": "OTHR",
-        "Source": "Workbook Authoring/PressureTestType.1.0.0.xlsx; commit SHA 7ae431ba."
+        "Source": "Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA No SHA yet."
       }
     }
   ]
