@@ -1040,6 +1040,20 @@
     "relations": [
       {
         "cardinality": "1",
+        "name": "CoreID",
+        "targetEntity": "Core",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentSampleID",
+        "targetEntity": "RockSample",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "CollectedByOrganisationID",
         "targetEntity": "Organisation",
         "targetGroup": "master-data",
@@ -1050,6 +1064,13 @@
         "name": "CollectedForOrganisationID",
         "targetEntity": "Organisation",
         "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SampleTypeID",
+        "targetEntity": "SampleType",
+        "targetGroup": "reference-data",
         "type": "relation"
       },
       {
