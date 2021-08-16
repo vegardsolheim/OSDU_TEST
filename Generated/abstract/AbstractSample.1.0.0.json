@@ -14,11 +14,58 @@
       "description": "SAMPLE IDENTIFIER: Unique identifier for a sample used in technical analysis.",
       "x-osdu-attribution-authority": "PPDM"
     },
+    "RockSampleIdentifier": {
+      "type": "string",
+      "title": "Rock Sample Identifier",
+      "description": "Business key that identifies this RockSample. E.g. CoreLab-PLUG-1 with format: <Source>-<SampleType>-<SampleNo>",
+      "x-osdu-attribution-authority": "Shell",
+      "x-osdu-attribution-publication": "RockSample",
+      "x-osdu-attribution-revision": "1.0.0"
+    },
+    "CoreID": {
+      "type": "string",
+      "title": "Core ID",
+      "description": "If the sample originates from a Core then CordID Identifies the Core, from which this sample is created from it directly. This property is not populated for Outcrop samples.",
+      "x-osdu-attribution-authority": "Shell",
+      "x-osdu-attribution-publication": "RockSample",
+      "x-osdu-attribution-revision": "1.0.0",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Core:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "master-data",
+          "EntityType": "Core"
+        }
+      ]
+    },
+    "ParentSampleID": {
+      "type": "string",
+      "title": "Parent Sample ID",
+      "description": "Identifies the RockSample from which this sample is created from it directly.",
+      "x-osdu-attribution-authority": "Shell",
+      "x-osdu-attribution-publication": "RockSample",
+      "x-osdu-attribution-revision": "1.0.0",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-RockSample:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "master-data",
+          "EntityType": "RockSample"
+        }
+      ]
+    },
     "IsActive": {
       "type": "boolean",
       "title": "Is Active",
       "description": "ACTIVE INDICATOR: A Y or N flag indicating whether this row of data is currently either active/valid (true) or inactive/invalid (false).",
       "x-osdu-attribution-authority": "PPDM"
+    },
+    "BottomDepth": {
+      "type": "number",
+      "title": "Bottom Depth",
+      "description": "The depth of the base of the rock sample.",
+      "x-osdu-frame-of-reference": "UOM:length",
+      "x-osdu-attribution-authority": "Shell",
+      "x-osdu-attribution-publication": "RockSample",
+      "x-osdu-attribution-revision": "1.0.0"
     },
     "BaseMD": {
       "type": "number",
@@ -148,11 +195,49 @@
       "description": "REFERENCE NUMBER: the number or identifier given to this sample portion in the field for identification purposes. For legal reasons, this number accompanies the sample together with a chain of custody (in PPDM's Record Management module) to show provenance.",
       "x-osdu-attribution-authority": "PPDM"
     },
+    "SampleNo": {
+      "type": "string",
+      "title": "Sample Number",
+      "description": "The data vendor assigned sample number.",
+      "x-osdu-attribution-authority": "Shell",
+      "x-osdu-attribution-publication": "RockSample",
+      "x-osdu-attribution-revision": "1.0.0"
+    },
+    "SampleTypeID": {
+      "type": "string",
+      "title": "Sample Type ID",
+      "description": "Identifies a rock sample type.  E.g. Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides.",
+      "x-osdu-attribution-authority": "Shell",
+      "x-osdu-attribution-publication": "RockSample",
+      "x-osdu-attribution-revision": "1.0.0",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "SampleType"
+        }
+      ]
+    },
     "Source": {
       "type": "string",
       "title": "Source",
       "description": "SOURCE: The individual, company, state, or government agency designated as the source of information for this row.",
       "x-osdu-attribution-authority": "PPDM"
+    },
+    "DataSource": {
+      "type": "string",
+      "title": "Data Source",
+      "description": "The person, vendor or other provider of this information.",
+      "x-osdu-attribution-authority": "Shell",
+      "x-osdu-attribution-publication": "RockSample",
+      "x-osdu-attribution-revision": "1.0.0"
+    },
+    "DesignatedSource": {
+      "type": "string",
+      "description": "The individual, company, state, or government agency designated as the source of information for this record.",
+      "x-osdu-attribution-authority": "Shell",
+      "x-osdu-attribution-publication": "RockSample",
+      "x-osdu-attribution-revision": "1.0.0"
     },
     "StoredEquipmentID": {
       "type": "string",
@@ -178,6 +263,15 @@
       "description": "TOP MEASURED DEPTH: The top or upper depth from which this sample was collected. This depth is used as the upper limit in the total length of the sample.",
       "x-osdu-frame-of-reference": "UOM:length",
       "x-osdu-attribution-authority": "PPDM"
+    },
+    "TopDepth": {
+      "type": "number",
+      "title": "Top Depth",
+      "description": "The depth of the top of the rock sample.",
+      "x-osdu-frame-of-reference": "UOM:length",
+      "x-osdu-attribution-authority": "Shell",
+      "x-osdu-attribution-publication": "RockSample",
+      "x-osdu-attribution-revision": "1.0.0"
     },
     "TopStratUnitID": {
       "type": "string",

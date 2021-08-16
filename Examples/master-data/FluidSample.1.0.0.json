@@ -36,8 +36,10 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
+        "BottomDepth",
         "BaseMD",
-        "TopMD"
+        "TopMD",
+        "TopDepth"
       ]
     },
     {
@@ -209,7 +211,11 @@
     },
     "VersionCreationReason": "Example VersionCreationReason",
     "SampleID": "Example Sample ID",
+    "RockSampleIdentifier": "Example Rock Sample Identifier",
+    "CoreID": "namespace:master-data--Core:SomeUniqueCoreID:",
+    "ParentSampleID": "namespace:master-data--RockSample:SomeUniqueRockSampleID:",
     "IsActive": true,
+    "BottomDepth": 12345.6,
     "BaseMD": 12345.6,
     "BaseStratUnitID": "Example Base Strat Unit ID",
     "CollectedByOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
@@ -228,10 +234,15 @@
     "SampleQuality": "Example Sample Quality",
     "SampleQualityDescription": "Example Sample Quality Description",
     "SampleReferenceNum": "Example Sample Reference Num",
+    "SampleNo": "Example Sample Number",
+    "SampleTypeID": "namespace:reference-data--SampleType:CORE:",
+    "DataSource": "Example Data Source",
+    "DesignatedSource": "Example DesignatedSource",
     "StoredEquipmentID": "Example Stored Equipment ID",
     "StratNameSetID": "Example Strat Name Set ID",
     "IsSubSample": true,
     "TopMD": 12345.6,
+    "TopDepth": 12345.6,
     "TopStratUnitID": "Example Top Strat Unit ID",
     "WellDatumType": "Example Well Datum Type",
     "IsDigitallyAvailable": true,
