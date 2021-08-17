@@ -159,25 +159,25 @@
                     "type": "number",
                     "title": "Interval Measured Depth Top",
                     "description": "Measured depth at top of interval.",
-                    "x-osdu-frame-of-reference": "UOM:Length"
+                    "x-osdu-frame-of-reference": "UOM:length"
                   },
                   "IntervalMeasuredDepthBase": {
                     "type": "number",
                     "title": "Interval Measured Depth Base",
                     "description": "Measured depth at base of interval.",
-                    "x-osdu-frame-of-reference": "UOM:Length"
+                    "x-osdu-frame-of-reference": "UOM:length"
                   },
                   "IntervalTVDTop": {
                     "type": "number",
                     "title": "Interval True Vertical Depth Top",
                     "description": "True vertical depth at top of the section.",
-                    "x-osdu-frame-of-reference": "UOM:Length"
+                    "x-osdu-frame-of-reference": "UOM:length"
                   },
                   "IntervalTVDBase": {
                     "type": "number",
                     "title": "Interval True Vertical Depth Base",
                     "description": "True vertical depth at base of interval.",
-                    "x-osdu-frame-of-reference": "UOM:Length"
+                    "x-osdu-frame-of-reference": "UOM:length"
                   },
                   "LithostratigraphicIDs": {
                     "type": "array",
