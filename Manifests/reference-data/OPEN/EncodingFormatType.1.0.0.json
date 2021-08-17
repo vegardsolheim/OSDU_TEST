@@ -1,0 +1,373 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:text%2Fcsv",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "text/csv",
+        "NameAlias": [
+          {
+            "AliasName": "CSV"
+          }
+        ],
+        "Description": "Text with comma-separated values.",
+        "Code": "text/csv",
+        "AttributionAuthority": "IANA",
+        "AttributionPublication": "https://tools.ietf.org/html/rfc4180",
+        "AttributionRevision": "RFC 4180, October 2005",
+        "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:text%2Fmarkdown",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "text/markdown",
+        "NameAlias": [
+          {
+            "AliasName": "MD"
+          }
+        ],
+        "Description": "Text as markdown.",
+        "Code": "text/markdown",
+        "AttributionPublication": "https://tools.ietf.org/html/rfc7763",
+        "AttributionRevision": "RFC 7763, March 2016",
+        "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:text%2Fxml",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "text/xml",
+        "NameAlias": [
+          {
+            "AliasName": "XML"
+          }
+        ],
+        "Description": "Text as Extensible Markup Language (XML).",
+        "Code": "text/xml",
+        "AttributionPublication": "https://tools.ietf.org/html/rfc7303",
+        "AttributionRevision": "RFC 7303, July 2014",
+        "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:application%2Fvnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "NameAlias": [
+          {
+            "AliasName": "XLSX"
+          }
+        ],
+        "Description": "Excel or OpenOffice spreadsheets.",
+        "Code": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "AttributionAuthority": "IANA",
+        "AttributionPublication": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "AttributionRevision": "MURATA Makoto, 2011-03-16",
+        "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:x-gis%2Fx-shapefile",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "x-gis/x-shapefile",
+        "NameAlias": [
+          {
+            "AliasName": "shapefile"
+          }
+        ],
+        "Description": "The media type for Esri shapefiles, a vector data format for geographic information systems.",
+        "Code": "x-gis/x-shapefile",
+        "AttributionAuthority": "Esri",
+        "AttributionPublication": "https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf",
+        "AttributionRevision": "ESRI Shapefile Technical Description, July 1998",
+        "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA b218521c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:application%2Fgeo%2Bjson",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "application/geo+json",
+        "NameAlias": [
+          {
+            "AliasName": "GeoJSON"
+          }
+        ],
+        "Description": "GeoJSON is an open standard format designed for representing simple geographical features, along with their non-spatial attributes. It is based on the JSON format.",
+        "Code": "application/geo+json",
+        "AttributionAuthority": "geojson.org",
+        "AttributionPublication": "https://datatracker.ietf.org/doc/html/rfc7946",
+        "AttributionRevision": "RFC 7946, August 2016 (with errata)",
+        "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA b218521c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:image%2Ftiff",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "image/tiff",
+        "NameAlias": [
+          {
+            "AliasName": "tif"
+          },
+          {
+            "AliasName": "tiff"
+          },
+          {
+            "AliasName": "TIF"
+          },
+          {
+            "AliasName": "TIFF"
+          }
+        ],
+        "Description": "Media type for TIFF (Tag Image File Format) Revision 6.0 is defined in detail by  Adobe.  The documentation can be obtained from Adobe at http://partners.adobe.com/asn/developer/PDFS/TN/TIFF6.pdf.",
+        "Code": "image/tiff",
+        "AttributionAuthority": "IANA",
+        "AttributionPublication": "https://www.rfc-editor.org/rfc/rfc3302.html",
+        "AttributionRevision": "RFC 3302, September 2002",
+        "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:image%2Fjpeg",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "image/jpeg",
+        "NameAlias": [
+          {
+            "AliasName": "jpg"
+          },
+          {
+            "AliasName": "JPG"
+          },
+          {
+            "AliasName": "jpeg"
+          },
+          {
+            "AliasName": "JPEG"
+          },
+          {
+            "AliasName": "jif"
+          },
+          {
+            "AliasName": "JIF"
+          }
+        ],
+        "Description": "Media type (previously mime type) for JPEG images.",
+        "Code": "image/jpeg",
+        "AttributionAuthority": "IANA",
+        "AttributionPublication": "https://www.rfc-editor.org/rfc/rfc2046.html",
+        "AttributionRevision": "RFC 2046, November 1996",
+        "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:image%2Fpng",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "image/png",
+        "NameAlias": [
+          {
+            "AliasName": "png"
+          },
+          {
+            "AliasName": "PNG"
+          }
+        ],
+        "Description": "Media type for portable network graphic images.",
+        "Code": "image/png",
+        "AttributionAuthority": "W3C",
+        "AttributionPublication": "https://www.w3.org/TR/PNG/#A-Media-type",
+        "AttributionRevision": "PNG Specification W3C, Recommendation 10 November 2003",
+        "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EncodingFormatType:application%2Fpdf",
+      "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "application/pdf",
+        "NameAlias": [
+          {
+            "AliasName": "pdf"
+          },
+          {
+            "AliasName": "PDF"
+          }
+        ],
+        "Description": "Media type for portable document format (PDF).",
+        "Code": "application/pdf",
+        "AttributionAuthority": "IANA",
+        "AttributionPublication": "https://www.rfc-editor.org/rfc/rfc8118.html",
+        "AttributionRevision": "RFC 8118, March 2017",
+        "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA e8de6951."
+      }
+    }
+  ]
+}
