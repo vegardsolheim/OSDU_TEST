@@ -269,7 +269,7 @@
                     "type": "number",
                     "title": "Maximum Allowable Annulus Surface Pressure",
                     "description": "An absolute upper limit for the pressure in the annulus of an oil and gas well as measured at the wellhead. It's a number with pressure units",
-                    "x-osdu-frame-of-reference": "UOM:Pressure"
+                    "x-osdu-frame-of-reference": "UOM:pressure"
                   },
                   "WellboreArchitectureID": {
                     "type": "string",
