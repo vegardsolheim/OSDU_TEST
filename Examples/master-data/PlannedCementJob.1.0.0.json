@@ -57,9 +57,9 @@
     },
     {
       "kind": "Unit",
-      "name": "bbl",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.158987294928,\"c\":1.0,\"d\":0.0},\"symbol\":\"bbl\",\"baseMeasurement\":{\"ancestry\":\"L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:bbl:",
+      "name": "m3",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3\",\"baseMeasurement\":{\"ancestry\":\"L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3:",
       "propertyNames": [
         "CementStages[].Excess Volume",
         "CementStages[].CementingFluid.WaterVolume",
@@ -78,9 +78,9 @@
     },
     {
       "kind": "Unit",
-      "name": "bbl/d",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.158987294928,\"c\":86400.0,\"d\":0.0},\"symbol\":\"bbl/d\",\"baseMeasurement\":{\"ancestry\":\"L3/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:bbl%2Fd:",
+      "name": "m3/s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/s\",\"baseMeasurement\":{\"ancestry\":\"L3/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
       "propertyNames": [
         "CementStages[].FlowrateDisplaceAv",
         "CementStages[].FlowrateDisplaceMx",
@@ -91,9 +91,9 @@
     },
     {
       "kind": "Unit",
-      "name": "psi",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":4.4482216152605,\"c\":0.00064516,\"d\":0.0},\"symbol\":\"psi\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:psi:",
+      "name": "Pa",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Pa\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Pa:",
       "propertyNames": [
         "CementStages[].PressureDisplace",
         "CementStages[].PresMudCirc",
@@ -112,9 +112,9 @@
     },
     {
       "kind": "Unit",
-      "name": "fEuc",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1e-15,\"c\":1.0,\"d\":0.0},\"symbol\":\"fEuc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:fEuc:",
+      "name": "Euc",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
       "propertyNames": [
         "CementStages[].CementingFluid.RatioMixWater",
         "CementStages[].CementingFluid.N",
@@ -123,9 +123,9 @@
     },
     {
       "kind": "Unit",
-      "name": "grain/gal[US]",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":6.479891e-05,\"c\":0.003785411784,\"d\":0.0},\"symbol\":\"grain/gal[US]\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:grain%2Fgal%5BUS%5D:",
+      "name": "kg/m3",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg/m3\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fm3:",
       "propertyNames": [
         "CementStages[].CementingFluid.Density",
         "CementStages[].CementingFluid.BaseFluidDensity",
@@ -160,9 +160,9 @@
     },
     {
       "kind": "Unit",
-      "name": "mg/g",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"mg/g\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:mg%2Fg:",
+      "name": "kg/kg",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg/kg\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fkg:",
       "propertyNames": [
         "CementStages[].CementingFluid.CementAdditives[].Concentration"
       ]

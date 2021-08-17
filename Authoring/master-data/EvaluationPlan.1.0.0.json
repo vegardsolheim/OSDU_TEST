@@ -27,15 +27,15 @@
             "title": "Formation Integrity Evaluation",
             "description": "A test performed to determine the integrity of a formation",
             "properties": {
-              "Type": {
+              "PressureTestType": {
                 "type": "string",
-                "title": "Type",
+                "title": "Pressure Test Type",
                 "description": "The type of pressure test used in the evaluation of the formation",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen",
                 "x-osdu-existing-standard": "Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PressureTestType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FormationPressureTestType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "DesignKickTolerance": {
                 "type": "number",

@@ -32,12 +32,23 @@
   "meta": [
     {
       "kind": "Unit",
-      "name": "bbl",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.158987294928,\"c\":1.0,\"d\":0.0},\"symbol\":\"bbl\",\"baseMeasurement\":{\"ancestry\":\"L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:bbl:",
+      "name": "m3",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3\",\"baseMeasurement\":{\"ancestry\":\"L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3:",
       "propertyNames": [
         "FormationIntegrityEvaluations[].DesignKickTolerance",
         "FormationIntegrityEvaluations[].VolumePumped"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "Euc",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
+      "propertyNames": [
+        "FormationIntegrityEvaluations[].EquivalentMudWeightEstimated",
+        "FormationIntegrityEvaluations[].TestFluidDensity",
+        "FormationIntegrityEvaluations[].TestingPumpingRate"
       ]
     },
     {
@@ -46,11 +57,8 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "FormationIntegrityEvaluations[].EquivalentMudWeightEstimated",
         "FormationIntegrityEvaluations[].MeasuredDepthCasingShoe",
         "FormationIntegrityEvaluations[].TrueVerticalDepthCasingShoe",
-        "FormationIntegrityEvaluations[].TestFluidDensity",
-        "FormationIntegrityEvaluations[].TestingPumpingRate",
         "FormationIntegrityEvaluations[].DrilledIntervalBeforeTest",
         "FormationEvaluationCorings[].MeasuredDepthTop",
         "FormationEvaluationCorings[].Length",
@@ -66,9 +74,9 @@
     },
     {
       "kind": "Unit",
-      "name": "psi",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":4.4482216152605,\"c\":0.00064516,\"d\":0.0},\"symbol\":\"psi\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:psi:",
+      "name": "Pa",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Pa\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Pa:",
       "propertyNames": [
         "FormationIntegrityEvaluations[].TestPressureAtSurface",
         "FormationIntegrityEvaluations[].MaxTestPressureAtSurface",
@@ -252,7 +260,7 @@
     ],
     "FormationIntegrityEvaluations": [
       {
-        "Type": "namespace:reference-data--PressureTestType:FIT:",
+        "PressureTestType": "namespace:reference-data--FormationPressureTestType:SomeUniqueFormationPressureTestTypeID:",
         "DesignKickTolerance": 12345.6,
         "EquivalentMudWeightEstimated": 12345.6,
         "MeasuredDepthCasingShoe": 12345.6,

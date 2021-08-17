@@ -131,6 +131,7 @@
   "osdu:wks:reference-data--FluidRheologicalModelType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--FluidRole:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--FluidType:1.0.0": "DEVELOPMENT",
+  "osdu:wks:reference-data--FormationPressureTestType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--GenericReferenceData:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--GeologicalFormation:1.0.0": "DEVELOPMENT",

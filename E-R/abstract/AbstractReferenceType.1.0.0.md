@@ -79,6 +79,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [FluidRheologicalModelType.1.0.0](../reference-data/FluidRheologicalModelType.1.0.0.md) | allOf | one |
 | Included by | [FluidRole.1.0.0](../reference-data/FluidRole.1.0.0.md) | allOf | one |
 | Included by | [FluidType.1.0.0](../reference-data/FluidType.1.0.0.md) | allOf | one |
+| Included by | [FormationPressureTestType.1.0.0](../reference-data/FormationPressureTestType.1.0.0.md) | allOf | one |
 | Included by | [GeoPoliticalEntityType.1.0.0](../reference-data/GeoPoliticalEntityType.1.0.0.md) | allOf | one |
 | Included by | [GeologicalFormation.1.0.0](../reference-data/GeologicalFormation.1.0.0.md) | allOf | one |
 | Included by | [HeaderKeyName.1.0.0](../reference-data/HeaderKeyName.1.0.0.md) | allOf | one |
@@ -117,7 +118,6 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [PetroleumSystemElementType.1.0.0](../reference-data/PetroleumSystemElementType.1.0.0.md) | allOf | one |
 | Included by | [PlayType.1.0.0](../reference-data/PlayType.1.0.0.md) | allOf | one |
 | Included by | [PlugType.1.0.0](../reference-data/PlugType.1.0.0.md) | allOf | one |
-| Included by | [PressureTestType.1.0.0](../reference-data/PressureTestType.1.0.0.md) | allOf | one |
 | Included by | [ProcessingParameterType.1.0.0](../reference-data/ProcessingParameterType.1.0.0.md) | allOf | one |
 | Included by | [ProjectRole.1.0.0](../reference-data/ProjectRole.1.0.0.md) | allOf | one |
 | Included by | [ProjectStateType.1.0.0](../reference-data/ProjectStateType.1.0.0.md) | allOf | one |

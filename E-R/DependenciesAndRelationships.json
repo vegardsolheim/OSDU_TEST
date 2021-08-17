@@ -2980,8 +2980,8 @@
       },
       {
         "cardinality": "*",
-        "name": "FormationIntegrityEvaluations[].Type",
-        "targetEntity": "PressureTestType",
+        "name": "FormationIntegrityEvaluations[].PressureTestType",
+        "targetEntity": "FormationPressureTestType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -3832,6 +3832,29 @@
         "targetEntity": "Organisation",
         "targetGroup": "master-data",
         "type": "relation"
+      }
+    ]
+  },
+  "FormationPressureTestType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "FormationPressureTestType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--FormationPressureTestType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -5672,29 +5695,6 @@
       }
     ],
     "kind": "osdu:wks:reference-data--PlugType:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "PressureTestType.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "PressureTestType",
-    "group": "reference-data",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
-        "name": "ReferenceType"
-      }
-    ],
-    "kind": "osdu:wks:reference-data--PressureTestType:1.0.0",
     "relations": [
       {
         "cardinality": "1",

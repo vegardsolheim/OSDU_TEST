@@ -54,9 +54,9 @@
     },
     {
       "kind": "Unit",
-      "name": "km/h",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":3.6,\"d\":0.0},\"symbol\":\"km/h\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:km%2Fh:",
+      "name": "m/s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
       "propertyNames": [
         "WellPlanningActivities[].RateOfPenetrationStatistics[].StatisticRecord"
       ]
