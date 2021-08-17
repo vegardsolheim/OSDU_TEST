@@ -57,43 +57,43 @@
           "type": "number",
           "title": "Required Hoisting Capacity",
           "description": "Required hoisting capacity based on derrick / drawworks",
-          "x-osdu-frame-of-reference": "UOM:Weight (pounds, short tons)"
+          "x-osdu-frame-of-reference": "UOM:mass"
         },
         "RequiredStandpipePressure": {
           "type": "number",
           "title": "Required Standpipe Pressure",
           "description": "Required Standpipe pressure",
-          "x-osdu-frame-of-reference": "UOM:pressure (psi, bar)"
+          "x-osdu-frame-of-reference": "UOM:pressure"
         },
         "MaxWaterDepth": {
           "type": "number",
           "title": "Max Water Depth",
           "description": "Required maximum workable water depth for the rig.",
-          "x-osdu-frame-of-reference": "UOM:length (m)"
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "RiserInsideDiameter": {
           "type": "string",
           "title": "Riser Inside Diameter",
           "description": "Nominal inside diameter of the riser",
-          "x-osdu-frame-of-reference": "UOM:length (m)"
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "RiserWorkingPressure": {
           "type": "number",
           "title": "Riser Working Pressure",
           "description": "Designed riser working pressure.",
-          "x-osdu-frame-of-reference": "UOM:pressure (psi, bar)"
+          "x-osdu-frame-of-reference": "UOM:pressure"
         },
         "TopDriveTorqueRating": {
           "type": "number",
           "title": "Top Drive Torque Rating",
           "description": "Required maximum torque for the top drive.",
-          "x-osdu-frame-of-reference": "UOM:torque"
+          "x-osdu-frame-of-reference": "UOM:"
         },
         "RequiredFlowRate": {
           "type": "number",
           "title": "Required Flow Rate",
           "description": "Required mud flow rates delivered by the pump system.",
-          "x-osdu-frame-of-reference": "UOM:flow"
+          "x-osdu-frame-of-reference": "UOM:volume per time"
         },
         "MudPumps": {
           "type": "array",
@@ -124,7 +124,7 @@
                 "type": "number",
                 "title": "Max Power",
                 "description": "Maximum power defined by the manufacturer.",
-                "x-osdu-frame-of-reference": "UOM: power (hp, kW)",
+                "x-osdu-frame-of-reference": "UOM:power",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -133,7 +133,7 @@
                 "type": "number",
                 "title": "Working Power",
                 "description": "Maximum power authorized by the drilling contractor",
-                "x-osdu-frame-of-reference": "UOM: power (hp, kW)",
+                "x-osdu-frame-of-reference": "UOM:power",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -142,13 +142,13 @@
                 "type": "number",
                 "title": "Maximum Pump Pressure",
                 "description": "Maximum required/delivered pressure from/by the pump",
-                "x-osdu-frame-of-reference": "UOM:pressure (psi, bar)"
+                "x-osdu-frame-of-reference": "UOM:pressure"
               },
               "MaxPumpFlowrate": {
                 "type": "number",
                 "title": "Maximum Pump Flowrate",
                 "description": "Maximum required/delivered flowrate from/by the pump",
-                "x-osdu-frame-of-reference": "UOM:flow"
+                "x-osdu-frame-of-reference": "UOM:volume per time"
               }
             }
           }

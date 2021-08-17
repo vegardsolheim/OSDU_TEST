@@ -152,20 +152,20 @@ The utilization of a rig during the drilling phase of a section
 |data.EndHoleDepth| |number|optional|End Hole Depth|Measured depth of the wellbore when operations performed with this rig ended.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StartDateActivity| |string|optional|Dtm Start|The start date and time for the activity that this rig was utilized for|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EndDateActivity| |string|optional|Dtm End|The end date and time for the activity that this rig was utilized for|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.RequiredHoistingCapacity| |number|optional|Required Hoisting Capacity|Required hoisting capacity based on derrick / drawworks|(No pattern)|(No format)|UOM:Weight (pounds, short tons)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.RequiredStandpipePressure| |number|optional|Required Standpipe Pressure|Required Standpipe pressure|(No pattern)|(No format)|UOM:pressure (psi, bar)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.MaxWaterDepth| |number|optional|Max Water Depth|Required maximum workable water depth for the rig.|(No pattern)|(No format)|UOM:length (m)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.RiserInsideDiameter| |string|optional|Riser Inside Diameter|Nominal inside diameter of the riser|(No pattern)|(No format)|UOM:length (m)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.RiserWorkingPressure| |number|optional|Riser Working Pressure|Designed riser working pressure.|(No pattern)|(No format)|UOM:pressure (psi, bar)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TopDriveTorqueRating| |number|optional|Top Drive Torque Rating|Required maximum torque for the top drive.|(No pattern)|(No format)|UOM:torque|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.RequiredFlowRate| |number|optional|Required Flow Rate|Required mud flow rates delivered by the pump system.|(No pattern)|(No format)|UOM:flow|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.RequiredHoistingCapacity| |number|optional|Required Hoisting Capacity|Required hoisting capacity based on derrick / drawworks|(No pattern)|(No format)|UOM:mass|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.RequiredStandpipePressure| |number|optional|Required Standpipe Pressure|Required Standpipe pressure|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.MaxWaterDepth| |number|optional|Max Water Depth|Required maximum workable water depth for the rig.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.RiserInsideDiameter| |string|optional|Riser Inside Diameter|Nominal inside diameter of the riser|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.RiserWorkingPressure| |number|optional|Riser Working Pressure|Designed riser working pressure.|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.TopDriveTorqueRating| |number|optional|Top Drive Torque Rating|Required maximum torque for the top drive.|(No pattern)|(No format)|UOM:|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.RequiredFlowRate| |number|optional|Required Flow Rate|Required mud flow rates delivered by the pump system.|(No pattern)|(No format)|UOM:volume per time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.MudPumps[]_| |_object_|_optional_|_Mud Pump_|_Mud pump equipment on the rig Fragment Description: Pumps present on the rig_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.MudPumps[].Name| |string|optional|Name|The name of the mud pump (model)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.MudPumps[].Number| |integer|optional|Number|Number of pump of that type on the rig.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.MudPumps[].MaxPower| |number|optional|Max Power|Maximum power defined by the manufacturer.|(No pattern)|(No format)|UOM: power (hp, kW)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.MudPumps[].WorkingPower| |number|optional|Working Power|Maximum power authorized by the drilling contractor|(No pattern)|(No format)|UOM: power (hp, kW)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.MudPumps[].MaxPumpPressure| |number|optional|Maximum Pump Pressure|Maximum required/delivered pressure from/by the pump|(No pattern)|(No format)|UOM:pressure (psi, bar)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.MudPumps[].MaxPumpFlowrate| |number|optional|Maximum Pump Flowrate|Maximum required/delivered flowrate from/by the pump|(No pattern)|(No format)|UOM:flow|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.MudPumps[].MaxPower| |number|optional|Max Power|Maximum power defined by the manufacturer.|(No pattern)|(No format)|UOM:power|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.MudPumps[].WorkingPower| |number|optional|Working Power|Maximum power authorized by the drilling contractor|(No pattern)|(No format)|UOM:power|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.MudPumps[].MaxPumpPressure| |number|optional|Maximum Pump Pressure|Maximum required/delivered pressure from/by the pump|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.MudPumps[].MaxPumpFlowrate| |number|optional|Maximum Pump Flowrate|Maximum required/delivered flowrate from/by the pump|(No pattern)|(No format)|UOM:volume per time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

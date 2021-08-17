@@ -37,7 +37,28 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "StartHoleDepth",
-        "EndHoleDepth"
+        "EndHoleDepth",
+        "MaxWaterDepth"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "kg",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg:",
+      "propertyNames": [
+        "RequiredHoistingCapacity"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "Pa",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Pa\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Pa:",
+      "propertyNames": [
+        "RequiredStandpipePressure",
+        "RiserWorkingPressure",
+        "MudPumps[].MaxPumpPressure"
       ]
     },
     {
@@ -46,16 +67,27 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
       "propertyNames": [
-        "RequiredHoistingCapacity",
-        "RequiredStandpipePressure",
-        "MaxWaterDepth",
-        "RiserWorkingPressure",
-        "TopDriveTorqueRating",
+        "TopDriveTorqueRating"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m3/s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/s\",\"baseMeasurement\":{\"ancestry\":\"L3/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+      "propertyNames": [
         "RequiredFlowRate",
-        "MudPumps[].MaxPower",
-        "MudPumps[].WorkingPower",
-        "MudPumps[].MaxPumpPressure",
         "MudPumps[].MaxPumpFlowrate"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "W",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"W\",\"baseMeasurement\":{\"ancestry\":\"L2M/T3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:W:",
+      "propertyNames": [
+        "MudPumps[].MaxPower",
+        "MudPumps[].WorkingPower"
       ]
     }
   ],
