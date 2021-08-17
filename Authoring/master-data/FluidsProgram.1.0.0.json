@@ -36,13 +36,13 @@
                 "type": "number",
                 "title": "Interval Top Measured Depth",
                 "description": "The top measured depth of the interval in which the fluid will be used (in many cases, this Measured Depth will be the same than the one provided by WellboreArchitecture.HoleSection content)",
-                "x-osdu-frame-of-reference": "UOM:Depth"
+                "x-osdu-frame-of-reference": "UOM:length"
               },
               "IntervalBaseMeasuredDepth": {
                 "type": "number",
                 "title": "Interval Base Measured Depth",
                 "description": "The bottom measured depth of the interval in which the fluid will be used (in many cases, this Measured Depth will be the same than the one provided by WellboreArchitecture.HoleSection content)",
-                "x-osdu-frame-of-reference": "UOM:Depth"
+                "x-osdu-frame-of-reference": "UOM:length"
               },
               "HoleSectionID": {
                 "type": "string",
@@ -131,7 +131,7 @@
                                 "type": "number",
                                 "title": "Fluid Property Type Facet Name ID",
                                 "description": "Identifier to the list of potential types of Fluid Property Facet (e.g. Measured, Range (Min), Range (Max)",
-                                "x-osdu-frame-of-reference": "UOM:FluidPropertyUnit"
+                                "x-osdu-frame-of-reference": "UOM_via_property:FluidPropertyUnit"
                               },
                               "FluidPropertyUnit": {
                                 "type": "string",
@@ -176,7 +176,7 @@
                         "type": "number",
                         "title": "Barrel Formulation Value",
                         "description": "The actual value of the Barrel Formulation concentration",
-                        "x-osdu-frame-of-reference": "UOM:BarrelFormulationConcentrationUnitOfMeasure"
+                        "x-osdu-frame-of-reference": "UOM_via_property:BarrelFormulationConcentrationUnitOfMeasure"
                       },
                       "BarrelFormulationConcentrationUnitOfMeasure": {
                         "type": "string",
@@ -193,7 +193,7 @@
                         "type": "string",
                         "title": "Barrel Formulation Quantity Unit",
                         "description": "The quantity unit of measure of the Barrel Formulation",
-                        "x-osdu-frame-of-reference": "UOM:BarrelFormulationQuantityUnitOfMeasure",
+                        "x-osdu-frame-of-reference": "UOM_via_property:BarrelFormulationQuantityUnitOfMeasure",
                         "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                       }
                     },
