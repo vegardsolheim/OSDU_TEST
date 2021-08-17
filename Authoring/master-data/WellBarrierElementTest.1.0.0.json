@@ -387,7 +387,7 @@
                       "type": "number",
                       "title": "Test Fluid Density",
                       "description": "Density value for the test fluid",
-                      "x-osdu-frame-of-reference": "UOM:density",
+                      "x-osdu-frame-of-reference": "UOM:mass per volume",
                       "x-osdu-attribution-authority": "The Open Group",
                       "x-osdu-attribution-publication": "The OSDU Data Platform",
                       "x-osdu-attribution-revision": "evergreen"
@@ -396,7 +396,7 @@
                       "type": "number",
                       "title": "System Fluid Density",
                       "description": "Density value for the system fluid",
-                      "x-osdu-frame-of-reference": "UOM:density",
+                      "x-osdu-frame-of-reference": "UOM:mass per volume",
                       "x-osdu-attribution-authority": "The Open Group",
                       "x-osdu-attribution-publication": "The OSDU Data Platform",
                       "x-osdu-attribution-revision": "evergreen"
