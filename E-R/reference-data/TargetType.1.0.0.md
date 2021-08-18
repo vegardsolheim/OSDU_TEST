@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# TargetType [Status: NOT APPROVED!]
+# TargetType [Status: Accepted]
 Target Category such as geological target or driller target
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TargetType:1.0.0`
 * Governance Authorities: osdu

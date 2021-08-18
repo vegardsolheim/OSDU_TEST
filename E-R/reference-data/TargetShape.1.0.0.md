@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# TargetShape [Status: NOT APPROVED!]
+# TargetShape [Status: Accepted]
 Target shape such as point, rectangular etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TargetShape:1.0.0`
 * Governance Authorities: osdu

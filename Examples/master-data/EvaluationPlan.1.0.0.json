@@ -42,13 +42,12 @@
     },
     {
       "kind": "Unit",
-      "name": "Euc",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
+      "name": "kg/m3",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg/m3\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fm3:",
       "propertyNames": [
         "FormationIntegrityEvaluations[].EquivalentMudWeightEstimated",
-        "FormationIntegrityEvaluations[].TestFluidDensity",
-        "FormationIntegrityEvaluations[].TestingPumpingRate"
+        "FormationIntegrityEvaluations[].TestFluidDensity"
       ]
     },
     {
@@ -81,6 +80,15 @@
         "FormationIntegrityEvaluations[].TestPressureAtSurface",
         "FormationIntegrityEvaluations[].MaxTestPressureAtSurface",
         "FormationIntegrityEvaluations[].LeakOffPressure"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m3/s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/s\",\"baseMeasurement\":{\"ancestry\":\"L3/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+      "propertyNames": [
+        "FormationIntegrityEvaluations[].TestingPumpingRate"
       ]
     },
     {

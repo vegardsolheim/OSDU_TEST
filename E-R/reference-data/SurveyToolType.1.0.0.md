@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# SurveyToolType [Status: NOT APPROVED!]
+# SurveyToolType [Status: Accepted]
 Standardized Type of tool used
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SurveyToolType:1.0.0`
 * Governance Authorities: osdu

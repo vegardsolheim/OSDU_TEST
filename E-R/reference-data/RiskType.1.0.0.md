@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# RiskType [Status: NOT APPROVED!]
+# RiskType [Status: Accepted]
 Proposed reference values: risk, event, near miss, best practice, lessons learned, other, unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskType:1.0.0`
 * Governance Authorities: osdu

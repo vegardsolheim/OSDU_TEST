@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# RiskCategory [Status: NOT APPROVED!]
+# RiskCategory [Status: Accepted]
 Proposed reference values: hydraulics, mechanical, time related, wellbore stability, directional drilling, bit, equipment failure, completion, casing, other, HSE, unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskCategory:1.0.0`
 * Governance Authorities: osdu

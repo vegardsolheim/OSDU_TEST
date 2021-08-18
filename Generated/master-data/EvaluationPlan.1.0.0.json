@@ -143,7 +143,7 @@
                     "type": "number",
                     "title": "Equivalent Mud Weight Estimated",
                     "description": "The total amount of pressure exerted at a true vertical depth which is denoted in the mud density.",
-                    "x-osdu-frame-of-reference": "UOM:density",
+                    "x-osdu-frame-of-reference": "UOM:mass per volume",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -170,7 +170,7 @@
                     "type": "number",
                     "title": "Test Fluid Density",
                     "description": "The density of the fluid measured during the evaluation test",
-                    "x-osdu-frame-of-reference": "UOM:density",
+                    "x-osdu-frame-of-reference": "UOM:mass per volume",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -197,7 +197,7 @@
                     "type": "number",
                     "title": "Testing Pumping Rate",
                     "description": "The pumping rate used during the integrity test.",
-                    "x-osdu-frame-of-reference": "UOM:flow rate",
+                    "x-osdu-frame-of-reference": "UOM:volume per time",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
