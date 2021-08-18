@@ -84,7 +84,7 @@ Used to describe the type of encoding formats.
 
 # Reference Values for EncodingFormatType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 
 
