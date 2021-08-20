@@ -109,17 +109,32 @@ class "StratigraphicUnitInterpretation" <<work-product-component>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
    abstract class "AbstractGeologicUnitInterpretation" <<abstract>>
    abstract class "AbstractInterpretation" <<abstract>>
-   "StratigraphicUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "StratigraphicUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   "StratigraphicUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
-   "StratigraphicUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   class "LocalBoundaryFeature" <<work-product-component>>
+   "AbstractInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
+   "LocalBoundaryFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "BoundaryFeature" <<master-data>>
+   "LocalBoundaryFeature" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
+   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "LocalModelFeature" <<work-product-component>>
+   "AbstractInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
+   "LocalModelFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalModelFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "ModelFeature" <<master-data>>
+   "LocalModelFeature" --> "1" "ModelFeature" : "ModelFeatureID"
+   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
    class "LocalRockVolumeFeature" <<work-product-component>>
-   "StratigraphicUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
+   "AbstractInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    "LocalRockVolumeFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
    "LocalRockVolumeFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "RockVolumeFeature" <<master-data>>
    "LocalRockVolumeFeature" --> "1" "RockVolumeFeature" : "RockVolumeFeatureID"
    "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "StratigraphicUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

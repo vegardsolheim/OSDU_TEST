@@ -18,6 +18,12 @@
     {
       "type": "object",
       "properties": {
+        "InterpretationID": {
+          "type": "string",
+          "title": "ID of the interpretation",
+          "description": "The reference to the StructuralOrganizationInterpretation this framework belongs to.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-StructuralOrganizationInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
         "GenericRepresentationIDs": {
           "type": "array",
           "description": "List of Generic Representations linked to structural model inputs and outputs, for example fault sticks and triangulated surfaces, Horizon data points and triangulated surfaces, geobody boundary triangulated surfaces.",

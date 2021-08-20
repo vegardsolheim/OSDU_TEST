@@ -148,10 +148,10 @@ An interface between two geological objects, such as horizons and faults in the 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractGridRepresentation.1.0.0](../abstract/AbstractGridRepresentation.1.0.0.md) | StratigraphicOrganizationInterpretationID | one |
+| Referred to by | [AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md) | FeatureID | one |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [FaultInterpretation.1.0.0](FaultInterpretation.1.0.0.md) | FeatureID | one |
 | Referred to by | [GeobodyBoundaryInterpretation.1.0.0](GeobodyBoundaryInterpretation.1.0.0.md) | FeatureID | one |
-| Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |
 | Referred to by | [HorizonInterpretation.1.0.0](HorizonInterpretation.1.0.0.md) | FeatureID | one |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) |

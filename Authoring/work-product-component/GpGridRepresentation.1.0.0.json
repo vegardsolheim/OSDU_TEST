@@ -23,7 +23,7 @@
           "title": "Ijk Grid Patches",
           "description": "Collection of IJK grid patches contained by the GP grid",
           "items": {
-            "$ref": "../abstract/AbstractIjkGridRepresentation.1.0.0.json"
+            "$ref": "../abstract/AbstractIjkGridPatch.1.0.0.json"
           }
         },
         "UnstructuredColumnLayerGridPatches": {
@@ -31,7 +31,7 @@
           "title": "Unstructured Column Layer Grid Patches",
           "description": "Collection of Unstructured Column Layer grid patches contained by the GP grid",
           "items": {
-            "$ref": "../abstract/AbstractUnstructuredColumnLayerGridRepresentation.1.0.0.json"
+            "$ref": "../abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.json"
           }
         },
         "UnstructuredGridPatches": {
@@ -39,7 +39,7 @@
           "title": "Unstructured Grid Patches",
           "description": "Collection of Unstructured grid patches contained by the GP grid",
           "items": {
-            "$ref": "../abstract/AbstractUnstructuredGridRepresentation.1.0.0.json"
+            "$ref": "../abstract/AbstractUnstructuredGridPatch.1.0.0.json"
           }
         }
       }

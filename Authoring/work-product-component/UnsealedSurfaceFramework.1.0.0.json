@@ -18,6 +18,12 @@
     {
       "type": "object",
       "properties": {
+        "InterpretationID": {
+          "type": "string",
+          "title": "ID of the interpretation",
+          "description": "The reference to the StructuralOrganizationInterpretation this framework belongs to.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-StructuralOrganizationInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
         "GenericRepresentationIDs": {
           "type": "array",
           "title": "Generic Representation IDs",

@@ -13,7 +13,10 @@
       "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
     },
     {
-      "$ref": "../abstract/AbstractUnstructuredColumnLayerGridRepresentation.1.0.0.json"
+      "$ref": "../abstract/AbstractGridRepresentation.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.json"
     },
     {
       "type": "object",
