@@ -107,6 +107,13 @@ class "GeoReferencedImage" <<work-product-component>>
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
+   abstract class "AbstractBinGrid" <<abstract>>
+   abstract class "AbstractCoordinates" <<abstract>>
+   abstract class "AbstractSpatialLocation" <<abstract>>
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   abstract class "AbstractFeatureCollection" <<abstract>>
+   "AbstractBinGrid" *-- "*" "AbstractCoordinates" : "ABCDBinGridLocalCoordinates[]"
+   "AbstractBinGrid" *-- "1" "AbstractSpatialLocation" : "ABCDBinGridSpatialLocation"
    abstract class "AbstractSeismicReferenceDatum" <<abstract>>
    "AbstractSeismicReferenceDatum" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    "GeoReferencedImage" *-- "1" "AbstractWPCGroupType" : "allOf"
@@ -116,11 +123,8 @@ class "GeoReferencedImage" <<work-product-component>>
    "GeoReferencedImage" --> "1" "SeismicBinGrid" : "BinGridID"
    "SeismicBinGrid" *-- "1" "AbstractWPCGroupType" : "allOf"
    "SeismicBinGrid" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   abstract class "AbstractBinGrid" <<abstract>>
    "SeismicBinGrid" *-- "1" "AbstractBinGrid" : "allOf"
-   abstract class "AbstractCoordinates" <<abstract>>
-   "AbstractBinGrid" *-- "*" "AbstractCoordinates" : "ABCDBinGridLocalCoordinates[]"
-   "AbstractBinGrid" *-- "1" "AbstractSpatialLocation" : "ABCDBinGridSpatialLocation"
+   "GeoReferencedImage" *-- "1" "AbstractBinGrid" : "BinGrid"
    "GeoReferencedImage" *-- "1" "AbstractSeismicReferenceDatum" : "SeismicReferenceDatum"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

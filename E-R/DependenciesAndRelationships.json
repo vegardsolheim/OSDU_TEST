@@ -3515,6 +3515,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
       "AbstractWorkProductComponent.1.0.0",
+      "AbstractBinGrid.1.0.0",
       "AbstractSeismicReferenceDatum.1.0.0"
     ],
     "entity_name": "GeoReferencedImage",
@@ -3554,6 +3555,13 @@
         "targetEntity": "SeismicBinGrid",
         "targetGroup": "work-product-component",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BinGrid",
+        "targetEntity": "AbstractBinGrid.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       },
       {
         "cardinality": "1",
