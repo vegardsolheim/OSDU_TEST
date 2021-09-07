@@ -274,8 +274,6 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "IsGeoReferenced": true,
-    "DataCRS": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
     "SourceBinGridID": "Example Source BinGridID",
     "BinGridID": "namespace:work-product-component--SeismicBinGrid:SeismicBinGrid-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "BinGrid": {

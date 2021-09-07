@@ -118,7 +118,6 @@ class "GeoReferencedImage" <<work-product-component>>
    "AbstractSeismicReferenceDatum" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    "GeoReferencedImage" *-- "1" "AbstractWPCGroupType" : "allOf"
    "GeoReferencedImage" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   "GeoReferencedImage" --> "1" "CoordinateReferenceSystem" : "DataCRS"
    class "SeismicBinGrid" <<work-product-component>>
    "GeoReferencedImage" --> "1" "SeismicBinGrid" : "BinGridID"
    "SeismicBinGrid" *-- "1" "AbstractWPCGroupType" : "allOf"

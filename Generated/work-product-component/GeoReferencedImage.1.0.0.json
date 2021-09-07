@@ -102,24 +102,6 @@
         {
           "type": "object",
           "properties": {
-            "IsGeoReferenced": {
-              "type": "boolean",
-              "title": "Is Geo-Referenced",
-              "description": "a flag that determines if the image file is geo-referenced or a conventional file."
-            },
-            "DataCRS": {
-              "type": "string",
-              "title": "Data CRS",
-              "description": "The horizontal CRS of the data as stored in the WPC in either a geographic or projected CRS.",
-              "example": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "CoordinateReferenceSystem"
-                }
-              ]
-            },
             "SourceBinGridID": {
               "type": "string",
               "title": "Source BinGridID",

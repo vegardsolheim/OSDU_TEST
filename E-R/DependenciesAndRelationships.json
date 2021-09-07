@@ -3544,13 +3544,6 @@
       },
       {
         "cardinality": "1",
-        "name": "DataCRS",
-        "targetEntity": "CoordinateReferenceSystem",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "BinGridID",
         "targetEntity": "SeismicBinGrid",
         "targetGroup": "work-product-component",
