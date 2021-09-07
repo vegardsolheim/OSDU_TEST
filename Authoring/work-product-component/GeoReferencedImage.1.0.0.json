@@ -34,9 +34,14 @@
         },
         "BinGridID": {
           "type": "string",
-          "title": "BindGrid ID",
+          "title": "Bin Grid ID",
           "description": "For 3D only. Identifies the bin grid associated with the image file.",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicBinGrid:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "BinGrid": {
+          "$ref": "../abstract/AbstractBinGrid.1.0.0.json",
+          "title": "Bin Grid",
+          "description": "The embedded bin grid definition describing the mapping from pixel coordinate system to DataCRS ('world coordinates'). BinGrid member properties are only populated if BinGridID is absent. A populated BinGridID overrides any embedded BinGrid values."
         },
         "SeismicReferenceDatum": {
           "$ref": "../abstract/AbstractSeismicReferenceDatum.1.0.0.json",
