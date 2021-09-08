@@ -1,6 +1,6 @@
 {
-  "id": "namespace:dataset--FileCollection.GeoImage.GeoJPEG:22dca0b5-943d-52cb-9312-8e6c6fb9b25d",
-  "kind": "osdu:wks:dataset--FileCollection.GeoImage.GeoJPEG:1.0.0",
+  "id": "namespace:dataset--FileCollection.GeoImage.PNG:e3e2db33-510e-5a11-94ee-a0bb8685a244",
+  "kind": "osdu:wks:dataset--FileCollection.GeoImage.PNG:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

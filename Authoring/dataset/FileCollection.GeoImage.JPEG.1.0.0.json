@@ -1,9 +1,9 @@
 {
-  "x-osdu-review-status": "Pending",
-  "$id": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.GeoImage.GeoJPEG.1.0.0.json",
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.GeoImage.JPEG.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "FileCollection.GeoImage.GeoJPEG",
-  "description": "FileCollection.GeoImage.GeoJPEG represents a JPEG image file associated with a 'world' file containing the mapping of pixels into 'world coordinates' referring to a Coordinate Reference System. The latter is expected to be augmented by the record's SpatialReference so that it can be made generally available on world maps.",
+  "title": "FileCollection.GeoImage.JPEG",
+  "description": "FileCollection.GeoImage.JPEG represents a JPEG image file associated with a 'world' file containing the mapping of pixels into 'world coordinates' referring to a Coordinate Reference System. The latter is expected to be augmented by the record's SpatialReference so that it can be made generally available on world maps.",
   "type": "object",
   "allOf": [
     {

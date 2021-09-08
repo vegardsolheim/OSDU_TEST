@@ -2941,13 +2941,13 @@
       }
     ]
   },
-  "FileCollection.GeoImage.GeoJPEG.1.0.0": {
+  "FileCollection.GeoImage.JPEG.1.0.0": {
     "dependencies": [
       "AbstractDataset.1.0.0",
       "AbstractFileCollection.1.0.0",
       "AbstractSpatialReference.1.0.0"
     ],
-    "entity_name": "FileCollection.GeoImage.GeoJPEG",
+    "entity_name": "FileCollection.GeoImage.JPEG",
     "group": "dataset",
     "inherited_from": [
       {
@@ -2959,7 +2959,7 @@
         "name": "FileCollection"
       }
     ],
-    "kind": "osdu:wks:dataset--FileCollection.GeoImage.GeoJPEG:1.0.0",
+    "kind": "osdu:wks:dataset--FileCollection.GeoImage.JPEG:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -2984,13 +2984,13 @@
       }
     ]
   },
-  "FileCollection.GeoImage.GeoPNG.1.0.0": {
+  "FileCollection.GeoImage.PNG.1.0.0": {
     "dependencies": [
       "AbstractDataset.1.0.0",
       "AbstractFileCollection.1.0.0",
       "AbstractSpatialReference.1.0.0"
     ],
-    "entity_name": "FileCollection.GeoImage.GeoPNG",
+    "entity_name": "FileCollection.GeoImage.PNG",
     "group": "dataset",
     "inherited_from": [
       {
@@ -3002,7 +3002,7 @@
         "name": "FileCollection"
       }
     ],
-    "kind": "osdu:wks:dataset--FileCollection.GeoImage.GeoPNG:1.0.0",
+    "kind": "osdu:wks:dataset--FileCollection.GeoImage.PNG:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -3027,13 +3027,13 @@
       }
     ]
   },
-  "FileCollection.GeoImage.GeoTIFF.1.0.0": {
+  "FileCollection.GeoImage.TIFF.1.0.0": {
     "dependencies": [
       "AbstractDataset.1.0.0",
       "AbstractFileCollection.1.0.0",
       "AbstractSpatialReference.1.0.0"
     ],
-    "entity_name": "FileCollection.GeoImage.GeoTIFF",
+    "entity_name": "FileCollection.GeoImage.TIFF",
     "group": "dataset",
     "inherited_from": [
       {
@@ -3045,7 +3045,7 @@
         "name": "FileCollection"
       }
     ],
-    "kind": "osdu:wks:dataset--FileCollection.GeoImage.GeoTIFF:1.0.0",
+    "kind": "osdu:wks:dataset--FileCollection.GeoImage.TIFF:1.0.0",
     "relations": [
       {
         "cardinality": "1",

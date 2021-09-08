@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# File.OGC.GeoTIFF [Status: Pending]
+# File.OGC.GeoTIFF [Status: Accepted]
 File.OGC.GeoTIFF represents a standard, tagged image file format defined by the Open Geospatial Consortium. The geospatial metadata are included or 'inlined' in the file. The geospatial information includes map projection, coordinate systems, ellipsoids, datums, and everything else necessary to establish the exact spatial reference for the file.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0`
 * Governance Authorities: OSDU

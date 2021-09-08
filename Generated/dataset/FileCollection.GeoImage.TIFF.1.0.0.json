@@ -1,25 +1,25 @@
 {
   "x-osdu-license": "Copyright 2021, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
-  "$id": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.GeoImage.GeoTIFF.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.GeoImage.TIFF.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "x-osdu-schema-source": "osdu:wks:dataset--FileCollection.GeoImage.GeoTIFF:1.0.0",
-  "title": "FileCollection.GeoImage.GeoTIFF",
-  "description": "FileCollection.GeoImage.GeoTIFF represents a TIFF image file associated with a 'world' file containing the mapping of pixels into 'world coordinates' referring to a Coordinate Reference System. The latter is expected to be augmented by the record's SpatialReference so that it can be made generally available on world maps. This type is not to be confused with File.OGC.GeoTIFF, which represents a single file with embedded geo-spatial reference.",
+  "x-osdu-schema-source": "osdu:wks:dataset--FileCollection.GeoImage.TIFF:1.0.0",
+  "title": "FileCollection.GeoImage.TIFF",
+  "description": "FileCollection.GeoImage.TIFF represents a TIFF image file associated with a 'world' file containing the mapping of pixels into 'world coordinates' referring to a Coordinate Reference System. The latter is expected to be augmented by the record's SpatialReference so that it can be made generally available on world maps. This type is not to be confused with File.OGC.GeoTIFF, which represents a single file with embedded geo-spatial reference.",
   "type": "object",
   "properties": {
     "id": {
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:dataset\\-\\-FileCollection.GeoImage.GeoTIFF:[\\w\\-\\.\\:\\%]+$",
-      "example": "namespace:dataset--FileCollection.GeoImage.GeoTIFF:3f3c589f-680a-5b91-bfc7-60216aeb0036"
+      "pattern": "^[\\w\\-\\.]+:dataset\\-\\-FileCollection.GeoImage.TIFF:[\\w\\-\\.\\:\\%]+$",
+      "example": "namespace:dataset--FileCollection.GeoImage.TIFF:21c4336f-0960-5dbe-8558-8af830fa9a21"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "osdu:wks:dataset--FileCollection.GeoImage.GeoTIFF:1.0.0"
+      "example": "osdu:wks:dataset--FileCollection.GeoImage.TIFF:1.0.0"
     },
     "version": {
       "description": "The version number of this OSDU resource; set by the framework.",
@@ -128,7 +128,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-inheriting-from-kind": [
     {
       "name": "Dataset",

@@ -84,7 +84,7 @@ Used to describe the type of schema formats.
 
 # Reference Values for SchemaFormatType.1.0.0
 
-* Status: Published
+* Status: Authoring
 * Governance: OPEN
 
 

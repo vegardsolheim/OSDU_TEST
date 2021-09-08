@@ -3,24 +3,23 @@
 
 [[_TOC_]]
 
-# FileCollection.GeoImage.GeoJPEG [Status: Pending]
-FileCollection.GeoImage.GeoJPEG represents a JPEG image file associated with a 'world' file containing the mapping of pixels into 'world coordinates' referring to a Coordinate Reference System. The latter is expected to be augmented by the record's SpatialReference so that it can be made generally available on world maps.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.GeoImage.GeoJPEG:1.0.0`
+# FileCollection.GeoImage.TIFF [Status: Accepted]
+FileCollection.GeoImage.TIFF represents a TIFF image file associated with a 'world' file containing the mapping of pixels into 'world coordinates' referring to a Coordinate Reference System. The latter is expected to be augmented by the record's SpatialReference so that it can be made generally available on world maps. This type is not to be confused with File.OGC.GeoTIFF, which represents a single file with embedded geo-spatial reference.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.GeoImage.TIFF:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook FileCollection.GeoImage.GeoJPEG.1.0.0.xlsx](../../Proposals/dataset/FileCollection.GeoImage.GeoJPEG.1.0.0.xlsx)
-* Link to &rarr; [Authoring Schema FileCollection.GeoImage.GeoJPEG.1.0.0.json](../../Authoring/dataset/FileCollection.GeoImage.GeoJPEG.1.0.0.json)
-* Link to &rarr; [Generated Schema FileCollection.GeoImage.GeoJPEG.1.0.0.json](../../Generated/dataset/FileCollection.GeoImage.GeoJPEG.1.0.0.json)
-* Link to &rarr; [Example Record FileCollection.GeoImage.GeoJPEG.1.0.0.json](../../Examples/dataset/FileCollection.GeoImage.GeoJPEG.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Geo-References Images](../../Examples/WorkedExamples/GeoReferencedImage.1.0.0/README.md)
+* Link to &rarr; [Proposal workbook FileCollection.GeoImage.TIFF.1.0.0.xlsx](../../Proposals/dataset/FileCollection.GeoImage.TIFF.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema FileCollection.GeoImage.TIFF.1.0.0.json](../../Authoring/dataset/FileCollection.GeoImage.TIFF.1.0.0.json)
+* Link to &rarr; [Generated Schema FileCollection.GeoImage.TIFF.1.0.0.json](../../Generated/dataset/FileCollection.GeoImage.TIFF.1.0.0.json)
+* Link to &rarr; [Example Record FileCollection.GeoImage.TIFF.1.0.0.json](../../Examples/dataset/FileCollection.GeoImage.TIFF.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## 1. Table of FileCollection.GeoImage.GeoJPEG System Properties (Version GeoImage.GeoJPEG.1.0.0)
+## 1. Table of FileCollection.GeoImage.TIFF System Properties (Version GeoImage.TIFF.1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:dataset\-\-FileCollection.GeoImage.GeoJPEG:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:dataset--FileCollection.GeoImage.GeoJPEG:22dca0b5-943d-52cb-9312-8e6c6fb9b25d|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:dataset--FileCollection.GeoImage.GeoJPEG:1.0.0|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:dataset\-\-FileCollection.GeoImage.TIFF:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:dataset--FileCollection.GeoImage.TIFF:21c4336f-0960-5dbe-8558-8af830fa9a21|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:dataset--FileCollection.GeoImage.TIFF:1.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -42,7 +41,7 @@ FileCollection.GeoImage.GeoJPEG represents a JPEG image file associated with a '
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of FileCollection.GeoImage.GeoJPEG Data Properties, Section AbstractCommonResources
+## 2. Table of FileCollection.GeoImage.TIFF Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +50,7 @@ FileCollection.GeoImage.GeoJPEG represents a JPEG image file associated with a '
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of FileCollection.GeoImage.GeoJPEG Data Properties, Section AbstractDataset
+## 3. Table of FileCollection.GeoImage.TIFF Data Properties, Section AbstractDataset
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -68,7 +67,7 @@ FileCollection.GeoImage.GeoJPEG represents a JPEG image file associated with a '
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of FileCollection.GeoImage.GeoJPEG Data Properties, Section AbstractFileCollection
+## 4. Table of FileCollection.GeoImage.TIFF Data Properties, Section AbstractFileCollection
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -93,12 +92,12 @@ FileCollection.GeoImage.GeoJPEG represents a JPEG image file associated with a '
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 5. Table of FileCollection.GeoImage.GeoJPEG Data Properties, Section IndividualProperties
+## 5. Table of FileCollection.GeoImage.TIFF Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|_data.SpatialReference_|_[AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md)_|_object_|_optional_|_AbstractSpatialReference_|_The geo-spatial reference for the data in the geo-referenced JPEG file. The definition typically augments the information provided in the .jgw 'world file'. Augmentation examples: 1) The designated CRS identified by CoordinateReferenceSystemID can be an early BoundCRS providing the selected transformation to WGS 84. 2) If the dataset represents 3-dimensional coordinates, the VerticalCoordinateReferenceSystemID provides the vertical reference. 3) If no vertical CRS is defined, the vertical unit is given by PersistableReferenceUnitZ. Fragment Description: A schema fragment providing a spatial reference context, i.e. relationship(s) to CoordinateReferenceSystem instances and persistable reference strings (self-contained, engine consumable CRS definitions)._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.SpatialReference_|_[AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md)_|_object_|_optional_|_AbstractSpatialReference_|_The geo-spatial reference for the data in the geo-referenced TIFF file. The definition typically augments the information provided in the .tfw 'world file'. Augmentation examples: 1) The designated CRS identified by CoordinateReferenceSystemID can be an early BoundCRS providing the selected transformation to WGS 84. 2) If the dataset represents 3-dimensional coordinates, the VerticalCoordinateReferenceSystemID provides the vertical reference. 3) If no vertical CRS is defined, the vertical unit is given by PersistableReferenceUnitZ. Fragment Description: A schema fragment providing a spatial reference context, i.e. relationship(s) to CoordinateReferenceSystem instances and persistable reference strings (self-contained, engine consumable CRS definitions)._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SpatialReference.CoordinateReferenceSystemID &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)|[AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md)|string|optional|Coordinate Reference System ID|The CRS reference into the CoordinateReferenceSystem reference list.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:BoundCRS.OSDU::32021::15851:|
 |data.SpatialReference.VerticalCoordinateReferenceSystemID &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)|[AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md)|string|optional|Vertical Coordinate Reference System ID|The explicit VerticalCRS reference into the CoordinateReferenceSystem reference list. This property stays empty for 2D geometries. Absent or empty values for 3D geometries mean the context may be provided by a CompoundCRS in 'CoordinateReferenceSystemID' or implicitly EPSG:5714 MSL height|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:|
 |data.SpatialReference.PersistableReferenceCRS|[AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md)|string|optional|CRS Reference|The CRS reference as persistableReference string. If populated, the CoordinateReferenceSystemID takes precedence.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|{"lateBoundCRS":{"wkt":"PROJCS[\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\",GEOGCS[\"GCS_North_American_1927\",DATUM[\"D_North_American_1927\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Lambert_Conformal_Conic\"],PARAMETER[\"False_Easting\",2000000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-100.5],PARAMETER[\"Standard_Parallel_1\",46.1833333333333],PARAMETER[\"Standard_Parallel_2\",47.4833333333333],PARAMETER[\"Latitude_Of_Origin\",45.6666666666667],UNIT[\"Foot_US\",0.304800609601219],AUTHORITY[\"EPSG\",32021]]","ver":"PE_10_3_1","name":"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302","authCode":{"auth":"EPSG","code":"32021"},"type":"LBC"},"singleCT":{"wkt":"GEOGTRAN[\"NAD_1927_To_WGS_1984_79_CONUS\",GEOGCS[\"GCS_North_American_1927\",DATUM[\"D_North_American_1927\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON\"],PARAMETER[\"Dataset_conus\",0.0],AUTHORITY[\"EPSG\",15851]]","ver":"PE_10_3_1","name":"NAD_1927_To_WGS_1984_79_CONUS","authCode":{"auth":"EPSG","code":"15851"},"type":"ST"},"ver":"PE_10_3_1","name":"NAD27 * OGP-Usa Conus / North Dakota South [32021,15851]","authCode":{"auth":"OSDU","code":"32021079"},"type":"EBC"}|
@@ -108,7 +107,7 @@ FileCollection.GeoImage.GeoJPEG represents a JPEG image file associated with a '
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 6. Table of FileCollection.GeoImage.GeoJPEG Data Properties, Section ExtensionProperties
+## 6. Table of FileCollection.GeoImage.TIFF Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -117,21 +116,13 @@ FileCollection.GeoImage.GeoJPEG represents a JPEG image file associated with a '
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# FileCollection.GeoImage.GeoJPEG.1.0.0 Usage
+# FileCollection.GeoImage.TIFF.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Datasets[] | many (as array) |
 | Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | many (as array) |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | TraceRelationFileID | one |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
-# E-R Diagram FileCollection.GeoImage.GeoJPEG
- 
-![FileCollection.GeoImage.GeoJPEG.1.0.0](../_diagrams/dataset/FileCollection.GeoImage.GeoJPEG.1.0.0.png)
- 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
