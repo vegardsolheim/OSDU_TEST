@@ -8,6 +8,7 @@
 /__pycache__/
 
 # Excel opened spreadsheet temporary files
+*/*/*/~$*.xls*
 */*/~$*.xls*
 */~$*.xls*
 
