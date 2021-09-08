@@ -8,13 +8,13 @@ A piece of printed or electronic material containing communication or evidence t
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DocumentType:1.0.0`
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Authoring Schema DocumentType.1.0.0](../../Authoring/reference-data/DocumentType.1.0.0.json)
-* Link to &rarr; [Generated Schema DocumentType.1.0.0](../../Generated/reference-data/DocumentType.1.0.0.json)
-* Link to &rarr; [Example Record DocumentType.1.0.0](../../Examples/reference-data/DocumentType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema DocumentType.1.0.0.json](../../Authoring/reference-data/DocumentType.1.0.0.json)
+* Link to &rarr; [Generated Schema DocumentType.1.0.0.json](../../Generated/reference-data/DocumentType.1.0.0.json)
+* Link to &rarr; [Example Record DocumentType.1.0.0.json](../../Examples/reference-data/DocumentType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of DocumentType System Properties (Version 1.0.0)
+## 1. Table of DocumentType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ A piece of printed or electronic material containing communication or evidence t
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of DocumentType Data Properties (Version 1.0.0)
+## 2. Table of DocumentType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of DocumentType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -54,13 +62,21 @@ A piece of printed or electronic material containing communication or evidence t
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].EffectiveDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].TerminationDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|~~data.ID~~|~~[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)~~|~~string~~|~~optional~~|~~Id~~|~~DEPRECATED: replaced by system property 'id'. Previously: Surrogate key to uniquely identify an instance in a domain list.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+|data.ID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|External Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InactiveIndicator|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|boolean|optional|Inactive Indicator|By default reference values are considered as 'active'. An absent 'InactiveIndicator' property value means the reference value is in active use. When 'InactiveIndicator' is set true the reverence value is no longer in use and should no longer be offered as a choice.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Description|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Description|The text which describes a NAME TYPE in detail.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Code|The abbreviation or mnemonic for a reference type if defined. Example: WELL and WLBR.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|0|(No example)|
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of DocumentType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,39 +84,39 @@ A piece of printed or electronic material containing communication or evidence t
 
 # Reference Values for DocumentType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|
-|-----|-----|-----|-----|-----|-----|
-|Affidavit|-|A statement reduced to writing and sworn or affirmed before someone who is authorized to administer an oath.|Affidavit|CAPLA|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
-|Assignment|-|A document outlining the transfer of interest between various parties.|Assignment|CAPLA|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
-|Authority For Expenditure|AFE|Proposed expenses for a particular project.|AuthorityForExpenditure|CAPLA|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
-|Completion Report|End of Drilling Report|A completion report is written at the conclusion of specified operations in constructing a well. Regulatory and regional differences impact the details included, but often describe the lithology of the well, the steps taken to construct a wellbore, the results of various analysis and the outcome of the operation. |CompletionReport|OSDU Data Definitions subcommittee|-|
-|Contract|-|Documentation agreement between parties|Contract|PPDM Members|-|
-|Core Photograph|-|High resolution photographs are used as pictorial evidence of the rock structure in a core section. |CorePhotograph|PPDM Members|-|
-|Correspondence|-|Communications between two parties, emails, written documents|Correspondence|PPDM Members|-|
-|Data Dump|-|Typically logs from tapes, job runs, and other necessary printouts|DataDump|PPDM Members|-|
-|Drilling Report|Daily Drilling Report, DDR|Drilling reports are created by field operatives while a well is being drilled. They usually contain details about the equipment in use, the crew on duty, the lithology encountered, and materials used.|DrillingReport|OSDU Data Definitions subcommittee|-|
-|Emergency Response Plan|ERP|A document that lays out the plans for emergency response to an physical or environmental incident.  Usually lays out communications, activities, notifications and lines of authority. |EmergencyResponsePlan|PPDM Members|-|
-|Equipment Specifications|-|Equipment specifications are written documents or manuals that describe of production capacity, mechanical tolerances, sizes, power requirement, fabrication methods and other details of the equipment.  |EquipmentSpecifications|PPDM Members|-|
-|Field Notes|-|Field notes are usually organized by time and may be taken during any field operations, and often provide informal descriptions about activities, materials and events. |FieldNotes|PPDM Members|-|
-|Financial Report|-|Report of financial activities of particular projects, entities, or businesses|FinancialReport|PPDM Members|-|
-|Instrument|-|A legal term for any formally executed written document that...expresses a legally enforceable act, process, or contractual duty, obligation, or right...Examples include deed, lease, contract, legislative act.|Instrument|Wikipedia|https://en.wikipedia.org/wiki/Legal_instrument|
-|Invoice|-|A request for payment for a product or service.|Invoice|PPDM Members|-|
-|Legislation|-|Legislation, often called Acts, are passed by governments to describe what must or must not be done.  |Legislation|PPDM Members|-|
-|Observer Log|Observers log|The observers log is a document completed during seismic field work.  It records conditions for each energy source (shot point), the recording(s) made and other pertinent information. |ObserverLog|OSDU Data Definitions subcommittee|-|
-|Product Catalog|-|A list and description of products, usually from a specific vendor. |ProductCatalog|PPDM Members|-|
-|Quit Claim|-|Document or notice under an agreement that relinquishes to other parties any rights or interests that a party may have in a property. No monetary compensation is involved.|QuitClaim|CAPLA|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
-|Regulations|-|Regulations are laws that control the way that a business can operate, or a group of laws considered together. Regulations specify how legislation or Acts are enacted. |Regulations|PPDM Members|-|
-|Regulatory Guide|-|Regulatory guides are developed by regulators to assist in consistent fulfillment of regulations using structured or organized methods.  Regulatory guides usually provide the most detailed descriptions of regulatory requirements.  These are based on current legislation and are subject to change.  |RegulatoryGuide|PPDM Members|-|
-|Report|-|Processing, interpretation, geological reports|Report|PPDM Members|-|
-|Safety Meeting Report|-|A report about a daily or weekly safety meeting that covers attendance, schedules, current events or incidents, and action items. |SafetyMeetingReport|PPDM Members|-|
-|Sample Analysis Report|-|Laboratory analysis of solid, liquid or gaseous materials are provided in a report describing methods and results. The data may be presented as lists or charts and may be in proprietary format or PDF.  |SampleAnalysisReport|PPDM Members|-|
-|Service Catalog|-|A list and description of services, usually from a specific vendor. |ServiceCatalog|PPDM Members|-|
-|Shipping Record|-|Shipping transmittal, courier documents|ShippingRecord|PPDM Members|-|
-|Workflow|-|Processing workflow|Workflow|PPDM Members|-|
+|`id` with prefix `namespace:reference-data--DocumentType:`|Name|NameAlias[].AliasName|Description|Code|AttributionAuthority|Source|AttributionPublication|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Affidavit|Affidavit|None|A statement reduced to writing and sworn or affirmed before someone who is authorized to administer an oath.|Affidavit|CAPLA|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
+|Assignment|Assignment|None|A document outlining the transfer of interest between various parties.|Assignment|CAPLA|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
+|AuthorityForExpenditure|Authority For Expenditure|AFE|Proposed expenses for a particular project.|AuthorityForExpenditure|CAPLA|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
+|CompletionReport|Completion Report|End of Drilling Report|A completion report is written at the conclusion of specified operations in constructing a well. Regulatory and regional differences impact the details included, but often describe the lithology of the well, the steps taken to construct a wellbore, the results of various analysis and the outcome of the operation. |CompletionReport|OSDU Data Definitions subcommittee|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Contract|Contract|None|Documentation agreement between parties|Contract|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|CorePhotograph|Core Photograph|None|High resolution photographs are used as pictorial evidence of the rock structure in a core section. |CorePhotograph|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Correspondence|Correspondence|None|Communications between two parties, emails, written documents|Correspondence|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|DataDump|Data Dump|None|Typically logs from tapes, job runs, and other necessary printouts|DataDump|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|DrillingReport|Drilling Report|Daily Drilling Report, <br>DDR|Drilling reports are created by field operatives while a well is being drilled. They usually contain details about the equipment in use, the crew on duty, the lithology encountered, and materials used.|DrillingReport|OSDU Data Definitions subcommittee|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|EmergencyResponsePlan|Emergency Response Plan|ERP|A document that lays out the plans for emergency response to an physical or environmental incident.  Usually lays out communications, activities, notifications and lines of authority. |EmergencyResponsePlan|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|EquipmentSpecifications|Equipment Specifications|None|Equipment specifications are written documents or manuals that describe of production capacity, mechanical tolerances, sizes, power requirement, fabrication methods and other details of the equipment.  |EquipmentSpecifications|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|FieldNotes|Field Notes|None|Field notes are usually organized by time and may be taken during any field operations, and often provide informal descriptions about activities, materials and events. |FieldNotes|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|FinancialReport|Financial Report|None|Report of financial activities of particular projects, entities, or businesses|FinancialReport|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Instrument|Instrument|None|A legal term for any formally executed written document that...expresses a legally enforceable act, process, or contractual duty, obligation, or right...Examples include deed, lease, contract, legislative act.|Instrument|Wikipedia|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|https://en.wikipedia.org/wiki/Legal_instrument|
+|Invoice|Invoice|None|A request for payment for a product or service.|Invoice|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Legislation|Legislation|None|Legislation, often called Acts, are passed by governments to describe what must or must not be done.  |Legislation|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|ObserverLog|Observer Log|Observers log|The observers log is a document completed during seismic field work.  It records conditions for each energy source (shot point), the recording(s) made and other pertinent information. |ObserverLog|OSDU Data Definitions subcommittee|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|ProductCatalog|Product Catalog|None|A list and description of products, usually from a specific vendor. |ProductCatalog|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|QuitClaim|Quit Claim|None|Document or notice under an agreement that relinquishes to other parties any rights or interests that a party may have in a property. No monetary compensation is involved.|QuitClaim|CAPLA|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|
+|Regulations|Regulations|None|Regulations are laws that control the way that a business can operate, or a group of laws considered together. Regulations specify how legislation or Acts are enacted. |Regulations|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|RegulatoryGuide|Regulatory Guide|None|Regulatory guides are developed by regulators to assist in consistent fulfillment of regulations using structured or organized methods.  Regulatory guides usually provide the most detailed descriptions of regulatory requirements.  These are based on current legislation and are subject to change.  |RegulatoryGuide|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Report|Report|None|Processing, interpretation, geological reports|Report|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|SafetyMeetingReport|Safety Meeting Report|None|A report about a daily or weekly safety meeting that covers attendance, schedules, current events or incidents, and action items. |SafetyMeetingReport|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|SampleAnalysisReport|Sample Analysis Report|None|Laboratory analysis of solid, liquid or gaseous materials are provided in a report describing methods and results. The data may be presented as lists or charts and may be in proprietary format or PDF.  |SampleAnalysisReport|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|ServiceCatalog|Service Catalog|None|A list and description of services, usually from a specific vendor. |ServiceCatalog|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|ShippingRecord|Shipping Record|None|Shipping transmittal, courier documents|ShippingRecord|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Workflow|Workflow|None|Processing workflow|Workflow|PPDM Members|Workbook Published/DocumentType.1.0.0.xlsx; commit SHA c1d72417.|-|
 
 
  
@@ -112,6 +128,7 @@ Status: Published
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [Document.1.0.0](../work-product-component/Document.1.0.0.md) | DocumentTypeID | one |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -35,15 +35,11 @@ class OsduSchemaComposer(object):
         parser.add_argument('-force', action='store_true',
                             help='Force the re-parsing of all proposal workbooks, independent of timestamps.',
                             default=False)
-        parser.add_argument('-proposal_template', action='store_true',
-                            help='Force the creation of a dummy schema from the Template_Proposal.xlsx. '
-                                 '(Internal use only!)',
-                            default=False)
         arguments = parser.parse_args()
         # create schema properties independent of review state?
         Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION = arguments.speculative
         self.spell = OsduSpellChecker()
-        ExcelProposalParser(self.spell, arguments.force, arguments.proposal_template)
+        ExcelProposalParser(self.spell, arguments.force)
         self.assert_file_name_uniqueness()
         self.entity_dependencies = dict()
         self.example_matches = self.__get_fixed_example_matches()
@@ -165,8 +161,8 @@ class OsduSchemaComposer(object):
                 continue
             schema_id = schema.get(Constants.D_ID, 'Not specified')
             schema_version = schema.get(Constants.D_SCHEMA, 'http://json-schema.org/draft-07/schema#')
-            governance_model = schema.get(Constants.X_GOVERNANCE_MODEL, 'LOCAL')
-            governance_authorities = schema.get(Constants.X_GOVERNANCE_AUTHORITIES, Constants.DEFAULT_AUTHORITY)
+            governance_model = Constants.get_governance_model(schema)
+            governance_authorities = Constants.get_governance_authorities(schema)
             data_record = {
                 'Name': entity,
                 'Description': description,
@@ -174,7 +170,7 @@ class OsduSchemaComposer(object):
                 'SchemaID': schema_id,
                 'SchemaKind': schema_kind,
                 'GroupType': group_type,
-                'IsReferenceValueType': self.__is_schema_a_type(schema),
+                'IsReferenceValueType': Constants.is_schema_a_reference_data_type(schema),
                 'GovernanceAuthorities': governance_authorities
             }
             self.__customize_type_record(schema, data_record, governance_model, governance_authorities)
@@ -201,7 +197,8 @@ class OsduSchemaComposer(object):
         self.__customize_governance_authorities(governance_authorities)
         if len(natural_keys) > 0:
             data_record['NaturalKeys'] = natural_keys
-        if self.__is_schema_a_type(schema) or governance_model != 'LOCAL':
+        if len(governance_model) > 0 and (
+                Constants.is_schema_a_reference_data_type(schema) or governance_model != 'LOCAL'):
             data_record['GovernanceModel'] = governance_model
 
     @staticmethod
@@ -299,16 +296,6 @@ class OsduSchemaComposer(object):
         }
         return manifest
 
-    @staticmethod
-    def __is_schema_a_type(schema):
-        try:
-            for prp in schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF]:
-                if Constants.D_REF in prp and 'AbstractReferenceType' in prp[Constants.D_REF]:
-                    return True
-            return False
-        except KeyError:
-            return False
-
     def __save_dependencies(self):
         path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
         if self.do_one and os.path.exists(path):  # file exists, merge
@@ -383,6 +370,8 @@ class OsduSchemaComposer(object):
         cardinality = '1'
         if array:
             cardinality = Constants.CARDINALITY_MANY
+            if isinstance(raw, dict) and raw.get(Constants.TYPE, '') == Constants.ARRAY:
+                root += '[]'
         if isinstance(raw, dict):
             if Constants.D_REF in raw:
                 self.__process_d_ref(cardinality, my_dependencies, my_relations, raw, root)
@@ -490,7 +479,7 @@ class OsduSchemaComposer(object):
         schema_as_string = schema_as_string.replace('$$group-type-folder$$', self.entity_info.group_type_folder)
         schema_as_string = schema_as_string.replace('$$EntityType$$', self.entity_info.entity_type)
         schema_as_string = schema_as_string.replace('$$version$$', str(self.entity_info.version()))
-        self.schema = json.loads(schema_as_string, encoding=Constants.UTF8)
+        self.schema = json.loads(schema_as_string)
         self.schema[Constants.DESCRIPTION] = self.entity_info.description
         if self.raw_schema and Constants.OSDU_REVIEW_STATUS in self.raw_schema:
             self.schema[Constants.OSDU_REVIEW_STATUS] = self.raw_schema[Constants.OSDU_REVIEW_STATUS]
@@ -527,8 +516,9 @@ class OsduSchemaComposer(object):
                     individuals[Constants.REQUIRED] = self.raw_schema[Constants.REQUIRED]
                 self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF].append(individuals)
             extensions = {Constants.TYPE: Constants.OBJECT,
-                          Constants.PROPERTIES: {'ExtensionProperties': Constants.EMPTY_OBJECT}}
+                          Constants.PROPERTIES: {Constants.EXTENSION_PROPERTIES: Constants.EMPTY_OBJECT}}
             self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF].append(extensions)
+            self.__name_anonymous_objects(self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF])
             self.__copy_definitions()
             # copy x-osdu tags
             for tag, prp in self.raw_schema.items():
@@ -536,6 +526,23 @@ class OsduSchemaComposer(object):
                     self.schema[tag] = prp
         except KeyError as err:
             Logger.error_abort('Unexpected schema error: {}.'.format(str(err)))
+
+    @staticmethod
+    def __name_anonymous_objects(all_of: list):
+        count = 0
+        for one in all_of:
+            t = one.get(Constants.TYPE)
+            title = one.get(Constants.TITLE)
+            if one.get(Constants.PROPERTIES, dict()).get(Constants.EXTENSION_PROPERTIES) is not None:
+                new_title = Constants.EXTENSION_PROPERTIES
+            else:
+                new_title = 'IndividualProperties'
+            if t is not None and title is None:
+                if new_title != Constants.EXTENSION_PROPERTIES:
+                    if count > 0:
+                        new_title += '{}_{}'.format(new_title, count)
+                    count += 1
+                one[Constants.TITLE] = new_title
 
     def __copy_definitions(self):
         source = self.raw_schema.get('definitions')
@@ -686,11 +693,12 @@ class OsduSchemaComposer(object):
         for p in property_candidates:
             if p.endswith(uom):
                 double_check = prp.replace(prp.split('.')[-1], uom) == p
-                if not double_check:
-                    Logger.log_error_or_warning(
-                        'Warning: {}: UOM_via_property reference not same level for "{}" "{}". '
-                        'The normalizer may not support that.'.format(self.entity_info.entity_type, prp, p))
-                found = True
+                if double_check:
+                    found = True
+        if not found:
+            Logger.log_error_or_warning(
+                'Warning: {}: UOM_via_property reference not same level for "{}" "{}". '
+                'The normalizer may not support that.'.format(self.entity_info.entity_type, prp, uom))
         return found
 
     def __check_spelling(self):

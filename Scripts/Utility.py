@@ -86,6 +86,15 @@ class Utility(object):
         return Utility.__get_path_given_a_folder(name, Constants.GENERATED_FOLDER, exit_on_error)
 
     @staticmethod
+    def get_proposal_path(name, exit_on_error=True) -> Union[str, None]:
+        if not name.endswith(Constants.EXCEL_EXTENSION):
+            name += Constants.EXCEL_EXTENSION
+        path = Utility.find_file(name, Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT)
+        if path is None and exit_on_error:
+            Logger.error_abort('Error no file for entity with name {} found.'.format(name))
+        return path
+
+    @staticmethod
     def __get_path_given_a_folder(name: str, folder_path: list, exit_on_error) -> Union[str, None]:
         if name is None:
             return None

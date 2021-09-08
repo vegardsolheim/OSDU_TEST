@@ -8,13 +8,13 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0`
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Authoring Schema TubularAssemblyStatusType.1.0.0](../../Authoring/reference-data/TubularAssemblyStatusType.1.0.0.json)
-* Link to &rarr; [Generated Schema TubularAssemblyStatusType.1.0.0](../../Generated/reference-data/TubularAssemblyStatusType.1.0.0.json)
-* Link to &rarr; [Example Record TubularAssemblyStatusType.1.0.0](../../Examples/reference-data/TubularAssemblyStatusType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema TubularAssemblyStatusType.1.0.0.json](../../Authoring/reference-data/TubularAssemblyStatusType.1.0.0.json)
+* Link to &rarr; [Generated Schema TubularAssemblyStatusType.1.0.0.json](../../Generated/reference-data/TubularAssemblyStatusType.1.0.0.json)
+* Link to &rarr; [Example Record TubularAssemblyStatusType.1.0.0.json](../../Examples/reference-data/TubularAssemblyStatusType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of TubularAssemblyStatusType System Properties (Version 1.0.0)
+## 1. Table of TubularAssemblyStatusType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of TubularAssemblyStatusType Data Properties (Version 1.0.0)
+## 2. Table of TubularAssemblyStatusType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of TubularAssemblyStatusType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -54,13 +62,21 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].EffectiveDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].TerminationDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|~~data.ID~~|~~[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)~~|~~string~~|~~optional~~|~~Id~~|~~DEPRECATED: replaced by system property 'id'. Previously: Surrogate key to uniquely identify an instance in a domain list.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+|data.ID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|External Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InactiveIndicator|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|boolean|optional|Inactive Indicator|By default reference values are considered as 'active'. An absent 'InactiveIndicator' property value means the reference value is in active use. When 'InactiveIndicator' is set true the reverence value is no longer in use and should no longer be offered as a choice.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Description|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Description|The text which describes a NAME TYPE in detail.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Code|The abbreviation or mnemonic for a reference type if defined. Example: WELL and WLBR.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|0|(No example)|
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of TubularAssemblyStatusType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,70 +84,70 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 
 # Reference Values for TubularAssemblyStatusType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|AliasName|Code|
-|-----|-----|-----|
-|Capillary String|-|CapillaryString|
-|Casing Patch|casing|CasingPatch|
-|Cemented Monobore|-|CementedMonobore|
-|Cementing String|cementing|CementingString|
-|Cleanout String|clean out|CleanoutString|
-|Coal Protective Casing|-|CoalProtectiveCasing|
-|Coiled Tubing with Tractor|-|CoiledTubingWithTractor|
-|Coiled Tubing|-|CoiledTubing|
-|Completion String - Long|completion or testing|CompletionStringLong|
-|Completion String - Short|completion or testing|CompletionStringShort|
-|Completion String - Single|completion or testing|CompletionStringSingle|
-|Composite Casing|-|CompositeCasing|
-|Condition Mud|-|ConditionMud|
-|Conductor - driven|tubing conveyed logging|ConductorDriven|
-|Conductor - jet|-|ConductorJet|
-|Conductor - run|-|ConductorRun|
-|Coring|-|Coring|
-|Directional Drillstring|directional drilling|DirectionalDrillstring|
-|Drillstring|drilling|Drillstring|
-|Dual Concentric|-|DualConcentric|
-|Dual Packer with Tail|-|DualPackerWithTail|
-|Expandable Casing|-|ExpandableCasing|
-|Expandable Zonal Inflow Profiler Liner|-|ExpandableZonalInflowProfilerLiner|
-|Fishing String|fishing|FishingString|
-|Fish|-|Fish|
-|Hole Opening |underreaming|HoleOpening|
-|Hot Water Circulating String|-|HotWaterCirculatingString|
-|Instrument String|-|InstrumentString|
-|Intermediate Casing|-|IntermediateCasing|
-|Intermediate Liner|-|IntermediateLiner|
-|Jetting|-|Jetting|
-|Kill String|-|KillString|
-|Lockdown Assembly|-|LockdownAssembly|
-|Mechanical Item|-|MechanicalItem|
-|Mill String|-|MillString|
-|Milling String|milling ; dressing ; cutting|MillingString|
-|Packer with Tail|-|PackerWithTail|
-|Packerless - Liner top PBR|-|PackerlessLinerTopPBR|
-|Production Casing|-|ProductionCasing|
-|Production Liner|-|ProductionLiner|
-|Production Packer Assembly|-|ProductionPackerAssembly|
-|Riser|-|Riser|
-|Sand Screens|-|SandScreens|
-|Scab Liner|-|ScabLiner|
-|Shared Conductor - Driven|-|SharedConductorDriven|
-|Shared Conductor - Run|-|SharedConductorRun|
-|Slotted Liner|-|SlottedLiner|
-|Stove Pipe|-|StovePipe|
-|Sucker Rods|-|SuckerRods|
-|Surface Casing|-|SurfaceCasing|
-|Swaged Casing|-|SwagedCasing|
-|TCP String|-|TCPString|
-|Tapered String|-|TaperedString|
-|Tieback String|-|TiebackString|
-|Velocity String|-|VelocityString|
-|Whipstock|-|Whipstock|
-|Wiper |check ; reaming|Wiper|
-|Wireline Item|-|WirelineItem|
+|`id` with prefix `namespace:reference-data--TubularAssemblyStatusType:`|Name|Code|Source|NameAlias[].AliasName|
+|-----|-----|-----|-----|-----|
+|CapillaryString|Capillary String|CapillaryString|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|CasingPatch|Casing Patch|CasingPatch|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|casing|
+|CementedMonobore|Cemented Monobore|CementedMonobore|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|CementingString|Cementing String|CementingString|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|cementing|
+|CleanoutString|Cleanout String|CleanoutString|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|clean out|
+|CoalProtectiveCasing|Coal Protective Casing|CoalProtectiveCasing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|CoiledTubingWithTractor|Coiled Tubing with Tractor|CoiledTubingWithTractor|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|CoiledTubing|Coiled Tubing|CoiledTubing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|CompletionStringLong|Completion String - Long|CompletionStringLong|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|completion or testing|
+|CompletionStringShort|Completion String - Short|CompletionStringShort|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|completion or testing|
+|CompletionStringSingle|Completion String - Single|CompletionStringSingle|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|completion or testing|
+|CompositeCasing|Composite Casing|CompositeCasing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ConditionMud|Condition Mud|ConditionMud|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ConductorDriven|Conductor - driven|ConductorDriven|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|tubing conveyed logging|
+|ConductorJet|Conductor - jet|ConductorJet|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ConductorRun|Conductor - run|ConductorRun|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|Coring|Coring|Coring|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|DirectionalDrillstring|Directional Drillstring|DirectionalDrillstring|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|directional drilling|
+|Drillstring|Drillstring|Drillstring|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|drilling|
+|DualConcentric|Dual Concentric|DualConcentric|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|DualPackerWithTail|Dual Packer with Tail|DualPackerWithTail|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ExpandableCasing|Expandable Casing|ExpandableCasing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ExpandableZonalInflowProfilerLiner|Expandable Zonal Inflow Profiler Liner|ExpandableZonalInflowProfilerLiner|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|FishingString|Fishing String|FishingString|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|fishing|
+|Fish|Fish|Fish|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|HoleOpening|Hole Opening |HoleOpening|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|underreaming|
+|HotWaterCirculatingString|Hot Water Circulating String|HotWaterCirculatingString|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|InstrumentString|Instrument String|InstrumentString|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|IntermediateCasing|Intermediate Casing|IntermediateCasing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|IntermediateLiner|Intermediate Liner|IntermediateLiner|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|Jetting|Jetting|Jetting|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|KillString|Kill String|KillString|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|LockdownAssembly|Lockdown Assembly|LockdownAssembly|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|MechanicalItem|Mechanical Item|MechanicalItem|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|MillString|Mill String|MillString|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|MillingString|Milling String|MillingString|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|milling ; dressing ; cutting|
+|PackerWithTail|Packer with Tail|PackerWithTail|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|PackerlessLinerTopPBR|Packerless - Liner top PBR|PackerlessLinerTopPBR|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ProductionCasing|Production Casing|ProductionCasing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ProductionLiner|Production Liner|ProductionLiner|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ProductionPackerAssembly|Production Packer Assembly|ProductionPackerAssembly|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|Riser|Riser|Riser|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|SandScreens|Sand Screens|SandScreens|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ScabLiner|Scab Liner|ScabLiner|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|SharedConductorDriven|Shared Conductor - Driven|SharedConductorDriven|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|SharedConductorRun|Shared Conductor - Run|SharedConductorRun|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|SlottedLiner|Slotted Liner|SlottedLiner|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|StovePipe|Stove Pipe|StovePipe|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|SuckerRods|Sucker Rods|SuckerRods|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|SurfaceCasing|Surface Casing|SurfaceCasing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|SwagedCasing|Swaged Casing|SwagedCasing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|TCPString|TCP String|TCPString|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|TaperedString|Tapered String|TaperedString|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|TiebackString|Tieback String|TiebackString|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|VelocityString|Velocity String|VelocityString|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|Whipstock|Whipstock|Whipstock|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|Wiper|Wiper |Wiper|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|check ; reaming|
+|WirelineItem|Wireline Item|WirelineItem|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|None|
 
 
  
@@ -142,6 +158,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | StatusTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

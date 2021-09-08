@@ -6,8 +6,8 @@
 # AbstractReferenceType 
 Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractReferenceType:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractReferenceType.1.0.0](../../Authoring/abstract/AbstractReferenceType.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractReferenceType.1.0.0](../../Generated/abstract/AbstractReferenceType.1.0.0.json)
+* Link to &rarr; [Authoring Schema AbstractReferenceType.1.0.0.json](../../Authoring/abstract/AbstractReferenceType.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractReferenceType.1.0.0.json](../../Generated/abstract/AbstractReferenceType.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -22,7 +22,7 @@ Generic reference object containing the universal properties of reference data, 
 |NameAlias[].DefinitionOrganisationID|[AbstractAliasNames.1.0.0](AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |NameAlias[].EffectiveDateTime|[AbstractAliasNames.1.0.0](AbstractAliasNames.1.0.0.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |NameAlias[].TerminationDateTime|[AbstractAliasNames.1.0.0](AbstractAliasNames.1.0.0.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|~~ID~~| |~~string~~|~~optional~~|~~Id~~|~~DEPRECATED: replaced by system property 'id'. Previously: Surrogate key to uniquely identify an instance in a domain list.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+|ID| |string|optional|External Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |InactiveIndicator| |boolean|optional|Inactive Indicator|By default reference values are considered as 'active'. An absent 'InactiveIndicator' property value means the reference value is in active use. When 'InactiveIndicator' is set true the reverence value is no longer in use and should no longer be offered as a choice.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |Description| |string|optional|Description|The text which describes a NAME TYPE in detail.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |Code| |string|optional|Code|The abbreviation or mnemonic for a reference type if defined. Example: WELL and WLBR.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|0|(No example)|
@@ -49,6 +49,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [BasinType.1.0.0](../reference-data/BasinType.1.0.0.md) | allOf | one |
 | Included by | [BinGridDefinitionMethodType.1.0.0](../reference-data/BinGridDefinitionMethodType.1.0.0.md) | allOf | one |
 | Included by | [CalculationMethodType.1.0.0](../reference-data/CalculationMethodType.1.0.0.md) | allOf | one |
+| Included by | [CollectionPurpose.1.0.0](../reference-data/CollectionPurpose.1.0.0.md) | allOf | one |
 | Included by | [CompressionMethodType.1.0.0](../reference-data/CompressionMethodType.1.0.0.md) | allOf | one |
 | Included by | [ContractorType.1.0.0](../reference-data/ContractorType.1.0.0.md) | allOf | one |
 | Included by | [CoordinateReferenceSystem.1.0.0](../reference-data/CoordinateReferenceSystem.1.0.0.md) | allOf | one |
@@ -79,6 +80,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [LogCurveMainFamily.1.0.0](../reference-data/LogCurveMainFamily.1.0.0.md) | allOf | one |
 | Included by | [LogCurveType.1.0.0](../reference-data/LogCurveType.1.0.0.md) | allOf | one |
 | Included by | [LogType.1.0.0](../reference-data/LogType.1.0.0.md) | allOf | one |
+| Included by | [MarkerPropertyType.1.0.0](../reference-data/MarkerPropertyType.1.0.0.md) | allOf | one |
 | Included by | [MarkerType.1.0.0](../reference-data/MarkerType.1.0.0.md) | allOf | one |
 | Included by | [MaterialType.1.0.0](../reference-data/MaterialType.1.0.0.md) | allOf | one |
 | Included by | [OSDUJsonExtensions.1.0.0](../reference-data/OSDUJsonExtensions.1.0.0.md) | allOf | one |
@@ -133,7 +135,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SpatialParameterType.1.0.0](../reference-data/SpatialParameterType.1.0.0.md) | allOf | one |
 | Included by | [StandardsOrganisation.1.0.0](../reference-data/StandardsOrganisation.1.0.0.md) | allOf | one |
 | Included by | [StringClass.1.0.0](../reference-data/StringClass.1.0.0.md) | allOf | one |
+| Included by | [SurveyToolType.1.0.0](../reference-data/SurveyToolType.1.0.0.md) | allOf | one |
 | Included by | [TectonicSettingType.1.0.0](../reference-data/TectonicSettingType.1.0.0.md) | allOf | one |
+| Included by | [TrajectoryStationPropertyType.1.0.0](../reference-data/TrajectoryStationPropertyType.1.0.0.md) | allOf | one |
 | Included by | [TubularAssemblyStatusType.1.0.0](../reference-data/TubularAssemblyStatusType.1.0.0.md) | allOf | one |
 | Included by | [TubularAssemblyType.1.0.0](../reference-data/TubularAssemblyType.1.0.0.md) | allOf | one |
 | Included by | [TubularComponentConnectionType.1.0.0](../reference-data/TubularComponentConnectionType.1.0.0.md) | allOf | one |
@@ -143,6 +147,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [TubularUmbilicalServiceType.1.0.0](../reference-data/TubularUmbilicalServiceType.1.0.0.md) | allOf | one |
 | Included by | [TubularUmbilicalType.1.0.0](../reference-data/TubularUmbilicalType.1.0.0.md) | allOf | one |
 | Included by | [UnitOfMeasure.1.0.0](../reference-data/UnitOfMeasure.1.0.0.md) | allOf | one |
+| Included by | [UnitOfMeasureConfiguration.1.0.0](../reference-data/UnitOfMeasureConfiguration.1.0.0.md) | allOf | one |
 | Included by | [UnitQuantity.1.0.0](../reference-data/UnitQuantity.1.0.0.md) | allOf | one |
 | Included by | [VelocityAnalysisMethod.1.0.0](../reference-data/VelocityAnalysisMethod.1.0.0.md) | allOf | one |
 | Included by | [VelocityDirectionType.1.0.0](../reference-data/VelocityDirectionType.1.0.0.md) | allOf | one |

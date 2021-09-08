@@ -157,21 +157,23 @@ class ChangeReport(object):
     def __save_report(self):
         path = self.__get_change_report_path_with_date()
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding='utf-8') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(self.lines))
         path = self.get_change_report_path()
-        with open(path) as f:
+        with open(path, encoding=Constants.UTF8) as f:
             content = f.readlines()
         search_hdr = '# Snapshot {}'.format(self.last_upd)
-        search_lnk = 'Detailed report [{}](./{}/ChangeReport-{}.md).'.format(self.last_upd,
-                                                                             self.CHANGE_REPORTS_FOLDER,
-                                                                             self.last_upd)
+        search_lnk = 'Detailed report of changes _after_ ' \
+                     '[{}](./{}/ChangeReport-{}.md).'.format(self.last_upd,
+                                                             self.CHANGE_REPORTS_FOLDER,
+                                                             self.last_upd)
 
         for i, line in enumerate(content):
             if line.startswith(search_hdr) and i + 1 < len(content) and content[i + 1].startswith(search_lnk):
                 return  # we found a header already
-        content.extend(['\n', search_hdr + '\n', search_lnk + '\n'])  # add a header and link to the new change report
-        with open(path, "w", encoding='utf-8') as text_file:
+        content.extend(
+            ['\n', '\n', search_hdr + '\n', search_lnk + '\n'])  # add a header and link to the new change report
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines(''.join(content))
 
     def __load_schema_status(self) -> dict:

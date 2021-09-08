@@ -6,13 +6,13 @@
 # GenericWorkProduct 
 An auto-generated placeholder schema representing work-product group-type records in data loading/ingestion/creation manifests. Do not use this kind for actual records.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product--GenericWorkProduct:1.0.0`
-* Link to &rarr; [Authoring Schema GenericWorkProduct.1.0.0](../../Authoring/manifest/GenericWorkProduct.1.0.0.json)
-* Link to &rarr; [Generated Schema GenericWorkProduct.1.0.0](../../Generated/manifest/GenericWorkProduct.1.0.0.json)
-* Link to &rarr; [Example Record GenericWorkProduct.1.0.0](../../Examples/manifest/GenericWorkProduct.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema GenericWorkProduct.1.0.0.json](../../Authoring/manifest/GenericWorkProduct.1.0.0.json)
+* Link to &rarr; [Generated Schema GenericWorkProduct.1.0.0.json](../../Generated/manifest/GenericWorkProduct.1.0.0.json)
+* Link to &rarr; [Example Record GenericWorkProduct.1.0.0.json](../../Examples/manifest/GenericWorkProduct.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of GenericWorkProduct System Properties (Version 1.0.0)
+## 1. Table of GenericWorkProduct System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -39,11 +39,19 @@ An auto-generated placeholder schema representing work-product group-type record
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GenericWorkProduct Data Properties (Version 1.0.0)
+## 2. Table of GenericWorkProduct Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of GenericWorkProduct Data Properties, Section WorkProduct
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_WorkProduct_|_A collection of work product components such as might be produced by a business activity and which is delivered to the data platform for loading._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Components[]| |string|optional|Components|The SRN which identifies this OSDU Work Product Component resource.|<code>^(surrogate-key:.+&#124;[\w\-\.]+:work-product-component\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*)$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.IsExtendedLoad| |boolean|optional|Is Extended Load|A flag that indicates if the work product is undergoing an extended load.  It reflects the fact that the work product is in an early stage and may be updated before finalization.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

@@ -28,7 +28,7 @@ class "WorkProduct" <<work-product>>
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    class "CoordinateTransformation" <<reference-data>>
    "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
-   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations.TransformationID"
+   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations[].TransformationID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
@@ -46,11 +46,11 @@ class "WorkProduct" <<work-product>>
    "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
    "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
    class "work-product-component/AnyObject" <<work-product-component>>
-   "WorkProduct" --> "*" "work-product-component/AnyObject" : "Components"
+   "WorkProduct" --> "*" "work-product-component/AnyObject" : "Components[]"
    "WorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
    "WorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
    class "any-group-type/AnyObject" <<any-group-type>>
-   "WorkProduct" --> "*" "any-group-type/AnyObject" : "LineageAssertions.ID"
+   "WorkProduct" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

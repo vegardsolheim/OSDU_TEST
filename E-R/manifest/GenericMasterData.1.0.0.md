@@ -6,13 +6,13 @@
 # GenericMasterData 
 An auto-generated placeholder schema representing master-data group-type records in data loading/ingestion/creation manifests. Do not use this kind for actual records.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--GenericMasterData:1.0.0`
-* Link to &rarr; [Authoring Schema GenericMasterData.1.0.0](../../Authoring/manifest/GenericMasterData.1.0.0.json)
-* Link to &rarr; [Generated Schema GenericMasterData.1.0.0](../../Generated/manifest/GenericMasterData.1.0.0.json)
-* Link to &rarr; [Example Record GenericMasterData.1.0.0](../../Examples/manifest/GenericMasterData.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema GenericMasterData.1.0.0.json](../../Authoring/manifest/GenericMasterData.1.0.0.json)
+* Link to &rarr; [Generated Schema GenericMasterData.1.0.0.json](../../Generated/manifest/GenericMasterData.1.0.0.json)
+* Link to &rarr; [Example Record GenericMasterData.1.0.0.json](../../Examples/manifest/GenericMasterData.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of GenericMasterData System Properties (Version 1.0.0)
+## 1. Table of GenericMasterData System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -39,7 +39,7 @@ An auto-generated placeholder schema representing master-data group-type records
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of GenericMasterData Data Properties (Version 1.0.0)
+## 2. Table of GenericMasterData Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -52,7 +52,7 @@ An auto-generated placeholder schema representing master-data group-type records
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | MasterData | many (as array) |
+| Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | MasterData[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

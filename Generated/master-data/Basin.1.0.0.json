@@ -100,7 +100,8 @@
           "type": "object",
           "properties": {
             "BasinID": {
-              "description": "DEPRECATED: replaced by system property 'id'. A system generated unique identifier.",
+              "title": "External Basin Identifier",
+              "description": "Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the \"Source\" property should identify that source system.",
               "type": "string"
             },
             "BasinName": {
@@ -144,7 +145,8 @@
                 }
               ]
             }
-          }
+          },
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -152,7 +154,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }

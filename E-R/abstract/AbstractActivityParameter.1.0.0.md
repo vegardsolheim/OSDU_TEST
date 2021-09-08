@@ -7,8 +7,9 @@
 General parameter value used in one instance of activity.
 [Without inheritance, combined specializations.]
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractActivityParameter:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractActivityParameter.1.0.0](../../Authoring/abstract/AbstractActivityParameter.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractActivityParameter.1.0.0](../../Generated/abstract/AbstractActivityParameter.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractActivityParameter.1.0.0.xlsx](../../Proposals/abstract/AbstractActivityParameter.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractActivityParameter.1.0.0.json](../../Authoring/abstract/AbstractActivityParameter.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractActivityParameter.1.0.0.json](../../Generated/abstract/AbstractActivityParameter.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -39,9 +40,9 @@ General parameter value used in one instance of activity.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [AbstractProjectActivity.1.0.0](AbstractProjectActivity.1.0.0.md) | Parameters | many (as array) |
-| Included by | [AbstractWPCActivity.1.0.0](AbstractWPCActivity.1.0.0.md) | Parameters | many (as array) |
-| Included by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | Parameters.DefaultValue | many (as array) |
+| Included by | [AbstractProjectActivity.1.0.0](AbstractProjectActivity.1.0.0.md) | Parameters[] | many (as array) |
+| Included by | [AbstractWPCActivity.1.0.0](AbstractWPCActivity.1.0.0.md) | Parameters[] | many (as array) |
+| Included by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | Parameters[].DefaultValue | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

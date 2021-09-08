@@ -41,8 +41,6 @@
         "MaximumOuterDiameter",
         "DriftDiameter",
         "InnerDiameter",
-        "TubularComponentTubingGradeStrength",
-        "TubularComponentTubingStrength",
         "PilotHoleSize",
         "TubularComponentTopMD",
         "TubularComponentBaseMD",
@@ -59,6 +57,16 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:N:",
       "propertyNames": [
         "TubularComponentNominalWeight"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "Pa",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Pa\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Pa:",
+      "propertyNames": [
+        "TubularComponentTubingGradeStrength",
+        "TubularComponentTubingStrength"
       ]
     }
   ],

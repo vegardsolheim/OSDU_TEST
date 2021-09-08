@@ -6,8 +6,9 @@
 # AbstractProjectActivity [Status: Accepted]
 The activity abstraction for projects and surveys (master-data).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractProjectActivity:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractProjectActivity.1.0.0](../../Authoring/abstract/AbstractProjectActivity.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractProjectActivity.1.0.0](../../Generated/abstract/AbstractProjectActivity.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractProjectActivity.1.0.0.xlsx](../../Proposals/abstract/AbstractProjectActivity.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractProjectActivity.1.0.0.json](../../Authoring/abstract/AbstractProjectActivity.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractProjectActivity.1.0.0.json](../../Generated/abstract/AbstractProjectActivity.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

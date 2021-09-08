@@ -22,7 +22,7 @@ abstract class "AbstractCommonResources" <<abstract>>
    note top of "AbstractCommonResources" : Class evaluated\nin this E-R diagram
    class "OSDURegion" <<reference-data>>
    "AbstractCommonResources" --> "1" "OSDURegion" : "ResourceHomeRegionID"
-   "AbstractCommonResources" --> "*" "OSDURegion" : "ResourceHostRegionIDs"
+   "AbstractCommonResources" --> "*" "OSDURegion" : "ResourceHostRegionIDs[]"
    class "ResourceCurationStatus" <<reference-data>>
    "AbstractCommonResources" --> "1" "ResourceCurationStatus" : "ResourceCurationStatus"
    class "ResourceLifecycleStatus" <<reference-data>>

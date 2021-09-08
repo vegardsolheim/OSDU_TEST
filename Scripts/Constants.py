@@ -72,6 +72,7 @@ class Constants(object):
     NO_SYSTEM_PROPERTIES_GROUP_TYPES = ['abstract', 'manifest', 'data-collection']  # they are NOT group-types!
     GENERIC = 'Generic'
     REFERENCE_DATA_GROUP_TYPE = GROUP_TYPES[3]  # watch that reference-data stays
+    DATASET_DATA_GROUP_TYPE = GROUP_TYPES[5]  # watch that dataset stays
     TYPE_GROUP_TYPE = GROUP_TYPES[6]
     NESTED = GROUP_TYPES[7]  # watch that nested stays
     NESTED_ALL_OF = GROUP_TYPES[8]  # watch that nested stays
@@ -86,6 +87,7 @@ class Constants(object):
     DICTIONARY = 'osdu-spelling' + DICTIONARY_EXT
     DICTIONARY_NEW_WORDS_EXT = '.new' + DICTIONARY_EXT
     SPELLING_ERROR_REPORT = 'osdu-spelling-error-report.txt'
+    EXTENSION_PROPERTIES = 'ExtensionProperties'
     STRING_FORMATS = ['date-time', 'date', 'time', 'email', 'idn-email', 'hostname', 'idn-hostname', 'ipv4', 'ipv6',
                       'uri', 'uri-reference', 'iri', 'iri-reference', 'uri-template', 'json-pointer',
                       'relative-json-pointer', 'regex']
@@ -127,6 +129,9 @@ class Constants(object):
     DEFAULT_AUTHORITY = ['OSDU']
     DEFAULT_SRN_NAMESPACE = 'namespace'
     DEFAULT_KIND_AUTHORITY = 'osdu'
+    SYSTEM_PROPERTIES_KIND = 'schema-namespace:source-context:entity-type:0.0.0'
+    DATA_COLLECTION_KIND = '{}:{}:DataCollection'.format(DEFAULT_KIND_AUTHORITY, WKS)
+    MANIFEST_KIND = '{}:{}:Manifest'.format(DEFAULT_KIND_AUTHORITY, WKS)
     DATA_OWNERS_GROUP = '{{DATA_OWNERS_GROUP}}'
     DATA_VIEWERS_GROUP = '{{DATA_VIEWERS_GROUP}}'
     # JSON extension tags
@@ -321,3 +326,82 @@ class Constants(object):
                 formats.append('`{}`'.format(fmt))
             return ', '.join(formats)
         return ''
+
+    @staticmethod
+    def is_schema_a_reference_data_type(schema: dict) -> bool:
+        try:
+            for prp in schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF]:
+                if Constants.D_REF in prp and 'AbstractReferenceType' in prp[Constants.D_REF]:
+                    return True
+        except KeyError:
+            pass
+        return False
+
+    @staticmethod
+    def get_group_type(schema: dict) -> str:
+        try:
+            kind = schema[Constants.X_SCHEMA_SOURCE]
+            if Constants.SEPARATOR_UNESCAPED in kind.split(':')[2]:
+                group = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+                return group
+        except KeyError:
+            pass
+        return ''
+
+    @staticmethod
+    def get_kind(schema: dict) -> str:
+        try:
+            return schema[Constants.X_SCHEMA_SOURCE]
+        except KeyError:
+            pass
+        return ''
+
+    @staticmethod
+    def is_storage_kind(schema: dict) -> bool:
+        try:
+            group = Constants.get_group_type(schema)
+            if group != '':
+                return group not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES
+        except KeyError:
+            pass
+        return False
+
+    @staticmethod
+    def get_governance_model(schema: dict) -> str:
+        if Constants.is_schema_a_reference_data_type(schema):
+            try:
+                return schema.get(Constants.X_GOVERNANCE_MODEL, 'LOCAL')
+            except KeyError:
+                pass
+        return ''
+
+    @staticmethod
+    def get_governance_authorities(schema: dict) -> list:
+        try:
+            kind = Constants.get_kind(schema)
+            group = Constants.get_group_type(schema)
+            generic = '{}:{}:{}{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS, group,
+                                          Constants.SEPARATOR_UNESCAPED)
+            generic += Constants.get_generic_entity_name_for_group_type(group)
+            if Constants.is_storage_kind(schema) and not kind.startswith(generic):
+                return schema.get(Constants.X_GOVERNANCE_AUTHORITIES, Constants.DEFAULT_AUTHORITY)
+            elif kind.startswith(Constants.DATA_COLLECTION_KIND) or kind.startswith(Constants.MANIFEST_KIND):
+                return Constants.DEFAULT_AUTHORITY
+        except KeyError:
+            pass
+        return []
+
+    @staticmethod
+    def get_generic_entity_name_for_group_type(group: str) -> str:
+        generic = 'Generic'
+        for part in group.split('-'):
+            generic += part.title()
+        return generic
+
+    @staticmethod
+    def entity_name_from_entity_version(entity_version: str) -> str:
+        result = entity_version
+        parts = entity_version.split('.')
+        if len(parts) > 3:
+            result = '.'.join(parts[:-3])
+        return result

@@ -32,9 +32,9 @@
   "meta": [
     {
       "kind": "Unit",
-      "name": "TD[API]",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"TD[API]\",\"baseMeasurement\":{\"ancestry\":\"L2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:TD%5BAPI%5D:",
+      "name": "m2",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m2\",\"baseMeasurement\":{\"ancestry\":\"L2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m2:",
       "propertyNames": [
         "AreaCalculated",
         "AreaNominal"
@@ -189,6 +189,7 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
+    "ProjectID": "Example External Project Identifier",
     "ProjectName": "Example ProjectName",
     "Purpose": "Example Purpose",
     "ProjectBeginDate": "2020-02-13T09:13:15.55Z",

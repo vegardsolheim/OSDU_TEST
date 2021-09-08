@@ -6,8 +6,9 @@
 # AbstractVectorHeaderMapping [Status: Accepted]
 Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractVectorHeaderMapping:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractVectorHeaderMapping.1.0.0](../../Authoring/abstract/AbstractVectorHeaderMapping.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractVectorHeaderMapping.1.0.0](../../Generated/abstract/AbstractVectorHeaderMapping.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractVectorHeaderMapping.1.0.0.xlsx](../../Proposals/abstract/AbstractVectorHeaderMapping.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractVectorHeaderMapping.1.0.0.json](../../Authoring/abstract/AbstractVectorHeaderMapping.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractVectorHeaderMapping.1.0.0.json](../../Generated/abstract/AbstractVectorHeaderMapping.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -15,7 +16,7 @@ Array of objects which define the meaning and format of a tabular structure used
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|_VectorHeaderMapping[]_| |_object_|_optional_|_Vector Header Mapping_|_Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header. Fragment Description: Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_VectorHeaderMapping[]_| |_object_|_optional_|_Vector Header Mapping_|_Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |VectorHeaderMapping[].KeyName &rarr; [HeaderKeyName](../reference-data/HeaderKeyName.1.0.0.md)| |string|optional|Key Name|Relationship to a reference value for a name of a property header such as INLINE, CDPX.|<code>^[\w\-\.]+:reference-data\-\-HeaderKeyName:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HeaderKeyName](../reference-data/HeaderKeyName.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |VectorHeaderMapping[].WordFormat &rarr; [WordFormatType](../reference-data/WordFormatType.1.0.0.md)| |string|optional|Word Format|Relationship to a reference value for binary data types, such as INT, UINT, FLOAT, IBM_FLOAT, ASCII, EBCDIC.|<code>^[\w\-\.]+:reference-data\-\-WordFormatType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WordFormatType](../reference-data/WordFormatType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |VectorHeaderMapping[].WordWidth| |integer|optional|Word Width|Size of the word in bytes.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

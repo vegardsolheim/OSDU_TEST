@@ -8,13 +8,13 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ProspectType:1.0.0`
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Authoring Schema ProspectType.1.0.0](../../Authoring/reference-data/ProspectType.1.0.0.json)
-* Link to &rarr; [Generated Schema ProspectType.1.0.0](../../Generated/reference-data/ProspectType.1.0.0.json)
-* Link to &rarr; [Example Record ProspectType.1.0.0](../../Examples/reference-data/ProspectType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema ProspectType.1.0.0.json](../../Authoring/reference-data/ProspectType.1.0.0.json)
+* Link to &rarr; [Generated Schema ProspectType.1.0.0.json](../../Generated/reference-data/ProspectType.1.0.0.json)
+* Link to &rarr; [Example Record ProspectType.1.0.0.json](../../Examples/reference-data/ProspectType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ProspectType System Properties (Version 1.0.0)
+## 1. Table of ProspectType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ProspectType Data Properties (Version 1.0.0)
+## 2. Table of ProspectType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of ProspectType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -54,13 +62,21 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].EffectiveDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Effective Date Time|The date and time when an alias name becomes effective.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].TerminationDateTime|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Termination Date Time|The data and time when an alias name is no longer in effect.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|~~data.ID~~|~~[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)~~|~~string~~|~~optional~~|~~Id~~|~~DEPRECATED: replaced by system property 'id'. Previously: Surrogate key to uniquely identify an instance in a domain list.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+|data.ID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|External Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InactiveIndicator|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|boolean|optional|Inactive Indicator|By default reference values are considered as 'active'. An absent 'InactiveIndicator' property value means the reference value is in active use. When 'InactiveIndicator' is set true the reverence value is no longer in use and should no longer be offered as a choice.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Description|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Description|The text which describes a NAME TYPE in detail.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Code|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Code|The abbreviation or mnemonic for a reference type if defined. Example: WELL and WLBR.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|0|(No example)|
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of ProspectType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,33 +84,33 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 
 # Reference Values for ProspectType.1.0.0
 
+* Status: Published
+* Governance: LOCAL
 
-Status: Published
 
-
-|Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|
-|-----|-----|-----|-----|-----|-----|
-|Anticline|-|Reservoir is convex-upward sequence of porous rocks capped by a seal (impermeable rock).|Structural.Anticline|PPDM Members|-|
-|Backreef|-|Porous carbonate reservoir behind a reef margin.|Stratigraphic.Backreef|PPDM Members|-|
-|Beach|-|Reservoir is sand beach on a marine margin.|Stratigraphic.Beach|PPDM Members|-|
-|Channel|-|Reservoir is sand fill in a river channel.|Stratigraphic.Channel|PPDM Members|-|
-|Delta|Delta Sand|Reservoir is river deposits at the marine margin.|Stratigraphic.DeltaSand|PPDM Members|-|
-|Fault Imbricate|-|Porous reservoir capped by top seal and laterally truncated by sealing fault.|StructuralStratigraphic.FaultImbricate|PPDM Members|-|
-|Fault Plane|-|Reservoir is porous rock abutting a sealing fault or non-permeable rock across the fault.|Structural.FaultPlane|PPDM Members|-|
-|Hybrid Trap|-|Prospect involves more than one trapping constraint.|StructuralStratigraphic.Hybrid|PPDM Members|-|
-|Hydrodynamic Trap|-|Hydrocarbons trapped by a flowing aquifer in reservoir.|Unconventional.Hydrodynamic|PPDM Members|-|
-|Pinchout|-|Reservoir is porous sand tapering up dip into shale.|Stratigraphic.Pinchout|PPDM Members|-|
-|Pinnacle Reef|-|Isolated carbonate reef in marine shale.|Stratigraphic.PinnacleReef|PPDM Members|https://project.geo.msu.edu/geogmich/pinnacle_reefs_II.html|
-|Reef Margin|-|Carbonate reef margin with up dip and top seals of marine shale|Stratigraphic.ReefMargin|PPDM Members|-|
-|Reef|-|Porous carbonate reef|Stratigraphic.Reef|PPDM Members|-|
-|Salt Dome|-|Porous rocks deformed and sealed by a salt diapir moving upward through the strata.|Structural.SaltDome|PPDM Members|https://en.wikipedia.org/wiki/Petroleum_trap#Salt_dome_trap|
-|Sand Bar|-|Reservoir is sand bar deposited in a river.|Stratigraphic.SandBar|PPDM Members|-|
-|Shale|-|Hydrocarbon-bearing shale requiring specialized unconventional completion methods.|Unconventional.Shale|PPDM Members|-|
-|Stacked Pay|-|Multiple hydrocarbon reservoir zones in a thick vertical section.|Stratigraphic.StackedPay|PPDM Members|-|
-|Subsalt|-|Reservoir is tilted or deformed porous sediments beneath a salt layer.|Structural.Subsalt|PPDM Members|-|
-|Tight Sand|-|Very low porosity sand requiring specialized unconventional completion methods.|Unconventional.TightSand|PPDM Members|-|
-|Turbidite|Turbidite Sand|Reservoir is sand moved by gravity flow down the continental margin and deposited as a sand lens in the basin.|Stratigraphic.TurbiditeSand|PPDM Members|-|
-|Unconformity|-|Reservoir rock is overlain by non-porous sediments deposited after a major gap in the geological time record.|Stratigraphic.Unconformity|PPDM Members|https://en.wikipedia.org/wiki/Petroleum_trap#Stratigraphic_trap|
+|`id` with prefix `namespace:reference-data--ProspectType:`|Name|Description|Code|AttributionAuthority|Source|AttributionPublication|NameAlias[].AliasName|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Stratigraphic.Backreef|Backreef|Porous carbonate reservoir behind a reef margin.|Stratigraphic.Backreef|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Stratigraphic.Beach|Beach|Reservoir is sand beach on a marine margin.|Stratigraphic.Beach|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Stratigraphic.Channel|Channel|Reservoir is sand fill in a river channel.|Stratigraphic.Channel|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Stratigraphic.DeltaSand|Delta|Reservoir is river deposits at the marine margin.|Stratigraphic.DeltaSand|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|Delta Sand|
+|Stratigraphic.Pinchout|Pinchout|Reservoir is porous sand tapering up dip into shale.|Stratigraphic.Pinchout|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Stratigraphic.PinnacleReef|Pinnacle Reef|Isolated carbonate reef in marine shale.|Stratigraphic.PinnacleReef|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|https://project.geo.msu.edu/geogmich/pinnacle_reefs_II.html|None|
+|Stratigraphic.ReefMargin|Reef Margin|Carbonate reef margin with up dip and top seals of marine shale|Stratigraphic.ReefMargin|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Stratigraphic.Reef|Reef|Porous carbonate reef|Stratigraphic.Reef|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Stratigraphic.SandBar|Sand Bar|Reservoir is sand bar deposited in a river.|Stratigraphic.SandBar|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Stratigraphic.StackedPay|Stacked Pay|Multiple hydrocarbon reservoir zones in a thick vertical section.|Stratigraphic.StackedPay|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Stratigraphic.TurbiditeSand|Turbidite|Reservoir is sand moved by gravity flow down the continental margin and deposited as a sand lens in the basin.|Stratigraphic.TurbiditeSand|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|Turbidite Sand|
+|Stratigraphic.Unconformity|Unconformity|Reservoir rock is overlain by non-porous sediments deposited after a major gap in the geological time record.|Stratigraphic.Unconformity|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|https://en.wikipedia.org/wiki/Petroleum_trap#Stratigraphic_trap|None|
+|Structural.Anticline|Anticline|Reservoir is convex-upward sequence of porous rocks capped by a seal (impermeable rock).|Structural.Anticline|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Structural.FaultPlane|Fault Plane|Reservoir is porous rock abutting a sealing fault or non-permeable rock across the fault.|Structural.FaultPlane|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Structural.SaltDome|Salt Dome|Porous rocks deformed and sealed by a salt diapir moving upward through the strata.|Structural.SaltDome|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|https://en.wikipedia.org/wiki/Petroleum_trap#Salt_dome_trap|None|
+|Structural.Subsalt|Subsalt|Reservoir is tilted or deformed porous sediments beneath a salt layer.|Structural.Subsalt|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|StructuralStratigraphic.FaultImbricate|Fault Imbricate|Porous reservoir capped by top seal and laterally truncated by sealing fault.|StructuralStratigraphic.FaultImbricate|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|StructuralStratigraphic.Hybrid|Hybrid Trap|Prospect involves more than one trapping constraint.|StructuralStratigraphic.Hybrid|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Unconventional.Hydrodynamic|Hydrodynamic Trap|Hydrocarbons trapped by a flowing aquifer in reservoir.|Unconventional.Hydrodynamic|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Unconventional.Shale|Shale|Hydrocarbon-bearing shale requiring specialized unconventional completion methods.|Unconventional.Shale|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|Unconventional.TightSand|Tight Sand|Very low porosity sand requiring specialized unconventional completion methods.|Unconventional.TightSand|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
 
 
  
@@ -106,6 +122,7 @@ Status: Published
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md) | GeoTypeID | one |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | ProspectTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

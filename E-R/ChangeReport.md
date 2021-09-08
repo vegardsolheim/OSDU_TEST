@@ -8,7 +8,7 @@ Additional comments can be added after the link to the auto-generated
 change report.
 
 # Snapshot 2021-04-01 
-Detailed report [2021-04-01](./_ChangeReports/ChangeReport-2021-04-01.md).
+Detailed report of changes _after_ [2021-04-01](./_ChangeReports/ChangeReport-2021-04-01.md).
 1. Addressing schema change requests implied by 
    [ADR #16 Array of Objects support by Indexer](https://community.opengroup.org/osdu/platform/system/indexer-service/-/issues/16)
 1. Removed reference value records with duplicate ids.
@@ -21,15 +21,17 @@ Detailed report [2021-04-01](./_ChangeReports/ChangeReport-2021-04-01.md).
 
 
 # Snapshot 2021-04-29
-Detailed report [2021-04-29](./_ChangeReports/ChangeReport-2021-04-29.md).
-1. Added [`osdu:wks:work-product-component--WellLog:1.1.0`](../E-R/work-product-component/WellLog.1.1.0.md), 
+Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-2021-04-29.md).
+1. **WellLog** <br>
+   Added [`osdu:wks:work-product-component--WellLog:1.1.0`](../E-R/work-product-component/WellLog.1.1.0.md), 
    which enables WellLogs to support sampling other than measured depth.
-1. Added [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md), 
-   classifying the WellLog sampling type.
+   1. Added [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md), 
+      classifying the WellLog sampling type.
 1. Correcting the 
    [`osdu:wks:work-product-component--TubularUmbilical:1.0.0`](../E-R/work-product-component/TubularUmbilical.1.0.0.md) 
    review status to Accepted.
-1. Added [`osdu:wks:reference-data--PropertyType:1.0.0`](../E-R/reference-data/PropertyType.1.0.0.md) 
+1. **PWLS 3** <br>
+   Added [`osdu:wks:reference-data--PropertyType:1.0.0`](../E-R/reference-data/PropertyType.1.0.0.md) 
    representing the OPEN Energistics PWLS 3 property types. These reference data records are 
    identified by UUIDs. To increase usability
    via search, [`osdu:wks:AbstractPropertyType:1.0.0`](../E-R/abstract/AbstractPropertyType.1.0.0.md) 
@@ -43,11 +45,84 @@ Detailed report [2021-04-29](./_ChangeReports/ChangeReport-2021-04-29.md).
    1. [`osdu:wks:master-data--ActivityTemplate:1.0.0`](../E-R/master-data/ActivityTemplate.1.0.0.md) for workflows, and
    1. [`osdu:wks:master-data--ActivityTemplateArc:1.0.0`](../E-R/master-data/ActivityTemplateArc.1.0.0.md) to control
       the sequence of activity templates.
-1. **Helicopter Resources Coordination** <br>
-   This operator led initiative created the following new types:
-   1. [`osdu:wks:master-data--Heliport:1.0.0`](./master-data/Heliport.1.0.0.md) 
-      _A designated landing and take-off place for helicopters._
-   1. [`osdu:wks:work-product-component--HelicopterResourceSchedule:1.0.0`](./work-product-component/HelicopterResourceSchedule.1.0.0.md)
-      _Specification of a schedule that contains all that is required as a basis for execution, and that specifies start and end dates for component activities_
-   1. [`osdu:wks:work-product-component--ResourceScheduleActivity:1.0.0`](./work-product-component/ResourceScheduleActivity.1.0.0.md)|   
-      _According to ISO "Individual that is something happening or changing"_
+1. **WellboreTrajectory** <br>
+   Added [`osdu:wks:work-product-component--WellboreTrajectory:1.1.0`](../E-R/work-product-component/WellboreTrajectory.1.1.0.md)
+   to support better discoverability about what a trajectory can contribute. 
+   This is achieved by an additional array of `AvailableTrajectoryStationProperties`. 
+   <br>**User Story "Trajectory Ingestion and Enrichment"** with detailed instructions 
+   on how to use the system services to create spatially correct trajectories from raw data:
+   [Worked Example for WellboreTrajectory:1.1.0](../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md). <br>
+   The string property `SurveyToolTypeID` is changed to become a relationship 
+   to the reference values SurveyToolType populated by the _ISCWSA Set of Generic Tool Codes_. 
+   Here the supporting schemas in detail:
+   1. Schema fragment  [`osdu:wks:AbstractReferencePropertyType:1.0.0`](../E-R/abstract/AbstractReferencePropertyType.1.0.0.md)
+      supporting 'columnar' property descriptors, like:
+   1.  [`osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0`](../E-R/reference-data/TrajectoryStationPropertyType.1.0.0.md),
+       which is referred to by WellboreTrajectory's `data.AvailableTrajectoryStationProperties`
+   1. [`osdu:wks:reference-data--SurveyToolType:1.0.0`](../E-R/reference-data/SurveyToolType.1.0.0.md) 
+      holding the schema for SurveyToolType reference values.
+1. **master-data `XxxID` and reference-data `ID`** <br>
+   Updated title and description of the ID properties in master-data and reference-data group-types. These are 
+   intended to refer to _external IDs_ in e.g., in external master data management systems.
+1. ~~**Collection**~~ see PersistedCollection below<br>
+   1. ~~Added support for a generic collection entity, which can refer to any master-data, reference-data, work-product and/or
+      work-product-component group-type member. Collection is not to be confused with the transient 
+      [DataCollection](../E-R/data-collection/DataCollection.1.0.0.md). The new entity is documented here:
+      [`osdu:wks:master-data--Collection:1.0.0`](work-product-component/PersistedCollection.1.0.0.md).~~
+   1. ~~The collection purpose or intent is classified by a new reference value type
+      [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../E-R/reference-data/CollectionPurpose.1.0.0.md).~~
+1. **UnitOfMeasureConfiguration** <br>
+   A new LOCAL reference value type holding UnitOfMeasure and numeric presentation details - mainly for applications.
+   It allows defaulting, customizations and personalization (this is driven by application logic of course) and
+   a common persistence mechanism.        See
+   [`osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0`](../E-R/reference-data/UnitOfMeasureConfiguration.1.0.0.md).
+   
+
+# Snapshot 2021-07-29
+Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-2021-07-29.md).
+
+1. **Anonymous object fragments** 
+   1. The up to now anonymous object in the data `allOf` array is programmatically named `IndividualProperties` to assist 
+      the schema version validation. Objects will be identified via their `title` to perform matching and comparison for
+      schema validation.
+   1. Also added a `title` for Well and Wellbore's VerticalMeasurementID element.<br>
+   1. Also improved: the large table describing the `data` properties in the E-R markdown are split into sections by `allOf`
+      array members.
+2. **WellboreMarkerSet** <br>
+   Similar modernization as for WellLog;1.1.0 and WellboreTrajectory:1.1.0. The content for the 'bulk' data 
+   (e.g., in the CSV file) ws worked out earlier by Chris Hough and Daniel Perna, 
+   [see here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/wikis/Principles-for-Creating-OSDU-CSV-Templates#approved-templates):
+   1. Added [`osdu:wks:reference-data--MarkerPropertyType:1.0.0`](../E-R/reference-data/MarkerPropertyType.1.0.0.md)
+      to hold the well-known marker property types - or in context of CSV files column definitions. This type is based 
+      on [`osdu:wks:AbstractReferencePropertyType:1.0.0`](../E-R/abstract/AbstractReferencePropertyType.1.0.0.md).
+   1. Created [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../E-R/work-product-component/WellboreMarkerSet.1.1.0.md)
+      to add 
+      1. `data.AvailableMarkerProperties[]` The array of MarkerProperty definitions describing the available 
+         properties for this instance of WellboreMarkerSet
+      1. `data.Markers[].MarkerSubSeaVerticalDepth` The Marker's TVD converted to a Sub-Sea Vertical depth, i.e., 
+         below Mean Sea Level. Note that TVD values above MSL are negative. This is the same as true vertical 
+         depth referenced to the vertical CRS “MSL depth”.
+3. **PersistedCollection** <br>
+   Moved `master-data--Collection` (created earlier above) to the work-product-component group-type as 
+   `osdu:wks:work-product-component--PersistedCollection:1.0.0`.
+   1. Added support for a generic collection entity, which can refer to any master-data, reference-data, work-product and/or
+      work-product-component group-type member. PersistedCollection is not to be confused with the transient 
+      [DataCollection](../E-R/data-collection/DataCollection.1.0.0.md). The new entity is documented here:
+      [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](work-product-component/PersistedCollection.1.0.0.md).
+   2. The collection purpose or intent is classified by a new reference value type
+      [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../E-R/reference-data/CollectionPurpose.1.0.0.md).
+4. **Generic Geometry Datasets** <br>
+   In preparation of Generic Geometry Representations, we need content descriptions, which are specific enough 
+   to let consumers understand whether they can parse the data content or not.
+   1. [`osdu:wks:dataset--File.GeoJSON:1.0.0`](./dataset/File.GeoJSON.1.0.0.md) for WGS 84 vector geometries.
+   2. [`osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0`](./dataset/FileCollection.Esri.Shape.1.0.0.md) for 
+      shapefiles. Shapefiles can refer to any coordinate reference system (CRS) but not necessarily to a complete 
+      spatial reference allowing the geometry to be placed on the world map. The full CRS specification is provided 
+      in the dataset via the schema fragment 
+      [`osdu:wks:AbstractSpatialReference:1.0.0`](./abstract/AbstractSpatialReference.1.0.0.md)
+   3. Reference values for EncodingFormatType and SchemaFormatType are delivered in parallel.
+   4. For further details and examples, please refer to the [WorkedExamples](../Examples/WorkedExamples/GenericGeometries/README.md)
+5. **Governance Change** for `EncodingFormatType`, `SchemaFormatType` <br>
+   New reference values have been added to support generic geometries and images.
+   1. [`osdu:wks:reference-data--EncodingFormatType:1.0.0`](./reference-data/EncodingFormatType.1.0.0.md) changed from LOCAL to OPEN. 
+   2. [`osdu:wks:reference-data--SchemaFormatType:1.0.0`](./reference-data/SchemaFormatType.1.0.0.md) changed from LOCAL to OPEN.

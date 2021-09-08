@@ -50,13 +50,14 @@
         "TerminationDateTime": "2020-02-13T09:13:15.55Z"
       }
     ],
+    "ID": "Example External Identifier",
     "InactiveIndicator": true,
     "Description": "Example Description",
     "Code": "Example Code",
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
-    "UnitQuantityID": "namespace:reference-data--UnitQuantity:1:",
+    "UnitQuantityID": "namespace:reference-data--UnitQuantity:API%20neutron:",
     "UnitDimensionCode": "K",
     "IsBaseUnit": false,
     "UnitDimensionName": "thermodynamic temperature",

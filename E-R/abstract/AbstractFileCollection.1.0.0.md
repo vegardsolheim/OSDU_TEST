@@ -6,8 +6,9 @@
 # AbstractFileCollection [Status: Accepted]
 The schema fragment representing file collections.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFileCollection:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractFileCollection.1.0.0](../../Authoring/abstract/AbstractFileCollection.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractFileCollection.1.0.0](../../Generated/abstract/AbstractFileCollection.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractFileCollection.1.0.0.xlsx](../../Proposals/abstract/AbstractFileCollection.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractFileCollection.1.0.0.json](../../Authoring/abstract/AbstractFileCollection.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractFileCollection.1.0.0.json](../../Generated/abstract/AbstractFileCollection.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -40,6 +41,7 @@ The schema fragment representing file collections.
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Included by | [FileCollection.Bluware.OpenVDS.1.0.0](../dataset/FileCollection.Bluware.OpenVDS.1.0.0.md) | allOf | one |
+| Included by | [FileCollection.Esri.Shape.1.0.0](../dataset/FileCollection.Esri.Shape.1.0.0.md) | allOf | one |
 | Included by | [FileCollection.Generic.1.0.0](../dataset/FileCollection.Generic.1.0.0.md) | allOf | one |
 | Included by | [FileCollection.SEGY.1.0.0](../dataset/FileCollection.SEGY.1.0.0.md) | allOf | one |
 | Included by | [FileCollection.Slb.OpenZGY.1.0.0](../dataset/FileCollection.Slb.OpenZGY.1.0.0.md) | allOf | one |

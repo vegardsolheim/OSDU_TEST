@@ -7,13 +7,13 @@
 The generic type entity.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:type--Type:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Authoring Schema Type.1.0.0](../../Authoring/type/Type.1.0.0.json)
-* Link to &rarr; [Generated Schema Type.1.0.0](../../Generated/type/Type.1.0.0.json)
-* Link to &rarr; [Example Record Type.1.0.0](../../Examples/type/Type.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Authoring Schema Type.1.0.0.json](../../Authoring/type/Type.1.0.0.json)
+* Link to &rarr; [Generated Schema Type.1.0.0.json](../../Generated/type/Type.1.0.0.json)
+* Link to &rarr; [Example Record Type.1.0.0.json](../../Examples/type/Type.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of Type System Properties (Version 1.0.0)
+## 1. Table of Type System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -40,11 +40,20 @@ The generic type entity.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Type Data Properties (Version 1.0.0)
+## 2. Table of Type Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of Type Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Description| |string|optional|Concept Description|A detailed description of the concept represented by the type and, if necessary, with relationships to other concepts/types defined in the ecosystem.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Schema| |string|optional|JSON Schema|The JSON schema version.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|http://json-schema.org/draft-07/schema#|
 |data.NaturalKeys[]| |string|optional|Natural Keys|Identifies the natural keys if declared. The keys are identified via the dot notation; example: assume the ProjectName is the natural key for a SeismicAcquisitionSurvey then the natural key reference would be "[Data.ProjectName]".|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -54,6 +63,14 @@ The generic type entity.
 |data.IsReferenceValueType| |boolean|optional|Reference Value Type Flag|The flag indicating that this type is a reference value type.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GovernanceAuthorities[]| |string|optional|Governance Authorities|The Authorities governing the contents.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GovernanceModel| |enum string|optional|Governance for Reference Values|The style of governance (only relevant for IsReferenceValueType==true) - it can be FIXED (content must not be augmented), OPEN (additions and changes allowed) or LOCAL (content is exclusively governed by operator).|<code>FIXED&#124;OPEN&#124;LOCAL</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|FIXED|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of Type Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

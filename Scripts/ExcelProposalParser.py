@@ -2,7 +2,7 @@ import os
 import copy
 import json
 import openpyxl
-from typing import Union
+from typing import Union, Tuple
 
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
@@ -16,8 +16,7 @@ from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelati
 
 class ExcelProposalParser(object):
 
-    def __init__(self, spell_checker: OsduSpellChecker, parse_all=False, proposal_template=False):
-        self.do_template = proposal_template
+    def __init__(self, spell_checker: OsduSpellChecker, parse_all=False):
         self.spell = spell_checker
         self.parse_all = parse_all
         self.current_workbook = ''
@@ -329,9 +328,13 @@ class ExcelProposalParser(object):
             self.schema[Constants.PROPERTIES] = dict()
             return self.schema, self.schema[Constants.PROPERTIES]
         else:
-            all_of.append({
+            obj = {
                 Constants.TYPE: Constants.OBJECT,
-                Constants.PROPERTIES: {}})
+                Constants.PROPERTIES: {}
+            }
+            if sheet_group_type == 'abstract':
+                obj[Constants.TITLE] = self.pps.entity_type  # no anonymous objects for abstracts, please
+            all_of.append(obj)
             self.schema[Constants.ALL_OF] = all_of
             return self.schema[Constants.ALL_OF][-1], self.schema[Constants.ALL_OF][-1][Constants.PROPERTIES]
 
@@ -477,7 +480,7 @@ class ProposalRecord(object):
                     self.default = js.get(Constants.DEFAULT)
                     if self.pattern is not None or self.default is not None:  # only then change example
                         self.example = js.get(Constants.EXAMPLE)
-                    else:
+                    elif self.type != Constants.STRING:  # else if target is a string, leave it untouched as string
                         self.example = js
             except json.JSONDecodeError:
                 pass
@@ -533,7 +536,28 @@ class ProposalRecord(object):
             prp_dict[Constants.ITEMS] = {}
             self.create_pattern_or_dollar_ref(schema=prp_dict[Constants.ITEMS])
             if len(prp_dict[Constants.ITEMS]) == 0:
-                prp_dict[Constants.ITEMS] = {Constants.TYPE: self.format}
+                typ, item = self.__item_type_and_item_from_format(self.format)
+                if item is not None:
+                    prp_dict[Constants.ITEMS] = {Constants.TYPE: typ, Constants.ITEMS: item}
+                else:
+                    prp_dict[Constants.ITEMS] = {Constants.TYPE: self.format}
+
+    @staticmethod
+    def __item_type_and_item_from_format(format_str: str) -> Tuple[str, Union[dict, None]]:
+        # This supports nested array(array(type)) which is not supported by the Proposal workbooks yet.
+        if format_str in ProposalConstants.PRIMITIVES:
+            return format_str, None
+        elif format_str.startswith(Constants.ARRAY):
+            typ = Constants.ARRAY
+            item_typ = format_str[format_str.find("(")+1:format_str.rfind(")")]
+            item_typ, item_schema = ProposalRecord.__item_type_and_item_from_format(item_typ)
+            if item_schema is not None:
+                item = {Constants.TYPE: item_typ, Constants.ITEMS: item_schema}
+            else:
+                item = {Constants.TYPE: item_typ}
+            return typ, item
+        else:
+            return format_str, None
 
     def __add_nested_structure(self, excel_proposal_parser: ExcelProposalParser, prp_dict: dict, is_all_of=False):
         target = prp_dict
@@ -614,7 +638,7 @@ class ProposalRecord(object):
                 return
             elif typ != Constants.STRING:  # PersistableReference strings must stay string!
                 try:
-                    example = json.loads(self.example, encoding=Constants.UTF8)
+                    example = json.loads(self.example)
                 except Exception:
                     example = self.example  # keep unchanged
         prp_dict[Constants.EXAMPLE] = example

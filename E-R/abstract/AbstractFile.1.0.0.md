@@ -6,8 +6,9 @@
 # AbstractFile [Status: Accepted]
 The schema fragment representing single files
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFile:1.0.0`
-* Link to &rarr; [Authoring Schema AbstractFile.1.0.0](../../Authoring/abstract/AbstractFile.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractFile.1.0.0](../../Generated/abstract/AbstractFile.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractFile.1.0.0.xlsx](../../Proposals/abstract/AbstractFile.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema AbstractFile.1.0.0.json](../../Authoring/abstract/AbstractFile.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractFile.1.0.0.json](../../Generated/abstract/AbstractFile.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -39,6 +40,7 @@ The schema fragment representing single files
 |-----|-----|-----|-----|
 | Included by | [File.CompressedVectorHeaders.1.0.0](../dataset/File.CompressedVectorHeaders.1.0.0.md) | allOf | one |
 | Included by | [File.Generic.1.0.0](../dataset/File.Generic.1.0.0.md) | allOf | one |
+| Included by | [File.GeoJSON.1.0.0](../dataset/File.GeoJSON.1.0.0.md) | allOf | one |
 | Included by | [File.WITSML.1.0.0](../dataset/File.WITSML.1.0.0.md) | allOf | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
