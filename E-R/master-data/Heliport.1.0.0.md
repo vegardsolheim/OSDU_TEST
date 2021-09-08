@@ -11,6 +11,7 @@ A designated landing and take-off place for helicopters.
 * Link to &rarr; [Authoring Schema Heliport.1.0.0.json](../../Authoring/master-data/Heliport.1.0.0.json)
 * Link to &rarr; [Generated Schema Heliport.1.0.0.json](../../Generated/master-data/Heliport.1.0.0.json)
 * Link to &rarr; [Example Record Heliport.1.0.0.json](../../Examples/master-data/Heliport.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Worked Examples for Helicopter Resource Coordination](../../Examples/WorkedExamples/HelicopterResourceCoordination/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
