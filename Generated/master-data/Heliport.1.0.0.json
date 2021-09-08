@@ -108,7 +108,8 @@
               "description": "The ICAO code assigned to the heliport by the  International Civil Aviation Organization or pseudo code. \"ZZZZ\" is used for aerodromes, which have no ICAO code assigned. An example code for \"Statfjord A\" is \"ENSF\".",
               "example": "ENSF"
             }
-          }
+          },
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -116,7 +117,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }

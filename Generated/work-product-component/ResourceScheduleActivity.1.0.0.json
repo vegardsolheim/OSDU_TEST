@@ -180,7 +180,8 @@
               "x-osdu-frame-of-reference": "DateTime",
               "x-osdu-attribution-authority": "ISO 15926-13"
             }
-          }
+          },
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -188,7 +189,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }
