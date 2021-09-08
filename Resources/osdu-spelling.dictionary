@@ -1169,6 +1169,7 @@ bidimensional
 bif
 bimodal
 binset
+biostratigraphy
 biot
 bioturbation
 biotx
@@ -1874,6 +1875,7 @@ chr
 chra
 chrex
 chromiumnickel
+chronostratigraphy
 chrp
 chrs
 chsc
@@ -2612,6 +2614,7 @@ datapages
 dataq
 datasets
 datasource
+datatracker
 datn
 datumelevrec
 datumelevsrc
@@ -4000,6 +4003,8 @@ esps
 espstf
 esptim
 esra
+esri
+esrisites
 essp
 essr
 essz
@@ -5014,12 +5019,15 @@ geogcs
 geogmich
 geogram
 geogtran
+geojson
 geomag
 geomechanical
 geomechanics
 geomechnanics
 geoshare
+geosteering
 geostress
+geotiff
 gete
 gf
 gfbm
@@ -7806,6 +7814,7 @@ natn
 natrojarosite
 nauru
 naut
+navd
 navp
 navw
 nb
@@ -8312,6 +8321,7 @@ ofpres
 ofrac
 oftemp
 oga
+ogc
 ogp
 ohdi
 ohf
@@ -8440,6 +8450,7 @@ oufx
 oufy
 oufz
 ouguiya
+ouom
 oura
 outet
 outp
@@ -8535,6 +8546,7 @@ paqs
 paqsg
 paqsx
 paqt
+paraconformable
 parf
 parh
 parq
@@ -8638,6 +8650,7 @@ pdep
 pder
 pdev
 pdf
+pdfs
 pdgt
 pdia
 pdif
@@ -9291,6 +9304,7 @@ producibility
 producible
 prodvol
 prodvolsrc
+prognosed
 proj
 projcs
 pron
@@ -10069,6 +10083,7 @@ rancheria
 rankine
 rann
 rapres
+raster
 ratch
 ratdev
 ratebsmp
@@ -11685,6 +11700,8 @@ sh
 shalereg
 shaleres
 shaly
+shapefile
+shapefiles
 sharc
 shc
 shdr
@@ -11788,6 +11805,7 @@ sincl
 sinusoidal
 sisa
 sitc
+sitecore
 siv
 siw
 siwa
@@ -13304,10 +13322,12 @@ tvda
 tvdc
 tvde
 tvdepth
+tvdouom
 tvdsd
 tvdss
 tvdsurf
 tvdt
+tvduom
 tvdx
 tvfth
 tvol
@@ -13431,6 +13451,7 @@ ucsv
 ucve
 udep
 udi
+udp
 ueak
 uean
 ueav
@@ -13577,6 +13598,7 @@ uoff
 uohm
 uoil
 uoim
+uom
 uon
 upav
 upaz
@@ -14147,6 +14169,7 @@ whipstock
 whirldr
 whirldx
 whitehouse
+whitepapers
 whndx
 whp
 whsr
@@ -14159,6 +14182,7 @@ winv
 wireline
 wk
 wkao
+wks
 wkt
 wl
 wlen
@@ -14203,6 +14227,7 @@ wp
 wpal
 wpavel
 wpaveu
+wpc
 wpcit
 wpengine
 wpes
@@ -14486,6 +14511,7 @@ xxpat
 xxx
 xyai
 xyar
+xycrs
 xyscalar
 xyzb
 xz
