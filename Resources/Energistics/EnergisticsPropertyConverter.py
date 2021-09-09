@@ -566,12 +566,18 @@ class GeneratorOptions(object):
                             action='store_true', default=False)
         parser.add_argument('-p', help='PropertyType parsing (PWLS 3)',
                             action='store_true', default=False)
+        parser.add_argument('-uq', help='UnitQuantity V1 parsing and workbook generation',
+                            action='store_true', default=False)
+        parser.add_argument('-uom', help='UnitOfMeasure V1 parsing and workbook generation',
+                            action='store_true', default=False)
         parser.add_argument('-workbook', help='Transfer definitions to the workbook, default False.',
                             action='store_true', default=False)
         arguments = parser.parse_args()
         self.property_type = arguments.p
         self.families = arguments.f
         self.curve_type = arguments.c
+        self.unit_quantity = arguments.uq
+        self.unit_of_measure = arguments.uom
 
 
 if __name__ == '__main__':
@@ -583,3 +589,7 @@ if __name__ == '__main__':
         MainFamiliesAndFamilies(pc)
     if options.curve_type:
         LogCurvesConverter()
+    if options.unit_quantity:
+        print('Parsing EnergisticsUoM V1 to create UnitQuantity is not implemented yet.')
+    if options.unit_of_measure:
+        print('Parsing EnergisticsUoM V1 to create UnitOfMeasure is not implemented yet.')

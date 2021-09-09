@@ -1,0 +1,1350 @@
+{
+	"classMappingSet": {
+		"@version": "1.0",
+		"title": "Mapping from \"UnitMeasurement/Name\" values in the \"Open Spirit Unit Dictionary V3.0\" dictionary to \n\t\t\"quantityClass/name\" values in the \"Energistics Unit of Measure Dictionary V1.0\" dictionary.\n\t",
+		"originator": "Energistics",
+		"description": "This document asserts a mapping from one dictionary to another. \n\t\tThe mapping is between items which appear to have the same semantics (i.e., are aliases) or a \n\t\tsuperset of semantics. \n\t\tAll items in the \"from\" dictionary are listed. \n\t\tFor each \"from\" item, if no \"to\" item is listed then there does not appear to be a direct mapping. \n\t\tThis mapping is provided as an aid to migration and Energistics makes no guarantee of its accuracy. \n\t\tThe Open Spirit Unit V3.0 Dictionary was submitted to Energistics in October 2010. \n\t\tThe Open Spirit dictionary's \"UnitMeasurement/Name\" values generally represent a specialization of \n\t\tthe Energistics quantity classes. \n\t\tThis data is distributed under the Energistics License Agreement at http://www.energistics.org. \n\t\tUse of this file constitutes agreement with the Energistics License Agreement. \n\t\tCopyright (c) 2014 Energistics. \n\t\tAll rights reserved.\n\t",
+		"classMap": [
+			{
+				"mapsFrom": "area per area",
+				"mapsTo": "area per area"
+			},
+			{
+				"mapsFrom": "dimensionless",
+				"mapsTo": "dimensionless"
+			},
+			{
+				"mapsFrom": "force per force",
+				"mapsTo": "force per force"
+			},
+			{
+				"mapsFrom": "length per length",
+				"mapsTo": "length per length"
+			},
+			{
+				"mapsFrom": "mass concentration",
+				"mapsTo": "mass per mass"
+			},
+			{
+				"mapsFrom": "relative power",
+				"mapsTo": "power per power"
+			},
+			{
+				"mapsFrom": "relative time",
+				"mapsTo": "time per time"
+			},
+			{
+				"mapsFrom": "volume per volume",
+				"mapsTo": "volume per volume"
+			},
+			{
+				"mapsFrom": "pH",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "standard volume per volume",
+				"mapsTo": "volume per volume"
+			},
+			{
+				"mapsFrom": "volume per standard volume",
+				"mapsTo": "volume per volume"
+			},
+			{
+				"mapsFrom": "linear thermal expansion",
+				"mapsTo": "linear thermal expansion"
+			},
+			{
+				"mapsFrom": "volumetric thermal expansion",
+				"mapsTo": "volumetric thermal expansion"
+			},
+			{
+				"mapsFrom": "area per volume",
+				"mapsTo": "area per volume"
+			},
+			{
+				"mapsFrom": "per length",
+				"mapsTo": "reciprocal length"
+			},
+			{
+				"mapsFrom": "length per volume",
+				"mapsTo": "length per volume"
+			},
+			{
+				"mapsFrom": "per area",
+				"mapsTo": "reciprocal area"
+			},
+			{
+				"mapsFrom": "per volume",
+				"mapsTo": "reciprocal volume"
+			},
+			{
+				"mapsFrom": "per mass",
+				"mapsTo": "reciprocal mass"
+			},
+			{
+				"mapsFrom": "specific activity (of radioactivity)",
+				"mapsTo": "reciprocal (mass time)"
+			},
+			{
+				"mapsFrom": "volume per time per volume",
+				"mapsTo": "(volume per time) per volume"
+			},
+			{
+				"mapsFrom": "activity (of radioactivity)",
+				"mapsTo": "activity [of radioactivity]"
+			},
+			{
+				"mapsFrom": "frequency",
+				"mapsTo": "frequency"
+			},
+			{
+				"mapsFrom": "operations per time",
+				"mapsTo": "reciprocal time"
+			},
+			{
+				"mapsFrom": "plane angle",
+				"mapsTo": "plane angle"
+			},
+			{
+				"mapsFrom": "angle per length",
+				"mapsTo": "angle per length"
+			},
+			{
+				"mapsFrom": "angle per volume",
+				"mapsTo": "angle per volume"
+			},
+			{
+				"mapsFrom": "angle per time",
+				"mapsTo": "angular velocity"
+			},
+			{
+				"mapsFrom": "angular acceleration",
+				"mapsTo": "angular acceleration"
+			},
+			{
+				"mapsFrom": "delta temperature",
+				"mapsTo": "temperature interval"
+			},
+			{
+				"mapsFrom": "temperature per length",
+				"mapsTo": "temperature interval per length"
+			},
+			{
+				"mapsFrom": "temperature per time",
+				"mapsTo": "temperature interval per time"
+			},
+			{
+				"mapsFrom": "thermal resistance",
+				"mapsTo": "thermal resistance"
+			},
+			{
+				"mapsFrom": "thermal insulance",
+				"mapsTo": "thermal insulance"
+			},
+			{
+				"mapsFrom": "electric current",
+				"mapsTo": "electric current"
+			},
+			{
+				"mapsFrom": "magnetic field strength",
+				"mapsTo": "magnetic field strength"
+			},
+			{
+				"mapsFrom": "current density",
+				"mapsTo": "electric current density"
+			},
+			{
+				"mapsFrom": "reluctance",
+				"mapsTo": "reluctance"
+			},
+			{
+				"mapsFrom": "electric conductance",
+				"mapsTo": "electric conductance"
+			},
+			{
+				"mapsFrom": "conductivity",
+				"mapsTo": "electric conductivity"
+			},
+			{
+				"mapsFrom": "capacitance",
+				"mapsTo": "capacitance"
+			},
+			{
+				"mapsFrom": "permittivity",
+				"mapsTo": "permittivity"
+			},
+			{
+				"mapsFrom": "electromagnetic moment",
+				"mapsTo": "electromagnetic moment"
+			},
+			{
+				"mapsFrom": "electric dipole moment",
+				"mapsTo": "dipole moment"
+			},
+			{
+				"mapsFrom": "electric charge",
+				"mapsTo": "electric charge"
+			},
+			{
+				"mapsFrom": "electric polarization",
+				"mapsTo": "electric charge per area"
+			},
+			{
+				"mapsFrom": "charge density",
+				"mapsTo": "electric charge per volume"
+			},
+			{
+				"mapsFrom": "equivalent per volume",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "exposure (radioactivity)",
+				"mapsTo": "electric charge per mass"
+			},
+			{
+				"mapsFrom": "equivalent per mass",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "electrochemical equivalent",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "per electric potential",
+				"mapsTo": "reciprocal electric potential difference"
+			},
+			{
+				"mapsFrom": "luminous intensity",
+				"mapsTo": "luminous intensity"
+			},
+			{
+				"mapsFrom": "luminance",
+				"mapsTo": "luminance"
+			},
+			{
+				"mapsFrom": "luminous flux",
+				"mapsTo": "luminous flux"
+			},
+			{
+				"mapsFrom": "illuminance",
+				"mapsTo": "illuminance"
+			},
+			{
+				"mapsFrom": "quantity of light",
+				"mapsTo": "quantity of light"
+			},
+			{
+				"mapsFrom": "light exposure",
+				"mapsTo": "light exposure"
+			},
+			{
+				"mapsFrom": "luminous efficacy",
+				"mapsTo": "luminous efficacy"
+			},
+			{
+				"mapsFrom": "length",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "volume per area",
+				"mapsTo": "volume per area"
+			},
+			{
+				"mapsFrom": "standard volume per area",
+				"mapsTo": "volume per area"
+			},
+			{
+				"mapsFrom": "length per temperature",
+				"mapsTo": "length per temperature"
+			},
+			{
+				"mapsFrom": "volume per time per area",
+				"mapsTo": "(volume per time) per area"
+			},
+			{
+				"mapsFrom": "velocity",
+				"mapsTo": "length per time"
+			},
+			{
+				"mapsFrom": "acceleration linear",
+				"mapsTo": "linear acceleration"
+			},
+			{
+				"mapsFrom": "area",
+				"mapsTo": "area"
+			},
+			{
+				"mapsFrom": "permeability rock",
+				"mapsTo": "permeability rock"
+			},
+			{
+				"mapsFrom": "volume per length",
+				"mapsTo": "volume per length"
+			},
+			{
+				"mapsFrom": "specific heat capacity",
+				"mapsTo": "specific heat capacity"
+			},
+			{
+				"mapsFrom": "mass attenuation coefficient",
+				"mapsTo": "area per mass"
+			},
+			{
+				"mapsFrom": "cross section absorption",
+				"mapsTo": "area per amount of substance"
+			},
+			{
+				"mapsFrom": "volume per time per length",
+				"mapsTo": "(volume per time) per length"
+			},
+			{
+				"mapsFrom": "diffusion coefficient",
+				"mapsTo": "diffusion coefficient"
+			},
+			{
+				"mapsFrom": "kinematic viscosity",
+				"mapsTo": "kinematic viscosity"
+			},
+			{
+				"mapsFrom": "thermal diffusivity",
+				"mapsTo": "thermal diffusivity"
+			},
+			{
+				"mapsFrom": "absorbed dose",
+				"mapsTo": "absorbed dose"
+			},
+			{
+				"mapsFrom": "dose equivalent",
+				"mapsTo": "dose equivalent"
+			},
+			{
+				"mapsFrom": "specific energy",
+				"mapsTo": "energy per mass"
+			},
+			{
+				"mapsFrom": "dose equivalent rate",
+				"mapsTo": "(energy per mass) per time"
+			},
+			{
+				"mapsFrom": "moment of inertia",
+				"mapsTo": "moment of inertia"
+			},
+			{
+				"mapsFrom": "molar heat capacity",
+				"mapsTo": "molar heat capacity"
+			},
+			{
+				"mapsFrom": "heat capacity",
+				"mapsTo": "heat capacity"
+			},
+			{
+				"mapsFrom": "thermal conductance",
+				"mapsTo": "thermal conductance"
+			},
+			{
+				"mapsFrom": "permeance",
+				"mapsTo": "inductance"
+			},
+			{
+				"mapsFrom": "resistance",
+				"mapsTo": "electric resistance"
+			},
+			{
+				"mapsFrom": "magnetic flux",
+				"mapsTo": "magnetic flux"
+			},
+			{
+				"mapsFrom": "electric potential",
+				"mapsTo": "electric potential difference"
+			},
+			{
+				"mapsFrom": "chemical potential",
+				"mapsTo": "molar energy"
+			},
+			{
+				"mapsFrom": "radiant intensity",
+				"mapsTo": "radiant intensity"
+			},
+			{
+				"mapsFrom": "work",
+				"mapsTo": "energy"
+			},
+			{
+				"mapsFrom": "moment of force",
+				"mapsTo": "moment of force"
+			},
+			{
+				"mapsFrom": "heat flow rate",
+				"mapsTo": "heat flow rate"
+			},
+			{
+				"mapsFrom": "power",
+				"mapsTo": "power"
+			},
+			{
+				"mapsFrom": "permeability length",
+				"mapsTo": "permeability length"
+			},
+			{
+				"mapsFrom": "volume",
+				"mapsTo": "volume"
+			},
+			{
+				"mapsFrom": "standard volume",
+				"mapsTo": "volume"
+			},
+			{
+				"mapsFrom": "specific volume",
+				"mapsTo": "volume per mass"
+			},
+			{
+				"mapsFrom": "molar volume",
+				"mapsTo": "molar volume"
+			},
+			{
+				"mapsFrom": "volume flow rate",
+				"mapsTo": "volume per time"
+			},
+			{
+				"mapsFrom": "standard volume per time",
+				"mapsTo": "volume per time"
+			},
+			{
+				"mapsFrom": "volume per time per time",
+				"mapsTo": "(volume per time) per time"
+			},
+			{
+				"mapsFrom": "electrical resistivity",
+				"mapsTo": "electrical resistivity"
+			},
+			{
+				"mapsFrom": "magnetic dipole moment",
+				"mapsTo": "magnetic dipole moment"
+			},
+			{
+				"mapsFrom": "force area",
+				"mapsTo": "force area"
+			},
+			{
+				"mapsFrom": "unit productivity index",
+				"mapsTo": "(volume per time) per (pressure length)"
+			},
+			{
+				"mapsFrom": "mobility",
+				"mapsTo": "mobility"
+			},
+			{
+				"mapsFrom": "moment of section",
+				"mapsTo": "second moment of area"
+			},
+			{
+				"mapsFrom": "second moment of area",
+				"mapsTo": "second moment of area"
+			},
+			{
+				"mapsFrom": "volume length per time",
+				"mapsTo": "(volume per time) length"
+			},
+			{
+				"mapsFrom": "productivity index",
+				"mapsTo": "(volume per time) per pressure"
+			},
+			{
+				"mapsFrom": "specific productivity index",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "mass length",
+				"mapsTo": "mass length"
+			},
+			{
+				"mapsFrom": "energy length per time area temperature",
+				"mapsTo": "energy length per time area temperature"
+			},
+			{
+				"mapsFrom": "thermal conductivity",
+				"mapsTo": "thermal conductivity"
+			},
+			{
+				"mapsFrom": "magnetic permeability",
+				"mapsTo": "magnetic permeability"
+			},
+			{
+				"mapsFrom": "resistivity per length",
+				"mapsTo": "electric resistance per length"
+			},
+			{
+				"mapsFrom": "magnetic vector potential",
+				"mapsTo": "magnetic vector potential"
+			},
+			{
+				"mapsFrom": "electric field strength",
+				"mapsTo": "electric field strength"
+			},
+			{
+				"mapsFrom": "momentum",
+				"mapsTo": "momentum"
+			},
+			{
+				"mapsFrom": "energy length per area",
+				"mapsTo": "energy length per area"
+			},
+			{
+				"mapsFrom": "energy per length",
+				"mapsTo": "energy per length"
+			},
+			{
+				"mapsFrom": "force",
+				"mapsTo": "force"
+			},
+			{
+				"mapsFrom": "force length per length",
+				"mapsTo": "force length per length"
+			},
+			{
+				"mapsFrom": "isothermal compressibility",
+				"mapsTo": "isothermal compressibility"
+			},
+			{
+				"mapsFrom": "compressibility",
+				"mapsTo": "reciprocal pressure"
+			},
+			{
+				"mapsFrom": "mass",
+				"mapsTo": "mass"
+			},
+			{
+				"mapsFrom": "volumetric heat transfer coefficient",
+				"mapsTo": "volumetric heat transfer coefficient"
+			},
+			{
+				"mapsFrom": "heat transfer coefficient",
+				"mapsTo": "heat transfer coefficient"
+			},
+			{
+				"mapsFrom": "magnetic induction",
+				"mapsTo": "magnetic flux density"
+			},
+			{
+				"mapsFrom": "mass per length",
+				"mapsTo": "mass per length"
+			},
+			{
+				"mapsFrom": "surface density",
+				"mapsTo": "mass per area"
+			},
+			{
+				"mapsFrom": "mass per time per area",
+				"mapsTo": "(mass per time) per area"
+			},
+			{
+				"mapsFrom": "force per volume",
+				"mapsTo": "force per volume"
+			},
+			{
+				"mapsFrom": "density",
+				"mapsTo": "mass per volume"
+			},
+			{
+				"mapsFrom": "mass per volume per length",
+				"mapsTo": "(mass per volume) per length"
+			},
+			{
+				"mapsFrom": "pressure time per volume",
+				"mapsTo": "pressure time per volume"
+			},
+			{
+				"mapsFrom": "Darcy flow coefficient",
+				"mapsTo": "pressure per volume"
+			},
+			{
+				"mapsFrom": "nonDarcy flow coefficient",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "mass per time per length",
+				"mapsTo": "(mass per time) per length"
+			},
+			{
+				"mapsFrom": "dynamic viscosity",
+				"mapsTo": "dynamic viscosity"
+			},
+			{
+				"mapsFrom": "modulus of compression",
+				"mapsTo": "energy per volume"
+			},
+			{
+				"mapsFrom": "pressure",
+				"mapsTo": "pressure"
+			},
+			{
+				"mapsFrom": "power per volume",
+				"mapsTo": "power per volume"
+			},
+			{
+				"mapsFrom": "pressure per time",
+				"mapsTo": "pressure per time"
+			},
+			{
+				"mapsFrom": "radiance",
+				"mapsTo": "radiance"
+			},
+			{
+				"mapsFrom": "mass flow rate",
+				"mapsTo": "mass per time"
+			},
+			{
+				"mapsFrom": "energy per area",
+				"mapsTo": "energy per area"
+			},
+			{
+				"mapsFrom": "force per length",
+				"mapsTo": "force per length"
+			},
+			{
+				"mapsFrom": "irradiance",
+				"mapsTo": "power per area"
+			},
+			{
+				"mapsFrom": "pressure squared",
+				"mapsTo": "pressure squared"
+			},
+			{
+				"mapsFrom": "parachor",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "amount of substance",
+				"mapsTo": "amount of substance"
+			},
+			{
+				"mapsFrom": "mole per area",
+				"mapsTo": "amount of substance per area"
+			},
+			{
+				"mapsFrom": "mole per time per area",
+				"mapsTo": "(amount of substance per time) per area"
+			},
+			{
+				"mapsFrom": "concentration of B",
+				"mapsTo": "amount of substance per volume"
+			},
+			{
+				"mapsFrom": "mole per time",
+				"mapsTo": "amount of substance per time"
+			},
+			{
+				"mapsFrom": "gamma ray API unit",
+				"mapsTo": "API gamma ray"
+			},
+			{
+				"mapsFrom": "neutron API unit",
+				"mapsTo": "API neutron"
+			},
+			{
+				"mapsFrom": "attenuation",
+				"mapsTo": "attenuation per frequency interval"
+			},
+			{
+				"mapsFrom": "data transmission speed",
+				"mapsTo": "data transfer speed"
+			},
+			{
+				"mapsFrom": "digital storage",
+				"mapsTo": "digital storage"
+			},
+			{
+				"mapsFrom": "frequency interval",
+				"mapsTo": "frequency interval"
+			},
+			{
+				"mapsFrom": "level of power intensity",
+				"mapsTo": "logarithmic power ratio"
+			},
+			{
+				"mapsFrom": "attenuation per length",
+				"mapsTo": "logarithmic power ratio per length"
+			},
+			{
+				"mapsFrom": "potential difference per power drop",
+				"mapsTo": "potential difference per power drop"
+			},
+			{
+				"mapsFrom": "solid angle",
+				"mapsTo": "solid angle"
+			},
+			{
+				"mapsFrom": "time",
+				"mapsTo": "time"
+			},
+			{
+				"mapsFrom": "time per length",
+				"mapsTo": "time per length"
+			},
+			{
+				"mapsFrom": "time per volume",
+				"mapsTo": "time per volume"
+			},
+			{
+				"mapsFrom": "mass per energy",
+				"mapsTo": "mass per energy"
+			},
+			{
+				"mapsFrom": "per force",
+				"mapsTo": "reciprocal force"
+			},
+			{
+				"mapsFrom": "scale",
+				"mapsTo": "length per length"
+			},
+			{
+				"mapsFrom": "angular velocity",
+				"mapsTo": "angular velocity"
+			},
+			{
+				"mapsFrom": "rotational frequency",
+				"mapsTo": "angular velocity"
+			},
+			{
+				"mapsFrom": "magnetic potential difference",
+				"mapsTo": "electric current"
+			},
+			{
+				"mapsFrom": "magnetization",
+				"mapsTo": "magnetic field strength"
+			},
+			{
+				"mapsFrom": "admittance",
+				"mapsTo": "electric conductance"
+			},
+			{
+				"mapsFrom": "susceptance",
+				"mapsTo": "electric conductance"
+			},
+			{
+				"mapsFrom": "electric capacity",
+				"mapsTo": "electric charge"
+			},
+			{
+				"mapsFrom": "electric flux",
+				"mapsTo": "electric charge"
+			},
+			{
+				"mapsFrom": "luminous exitance",
+				"mapsTo": "illuminance"
+			},
+			{
+				"mapsFrom": "diameter",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "self inductance",
+				"mapsTo": "inductance"
+			},
+			{
+				"mapsFrom": "energy",
+				"mapsTo": "energy"
+			},
+			{
+				"mapsFrom": "torque",
+				"mapsTo": "moment of force"
+			},
+			{
+				"mapsFrom": "magnetic flux density",
+				"mapsTo": "magnetic flux density"
+			},
+			{
+				"mapsFrom": "acoustic impedance",
+				"mapsTo": "pressure time per volume"
+			},
+			{
+				"mapsFrom": "radiant energy",
+				"mapsTo": "power per area"
+			},
+			{
+				"mapsFrom": "interval transit time",
+				"mapsTo": "time per length"
+			},
+			{
+				"mapsFrom": "slowness",
+				"mapsTo": "time per length"
+			},
+			{
+				"mapsFrom": "amplitude",
+				"mapsTo": "dimensionless"
+			},
+			{
+				"mapsFrom": "bels per octave",
+				"mapsTo": "attenuation per frequency interval"
+			},
+			{
+				"mapsFrom": "concentration mass per mass",
+				"mapsTo": "mass per mass"
+			},
+			{
+				"mapsFrom": "concentration volume per volume",
+				"mapsTo": "volume per volume"
+			},
+			{
+				"mapsFrom": "cooling duty",
+				"mapsTo": "power per power"
+			},
+			{
+				"mapsFrom": "decibel per octave",
+				"mapsTo": "attenuation per frequency interval"
+			},
+			{
+				"mapsFrom": "factor",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "index",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "logical",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "moh scale hardness",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "molecular weight",
+				"mapsTo": "mass per mass"
+			},
+			{
+				"mapsFrom": "node identifier",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "porosity",
+				"mapsTo": "volume per volume"
+			},
+			{
+				"mapsFrom": "probability",
+				"mapsTo": "dimensionless"
+			},
+			{
+				"mapsFrom": "ratio",
+				"mapsTo": "dimensionless"
+			},
+			{
+				"mapsFrom": "real 0 to 1",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "real gt 0",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "relative length",
+				"mapsTo": "length per length"
+			},
+			{
+				"mapsFrom": "relative permeability",
+				"mapsTo": "area per area"
+			},
+			{
+				"mapsFrom": "saturation",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "std volume per volume",
+				"mapsTo": "volume per volume"
+			},
+			{
+				"mapsFrom": "std volume ratio",
+				"mapsTo": "volume per volume"
+			},
+			{
+				"mapsFrom": "tortuosity",
+				"mapsTo": "length per length"
+			},
+			{
+				"mapsFrom": "volume per std volume",
+				"mapsTo": "volume per volume"
+			},
+			{
+				"mapsFrom": "whole number",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "world to local",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "equivalent",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "attenuation per distance",
+				"mapsTo": "logarithmic power ratio per length"
+			},
+			{
+				"mapsFrom": "capture unit",
+				"mapsTo": "area per volume"
+			},
+			{
+				"mapsFrom": "resolution",
+				"mapsTo": "reciprocal length"
+			},
+			{
+				"mapsFrom": "volume fraction per length",
+				"mapsTo": "reciprocal length"
+			},
+			{
+				"mapsFrom": "wavenumber",
+				"mapsTo": "reciprocal length"
+			},
+			{
+				"mapsFrom": "fuel mileage",
+				"mapsTo": "length per volume"
+			},
+			{
+				"mapsFrom": "exchange capacity",
+				"mapsTo": ""
+			},
+			{
+				"mapsFrom": "count rate",
+				"mapsTo": "reciprocal time"
+			},
+			{
+				"mapsFrom": "shear rate",
+				"mapsTo": "reciprocal time"
+			},
+			{
+				"mapsFrom": "curvature",
+				"mapsTo": "angle per length"
+			},
+			{
+				"mapsFrom": "acceleration rotational",
+				"mapsTo": "angular acceleration"
+			},
+			{
+				"mapsFrom": "current density linear",
+				"mapsTo": "magnetic field strength"
+			},
+			{
+				"mapsFrom": "conductance",
+				"mapsTo": "electric conductance"
+			},
+			{
+				"mapsFrom": "modulus of admittance",
+				"mapsTo": "electric conductance"
+			},
+			{
+				"mapsFrom": "magnetic moment",
+				"mapsTo": "electromagnetic moment"
+			},
+			{
+				"mapsFrom": "flux of displacement",
+				"mapsTo": "electric charge"
+			},
+			{
+				"mapsFrom": "quantity of electricity",
+				"mapsTo": "electric charge"
+			},
+			{
+				"mapsFrom": "displacement",
+				"mapsTo": "electric charge per area"
+			},
+			{
+				"mapsFrom": "volume density of charge",
+				"mapsTo": "electric charge per area"
+			},
+			{
+				"mapsFrom": "surface density of charge",
+				"mapsTo": "electric charge per volume"
+			},
+			{
+				"mapsFrom": "illumination",
+				"mapsTo": "illuminance"
+			},
+			{
+				"mapsFrom": "temperature",
+				"mapsTo": "thermodynamic temperature"
+			},
+			{
+				"mapsFrom": "length chSe",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "length chSe only",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "length earth surface",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "length ftCla only",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "length ftMA only",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "length ftUS only",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "length horizontal",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "length km only",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "length lkCla only",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "length metres only",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "length mGer only",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "length midrange",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "length shortrange",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "length tube diameter",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "length vertical",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "length ydIm only",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "length ydInd only",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "length ydSe only",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "wave length",
+				"mapsTo": "length"
+			},
+			{
+				"mapsFrom": "corrosion rate",
+				"mapsTo": "length per time"
+			},
+			{
+				"mapsFrom": "flow rate per area volume basis",
+				"mapsTo": "(volume per time) per area"
+			},
+			{
+				"mapsFrom": "slow velocity",
+				"mapsTo": "length per time"
+			},
+			{
+				"mapsFrom": "area earth surface",
+				"mapsTo": "area"
+			},
+			{
+				"mapsFrom": "fuel consumption",
+				"mapsTo": "volume per length"
+			},
+			{
+				"mapsFrom": "permeability",
+				"mapsTo": "permeability rock"
+			},
+			{
+				"mapsFrom": "pipeline capacity",
+				"mapsTo": "volume per length"
+			},
+			{
+				"mapsFrom": "specific entropy",
+				"mapsTo": "specific heat capacity"
+			},
+			{
+				"mapsFrom": "diffusivity",
+				"mapsTo": "thermal diffusivity"
+			},
+			{
+				"mapsFrom": "flow rate per length volume basis",
+				"mapsTo": "(volume per time) per length"
+			},
+			{
+				"mapsFrom": "viscosity kinematic",
+				"mapsTo": "kinematic viscosity"
+			},
+			{
+				"mapsFrom": "calorific value mass basis",
+				"mapsTo": "energy per mass"
+			},
+			{
+				"mapsFrom": "latent heat",
+				"mapsTo": "energy per mass"
+			},
+			{
+				"mapsFrom": "mutual inductance",
+				"mapsTo": "inductance"
+			},
+			{
+				"mapsFrom": "electric impedance",
+				"mapsTo": "electric resistance"
+			},
+			{
+				"mapsFrom": "modulus of impedance",
+				"mapsTo": "electric resistance"
+			},
+			{
+				"mapsFrom": "reactance",
+				"mapsTo": "electric resistance"
+			},
+			{
+				"mapsFrom": "electrical potential",
+				"mapsTo": "electric potential difference"
+			},
+			{
+				"mapsFrom": "electromotive force",
+				"mapsTo": "electric potential difference"
+			},
+			{
+				"mapsFrom": "acoustical energy",
+				"mapsTo": "energy"
+			},
+			{
+				"mapsFrom": "atomic energy",
+				"mapsTo": "energy"
+			},
+			{
+				"mapsFrom": "impact energy",
+				"mapsTo": "energy"
+			},
+			{
+				"mapsFrom": "acoustical power",
+				"mapsTo": "power"
+			},
+			{
+				"mapsFrom": "radiant flux",
+				"mapsTo": "power"
+			},
+			{
+				"mapsFrom": "radiant power",
+				"mapsTo": "power"
+			},
+			{
+				"mapsFrom": "section modulus",
+				"mapsTo": "volume"
+			},
+			{
+				"mapsFrom": "std volume gas",
+				"mapsTo": "volume"
+			},
+			{
+				"mapsFrom": "std volume liquid",
+				"mapsTo": "volume"
+			},
+			{
+				"mapsFrom": "specific volume clay yield",
+				"mapsTo": "volume per mass"
+			},
+			{
+				"mapsFrom": "specific volume mass gas",
+				"mapsTo": "volume per mass"
+			},
+			{
+				"mapsFrom": "specific volume mass liquid",
+				"mapsTo": "volume per mass"
+			},
+			{
+				"mapsFrom": "volume per mass",
+				"mapsTo": "volume per mass"
+			},
+			{
+				"mapsFrom": "yield",
+				"mapsTo": "volume per mass"
+			},
+			{
+				"mapsFrom": "flow rate volume basis",
+				"mapsTo": "volume per time"
+			},
+			{
+				"mapsFrom": "std volume gas rate",
+				"mapsTo": "volume per time"
+			},
+			{
+				"mapsFrom": "std volume liquid rate",
+				"mapsTo": "volume per time"
+			},
+			{
+				"mapsFrom": "bending moment per length",
+				"mapsTo": "force length per length"
+			},
+			{
+				"mapsFrom": "work per length",
+				"mapsTo": "energy per length"
+			},
+			{
+				"mapsFrom": "std volume per area",
+				"mapsTo": "volume per area"
+			},
+			{
+				"mapsFrom": "magnetic polarization",
+				"mapsTo": "magnetic flux density"
+			},
+			{
+				"mapsFrom": "mass per area",
+				"mapsTo": "mass per area"
+			},
+			{
+				"mapsFrom": "flow rate per area mass basis",
+				"mapsTo": "(mass per time) per area"
+			},
+			{
+				"mapsFrom": "pressure drop",
+				"mapsTo": "force per volume"
+			},
+			{
+				"mapsFrom": "pressure gradient",
+				"mapsTo": "force per volume"
+			},
+			{
+				"mapsFrom": "concentration mass per volume",
+				"mapsTo": "mass per volume"
+			},
+			{
+				"mapsFrom": "density gas",
+				"mapsTo": "mass per volume"
+			},
+			{
+				"mapsFrom": "density liquid",
+				"mapsTo": "mass per volume"
+			},
+			{
+				"mapsFrom": "density solid",
+				"mapsTo": "mass per volume"
+			},
+			{
+				"mapsFrom": "density gradient",
+				"mapsTo": "(mass per volume) per length"
+			},
+			{
+				"mapsFrom": "flow rate per length mass basis",
+				"mapsTo": "(mass per time) per length"
+			},
+			{
+				"mapsFrom": "calorific value gas volume",
+				"mapsTo": "energy per volume"
+			},
+			{
+				"mapsFrom": "calorific value solid liquid vol",
+				"mapsTo": "energy per volume"
+			},
+			{
+				"mapsFrom": "draft",
+				"mapsTo": "pressure"
+			},
+			{
+				"mapsFrom": "elastic modulus",
+				"mapsTo": "pressure"
+			},
+			{
+				"mapsFrom": "fluid stress",
+				"mapsTo": "pressure"
+			},
+			{
+				"mapsFrom": "sound pressure",
+				"mapsTo": "pressure"
+			},
+			{
+				"mapsFrom": "stress",
+				"mapsTo": "pressure"
+			},
+			{
+				"mapsFrom": "heat generation unit",
+				"mapsTo": "power per volume"
+			},
+			{
+				"mapsFrom": "heat release rate",
+				"mapsTo": "power per volume"
+			},
+			{
+				"mapsFrom": "pseudopressure",
+				"mapsTo": "pressure per time"
+			},
+			{
+				"mapsFrom": "flow rate mass basis",
+				"mapsTo": "mass per time"
+			},
+			{
+				"mapsFrom": "specific impact energy",
+				"mapsTo": "energy per area"
+			},
+			{
+				"mapsFrom": "surface energy",
+				"mapsTo": "energy per area"
+			},
+			{
+				"mapsFrom": "surface tension",
+				"mapsTo": "force per length"
+			},
+			{
+				"mapsFrom": "acoustical intensity",
+				"mapsTo": "power per area"
+			},
+			{
+				"mapsFrom": "heat flow unit",
+				"mapsTo": "power per area"
+			},
+			{
+				"mapsFrom": "heat flux",
+				"mapsTo": "power per area"
+			},
+			{
+				"mapsFrom": "power per area",
+				"mapsTo": "power per area"
+			},
+			{
+				"mapsFrom": "concentration mole per volume",
+				"mapsTo": "amount of substance per volume"
+			},
+			{
+				"mapsFrom": "elapsed time",
+				"mapsTo": "time"
+			},
+			{
+				"mapsFrom": "seismic time",
+				"mapsTo": "time"
+			},
+			{
+				"mapsFrom": "time geologic",
+				"mapsTo": "time"
+			},
+			{
+				"mapsFrom": "time millisecond",
+				"mapsTo": "time"
+			},
+			{
+				"mapsFrom": "time second",
+				"mapsTo": "time"
+			},
+			{
+				"mapsFrom": "time scale",
+				"mapsTo": "time per length"
+			},
+			{
+				"mapsFrom": "turbulence coefficient",
+				"mapsTo": "time per volume"
+			}
+		]
+	}
+}
