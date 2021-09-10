@@ -22,10 +22,10 @@
       },
       "data": {
         "Name": "Primary",
+        "Description": "The process of placing a cement sheath around a casing or\u00a0liner\u00a0string.",
         "AttributionAuthority": "WITSML",
-        "ID": "Primary",
         "Code": "Primary",
-        "Source": "Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA ec908293."
+        "Source": "Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3ace709c."
       }
     },
     {
@@ -49,10 +49,10 @@
       },
       "data": {
         "Name": "Plug",
+        "Description": "The process of placing a cement plug in a wellbore",
         "AttributionAuthority": "WITSML",
-        "ID": "Plug",
         "Code": "Plug",
-        "Source": "Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA ec908293."
+        "Source": "Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3ace709c."
       }
     },
     {
@@ -76,10 +76,10 @@
       },
       "data": {
         "Name": "Squeeze",
+        "Description": "A remedial cementing operation designed to force cement into leak paths in wellbore tubulars. ",
         "AttributionAuthority": "WITSML",
-        "ID": "Squeeze",
         "Code": "Squeeze",
-        "Source": "Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA ec908293."
+        "Source": "Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3ace709c."
       }
     },
     {
@@ -103,10 +103,10 @@
       },
       "data": {
         "Name": "Unknown",
+        "Description": "Unknown",
         "AttributionAuthority": "WITSML",
-        "ID": "Unknown",
         "Code": "Unknown",
-        "Source": "Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA ec908293."
+        "Source": "Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3ace709c."
       }
     }
   ]

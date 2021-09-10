@@ -22,10 +22,10 @@
       },
       "data": {
         "Name": "Measured",
+        "Description": "The measured value of the property",
         "AttributionAuthority": "OSDU",
-        "ID": "Measured",
         "Code": "Measured",
-        "Source": "Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf."
+        "Source": "Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c."
       }
     },
     {
@@ -49,10 +49,10 @@
       },
       "data": {
         "Name": "Minimum",
+        "Description": "The minimum value of the property measured over the period of time or depth",
         "AttributionAuthority": "OSDU",
-        "ID": "Minimum",
         "Code": "Minimum",
-        "Source": "Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf."
+        "Source": "Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c."
       }
     },
     {
@@ -76,10 +76,10 @@
       },
       "data": {
         "Name": "Maximum",
+        "Description": "The maximum value of the property measured over the period of time or depth",
         "AttributionAuthority": "OSDU",
-        "ID": "Maximum",
         "Code": "Maximum",
-        "Source": "Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf."
+        "Source": "Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c."
       }
     },
     {
@@ -103,10 +103,10 @@
       },
       "data": {
         "Name": "Average",
+        "Description": "The average value of the property measured over the period of time or depth",
         "AttributionAuthority": "OSDU",
-        "ID": "Average",
         "Code": "Average",
-        "Source": "Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf."
+        "Source": "Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c."
       }
     },
     {
@@ -130,10 +130,10 @@
       },
       "data": {
         "Name": "Estimated",
+        "Description": "The estimated value of the property",
         "AttributionAuthority": "OSDU",
-        "ID": "Estimated",
         "Code": "Estimated",
-        "Source": "Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf."
+        "Source": "Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c."
       }
     }
   ]
