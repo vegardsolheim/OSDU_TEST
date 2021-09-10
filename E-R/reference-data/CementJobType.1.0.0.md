@@ -98,12 +98,12 @@ A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown
 * Governance: OPEN
 
 
-|`id` with prefix `namespace:reference-data--CementJobType:`|Name|AttributionAuthority|ID|Code|Source|
+|`id` with prefix `namespace:reference-data--CementJobType:`|Name|Description|AttributionAuthority|Code|Source|
 |-----|-----|-----|-----|-----|-----|
-|Plug|Plug|WITSML|Plug|Plug|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA ec908293.|
-|Primary|Primary|WITSML|Primary|Primary|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA ec908293.|
-|Squeeze|Squeeze|WITSML|Squeeze|Squeeze|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA ec908293.|
-|Unknown|Unknown|WITSML|Unknown|Unknown|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA ec908293.|
+|Plug|Plug|The process of placing a cement plug in a wellbore|WITSML|Plug|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3ace709c.|
+|Primary|Primary|The process of placing a cement sheath around a casing or liner string.|WITSML|Primary|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3ace709c.|
+|Squeeze|Squeeze|A remedial cementing operation designed to force cement into leak paths in wellbore tubulars. |WITSML|Squeeze|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3ace709c.|
+|Unknown|Unknown|Unknown|WITSML|Unknown|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3ace709c.|
 
 
  

@@ -98,13 +98,13 @@ Reference list of facet names, includes items such as such as  Minimum, Maximum 
 * Governance: OPEN
 
 
-|`id` with prefix `namespace:reference-data--FluidPropertyFacetName:`|Name|AttributionAuthority|ID|Code|Source|
+|`id` with prefix `namespace:reference-data--FluidPropertyFacetName:`|Name|Description|AttributionAuthority|Code|Source|
 |-----|-----|-----|-----|-----|-----|
-|Average|Average|OSDU|Average|Average|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf.|
-|Estimated|Estimated|OSDU|Estimated|Estimated|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf.|
-|Maximum|Maximum|OSDU|Maximum|Maximum|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf.|
-|Measured|Measured|OSDU|Measured|Measured|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf.|
-|Minimum|Minimum|OSDU|Minimum|Minimum|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 54141ddf.|
+|Average|Average|The average value of the property measured over the period of time or depth|OSDU|Average|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c.|
+|Estimated|Estimated|The estimated value of the property|OSDU|Estimated|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c.|
+|Maximum|Maximum|The maximum value of the property measured over the period of time or depth|OSDU|Maximum|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c.|
+|Measured|Measured|The measured value of the property|OSDU|Measured|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c.|
+|Minimum|Minimum|The minimum value of the property measured over the period of time or depth|OSDU|Minimum|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c.|
 
 
  
