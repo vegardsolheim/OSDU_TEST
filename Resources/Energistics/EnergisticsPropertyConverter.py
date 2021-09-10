@@ -4,8 +4,34 @@ import json
 from openpyxl.worksheet.worksheet import Worksheet
 from openpyxl.utils.cell import coordinate_from_string
 import urllib
+import math
 from typing import Tuple
 import argparse
+
+
+class GeneratorOptions(object):
+    def __init__(self):
+        parser = argparse.ArgumentParser(
+            description="Convert Energistics resources into OSDU reference-value workbooks.")
+        parser.add_argument('-c',
+                            help='LogCurveType parsing (PWLS 3), default false',
+                            action='store_true', default=False)
+        parser.add_argument('-f', help='MainFamilies and Families',
+                            action='store_true', default=False)
+        parser.add_argument('-p', help='PropertyType parsing (PWLS 3)',
+                            action='store_true', default=False)
+        parser.add_argument('-uq', help='UnitQuantity V1 parsing and workbook generation',
+                            action='store_true', default=False)
+        parser.add_argument('-uom', help='UnitOfMeasure V1 parsing and workbook generation',
+                            action='store_true', default=False)
+        parser.add_argument('-workbook', help='Transfer definitions to the workbook, default False.',
+                            action='store_true', default=False)
+        arguments = parser.parse_args()
+        self.property_type = arguments.p
+        self.families = arguments.f
+        self.curve_type = arguments.c
+        self.unit_quantity = arguments.uq
+        self.unit_of_measure = arguments.uom
 
 
 class LogCurvesConverter(object):
@@ -125,13 +151,13 @@ class EnergisticsPropertyConverter(object):
                'direction', 'remarks', 'response equation', 'source']
 
     def __init__(self):
-        self.unit_quantities_not_found = dict()
-        self.unit_quantity_look_up = UnitQuantity().unit_quantities
+        self.unit_quantities_not_found = {}
+        self.unit_quantity_look_up = UnitQuantityFromManifest().unit_quantities
         self.ws_property = self.read_properties()
         self.title = self.ws_property.cell(row=1, column=1).value
-        self.uom = UnitOfMeasure()
+        self.uom = EnergisticsUoM()
         self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
-        self.properties_catalog = dict()
+        self.properties_catalog = {}
         self.__augment_properties_catalog()
         self.__unitless_treatment()
         self.__add_aliases()
@@ -311,7 +337,7 @@ class ReferenceDataWorkBook(object):
 
     @staticmethod
     def __get_workbook_look_up(ws: Worksheet) -> dict:
-        look_up = dict()
+        look_up = {}
         for row in ws.rows:
             for cell in row:
                 if cell.value is not None:
@@ -322,13 +348,13 @@ class ReferenceDataWorkBook(object):
         return look_up
 
 
-class UnitQuantity(object):
+class UnitQuantityFromManifest(object):
     def __init__(self):
         file_path = os.path.abspath(__file__)
         root = os.path.dirname(os.path.dirname(os.path.dirname(file_path)))
         path = os.path.join(root, 'Manifests', 'reference-data', 'OPEN', 'UnitQuantity.1.0.0.json')
         manifest = Utility.load_json(path)
-        self.unit_quantities = dict()
+        self.unit_quantities = {}
         for uq in manifest.get('ReferenceData'):
             uq_id = uq.get('id')
             uq_code = uq.get('data', dict()).get('Code')
@@ -339,12 +365,12 @@ class UnitQuantity(object):
                     self.unit_quantities[c] = uq_id
 
 
-class UnitOfMeasure(object):
+class EnergisticsUoM(object):
     UOM = 'EnergisticsUoM.json'
 
     def __init__(self):
         self.energistics_uom = Utility.load_json(self.UOM)
-        self.look_up = dict()
+        self.look_up = {}
         for dim in self.energistics_uom['uomDictionary']['unitDimensionSet']['unitDimension']:
             name = dim['dimension']
             self.look_up[name] = {'name': name, 'dimension': dim['dimension']}
@@ -555,29 +581,226 @@ class MainFamiliesAndFamilies(object):
         return dml_pty, dml_des, dml_guid, dml_qty, dml_dim
 
 
-class GeneratorOptions(object):
-    def __init__(self):
-        parser = argparse.ArgumentParser(
-            description="Convert Energistics resources into OSDU reference-value workbooks.")
-        parser.add_argument('-c',
-                            help='LogCurveType parsing (PWLS 3), default false',
-                            action='store_true', default=False)
-        parser.add_argument('-f', help='MainFamilies and Families',
-                            action='store_true', default=False)
-        parser.add_argument('-p', help='PropertyType parsing (PWLS 3)',
-                            action='store_true', default=False)
-        parser.add_argument('-uq', help='UnitQuantity V1 parsing and workbook generation',
-                            action='store_true', default=False)
-        parser.add_argument('-uom', help='UnitOfMeasure V1 parsing and workbook generation',
-                            action='store_true', default=False)
-        parser.add_argument('-workbook', help='Transfer definitions to the workbook, default False.',
-                            action='store_true', default=False)
-        arguments = parser.parse_args()
-        self.property_type = arguments.p
-        self.families = arguments.f
-        self.curve_type = arguments.c
-        self.unit_quantity = arguments.uq
-        self.unit_of_measure = arguments.uom
+class UnitOfMeasureConverter(object):
+    AUTHORITY = ''
+    PUBLICATION = ''
+    VERSION = ''
+    UQ = 'UQ'
+    UOM = 'UOM'
+
+    def __init__(self, options: GeneratorOptions):
+        path = 'EnergisticsUoM.json'
+        self.options = options
+        self.units = []
+        self.measurements = {}
+        catalog = EnergisticsUoMCatalog(Utility.load_json(path))
+        UnitOfMeasureConverter.AUTHORITY, UnitOfMeasureConverter.PUBLICATION, UnitOfMeasureConverter.VERSION = catalog.get_authority_publication_revision()
+        for item in catalog.get_units():
+            self.units.append(Unit(item, catalog).to_dict())
+
+        for m in catalog.get_dimensions():
+            Measurement(self.measurements, m, True)
+            Measurement(self.measurements, m, False)
+        for m in catalog.get_quantities():
+            Measurement(self.measurements, m, False)
+
+        if self.options.unit_quantity:
+            self.__save_to_workbook(self.UQ)
+        if self.options.unit_of_measure:
+            self.__save_to_workbook(self.UOM)
+
+    def __determine_target_wb(self, what: str) -> Tuple[str, str, dict]:
+        root = Utility.get_authoring_root()
+        if what == self.UQ:
+            catalog = self.measurements
+            return os.path.join(root, 'Published', 'UnitQuantity_.1.0.0.xlsx'), 'UnitQuantity', catalog
+        elif what == self.UOM:
+            catalog = {item.get('Code'): item for item in self.units}
+            return os.path.join(root, 'Published', 'UnitOfMeasure_.1.0.0.xlsx'), 'UnitOfMeasure', catalog
+        return '', '', {}
+
+    def __save_to_workbook(self, what: str):
+        translate = self.__get_translation(what)
+        target, sheet, catalog = self.__determine_target_wb(what)
+        if os.path.exists(target):
+            wb = openpyxl.load_workbook(filename=target, data_only=True)
+            ws = wb[sheet]
+            ReferenceDataWorkBook.populate_worksheet(ws, translate, {}, catalog)
+            try:
+                wb.save(target)
+                wb.close()
+                # TODO to be removed
+                # re-read
+                wb = openpyxl.load_workbook(filename=target, data_only=True)
+                ws = wb[sheet]
+                wbo = openpyxl.load_workbook(filename=target.replace('_.1', '.1'), data_only=True)
+                wso = wbo[sheet]
+                self.__compare_wss(ws, wso)
+                self.__compare_wss(wso, ws)
+                # TODO: end to be removed
+
+            except PermissionError:
+                print(EnergisticsPropertyConverter.WARN.format(target))
+        else:
+            print('Template workbook {} not pre-created.'.format(target))
+
+    @staticmethod
+    def __compare_wss(wsn: Worksheet, wso: Worksheet):
+        # TODO remove, not needed
+        errors = []
+        for r, row in enumerate(wso.rows, start=1):
+            # print('\nCompare row {}'.format(r), end='')
+            for cell in row:
+                if cell.value is not None:
+                    o_value = cell.value
+                    col = cell.column
+                    row = cell.row
+                    n_value = wsn.cell(row, col).value
+                    if o_value != n_value:
+                        msg = 'R:{} [\n{}\n{}\n]'.format(row, o_value, n_value)
+                        # print(msg, end='')
+                        errors.append(msg)
+                    # else:
+                    #     print('.', end='')
+        if errors:
+            print('\nComparison Errors\n{}'.format('\n'.join(errors)))
+        # TODO: end to be removed
+
+    def __get_translation(self, what: str) -> dict:
+        result = {}
+        if what == self.UOM:
+            columns = ["Name", "AliasName_1", "AliasNameTypeID_1", "DefinitionOrganisationID_1", "EffectiveDateTime_1",
+                       "TerminationDateTime_1", "ID", "InactiveIndicator", "Description", "Code", "Authority",
+                       "Publication", "Revision", "CoefficientA", "CoefficientB", "CoefficientC", "CoefficientD",
+                       "IsBaseUnit", "PersistableReference", "UnitDimensionCode", "UnitDimensionName", "UnitQuantityID"]
+        else:
+            columns = ["Name", "AliasName_1", "AliasNameTypeID_1", "DefinitionOrganisationID_1", "EffectiveDateTime_1",
+                       "TerminationDateTime_1", "ID", "InactiveIndicator", "Description", "Code", "Authority",
+                       "Publication", "Revision", "BaseForConversion", "MemberUnits[]", "ParentUnitQuantity",
+                       "PersistableReference", "UnitDimension"]
+        for column in columns:
+            key = column.replace('[', '').replace(']', '')
+            result[key] = column
+        return result
+
+    @staticmethod
+    def add_publication_info(record: dict):
+        record['Authority'] = UnitOfMeasureConverter.AUTHORITY
+        record['Publication'] = UnitOfMeasureConverter.PUBLICATION
+        record['Revision'] = UnitOfMeasureConverter.VERSION
+
+
+class EnergisticsUoMCatalog(object):
+    def __init__(self, catalog: dict):
+        self.catalog = catalog
+
+    def get_dimension(self, dimension_code):
+        for dim in self.get_dimensions():
+            if dim['dimension'] == dimension_code:
+                return dim
+        return None
+
+    def get_units(self):
+        return self.catalog['uomDictionary']['unitSet']['unit']
+
+    def get_dimensions(self):
+        return self.catalog['uomDictionary']['unitDimensionSet']['unitDimension']
+
+    def get_quantities(self):
+        return self.catalog['uomDictionary']['quantityClassSet']['quantityClass']
+
+    def get_authority_publication_revision(self) -> Tuple[str, str, str]:
+        return self.catalog['uomDictionary']['originator'], self.catalog['uomDictionary']['title'], \
+               self.catalog['uomDictionary']['@version']
+
+
+class Measurement(object):
+    def __init__(self, measurements: dict, energistics_um: dict, is_dim):
+        code = energistics_um['name']
+        name = code
+        dim = energistics_um['dimension']
+        code = dim if is_dim else name
+        prp = measurements.get(code, dict())
+        ancestry = dim if is_dim else '.'.join([dim, code])
+        member_units = energistics_um.get('memberUnit')
+        prp['Name'] = name
+        prp['Code'] = code
+        prp['ID'] = code
+        prp['InactiveIndicator'] = False
+        prp['UnitDimension'] = dim
+        prp['BaseForConversion'] = energistics_um['baseForConversion']
+        if member_units:
+            prp['MemberUnits'] = '|'.join(member_units)
+        prp['ParentUnitQuantity'] = dim
+        prp['PersistableReference'] = self.__pr(ancestry)
+        UnitOfMeasureConverter.add_publication_info(prp)
+        measurements[code] = prp
+
+    @staticmethod
+    def __pr(ancestry: str):
+        pr = {'ancestry': ancestry, 'type': 'UM'}
+        return json.dumps(pr, separators=(',', ':'))
+
+
+class Unit(object):
+    def __init__(self, energistics_unit: dict, catalog: EnergisticsUoMCatalog):
+        prp = {}
+        sym = energistics_unit['symbol']
+        prp['InactiveIndicator'] = False
+        description = energistics_unit.get('description')
+        if description:
+            prp['Description'] = description
+        prp['Code'] = sym
+        prp['ID'] = sym
+        prp['UnitQuantityID'] = energistics_unit['dimension']
+        prp['UnitOfMeasureSymbol'] = sym
+        prp['UnitDimensionCode'] = energistics_unit['dimension']
+        prp['Name'] = energistics_unit['name']
+        prp['IsBaseUnit'] = 'isBase' in energistics_unit
+        dim = catalog.get_dimension(energistics_unit['dimension'])
+        prp['UnitDimensionName'] = dim['name']
+        a = self.__get_number(energistics_unit, 'A')
+        b = self.__get_number(energistics_unit, 'B')
+        c = self.__get_number(energistics_unit, 'C')
+        d = self.__get_number(energistics_unit, 'D')
+        prp['CoefficientA'] = a
+        prp['CoefficientB'] = b
+        prp['CoefficientC'] = c
+        prp['CoefficientD'] = d
+        prp['PersistableReference'] = self.__pr(prp)
+        UnitOfMeasureConverter.add_publication_info(prp)
+        self.properties = prp
+
+    @staticmethod
+    def __pr(prp: dict):
+        pr = {'abcd': {'a': prp['CoefficientA'], 'b': prp['CoefficientB'],
+                       'c': prp['CoefficientC'], 'd': prp['CoefficientD']},
+              'symbol': prp['Code'],
+              'baseMeasurement': {'ancestry': prp['UnitDimensionCode'],
+                                  'type': 'UM'},
+              'type': 'UAD'
+              }
+        return json.dumps(pr, separators=(',', ':'))
+
+    @staticmethod
+    def __get_number(energistics_unit: dict, coefficient: str):
+        default = '0'
+        if coefficient in ['B', 'C']:
+            default = '1'
+        c = energistics_unit.get(coefficient, default)
+        if 'PI' in c:
+            v = 1.0
+            for fac in c.split('*'):
+                if fac == 'PI':
+                    v *= math.pi
+                else:
+                    v *= float(fac)
+            return v
+        else:
+            return float(c)
+
+    def to_dict(self):
+        return self.properties
 
 
 if __name__ == '__main__':
@@ -589,7 +812,5 @@ if __name__ == '__main__':
         MainFamiliesAndFamilies(pc)
     if options.curve_type:
         LogCurvesConverter()
-    if options.unit_quantity:
-        print('Parsing EnergisticsUoM V1 to create UnitQuantity is not implemented yet.')
-    if options.unit_of_measure:
-        print('Parsing EnergisticsUoM V1 to create UnitOfMeasure is not implemented yet.')
+    if options.unit_quantity or options.unit_of_measure:
+        UnitOfMeasureConverter(options)
