@@ -8,8 +8,7 @@
 /__pycache__/
 
 # Excel opened spreadsheet temporary files
-*/*/~$*.xls*
-*/~$*.xls*
+~$*
 
 # Spelling mistakes?
 /Resources/osdu-spelling-error-report.txt
