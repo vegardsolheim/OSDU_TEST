@@ -12,7 +12,7 @@ import argparse
 
 class Constants(object):
     POSC = 'Energistics.POSC'
-    OPENSPIRIT = 'OpenSpirit.json'
+    OPEN_SPIRIT = 'Energistics.OpenSpirit'
     EPSG = 'Energistics.EPSG'
     RP66_V1 = 'Energistics.RP66_V1'
     RP66_V2 = 'Energistics.RP66_V2'
@@ -66,7 +66,7 @@ class LogCurvesConverter(object):
         self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
         if self.wb:
             self.wb.close()
-        self.properties_catalog = dict()
+        self.properties_catalog = {}
         self.__augment_catalog()
         self.__save_to_workbook()
 
@@ -628,7 +628,7 @@ class UnitQuantityAliasMappings(object):
     def __init__(self):
         self.alias_dict = {}
         sources = ['OpenSpirit.json', 'POSC_QuantityClass.json', 'POSC_UnitDictionary.json']
-        def_organizations = [Constants.OPENSPIRIT, Constants.POSC, Constants.POSC]
+        def_organizations = [Constants.OPEN_SPIRIT, Constants.POSC, Constants.POSC]
         for i, source in enumerate(sources):
             fn = os.path.join('EnergisticsMappings', 'UQ-Mappings', source)
             mapping_jsn = Utility.load_json(fn)
@@ -652,7 +652,7 @@ class UnitOfMeasureAliasMappings(object):
     def __init__(self):
         self.alias_dict = {}
         sources = ['EPSG.json', 'OpenSpirit.json', 'POSC.json', 'RP66_V1.json', 'RP66_V2.json']
-        def_organizations = [Constants.EPSG, Constants.OPENSPIRIT, Constants.POSC, Constants.RP66_V1, Constants.RP66_V2]
+        def_organizations = [Constants.EPSG, Constants.OPEN_SPIRIT, Constants.POSC, Constants.RP66_V1, Constants.RP66_V2]
         for i, source in enumerate(sources):
             fn = os.path.join('EnergisticsMappings', 'UoM-Mappings', source)
             mapping_jsn = Utility.load_json(fn)
