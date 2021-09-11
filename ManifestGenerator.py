@@ -394,9 +394,12 @@ class ManifestGenerator(object):
         parser = argparse.ArgumentParser(
             description="Given Authoring and Published workbooks, create reference value load manifests.")
         parser.add_argument('-r', type=str,
-                            help='The reference value type name to process; '
-                                 'no argument: generate all schemas',
+                            help='The reference value type name to parse the workbook(s) and '
+                                 'generate the manifest(s) for (comma-separated filenames without extension); '
+                                 'no argument: generate all manifests.',
                             default=None)
+        parser.add_argument('-no_manifests', help='Do not generate manifests, just update the README.md',
+                            action='store_true', default=False)
         arguments = parser.parse_args()
         self.to_process = arguments.r
         if arguments.r is not None and isinstance(arguments.r, str):
@@ -410,10 +413,11 @@ class ManifestGenerator(object):
         self.scanner = GitScanner()
         self.data = self.scanner.data
         self.type_catalog = TypeCatalog()
-        self.process()
+        if not arguments.no_manifests or arguments.r is not None:
+            self.process()
+        self.report()
         Logger.report()
         Constants.SPELL.export()
-        self.report()
 
     def process(self):
         for key, data in self.data.items():
@@ -683,13 +687,14 @@ class ManifestGenerator(object):
             gov_model = self.type_catalog.governance_model(full_type)
             d, folder = self.__get_folder_and_record(data)
             if d is not None:
+                self.__augment_record_data_existing_manifest(d)
                 if Constants.PATH in d:
-                    r_p = self.__get_relative_path(os.path.join('..', d[Constants.PATH]))
+                    r_p = self.__get_relative_path(os.path.abspath(d[Constants.PATH]))
                     wb_link = '&rarr; [{}]({})'.format(key, r_p)
                 else:
                     wb_link = 'Workbook path not found'
                 if Constants.MANIFEST in d:
-                    r_p = self.__get_relative_path(os.path.join('..', d[Constants.MANIFEST]))
+                    r_p = self.__get_relative_path(os.path.abspath(d[Constants.MANIFEST]))
                     k = os.path.basename(d[Constants.MANIFEST])
                     mf_link = '&rarr; [{}]({})'.format(k, r_p)
                 else:
@@ -702,6 +707,25 @@ class ManifestGenerator(object):
         path = os.path.join(Constants.MANIFESTS, Constants.README)
         self.__save_md(lines, path)
 
+    def __augment_record_data_existing_manifest(self, data: dict):
+        manifests = self.__find_manifest(data.get(Constants.PATH, {}))
+        if Constants.MANIFEST not in data:
+            for i, candidate in enumerate(manifests):
+                data[Constants.MANIFEST] = candidate
+        if len(manifests) > 1:
+            Logger.log_error_or_warning('Warning: multiple manifests for same type: {}'.format(', '.join(manifests)))
+
+    @staticmethod
+    def __find_manifest(search: str) -> list:
+        found = []
+        path = os.path.dirname(os.path.abspath(__file__))
+        search_for = os.path.basename(search)
+        search_for = search_for.rsplit(ManifestGenerator.XLSX_EXTENSION, 1)[0] + Constants.JSON
+        for root, dirs, files in os.walk(path):
+            for one_file in fnmatch.filter(files, search_for):
+                found.append(os.path.join(root, one_file))
+        return found
+
     @staticmethod
     def __kind_fragment_from_file_name(file_name: str) -> str:
         name = file_name.replace(ManifestGenerator.XLSX_EXTENSION, '').replace(Constants.JSON, '')
@@ -713,7 +737,9 @@ class ManifestGenerator(object):
 
     @staticmethod
     def __get_relative_path(path: str) -> str:
-        return pathlib.Path(path).as_posix()
+        base_path = os.path.abspath(Constants.MANIFESTS)
+        rel_path = os.path.relpath(path, base_path)
+        return pathlib.Path(rel_path).as_posix()
 
     @staticmethod
     def __get_folder_and_record(data):
