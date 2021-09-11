@@ -10,12 +10,48 @@ from typing import Tuple, Union
 import argparse
 
 
+class Utility(object):
+    def __init__(self):
+        pass  # nothing to do here
+
+    @staticmethod
+    def load_json(path):
+        """Load a JSON file given as path"""
+        try:
+            with open(path, "r", encoding='utf-8') as text_file:
+                j_obj = json.load(text_file)
+            return j_obj
+        except json.decoder.JSONDecodeError as err:
+            print('Error loading JSON {}: {}.'.format(path, str(err)))
+            exit(-1)
+
+    @staticmethod
+    def get_repo_root() -> str:
+        file_path = os.path.abspath(__file__)
+        return os.path.dirname(os.path.dirname(os.path.dirname(file_path)))
+
+    @staticmethod
+    def get_current_root() -> str:
+        return os.path.dirname(os.path.abspath(__file__))
+
+
 class Constants(object):
     POSC = 'Energistics.POSC'
     OPEN_SPIRIT = 'Energistics.OpenSpirit'
     EPSG = 'Energistics.EPSG'
     RP66_V1 = 'Energistics.RP66_V1'
     RP66_V2 = 'Energistics.RP66_V2'
+    REPO_ROOT = Utility.get_repo_root()
+    ENERGISTICS_ROOT = Utility.get_current_root()
+    STD_TRANSLATE = {'Name': 'Name',
+                     'Description': 'Description',
+                     'Code': 'Code',
+                     'Source': 'Publication',
+                     'AliasName_1': 'AliasName_1',
+                     'AliasNameTypeID_1': 'AliasNameTypeID_1',
+                     'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1'
+                     }
+    SUCCESS = 'Reference value workbook {} was created successfully.'
 
 
 class GeneratorOptions(object):
@@ -80,11 +116,11 @@ class LogCurvesConverter(object):
                 n_key = key
                 if append_counter:
                     n_key = '{}:{}'.format(key, str(n))
-                    n = n + 1
+                    n += 1
                 in_record = c.record
-                record = dict()
+                record = {}
                 company = in_record.get(self.COMPANY_NAME)
-                parts = list()
+                parts = []
                 if self.CURVE_DESCRIPTION in in_record:
                     parts.append(in_record[self.CURVE_DESCRIPTION])
                 parts.append('Company: {} ({})'.format(company, in_record.get(self.COMPANY_CODE, '---')))
@@ -126,18 +162,19 @@ class LogCurvesConverter(object):
             'AliasNameTypeID_1': 'AliasNameTypeID_1',
             'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1',
         }
-        fixed = {
-            'Authority': 'Energistics PWLS-3',
-            'Revision': EnergisticsPropertyConverter.DATE
-        }
-        root = Utility.get_authoring_root()
+        root = Utility.get_repo_root()
         target = os.path.join(root, 'Published', 'LogCurveType.1.0.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveType']
+            fixed = {
+                'Authority': 'Energistics PWLS-3',
+                'Revision': EnergisticsPropertyConverter.DATE
+            }
             ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.properties_catalog)
             try:
                 wb.save(target)
+                print(Constants.SUCCESS.format(target))
             except PermissionError:
                 print(EnergisticsPropertyConverter.WARN.format(target))
         else:
@@ -197,7 +234,7 @@ class EnergisticsPropertyConverter(object):
     def __get_ancestries(self, prp: dict) -> list:
         result = [prp.get(self.PROPERTY_NAME)]
         code = ''
-        while code != 'N/A' and code != 'property':
+        while code not in ['N/A', 'property']:
             guid = prp.get(self.PARENT_GUID)
             prp = self.properties_catalog.get(guid)
             code = prp.get(self.PROPERTY_NAME)
@@ -207,9 +244,9 @@ class EnergisticsPropertyConverter(object):
     def __add_aliases(self):
         for key, prp in self.properties_catalog.items():
             nam = prp.get('Name')
-            ana = list()
-            ata = list()
-            doa = list()
+            ana = []
+            ata = []
+            doa = []
             for k, v in prp.items():
                 if v is not None and 'Matching' in k:
                     pk = k.replace('Matching ', '').replace(' Property', '')
@@ -288,18 +325,19 @@ class EnergisticsPropertyConverter(object):
                      'Property Description': 'Description',
                      'UnitQuantity': 'UnitQuantityID'
                      }
-        fixed = {
-            'Authority': 'Energistics PWLS-3',
-            'Revision': EnergisticsPropertyConverter.DATE
-        }
-        root = Utility.get_authoring_root()
+        root = Utility.get_repo_root()
         target = os.path.join(root, 'Published', 'PropertyType.1.0.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['PropertyType']
+            fixed = {
+                'Authority': 'Energistics PWLS-3',
+                'Revision': EnergisticsPropertyConverter.DATE
+            }
             ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.properties_catalog)
             try:
                 wb.save(target)
+                print(Constants.SUCCESS.format(target))
             except PermissionError:
                 print(EnergisticsPropertyConverter.WARN.format(target))
 
@@ -315,8 +353,7 @@ class ReferenceDataWorkBook(object):
         #   'Revision', ParentName	ParentPropertyTypeID	UnitQuantityID 'Action', 'Comment',
         #   '(COMPANY: insert comment)', 'State']
         look_up = ReferenceDataWorkBook.__get_workbook_look_up(ws)
-        row = 2
-        for code, item in catalog.items():
+        for row, (code, item) in enumerate(catalog.items(), start=2):
             for k, v in item.items():
                 key = translate.get(k, '')
                 column = look_up.get(key)
@@ -327,7 +364,6 @@ class ReferenceDataWorkBook(object):
                 column = look_up.get(k)
                 if column is not None:
                     ws.cell(row, column, v)
-            row += 1
 
     @staticmethod
     def __handle_relationships(column_name: str, raw_value: str) -> str:
@@ -379,7 +415,9 @@ class EnergisticsUoM(object):
     UOM = 'EnergisticsUoM.json'
 
     def __init__(self):
-        self.energistics_uom = Utility.load_json(self.UOM)
+        print()
+        print(os.path.join(Constants.ENERGISTICS_ROOT, self.UOM))
+        self.energistics_uom = Utility.load_json(os.path.join(Constants.ENERGISTICS_ROOT, self.UOM))
         self.look_up = {}
         for dim in self.energistics_uom['uomDictionary']['unitDimensionSet']['unitDimension']:
             name = dim['dimension']
@@ -395,38 +433,16 @@ class EnergisticsUoM(object):
                 self.look_up[n] = {'name': name, 'dimension': dm}
 
 
-class Utility(object):
-    def __init__(self):
-        pass  # nothing to do here
-
-    @staticmethod
-    def load_json(path):
-        """Load a JSON file given as path"""
-        try:
-            with open(path, "r", encoding='utf-8') as text_file:
-                j_obj = json.load(text_file)
-            return j_obj
-        except json.decoder.JSONDecodeError as err:
-            print('Error loading JSON {}: {}.'.format(path, str(err)))
-            exit(-1)
-
-    @staticmethod
-    def get_authoring_root() -> str:
-        file_path = os.path.abspath(__file__)
-        root = os.path.dirname(os.path.dirname(os.path.dirname(file_path)))
-        return root
-
-
 class Catalog(object):
     def __init__(self, work_sheet: Worksheet, key: str):
         self.ws = work_sheet
-        self.catalog_item_records = list()
+        self.catalog_item_records = []
         self.catalog_items = dict()
         self.freeze_row = coordinate_from_string(self.ws.freeze_panes)[1]
         self.past_header = False
-        self.look_up = dict()
+        self.look_up = {}
         for i, row in enumerate(self.ws):
-            record = dict()
+            record = {}
             for cell in row:
                 self.__process_header_or_record_cell(cell, record)
             if self.past_header:
@@ -441,8 +457,6 @@ class Catalog(object):
                 self.look_up[cell.column] = value
             else:
                 record[self.look_up[cell.column]] = cell.value
-        elif self.past_header and cell.value is not None:
-            record[self.look_up[cell.column]] = cell.value
 
     def __add_record_to_catalog(self, key, record):
         item = CatalogItem(record, key)
@@ -467,9 +481,9 @@ class MainFamiliesAndFamilies(object):
     def __init__(self, properties: EnergisticsPropertyConverter):
         self.properties_catalog = properties.properties_catalog
         self.uom_dictionary = properties.uom.energistics_uom.get('uomDictionary')
-        self.main_families = dict()
-        self.families = dict()
-        raw_catalog = Utility.load_json(self.F_TO_MF)
+        self.main_families = {}
+        self.families = {}
+        raw_catalog = Utility.load_json(os.path.join(Constants.ENERGISTICS_ROOT, self.F_TO_MF))
         log_infos = raw_catalog.get('LogFiles', dict()).get('loginfo')
         if log_infos:
             for item in log_infos:
@@ -479,55 +493,42 @@ class MainFamiliesAndFamilies(object):
         print('Done')
 
     def __make_main_family_workbook(self):
-        translate = {'Name': 'Name',
-                     'Description': 'Description',
-                     'Code': 'Code',
-                     'Source': 'Publication',
-                     'AliasName_1': 'AliasName_1',
-                     'AliasNameTypeID_1': 'AliasNameTypeID_1',
-                     'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1'
-                     }
-        fixed = {
-            'Authority': 'OSDU, Schlumberger',
-            'Revision': '2021-03-05T12:00:00Z'
-        }
-        root = Utility.get_authoring_root()
-        target = os.path.join(root, 'Authoring', 'LogCurveMainFamily.1.0.0.xlsx')
+        root = Utility.get_repo_root()
+        target = os.path.join(root, 'Published', 'LogCurveMainFamily.1.0.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveMainFamily']
+            translate = Constants.STD_TRANSLATE
+            fixed = {
+                'Authority': 'OSDU, Schlumberger',
+                'Revision': '2021-03-05T12:00:00Z'
+            }
             ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.main_families)
             try:
                 wb.save(target)
+                print(Constants.SUCCESS.format(target))
             except PermissionError:
                 print(EnergisticsPropertyConverter.WARN.format(target))
 
     def __make_family_workbook(self):
-        translate = {'Name': 'Name',
-                     'Description': 'Description',
-                     'Code': 'Code',
-                     'Source': 'Publication',
-                     'AliasName_1': 'AliasName_1',
-                     'AliasNameTypeID_1': 'AliasNameTypeID_1',
-                     'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1'
-                     }
-        fixed = {
-            'Authority': 'OSDU, Schlumberger',
-            'Revision': '2021-03-05T12:00:00Z'
-        }
-        root = Utility.get_authoring_root()
-        target = os.path.join(root, 'Authoring', 'LogCurveFamily.1.0.0.xlsx')
+        root = Utility.get_repo_root()
+        target = os.path.join(root, 'Published', 'LogCurveFamily.1.0.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveFamily']
+            translate = Constants.STD_TRANSLATE
+            fixed = {
+                'Authority': 'OSDU, Schlumberger',
+                'Revision': '2021-03-05T12:00:00Z'
+            }
             ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.families)
             try:
                 wb.save(target)
+                print(Constants.SUCCESS.format(target))
             except PermissionError:
                 print(EnergisticsPropertyConverter.WARN.format(target))
 
     def __process_one_family(self, main_family_to_family: dict):
-        fmt = '{} PropertyType: {} UnitQuantity: {}; Dimension: {}; PropertyTypeID: {}'
         main_family = main_family_to_family.get('MainFamily')
         family = main_family_to_family.get('Family')
         if isinstance(main_family, str) and isinstance(family, str):
@@ -543,15 +544,14 @@ class MainFamiliesAndFamilies(object):
             pty, des, p_guid, qty, dim = self.__look_up_unit_property_and_unit_quantity(measurement, unit)
             if pty == '' and qty == '':
                 return  # give up
-            fam = dict()
-            fam['Name'] = family
-            fam['Description'] = fmt.format(des, pty, qty, dim, p_guid)
+            fmt = '{} PropertyType: {} UnitQuantity: {}; Dimension: {}; PropertyTypeID: {}'
+            fam = {'Name': family, 'Description': fmt.format(des, pty, qty, dim, p_guid)}
             if self.families.get(family) is not None:
                 print('Non-Unique family {}'.format(family))
             self.families[family] = fam
 
-    def __look_up_unit_property_and_unit_quantity(self, property_name: str, unit: str) -> \
-            Tuple[str, str, str, str, str]:
+    def __look_up_unit_property_and_unit_quantity(self, property_name: str,
+                                                  unit: str) -> Tuple[str, str, str, str, str]:
         dml_pty = ''
         dml_des = ''
         dml_guid = ''
@@ -561,7 +561,7 @@ class MainFamiliesAndFamilies(object):
         lc_pwu = lc_prp.replace('_', ' ')
         for prp in self.properties_catalog.values():
             pn = prp.get(EnergisticsPropertyConverter.PROPERTY_NAME)
-            if pn == property_name or pn == lc_prp or pn == lc_pwu:
+            if pn in [property_name, lc_prp, lc_pwu]:
                 pty = prp.get(EnergisticsPropertyConverter.PROPERTY_NAME)
                 des = prp.get('Property Description')
                 p_guid = prp.get(EnergisticsPropertyConverter.PROPERTY_KEY)
@@ -630,7 +630,7 @@ class UnitQuantityAliasMappings(object):
         sources = ['OpenSpirit.json', 'POSC_QuantityClass.json', 'POSC_UnitDictionary.json']
         def_organizations = [Constants.OPEN_SPIRIT, Constants.POSC, Constants.POSC]
         for i, source in enumerate(sources):
-            fn = os.path.join('EnergisticsMappings', 'UQ-Mappings', source)
+            fn = os.path.join(Constants.REPO_ROOT, 'EnergisticsMappings', 'UQ-Mappings', source)
             mapping_jsn = Utility.load_json(fn)
             def_org = def_organizations[i]
             for mapping in mapping_jsn['classMappingSet']['classMap']:
@@ -652,9 +652,10 @@ class UnitOfMeasureAliasMappings(object):
     def __init__(self):
         self.alias_dict = {}
         sources = ['EPSG.json', 'OpenSpirit.json', 'POSC.json', 'RP66_V1.json', 'RP66_V2.json']
-        def_organizations = [Constants.EPSG, Constants.OPEN_SPIRIT, Constants.POSC, Constants.RP66_V1, Constants.RP66_V2]
+        def_organizations = [Constants.EPSG, Constants.OPEN_SPIRIT, Constants.POSC,
+                             Constants.RP66_V1, Constants.RP66_V2]
         for i, source in enumerate(sources):
-            fn = os.path.join('EnergisticsMappings', 'UoM-Mappings', source)
+            fn = os.path.join(Constants.REPO_ROOT, 'EnergisticsMappings', 'UoM-Mappings', source)
             mapping_jsn = Utility.load_json(fn)
             def_org = def_organizations[i]
             for mapping in mapping_jsn['unitMappingSet']['unitMap']:
@@ -726,7 +727,7 @@ class UnitOfMeasureConverter(object):
                 item['AliasName_1'] = src
 
     def __determine_target_wb(self, what: str) -> Tuple[str, str, dict]:
-        root = Utility.get_authoring_root()
+        root = Utility.get_repo_root()
         if what == self.UQ:
             catalog = self.measurements
             return os.path.join(root, 'Published', 'UnitQuantity.1.0.0.xlsx'), 'UnitQuantity', catalog
@@ -745,7 +746,7 @@ class UnitOfMeasureConverter(object):
             try:
                 wb.save(target)
                 wb.close()
-                print('Template workbook {} was created successfully.'.format(target))
+                print(Constants.SUCCESS.format(target))
             except PermissionError:
                 print(EnergisticsPropertyConverter.WARN.format(target))
         else:
@@ -871,33 +872,28 @@ class Unit(object):
     @staticmethod
     def __get_number(energistics_unit: dict, coefficient: str):
         default = '0'
-        if coefficient in ['B', 'C']:
+        if coefficient in {'B', 'C'}:
             default = '1'
         c = energistics_unit.get(coefficient, default)
-        if 'PI' in c:
-            v = 1.0
-            for fac in c.split('*'):
-                if fac == 'PI':
-                    v *= math.pi
-                else:
-                    v *= float(fac)
-            return v
-        else:
+        if 'PI' not in c:
             return float(c)
+        v = 1.0
+        for fac in c.split('*'):
+            v *= math.pi if fac == 'PI' else float(fac)
+        return v
 
     def to_dict(self):
         return self.properties
 
 
 if __name__ == '__main__':
-    uqm = UnitQuantityAliasMappings()
-    options = GeneratorOptions()
+    generator_options = GeneratorOptions()
     pc = None
-    if options.property_type or options.families:
+    if generator_options.property_type or generator_options.families:
         pc = EnergisticsPropertyConverter()
-    if options.families:
+    if generator_options.families:
         MainFamiliesAndFamilies(pc)
-    if options.curve_type:
+    if generator_options.curve_type:
         LogCurvesConverter()
-    if options.unit_quantity or options.unit_of_measure:
-        UnitOfMeasureConverter(options)
+    if generator_options.unit_quantity or generator_options.unit_of_measure:
+        UnitOfMeasureConverter(generator_options)
