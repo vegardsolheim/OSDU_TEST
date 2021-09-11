@@ -1,12 +1,21 @@
 import os
 import openpyxl
 import json
+from operator import attrgetter
 from openpyxl.worksheet.worksheet import Worksheet
 from openpyxl.utils.cell import coordinate_from_string
 import urllib
 import math
-from typing import Tuple
+from typing import Tuple, Union
 import argparse
+
+
+class Constants(object):
+    POSC = 'Energistics.POSC'
+    OPENSPIRIT = 'OpenSpirit.json'
+    EPSG = 'Energistics.EPSG'
+    RP66_V1 = 'Energistics.RP66_V1'
+    RP66_V2 = 'Energistics.RP66_V2'
 
 
 class GeneratorOptions(object):
@@ -55,7 +64,8 @@ class LogCurvesConverter(object):
         self.wb = None
         self.ws_property = self.read_properties()
         self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
-        self.wb.close()
+        if self.wb:
+            self.wb.close()
         self.properties_catalog = dict()
         self.__augment_catalog()
         self.__save_to_workbook()
@@ -581,6 +591,88 @@ class MainFamiliesAndFamilies(object):
         return dml_pty, dml_des, dml_guid, dml_qty, dml_dim
 
 
+class AliasMap(object):
+    def __init__(self, src: str, def_org: str, a_t: str):
+        self.src = src
+        self.def_org = def_org
+        self.a_t = a_t
+
+    def __eq__(self, other) -> bool:
+        if isinstance(other, AliasMap):
+            return self.src == other.src and self.def_org == other.def_org and self.a_t == other.a_t
+        return False
+
+    def to_dict(self) -> dict:
+        return {'AliasName': self.src, 'DefinitionOrganization': self.def_org, 'AliasNameType': self.a_t}
+
+    def __str__(self):
+        return 'AliasNameType: {}, DefinitionOrganization: {}, AliasName: {}'.format(self.a_t, self.def_org, self.src)
+
+    @staticmethod
+    def get_alias_properties_from_dict(alias_dict: dict,
+                                       key: str) -> Tuple[Union[str, None], Union[str, None], Union[str, None]]:
+        a_t = []
+        def_org = []
+        src = []
+        if key in alias_dict:
+            for alias in alias_dict[key]:
+                a_t.append(alias.a_t)
+                def_org.append(alias.def_org)
+                src.append(alias.src)
+        if src:
+            return '|'.join(a_t), '|'.join(def_org), '|'.join(src)
+        return None, None, None
+
+
+class UnitQuantityAliasMappings(object):
+    def __init__(self):
+        self.alias_dict = {}
+        sources = ['OpenSpirit.json', 'POSC_QuantityClass.json', 'POSC_UnitDictionary.json']
+        def_organizations = [Constants.OPENSPIRIT, Constants.POSC, Constants.POSC]
+        for i, source in enumerate(sources):
+            fn = os.path.join('EnergisticsMappings', 'UQ-Mappings', source)
+            mapping_jsn = Utility.load_json(fn)
+            def_org = def_organizations[i]
+            for mapping in mapping_jsn['classMappingSet']['classMap']:
+                target = mapping.get('mapsTo', '')
+                src = mapping.get('mapsFrom', '')
+                if len(target) > 0 and len(src) > 0:
+                    aliases = self.alias_dict.get(target, [])
+                    alias = AliasMap(src, def_org, 'IndustryCode')
+                    if alias not in aliases:
+                        aliases.append(alias)
+                        n_aliases = sorted(aliases, key=attrgetter('a_t', 'def_org', 'src'))
+                        self.alias_dict[target] = n_aliases
+
+    def get_alias_properties(self, key: str) -> Tuple[Union[str, None], Union[str, None], Union[str, None]]:
+        return AliasMap.get_alias_properties_from_dict(self.alias_dict, key)
+
+
+class UnitOfMeasureAliasMappings(object):
+    def __init__(self):
+        self.alias_dict = {}
+        sources = ['EPSG.json', 'OpenSpirit.json', 'POSC.json', 'RP66_V1.json', 'RP66_V2.json']
+        def_organizations = [Constants.EPSG, Constants.OPENSPIRIT, Constants.POSC, Constants.RP66_V1, Constants.RP66_V2]
+        for i, source in enumerate(sources):
+            fn = os.path.join('EnergisticsMappings', 'UoM-Mappings', source)
+            mapping_jsn = Utility.load_json(fn)
+            def_org = def_organizations[i]
+            for mapping in mapping_jsn['unitMappingSet']['unitMap']:
+                target = mapping.get('mapsTo', '')
+                src = mapping.get('mapsFrom', '')
+                state = mapping.get('state', '')
+                if state == 'identical' and len(target) > 0 and len(src) > 0:
+                    aliases = self.alias_dict.get(target, [])
+                    alias = AliasMap(src, def_org, 'IndustryCode')
+                    if alias not in aliases:
+                        aliases.append(alias)
+                        n_aliases = sorted(aliases, key=attrgetter('a_t', 'def_org', 'src'))
+                        self.alias_dict[target] = n_aliases
+
+    def get_alias_properties(self, key: str) -> Tuple[Union[str, None], Union[str, None], Union[str, None]]:
+        return AliasMap.get_alias_properties_from_dict(self.alias_dict, key)
+
+
 class UnitOfMeasureConverter(object):
     AUTHORITY = ''
     PUBLICATION = ''
@@ -589,12 +681,15 @@ class UnitOfMeasureConverter(object):
     UOM = 'UOM'
 
     def __init__(self, options: GeneratorOptions):
+        self.uq_mappings = UnitQuantityAliasMappings()
+        self.uom_mappings = UnitOfMeasureAliasMappings()
         path = 'EnergisticsUoM.json'
         self.options = options
         self.units = []
         self.measurements = {}
         catalog = EnergisticsUoMCatalog(Utility.load_json(path))
-        UnitOfMeasureConverter.AUTHORITY, UnitOfMeasureConverter.PUBLICATION, UnitOfMeasureConverter.VERSION = catalog.get_authority_publication_revision()
+        UnitOfMeasureConverter.AUTHORITY, UnitOfMeasureConverter.PUBLICATION, UnitOfMeasureConverter.VERSION = \
+            catalog.get_authority_publication_revision()
         for item in catalog.get_units():
             self.units.append(Unit(item, catalog).to_dict())
 
@@ -605,18 +700,39 @@ class UnitOfMeasureConverter(object):
             Measurement(self.measurements, m, False)
 
         if self.options.unit_quantity:
+            self.__add_uq_aliases()
             self.__save_to_workbook(self.UQ)
         if self.options.unit_of_measure:
+            self.__add_uom_aliases()
             self.__save_to_workbook(self.UOM)
+
+    def __add_uq_aliases(self):
+        for key, item in self.measurements.items():
+            a_t, def_org, src = self.uq_mappings.get_alias_properties(key)
+            # returns "AliasName_1", "AliasNameTypeID_1", "DefinitionOrganisationID_1"
+            if a_t is not None:
+                item['AliasNameTypeID_1'] = a_t
+                item['DefinitionOrganisationID_1'] = def_org
+                item['AliasName_1'] = src
+
+    def __add_uom_aliases(self):
+        for item in self.units:
+            key = item.get('Code', '')
+            a_t, def_org, src = self.uom_mappings.get_alias_properties(key)
+            # returns "AliasName_1", "AliasNameTypeID_1", "DefinitionOrganisationID_1"
+            if a_t is not None:
+                item['AliasNameTypeID_1'] = a_t
+                item['DefinitionOrganisationID_1'] = def_org
+                item['AliasName_1'] = src
 
     def __determine_target_wb(self, what: str) -> Tuple[str, str, dict]:
         root = Utility.get_authoring_root()
         if what == self.UQ:
             catalog = self.measurements
-            return os.path.join(root, 'Published', 'UnitQuantity_.1.0.0.xlsx'), 'UnitQuantity', catalog
+            return os.path.join(root, 'Published', 'UnitQuantity.1.0.0.xlsx'), 'UnitQuantity', catalog
         elif what == self.UOM:
             catalog = {item.get('Code'): item for item in self.units}
-            return os.path.join(root, 'Published', 'UnitOfMeasure_.1.0.0.xlsx'), 'UnitOfMeasure', catalog
+            return os.path.join(root, 'Published', 'UnitOfMeasure.1.0.0.xlsx'), 'UnitOfMeasure', catalog
         return '', '', {}
 
     def __save_to_workbook(self, what: str):
@@ -629,42 +745,12 @@ class UnitOfMeasureConverter(object):
             try:
                 wb.save(target)
                 wb.close()
-                # TODO to be removed
-                # re-read
-                wb = openpyxl.load_workbook(filename=target, data_only=True)
-                ws = wb[sheet]
-                wbo = openpyxl.load_workbook(filename=target.replace('_.1', '.1'), data_only=True)
-                wso = wbo[sheet]
-                self.__compare_wss(ws, wso)
-                self.__compare_wss(wso, ws)
-                # TODO: end to be removed
-
+                print('Template workbook {} was created successfully.'.format(target))
             except PermissionError:
                 print(EnergisticsPropertyConverter.WARN.format(target))
         else:
-            print('Template workbook {} not pre-created.'.format(target))
-
-    @staticmethod
-    def __compare_wss(wsn: Worksheet, wso: Worksheet):
-        # TODO remove, not needed
-        errors = []
-        for r, row in enumerate(wso.rows, start=1):
-            # print('\nCompare row {}'.format(r), end='')
-            for cell in row:
-                if cell.value is not None:
-                    o_value = cell.value
-                    col = cell.column
-                    row = cell.row
-                    n_value = wsn.cell(row, col).value
-                    if o_value != n_value:
-                        msg = 'R:{} [\n{}\n{}\n]'.format(row, o_value, n_value)
-                        # print(msg, end='')
-                        errors.append(msg)
-                    # else:
-                    #     print('.', end='')
-        if errors:
-            print('\nComparison Errors\n{}'.format('\n'.join(errors)))
-        # TODO: end to be removed
+            print('Template workbook {} is not pre-created. '
+                  'A file with the appropriate column(=property) names must exist.'.format(target))
 
     def __get_translation(self, what: str) -> dict:
         result = {}
@@ -804,6 +890,7 @@ class Unit(object):
 
 
 if __name__ == '__main__':
+    uqm = UnitQuantityAliasMappings()
     options = GeneratorOptions()
     pc = None
     if options.property_type or options.families:
