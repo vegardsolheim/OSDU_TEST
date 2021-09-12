@@ -1,0 +1,426 @@
+{
+	"unitMappingSet": {
+		"@version": "1.0",
+		"title": "Mapping from \"Code - Unit of Measure\" values in the \"EPSG V8.1\" data base to \"unit/symbol\" values in \n\t\tthe \"Energistics Unit of Measure Dictionary V1.0\" dictionary.\n\t",
+		"originator": "Energistics",
+		"description": "This document asserts a mapping from one dictionary to another. \n\t\tThe mapping is between items which appear to have the same semantics (i.e., are aliases). \n\t\tAll items in the \"from\" dictionary are listed. \n\t\tFor each \"from\" item, if no \"to\" item is listed then there does not appear to be a direct mapping. \n\t\tThis mapping is provided as an aid to migration and Energistics makes no guarantee of its accuracy. \n\t\tThe European Petroleum Survey Group (EPSG) data base (see www.epsg.org) is maintained by the \n\t\tInternational Association of Oil and Gas producers (OGP) Geomatics Committee. \n\t\tThis data is distributed under the Energistics License Agreement at http://www.energistics.org. \n\t\tUse of this file constitutes agreement with the Energistics License Agreement. \n\t\tCopyright (c) 2014 Energistics. \n\t\tAll rights reserved.\n\t",
+		"unitMap": [
+			{
+				"mapsFrom": "1024",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "This represents a bin node index with an unknown distance between nodes."
+			},
+			{
+				"mapsFrom": "9001",
+				"mapsTo": "m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9002",
+				"mapsTo": "ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9003",
+				"mapsTo": "ft[US]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9005",
+				"mapsTo": "ft[Cla]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9014",
+				"mapsTo": "fathom",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9030",
+				"mapsTo": "mi[naut]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9031",
+				"mapsTo": "m[Ger]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9033",
+				"mapsTo": "chain[US]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9034",
+				"mapsTo": "link[US]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9035",
+				"mapsTo": "mi[US]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9036",
+				"mapsTo": "km",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9037",
+				"mapsTo": "yd[Cla]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9038",
+				"mapsTo": "chain[Cla]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9039",
+				"mapsTo": "link[Cla]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9040",
+				"mapsTo": "yd[Se]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9041",
+				"mapsTo": "ft[Se]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9042",
+				"mapsTo": "chain[Se]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9043",
+				"mapsTo": "link[Se]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9050",
+				"mapsTo": "yd[BnA]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9051",
+				"mapsTo": "ft[BnA]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9052",
+				"mapsTo": "chain[BnA]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9053",
+				"mapsTo": "link[BnA]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9060",
+				"mapsTo": "yd[BnB]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9061",
+				"mapsTo": "ft[BnB]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9062",
+				"mapsTo": "chain[BnB]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9063",
+				"mapsTo": "link[BnB]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9070",
+				"mapsTo": "ft[Br65]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9080",
+				"mapsTo": "ft[Ind]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9081",
+				"mapsTo": "ft[Ind37]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9082",
+				"mapsTo": "ft[Ind62]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9083",
+				"mapsTo": "ft[Ind75]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9084",
+				"mapsTo": "yd[Ind]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9085",
+				"mapsTo": "yd[Ind37]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9086",
+				"mapsTo": "yd[Ind62]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9087",
+				"mapsTo": "yd[Ind75]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9093",
+				"mapsTo": "mi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9094",
+				"mapsTo": "ft[GC]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9095",
+				"mapsTo": "ft[Br36]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9096",
+				"mapsTo": "yd",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9097",
+				"mapsTo": "chain",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9098",
+				"mapsTo": "link",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9099",
+				"mapsTo": "yd[SeT]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9101",
+				"mapsTo": "rad",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9102",
+				"mapsTo": "dega",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "9103",
+				"mapsTo": "mina",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "9104",
+				"mapsTo": "seca",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "9105",
+				"mapsTo": "gon",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "9106",
+				"mapsTo": "gon",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "9107",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "This represents a compound value. Convert each component to a common unit and sum the values."
+			},
+			{
+				"mapsFrom": "9108",
+				"mapsTo": "",
+				"state": "conditional",
+				"note": "This represents a compound value. Convert each component to a common unit and sum the values."
+			},
+			{
+				"mapsFrom": "9109",
+				"mapsTo": "urad",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9110",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "This represents a compound value. Convert each component to a common unit and sum the values."
+			},
+			{
+				"mapsFrom": "9111",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "This represents a compound value. Convert each component to a common unit and sum the values."
+			},
+			{
+				"mapsFrom": "9112",
+				"mapsTo": "cgr",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "9113",
+				"mapsTo": "ccgr",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "9114",
+				"mapsTo": "mila",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "9115",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "This represents a compound value. Convert each component to a common unit and sum the values."
+			},
+			{
+				"mapsFrom": "9116",
+				"mapsTo": "",
+				"state": "conditional",
+				"note": "This represents a compound value. \n\t\t\tConvert each component to a common unit and sum the values. \n\t\t\tThe concept of \"hemisphere\" must be captured independent of units of measure.\n\t\t"
+			},
+			{
+				"mapsFrom": "9117",
+				"mapsTo": "",
+				"state": "conditional",
+				"note": "This represents a compound value. \n\t\t\tConvert each component to a common unit and sum the values. \n\t\t\tThe concept of \"hemisphere\" must be captured independent of units of measure.\n\t\t"
+			},
+			{
+				"mapsFrom": "9118",
+				"mapsTo": "",
+				"state": "conditional",
+				"note": "This represents a compound value. \n\t\t\tConvert each component to a common unit and sum the values. \n\t\t\tThe concept of \"hemisphere\" must be captured independent of units of measure.\n\t\t"
+			},
+			{
+				"mapsFrom": "9119",
+				"mapsTo": "",
+				"state": "conditional",
+				"note": "This represents a compound value. \n\t\t\tConvert each component to a common unit and sum the values. \n\t\t\tThe concept of \"hemisphere\" must be captured independent of units of measure.\n\t\t"
+			},
+			{
+				"mapsFrom": "9120",
+				"mapsTo": "",
+				"state": "conditional",
+				"note": "This represents a compound value. \n\t\t\tConvert each component to a common unit and sum the values. \n\t\t\tThe concept of \"hemisphere\" must be captured independent of units of measure.\n\t\t"
+			},
+			{
+				"mapsFrom": "9121",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "This represents a compound value. Convert each component to a common unit and sum the values."
+			},
+			{
+				"mapsFrom": "9122",
+				"mapsTo": "dega",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "9201",
+				"mapsTo": "Euc",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9202",
+				"mapsTo": "ppm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9203",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "Used when parameters are coefficients. \n\t\t\tThey inherently take the units which depend upon the term to which the coefficient applies.\n\t\t"
+			},
+			{
+				"mapsFrom": "9204",
+				"mapsTo": "",
+				"state": "conditional",
+				"note": "This repesents bin node indices which are 330 feet apart. \n\t\t\tConversion to metre from origin can be achieved by multiplying each index by 330 and applying the \n\t\t\t\"ft[US]\" to \"m\" conversion.\n\t\t"
+			},
+			{
+				"mapsFrom": "9205",
+				"mapsTo": "",
+				"state": "conditional",
+				"note": "This repesents bin node indices which are 165 feet apart. \n\t\t\tConversion to metre from origin can be achieved by multiplying each index by 165 and applying the \n\t\t\t\"ft[US]\" to \"m\" conversion.\n\t\t"
+			},
+			{
+				"mapsFrom": "9206",
+				"mapsTo": "",
+				"state": "conditional",
+				"note": "This repesents bin node indices which are 82.5 feet apart. \n\t\t\tConversion to metre from origin can be achieved by multiplying each index by 82.5 and applying the \n\t\t\t\"ft[US]\" to \"m\" conversion.\n\t\t"
+			},
+			{
+				"mapsFrom": "9207",
+				"mapsTo": "",
+				"state": "conditional",
+				"note": "This repesents bin node indices which are 37.5 metre apart. \n\t\t\tConversion to metre from origin can be achieved by multiplying each index by 37.5.\n\t\t"
+			},
+			{
+				"mapsFrom": "9208",
+				"mapsTo": "",
+				"state": "conditional",
+				"note": "This repesents bin node indices which are 25 metre apart. \n\t\t\tConversion to metre from origin can be achieved by multiplying each index by 25 .\n\t\t"
+			},
+			{
+				"mapsFrom": "9209",
+				"mapsTo": "",
+				"state": "conditional",
+				"note": "This repesents bin node indices which are 12.5 metre apart. \n\t\t\tConversion to metre from origin can be achieved by multiplying each index by 12.5 .\n\t\t"
+			},
+			{
+				"mapsFrom": "9210",
+				"mapsTo": "",
+				"state": "conditional",
+				"note": "This repesents bin node indices which are 6.25 metre apart. \n\t\t\tConversion to metre from origin can be achieved by multiplying each index by 6.25 .\n\t\t"
+			},
+			{
+				"mapsFrom": "9211",
+				"mapsTo": "",
+				"state": "conditional",
+				"note": "This repesents bin node indices which are 3.125 metre apart. \n\t\t\tConversion to metre from origin can be achieved by multiplying each index by 3.125 .\n\t\t"
+			},
+			{
+				"mapsFrom": "9300",
+				"mapsTo": "ft[SeT]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9301",
+				"mapsTo": "chain[SeT]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "9302",
+				"mapsTo": "link[SeT]",
+				"state": "identical"
+			}
+		]
+	}
+}
