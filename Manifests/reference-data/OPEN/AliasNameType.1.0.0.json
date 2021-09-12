@@ -21,13 +21,13 @@
         ]
       },
       "data": {
-        "Name": "Regulatory Identifier ",
+        "Name": "Regulatory Identifier",
         "Description": "The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).",
-        "Code": "RegulatoryIdentifier ",
+        "Code": "RegulatoryIdentifier",
         "AttributionAuthority": "OSDU",
         "AliasNameUniqueValueIndicator": true,
         "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:StandardIdentifier:",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 9c913e55."
       }
     },
     {
@@ -425,6 +425,35 @@
         "AliasNameUniqueValueIndicator": false,
         "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:Acronym:",
         "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName",
+      "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DisplayName",
+        "Description": "A name string alias designed to be used for display purposes. ",
+        "Code": "DisplayName",
+        "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": false,
+        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:Acronym:",
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 9c913e55."
       }
     }
   ]

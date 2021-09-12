@@ -116,7 +116,7 @@
         "ParentUnitQuantity": "1",
         "PersistableReference": "{\"ancestry\":\"1.dimensionless\",\"type\":\"UM\"}",
         "UnitDimension": "1",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -296,7 +296,7 @@
         "ParentUnitQuantity": "1/L",
         "PersistableReference": "{\"ancestry\":\"1/L.reciprocal length\",\"type\":\"UM\"}",
         "UnitDimension": "1/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -382,7 +382,7 @@
         "ParentUnitQuantity": "1/L2",
         "PersistableReference": "{\"ancestry\":\"1/L2.reciprocal area\",\"type\":\"UM\"}",
         "UnitDimension": "1/L2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -470,7 +470,7 @@
         "ParentUnitQuantity": "1/L3",
         "PersistableReference": "{\"ancestry\":\"1/L3.reciprocal volume\",\"type\":\"UM\"}",
         "UnitDimension": "1/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -555,7 +555,7 @@
         "ParentUnitQuantity": "1/M",
         "PersistableReference": "{\"ancestry\":\"1/M.reciprocal mass\",\"type\":\"UM\"}",
         "UnitDimension": "1/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -640,7 +640,7 @@
         "ParentUnitQuantity": "1/MT",
         "PersistableReference": "{\"ancestry\":\"1/MT.reciprocal (mass time)\",\"type\":\"UM\"}",
         "UnitDimension": "1/MT",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -745,7 +745,7 @@
         "ParentUnitQuantity": "1/T",
         "PersistableReference": "{\"ancestry\":\"1/T.reciprocal time\",\"type\":\"UM\"}",
         "UnitDimension": "1/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -841,7 +841,7 @@
         "ParentUnitQuantity": "A",
         "PersistableReference": "{\"ancestry\":\"A.plane angle\",\"type\":\"UM\"}",
         "UnitDimension": "A",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -937,7 +937,7 @@
         "ParentUnitQuantity": "A/L",
         "PersistableReference": "{\"ancestry\":\"A/L.angle per length\",\"type\":\"UM\"}",
         "UnitDimension": "A/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -1021,7 +1021,7 @@
         "ParentUnitQuantity": "A/L3",
         "PersistableReference": "{\"ancestry\":\"A/L3.angle per volume\",\"type\":\"UM\"}",
         "UnitDimension": "A/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -1139,7 +1139,7 @@
         "ParentUnitQuantity": "A/T",
         "PersistableReference": "{\"ancestry\":\"A/T.angular velocity\",\"type\":\"UM\"}",
         "UnitDimension": "A/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -1228,7 +1228,7 @@
         "ParentUnitQuantity": "A/T2",
         "PersistableReference": "{\"ancestry\":\"A/T2.angular acceleration\",\"type\":\"UM\"}",
         "UnitDimension": "A/T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -1387,7 +1387,7 @@
         "ParentUnitQuantity": "D/L",
         "PersistableReference": "{\"ancestry\":\"D/L.temperature interval per length\",\"type\":\"UM\"}",
         "UnitDimension": "D/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -1476,7 +1476,7 @@
         "ParentUnitQuantity": "D/T",
         "PersistableReference": "{\"ancestry\":\"D/T.temperature interval per time\",\"type\":\"UM\"}",
         "UnitDimension": "D/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -1632,7 +1632,7 @@
         "ParentUnitQuantity": "DT3/L2M",
         "PersistableReference": "{\"ancestry\":\"DT3/L2M.thermal resistance\",\"type\":\"UM\"}",
         "UnitDimension": "DT3/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -1723,7 +1723,7 @@
         "ParentUnitQuantity": "DT3/M",
         "PersistableReference": "{\"ancestry\":\"DT3/M.thermal insulance\",\"type\":\"UM\"}",
         "UnitDimension": "DT3/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -1833,7 +1833,7 @@
         "ParentUnitQuantity": "I",
         "PersistableReference": "{\"ancestry\":\"I.electric current\",\"type\":\"UM\"}",
         "UnitDimension": "I",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -1938,7 +1938,7 @@
         "ParentUnitQuantity": "I/L",
         "PersistableReference": "{\"ancestry\":\"I/L.magnetic field strength\",\"type\":\"UM\"}",
         "UnitDimension": "I/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -2028,7 +2028,7 @@
         "ParentUnitQuantity": "I/L2",
         "PersistableReference": "{\"ancestry\":\"I/L2.electric current density\",\"type\":\"UM\"}",
         "UnitDimension": "I/L2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -2111,7 +2111,7 @@
         "ParentUnitQuantity": "I2T2/L2M",
         "PersistableReference": "{\"ancestry\":\"I2T2/L2M.reluctance\",\"type\":\"UM\"}",
         "UnitDimension": "I2T2/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -2236,7 +2236,7 @@
         "ParentUnitQuantity": "I2T3/L2M",
         "PersistableReference": "{\"ancestry\":\"I2T3/L2M.electric conductance\",\"type\":\"UM\"}",
         "UnitDimension": "I2T3/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -2322,7 +2322,7 @@
         "ParentUnitQuantity": "I2T3/L3M",
         "PersistableReference": "{\"ancestry\":\"I2T3/L3M.electric conductivity\",\"type\":\"UM\"}",
         "UnitDimension": "I2T3/L3M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -2417,7 +2417,7 @@
         "ParentUnitQuantity": "I2T4/L2M",
         "PersistableReference": "{\"ancestry\":\"I2T4/L2M.capacitance\",\"type\":\"UM\"}",
         "UnitDimension": "I2T4/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -2501,7 +2501,7 @@
         "ParentUnitQuantity": "I2T4/L3M",
         "PersistableReference": "{\"ancestry\":\"I2T4/L3M.permittivity\",\"type\":\"UM\"}",
         "UnitDimension": "I2T4/L3M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -2589,7 +2589,7 @@
         "ParentUnitQuantity": "IL2",
         "PersistableReference": "{\"ancestry\":\"IL2.electromagnetic moment\",\"type\":\"UM\"}",
         "UnitDimension": "IL2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -2672,7 +2672,7 @@
         "ParentUnitQuantity": "ILT",
         "PersistableReference": "{\"ancestry\":\"ILT.dipole moment\",\"type\":\"UM\"}",
         "UnitDimension": "ILT",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -2799,7 +2799,7 @@
         "ParentUnitQuantity": "IT",
         "PersistableReference": "{\"ancestry\":\"IT.electric charge\",\"type\":\"UM\"}",
         "UnitDimension": "IT",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -2895,7 +2895,7 @@
         "ParentUnitQuantity": "IT/L2",
         "PersistableReference": "{\"ancestry\":\"IT/L2.electric charge per area\",\"type\":\"UM\"}",
         "UnitDimension": "IT/L2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -2986,7 +2986,7 @@
         "ParentUnitQuantity": "IT/L3",
         "PersistableReference": "{\"ancestry\":\"IT/L3.electric charge per volume\",\"type\":\"UM\"}",
         "UnitDimension": "IT/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -3071,7 +3071,7 @@
         "ParentUnitQuantity": "IT/M",
         "PersistableReference": "{\"ancestry\":\"IT/M.electric charge per mass\",\"type\":\"UM\"}",
         "UnitDimension": "IT/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -3155,7 +3155,7 @@
         "ParentUnitQuantity": "IT3/L2M",
         "PersistableReference": "{\"ancestry\":\"IT3/L2M.reciprocal electric potential difference\",\"type\":\"UM\"}",
         "UnitDimension": "IT3/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -3239,7 +3239,7 @@
         "ParentUnitQuantity": "J",
         "PersistableReference": "{\"ancestry\":\"J.luminous intensity\",\"type\":\"UM\"}",
         "UnitDimension": "J",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -3322,7 +3322,7 @@
         "ParentUnitQuantity": "J/L2",
         "PersistableReference": "{\"ancestry\":\"J/L2.luminance\",\"type\":\"UM\"}",
         "UnitDimension": "J/L2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -3405,7 +3405,7 @@
         "ParentUnitQuantity": "JS",
         "PersistableReference": "{\"ancestry\":\"JS.luminous flux\",\"type\":\"UM\"}",
         "UnitDimension": "JS",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -3506,7 +3506,7 @@
         "ParentUnitQuantity": "JS/L2",
         "PersistableReference": "{\"ancestry\":\"JS/L2.illuminance\",\"type\":\"UM\"}",
         "UnitDimension": "JS/L2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -3589,7 +3589,7 @@
         "ParentUnitQuantity": "JST",
         "PersistableReference": "{\"ancestry\":\"JST.quantity of light\",\"type\":\"UM\"}",
         "UnitDimension": "JST",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -3673,7 +3673,7 @@
         "ParentUnitQuantity": "JST/L2",
         "PersistableReference": "{\"ancestry\":\"JST/L2.light exposure\",\"type\":\"UM\"}",
         "UnitDimension": "JST/L2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -3756,7 +3756,7 @@
         "ParentUnitQuantity": "JST3/L2M",
         "PersistableReference": "{\"ancestry\":\"JST3/L2M.luminous efficacy\",\"type\":\"UM\"}",
         "UnitDimension": "JST3/L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -3842,7 +3842,7 @@
         "ParentUnitQuantity": "K",
         "PersistableReference": "{\"ancestry\":\"K.thermodynamic temperature\",\"type\":\"UM\"}",
         "UnitDimension": "K",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -4167,7 +4167,7 @@
         "ParentUnitQuantity": "L",
         "PersistableReference": "{\"ancestry\":\"L.length\",\"type\":\"UM\"}",
         "UnitDimension": "L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -4251,7 +4251,7 @@
         "ParentUnitQuantity": "L/D",
         "PersistableReference": "{\"ancestry\":\"L/D.length per temperature\",\"type\":\"UM\"}",
         "UnitDimension": "L/D",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -4443,7 +4443,7 @@
         "ParentUnitQuantity": "L/T",
         "PersistableReference": "{\"ancestry\":\"L/T.length per time\",\"type\":\"UM\"}",
         "UnitDimension": "L/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -4533,7 +4533,7 @@
         "ParentUnitQuantity": "L/T2",
         "PersistableReference": "{\"ancestry\":\"L/T2.linear acceleration\",\"type\":\"UM\"}",
         "UnitDimension": "L/T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -4634,7 +4634,7 @@
         "ParentUnitQuantity": "L2",
         "PersistableReference": "{\"ancestry\":\"L2.area\",\"type\":\"UM\"}",
         "UnitDimension": "L2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -4734,7 +4734,7 @@
         "ParentUnitQuantity": "L2/DT2",
         "PersistableReference": "{\"ancestry\":\"L2/DT2.specific heat capacity\",\"type\":\"UM\"}",
         "UnitDimension": "L2/DT2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -4820,7 +4820,7 @@
         "ParentUnitQuantity": "L2/M",
         "PersistableReference": "{\"ancestry\":\"L2/M.area per mass\",\"type\":\"UM\"}",
         "UnitDimension": "L2/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -4903,7 +4903,7 @@
         "ParentUnitQuantity": "L2/N",
         "PersistableReference": "{\"ancestry\":\"L2/N.area per amount of substance\",\"type\":\"UM\"}",
         "UnitDimension": "L2/N",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -4988,7 +4988,7 @@
         "ParentUnitQuantity": "L2/T",
         "PersistableReference": "{\"ancestry\":\"L2/T.area per time\",\"type\":\"UM\"}",
         "UnitDimension": "L2/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -5096,7 +5096,7 @@
         "ParentUnitQuantity": "L2/T2",
         "PersistableReference": "{\"ancestry\":\"L2/T2.energy per mass\",\"type\":\"UM\"}",
         "UnitDimension": "L2/T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -5183,7 +5183,7 @@
         "ParentUnitQuantity": "L2/T3",
         "PersistableReference": "{\"ancestry\":\"L2/T3.(energy per mass) per time\",\"type\":\"UM\"}",
         "UnitDimension": "L2/T3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -5267,7 +5267,7 @@
         "ParentUnitQuantity": "L2M",
         "PersistableReference": "{\"ancestry\":\"L2M.moment of inertia\",\"type\":\"UM\"}",
         "UnitDimension": "L2M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -5363,7 +5363,7 @@
         "ParentUnitQuantity": "L2M/DNT2",
         "PersistableReference": "{\"ancestry\":\"L2M/DNT2.molar heat capacity\",\"type\":\"UM\"}",
         "UnitDimension": "L2M/DNT2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -5446,7 +5446,7 @@
         "ParentUnitQuantity": "L2M/DT2",
         "PersistableReference": "{\"ancestry\":\"L2M/DT2.heat capacity\",\"type\":\"UM\"}",
         "UnitDimension": "L2M/DT2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -5529,7 +5529,7 @@
         "ParentUnitQuantity": "L2M/DT3",
         "PersistableReference": "{\"ancestry\":\"L2M/DT3.thermal conductance\",\"type\":\"UM\"}",
         "UnitDimension": "L2M/DT3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -5638,7 +5638,7 @@
         "ParentUnitQuantity": "L2M/I2T2",
         "PersistableReference": "{\"ancestry\":\"L2M/I2T2.inductance\",\"type\":\"UM\"}",
         "UnitDimension": "L2M/I2T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -5753,7 +5753,7 @@
         "ParentUnitQuantity": "L2M/I2T3",
         "PersistableReference": "{\"ancestry\":\"L2M/I2T3.electric resistance\",\"type\":\"UM\"}",
         "UnitDimension": "L2M/I2T3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -5848,7 +5848,7 @@
         "ParentUnitQuantity": "L2M/IT2",
         "PersistableReference": "{\"ancestry\":\"L2M/IT2.magnetic flux\",\"type\":\"UM\"}",
         "UnitDimension": "L2M/IT2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -5952,7 +5952,7 @@
         "ParentUnitQuantity": "L2M/IT3",
         "PersistableReference": "{\"ancestry\":\"L2M/IT3.electric potential difference\",\"type\":\"UM\"}",
         "UnitDimension": "L2M/IT3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -6049,7 +6049,7 @@
         "ParentUnitQuantity": "L2M/NT2",
         "PersistableReference": "{\"ancestry\":\"L2M/NT2.molar energy\",\"type\":\"UM\"}",
         "UnitDimension": "L2M/NT2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -6132,7 +6132,7 @@
         "ParentUnitQuantity": "L2M/ST3",
         "PersistableReference": "{\"ancestry\":\"L2M/ST3.radiant intensity\",\"type\":\"UM\"}",
         "UnitDimension": "L2M/ST3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -6295,7 +6295,7 @@
         "ParentUnitQuantity": "L2M/T2",
         "PersistableReference": "{\"ancestry\":\"L2M/T2.energy\",\"type\":\"UM\"}",
         "UnitDimension": "L2M/T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -6579,7 +6579,7 @@
         "ParentUnitQuantity": "L3",
         "PersistableReference": "{\"ancestry\":\"L3.volume\",\"type\":\"UM\"}",
         "UnitDimension": "L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -6786,7 +6786,7 @@
         "ParentUnitQuantity": "L3/M",
         "PersistableReference": "{\"ancestry\":\"L3/M.volume per mass\",\"type\":\"UM\"}",
         "UnitDimension": "L3/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -6874,7 +6874,7 @@
         "ParentUnitQuantity": "L3/N",
         "PersistableReference": "{\"ancestry\":\"L3/N.molar volume\",\"type\":\"UM\"}",
         "UnitDimension": "L3/N",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -7013,7 +7013,7 @@
         "ParentUnitQuantity": "L3/T",
         "PersistableReference": "{\"ancestry\":\"L3/T.volume per time\",\"type\":\"UM\"}",
         "UnitDimension": "L3/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -7109,7 +7109,7 @@
         "ParentUnitQuantity": "L3/T2",
         "PersistableReference": "{\"ancestry\":\"L3/T2.(volume per time) per time\",\"type\":\"UM\"}",
         "UnitDimension": "L3/T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -7197,7 +7197,7 @@
         "ParentUnitQuantity": "L3M/I2T3",
         "PersistableReference": "{\"ancestry\":\"L3M/I2T3.electrical resistivity\",\"type\":\"UM\"}",
         "UnitDimension": "L3M/I2T3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -7280,7 +7280,7 @@
         "ParentUnitQuantity": "L3M/IT2",
         "PersistableReference": "{\"ancestry\":\"L3M/IT2.magnetic dipole moment\",\"type\":\"UM\"}",
         "UnitDimension": "L3M/IT2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -7371,7 +7371,7 @@
         "ParentUnitQuantity": "L3M/T2",
         "PersistableReference": "{\"ancestry\":\"L3M/T2.force area\",\"type\":\"UM\"}",
         "UnitDimension": "L3M/T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -7457,7 +7457,7 @@
         "ParentUnitQuantity": "L3T/M",
         "PersistableReference": "{\"ancestry\":\"L3T/M.(volume per time) per (pressure length)\",\"type\":\"UM\"}",
         "UnitDimension": "L3T/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -7552,7 +7552,7 @@
         "ParentUnitQuantity": "L4",
         "PersistableReference": "{\"ancestry\":\"L4.second moment of area\",\"type\":\"UM\"}",
         "UnitDimension": "L4",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -7637,7 +7637,7 @@
         "ParentUnitQuantity": "L4/T",
         "PersistableReference": "{\"ancestry\":\"L4/T.(volume per time) length\",\"type\":\"UM\"}",
         "UnitDimension": "L4/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -7730,7 +7730,7 @@
         "ParentUnitQuantity": "L4T/M",
         "PersistableReference": "{\"ancestry\":\"L4T/M.(volume per time) per pressure\",\"type\":\"UM\"}",
         "UnitDimension": "L4T/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -7887,7 +7887,7 @@
         "ParentUnitQuantity": "LM",
         "PersistableReference": "{\"ancestry\":\"LM.mass length\",\"type\":\"UM\"}",
         "UnitDimension": "LM",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -7974,7 +7974,7 @@
         "ParentUnitQuantity": "LM/DT3",
         "PersistableReference": "{\"ancestry\":\"LM/DT3.thermal conductivity\",\"type\":\"UM\"}",
         "UnitDimension": "LM/DT3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -8058,7 +8058,7 @@
         "ParentUnitQuantity": "LM/I2T2",
         "PersistableReference": "{\"ancestry\":\"LM/I2T2.magnetic permeability\",\"type\":\"UM\"}",
         "UnitDimension": "LM/I2T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -8143,7 +8143,7 @@
         "ParentUnitQuantity": "LM/I2T3",
         "PersistableReference": "{\"ancestry\":\"LM/I2T3.electric resistance per length\",\"type\":\"UM\"}",
         "UnitDimension": "LM/I2T3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -8227,7 +8227,7 @@
         "ParentUnitQuantity": "LM/IT2",
         "PersistableReference": "{\"ancestry\":\"LM/IT2.magnetic vector potential\",\"type\":\"UM\"}",
         "UnitDimension": "LM/IT2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -8314,7 +8314,7 @@
         "ParentUnitQuantity": "LM/IT3",
         "PersistableReference": "{\"ancestry\":\"LM/IT3.electric field strength\",\"type\":\"UM\"}",
         "UnitDimension": "LM/IT3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -8403,7 +8403,7 @@
         "ParentUnitQuantity": "LM/T",
         "PersistableReference": "{\"ancestry\":\"LM/T.momentum\",\"type\":\"UM\"}",
         "UnitDimension": "LM/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -8512,7 +8512,7 @@
         "ParentUnitQuantity": "LM/T2",
         "PersistableReference": "{\"ancestry\":\"LM/T2.force\",\"type\":\"UM\"}",
         "UnitDimension": "LM/T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -8605,7 +8605,7 @@
         "ParentUnitQuantity": "LT2/M",
         "PersistableReference": "{\"ancestry\":\"LT2/M.reciprocal pressure\",\"type\":\"UM\"}",
         "UnitDimension": "LT2/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -8713,7 +8713,7 @@
         "ParentUnitQuantity": "M",
         "PersistableReference": "{\"ancestry\":\"M.mass\",\"type\":\"UM\"}",
         "UnitDimension": "M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -8799,7 +8799,7 @@
         "ParentUnitQuantity": "M/DLT3",
         "PersistableReference": "{\"ancestry\":\"M/DLT3.volumetric heat transfer coefficient\",\"type\":\"UM\"}",
         "UnitDimension": "M/DLT3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -8892,7 +8892,7 @@
         "ParentUnitQuantity": "M/DT3",
         "PersistableReference": "{\"ancestry\":\"M/DT3.heat transfer coefficient\",\"type\":\"UM\"}",
         "UnitDimension": "M/DT3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -9087,7 +9087,7 @@
         "ParentUnitQuantity": "M/IT2",
         "PersistableReference": "{\"ancestry\":\"M/IT2.magnetic flux density\",\"type\":\"UM\"}",
         "UnitDimension": "M/IT2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -9184,7 +9184,7 @@
         "ParentUnitQuantity": "M/L",
         "PersistableReference": "{\"ancestry\":\"M/L.mass per length\",\"type\":\"UM\"}",
         "UnitDimension": "M/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -9281,7 +9281,7 @@
         "ParentUnitQuantity": "M/L2",
         "PersistableReference": "{\"ancestry\":\"M/L2.mass per area\",\"type\":\"UM\"}",
         "UnitDimension": "M/L2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -9375,7 +9375,7 @@
         "ParentUnitQuantity": "M/L2T",
         "PersistableReference": "{\"ancestry\":\"M/L2T.(mass per time) per area\",\"type\":\"UM\"}",
         "UnitDimension": "M/L2T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -9489,7 +9489,7 @@
         "ParentUnitQuantity": "M/L2T2",
         "PersistableReference": "{\"ancestry\":\"M/L2T2.force per volume\",\"type\":\"UM\"}",
         "UnitDimension": "M/L2T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -9630,7 +9630,7 @@
         "ParentUnitQuantity": "M/L3",
         "PersistableReference": "{\"ancestry\":\"M/L3.mass per volume\",\"type\":\"UM\"}",
         "UnitDimension": "M/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -9724,7 +9724,7 @@
         "ParentUnitQuantity": "M/L4",
         "PersistableReference": "{\"ancestry\":\"M/L4.(mass per volume) per length\",\"type\":\"UM\"}",
         "UnitDimension": "M/L4",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -9818,7 +9818,7 @@
         "ParentUnitQuantity": "M/L4T",
         "PersistableReference": "{\"ancestry\":\"M/L4T.pressure time per volume\",\"type\":\"UM\"}",
         "UnitDimension": "M/L4T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -9902,7 +9902,7 @@
         "ParentUnitQuantity": "M/L4T2",
         "PersistableReference": "{\"ancestry\":\"M/L4T2.pressure per volume\",\"type\":\"UM\"}",
         "UnitDimension": "M/L4T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -9993,7 +9993,7 @@
         "ParentUnitQuantity": "M/LT",
         "PersistableReference": "{\"ancestry\":\"M/LT.(mass per time) per length\",\"type\":\"UM\"}",
         "UnitDimension": "M/LT",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -10148,7 +10148,7 @@
         "ParentUnitQuantity": "M/LT2",
         "PersistableReference": "{\"ancestry\":\"M/LT2.energy per volume\",\"type\":\"UM\"}",
         "UnitDimension": "M/LT2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -10248,7 +10248,7 @@
         "ParentUnitQuantity": "M/LT3",
         "PersistableReference": "{\"ancestry\":\"M/LT3.power per volume\",\"type\":\"UM\"}",
         "UnitDimension": "M/LT3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -10399,7 +10399,7 @@
         "ParentUnitQuantity": "M/ST3",
         "PersistableReference": "{\"ancestry\":\"M/ST3.radiance\",\"type\":\"UM\"}",
         "UnitDimension": "M/ST3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -10512,7 +10512,7 @@
         "ParentUnitQuantity": "M/T",
         "PersistableReference": "{\"ancestry\":\"M/T.mass per time\",\"type\":\"UM\"}",
         "UnitDimension": "M/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -10612,7 +10612,7 @@
         "ParentUnitQuantity": "M/T2",
         "PersistableReference": "{\"ancestry\":\"M/T2.energy per area\",\"type\":\"UM\"}",
         "UnitDimension": "M/T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -10766,7 +10766,7 @@
         "ParentUnitQuantity": "M/T3",
         "PersistableReference": "{\"ancestry\":\"M/T3.power per area\",\"type\":\"UM\"}",
         "UnitDimension": "M/T3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -10854,7 +10854,7 @@
         "ParentUnitQuantity": "M2/L2T4",
         "PersistableReference": "{\"ancestry\":\"M2/L2T4.pressure squared\",\"type\":\"UM\"}",
         "UnitDimension": "M2/L2T4",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -10941,7 +10941,7 @@
         "ParentUnitQuantity": "N",
         "PersistableReference": "{\"ancestry\":\"N.amount of substance\",\"type\":\"UM\"}",
         "UnitDimension": "N",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -11024,7 +11024,7 @@
         "ParentUnitQuantity": "N/L2",
         "PersistableReference": "{\"ancestry\":\"N/L2.amount of substance per area\",\"type\":\"UM\"}",
         "UnitDimension": "N/L2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -11109,7 +11109,7 @@
         "ParentUnitQuantity": "N/L2T",
         "PersistableReference": "{\"ancestry\":\"N/L2T.(amount of substance per time) per area\",\"type\":\"UM\"}",
         "UnitDimension": "N/L2T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -11206,7 +11206,7 @@
         "ParentUnitQuantity": "N/L3",
         "PersistableReference": "{\"ancestry\":\"N/L3.amount of substance per volume\",\"type\":\"UM\"}",
         "UnitDimension": "N/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -11293,7 +11293,7 @@
         "ParentUnitQuantity": "N/T",
         "PersistableReference": "{\"ancestry\":\"N/T.amount of substance per time\",\"type\":\"UM\"}",
         "UnitDimension": "N/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -11376,7 +11376,7 @@
         "ParentUnitQuantity": "S",
         "PersistableReference": "{\"ancestry\":\"S.solid angle\",\"type\":\"UM\"}",
         "UnitDimension": "S",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -11507,7 +11507,7 @@
         "ParentUnitQuantity": "T",
         "PersistableReference": "{\"ancestry\":\"T.time\",\"type\":\"UM\"}",
         "UnitDimension": "T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -11631,7 +11631,7 @@
         "ParentUnitQuantity": "T/L",
         "PersistableReference": "{\"ancestry\":\"T/L.time per length\",\"type\":\"UM\"}",
         "UnitDimension": "T/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -11729,7 +11729,7 @@
         "ParentUnitQuantity": "T/L3",
         "PersistableReference": "{\"ancestry\":\"T/L3.time per volume\",\"type\":\"UM\"}",
         "UnitDimension": "T/L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -11887,7 +11887,7 @@
         "ParentUnitQuantity": "T2/L2",
         "PersistableReference": "{\"ancestry\":\"T2/L2.mass per energy\",\"type\":\"UM\"}",
         "UnitDimension": "T2/L2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -11971,7 +11971,7 @@
         "ParentUnitQuantity": "T2/LM",
         "PersistableReference": "{\"ancestry\":\"T2/LM.reciprocal force\",\"type\":\"UM\"}",
         "UnitDimension": "T2/LM",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -12134,7 +12134,7 @@
         "ParentUnitQuantity": "1",
         "PersistableReference": "{\"ancestry\":\"1.force per force\",\"type\":\"UM\"}",
         "UnitDimension": "1",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -12192,7 +12192,7 @@
         "ParentUnitQuantity": "1",
         "PersistableReference": "{\"ancestry\":\"1.power per power\",\"type\":\"UM\"}",
         "UnitDimension": "1",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -12244,7 +12244,7 @@
         "ParentUnitQuantity": "1",
         "PersistableReference": "{\"ancestry\":\"1.digital storage\",\"type\":\"UM\"}",
         "UnitDimension": "1",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -12319,7 +12319,7 @@
         "ParentUnitQuantity": "1",
         "PersistableReference": "{\"ancestry\":\"1.mass per mass\",\"type\":\"UM\"}",
         "UnitDimension": "1",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -12415,7 +12415,7 @@
         "ParentUnitQuantity": "1",
         "PersistableReference": "{\"ancestry\":\"1.length per length\",\"type\":\"UM\"}",
         "UnitDimension": "1",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -12481,7 +12481,7 @@
         "ParentUnitQuantity": "1",
         "PersistableReference": "{\"ancestry\":\"1.area per area\",\"type\":\"UM\"}",
         "UnitDimension": "1",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -12631,7 +12631,7 @@
         "ParentUnitQuantity": "1",
         "PersistableReference": "{\"ancestry\":\"1.volume per volume\",\"type\":\"UM\"}",
         "UnitDimension": "1",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -12726,7 +12726,7 @@
         "ParentUnitQuantity": "1",
         "PersistableReference": "{\"ancestry\":\"1.time per time\",\"type\":\"UM\"}",
         "UnitDimension": "1",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -12778,7 +12778,7 @@
         "ParentUnitQuantity": "1/D",
         "PersistableReference": "{\"ancestry\":\"1/D.linear thermal expansion\",\"type\":\"UM\"}",
         "UnitDimension": "1/D",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -12835,7 +12835,7 @@
         "ParentUnitQuantity": "1/D",
         "PersistableReference": "{\"ancestry\":\"1/D.volumetric thermal expansion\",\"type\":\"UM\"}",
         "UnitDimension": "1/D",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -12894,7 +12894,7 @@
         "ParentUnitQuantity": "1/L",
         "PersistableReference": "{\"ancestry\":\"1/L.area per volume\",\"type\":\"UM\"}",
         "UnitDimension": "1/L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -12955,7 +12955,7 @@
         "ParentUnitQuantity": "1/L2",
         "PersistableReference": "{\"ancestry\":\"1/L2.length per volume\",\"type\":\"UM\"}",
         "UnitDimension": "1/L2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -13049,7 +13049,7 @@
         "ParentUnitQuantity": "1/T",
         "PersistableReference": "{\"ancestry\":\"1/T.activity [of radioactivity]\",\"type\":\"UM\"}",
         "UnitDimension": "1/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -13110,7 +13110,7 @@
         "ParentUnitQuantity": "1/T",
         "PersistableReference": "{\"ancestry\":\"1/T.frequency\",\"type\":\"UM\"}",
         "UnitDimension": "1/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -13160,7 +13160,7 @@
         "ParentUnitQuantity": "1/T",
         "PersistableReference": "{\"ancestry\":\"1/T.data transfer speed\",\"type\":\"UM\"}",
         "UnitDimension": "1/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -13210,7 +13210,7 @@
         "ParentUnitQuantity": "1/T",
         "PersistableReference": "{\"ancestry\":\"1/T.(volume per time) per volume\",\"type\":\"UM\"}",
         "UnitDimension": "1/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -13262,7 +13262,7 @@
         "ParentUnitQuantity": "D",
         "PersistableReference": "{\"ancestry\":\"D.temperature interval\",\"type\":\"UM\"}",
         "UnitDimension": "D",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -13334,7 +13334,7 @@
         "ParentUnitQuantity": "L",
         "PersistableReference": "{\"ancestry\":\"L.volume per area\",\"type\":\"UM\"}",
         "UnitDimension": "L",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -13396,7 +13396,7 @@
         "ParentUnitQuantity": "L/T",
         "PersistableReference": "{\"ancestry\":\"L/T.(volume per time) per area\",\"type\":\"UM\"}",
         "UnitDimension": "L/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -13453,7 +13453,7 @@
         "ParentUnitQuantity": "L2",
         "PersistableReference": "{\"ancestry\":\"L2.permeability rock\",\"type\":\"UM\"}",
         "UnitDimension": "L2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -13525,7 +13525,7 @@
         "ParentUnitQuantity": "L2",
         "PersistableReference": "{\"ancestry\":\"L2.volume per length\",\"type\":\"UM\"}",
         "UnitDimension": "L2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -13588,7 +13588,7 @@
         "ParentUnitQuantity": "L2/T",
         "PersistableReference": "{\"ancestry\":\"L2/T.kinematic viscosity\",\"type\":\"UM\"}",
         "UnitDimension": "L2/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -13648,7 +13648,7 @@
         "ParentUnitQuantity": "L2/T",
         "PersistableReference": "{\"ancestry\":\"L2/T.thermal diffusivity\",\"type\":\"UM\"}",
         "UnitDimension": "L2/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -13716,7 +13716,7 @@
         "ParentUnitQuantity": "L2/T",
         "PersistableReference": "{\"ancestry\":\"L2/T.(volume per time) per length\",\"type\":\"UM\"}",
         "UnitDimension": "L2/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -13765,7 +13765,7 @@
         "ParentUnitQuantity": "L2/T",
         "PersistableReference": "{\"ancestry\":\"L2/T.diffusion coefficient\",\"type\":\"UM\"}",
         "UnitDimension": "L2/T",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -13839,7 +13839,7 @@
         "ParentUnitQuantity": "L2/T2",
         "PersistableReference": "{\"ancestry\":\"L2/T2.absorbed dose\",\"type\":\"UM\"}",
         "UnitDimension": "L2/T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -13891,7 +13891,7 @@
         "ParentUnitQuantity": "L2/T2",
         "PersistableReference": "{\"ancestry\":\"L2/T2.dose equivalent\",\"type\":\"UM\"}",
         "UnitDimension": "L2/T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -13967,7 +13967,7 @@
         "ParentUnitQuantity": "L2M/T2",
         "PersistableReference": "{\"ancestry\":\"L2M/T2.moment of force\",\"type\":\"UM\"}",
         "UnitDimension": "L2M/T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -14038,7 +14038,7 @@
         "ParentUnitQuantity": "L2M/T3",
         "PersistableReference": "{\"ancestry\":\"L2M/T3.heat flow rate\",\"type\":\"UM\"}",
         "UnitDimension": "L2M/T3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -14119,7 +14119,7 @@
         "ParentUnitQuantity": "L2M/T3",
         "PersistableReference": "{\"ancestry\":\"L2M/T3.power\",\"type\":\"UM\"}",
         "UnitDimension": "L2M/T3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -14172,7 +14172,7 @@
         "ParentUnitQuantity": "L3",
         "PersistableReference": "{\"ancestry\":\"L3.permeability length\",\"type\":\"UM\"}",
         "UnitDimension": "L3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -14227,7 +14227,7 @@
         "ParentUnitQuantity": "L3T/M",
         "PersistableReference": "{\"ancestry\":\"L3T/M.mobility\",\"type\":\"UM\"}",
         "UnitDimension": "L3T/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -14279,7 +14279,7 @@
         "ParentUnitQuantity": "LM/DT3",
         "PersistableReference": "{\"ancestry\":\"LM/DT3.energy length per time area temperature\",\"type\":\"UM\"}",
         "UnitDimension": "LM/DT3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -14329,7 +14329,7 @@
         "ParentUnitQuantity": "LM/T2",
         "PersistableReference": "{\"ancestry\":\"LM/T2.energy length per area\",\"type\":\"UM\"}",
         "UnitDimension": "LM/T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -14384,7 +14384,7 @@
         "ParentUnitQuantity": "LM/T2",
         "PersistableReference": "{\"ancestry\":\"LM/T2.energy per length\",\"type\":\"UM\"}",
         "UnitDimension": "LM/T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -14442,7 +14442,7 @@
         "ParentUnitQuantity": "LM/T2",
         "PersistableReference": "{\"ancestry\":\"LM/T2.force length per length\",\"type\":\"UM\"}",
         "UnitDimension": "LM/T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -14496,7 +14496,7 @@
         "ParentUnitQuantity": "LT2/M",
         "PersistableReference": "{\"ancestry\":\"LT2/M.isothermal compressibility\",\"type\":\"UM\"}",
         "UnitDimension": "LT2/M",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -14565,7 +14565,7 @@
         "ParentUnitQuantity": "M/LT",
         "PersistableReference": "{\"ancestry\":\"M/LT.dynamic viscosity\",\"type\":\"UM\"}",
         "UnitDimension": "M/LT",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -14686,7 +14686,7 @@
         "ParentUnitQuantity": "M/LT2",
         "PersistableReference": "{\"ancestry\":\"M/LT2.pressure\",\"type\":\"UM\"}",
         "UnitDimension": "M/LT2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -14748,7 +14748,7 @@
         "ParentUnitQuantity": "M/LT3",
         "PersistableReference": "{\"ancestry\":\"M/LT3.pressure per time\",\"type\":\"UM\"}",
         "UnitDimension": "M/LT3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -14801,7 +14801,7 @@
         "ParentUnitQuantity": "M/LT3",
         "PersistableReference": "{\"ancestry\":\"M/LT3.pressure squared per (force time per area)\",\"type\":\"UM\"}",
         "UnitDimension": "M/LT3",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -14907,7 +14907,7 @@
         "ParentUnitQuantity": "M/T2",
         "PersistableReference": "{\"ancestry\":\"M/T2.force per length\",\"type\":\"UM\"}",
         "UnitDimension": "M/T2",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -14957,7 +14957,7 @@
         "ParentUnitQuantity": "none",
         "PersistableReference": "{\"ancestry\":\"none.logarithmic power ratio\",\"type\":\"UM\"}",
         "UnitDimension": "none",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -15057,7 +15057,7 @@
         "ParentUnitQuantity": "none",
         "PersistableReference": "{\"ancestry\":\"none.attenuation per frequency interval\",\"type\":\"UM\"}",
         "UnitDimension": "none",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -15114,7 +15114,7 @@
         "ParentUnitQuantity": "none",
         "PersistableReference": "{\"ancestry\":\"none.logarithmic power ratio per length\",\"type\":\"UM\"}",
         "UnitDimension": "none",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -15163,7 +15163,7 @@
         "ParentUnitQuantity": "none",
         "PersistableReference": "{\"ancestry\":\"none.frequency interval\",\"type\":\"UM\"}",
         "UnitDimension": "none",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -15218,7 +15218,7 @@
         "ParentUnitQuantity": "none",
         "PersistableReference": "{\"ancestry\":\"none.potential difference per power drop\",\"type\":\"UM\"}",
         "UnitDimension": "none",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -15304,7 +15304,7 @@
         "ParentUnitQuantity": "none",
         "PersistableReference": "{\"ancestry\":\"none.API gamma ray\",\"type\":\"UM\"}",
         "UnitDimension": "none",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     },
     {
@@ -15353,7 +15353,7 @@
         "ParentUnitQuantity": "none",
         "PersistableReference": "{\"ancestry\":\"none.API neutron\",\"type\":\"UM\"}",
         "UnitDimension": "none",
-        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Published/UnitQuantity.1.0.0.xlsx; commit SHA 1ed9382e."
       }
     }
   ]
