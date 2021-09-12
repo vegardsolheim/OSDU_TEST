@@ -630,7 +630,7 @@ class UnitQuantityAliasMappings(object):
         sources = ['OpenSpirit.json', 'POSC_QuantityClass.json', 'POSC_UnitDictionary.json']
         def_organizations = [Constants.OPEN_SPIRIT, Constants.POSC, Constants.POSC]
         for i, source in enumerate(sources):
-            fn = os.path.join(Constants.REPO_ROOT, 'EnergisticsMappings', 'UQ-Mappings', source)
+            fn = os.path.join(Constants.ENERGISTICS_ROOT, 'EnergisticsMappings', 'UQ-Mappings', source)
             mapping_jsn = Utility.load_json(fn)
             def_org = def_organizations[i]
             for mapping in mapping_jsn['classMappingSet']['classMap']:
@@ -655,7 +655,7 @@ class UnitOfMeasureAliasMappings(object):
         def_organizations = [Constants.EPSG, Constants.OPEN_SPIRIT, Constants.POSC,
                              Constants.RP66_V1, Constants.RP66_V2]
         for i, source in enumerate(sources):
-            fn = os.path.join(Constants.REPO_ROOT, 'EnergisticsMappings', 'UoM-Mappings', source)
+            fn = os.path.join(Constants.ENERGISTICS_ROOT, 'EnergisticsMappings', 'UoM-Mappings', source)
             mapping_jsn = Utility.load_json(fn)
             def_org = def_organizations[i]
             for mapping in mapping_jsn['unitMappingSet']['unitMap']:
@@ -684,7 +684,7 @@ class UnitOfMeasureConverter(object):
     def __init__(self, options: GeneratorOptions):
         self.uq_mappings = UnitQuantityAliasMappings()
         self.uom_mappings = UnitOfMeasureAliasMappings()
-        path = 'EnergisticsUoM.json'
+        path = os.path.join(Constants.ENERGISTICS_ROOT, 'EnergisticsUoM.json')
         self.options = options
         self.units = []
         self.measurements = {}
