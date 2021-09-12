@@ -515,6 +515,186 @@
         "AttributionRevision": "1986",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics.EPSG",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics.EPSG",
+        "NameAlias": [
+          {
+            "AliasName": "EPSG",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics:"
+          }
+        ],
+        "Description": "The Energistics Standard Mapping from \"Code - Unit of Measure\" values in the \"EPSG V8.1\" data base to \"unit/symbol\" values in the \"Energistics Unit of Measure Dictionary V1.0\" dictionary.",
+        "Code": "Energistics.EPSG",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "Energistics Unit of Measure Dictionary",
+        "AttributionRevision": "V1.0",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics.OpenSpirit",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics.OpenSpirit",
+        "NameAlias": [
+          {
+            "AliasName": "OpenSpirit",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics:"
+          }
+        ],
+        "Description": "The Energistics Standard Mapping from  \"UnitMeasurement/Name\" and \"Unit/Symbol\" values in the \"Open Spirit Unit Dictionary V3.0\" dictionary to \"quantityClass/name\" and \"unit/symbol\" values in the \"Energistics Unit of Measure Dictionary V1.0\" dictionary.",
+        "Code": "Energistics.OpenSpirit",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "Energistics Unit of Measure Dictionary",
+        "AttributionRevision": "V1.0",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics.POSC",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics.POSC",
+        "NameAlias": [
+          {
+            "AliasName": "POSC",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics:"
+          }
+        ],
+        "Description": "The Energistics Standard Mapping from \"UnitOfMeasure/QuantityType\", \"QuantityClass/name\", \"UnitOfMeasure/CatalogSymbol\" values in the \"POSC Unit Dictionary V2.2\" dictionary to \"quantityClass/name\"  and \"unit/symbol\" values in the \"Energistics Unit of Measure Dictionary V1.0\" dictionary.",
+        "Code": "Energistics.POSC",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "Energistics Unit of Measure Dictionary",
+        "AttributionRevision": "V1.0",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics.RP66_V1",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics.RP66_V1",
+        "NameAlias": [
+          {
+            "AliasName": "RP66_V1",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics:"
+          }
+        ],
+        "Description": "The Energistics Standard Mapping from \"RP66 V1\" Appendix-F Unit Symbols to \"unit/symbol\" values in the \"Energistics Unit of Measure Dictionary V1.0\" dictionary.",
+        "Code": "Energistics.RP66_V1",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "Energistics Unit of Measure Dictionary",
+        "AttributionRevision": "V1.0",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics.RP66_V2",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics.RP66_V2",
+        "NameAlias": [
+          {
+            "AliasName": "RP66_V2",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics:"
+          }
+        ],
+        "Description": "The Energistics Standard Mapping from \"RP66 V2\" Part-5 Unit Symbols to \"unit/symbol\" values in the \"Energistics Unit of Measure Dictionary V1.0\" dictionary.",
+        "Code": "Energistics.RP66_V2",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "Energistics Unit of Measure Dictionary",
+        "AttributionRevision": "V1.0",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA No SHA yet."
+      }
     }
   ]
 }
