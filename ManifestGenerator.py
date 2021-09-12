@@ -19,11 +19,13 @@ class Constants(object):
     SHA = 'sha'
     PATH = 'path'
     MANIFEST = 'manifest'
+    NO_OF_RECORDS = 'numberOfRecords'
     # relevant folders
     AUTHORING = 'Authoring'
     PUBLISHED = 'Published'
     MANIFESTS = 'Manifests'
     RESOURCES = 'Resources'
+    REFERENCE_DATA = 'ReferenceData'
     REF_DATA = 'reference-data'
     README = 'README.md'
     JSON = '.json'
@@ -220,7 +222,7 @@ class TypeCatalog(object):
         root = os.path.abspath(os.path.dirname(__file__))
         path = os.path.join(root, Constants.MANIFESTS, self.TYPE, self.FILE_MANIFEST + Constants.JSON)
         types = Constants.load_json(path)
-        self.__types = self.__read(types.get('ReferenceData', list()))
+        self.__types = self.__read(types.get(Constants.REFERENCE_DATA, list()))
 
     @staticmethod
     def __read(types: list) -> dict:
@@ -364,7 +366,7 @@ class ReferenceCatalogs(object):
         if os.path.isfile(path):
             try:
                 j_obj = Constants.load_json(path)
-                return j_obj.get('ReferenceData')
+                return j_obj.get(Constants.REFERENCE_DATA)
             except json.decoder.JSONDecodeError as err:
                 print('Error loading JSON {}: {}.'.format(path, str(err)))
         return []
@@ -416,6 +418,12 @@ class ManifestGenerator(object):
         if not arguments.no_manifests or arguments.r is not None:
             self.process()
         self.report()
+        if self.scanner.untracked_or_uncommitted:
+            warn = 'Warning: one or more reference value workbooks contain uncommitted changes.\n' \
+                   '- Please commit changed workbooks and re-run to update the report:\n' \
+                   '- >>> python ManifestGenerator.py -no_manifests\n' \
+                   '- and commit the changed Manifests/README.md.'
+            Logger.log_error_or_warning(warn)
         Logger.report()
         Constants.SPELL.export()
 
@@ -468,7 +476,7 @@ class ManifestGenerator(object):
                     else:
                         ids.append(identity)
         records = self.__swap_placeholders(records)
-        self.__save_json(file_path, {'kind': self.MANIFEST_KIND, 'ReferenceData': records})
+        self.__save_json(file_path, {'kind': self.MANIFEST_KIND, Constants.REFERENCE_DATA: records})
 
     @staticmethod
     def __read_previous_manifest_records(file_path: str) -> Tuple[dict, list]:
@@ -673,12 +681,14 @@ class ManifestGenerator(object):
         return value
 
     def report(self):
-        lines = ['# List of Reference Value Manifests', '', '']
-        header = ['Reference Value Type (Schema Version)', 'Governance Model', 'Source Folder', 'Commit SHA', 'Status',
-                  'Workbook', 'Manifest']
+        print('Updating the report...')
+        lines = ['# List of Reference Value Workbooks and Manifests', '', '',
+                 'Please use the arrow keys on your keyboard or the scrollbar below the table to scroll horizontally. '
+                 'Some columns may not fit on the screen.', '']
+        header = ['Reference Value Type (Schema Version)', 'Governance Model', 'Source Folder', 'Value Count',
+                  'Commit SHA', 'Status', 'Workbook', 'Manifest', 'Last Commit Date (UTC)']
         lines.append('|'.join(header))
-        separator = ['-----', '-----', '-----', '-----', '-----', '-----', '-----']
-        lines.append('|'.join(separator))
+        lines.append('|'.join('-----' for _ in range(len(header))))
         sorted_keys = sorted(self.data.keys())
         for key in sorted_keys:
             data = self.data.get(key)
@@ -699,10 +709,13 @@ class ManifestGenerator(object):
                     mf_link = '&rarr; [{}]({})'.format(k, r_p)
                 else:
                     mf_link = 'Empty workbook, no manifest file.'
-                parts = [versioned_type, gov_model, folder,
+                n_records = d.get(Constants.NO_OF_RECORDS, 'None')
+                last_committed = d.get(Constants.DATE, '-').replace('+00:00',
+                                                                    '').replace(' ', '&nbsp;').replace('-', '&#8209;')
+                parts = [versioned_type, gov_model, folder, n_records,
                          '`{}`'.format(d.get(Constants.SHA, 'SHA not found')),
                          d.get(Constants.COMMIT, 'commit status not found'),
-                         wb_link, mf_link]
+                         wb_link, mf_link, '<tt>{}</tt>'.format(last_committed)]
                 lines.append('|'.join(parts))
         path = os.path.join(Constants.MANIFESTS, Constants.README)
         self.__save_md(lines, path)
@@ -712,6 +725,11 @@ class ManifestGenerator(object):
         if Constants.MANIFEST not in data:
             for i, candidate in enumerate(manifests):
                 data[Constants.MANIFEST] = candidate
+                break
+        if Constants.NO_OF_RECORDS not in data and data.get(Constants.MANIFEST) is not None:
+            manifest = Constants.load_json(data[Constants.MANIFEST])
+            if manifest is not None:
+                data[Constants.NO_OF_RECORDS] = str(len(manifest.get(Constants.REFERENCE_DATA, [])))
         if len(manifests) > 1:
             Logger.log_error_or_warning('Warning: multiple manifests for same type: {}'.format(', '.join(manifests)))
 
@@ -757,7 +775,7 @@ class ManifestGenerator(object):
     @staticmethod
     def __save_md(lines, path):
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding='utf-8') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(lines))
 
     @staticmethod
@@ -831,6 +849,7 @@ class GitScanner(object):
         self.last_commit_sha = self.repo.git.rev_parse(self.repo.head.object.hexsha, short=8)
         self.active_branch = self.repo.active_branch
         self.uncommitted = []
+        self.untracked_or_uncommitted = False
         for item in self.repo.index.diff(None):
             self.uncommitted.append(item.a_path)
 
@@ -846,15 +865,17 @@ class GitScanner(object):
                 if len(log) > 0:
                     commit_id = self.repo.git.log(_path).splitlines()[0].split(' ')[-1]
                     commit = self.repo.commit(commit_id)
-                    data[folder][Constants.DATE] = datetime.datetime.fromtimestamp(commit.committed_date)
+                    data[folder][Constants.DATE] = str(commit.committed_datetime.replace(tzinfo=datetime.timezone.utc))
                     if status == self.UNCOMMITTED_CHANGES:
                         sha = self.NO_SHA
+                        self.untracked_or_uncommitted = True
                     else:
                         sha = self.repo.git.rev_parse(commit_id, short=8)
                     data[folder][Constants.SHA] = sha
                 else:  # new or renamed
                     data[folder][Constants.DATE] = '-'
                     data[folder][Constants.SHA] = self.NO_SHA
+                    self.untracked_or_uncommitted = True
                 data[folder][Constants.PATH] = _path
                 self.data[workbook] = data
         print('\nFinished scanning the repository.\n')
