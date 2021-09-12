@@ -418,6 +418,12 @@ class ManifestGenerator(object):
         if not arguments.no_manifests or arguments.r is not None:
             self.process()
         self.report()
+        if self.scanner.untracked_or_uncommitted:
+            warn = 'Warning: one or more reference value workbooks contain uncommitted changes.\n' \
+                   '- Please commit changed workbooks and re-run to update the report:\n' \
+                   '- >>> python ManifestGenerator.py -no_manifests\n' \
+                   '- and commit the changed Manifests/README.md.'
+            Logger.log_error_or_warning(warn)
         Logger.report()
         Constants.SPELL.export()
 
@@ -769,7 +775,7 @@ class ManifestGenerator(object):
     @staticmethod
     def __save_md(lines, path):
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding='utf-8') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(lines))
 
     @staticmethod
@@ -843,6 +849,7 @@ class GitScanner(object):
         self.last_commit_sha = self.repo.git.rev_parse(self.repo.head.object.hexsha, short=8)
         self.active_branch = self.repo.active_branch
         self.uncommitted = []
+        self.untracked_or_uncommitted = False
         for item in self.repo.index.diff(None):
             self.uncommitted.append(item.a_path)
 
@@ -861,12 +868,14 @@ class GitScanner(object):
                     data[folder][Constants.DATE] = str(commit.committed_datetime.replace(tzinfo=datetime.timezone.utc))
                     if status == self.UNCOMMITTED_CHANGES:
                         sha = self.NO_SHA
+                        self.untracked_or_uncommitted = True
                     else:
                         sha = self.repo.git.rev_parse(commit_id, short=8)
                     data[folder][Constants.SHA] = sha
                 else:  # new or renamed
                     data[folder][Constants.DATE] = '-'
                     data[folder][Constants.SHA] = self.NO_SHA
+                    self.untracked_or_uncommitted = True
                 data[folder][Constants.PATH] = _path
                 self.data[workbook] = data
         print('\nFinished scanning the repository.\n')
