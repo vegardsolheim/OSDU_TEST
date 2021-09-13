@@ -216,15 +216,15 @@
             "ClassificationTableID": {
               "type": "string",
               "title": "ClassificationTableID",
-              "description": "The srn of the Classification table associated to a categorical property. Can be based on a defined dictionary of rock types",
+              "description": "The srn of the Column Based Table associated to a categorical property. Can be based on a defined dictionary of rock types",
               "format": "json-pointer",
               "x-osdu-attribution-authority": "Energistics",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
-              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-ClassificationTable:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-ColumnBasedTable:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "work-product-component",
-                  "EntityType": "ClassificationTable"
+                  "EntityType": "ColumnBasedTable"
                 }
               ]
             },

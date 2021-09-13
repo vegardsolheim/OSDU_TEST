@@ -2173,44 +2173,6 @@
       }
     ]
   },
-  "ClassificationTable.1.0.0": {
-    "dependencies": [
-      "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
-    ],
-    "entity_name": "ClassificationTable",
-    "group": "work-product-component",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
-        "name": "WorkProductComponent"
-      }
-    ],
-    "kind": "osdu:wks:work-product-component--ClassificationTable:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractWPCGroupType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractWorkProductComponent.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "PropertyTableLookupTypeID",
-        "targetEntity": "PropertyTableLookupType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      }
-    ]
-  },
   "CollectionPurpose.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -3761,7 +3723,7 @@
       {
         "cardinality": "1",
         "name": "ClassificationTableID",
-        "targetEntity": "ClassificationTable",
+        "targetEntity": "ColumnBasedTable",
         "targetGroup": "work-product-component",
         "type": "relation"
       },
