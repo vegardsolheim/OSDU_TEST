@@ -8,6 +8,7 @@ import urllib
 import math
 from typing import Tuple, Union
 import argparse
+import re
 
 
 class Utility(object):
@@ -18,12 +19,19 @@ class Utility(object):
     def load_json(path):
         """Load a JSON file given as path"""
         try:
-            with open(path, "r", encoding='utf-8') as text_file:
+            with open(path, "r") as text_file:
                 j_obj = json.load(text_file)
             return j_obj
         except json.decoder.JSONDecodeError as err:
             print('Error loading JSON {}: {}.'.format(path, str(err)))
             exit(-1)
+
+    @staticmethod
+    def save_json(json_doc, path, sort_keys=False):
+        """Save a JSON schema to a file given as path"""
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w") as text_file:
+            json.dump(json_doc, text_file, sort_keys=sort_keys, indent=2)
 
     @staticmethod
     def get_repo_root() -> str:
@@ -43,6 +51,8 @@ class Constants(object):
     RP66_V2 = 'Energistics.RP66_V2'
     REPO_ROOT = Utility.get_repo_root()
     ENERGISTICS_ROOT = Utility.get_current_root()
+    DISPLAY_NAME_TEMPLATE = 'DisplayNameAliasesTemplate.json'
+    DISPLAY_NAME_MAPPING = 'DisplayNameAliasesMapping.json'
     STD_TRANSLATE = {'Name': 'Name',
                      'Description': 'Description',
                      'Code': 'Code',
@@ -69,6 +79,8 @@ class GeneratorOptions(object):
                             action='store_true', default=False)
         parser.add_argument('-uom', help='UnitOfMeasure V1 parsing and workbook generation',
                             action='store_true', default=False)
+        parser.add_argument('-uom_symbols', help='UnitOfMeasure V1 parsing and symbol alias map generation',
+                            action='store_true', default=False)
         parser.add_argument('-workbook', help='Transfer definitions to the workbook, default False.',
                             action='store_true', default=False)
         arguments = parser.parse_args()
@@ -77,6 +89,10 @@ class GeneratorOptions(object):
         self.curve_type = arguments.c
         self.unit_quantity = arguments.uq
         self.unit_of_measure = arguments.uom
+        self.unit_symbol_mapping = False
+        if arguments.uom_symbols:
+            self.unit_of_measure = True
+            self.unit_symbol_mapping = True
 
 
 class LogCurvesConverter(object):
@@ -669,6 +685,17 @@ class UnitOfMeasureAliasMappings(object):
                         aliases.append(alias)
                         n_aliases = sorted(aliases, key=attrgetter('a_t', 'def_org', 'src'))
                         self.alias_dict[target] = n_aliases
+        # add the display symbols
+        fn = os.path.join(Constants.ENERGISTICS_ROOT, 'EnergisticsMappings', 'OSDU', Constants.DISPLAY_NAME_MAPPING)
+        mapping_jsn = Utility.load_json(fn)
+        def_org = 'OSDU'
+        for target, alias in mapping_jsn['SymbolAliases'].items():
+            aliases = self.alias_dict.get(target, [])
+            alias = AliasMap(alias, def_org, 'DisplayName')
+            if alias not in aliases:
+                aliases.append(alias)
+                n_aliases = sorted(aliases, key=attrgetter('a_t', 'def_org', 'src'))
+                self.alias_dict[target] = n_aliases
 
     def get_alias_properties(self, key: str) -> Tuple[Union[str, None], Union[str, None], Union[str, None]]:
         return AliasMap.get_alias_properties_from_dict(self.alias_dict, key)
@@ -703,9 +730,41 @@ class UnitOfMeasureConverter(object):
         if self.options.unit_quantity:
             self.__add_uq_aliases()
             self.__save_to_workbook(self.UQ)
+        if self.options.unit_symbol_mapping:
+            self.__augment_unit_symbol_mapping()
         if self.options.unit_of_measure:
             self.__add_uom_aliases()
+        if self.options.unit_of_measure:
             self.__save_to_workbook(self.UOM)
+
+    def __augment_unit_symbol_mapping(self):
+        tbl_fmt = '{}|{}|{}|{}'
+        check = re.compile('^.*((2|3)\d|(\d2|\d3)).*$')
+        path = os.path.join(Constants.ENERGISTICS_ROOT, 'EnergisticsMappings', 'OSDU',
+                            Constants.DISPLAY_NAME_TEMPLATE)
+        name_aliases = Utility.load_json(path)
+        maps = name_aliases.get('Swap', {})
+        name_aliases['SymbolAliases'] = {}
+        aliases = name_aliases.get('SymbolAliases')
+        print(tbl_fmt.format('UnitDimensionName', 'Unit Symbol', 'Display Symbol', 'State'))
+        print(tbl_fmt.format('----', '----', '----', '----'))
+
+        for item in self.units:
+            symbol = item.get('Code')
+            swapped_symbol = symbol
+            for key, value in maps.items():
+                found = check.match(swapped_symbol)
+                if not bool(found) or key not in ['2', '3']:
+                    swapped_symbol = swapped_symbol.replace(key, value)
+            if swapped_symbol == 'in':
+                swapped_symbol = '"'
+            if swapped_symbol != symbol:
+                aliases[symbol] = swapped_symbol
+            state = 'kept' if swapped_symbol == symbol else 'beautified'
+            print(tbl_fmt.format(item.get('UnitDimensionName'), symbol, swapped_symbol, state))
+        path = os.path.join(Constants.ENERGISTICS_ROOT, 'EnergisticsMappings', 'OSDU',
+                            Constants.DISPLAY_NAME_MAPPING)
+        Utility.save_json(name_aliases, path)
 
     def __add_uq_aliases(self):
         for key, item in self.measurements.items():
