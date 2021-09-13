@@ -34,7 +34,49 @@
         "ColumnSize": {
           "type": "integer",
           "title": "Size of columns",
-          "description": "The count of elements in each column"
+          "description": "The count of elements in each column",
+          "example": 5
+        },
+        "ColumnValues": {
+          "type": "array",
+          "title": "The values of each column",
+          "description": "First column values are related to first key column, second column values are related to the second key column, etc\u2026\nColumn values at index KeyColumns count are related to first (non key) column, Column values at index KeyColumns count + 1 are related to second (non key) column, etc...",
+          "items": {
+            "type": "object",
+            "title": "Column values",
+            "description": "Values of column. Generally only of the attribute should be instantiated.",
+            "properties": {
+              "BooleanColumn": {
+                "type": "array",
+                "title": "Boolean Column",
+                "description": "A columns of only boolean values",
+                "example": "{true, false, true, true, false}",
+                "items": {
+                  "type": "boolean"
+                }
+              },
+              "IntegerColumn": {
+                "type": "array",
+                "title": "Integer Column",
+                "description": "A columns of only integer values",
+                "format": "integer",
+                "pattern": "^[0-9]+$",
+                "example": "{0, 1, 2, 3, 4}",
+                "items": {
+                  "type": "integer"
+                }
+              },
+              "NumberColumn": {
+                "type": "array",
+                "title": "Number Column",
+                "description": "A columns of only number values",
+                "example": "{0.1, 2.3, 4.5, 6.7, 8.9}",
+                "items": {
+                  "type": "number"
+                }
+              }
+            }
+          }
         }
       }
     }
