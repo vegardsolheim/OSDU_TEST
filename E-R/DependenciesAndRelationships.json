@@ -3052,6 +3052,13 @@
       },
       {
         "cardinality": "1",
+        "name": "NorthKind",
+        "targetEntity": "AzimuthReferenceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "DomainTypeID",
         "targetEntity": "DomainType",
         "targetGroup": "reference-data",
