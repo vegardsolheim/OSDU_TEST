@@ -45,8 +45,8 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad:",
       "propertyNames": [
-        "MeanAzimuth",
-        "MeanDip"
+        "RepresentativeDipDirection.Value",
+        "RepresentativeDipAngle"
       ]
     }
   ],
@@ -287,11 +287,15 @@
         "MaximumAge": 2
       }
     ],
-    "FaultIsListric": true,
+    "IsListric": true,
     "MaximumFaultThrowValue": 12345.6,
-    "MeanAzimuth": 12345.6,
-    "MeanDip": 12345.6,
+    "RepresentativeDipDirection": {
+      "Value": 12345.6,
+      "NorthKind": "namespace:reference-data--AzimuthReferenceType:TrueNorth:"
+    },
+    "RepresentativeDipAngle": 12345.6,
     "FeatureTypeID": "namespace:reference-data--FeatureType:Base:",
+    "IsSealed": true,
     "ExtensionProperties": {}
   }
 }
