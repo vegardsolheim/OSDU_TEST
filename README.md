@@ -92,8 +92,13 @@ optional arguments:
 Typically, the `ManifestGenerator` is executed at least twice in the editing process:
 1. Edit one or more reference value workbooks, e.g., Value1Type.1.0.0.xlsx and Value2Type.1.0.0.xlsx.
 2. Run `python ManifestGenerator.py -r "Value1Type.1.0.0.xlsx,Value2Type.1.0.0.xlsx"`
-3. If no spelling mistakes or other errors are reported, commit the changed Excel workbooks.
-4. Run `python ManifestGenerator.py -no_manifests` to update te [Manifests/README.md](./Manifests/README.md) report.
+3. If no spelling mistakes or other errors are reported, **_commit_** the changed Excel workbooks.
+4. Re-run `python ManifestGenerator.py -r "Value1Type.1.0.0.xlsx,Value2Type.1.0.0.xlsx"`, which 
+   will put the correct commit SHA into the `Source` properties of any added/updated records.
+   This will also update the [Manifests/README.md](./Manifests/README.md) report. 
+5. If the [Manifests/README.md](./Manifests/README.md)  does not contain any uncommitted 
+   workbooks and not contain any manifests in the Missing Governance folder - the
+   commits can be pushed to the branch.
 
 ##### Spell Checking
 The generator also performs spell checking. Please pay attention to 
