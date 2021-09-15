@@ -1593,7 +1593,7 @@
       },
       "data": {
         "Name": "CellShapeType",
-        "Description": "A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.",
+        "Description": "An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, pyramidal, prism, hexahedral, polyhedral.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CellShapeType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--CellShapeType:1.0.0",
@@ -1606,7 +1606,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "LOCAL"
+        "GovernanceModel": "FIXED"
       }
     },
     {
@@ -1667,7 +1667,7 @@
       },
       "data": {
         "Name": "ColumnShapeType",
-        "Description": "A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.",
+        "Description": "An enumeration for column shape types based on RESQML, i.e. triangular, quadrilateral, polygonal.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ColumnShapeType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--ColumnShapeType:1.0.0",
@@ -1680,7 +1680,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "LOCAL"
+        "GovernanceModel": "FIXED"
       }
     },
     {
@@ -2931,7 +2931,7 @@
       },
       "data": {
         "Name": "KDirectionType",
-        "Description": "A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.",
+        "Description": "An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not monotonic.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/KDirectionType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--KDirectionType:1.0.0",
@@ -2944,7 +2944,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "LOCAL"
+        "GovernanceModel": "FIXED"
       }
     },
     {
@@ -4116,7 +4116,7 @@
       },
       "data": {
         "Name": "PillarShapeType",
-        "Description": "A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.",
+        "Description": "An enumeration of the pillar shape type based on the RESQML model, i.e., vertical, straight, curved.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PillarShapeType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--PillarShapeType:1.0.0",
@@ -4129,7 +4129,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "LOCAL"
+        "GovernanceModel": "FIXED"
       }
     },
     {
