@@ -22,10 +22,10 @@
       },
       "data": {
         "Name": "Primary",
-        "Description": "The process of placing a cement sheath around a casing or\u00a0liner\u00a0string.",
+        "Description": "Cement slurry placed behind the casing. Can be performed using a range of methods, including single stage, multi-stage and inner string cementing.",
         "AttributionAuthority": "WITSML",
         "Code": "Primary",
-        "Source": "Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3ace709c."
+        "Source": "Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3fb455c4."
       }
     },
     {
@@ -49,10 +49,10 @@
       },
       "data": {
         "Name": "Plug",
-        "Description": "The process of placing a cement plug in a wellbore",
+        "Description": "Cement plugs placed into the casing or the open hole for purposes including, Abandoning depleted zones, Sealing off lost circulation zones, Sidetracking or directional drilling and Abandoning the entire well or wellbore.",
         "AttributionAuthority": "WITSML",
         "Code": "Plug",
-        "Source": "Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3ace709c."
+        "Source": "Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3fb455c4."
       }
     },
     {
@@ -76,10 +76,10 @@
       },
       "data": {
         "Name": "Squeeze",
-        "Description": "A remedial cementing operation designed to force cement into leak paths in wellbore tubulars. ",
+        "Description": "Forcing the cement slurry through perforated casing into the annulus or the formation.",
         "AttributionAuthority": "WITSML",
         "Code": "Squeeze",
-        "Source": "Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3ace709c."
+        "Source": "Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3fb455c4."
       }
     },
     {
@@ -103,10 +103,10 @@
       },
       "data": {
         "Name": "Unknown",
-        "Description": "Unknown",
+        "Description": "Unknown or Other type of cement job.",
         "AttributionAuthority": "WITSML",
         "Code": "Unknown",
-        "Source": "Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3ace709c."
+        "Source": "Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3fb455c4."
       }
     }
   ]
