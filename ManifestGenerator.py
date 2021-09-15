@@ -420,9 +420,9 @@ class ManifestGenerator(object):
         self.report()
         if self.scanner.untracked_or_uncommitted:
             warn = 'Warning: one or more reference value workbooks contain uncommitted changes.\n' \
-                   '- Please commit changed workbooks and re-run to update the report:\n' \
-                   '- >>> python ManifestGenerator.py -no_manifests\n' \
-                   '- and commit the changed Manifests/README.md.'
+                   '- Please commit changed workbooks and re-run to update the manifests and report:\n' \
+                   '- >>> python ManifestGenerator.py -r "<ValueType1.1.0.0.xlsx,ValueType2.1.0.0.xlsx>"\n' \
+                   '- and commit the updated manifests and Manifests/README.md.'
             Logger.log_error_or_warning(warn)
         Logger.report()
         Constants.SPELL.export()
