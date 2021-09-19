@@ -26,12 +26,14 @@ class Constants(object):
     MANIFESTS = 'Manifests'
     RESOURCES = 'Resources'
     ROOT = os.path.abspath(os.path.dirname(__file__))
+    MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'  # the schema version of the Manifest
     REFERENCE_DATA = 'ReferenceData'
     REF_DATA = 'reference-data'
     README = 'README.md'
     JSON = '.json'
     DEPENDENCIES = 'ReferenceValueTypeDependencies'
     INGESTION = 'IngestionSequence'
+    TO_ORDER = 'ManifestsToBeInternallyOrdered'
     # dictionary
     DICTIONARY_EXT = '.dictionary'
     DICTIONARY = 'osdu-spelling' + DICTIONARY_EXT
@@ -117,6 +119,13 @@ class Constants(object):
                 result = json.load(text_file)
         return result
 
+    @staticmethod
+    def save_json(path, records, sort_keys=False):
+        """Save a JSON schema to a file given as path"""
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
+            json.dump(records, text_file, sort_keys=sort_keys, indent=2)
+
 
 class Logger(object):
     SPELLING = list()
@@ -166,6 +175,7 @@ class ReferenceValueTypeDependencies(object):
         self.__dependencies = Constants.load_json(path)
         self.__merged_manifests = self.__dependencies.get('MergedManifests', {})
         self.__ingestion_sequence = self.__dependencies.get('IngestionSequence', [])
+        self.__manifests_to_be_ordered = self.__dependencies.get(Constants.TO_ORDER, [])
         self.merged_manifests = {}
         for value in self.__merged_manifests.values():
             mm = value.get('MergedManifest')
@@ -175,6 +185,9 @@ class ReferenceValueTypeDependencies(object):
     def ingestion_sequence(self) -> list:
         return self.__ingestion_sequence
 
+    def manifests_to_be_ordered(self) -> list:
+        return self.__manifests_to_be_ordered
+
 
 class JsonManifests(object):
     def __init__(self, repo: Repo):
@@ -182,6 +195,8 @@ class JsonManifests(object):
         self.open = {}
         self.local = {}
         self.all = {}
+        look_up = [self.fixed, self.open, self.local]
+        self.preferred = {}
         gov_dicts = [self.fixed, self.open, self.local]
         for (_path, _stage) in repo.index.entries.keys():
             if _path.startswith(Constants.MANIFESTS):
@@ -191,6 +206,13 @@ class JsonManifests(object):
                         d = gov_dicts[i]
                         d[fn] = _path
                         self.all[fn] = _path
+        for i in range(len(Constants.GOV_CODES)):
+            for vt, fn in look_up[i].items():
+                if vt not in self.preferred:
+                    self.preferred[vt] = fn
+
+    def manifest_for_value_type(self, value_type: str) -> Union[str, None]:
+        return self.preferred.get(value_type)
 
     @staticmethod
     def file_name_to_kind(file_name: str) -> str:
@@ -201,6 +223,111 @@ class JsonManifests(object):
                 Constants.REF_DATA, '.'.join(parts[:n]), '.'.join(parts[n:])
             )
         return file_name
+
+    @staticmethod
+    def file_name_to_id_match(file_name: str) -> str:
+        kind = JsonManifests.file_name_to_kind(file_name)
+        return ':'.join(kind.split(':')[:-1]).replace('.', '\\.')
+
+
+class OrderManifestForReferentialIntegrity(object):
+    def __init__(self, dependencies: ReferenceValueTypeDependencies, look_up: JsonManifests):
+        self.__dependencies = dependencies
+        self.__manifest_look_up = look_up
+
+    def order_manifest(self, value_type: str):
+        fn = self.__manifest_look_up.manifest_for_value_type(value_type)
+        if fn is not None and os.path.isfile(fn):
+            manifest = Constants.load_json(fn)
+            types_to_watch = self.__types_to_watch(value_type)
+            records = manifest.get(Constants.REFERENCE_DATA, [])
+            rewrite, values = self.__sort_manifest(records, types_to_watch)
+            if rewrite:
+                jm = {'kind': Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: values}
+                path = fn
+                if len(values) != len(records):
+                    path = '{}.truncated{}'.format(fn, Constants.JSON)
+                    Logger.log_error_or_warning('Error: {} contains unresolved references.\n'
+                                                '   Original# {}, valid# {}\n'
+                                                '   Scratch manifest: {}'.format(value_type,
+                                                                                 len(records), len(values),
+                                                                                 path))
+                Constants.save_json(path, jm)
+
+    def __types_to_watch(self, value_type: str) -> re.Pattern:
+        to_watch = self.__dependencies.merged_manifests.get(value_type)
+        if to_watch is None:
+            to_watch = [value_type]
+        kinds = [JsonManifests.file_name_to_id_match(vt) for vt in to_watch]
+        match = '^.+:({}):.+$'.format('|'.join(kinds))
+        return re.compile(match)
+
+    def __sort_manifest(self, records: list, types_to_watch: re.Pattern) -> Tuple[bool, list]:
+        already_done_ids = []
+        do_records_later = []
+        final_records = []
+        self.__sort_one_cycle(records, types_to_watch, already_done_ids, do_records_later, final_records)
+        to_do = len(do_records_later)
+        limit = 100
+        n = 0
+        while to_do > 0:
+            to_do_records = do_records_later
+            do_records_later = []
+            self.__sort_one_cycle(to_do_records, types_to_watch, already_done_ids, do_records_later, final_records,
+                                  n == limit)
+            to_do = len(do_records_later)
+            n += 1
+            if n > limit:
+                break
+        result = final_records
+        return n > 0, result
+
+    def __sort_one_cycle(self, records: list, types_to_watch: re.Pattern,
+                         already_done_ids: list, do_records_later: list, final_records: list, report=False):
+        for record in records:
+            msg = []
+            rid = record['id']
+            all_referenced_ids = []
+            self.__get_all_relationship_ids(record['data'], types_to_watch, all_referenced_ids)
+            ok = True
+            for ref_id in all_referenced_ids:
+                if ref_id[:-1] == rid:
+                    pass  # self-references must be tolerated (PropertyType)
+                elif ref_id[:-1] not in already_done_ids:
+                    ok = False
+                    if report:
+                        msg.append(ref_id)
+            if ok:
+                already_done_ids.append(rid)
+                final_records.append(record)
+            else:
+                do_records_later.append(record)
+            if report:
+                Logger.log_error_or_warning('Unresolved Reference(s) in record id {}:\n{}'.format(rid, '\n'.join(msg)))
+
+    @staticmethod
+    def __get_all_relationship_ids(data: dict, types_to_watch: re.Pattern, all_relationships: list):
+        for key, value in data.items():
+            OrderManifestForReferentialIntegrity.__get_all_relationship_ids_any(value, types_to_watch,
+                                                                                all_relationships)
+
+    @staticmethod
+    def __get_all_relationship_ids_any(value, types_to_watch: re.Pattern, all_relationships: list):
+        if isinstance(value, str) and types_to_watch.match(value):
+            if value not in all_relationships:
+                all_relationships.append(value)
+        elif isinstance(value, list):
+            OrderManifestForReferentialIntegrity.__get_all_relationship_ids_list(value, types_to_watch,
+                                                                                 all_relationships)
+        elif isinstance(value, dict):
+            OrderManifestForReferentialIntegrity.__get_all_relationship_ids(value, types_to_watch,
+                                                                            all_relationships)
+
+    @staticmethod
+    def __get_all_relationship_ids_list(data: list, types_to_watch: re.Pattern, all_relationships: list):
+        for value in data:
+            OrderManifestForReferentialIntegrity.__get_all_relationship_ids_any(value, types_to_watch,
+                                                                                all_relationships)
 
 
 class OsduSpellChecker(object):
@@ -435,7 +562,6 @@ class ReferenceCatalogs(object):
 
 class ManifestGenerator(object):
     XLSX_EXTENSION = '.xlsx'
-    MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'  # the schema version of the Manifest
     ALIAS_PRP = ['AliasName', 'AliasNameTypeID', 'DefinitionOrganisationID', 'EffectiveDateTime', 'TerminationDateTime']
     NAME_ALIAS = 'NameAlias'
 
@@ -453,7 +579,7 @@ class ManifestGenerator(object):
         self.to_process = arguments.r
         if arguments.r is not None and isinstance(arguments.r, str):
             items = arguments.r.split(',')
-            self.to_process = []
+            self.to_process = ['MergedManifests']  # merge anyway
             for item in items:
                 self.to_process.append(item.strip())
         Constants()  # initialize constants using the environment
@@ -501,6 +627,7 @@ class ManifestGenerator(object):
                     print('No manifest created - empty workbook.')
         if 'MergedManifests' in self.to_process:
             self.__merge_manifests()
+        self.__order_manifests()
 
     def __process_this_one(self, ref_value_workbook: str) -> bool:
         if self.to_process is None:
@@ -527,7 +654,7 @@ class ManifestGenerator(object):
                     else:
                         ids.append(identity)
         records = self.__swap_placeholders(records)
-        self.__save_json(file_path, {'kind': self.MANIFEST_KIND, Constants.REFERENCE_DATA: records})
+        Constants.save_json(file_path, {'kind': Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: records})
 
     @staticmethod
     def __read_previous_manifest_records(file_path: str) -> Tuple[dict, list]:
@@ -830,13 +957,6 @@ class ManifestGenerator(object):
             text_file.writelines('\n'.join(lines))
 
     @staticmethod
-    def __save_json(path, records, sort_keys=False):
-        """Save a JSON schema to a file given as path"""
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8) as text_file:
-            json.dump(records, text_file, sort_keys=sort_keys, indent=2)
-
-    @staticmethod
     def __swap_placeholders(records: list) -> list:
         serialized = json.dumps(records, indent=0)
         for idx, tag in enumerate(Constants.TAGS_TO_SWAP):
@@ -896,7 +1016,7 @@ class ManifestGenerator(object):
             result.append({'kind': kind, 'Key': key, 'FileName': fn})
         path = os.path.join(Constants.ROOT, Constants.MANIFESTS, Constants.REF_DATA,
                             Constants.INGESTION + Constants.JSON)
-        self.__save_json(path, result)
+        Constants.save_json(path, result)
 
     def __merge_manifests(self):
         look_ups = [self.scanner.json_manifests.fixed,
@@ -918,7 +1038,7 @@ class ManifestGenerator(object):
                         to_merge_manifest = Constants.load_json(m_path)
                         records.extend(to_merge_manifest.get(Constants.REFERENCE_DATA, []))
                         break
-            self.__save_json(m_file, {'kind': self.MANIFEST_KIND, Constants.REFERENCE_DATA: records})
+            Constants.save_json(m_file, {'kind': Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: records})
 
     @staticmethod
     def __determine_merged_governance(counts: list) -> str:
@@ -929,6 +1049,14 @@ class ManifestGenerator(object):
                 last_count += 1
                 last_gov = Constants.GOV_CODES[i]
         return last_gov
+
+    def __order_manifests(self):
+        order = OrderManifestForReferentialIntegrity(self.dependencies, self.scanner.json_manifests)
+        for manifest in self.dependencies.manifests_to_be_ordered():
+            file_name = self.scanner.json_manifests.preferred.get(manifest)
+            if file_name is not None:
+                order.order_manifest(manifest)
+                print('ordering {}'.format(file_name))
 
 
 class GitScanner(object):
