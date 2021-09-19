@@ -171,5 +171,12 @@
     "WellLogSamplingDomainType.1.0.0",
     "WellboreTrajectoryType.1.0.0",
     "WordFormatType.1.0.0"
+  ],
+  "ManifestsToBeInternallyOrdered": [
+    "ANT_ANTC_OT_SO",
+    "PropertyType.1.0.0",
+    "UnitOfMeasureConfiguration.1.0.0",
+    "CRS_CT",
+    "SeismicGeometryType.1.0.0"
   ]
 }
