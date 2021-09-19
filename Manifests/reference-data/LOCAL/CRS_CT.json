@@ -2,496 +2,6 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "ED50 * DMA-mean / UTM zone 31N [23031,1133]",
-        "ID": "BoundCRS::OSDU::23031001",
-        "Code": "23031001",
-        "BaseCRS": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 4230
-          },
-          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4230:",
-          "Name": "ED50"
-        },
-        "CodeAsNumber": 23031001,
-        "CoordinateReferenceSystemType": "BoundCRS",
-        "CoordinateSystem": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 4400
-          },
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
-          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m."
-        },
-        "Kind": "bound CRS",
-        "PersistableReference": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * DMA-mean / UTM zone 31N [23031,1133]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1133\"},\"name\":\"ED_1950_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-87.0],PARAMETER[\\\"Y_Axis_Translation\\\",-98.0],PARAMETER[\\\"Z_Axis_Translation\\\",-121.0],AUTHORITY[\\\"EPSG\\\",1133]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
-        "PreferredUsage": {
-          "Extent": {
-            "BoundingBoxEastBoundLongitude": 6.01,
-            "BoundingBoxNorthBoundLatitude": 71.21,
-            "BoundingBoxSouthBoundLatitude": 38.56,
-            "BoundingBoxWestBoundLongitude": 0,
-            "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - west (DMA ED50 mean)' [1634,2420]"
-          },
-          "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - west (DMA ED50 mean)' [6394,8054]",
-          "Scope": {
-            "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Military survey.' [1142,1160]"
-          }
-        },
-        "Projection": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 16031
-          },
-          "Name": "UTM zone 31N"
-        },
-        "RevisionDate": "2021-07-21T00:00:00",
-        "SourceCRS": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 23031
-          },
-          "Name": "ED50 / UTM zone 31N",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031"
-        },
-        "Transformation": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 1133
-          },
-          "Name": "ED50 to WGS 84 (1)",
-          "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1133:"
-        },
-        "Usages": [
-          {
-            "Extent": {
-              "BoundingBoxEastBoundLongitude": 6.01,
-              "BoundingBoxNorthBoundLatitude": 71.21,
-              "BoundingBoxSouthBoundLatitude": 38.56,
-              "BoundingBoxWestBoundLongitude": 0.0,
-              "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - west (DMA ED50 mean)' [1634,2420]"
-            },
-            "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - west (DMA ED50 mean)' [6394,8054]",
-            "Scope": {
-              "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Military survey.' [1142,1160]"
-            }
-          }
-        ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6a5bdd61."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031018",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "ED50 * UKOOA-CO / UTM zone 31N [23031,1311]",
-        "ID": "BoundCRS::OSDU::23031018",
-        "Code": "23031018",
-        "BaseCRS": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 4230
-          },
-          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4230:",
-          "Name": "ED50"
-        },
-        "CodeAsNumber": 23031018,
-        "CoordinateReferenceSystemType": "BoundCRS",
-        "CoordinateSystem": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 4400
-          },
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
-          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m."
-        },
-        "Kind": "bound CRS",
-        "PersistableReference": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031018\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * UKOOA-CO / UTM zone 31N [23031,1311]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1311\"},\"name\":\"ED_1950_To_WGS_1984_18\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_18\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-89.5],PARAMETER[\\\"Y_Axis_Translation\\\",-93.8],PARAMETER[\\\"Z_Axis_Translation\\\",-123.1],PARAMETER[\\\"X_Axis_Rotation\\\",0.0],PARAMETER[\\\"Y_Axis_Rotation\\\",0.0],PARAMETER[\\\"Z_Axis_Rotation\\\",-0.156],PARAMETER[\\\"Scale_Difference\\\",1.2],AUTHORITY[\\\"EPSG\\\",1311]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
-        "PreferredUsage": {
-          "Extent": {
-            "BoundingBoxEastBoundLongitude": 6.01,
-            "BoundingBoxNorthBoundLatitude": 63.89,
-            "BoundingBoxSouthBoundLatitude": 47.42,
-            "BoundingBoxWestBoundLongitude": 0,
-            "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - common offshore' [1634,2342]"
-          },
-          "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - common offshore' [6394,8232]",
-          "Scope": {
-            "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Oil and gas exploration and production.' [1142,1136]"
-          }
-        },
-        "Projection": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 16031
-          },
-          "Name": "UTM zone 31N"
-        },
-        "RevisionDate": "2021-07-21T00:00:00",
-        "SourceCRS": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 23031
-          },
-          "Name": "ED50 / UTM zone 31N",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031"
-        },
-        "Transformation": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 1311
-          },
-          "Name": "ED50 to WGS 84 (18)",
-          "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1311:"
-        },
-        "Usages": [
-          {
-            "Extent": {
-              "BoundingBoxEastBoundLongitude": 6.01,
-              "BoundingBoxNorthBoundLatitude": 63.89,
-              "BoundingBoxSouthBoundLatitude": 47.42,
-              "BoundingBoxWestBoundLongitude": 0.0,
-              "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - common offshore' [1634,2342]"
-            },
-            "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - common offshore' [6394,8232]",
-            "Scope": {
-              "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Oil and gas exploration and production.' [1142,1136]"
-            }
-          }
-        ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6a5bdd61."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031023",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "ED50 * EPSG-Nor N62 2001 / UTM zone 31N [23031,1612]",
-        "ID": "BoundCRS::OSDU::23031023",
-        "Code": "23031023",
-        "BaseCRS": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 4230
-          },
-          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4230:",
-          "Name": "ED50"
-        },
-        "CodeAsNumber": 23031023,
-        "CoordinateReferenceSystemType": "BoundCRS",
-        "CoordinateSystem": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 4400
-          },
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
-          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m."
-        },
-        "Kind": "bound CRS",
-        "PersistableReference": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031023\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * EPSG-Nor N62 2001 / UTM zone 31N [23031,1612]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1612\"},\"name\":\"ED_1950_To_WGS_1984_23\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_23\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-116.641],PARAMETER[\\\"Y_Axis_Translation\\\",-56.931],PARAMETER[\\\"Z_Axis_Translation\\\",-110.559],PARAMETER[\\\"X_Axis_Rotation\\\",0.893],PARAMETER[\\\"Y_Axis_Rotation\\\",0.921],PARAMETER[\\\"Z_Axis_Rotation\\\",-0.917],PARAMETER[\\\"Scale_Difference\\\",-3.52],AUTHORITY[\\\"EPSG\\\",1612]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
-        "PreferredUsage": {
-          "Extent": {
-            "BoundingBoxEastBoundLongitude": 6.01,
-            "BoundingBoxNorthBoundLatitude": 82.45,
-            "BoundingBoxSouthBoundLatitude": 62,
-            "BoundingBoxWestBoundLongitude": 0,
-            "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - offshore north of 62\u00b0N; Svalbard' [1634,2601]"
-          },
-          "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - offshore north of 62\u00b0N; Svalbard' [6394,8533]",
-          "Scope": {
-            "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Approximation assuming equality between plate-fixed static and earth-fixed dynamic CRSs.' [1142,1252]"
-          }
-        },
-        "Projection": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 16031
-          },
-          "Name": "UTM zone 31N"
-        },
-        "RevisionDate": "2021-07-21T00:00:00",
-        "SourceCRS": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 23031
-          },
-          "Name": "ED50 / UTM zone 31N",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031"
-        },
-        "Transformation": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 1612
-          },
-          "Name": "ED50 to WGS 84 (23)",
-          "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1612:"
-        },
-        "Usages": [
-          {
-            "Extent": {
-              "BoundingBoxEastBoundLongitude": 6.01,
-              "BoundingBoxNorthBoundLatitude": 82.45,
-              "BoundingBoxSouthBoundLatitude": 62.0,
-              "BoundingBoxWestBoundLongitude": 0.0,
-              "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - offshore north of 62\u00b0N; Svalbard' [1634,2601]"
-            },
-            "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - offshore north of 62\u00b0N; Svalbard' [6394,8533]",
-            "Scope": {
-              "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Approximation assuming equality between plate-fixed static and earth-fixed dynamic CRSs.' [1142,1252]"
-            }
-          }
-        ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6a5bdd61."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031024",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]",
-        "ID": "BoundCRS::OSDU::23031024",
-        "Code": "23031024",
-        "BaseCRS": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 4230
-          },
-          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4230:",
-          "Name": "ED50"
-        },
-        "CodeAsNumber": 23031024,
-        "CoordinateReferenceSystemType": "BoundCRS",
-        "CoordinateSystem": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 4400
-          },
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
-          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m."
-        },
-        "Kind": "bound CRS",
-        "PersistableReference": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031024\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1613\"},\"name\":\"ED_1950_To_WGS_1984_24\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_24\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-90.365],PARAMETER[\\\"Y_Axis_Translation\\\",-101.13],PARAMETER[\\\"Z_Axis_Translation\\\",-123.384],PARAMETER[\\\"X_Axis_Rotation\\\",0.333],PARAMETER[\\\"Y_Axis_Rotation\\\",0.077],PARAMETER[\\\"Z_Axis_Rotation\\\",0.894],PARAMETER[\\\"Scale_Difference\\\",1.994],AUTHORITY[\\\"EPSG\\\",1613]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
-        "PreferredUsage": {
-          "Extent": {
-            "BoundingBoxEastBoundLongitude": 6.01,
-            "BoundingBoxNorthBoundLatitude": 62,
-            "BoundingBoxSouthBoundLatitude": 56.08,
-            "BoundingBoxWestBoundLongitude": 1.37,
-            "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - North Sea - offshore south of 62\u00b0N' [1634,2334]"
-          },
-          "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - North Sea - offshore south of 62\u00b0N' [6394,8534]",
-          "Scope": {
-            "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Approximation at the 1m level.' [1142,1253]"
-          }
-        },
-        "Projection": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 16031
-          },
-          "Name": "UTM zone 31N"
-        },
-        "RevisionDate": "2021-07-21T00:00:00",
-        "SourceCRS": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 23031
-          },
-          "Name": "ED50 / UTM zone 31N",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031"
-        },
-        "Transformation": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 1613
-          },
-          "Name": "ED50 to WGS 84 (24)",
-          "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1613:"
-        },
-        "Usages": [
-          {
-            "Extent": {
-              "BoundingBoxEastBoundLongitude": 6.01,
-              "BoundingBoxNorthBoundLatitude": 62.0,
-              "BoundingBoxSouthBoundLatitude": 56.08,
-              "BoundingBoxWestBoundLongitude": 1.37,
-              "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - North Sea - offshore south of 62\u00b0N' [1634,2334]"
-            },
-            "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - North Sea - offshore south of 62\u00b0N' [6394,8534]",
-            "Scope": {
-              "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Approximation at the 1m level.' [1142,1253]"
-            }
-          }
-        ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6a5bdd61."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23095001",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "ED50 * DMA-mean / TM 5 NE [23095,1133]",
-        "ID": "BoundCRS::OSDU::23095001",
-        "Code": "23095001",
-        "BaseCRS": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 4230
-          },
-          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4230:",
-          "Name": "ED50"
-        },
-        "CodeAsNumber": 23095001,
-        "CoordinateReferenceSystemType": "BoundCRS",
-        "CoordinateSystem": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 4400
-          },
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
-          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m."
-        },
-        "Kind": "bound CRS",
-        "PersistableReference": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23095001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23095\"},\"name\":\"ED_1950_TM_5_NE\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"PROJCS[\\\"ED_1950_TM_5_NE\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",5.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23095]]\"},\"name\":\"ED50 * DMA-mean / TM 5 NE [23095,1133]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1133\"},\"name\":\"ED_1950_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-87.0],PARAMETER[\\\"Y_Axis_Translation\\\",-98.0],PARAMETER[\\\"Z_Axis_Translation\\\",-121.0],AUTHORITY[\\\"EPSG\\\",1133]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
-        "PreferredUsage": {
-          "Extent": {
-            "BoundingBoxEastBoundLongitude": 6.41,
-            "BoundingBoxNorthBoundLatitude": 55.77,
-            "BoundingBoxSouthBoundLatitude": 51.45,
-            "BoundingBoxWestBoundLongitude": 2.53,
-            "Name": "Extent intersection between 'Netherlands - offshore' and 'Europe - west (DMA ED50 mean)' [1630,2420]"
-          },
-          "Name": "Usage intersection between 'Netherlands - offshore' and 'Europe - west (DMA ED50 mean)' [6403,8054]",
-          "Scope": {
-            "Name": "Scope intersection between 'Oil and gas exploration and production.' and 'Military survey.' [1136,1160]"
-          }
-        },
-        "Projection": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 16405
-          },
-          "Name": "TM 5 NE"
-        },
-        "RevisionDate": "2021-07-21T00:00:00",
-        "SourceCRS": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 23095
-          },
-          "Name": "ED50 / TM 5 NE",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23095"
-        },
-        "Transformation": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 1133
-          },
-          "Name": "ED50 to WGS 84 (1)",
-          "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1133:"
-        },
-        "Usages": [
-          {
-            "Extent": {
-              "BoundingBoxEastBoundLongitude": 6.41,
-              "BoundingBoxNorthBoundLatitude": 55.77,
-              "BoundingBoxSouthBoundLatitude": 51.45,
-              "BoundingBoxWestBoundLongitude": 2.53,
-              "Name": "Extent intersection between 'Netherlands - offshore' and 'Europe - west (DMA ED50 mean)' [1630,2420]"
-            },
-            "Name": "Usage intersection between 'Netherlands - offshore' and 'Europe - west (DMA ED50 mean)' [6403,8054]",
-            "Scope": {
-              "Name": "Scope intersection between 'Oil and gas exploration and production.' and 'Military survey.' [1136,1160]"
-            }
-          }
-        ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6a5bdd61."
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4230",
       "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
       "acl": {
@@ -683,221 +193,6 @@
                 "Code": 1027
               },
               "Name": "Geodesy."
-            }
-          }
-        ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA c1d72417."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4258",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "ETRS89",
-        "ID": "GeodeticCRS::EPSG::4258",
-        "Description": "Has been realized through ETRF89, ETRF90, ETRF91, ETRF92, ETRF93, ETRF94, ETRF96, ETRF97, ETRF2000, ETRF2005 and ETRF2014. This 'ensemble' covers any or all of these realizations without distinction.",
-        "Code": "4258",
-        "BaseCRS": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 4937
-          },
-          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4937:",
-          "Name": "ETRS89"
-        },
-        "CodeAsNumber": 4258,
-        "CodeSpace": "EPSG",
-        "CoordinateReferenceSystemType": "GeodeticCRS",
-        "CoordinateSystem": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 6422
-          },
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
-          "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree"
-        },
-        "Datum": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 6258
-          },
-          "Name": "European Terrestrial Reference System 1989 ensemble"
-        },
-        "Kind": "geographic 2D",
-        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4258\"},\"name\":\"GCS_ETRS_1989\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGCS[\\\"GCS_ETRS_1989\\\",DATUM[\\\"D_ETRS_1989\\\",SPHEROID[\\\"GRS_1980\\\",6378137.0,298.257222101]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4258]]\"}",
-        "PreferredUsage": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 3140
-          },
-          "Extent": {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 1298
-            },
-            "BoundingBoxEastBoundLongitude": 40.178745269776,
-            "BoundingBoxNorthBoundLatitude": 84.722623821813,
-            "BoundingBoxSouthBoundLatitude": 32.884955146013,
-            "BoundingBoxWestBoundLongitude": -16.096100515106,
-            "Name": "Europe - ETRF by country"
-          },
-          "Name": "Europe - ETRF by country",
-          "Scope": {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 1026
-            },
-            "Name": "Spatial referencing."
-          }
-        },
-        "RevisionDate": "2020-03-14T00:00:00",
-        "Usages": [
-          {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 3140
-            },
-            "Extent": {
-              "AuthorityCode": {
-                "Authority": "EPSG",
-                "Code": 1298
-              },
-              "BoundingBoxEastBoundLongitude": 40.178745269776,
-              "BoundingBoxNorthBoundLatitude": 84.722623821813,
-              "BoundingBoxSouthBoundLatitude": 32.884955146013,
-              "BoundingBoxWestBoundLongitude": -16.096100515106,
-              "Name": "Europe - ETRF by country"
-            },
-            "Name": "Europe - ETRF by country",
-            "Scope": {
-              "AuthorityCode": {
-                "Authority": "EPSG",
-                "Code": 1026
-              },
-              "Name": "Spatial referencing."
-            }
-          }
-        ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA c1d72417."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4326",
-      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "WGS 84",
-        "ID": "GeodeticCRS::EPSG::4326",
-        "Code": "4326",
-        "BaseCRS": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 4979
-          },
-          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4979:",
-          "Name": "WGS 84"
-        },
-        "CodeAsNumber": 4326,
-        "CodeSpace": "EPSG",
-        "CoordinateReferenceSystemType": "GeodeticCRS",
-        "CoordinateSystem": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 6422
-          },
-          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
-          "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree"
-        },
-        "Datum": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 6326
-          },
-          "Name": "World Geodetic System 1984 ensemble"
-        },
-        "Kind": "geographic 2D",
-        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4326\"},\"name\":\"GCS_WGS_1984\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4326]]\"}",
-        "PreferredUsage": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 3202
-          },
-          "Extent": {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 1262
-            },
-            "BoundingBoxEastBoundLongitude": 180,
-            "BoundingBoxNorthBoundLatitude": 90,
-            "BoundingBoxSouthBoundLatitude": -90,
-            "BoundingBoxWestBoundLongitude": -180,
-            "Name": "World"
-          },
-          "Name": "World",
-          "Scope": {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 1183
-            },
-            "Name": "Horizontal component of 3D system."
-          }
-        },
-        "RevisionDate": "2020-03-14T00:00:00",
-        "Usages": [
-          {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 3202
-            },
-            "Extent": {
-              "AuthorityCode": {
-                "Authority": "EPSG",
-                "Code": 1262
-              },
-              "BoundingBoxEastBoundLongitude": 180.0,
-              "BoundingBoxNorthBoundLatitude": 90.0,
-              "BoundingBoxSouthBoundLatitude": -90.0,
-              "BoundingBoxWestBoundLongitude": -180.0,
-              "Name": "World"
-            },
-            "Name": "World",
-            "Scope": {
-              "AuthorityCode": {
-                "Authority": "EPSG",
-                "Code": 1183
-              },
-              "Name": "Horizontal component of 3D system."
             }
           }
         ],
@@ -1749,7 +1044,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:ConcatenatedTransformation::EPSG::8654",
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::15753",
       "kind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
       "acl": {
         "owners": [
@@ -1768,44 +1063,25 @@
         ]
       },
       "data": {
-        "Name": "ED50 to ETRS89 (2)",
-        "ID": "ConcatenatedTransformation::EPSG::8654",
-        "Code": "8654",
-        "Accuracy": 2,
-        "CodeAsNumber": 8654,
+        "Name": "ED50 to ED87 (1)",
+        "ID": "Transformation::EPSG::15753",
+        "Code": "15753",
+        "Accuracy": 1,
+        "CodeAsNumber": 15753,
         "CodeSpace": "EPSG",
-        "ConcatenatedTransformations": [
-          {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 15753
-            },
-            "Name": "ED50 to ED87 (1)",
-            "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::15753:"
+        "CoordTfmVersion": "5Nat-NSea-90",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9651
           },
-          {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 1146
-            },
-            "Name": "ED87 to WGS 84 (1)",
-            "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1146:"
-          },
-          {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 1149
-            },
-            "Name": "ETRS89 to WGS 84 (1)",
-            "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1149:"
-          }
-        ],
-        "CoordTfmVersion": "5Nat-NSea98",
-        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"8654\"},\"cts\":[{\"authCode\":null,\"name\":\"ED50 to ED87 (1)\",\"type\":\"ST\",\"ver\":null,\"wkt\":\"No_WKT\"},{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1146\"},\"name\":\"ED_1987_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1987_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1987\\\",DATUM[\\\"D_European_1987\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-82.981],PARAMETER[\\\"Y_Axis_Translation\\\",-99.719],PARAMETER[\\\"Z_Axis_Translation\\\",-110.709],PARAMETER[\\\"X_Axis_Rotation\\\",-0.104700015651026],PARAMETER[\\\"Y_Axis_Rotation\\\",0.0310016003789386],PARAMETER[\\\"Z_Axis_Rotation\\\",0.0804020214751182],PARAMETER[\\\"Scale_Difference\\\",-0.3143],AUTHORITY[\\\"EPSG\\\",1146]]\"},{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1149\"},\"name\":\"ETRS_1989_To_WGS_1984\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ETRS_1989_To_WGS_1984\\\",GEOGCS[\\\"GCS_ETRS_1989\\\",DATUM[\\\"D_ETRS_1989\\\",SPHEROID[\\\"GRS_1980\\\",6378137.0,298.257222101]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",0.0],PARAMETER[\\\"Y_Axis_Translation\\\",0.0],PARAMETER[\\\"Z_Axis_Translation\\\",0.0],PARAMETER[\\\"X_Axis_Rotation\\\",0.0],PARAMETER[\\\"Y_Axis_Rotation\\\",0.0],PARAMETER[\\\"Z_Axis_Rotation\\\",0.0],PARAMETER[\\\"Scale_Difference\\\",0.0],AUTHORITY[\\\"EPSG\\\",1149]]\"}],\"name\":\"ED50 to ETRS89 (2)\",\"policy\":\"Concatenated\",\"type\":\"CT\",\"ver\":\"PE_10_3_1\"}",
+          "Name": "Reversible polynomial of degree 4"
+        },
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1612\"},\"name\":\"ED_1950_To_WGS_1984_23\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_23\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-116.641],PARAMETER[\\\"Y_Axis_Translation\\\",-56.931],PARAMETER[\\\"Z_Axis_Translation\\\",-110.559],PARAMETER[\\\"X_Axis_Rotation\\\",0.893],PARAMETER[\\\"Y_Axis_Rotation\\\",0.921],PARAMETER[\\\"Z_Axis_Rotation\\\",-0.917],PARAMETER[\\\"Scale_Difference\\\",-3.52],AUTHORITY[\\\"EPSG\\\",1612]]\"}",
         "PreferredUsage": {
           "AuthorityCode": {
             "Authority": "EPSG",
-            "Code": 10746
+            "Code": 11764
           },
           "Extent": {
             "AuthorityCode": {
@@ -1822,12 +1098,12 @@
           "Scope": {
             "AuthorityCode": {
               "Authority": "EPSG",
-              "Code": 1136
+              "Code": 1024
             },
-            "Name": "Oil and gas exploration and production."
+            "Name": "Not known."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2018-05-12T00:00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -1839,16 +1115,16 @@
         "TargetCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
-            "Code": 4258
+            "Code": 4231
           },
-          "Name": "ETRS89",
-          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4258:"
+          "Name": "ED87",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4231:"
         },
         "Usages": [
           {
             "AuthorityCode": {
               "Authority": "EPSG",
-              "Code": 10746
+              "Code": 11764
             },
             "Extent": {
               "AuthorityCode": {
@@ -1865,14 +1141,229 @@
             "Scope": {
               "AuthorityCode": {
                 "Authority": "EPSG",
-                "Code": 1136
+                "Code": 1024
               },
-              "Name": "Oil and gas exploration and production."
+              "Name": "Not known."
             }
           }
         ],
-        "Variant": 2,
-        "Source": "Workbook Published/CoordinateTransformation.1.0.0.xlsx; commit SHA c1d72417."
+        "Variant": 1,
+        "Source": "Workbook Published/CoordinateTransformation.1.0.0.xlsx; commit SHA 6a5bdd61."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4258",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ETRS89",
+        "ID": "GeodeticCRS::EPSG::4258",
+        "Description": "Has been realized through ETRF89, ETRF90, ETRF91, ETRF92, ETRF93, ETRF94, ETRF96, ETRF97, ETRF2000, ETRF2005 and ETRF2014. This 'ensemble' covers any or all of these realizations without distinction.",
+        "Code": "4258",
+        "BaseCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4937
+          },
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4937:",
+          "Name": "ETRS89"
+        },
+        "CodeAsNumber": 4258,
+        "CodeSpace": "EPSG",
+        "CoordinateReferenceSystemType": "GeodeticCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6422
+          },
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+          "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree"
+        },
+        "Datum": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6258
+          },
+          "Name": "European Terrestrial Reference System 1989 ensemble"
+        },
+        "Kind": "geographic 2D",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4258\"},\"name\":\"GCS_ETRS_1989\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGCS[\\\"GCS_ETRS_1989\\\",DATUM[\\\"D_ETRS_1989\\\",SPHEROID[\\\"GRS_1980\\\",6378137.0,298.257222101]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4258]]\"}",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 3140
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1298
+            },
+            "BoundingBoxEastBoundLongitude": 40.178745269776,
+            "BoundingBoxNorthBoundLatitude": 84.722623821813,
+            "BoundingBoxSouthBoundLatitude": 32.884955146013,
+            "BoundingBoxWestBoundLongitude": -16.096100515106,
+            "Name": "Europe - ETRF by country"
+          },
+          "Name": "Europe - ETRF by country",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1026
+            },
+            "Name": "Spatial referencing."
+          }
+        },
+        "RevisionDate": "2020-03-14T00:00:00",
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 3140
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1298
+              },
+              "BoundingBoxEastBoundLongitude": 40.178745269776,
+              "BoundingBoxNorthBoundLatitude": 84.722623821813,
+              "BoundingBoxSouthBoundLatitude": 32.884955146013,
+              "BoundingBoxWestBoundLongitude": -16.096100515106,
+              "Name": "Europe - ETRF by country"
+            },
+            "Name": "Europe - ETRF by country",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1026
+              },
+              "Name": "Spatial referencing."
+            }
+          }
+        ],
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA c1d72417."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4326",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WGS 84",
+        "ID": "GeodeticCRS::EPSG::4326",
+        "Code": "4326",
+        "BaseCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4979
+          },
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4979:",
+          "Name": "WGS 84"
+        },
+        "CodeAsNumber": 4326,
+        "CodeSpace": "EPSG",
+        "CoordinateReferenceSystemType": "GeodeticCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6422
+          },
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+          "Name": "Ellipsoidal 2D CS. Axes: latitude, longitude. Orientations: north, east. UoM: degree"
+        },
+        "Datum": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 6326
+          },
+          "Name": "World Geodetic System 1984 ensemble"
+        },
+        "Kind": "geographic 2D",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4326\"},\"name\":\"GCS_WGS_1984\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4326]]\"}",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 3202
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1262
+            },
+            "BoundingBoxEastBoundLongitude": 180,
+            "BoundingBoxNorthBoundLatitude": 90,
+            "BoundingBoxSouthBoundLatitude": -90,
+            "BoundingBoxWestBoundLongitude": -180,
+            "Name": "World"
+          },
+          "Name": "World",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1183
+            },
+            "Name": "Horizontal component of 3D system."
+          }
+        },
+        "RevisionDate": "2020-03-14T00:00:00",
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 3202
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1262
+              },
+              "BoundingBoxEastBoundLongitude": 180.0,
+              "BoundingBoxNorthBoundLatitude": 90.0,
+              "BoundingBoxSouthBoundLatitude": -90.0,
+              "BoundingBoxWestBoundLongitude": -180.0,
+              "Name": "World"
+            },
+            "Name": "World",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1183
+              },
+              "Name": "Horizontal component of 3D system."
+            }
+          }
+        ],
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA c1d72417."
       }
     },
     {
@@ -2308,114 +1799,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::15753",
-      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "ED50 to ED87 (1)",
-        "ID": "Transformation::EPSG::15753",
-        "Code": "15753",
-        "Accuracy": 1,
-        "CodeAsNumber": 15753,
-        "CodeSpace": "EPSG",
-        "CoordTfmVersion": "5Nat-NSea-90",
-        "Method": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 9651
-          },
-          "Name": "Reversible polynomial of degree 4"
-        },
-        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1612\"},\"name\":\"ED_1950_To_WGS_1984_23\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_23\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-116.641],PARAMETER[\\\"Y_Axis_Translation\\\",-56.931],PARAMETER[\\\"Z_Axis_Translation\\\",-110.559],PARAMETER[\\\"X_Axis_Rotation\\\",0.893],PARAMETER[\\\"Y_Axis_Rotation\\\",0.921],PARAMETER[\\\"Z_Axis_Rotation\\\",-0.917],PARAMETER[\\\"Scale_Difference\\\",-3.52],AUTHORITY[\\\"EPSG\\\",1612]]\"}",
-        "PreferredUsage": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 11764
-          },
-          "Extent": {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 2330
-            },
-            "BoundingBoxEastBoundLongitude": 11.14,
-            "BoundingBoxNorthBoundLatitude": 62.01,
-            "BoundingBoxSouthBoundLatitude": 51.03,
-            "BoundingBoxWestBoundLongitude": -5.05,
-            "Name": "Europe - North Sea"
-          },
-          "Name": "Europe - North Sea",
-          "Scope": {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 1024
-            },
-            "Name": "Not known."
-          }
-        },
-        "RevisionDate": "2018-05-12T00:00:00",
-        "SourceCRS": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 4230
-          },
-          "Name": "ED50",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4230:"
-        },
-        "TargetCRS": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 4231
-          },
-          "Name": "ED87",
-          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4231:"
-        },
-        "Usages": [
-          {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 11764
-            },
-            "Extent": {
-              "AuthorityCode": {
-                "Authority": "EPSG",
-                "Code": 2330
-              },
-              "BoundingBoxEastBoundLongitude": 11.14,
-              "BoundingBoxNorthBoundLatitude": 62.01,
-              "BoundingBoxSouthBoundLatitude": 51.03,
-              "BoundingBoxWestBoundLongitude": -5.05,
-              "Name": "Europe - North Sea"
-            },
-            "Name": "Europe - North Sea",
-            "Scope": {
-              "AuthorityCode": {
-                "Authority": "EPSG",
-                "Code": 1024
-              },
-              "Name": "Not known."
-            }
-          }
-        ],
-        "Variant": 1,
-        "Source": "Workbook Published/CoordinateTransformation.1.0.0.xlsx; commit SHA 6a5bdd61."
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1612",
       "kind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
       "acl": {
@@ -2628,6 +2011,623 @@
           }
         ],
         "Variant": 24,
+        "Source": "Workbook Published/CoordinateTransformation.1.0.0.xlsx; commit SHA c1d72417."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ED50 * DMA-mean / UTM zone 31N [23031,1133]",
+        "ID": "BoundCRS::OSDU::23031001",
+        "Code": "23031001",
+        "BaseCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4230
+          },
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4230:",
+          "Name": "ED50"
+        },
+        "CodeAsNumber": 23031001,
+        "CoordinateReferenceSystemType": "BoundCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4400
+          },
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m."
+        },
+        "Kind": "bound CRS",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * DMA-mean / UTM zone 31N [23031,1133]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1133\"},\"name\":\"ED_1950_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-87.0],PARAMETER[\\\"Y_Axis_Translation\\\",-98.0],PARAMETER[\\\"Z_Axis_Translation\\\",-121.0],AUTHORITY[\\\"EPSG\\\",1133]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
+        "PreferredUsage": {
+          "Extent": {
+            "BoundingBoxEastBoundLongitude": 6.01,
+            "BoundingBoxNorthBoundLatitude": 71.21,
+            "BoundingBoxSouthBoundLatitude": 38.56,
+            "BoundingBoxWestBoundLongitude": 0,
+            "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - west (DMA ED50 mean)' [1634,2420]"
+          },
+          "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - west (DMA ED50 mean)' [6394,8054]",
+          "Scope": {
+            "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Military survey.' [1142,1160]"
+          }
+        },
+        "Projection": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 16031
+          },
+          "Name": "UTM zone 31N"
+        },
+        "RevisionDate": "2021-07-21T00:00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 23031
+          },
+          "Name": "ED50 / UTM zone 31N",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031:"
+        },
+        "Transformation": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 1133
+          },
+          "Name": "ED50 to WGS 84 (1)",
+          "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1133:"
+        },
+        "Usages": [
+          {
+            "Extent": {
+              "BoundingBoxEastBoundLongitude": 6.01,
+              "BoundingBoxNorthBoundLatitude": 71.21,
+              "BoundingBoxSouthBoundLatitude": 38.56,
+              "BoundingBoxWestBoundLongitude": 0.0,
+              "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - west (DMA ED50 mean)' [1634,2420]"
+            },
+            "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - west (DMA ED50 mean)' [6394,8054]",
+            "Scope": {
+              "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Military survey.' [1142,1160]"
+            }
+          }
+        ],
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6dd2c7cc."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031018",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ED50 * UKOOA-CO / UTM zone 31N [23031,1311]",
+        "ID": "BoundCRS::OSDU::23031018",
+        "Code": "23031018",
+        "BaseCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4230
+          },
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4230:",
+          "Name": "ED50"
+        },
+        "CodeAsNumber": 23031018,
+        "CoordinateReferenceSystemType": "BoundCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4400
+          },
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m."
+        },
+        "Kind": "bound CRS",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031018\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * UKOOA-CO / UTM zone 31N [23031,1311]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1311\"},\"name\":\"ED_1950_To_WGS_1984_18\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_18\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-89.5],PARAMETER[\\\"Y_Axis_Translation\\\",-93.8],PARAMETER[\\\"Z_Axis_Translation\\\",-123.1],PARAMETER[\\\"X_Axis_Rotation\\\",0.0],PARAMETER[\\\"Y_Axis_Rotation\\\",0.0],PARAMETER[\\\"Z_Axis_Rotation\\\",-0.156],PARAMETER[\\\"Scale_Difference\\\",1.2],AUTHORITY[\\\"EPSG\\\",1311]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
+        "PreferredUsage": {
+          "Extent": {
+            "BoundingBoxEastBoundLongitude": 6.01,
+            "BoundingBoxNorthBoundLatitude": 63.89,
+            "BoundingBoxSouthBoundLatitude": 47.42,
+            "BoundingBoxWestBoundLongitude": 0,
+            "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - common offshore' [1634,2342]"
+          },
+          "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - common offshore' [6394,8232]",
+          "Scope": {
+            "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Oil and gas exploration and production.' [1142,1136]"
+          }
+        },
+        "Projection": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 16031
+          },
+          "Name": "UTM zone 31N"
+        },
+        "RevisionDate": "2021-07-21T00:00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 23031
+          },
+          "Name": "ED50 / UTM zone 31N",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031:"
+        },
+        "Transformation": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 1311
+          },
+          "Name": "ED50 to WGS 84 (18)",
+          "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1311:"
+        },
+        "Usages": [
+          {
+            "Extent": {
+              "BoundingBoxEastBoundLongitude": 6.01,
+              "BoundingBoxNorthBoundLatitude": 63.89,
+              "BoundingBoxSouthBoundLatitude": 47.42,
+              "BoundingBoxWestBoundLongitude": 0.0,
+              "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - common offshore' [1634,2342]"
+            },
+            "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Europe - common offshore' [6394,8232]",
+            "Scope": {
+              "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Oil and gas exploration and production.' [1142,1136]"
+            }
+          }
+        ],
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6dd2c7cc."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031023",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ED50 * EPSG-Nor N62 2001 / UTM zone 31N [23031,1612]",
+        "ID": "BoundCRS::OSDU::23031023",
+        "Code": "23031023",
+        "BaseCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4230
+          },
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4230:",
+          "Name": "ED50"
+        },
+        "CodeAsNumber": 23031023,
+        "CoordinateReferenceSystemType": "BoundCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4400
+          },
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m."
+        },
+        "Kind": "bound CRS",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031023\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * EPSG-Nor N62 2001 / UTM zone 31N [23031,1612]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1612\"},\"name\":\"ED_1950_To_WGS_1984_23\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_23\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-116.641],PARAMETER[\\\"Y_Axis_Translation\\\",-56.931],PARAMETER[\\\"Z_Axis_Translation\\\",-110.559],PARAMETER[\\\"X_Axis_Rotation\\\",0.893],PARAMETER[\\\"Y_Axis_Rotation\\\",0.921],PARAMETER[\\\"Z_Axis_Rotation\\\",-0.917],PARAMETER[\\\"Scale_Difference\\\",-3.52],AUTHORITY[\\\"EPSG\\\",1612]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
+        "PreferredUsage": {
+          "Extent": {
+            "BoundingBoxEastBoundLongitude": 6.01,
+            "BoundingBoxNorthBoundLatitude": 82.45,
+            "BoundingBoxSouthBoundLatitude": 62,
+            "BoundingBoxWestBoundLongitude": 0,
+            "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - offshore north of 62\u00b0N; Svalbard' [1634,2601]"
+          },
+          "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - offshore north of 62\u00b0N; Svalbard' [6394,8533]",
+          "Scope": {
+            "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Approximation assuming equality between plate-fixed static and earth-fixed dynamic CRSs.' [1142,1252]"
+          }
+        },
+        "Projection": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 16031
+          },
+          "Name": "UTM zone 31N"
+        },
+        "RevisionDate": "2021-07-21T00:00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 23031
+          },
+          "Name": "ED50 / UTM zone 31N",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031:"
+        },
+        "Transformation": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 1612
+          },
+          "Name": "ED50 to WGS 84 (23)",
+          "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1612:"
+        },
+        "Usages": [
+          {
+            "Extent": {
+              "BoundingBoxEastBoundLongitude": 6.01,
+              "BoundingBoxNorthBoundLatitude": 82.45,
+              "BoundingBoxSouthBoundLatitude": 62.0,
+              "BoundingBoxWestBoundLongitude": 0.0,
+              "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - offshore north of 62\u00b0N; Svalbard' [1634,2601]"
+            },
+            "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - offshore north of 62\u00b0N; Svalbard' [6394,8533]",
+            "Scope": {
+              "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Approximation assuming equality between plate-fixed static and earth-fixed dynamic CRSs.' [1142,1252]"
+            }
+          }
+        ],
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6dd2c7cc."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031024",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]",
+        "ID": "BoundCRS::OSDU::23031024",
+        "Code": "23031024",
+        "BaseCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4230
+          },
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4230:",
+          "Name": "ED50"
+        },
+        "CodeAsNumber": 23031024,
+        "CoordinateReferenceSystemType": "BoundCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4400
+          },
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m."
+        },
+        "Kind": "bound CRS",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031024\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1613\"},\"name\":\"ED_1950_To_WGS_1984_24\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_24\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-90.365],PARAMETER[\\\"Y_Axis_Translation\\\",-101.13],PARAMETER[\\\"Z_Axis_Translation\\\",-123.384],PARAMETER[\\\"X_Axis_Rotation\\\",0.333],PARAMETER[\\\"Y_Axis_Rotation\\\",0.077],PARAMETER[\\\"Z_Axis_Rotation\\\",0.894],PARAMETER[\\\"Scale_Difference\\\",1.994],AUTHORITY[\\\"EPSG\\\",1613]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
+        "PreferredUsage": {
+          "Extent": {
+            "BoundingBoxEastBoundLongitude": 6.01,
+            "BoundingBoxNorthBoundLatitude": 62,
+            "BoundingBoxSouthBoundLatitude": 56.08,
+            "BoundingBoxWestBoundLongitude": 1.37,
+            "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - North Sea - offshore south of 62\u00b0N' [1634,2334]"
+          },
+          "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - North Sea - offshore south of 62\u00b0N' [6394,8534]",
+          "Scope": {
+            "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Approximation at the 1m level.' [1142,1253]"
+          }
+        },
+        "Projection": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 16031
+          },
+          "Name": "UTM zone 31N"
+        },
+        "RevisionDate": "2021-07-21T00:00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 23031
+          },
+          "Name": "ED50 / UTM zone 31N",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031:"
+        },
+        "Transformation": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 1613
+          },
+          "Name": "ED50 to WGS 84 (24)",
+          "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1613:"
+        },
+        "Usages": [
+          {
+            "Extent": {
+              "BoundingBoxEastBoundLongitude": 6.01,
+              "BoundingBoxNorthBoundLatitude": 62.0,
+              "BoundingBoxSouthBoundLatitude": 56.08,
+              "BoundingBoxWestBoundLongitude": 1.37,
+              "Name": "Extent intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - North Sea - offshore south of 62\u00b0N' [1634,2334]"
+            },
+            "Name": "Usage intersection between 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' and 'Norway - North Sea - offshore south of 62\u00b0N' [6394,8534]",
+            "Scope": {
+              "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and 'Approximation at the 1m level.' [1142,1253]"
+            }
+          }
+        ],
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6dd2c7cc."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23095001",
+      "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ED50 * DMA-mean / TM 5 NE [23095,1133]",
+        "ID": "BoundCRS::OSDU::23095001",
+        "Code": "23095001",
+        "BaseCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4230
+          },
+          "BaseCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4230:",
+          "Name": "ED50"
+        },
+        "CodeAsNumber": 23095001,
+        "CoordinateReferenceSystemType": "BoundCRS",
+        "CoordinateSystem": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4400
+          },
+          "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m."
+        },
+        "Kind": "bound CRS",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23095001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23095\"},\"name\":\"ED_1950_TM_5_NE\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"PROJCS[\\\"ED_1950_TM_5_NE\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",5.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23095]]\"},\"name\":\"ED50 * DMA-mean / TM 5 NE [23095,1133]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1133\"},\"name\":\"ED_1950_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-87.0],PARAMETER[\\\"Y_Axis_Translation\\\",-98.0],PARAMETER[\\\"Z_Axis_Translation\\\",-121.0],AUTHORITY[\\\"EPSG\\\",1133]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
+        "PreferredUsage": {
+          "Extent": {
+            "BoundingBoxEastBoundLongitude": 6.41,
+            "BoundingBoxNorthBoundLatitude": 55.77,
+            "BoundingBoxSouthBoundLatitude": 51.45,
+            "BoundingBoxWestBoundLongitude": 2.53,
+            "Name": "Extent intersection between 'Netherlands - offshore' and 'Europe - west (DMA ED50 mean)' [1630,2420]"
+          },
+          "Name": "Usage intersection between 'Netherlands - offshore' and 'Europe - west (DMA ED50 mean)' [6403,8054]",
+          "Scope": {
+            "Name": "Scope intersection between 'Oil and gas exploration and production.' and 'Military survey.' [1136,1160]"
+          }
+        },
+        "Projection": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 16405
+          },
+          "Name": "TM 5 NE"
+        },
+        "RevisionDate": "2021-07-21T00:00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 23095
+          },
+          "Name": "ED50 / TM 5 NE",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23095:"
+        },
+        "Transformation": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 1133
+          },
+          "Name": "ED50 to WGS 84 (1)",
+          "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1133:"
+        },
+        "Usages": [
+          {
+            "Extent": {
+              "BoundingBoxEastBoundLongitude": 6.41,
+              "BoundingBoxNorthBoundLatitude": 55.77,
+              "BoundingBoxSouthBoundLatitude": 51.45,
+              "BoundingBoxWestBoundLongitude": 2.53,
+              "Name": "Extent intersection between 'Netherlands - offshore' and 'Europe - west (DMA ED50 mean)' [1630,2420]"
+            },
+            "Name": "Usage intersection between 'Netherlands - offshore' and 'Europe - west (DMA ED50 mean)' [6403,8054]",
+            "Scope": {
+              "Name": "Scope intersection between 'Oil and gas exploration and production.' and 'Military survey.' [1136,1160]"
+            }
+          }
+        ],
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6dd2c7cc."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:ConcatenatedTransformation::EPSG::8654",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ED50 to ETRS89 (2)",
+        "ID": "ConcatenatedTransformation::EPSG::8654",
+        "Code": "8654",
+        "Accuracy": 2,
+        "CodeAsNumber": 8654,
+        "CodeSpace": "EPSG",
+        "ConcatenatedTransformations": [
+          {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 15753
+            },
+            "Name": "ED50 to ED87 (1)",
+            "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::15753:"
+          },
+          {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1146
+            },
+            "Name": "ED87 to WGS 84 (1)",
+            "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1146:"
+          },
+          {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1149
+            },
+            "Name": "ETRS89 to WGS 84 (1)",
+            "TransformationID": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::1149:"
+          }
+        ],
+        "CoordTfmVersion": "5Nat-NSea98",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"8654\"},\"cts\":[{\"authCode\":null,\"name\":\"ED50 to ED87 (1)\",\"type\":\"ST\",\"ver\":null,\"wkt\":\"No_WKT\"},{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1146\"},\"name\":\"ED_1987_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1987_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1987\\\",DATUM[\\\"D_European_1987\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-82.981],PARAMETER[\\\"Y_Axis_Translation\\\",-99.719],PARAMETER[\\\"Z_Axis_Translation\\\",-110.709],PARAMETER[\\\"X_Axis_Rotation\\\",-0.104700015651026],PARAMETER[\\\"Y_Axis_Rotation\\\",0.0310016003789386],PARAMETER[\\\"Z_Axis_Rotation\\\",0.0804020214751182],PARAMETER[\\\"Scale_Difference\\\",-0.3143],AUTHORITY[\\\"EPSG\\\",1146]]\"},{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1149\"},\"name\":\"ETRS_1989_To_WGS_1984\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ETRS_1989_To_WGS_1984\\\",GEOGCS[\\\"GCS_ETRS_1989\\\",DATUM[\\\"D_ETRS_1989\\\",SPHEROID[\\\"GRS_1980\\\",6378137.0,298.257222101]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",0.0],PARAMETER[\\\"Y_Axis_Translation\\\",0.0],PARAMETER[\\\"Z_Axis_Translation\\\",0.0],PARAMETER[\\\"X_Axis_Rotation\\\",0.0],PARAMETER[\\\"Y_Axis_Rotation\\\",0.0],PARAMETER[\\\"Z_Axis_Rotation\\\",0.0],PARAMETER[\\\"Scale_Difference\\\",0.0],AUTHORITY[\\\"EPSG\\\",1149]]\"}],\"name\":\"ED50 to ETRS89 (2)\",\"policy\":\"Concatenated\",\"type\":\"CT\",\"ver\":\"PE_10_3_1\"}",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 10746
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 2330
+            },
+            "BoundingBoxEastBoundLongitude": 11.14,
+            "BoundingBoxNorthBoundLatitude": 62.01,
+            "BoundingBoxSouthBoundLatitude": 51.03,
+            "BoundingBoxWestBoundLongitude": -5.05,
+            "Name": "Europe - North Sea"
+          },
+          "Name": "Europe - North Sea",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1136
+            },
+            "Name": "Oil and gas exploration and production."
+          }
+        },
+        "RevisionDate": "2020-03-14T00:00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4230
+          },
+          "Name": "ED50",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4230:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4258
+          },
+          "Name": "ETRS89",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4258:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 10746
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 2330
+              },
+              "BoundingBoxEastBoundLongitude": 11.14,
+              "BoundingBoxNorthBoundLatitude": 62.01,
+              "BoundingBoxSouthBoundLatitude": 51.03,
+              "BoundingBoxWestBoundLongitude": -5.05,
+              "Name": "Europe - North Sea"
+            },
+            "Name": "Europe - North Sea",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1136
+              },
+              "Name": "Oil and gas exploration and production."
+            }
+          }
+        ],
+        "Variant": 2,
         "Source": "Workbook Published/CoordinateTransformation.1.0.0.xlsx; commit SHA c1d72417."
       }
     }

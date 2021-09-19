@@ -2,35 +2,6 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--AliasNameType:RegulatoryIdentifier",
-      "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Regulatory Identifier ",
-        "Description": "The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).",
-        "Code": "RegulatoryIdentifier ",
-        "AttributionAuthority": "OSDU",
-        "AliasNameUniqueValueIndicator": true,
-        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:StandardIdentifier:",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--AliasNameType:CommonName",
       "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
       "acl": {
@@ -227,93 +198,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--AliasNameType:UniqueIdentifier",
-      "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Unique Identifier",
-        "Description": "Unique company identifier tagged to an object throughout it's lifecycle. (e.g. well, wellbore) ",
-        "Code": "UniqueIdentifier",
-        "AttributionAuthority": "OSDU",
-        "AliasNameUniqueValueIndicator": true,
-        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--AliasNameType:ProjectNumber",
-      "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Project Number",
-        "Description": "This is the number by which a project is known.",
-        "Code": "ProjectNumber",
-        "AttributionAuthority": "OSDU",
-        "AliasNameUniqueValueIndicator": true,
-        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--AliasNameType:WellboreNumber",
-      "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Wellbore Number",
-        "Description": "A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.",
-        "Code": "WellboreNumber",
-        "AttributionAuthority": "OSDU",
-        "AliasNameUniqueValueIndicator": true,
-        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName",
       "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
       "acl": {
@@ -366,64 +250,6 @@
         "Code": "IndustryCode",
         "AttributionAuthority": "OSDU",
         "AliasNameUniqueValueIndicator": false,
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation",
-      "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Abbreviation",
-        "Description": "A shortened form of a word or phrase.",
-        "Code": "Abbreviation",
-        "AttributionAuthority": "OSDU",
-        "AliasNameUniqueValueIndicator": false,
-        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:Abbreviation:",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--AliasNameType:Acronym",
-      "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Acronym",
-        "Description": "An abbreviation formed from the initial letters of the full name and pronounced as a word.",
-        "Code": "Acronym",
-        "AttributionAuthority": "OSDU",
-        "AliasNameUniqueValueIndicator": false,
-        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:Acronym:",
         "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
@@ -1215,6 +1041,180 @@
         "AttributionPublication": "http://w3.energistics.org/LIS/lis-79.pdf",
         "AttributionRevision": "1986",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AliasNameType:RegulatoryIdentifier",
+      "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Regulatory Identifier ",
+        "Description": "The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).",
+        "Code": "RegulatoryIdentifier ",
+        "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": true,
+        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:StandardIdentifier:",
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AliasNameType:UniqueIdentifier",
+      "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unique Identifier",
+        "Description": "Unique company identifier tagged to an object throughout it's lifecycle. (e.g. well, wellbore) ",
+        "Code": "UniqueIdentifier",
+        "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": true,
+        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:",
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AliasNameType:ProjectNumber",
+      "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Project Number",
+        "Description": "This is the number by which a project is known.",
+        "Code": "ProjectNumber",
+        "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": true,
+        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:",
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AliasNameType:WellboreNumber",
+      "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wellbore Number",
+        "Description": "A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.",
+        "Code": "WellboreNumber",
+        "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": true,
+        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:",
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation",
+      "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Abbreviation",
+        "Description": "A shortened form of a word or phrase.",
+        "Code": "Abbreviation",
+        "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": false,
+        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:Abbreviation:",
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AliasNameType:Acronym",
+      "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Acronym",
+        "Description": "An abbreviation formed from the initial letters of the full name and pronounced as a word.",
+        "Code": "Acronym",
+        "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": false,
+        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:Acronym:",
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
       }
     }
   ]
