@@ -25,10 +25,13 @@ class Constants(object):
     PUBLISHED = 'Published'
     MANIFESTS = 'Manifests'
     RESOURCES = 'Resources'
+    ROOT = os.path.abspath(os.path.dirname(__file__))
     REFERENCE_DATA = 'ReferenceData'
     REF_DATA = 'reference-data'
     README = 'README.md'
     JSON = '.json'
+    DEPENDENCIES = 'ReferenceValueTypeDependencies'
+    INGESTION = 'IngestionSequence'
     # dictionary
     DICTIONARY_EXT = '.dictionary'
     DICTIONARY = 'osdu-spelling' + DICTIONARY_EXT
@@ -39,6 +42,7 @@ class Constants(object):
     NESTED = '.'
     GROUP_TYPE_SEPARATOR = '--'
     ARRAY_LIST_SEPARATOR = '|'
+    GOV_CODES = ['FIXED', 'OPEN', 'LOCAL']
     # constants to be replaced
     SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
     SRN_NAMESPACE_PREFIX_VALUE = SRN_NAMESPACE_PREFIX
@@ -155,6 +159,50 @@ class Logger(object):
         exit(-1)
 
 
+class ReferenceValueTypeDependencies(object):
+    def __init__(self):
+        path = os.path.join(Constants.ROOT, Constants.MANIFESTS, Constants.REF_DATA,
+                            Constants.DEPENDENCIES + Constants.JSON)
+        self.__dependencies = Constants.load_json(path)
+        self.__merged_manifests = self.__dependencies.get('MergedManifests', {})
+        self.__ingestion_sequence = self.__dependencies.get('IngestionSequence', [])
+        self.merged_manifests = {}
+        for value in self.__merged_manifests.values():
+            mm = value.get('MergedManifest')
+            if mm is not None and mm not in self.merged_manifests:
+                self.merged_manifests[mm] = value.get('Components', [])
+
+    def ingestion_sequence(self) -> list:
+        return self.__ingestion_sequence
+
+
+class JsonManifests(object):
+    def __init__(self, repo: Repo):
+        self.fixed = {}
+        self.open = {}
+        self.local = {}
+        self.all = {}
+        gov_dicts = [self.fixed, self.open, self.local]
+        for (_path, _stage) in repo.index.entries.keys():
+            if _path.startswith(Constants.MANIFESTS):
+                for i, gov in enumerate(Constants.GOV_CODES):
+                    if gov in _path:
+                        fn = os.path.basename(_path).replace(Constants.JSON, '')
+                        d = gov_dicts[i]
+                        d[fn] = _path
+                        self.all[fn] = _path
+
+    @staticmethod
+    def file_name_to_kind(file_name: str) -> str:
+        n = -3
+        parts = file_name.split('.')
+        if len(parts) > -n:
+            return '{}--{}:{}'.format(
+                Constants.REF_DATA, '.'.join(parts[:n]), '.'.join(parts[n:])
+            )
+        return file_name
+
+
 class OsduSpellChecker(object):
     SYMBOLS = [',', '.', ';', '[', ']', '{', '}', '(', ')', '-', '_', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
                "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '–', '~', '^']
@@ -219,8 +267,7 @@ class TypeCatalog(object):
     FILE_MANIFEST = 'Type.1.0.0.Manifests'
 
     def __init__(self):
-        root = os.path.abspath(os.path.dirname(__file__))
-        path = os.path.join(root, Constants.MANIFESTS, self.TYPE, self.FILE_MANIFEST + Constants.JSON)
+        path = os.path.join(Constants.ROOT, Constants.MANIFESTS, self.TYPE, self.FILE_MANIFEST + Constants.JSON)
         types = Constants.load_json(path)
         self.__types = self.__read(types.get(Constants.REFERENCE_DATA, list()))
 
@@ -332,7 +379,7 @@ class ReferenceCatalogs(object):
     IGNORE_PS = ['ID', 'AliasNameTypeID']
 
     def __init__(self):
-        all_files = self.find_files(['Manifests', 'reference-data'])
+        all_files = self.find_files(['Manifests', Constants.REF_DATA])
         for one in reversed(all_files):
             t = '.'.join(os.path.basename(one).replace(Constants.JSON, '').split('.')[:-3])
             if t not in self.FILES:
@@ -410,6 +457,7 @@ class ManifestGenerator(object):
             for item in items:
                 self.to_process.append(item.strip())
         Constants()  # initialize constants using the environment
+        self.dependencies = ReferenceValueTypeDependencies()
         ReferenceCatalogs()
         self.entity = None
         self.scanner = GitScanner()
@@ -417,6 +465,7 @@ class ManifestGenerator(object):
         self.type_catalog = TypeCatalog()
         if not arguments.no_manifests or arguments.r is not None:
             self.process()
+        self.__create_ingestion_sequence()
         self.report()
         if self.scanner.untracked_or_uncommitted:
             warn = 'Warning: one or more reference value workbooks contain uncommitted changes.\n' \
@@ -450,6 +499,8 @@ class ManifestGenerator(object):
                     d[Constants.MANIFEST] = m_file
                 else:
                     print('No manifest created - empty workbook.')
+        if 'MergedManifests' in self.to_process:
+            self.__merge_manifests()
 
     def __process_this_one(self, ref_value_workbook: str) -> bool:
         if self.to_process is None:
@@ -837,6 +888,48 @@ class ManifestGenerator(object):
         else:
             return False
 
+    def __create_ingestion_sequence(self):
+        result = []
+        for key in self.dependencies.ingestion_sequence():
+            kind = self.scanner.json_manifests.file_name_to_kind(key)
+            fn = self.scanner.json_manifests.all.get(key, 'Missing')
+            result.append({'kind': kind, 'Key': key, 'FileName': fn})
+        path = os.path.join(Constants.ROOT, Constants.MANIFESTS, Constants.REF_DATA,
+                            Constants.INGESTION + Constants.JSON)
+        self.__save_json(path, result)
+
+    def __merge_manifests(self):
+        look_ups = [self.scanner.json_manifests.fixed,
+                    self.scanner.json_manifests.open,
+                    self.scanner.json_manifests.local]
+        for manifest, to_merge in self.dependencies.merged_manifests.items():
+            counts = [0, 0, 0]
+            for one in to_merge:
+                for i, look_up in enumerate(look_ups):
+                    if look_up.get(one) is not None:
+                        counts[i] += 1
+            gov = self.__determine_merged_governance(counts)
+            m_file = os.path.join(Constants.MANIFESTS, Constants.REF_DATA, gov, manifest + Constants.JSON)
+            records = []
+            for one in to_merge:
+                for i, look_up in enumerate(look_ups):
+                    m_path = look_up.get(one)
+                    if m_path is not None:
+                        to_merge_manifest = Constants.load_json(m_path)
+                        records.extend(to_merge_manifest.get(Constants.REFERENCE_DATA, []))
+                        break
+            self.__save_json(m_file, {'kind': self.MANIFEST_KIND, Constants.REFERENCE_DATA: records})
+
+    @staticmethod
+    def __determine_merged_governance(counts: list) -> str:
+        last_count = 0
+        last_gov = ''
+        for i, count in enumerate(counts):
+            if count > 0 and count > last_count:
+                last_count += 1
+                last_gov = Constants.GOV_CODES[i]
+        return last_gov
+
 
 class GitScanner(object):
     UNCOMMITTED_CHANGES = 'Uncommitted changes'
@@ -878,6 +971,7 @@ class GitScanner(object):
                     self.untracked_or_uncommitted = True
                 data[folder][Constants.PATH] = _path
                 self.data[workbook] = data
+        self.json_manifests = JsonManifests(self.repo)
         print('\nFinished scanning the repository.\n')
 
     @staticmethod
