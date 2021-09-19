@@ -71,7 +71,7 @@
             "Code": 23031
           },
           "Name": "ED50 / UTM zone 31N",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031"
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031:"
         },
         "Transformation": {
           "AuthorityCode": {
@@ -96,7 +96,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6a5bdd61."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6dd2c7cc."
       }
     },
     {
@@ -169,7 +169,7 @@
             "Code": 23031
           },
           "Name": "ED50 / UTM zone 31N",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031"
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031:"
         },
         "Transformation": {
           "AuthorityCode": {
@@ -194,7 +194,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6a5bdd61."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6dd2c7cc."
       }
     },
     {
@@ -267,7 +267,7 @@
             "Code": 23031
           },
           "Name": "ED50 / UTM zone 31N",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031"
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031:"
         },
         "Transformation": {
           "AuthorityCode": {
@@ -292,7 +292,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6a5bdd61."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6dd2c7cc."
       }
     },
     {
@@ -365,7 +365,7 @@
             "Code": 23031
           },
           "Name": "ED50 / UTM zone 31N",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031"
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031:"
         },
         "Transformation": {
           "AuthorityCode": {
@@ -390,7 +390,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6a5bdd61."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6dd2c7cc."
       }
     },
     {
@@ -463,7 +463,7 @@
             "Code": 23095
           },
           "Name": "ED50 / TM 5 NE",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23095"
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23095:"
         },
         "Transformation": {
           "AuthorityCode": {
@@ -488,7 +488,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6a5bdd61."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6dd2c7cc."
       }
     },
     {
