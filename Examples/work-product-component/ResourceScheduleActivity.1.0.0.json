@@ -258,7 +258,7 @@
     "ExternalActivityIdentifier": "SAP WO 23171297-0010",
     "AllocatedHours": 12345.6,
     "BusinessFunction": "Example Business Function",
-    "IsApproved": true,
+    "IsApproved": "App",
     "SchedulePattern": "12/7/365",
     "ParentScheduleID": "namespace:work-product-component--HelicopterResourceSchedule:HelicopterResourceSchedule-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "EarlyFinishDateTime": "Example Early Finish Date Time",

@@ -33,9 +33,10 @@
           "description": "Classification of the scheduled activity to identify categories of stakeholders, such as: \"Operation\", \"maintenance\", \"project\", \"other\""
         },
         "IsApproved": {
-          "type": "boolean",
+          "type": "string",
           "title": "Is Approved",
-          "description": "Status: Approved (true), not approved (false). Decided by operation to be executed"
+          "description": "Status: Pe (=Pending), Re (=Rejected), App (=Approved) . Decided by operation to be executed",
+          "example": "App"
         },
         "SchedulePattern": {
           "type": "string",
@@ -54,7 +55,7 @@
           "type": "string",
           "title": "Early Finish Date Time",
           "description": "Earliest possible point in time when the uncompleted portions of the activity can finish based on the schedule",
-          "format": "date-time",
+          "format": "date",
           "x-osdu-frame-of-reference": "DateTime",
           "x-osdu-attribution-authority": "ISO 15926-13"
         },
@@ -62,7 +63,7 @@
           "type": "string",
           "title": "Early Start Date Time",
           "description": "Earliest possible point in time when the uncompleted portions of the activity can start based on the schedule",
-          "format": "date-time",
+          "format": "date",
           "x-osdu-frame-of-reference": "DateTime",
           "x-osdu-attribution-authority": "ISO 15926-13"
         },
@@ -75,7 +76,7 @@
           "type": "string",
           "title": "Late Start Date Time",
           "description": "Latest possible point in time when the uncompleted portions of the activity can finish based on the schedule",
-          "format": "date-time",
+          "format": "date",
           "x-osdu-frame-of-reference": "DateTime",
           "x-osdu-attribution-authority": "ISO 15926-13"
         },
@@ -83,7 +84,7 @@
           "type": "string",
           "title": "LateFinish Date Time",
           "description": "Latest possible point in time when the uncompleted portions of the activity can start based on the schedule",
-          "format": "date-time",
+          "format": "date",
           "x-osdu-frame-of-reference": "DateTime",
           "x-osdu-attribution-authority": "ISO 15926-13"
         }
