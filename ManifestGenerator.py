@@ -625,7 +625,7 @@ class ManifestGenerator(object):
                     d[Constants.MANIFEST] = m_file
                 else:
                     print('No manifest created - empty workbook.')
-        if 'MergedManifests' in self.to_process:
+        if self.to_process is None or 'MergedManifests' in self.to_process:
             self.__merge_manifests()
         self.__order_manifests()
 
