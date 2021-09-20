@@ -71,7 +71,7 @@
             "Code": 23031
           },
           "Name": "ED50 / UTM zone 31N",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031"
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031:"
         },
         "Transformation": {
           "AuthorityCode": {
@@ -168,7 +168,7 @@
             "Code": 23031
           },
           "Name": "ED50 / UTM zone 31N",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031"
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031:"
         },
         "Transformation": {
           "AuthorityCode": {
@@ -265,7 +265,7 @@
             "Code": 23031
           },
           "Name": "ED50 / UTM zone 31N",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031"
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031:"
         },
         "Transformation": {
           "AuthorityCode": {
@@ -355,14 +355,14 @@
           },
           "Name": "UTM zone 31N"
         },
-        "RevisionDate": "2021-07-21T00:00:00",
+        "RevisionDate": "2021-09-20T00:00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
             "Code": 23031
           },
           "Name": "ED50 / UTM zone 31N",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031"
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031:"
         },
         "Transformation": {
           "AuthorityCode": {
@@ -459,7 +459,7 @@
             "Code": 23095
           },
           "Name": "ED50 / TM 5 NE",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23095"
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23095:"
         },
         "Transformation": {
           "AuthorityCode": {
@@ -540,7 +540,7 @@
               "Code": 1296
             },
             "BoundingBoxEastBoundLongitude": 48.61,
-            "BoundingBoxNorthBoundLatitude": 84.73,
+            "BoundingBoxNorthBoundLatitude": 84.17,
             "BoundingBoxSouthBoundLatitude": 25.71,
             "BoundingBoxWestBoundLongitude": -16.1,
             "Name": "Europe - ED50 by country"
@@ -567,7 +567,7 @@
                 "Code": 1296
               },
               "BoundingBoxEastBoundLongitude": 48.61,
-              "BoundingBoxNorthBoundLatitude": 84.73,
+              "BoundingBoxNorthBoundLatitude": 84.17,
               "BoundingBoxSouthBoundLatitude": 25.71,
               "BoundingBoxWestBoundLongitude": -16.1,
               "Name": "Europe - ED50 by country"
@@ -1361,7 +1361,7 @@
               "Code": 1634
             },
             "BoundingBoxEastBoundLongitude": 6.01,
-            "BoundingBoxNorthBoundLatitude": 82.45,
+            "BoundingBoxNorthBoundLatitude": 82.41,
             "BoundingBoxSouthBoundLatitude": 38.56,
             "BoundingBoxWestBoundLongitude": 0.0,
             "Name": "Europe - 0\u00b0E to 6\u00b0E and ED50 by country"
@@ -1395,7 +1395,7 @@
                 "Code": 1634
               },
               "BoundingBoxEastBoundLongitude": 6.01,
-              "BoundingBoxNorthBoundLatitude": 82.45,
+              "BoundingBoxNorthBoundLatitude": 82.41,
               "BoundingBoxSouthBoundLatitude": 38.56,
               "BoundingBoxWestBoundLongitude": 0.0,
               "Name": "Europe - 0\u00b0E to 6\u00b0E and ED50 by country"

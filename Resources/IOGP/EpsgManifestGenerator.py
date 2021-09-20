@@ -669,24 +669,27 @@ class EpsgManifestGenerator(object):
                      CoordinateTransformation.TargetCRS, None]:
         crs = None
         if crs_in is not None and crs_id is not None:
+            _crs_id = crs_id
+            if not _crs_id.endswith(':'):
+                _crs_id += ':'
             crs = target_type
             code = crs_in.code
             if isinstance(target_type, CoordinateReferenceSystem.BaseCRS):
                 family = CoordinateReferenceSystem
                 ac_constructor = family.BaseCRSAuthorityCode
-                crs.base_crsid = crs_id
+                crs.base_crsid = _crs_id
             elif isinstance(target_type, CoordinateReferenceSystem.SourceCRS):
                 family = CoordinateReferenceSystem
                 ac_constructor = family.SourceCRSAuthorityCode
-                crs.source_crsid = crs_id
+                crs.source_crsid = _crs_id
             elif isinstance(target_type, CoordinateTransformation.SourceCRS):
                 family = CoordinateTransformation
                 ac_constructor = family.SourceCRSAuthorityCode
-                crs.source_crsid = crs_id
+                crs.source_crsid = _crs_id
             else:
                 family = CoordinateTransformation
                 ac_constructor = family.TargetCRSAuthorityCode
-                crs.target_crsid = crs_id
+                crs.target_crsid = _crs_id
             crs.authority_code = ac_constructor()
             crs.authority_code.code = int(code)
             crs.authority_code.authority = EpsgManifestGenerator.CODE_SPACE
