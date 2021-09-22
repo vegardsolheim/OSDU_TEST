@@ -65,6 +65,7 @@ Properties shared with all master-data schema instances.
 | Included by | [BoundaryFeature.1.0.0](../master-data/BoundaryFeature.1.0.0.md) | allOf | one |
 | Included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | allOf | one |
 | Included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | allOf | one |
+| Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | allOf | one |
 | Included by | [ModelFeature.1.0.0](../master-data/ModelFeature.1.0.0.md) | allOf | one |
 | Included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | allOf | one |
 | Included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | allOf | one |
@@ -76,6 +77,7 @@ Properties shared with all master-data schema instances.
 | Included by | [SeismicProcessingProject.1.0.0](../master-data/SeismicProcessingProject.1.0.0.md) | allOf | one |
 | Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | allOf | one |
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | allOf | one |
+| Included by | [WellboreOpeningInterval.1.0.0](../master-data/WellboreOpeningInterval.1.0.0.md) | allOf | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

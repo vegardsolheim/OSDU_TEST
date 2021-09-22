@@ -95,16 +95,16 @@ An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, 
 # Reference Values for CellShapeType.1.0.0
 
 * Status: Authoring
-* Governance: FIXED
+* Governance: LOCAL
 
 
-|`id` with prefix `namespace:reference-data--CellShapeType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|ID|Source|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|hexahedral|hexahedral|A cell composed of 6 quadrilateral faces|hexahedral|Energistics|From RESQML 2.0.1 Data Exchange format|hexahedral|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
-|polyhedral|polyhedral|A cell which is not tetrahedral, pyramidal, prism, neither hexahedral|polyhedral|Energistics|From RESQML 2.0.1 Data Exchange format|polyhedral|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
-|prism|prism|A cell composed of 3 quadrilateral and 2 triangular faces|prism|Energistics|From RESQML 2.0.1 Data Exchange format|prism|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
-|pyramidal|pyramidal|A cell composed of one quadrilateral and 4 triangular faces.|pyramidal|Energistics|From RESQML 2.0.1 Data Exchange format|pyramidal|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
-|tetrahedral|tetrahedral|A cell composed of 4 triangular faces.|tetrahedral|Energistics|From RESQML 2.0.1 Data Exchange format|tetrahedral|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
+|`id` with prefix `namespace:reference-data--CellShapeType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|hexahedral|hexahedral|A cell composed of 6 quadrilateral faces|hexahedral|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
+|polyhedral|polyhedral|A cell which is not tetrahedral, pyramidal, prism, neither hexahedral|polyhedral|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
+|prism|prism|A cell composed of 3 quadrilateral and 2 triangular faces|prism|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
+|pyramidal|pyramidal|A cell composed of one quadrilateral and 4 triangular faces.|pyramidal|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
+|tetrahedral|tetrahedral|A cell composed of 4 triangular faces.|tetrahedral|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
 
 
  

@@ -95,14 +95,14 @@ An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not
 # Reference Values for KDirectionType.1.0.0
 
 * Status: Authoring
-* Governance: FIXED
+* Governance: LOCAL
 
 
-|`id` with prefix `namespace:reference-data--KDirectionType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|ID|Source|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|down|down|K direction downwards|down|Energistics|From RESQML 2.0.1 Data Exchange format|down|Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA 47ee7d84.|
-|not%20monotonic|not monotonic|K direction goes sometimes upwards and sometimes downwards in a grid context|not monotonic|Energistics|From RESQML 2.0.1 Data Exchange format|not%20monotonic|Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA 47ee7d84.|
-|up|up|K direction upwards|up|Energistics|From RESQML 2.0.1 Data Exchange format|up|Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA 47ee7d84.|
+|`id` with prefix `namespace:reference-data--KDirectionType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|down|down|K direction downwards|down|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA 47ee7d84.|
+|not%20monotonic|not monotonic|K direction goes sometimes upwards and sometimes downwards in a grid context|not monotonic|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA 47ee7d84.|
+|up|up|K direction upwards|up|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA 47ee7d84.|
 
 
  
