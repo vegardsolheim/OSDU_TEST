@@ -6,8 +6,8 @@
 # AliasNameTypeClass 
 Used to describe the type of alias name types. AliasNameTypeClass is intended to be used to categorize alias name types by their general purpose, with values like "Standard Identifier", "System Identifier", and "Moniker". Combined with the AliasNameType, and DefinitionOrganisation one can define a complete context for a particular identifier or name. For example, a standard identifier of type Regulatory ID, from API, is the US standards regulatory ID; a standard identifier of type company ID, from BigOil, is BigOil's Standard ID; System Identifiers would be particular to systems of record, or other systems, and Monikers, things like display names, plot labels, etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AliasNameTypeClass:1.0.0`
-* Governance Authorities: None
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema AliasNameTypeClass.1.0.0.json](../../Authoring/reference-data/AliasNameTypeClass.1.0.0.json)
 * Link to &rarr; [Generated Schema AliasNameTypeClass.1.0.0.json](../../Generated/reference-data/AliasNameTypeClass.1.0.0.json)
 * Link to &rarr; [Example Record AliasNameTypeClass.1.0.0.json](../../Examples/reference-data/AliasNameTypeClass.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
