@@ -73,6 +73,7 @@ Invalid entity type schema in {path}. | Abort: The `$id` is missing or the schem
 Error: entities must not exist in multiple folders. | Abort: An entity with same name is found in different group-type folders.
 Error: workbook with unevaluated formulas: open in Excel and save the file. | Abort: the proposal workbook contains unevaluated formulas. To fix, open the workbook in Excel and save it in place. This evaluates the formulas and makes the data parsable.
 Error: empty property name. | Abort: a property name is empty, which is not allowed.
+Error: Unable to derive the value type for the array property "{PropertyName}" | In the Proposal workbook row defining the property {PropertyName}, the cell containing the array value type is empty. Most likely the formula copying the value from the original proposal cells is corrupted or missing. 
 **Non Fatal Errors or Warnings** | 
 Warning: the workbook {path} does not contain the (hidden) {validation} sheet. | The workbook does not contain the required 'Validation' sheet containing the values to validate against.
 Warning {workbook}: no schema version defined for {entity} | Missing schema version.
