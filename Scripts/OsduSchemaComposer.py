@@ -1063,6 +1063,7 @@ class OsduSchemaComposer(object):
             if dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE
                and self.__is_reference_data_type(dep)
         ]
+        ref_value_types = sorted(ref_value_types)  # deterministic start sequence
         n_done = []
         recursive_types = []
         give_up = 0
