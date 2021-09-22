@@ -77,6 +77,7 @@ class Constants(object):
     UNIT = 'Unit'
     ID = 'ID'
     SYS_ID = 'id'
+    ARROW_LINK = '&rarr; [{}]({})'
     SYMBOLS = [',', ';', '[', ']', '{', '}', '(', ')', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
                "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '~']
     RX = '[' + re.escape(''.join(SYMBOLS)) + ']'
@@ -187,6 +188,9 @@ class ReferenceValueTypeDependencies(object):
 
     def manifests_to_be_ordered(self) -> list:
         return self.__manifests_to_be_ordered
+
+    def get_merged_manifest(self, value_type) -> Union[str, None]:
+        return self.__merged_manifests.get(value_type, {}).get('MergedManifest')
 
 
 class JsonManifests(object):
@@ -591,7 +595,9 @@ class ManifestGenerator(object):
         self.type_catalog = TypeCatalog()
         if not arguments.no_manifests or arguments.r is not None:
             self.process()
-        self.__create_ingestion_sequence()
+        self.ingestion_seq_path = os.path.join(Constants.ROOT, Constants.MANIFESTS, Constants.REF_DATA,
+                                               Constants.INGESTION + Constants.JSON)
+        self.sequence_look_up = self.__create_ingestion_sequence()
         self.report()
         if self.scanner.untracked_or_uncommitted:
             warn = 'Warning: one or more reference value workbooks contain uncommitted changes.\n' \
@@ -860,11 +866,16 @@ class ManifestGenerator(object):
 
     def report(self):
         print('Updating the report...')
+        r_p = self.__get_relative_path(os.path.abspath(self.ingestion_seq_path))
         lines = ['# List of Reference Value Workbooks and Manifests', '', '',
                  'Please use the arrow keys on your keyboard or the scrollbar below the table to scroll horizontally. '
-                 'Some columns may not fit on the screen.', '']
+                 'Some columns may not fit on the screen.', '',
+                 'There are some interdependencies between different reference value types, which require a specific '
+                 'manifest processing/loading sequence. This sequence is published in ' +
+                 Constants.ARROW_LINK.format(Constants.INGESTION, r_p) + '.', ' '
+                 ]
         header = ['Reference Value Type (Schema Version)', 'Governance Model', 'Source Folder', 'Value Count',
-                  'Commit SHA', 'Status', 'Workbook', 'Manifest', 'Last Commit Date (UTC)']
+                  'Commit SHA', 'Status', 'Workbook', 'Manifest<br>[Sequence No.]', 'Last Commit Date (UTC)']
         lines.append('|'.join(header))
         lines.append('|'.join('-----' for _ in range(len(header))))
         sorted_keys = sorted(self.data.keys())
@@ -878,13 +889,11 @@ class ManifestGenerator(object):
                 self.__augment_record_data_existing_manifest(d)
                 if Constants.PATH in d:
                     r_p = self.__get_relative_path(os.path.abspath(d[Constants.PATH]))
-                    wb_link = '&rarr; [{}]({})'.format(key, r_p)
+                    wb_link = Constants.ARROW_LINK.format(key, r_p)
                 else:
                     wb_link = 'Workbook path not found'
                 if Constants.MANIFEST in d:
-                    r_p = self.__get_relative_path(os.path.abspath(d[Constants.MANIFEST]))
-                    k = os.path.basename(d[Constants.MANIFEST])
-                    mf_link = '&rarr; [{}]({})'.format(k, r_p)
+                    mf_link = self.__get_json_manifests_links(d)
                 else:
                     mf_link = 'Empty workbook, no manifest file.'
                 n_records = d.get(Constants.NO_OF_RECORDS, 'None')
@@ -897,6 +906,24 @@ class ManifestGenerator(object):
                 lines.append('|'.join(parts))
         path = os.path.join(Constants.MANIFESTS, Constants.README)
         self.__save_md(lines, path)
+
+    def __get_json_manifests_links(self, d: dict) -> str:
+        r_p = self.__get_relative_path(os.path.abspath(d[Constants.MANIFEST]))
+        k = os.path.basename(d[Constants.MANIFEST])
+        bn = os.path.splitext(os.path.basename(d[Constants.MANIFEST]))[0]
+        sn = self.sequence_look_up.get(bn)
+        sn = ' [{}]'.format(sn) if sn is not None else ''
+        mf_link = '&rarr; [{}]({}){}'.format(k, r_p, sn)
+        merged = self.dependencies.get_merged_manifest(bn)
+        if merged is not None:
+            found = ReferenceCatalogs.find_files(search_expression=merged + Constants.JSON)
+            if found:
+                sn = self.sequence_look_up.get(merged)
+                sn = ' [{}]'.format(sn) if sn is not None else ''
+                r_p = self.__get_relative_path(found[0])
+                mmf_link = '&rarr; [{}]({}){}'.format(merged + Constants.JSON, r_p, sn)
+                mf_link = '{}<br>merged into<br>{}'.format(mf_link, mmf_link)
+        return mf_link
 
     def __augment_record_data_existing_manifest(self, data: dict):
         manifests = self.__find_manifest(data.get(Constants.PATH, {}))
@@ -1008,15 +1035,16 @@ class ManifestGenerator(object):
         else:
             return False
 
-    def __create_ingestion_sequence(self):
+    def __create_ingestion_sequence(self) -> dict:
         result = []
-        for key in self.dependencies.ingestion_sequence():
+        look_up = {}
+        for i, key in enumerate(self.dependencies.ingestion_sequence()):
             kind = self.scanner.json_manifests.file_name_to_kind(key)
             fn = self.scanner.json_manifests.all.get(key, 'Missing')
             result.append({'kind': kind, 'Key': key, 'FileName': fn})
-        path = os.path.join(Constants.ROOT, Constants.MANIFESTS, Constants.REF_DATA,
-                            Constants.INGESTION + Constants.JSON)
-        Constants.save_json(path, result)
+            look_up[key] = i
+        Constants.save_json(self.ingestion_seq_path, result)
+        return look_up
 
     def __merge_manifests(self):
         look_ups = [self.scanner.json_manifests.fixed,
