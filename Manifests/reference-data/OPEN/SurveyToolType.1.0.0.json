@@ -25,7 +25,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+SRGM",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -35,7 +35,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -62,7 +62,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+SRGM_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -72,7 +72,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -99,7 +99,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+SRGM+SAG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -109,7 +109,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -136,7 +136,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+SRGM+SAG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -146,7 +146,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -173,7 +173,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+SRGM+AX",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -183,7 +183,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -210,7 +210,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+SRGM+AX_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -220,7 +220,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -247,7 +247,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+SRGM+AX+SAG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -257,7 +257,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -284,7 +284,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+SRGM+AX+SAG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -294,7 +294,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -321,7 +321,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+IFR1",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -331,7 +331,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -358,7 +358,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+IFR1_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -368,7 +368,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -395,7 +395,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+IFR1+AX",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -405,7 +405,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -432,7 +432,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+IFR1+AX_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -442,7 +442,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -469,7 +469,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+IFR1+AX+SAG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -479,7 +479,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -506,7 +506,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+IFR1+AX+SAG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -516,7 +516,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -543,7 +543,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+IFR1+MS",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -553,7 +553,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -580,7 +580,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+IFR1+MS_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -590,7 +590,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -617,7 +617,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+IFR1+SAG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -627,7 +627,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -654,7 +654,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+IFR1+SAG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -664,7 +664,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -691,7 +691,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+IFR1+SAG+MS",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -701,7 +701,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -728,7 +728,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+IFR1+SAG+MS_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -738,7 +738,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -765,7 +765,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+IFR2+AX+SAG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -775,7 +775,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -802,7 +802,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+IFR2+AX+SAG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -812,7 +812,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -839,7 +839,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+IFR2+SAG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -849,7 +849,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -876,7 +876,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+IFR2+SAG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -886,7 +886,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -913,7 +913,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+IFR2+SAG+MS",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -923,7 +923,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -950,7 +950,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+IFR2+SAG+MS_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -960,7 +960,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -987,7 +987,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+SRGM",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -997,7 +997,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1024,7 +1024,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+SRGM_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1034,7 +1034,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1061,7 +1061,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+SRGM+AX",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1071,7 +1071,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1098,7 +1098,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+SRGM+AX_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1108,7 +1108,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1135,7 +1135,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+SRGM+AX+SAG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1145,7 +1145,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1172,7 +1172,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+SRGM+AX+SAG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1182,7 +1182,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1209,7 +1209,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+SRGM+SAG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1219,7 +1219,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1246,7 +1246,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+SRGM+SAG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1256,7 +1256,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1283,7 +1283,7 @@
         "NameAlias": [
           {
             "AliasName": "DIPMETER",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1293,7 +1293,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1320,7 +1320,7 @@
         "NameAlias": [
           {
             "AliasName": "DIPMETER_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1330,7 +1330,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1357,7 +1357,7 @@
         "NameAlias": [
           {
             "AliasName": "GYRO-MWD",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1367,7 +1367,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1394,7 +1394,7 @@
         "NameAlias": [
           {
             "AliasName": "GYRO-MWD_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1404,7 +1404,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1431,7 +1431,7 @@
         "NameAlias": [
           {
             "AliasName": "GYRO-NS",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1441,7 +1441,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1468,7 +1468,7 @@
         "NameAlias": [
           {
             "AliasName": "GYRO-NS_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1478,7 +1478,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1505,7 +1505,7 @@
         "NameAlias": [
           {
             "AliasName": "GYRO-NS-CT",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1515,7 +1515,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1542,7 +1542,7 @@
         "NameAlias": [
           {
             "AliasName": "GYRO-NS-CT_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1552,7 +1552,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1579,7 +1579,7 @@
         "NameAlias": [
           {
             "AliasName": "CB_Film_GMS",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1589,7 +1589,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1616,7 +1616,7 @@
         "NameAlias": [
           {
             "AliasName": "CB_Film_GMS_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1626,7 +1626,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1653,7 +1653,7 @@
         "NameAlias": [
           {
             "AliasName": "CB_Film_GSS",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1663,7 +1663,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1690,7 +1690,7 @@
         "NameAlias": [
           {
             "AliasName": "CB_Film_GSS_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1700,7 +1700,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1727,7 +1727,7 @@
         "NameAlias": [
           {
             "AliasName": "CB_Film_MMS",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1737,7 +1737,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1764,7 +1764,7 @@
         "NameAlias": [
           {
             "AliasName": "CB_Film_MMS_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1774,7 +1774,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1801,7 +1801,7 @@
         "NameAlias": [
           {
             "AliasName": "CB_Film_MSS",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1811,7 +1811,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1838,7 +1838,7 @@
         "NameAlias": [
           {
             "AliasName": "CB_Film_MSS_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1848,7 +1848,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1875,7 +1875,7 @@
         "NameAlias": [
           {
             "AliasName": "BLIND",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1885,7 +1885,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1912,7 +1912,7 @@
         "NameAlias": [
           {
             "AliasName": "BLIND_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1922,7 +1922,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1949,7 +1949,7 @@
         "NameAlias": [
           {
             "AliasName": "INC-ONLY",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1959,7 +1959,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -1986,7 +1986,7 @@
         "NameAlias": [
           {
             "AliasName": "INC-ONLY_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -1996,7 +1996,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2023,7 +2023,7 @@
         "NameAlias": [
           {
             "AliasName": "INC-ONLY_PLANNED_5_DEG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2033,7 +2033,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2060,7 +2060,7 @@
         "NameAlias": [
           {
             "AliasName": "INC-ONLY_PLANNED_5_DEG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2070,7 +2070,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2097,7 +2097,7 @@
         "NameAlias": [
           {
             "AliasName": "UNKNOWN",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2107,7 +2107,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2134,7 +2134,7 @@
         "NameAlias": [
           {
             "AliasName": "UNKNOWN_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2144,7 +2144,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2171,7 +2171,7 @@
         "NameAlias": [
           {
             "AliasName": "ZERO-ERROR",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2181,7 +2181,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2208,7 +2208,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+HRGM",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2218,7 +2218,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2245,7 +2245,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+HRGM_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2255,7 +2255,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2282,7 +2282,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+HRGM+AX",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2292,7 +2292,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2319,7 +2319,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+HRGM+AX_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2329,7 +2329,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2356,7 +2356,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+HRGM+AX+SAG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2366,7 +2366,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2393,7 +2393,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+HRGM+AX+SAG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2403,7 +2403,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2430,7 +2430,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+HRGM+SAG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2440,7 +2440,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2467,7 +2467,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+HRGM+SAG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2477,7 +2477,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2504,7 +2504,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+HRGM+SAG+MS",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2514,7 +2514,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2541,7 +2541,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+HRGM+SAG+MS_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2551,7 +2551,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2578,7 +2578,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+LRGM",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2588,7 +2588,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2615,7 +2615,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+LRGM_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2625,7 +2625,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2652,7 +2652,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+LRGM+AX",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2662,7 +2662,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2689,7 +2689,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+LRGM+AX_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2699,7 +2699,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2726,7 +2726,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+LRGM+AX+SAG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2736,7 +2736,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2763,7 +2763,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+LRGM+AX+SAG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2773,7 +2773,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2800,7 +2800,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+LRGM+SAG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2810,7 +2810,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2837,7 +2837,7 @@
         "NameAlias": [
           {
             "AliasName": "MWD+LRGM+SAG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2847,7 +2847,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2874,7 +2874,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+IFR1+AX+SAG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2884,7 +2884,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2911,7 +2911,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+IFR1+AX+SAG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2921,7 +2921,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2948,7 +2948,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+IFR1+SAG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2958,7 +2958,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -2985,7 +2985,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+IFR1+SAG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -2995,7 +2995,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3022,7 +3022,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+IFR1+SAG+MS",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3032,7 +3032,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3059,7 +3059,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+IFR1+SAG+MS_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3069,7 +3069,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3096,7 +3096,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+HRGM",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3106,7 +3106,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3133,7 +3133,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+HRGM_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3143,7 +3143,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3170,7 +3170,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+HRGM+AX",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3180,7 +3180,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3207,7 +3207,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+HRGM+AX_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3217,7 +3217,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3244,7 +3244,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+HRGM+AX+SAG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3254,7 +3254,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3281,7 +3281,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+HRGM+AX+SAG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3291,7 +3291,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3318,7 +3318,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+HRGM+SAG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3328,7 +3328,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3355,7 +3355,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+HRGM+SAG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3365,7 +3365,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3392,7 +3392,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+LRGM",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3402,7 +3402,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3429,7 +3429,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+LRGM_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3439,7 +3439,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3466,7 +3466,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+LRGM+AX",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3476,7 +3476,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3503,7 +3503,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+LRGM+AX_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3513,7 +3513,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3540,7 +3540,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+LRGM+AX+SAG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3550,7 +3550,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3577,7 +3577,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+LRGM+AX+SAG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3587,7 +3587,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3614,7 +3614,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+LRGM+SAG",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3624,7 +3624,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3651,7 +3651,7 @@
         "NameAlias": [
           {
             "AliasName": "EMS+LRGM+SAG_Fl",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3661,7 +3661,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "5.1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3688,7 +3688,7 @@
         "NameAlias": [
           {
             "AliasName": "FINDS",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3698,7 +3698,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     },
     {
@@ -3725,7 +3725,7 @@
         "NameAlias": [
           {
             "AliasName": "BLIND+TREND",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Short%20Name:",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA:"
           }
         ],
@@ -3735,7 +3735,7 @@
         "AttributionAuthority": "SPE Wellbore Positioning Technical Section - Error Model Subcommittee",
         "AttributionPublication": "ISCWSA Set of Generic Tool Codes",
         "AttributionRevision": "1",
-        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA c08a83ba."
+        "Source": "Workbook Published/SurveyToolType.1.0.0.xlsx; commit SHA 12d77090."
       }
     }
   ]
