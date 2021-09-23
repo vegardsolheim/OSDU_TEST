@@ -1,0 +1,69 @@
+{
+  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-governance-model": "LOCAL",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/WellboreOpeningInterval.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WellboreOpeningInterval",
+  "description": "A measured depth range within a Wellbore that is intended to put the Wellbore in contact with one or more stratigraphic zones for the purpose of injection, production or service.\u00a0WellboreContactIntervals ranges are always stratigraphically aligned, regardless of type.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractFacility.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore",
+          "description": "Business natural key or code of the Wellbore to which this record belongs",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-revision": "evergreen",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "VerticalMeasurementID": {
+          "type": "string",
+          "title": "VerticalMeasurementID",
+          "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all marker measured depths of the WellboreContactIntervals array.",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-revision": "evergreen",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "UnitID": {
+          "type": "string",
+          "title": "UnitID",
+          "description": "Business natural key or code of the ReservoirCompartment, ReservoirCompartmentUnit, or RockVolumeUnit entity to which this record belongs.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-ModelFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ReservoirType": {
+          "type": "string",
+          "title": "ReservoirType",
+          "description": "Denotes any special sub-divisions of the stratigraphic contact interval based on Wellbore Configuration. Reference Values: \"Stratigraphic \", \"Perforated\" ,\"IsolatedInterval\".",
+          "x-osdu-attribution-authority": "PPDM",
+          "x-osdu-attribution-publication": "PPDM WIAW",
+          "x-osdu-attribution-revision": 2.4
+        },
+        "AssociatedWellComponents": {
+          "type": "array",
+          "title": "Associated Well Components",
+          "description": "An array of Well  components associated with this entity. This is intended to create associations between geology, drilling, and production operations data types.",
+          "x-osdu-indexing": {
+            "type": "flattened"
+          },
+          "items": {
+            "$ref": "../abstract/AbstractAssociatedWellComponent.1.0.0.json"
+          }
+        }
+      },
+      "required": [
+        "WellboreID",
+        "UnitID",
+        "ReservoirType",
+        "AssociatedWellComponents"
+      ]
+    }
+  ]
+}

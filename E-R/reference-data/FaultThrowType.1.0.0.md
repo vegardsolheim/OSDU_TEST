@@ -95,17 +95,17 @@ Classification of the fault throw type, e.g. reverse, normal etc.
 # Reference Values for FaultThrowType.1.0.0
 
 * Status: Authoring
-* Governance: FIXED
+* Governance: LOCAL
 
 
-|`id` with prefix `namespace:reference-data--FaultThrowType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|Source|
-|-----|-----|-----|-----|-----|-----|-----|
-|Normal|Normal|Indicates that the fault has a normal throw.|Normal|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e.|
-|Reverse|Reverse|Indicates that the fault has a reverse throw.|Reverse|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e.|
-|Scissor|Scissor|Indicates that the fault is a scissor fault.|Scissor|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e.|
-|StrikeSlip|Strike-Slip|Indicates that the fault is a strike-slip fault.|StrikeSlip|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e.|
-|Thrust|Thrust|Indicates that the fault is a thrust fault.|Thrust|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e.|
-|Variable|Variable|Indicates that the fault throw has a variable fault throw type.|Variable|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e.|
+|`id` with prefix `namespace:reference-data--FaultThrowType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|ID|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Normal|Normal|Indicates that the fault has a normal throw.|Normal|Energistics|From RESQML 2.2 Data Exchange format|Normal|Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e.|
+|Reverse|Reverse|Indicates that the fault has a reverse throw.|Reverse|Energistics|From RESQML 2.2 Data Exchange format|Reverse|Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e.|
+|Scissor|Scissor|Indicates that the fault is a scissor fault.|Scissor|Energistics|From RESQML 2.2 Data Exchange format|Scissor|Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e.|
+|StrikeSlip|Strike-Slip|Indicates that the fault is a strike-slip fault.|StrikeSlip|Energistics|From RESQML 2.2 Data Exchange format|StrikeSlip|Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e.|
+|Thrust|Thrust|Indicates that the fault is a thrust fault.|Thrust|Energistics|From RESQML 2.2 Data Exchange format|Thrust|Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e.|
+|Variable|Variable|Indicates that the fault throw has a variable fault throw type.|Variable|Energistics|From RESQML 2.2 Data Exchange format|Variable|Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e.|
 
 
  
