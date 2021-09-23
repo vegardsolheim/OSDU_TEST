@@ -64,7 +64,7 @@
           },
           "Name": "UTM zone 31N"
         },
-        "RevisionDate": "2021-07-21T00:00:00",
+        "RevisionDate": "2021-07-21T00:00:00Z",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -96,7 +96,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6dd2c7cc."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 5b3f32b3."
       }
     },
     {
@@ -162,7 +162,7 @@
           },
           "Name": "UTM zone 31N"
         },
-        "RevisionDate": "2021-07-21T00:00:00",
+        "RevisionDate": "2021-07-21T00:00:00Z",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -194,7 +194,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6dd2c7cc."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 5b3f32b3."
       }
     },
     {
@@ -260,7 +260,7 @@
           },
           "Name": "UTM zone 31N"
         },
-        "RevisionDate": "2021-07-21T00:00:00",
+        "RevisionDate": "2021-07-21T00:00:00Z",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -292,7 +292,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6dd2c7cc."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 5b3f32b3."
       }
     },
     {
@@ -358,7 +358,7 @@
           },
           "Name": "UTM zone 31N"
         },
-        "RevisionDate": "2021-07-21T00:00:00",
+        "RevisionDate": "2021-07-21T00:00:00Z",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -390,7 +390,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6dd2c7cc."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 5b3f32b3."
       }
     },
     {
@@ -456,7 +456,7 @@
           },
           "Name": "TM 5 NE"
         },
-        "RevisionDate": "2021-07-21T00:00:00",
+        "RevisionDate": "2021-07-21T00:00:00Z",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -488,7 +488,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6dd2c7cc."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 5b3f32b3."
       }
     },
     {
@@ -559,7 +559,7 @@
             "Name": "Geodesy."
           }
         },
-        "RevisionDate": "2004-10-23T00:00:00",
+        "RevisionDate": "2004-10-23T00:00:00Z",
         "Usages": [
           {
             "AuthorityCode": {
@@ -587,7 +587,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6a5bdd61."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 5b3f32b3."
       }
     },
     {
@@ -658,7 +658,7 @@
             "Name": "Geodesy."
           }
         },
-        "RevisionDate": "2004-01-06T00:00:00",
+        "RevisionDate": "2004-01-06T00:00:00Z",
         "Usages": [
           {
             "AuthorityCode": {
@@ -686,7 +686,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 5b3f32b3."
       }
     },
     {
@@ -766,7 +766,7 @@
             "Name": "Spatial referencing."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00Z",
         "Usages": [
           {
             "AuthorityCode": {
@@ -794,7 +794,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 5b3f32b3."
       }
     },
     {
@@ -873,7 +873,7 @@
             "Name": "Horizontal component of 3D system."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00Z",
         "Usages": [
           {
             "AuthorityCode": {
@@ -901,7 +901,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 5b3f32b3."
       }
     },
     {
@@ -973,7 +973,7 @@
             "Name": "Spatial referencing."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00Z",
         "Usages": [
           {
             "AuthorityCode": {
@@ -1001,7 +1001,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 5b3f32b3."
       }
     },
     {
@@ -1081,7 +1081,7 @@
             "Name": "Spatial referencing."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00Z",
         "Usages": [
           {
             "AuthorityCode": {
@@ -1109,7 +1109,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 5b3f32b3."
       }
     },
     {
@@ -1180,7 +1180,7 @@
             "Name": "Geodesy. Navigation and positioning using GPS satellite system."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00Z",
         "Usages": [
           {
             "AuthorityCode": {
@@ -1208,7 +1208,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 5b3f32b3."
       }
     },
     {
@@ -1287,7 +1287,7 @@
             "Name": "Geodesy. Navigation and positioning using GPS satellite system."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00Z",
         "Usages": [
           {
             "AuthorityCode": {
@@ -1315,7 +1315,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 5b3f32b3."
       }
     },
     {
@@ -1394,7 +1394,7 @@
           },
           "Name": "UTM zone 31N"
         },
-        "RevisionDate": "2005-05-27T00:00:00",
+        "RevisionDate": "2005-05-27T00:00:00Z",
         "Usages": [
           {
             "AuthorityCode": {
@@ -1422,7 +1422,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6a5bdd61."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 5b3f32b3."
       }
     },
     {
@@ -1447,7 +1447,6 @@
       "data": {
         "Name": "ED50 / UTM zone 34N",
         "ID": "ProjectedCRS::EPSG::23034",
-        "Description": "Not specific to any location or epoch.",
         "Code": "23034",
         "BaseCRS": {
           "AuthorityCode": {
@@ -1466,15 +1465,7 @@
             "Code": 4400
           },
           "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
-          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m.",
-          "VerticalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
-        },
-        "Datum": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 5100
-          },
-          "Name": "Mean Sea Level"
+          "Name": "Cartesian 2D CS. Axes: easting, northing (E,N). Orientations: east, north. UoM: m."
         },
         "Kind": "projected",
         "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23034\"},\"name\":\"ED_1950_UTM_Zone_34N\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_34N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",21.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23034]]\"}",
@@ -1510,7 +1501,7 @@
           },
           "Name": "UTM zone 34N"
         },
-        "RevisionDate": "1995-06-02T00:00:00",
+        "RevisionDate": "1995-06-02T00:00:00Z",
         "Usages": [
           {
             "AuthorityCode": {
@@ -1538,7 +1529,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 5b3f32b3."
       }
     },
     {
@@ -1617,7 +1608,7 @@
           },
           "Name": "TM 5 NE"
         },
-        "RevisionDate": "1998-11-11T00:00:00",
+        "RevisionDate": "1998-11-11T00:00:00Z",
         "Usages": [
           {
             "AuthorityCode": {
@@ -1645,7 +1636,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 6a5bdd61."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 5b3f32b3."
       }
     },
     {
@@ -1717,7 +1708,7 @@
             "Name": "Hydrography, drilling."
           }
         },
-        "RevisionDate": "2012-08-10T00:00:00",
+        "RevisionDate": "2012-08-10T00:00:00Z",
         "Usages": [
           {
             "AuthorityCode": {
@@ -1745,7 +1736,7 @@
             }
           }
         ],
-        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/CoordinateReferenceSystem.1.0.0.xlsx; commit SHA 5b3f32b3."
       }
     }
   ]
