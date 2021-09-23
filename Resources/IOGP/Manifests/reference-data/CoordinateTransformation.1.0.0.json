@@ -70,7 +70,7 @@
             "Name": "Oil and gas exploration and production."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -187,7 +187,7 @@
             "Name": "Military survey."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -284,7 +284,7 @@
             "Name": "Not known."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -391,7 +391,7 @@
             "Name": "Approximation for medium and low accuracy applications ignoring static/dynamic CRS differences."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -508,7 +508,7 @@
             "Name": "Oil and gas exploration and production."
           }
         },
-        "RevisionDate": "2021-03-18T00:00:00",
+        "RevisionDate": "2021-03-18T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -604,7 +604,7 @@
             "Name": "Not known."
           }
         },
-        "RevisionDate": "2018-05-12T00:00:00",
+        "RevisionDate": "2018-05-12T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -721,7 +721,7 @@
             "Name": "Approximation assuming equality between plate-fixed static and earth-fixed dynamic CRSs."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -828,7 +828,7 @@
             "Name": "Approximation at the 1m level."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00Z",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",

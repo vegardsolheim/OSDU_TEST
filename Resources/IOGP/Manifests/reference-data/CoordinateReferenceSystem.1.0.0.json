@@ -64,7 +64,7 @@
           },
           "Name": "UTM zone 31N"
         },
-        "RevisionDate": "2021-07-21T00:00:00",
+        "RevisionDate": "2021-07-21T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -161,7 +161,7 @@
           },
           "Name": "UTM zone 31N"
         },
-        "RevisionDate": "2021-07-21T00:00:00",
+        "RevisionDate": "2021-07-21T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -258,7 +258,7 @@
           },
           "Name": "UTM zone 31N"
         },
-        "RevisionDate": "2021-07-21T00:00:00",
+        "RevisionDate": "2021-07-21T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -355,7 +355,7 @@
           },
           "Name": "UTM zone 31N"
         },
-        "RevisionDate": "2021-09-20T00:00:00",
+        "RevisionDate": "2021-09-23T00:00:00Z",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -452,7 +452,7 @@
           },
           "Name": "TM 5 NE"
         },
-        "RevisionDate": "2021-07-21T00:00:00",
+        "RevisionDate": "2021-07-21T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -540,7 +540,7 @@
               "Code": 1296
             },
             "BoundingBoxEastBoundLongitude": 48.61,
-            "BoundingBoxNorthBoundLatitude": 84.17,
+            "BoundingBoxNorthBoundLatitude": 84.73,
             "BoundingBoxSouthBoundLatitude": 25.71,
             "BoundingBoxWestBoundLongitude": -16.1,
             "Name": "Europe - ED50 by country"
@@ -554,7 +554,7 @@
             "Name": "Geodesy."
           }
         },
-        "RevisionDate": "2004-10-23T00:00:00",
+        "RevisionDate": "2004-10-23T00:00:00Z",
         "Usages": [
           {
             "AuthorityCode": {
@@ -567,7 +567,7 @@
                 "Code": 1296
               },
               "BoundingBoxEastBoundLongitude": 48.61,
-              "BoundingBoxNorthBoundLatitude": 84.17,
+              "BoundingBoxNorthBoundLatitude": 84.73,
               "BoundingBoxSouthBoundLatitude": 25.71,
               "BoundingBoxWestBoundLongitude": -16.1,
               "Name": "Europe - ED50 by country"
@@ -642,7 +642,7 @@
             "Name": "Geodesy."
           }
         },
-        "RevisionDate": "2004-01-06T00:00:00",
+        "RevisionDate": "2004-01-06T00:00:00+00:00",
         "Usages": [
           {
             "AuthorityCode": {
@@ -749,7 +749,7 @@
             "Name": "Spatial referencing."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00+00:00",
         "Usages": [
           {
             "AuthorityCode": {
@@ -865,7 +865,7 @@
             "Name": "Horizontal component of 3D system."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00Z",
         "Usages": [
           {
             "AuthorityCode": {
@@ -954,7 +954,7 @@
             "Name": "Spatial referencing."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00+00:00",
         "Usages": [
           {
             "AuthorityCode": {
@@ -1061,7 +1061,7 @@
             "Name": "Spatial referencing."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00+00:00",
         "Usages": [
           {
             "AuthorityCode": {
@@ -1169,7 +1169,7 @@
             "Name": "Geodesy. Navigation and positioning using GPS satellite system."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00Z",
         "Usages": [
           {
             "AuthorityCode": {
@@ -1275,7 +1275,7 @@
             "Name": "Geodesy. Navigation and positioning using GPS satellite system."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00Z",
         "Usages": [
           {
             "AuthorityCode": {
@@ -1361,7 +1361,7 @@
               "Code": 1634
             },
             "BoundingBoxEastBoundLongitude": 6.01,
-            "BoundingBoxNorthBoundLatitude": 82.41,
+            "BoundingBoxNorthBoundLatitude": 82.45,
             "BoundingBoxSouthBoundLatitude": 38.56,
             "BoundingBoxWestBoundLongitude": 0.0,
             "Name": "Europe - 0\u00b0E to 6\u00b0E and ED50 by country"
@@ -1382,7 +1382,7 @@
           },
           "Name": "UTM zone 31N"
         },
-        "RevisionDate": "2005-05-27T00:00:00",
+        "RevisionDate": "2005-05-27T00:00:00Z",
         "Usages": [
           {
             "AuthorityCode": {
@@ -1395,7 +1395,7 @@
                 "Code": 1634
               },
               "BoundingBoxEastBoundLongitude": 6.01,
-              "BoundingBoxNorthBoundLatitude": 82.41,
+              "BoundingBoxNorthBoundLatitude": 82.45,
               "BoundingBoxSouthBoundLatitude": 38.56,
               "BoundingBoxWestBoundLongitude": 0.0,
               "Name": "Europe - 0\u00b0E to 6\u00b0E and ED50 by country"
@@ -1489,7 +1489,7 @@
           },
           "Name": "UTM zone 34N"
         },
-        "RevisionDate": "1995-06-02T00:00:00",
+        "RevisionDate": "1995-06-02T00:00:00+00:00",
         "Usages": [
           {
             "AuthorityCode": {
@@ -1596,7 +1596,7 @@
           },
           "Name": "TM 5 NE"
         },
-        "RevisionDate": "1998-11-11T00:00:00",
+        "RevisionDate": "1998-11-11T00:00:00+00:00",
         "Usages": [
           {
             "AuthorityCode": {
@@ -1685,7 +1685,7 @@
             "Name": "Hydrography, drilling."
           }
         },
-        "RevisionDate": "2012-08-10T00:00:00",
+        "RevisionDate": "2012-08-10T00:00:00+00:00",
         "Usages": [
           {
             "AuthorityCode": {
