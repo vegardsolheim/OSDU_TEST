@@ -1004,7 +1004,9 @@ class ManifestGenerator(object):
         search_for = search_for.rsplit(ManifestGenerator.XLSX_EXTENSION, 1)[0] + Constants.JSON
         for root, dirs, files in os.walk(path):
             for one_file in fnmatch.filter(files, search_for):
-                found.append(os.path.join(root, one_file))
+                path = os.path.join(root, one_file)
+                if 'Resources' not in path:  # There may be interim, similar JSONs in the Resources folder
+                    found.append(path)
         return found
 
     @staticmethod
