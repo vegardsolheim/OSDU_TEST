@@ -77,6 +77,7 @@ class Constants(object):
     UNIT = 'Unit'
     ID = 'ID'
     SYS_ID = 'id'
+    SYS_KIND = 'kind'
     ARROW_LINK = '&rarr; [{}]({})'
     SYMBOLS = [',', ';', '[', ']', '{', '}', '(', ')', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
                "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '~']
@@ -247,7 +248,7 @@ class OrderManifestForReferentialIntegrity(object):
             records = manifest.get(Constants.REFERENCE_DATA, [])
             rewrite, values = self.__sort_manifest(records, types_to_watch)
             if rewrite:
-                jm = {'kind': Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: values}
+                jm = {Constants.SYS_KIND: Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: values}
                 path = fn
                 if len(values) != len(records):
                     path = '{}.truncated{}'.format(fn, Constants.JSON)
@@ -410,7 +411,7 @@ class TypeCatalog(object):
             if data and data.get('IsReferenceValueType', False):
                 kind_parts = data['SchemaKind'].split(':')[2:]  # strip osdu:wks
                 kind = ':'.join(kind_parts)
-                result[kind] = {'kind': kind, 'GovernanceModel': data.get('GovernanceModel', 'Missing')}
+                result[kind] = {Constants.SYS_KIND: kind, 'GovernanceModel': data.get('GovernanceModel', 'Missing')}
         return result
 
     def governance_model(self, kind: str) -> str:
@@ -502,6 +503,62 @@ class WorkbookReader(object):
             elif not isinstance(val, str):
                 result = str(val)
         return result
+
+
+class IntegrityTest(object):
+    def __init__(self, ingestion_sequence_path: str):
+        self.known_ids = []
+        ingestion_sequence = Constants.load_json(ingestion_sequence_path)
+        self.current_record_id = None
+        print('Starting referential integrity test...')
+        self.missing_references = []
+        for item in ingestion_sequence:
+            vt = item.get('Key')
+            rp = item.get('FileName')
+            self.current_kind = item.get(Constants.SYS_KIND, 'Error in kind')
+            if vt is not None and rp is not None:
+                if rp == 'Missing':
+                    continue
+                print('...{}'.format(self.current_kind))
+                catalog = Constants.load_json(rp)
+                for member in catalog.get(Constants.REFERENCE_DATA, []):
+                    mid = member.get(Constants.SYS_ID)
+                    self.current_record_id = mid
+                    if mid is None:
+                        Logger.log_error_or_warning('Error: missing record id in {}'.format(rp))
+                        continue
+                    elif mid not in self.known_ids:
+                        self.known_ids.append(mid)
+                    else:
+                        Logger.log_error_or_warning('Error: duplicate record id {} in {}'.format(mid, rp))
+                    self.__check_referential_integrity_dict(member)
+        if self.missing_references:
+            Logger.log_error_or_warning(
+                'Summary of missing record ids:\n{}'.format('\n   '.join(sorted(self.missing_references))))
+        print('Finished referential integrity test')
+
+    def __check_referential_integrity_dict(self, record: dict):
+        for key, value in record.items():
+            if key not in [Constants.SYS_ID, Constants.SYS_KIND, 'RelationshipTargetKind']:
+                self.__scan_external_references(value)
+
+    def __scan_external_references(self, value):
+        if isinstance(value, dict):
+            self.__check_referential_integrity_dict(value)
+        elif isinstance(value, list):
+            self.__check_referential_integrity_list(value)
+        elif isinstance(value, str) and Constants.REF_DATA in value and Constants.GROUP_TYPE_SEPARATOR in value:
+            sid = value[:-1]  # strip the colon
+            if sid not in self.known_ids:
+                Logger.log_error_or_warning(
+                    'Error: Catalog {} member {} refers to non-existing {}'.format(self.current_kind,
+                                                                                   self.current_record_id, sid))
+                if sid not in self.missing_references:
+                    self.missing_references.append(sid)
+
+    def __check_referential_integrity_list(self, record: list):
+        for value in record:
+            self.__scan_external_references(value)
 
 
 class ReferenceCatalogs(object):
@@ -598,6 +655,7 @@ class ManifestGenerator(object):
         self.ingestion_seq_path = os.path.join(Constants.ROOT, Constants.MANIFESTS, Constants.REF_DATA,
                                                Constants.INGESTION + Constants.JSON)
         self.sequence_look_up = self.__create_ingestion_sequence()
+        IntegrityTest(self.ingestion_seq_path)
         self.report()
         if self.scanner.untracked_or_uncommitted:
             warn = 'Warning: one or more reference value workbooks contain uncommitted changes.\n' \
@@ -660,7 +718,7 @@ class ManifestGenerator(object):
                     else:
                         ids.append(identity)
         records = self.__swap_placeholders(records)
-        Constants.save_json(file_path, {'kind': Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: records})
+        Constants.save_json(file_path, {Constants.SYS_KIND: Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: records})
 
     @staticmethod
     def __read_previous_manifest_records(file_path: str) -> Tuple[dict, list]:
@@ -797,7 +855,7 @@ class ManifestGenerator(object):
         data['Source'] = 'Workbook {}; commit SHA {}.'.format(path, sha)
         return {
             'id': identity,
-            'kind': '{}:reference-data{}{}'.format(
+            Constants.SYS_KIND: '{}:reference-data{}{}'.format(
                 Constants.SCHEMA_AUTHORITY_SOURCE,
                 Constants.GROUP_TYPE_SEPARATOR,
                 kind,
@@ -1041,7 +1099,7 @@ class ManifestGenerator(object):
         for i, key in enumerate(self.dependencies.ingestion_sequence()):
             kind = self.scanner.json_manifests.file_name_to_kind(key)
             fn = self.scanner.json_manifests.all.get(key, 'Missing')
-            result.append({'kind': kind, 'Key': key, 'FileName': fn})
+            result.append({Constants.SYS_KIND: kind, 'Key': key, 'FileName': fn})
             look_up[key] = i
         Constants.save_json(self.ingestion_seq_path, result)
         return look_up
@@ -1066,7 +1124,8 @@ class ManifestGenerator(object):
                         to_merge_manifest = Constants.load_json(m_path)
                         records.extend(to_merge_manifest.get(Constants.REFERENCE_DATA, []))
                         break
-            Constants.save_json(m_file, {'kind': Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: records})
+            Constants.save_json(m_file,
+                                {Constants.SYS_KIND: Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: records})
 
     @staticmethod
     def __determine_merged_governance(counts: list) -> str:
