@@ -72,6 +72,12 @@
     "UnitOfMeasure.1.0.0",
     "UnitOfMeasureConfiguration.1.0.0",
     "CRS_CT",
+    "CoreAnalysisType.1.0.0",
+    "CorePlugType.1.0.0",
+    "CorePreservationType.1.0.0",
+    "CoreSampleType.1.0.0",
+    "CoreType.1.0.0",
+    "CoringFluidType.1.0.0",
     "Currency.1.0.0",
     "CurveIndexDimensionType.1.0.0",
     "DataRulePurposeType.1.0.0",
@@ -131,6 +137,7 @@
     "ResourceCurationStatus.1.0.0",
     "ResourceLifecycleStatus.1.0.0",
     "ResourceSecurityClassification.1.0.0",
+    "SampleType.1.0.0",
     "SchemaFormatType.1.0.0",
     "SectionType.1.0.0",
     "SeismicAttributeType.1.0.0",
@@ -177,6 +184,7 @@
     "PropertyType.1.0.0",
     "UnitOfMeasureConfiguration.1.0.0",
     "CRS_CT",
+    "CoreAnalysisType.1.0.0",
     "SeismicGeometryType.1.0.0"
   ]
 }

@@ -95,6 +95,36 @@
     "FileName": "Manifests/reference-data/LOCAL/CRS_CT.json"
   },
   {
+    "kind": "reference-data--CoreAnalysisType:1.0.0",
+    "Key": "CoreAnalysisType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/CoreAnalysisType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--CorePlugType:1.0.0",
+    "Key": "CorePlugType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/CorePlugType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--CorePreservationType:1.0.0",
+    "Key": "CorePreservationType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/CorePreservationType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--CoreSampleType:1.0.0",
+    "Key": "CoreSampleType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/CoreSampleType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--CoreType:1.0.0",
+    "Key": "CoreType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/CoreType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--CoringFluidType:1.0.0",
+    "Key": "CoringFluidType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/CoringFluidType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--Currency:1.0.0",
     "Key": "Currency.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/Currency.1.0.0.json"
@@ -388,6 +418,11 @@
     "kind": "reference-data--ResourceSecurityClassification:1.0.0",
     "Key": "ResourceSecurityClassification.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ResourceSecurityClassification.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--SampleType:1.0.0",
+    "Key": "SampleType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/SampleType.1.0.0.json"
   },
   {
     "kind": "reference-data--SchemaFormatType:1.0.0",
