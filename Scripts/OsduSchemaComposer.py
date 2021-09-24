@@ -1250,7 +1250,7 @@ class OsduSchemaComposer(object):
                     candidates.append(kind)
                 else:
                     hot_candidates.append(kind)
-        for one in candidates:
+        for one in sorted(candidates):
             print('Unreferenced type: {}'.format(one))
-        for one in hot_candidates:
+        for one in sorted(hot_candidates):
             print('Orphaned type? {}'.format(one))
