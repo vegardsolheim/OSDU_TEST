@@ -42,8 +42,17 @@ class Utility(object):
     def get_current_root() -> str:
         return os.path.dirname(os.path.abspath(__file__))
 
+    @staticmethod
+    def almost_equal(x: float, y: float, epsilon: float) -> bool:
+        rel_diff = abs(x - y) / (1.0 + 0.5 * (abs(x) + abs(y)))
+        if epsilon == 0:
+            return rel_diff == 0
+        else:
+            return rel_diff < epsilon
+
 
 class Constants(object):
+    RAW_E_UOM = 'EnergisticsUoM.json'
     POSC = 'Energistics.POSC'
     OPEN_SPIRIT = 'Energistics.OpenSpirit'
     EPSG = 'Energistics.EPSG'
@@ -81,6 +90,8 @@ class GeneratorOptions(object):
                             action='store_true', default=False)
         parser.add_argument('-uom_symbols', help='UnitOfMeasure V1 parsing and symbol alias map generation',
                             action='store_true', default=False)
+        parser.add_argument('-lis', help='LIS/LAS legacy unit csv parsing and symbol alias map generation',
+                            action='store_true', default=False)
         parser.add_argument('-workbook', help='Transfer definitions to the workbook, default False.',
                             action='store_true', default=False)
         arguments = parser.parse_args()
@@ -90,9 +101,96 @@ class GeneratorOptions(object):
         self.unit_quantity = arguments.uq
         self.unit_of_measure = arguments.uom
         self.unit_symbol_mapping = False
+        self.lis = arguments.lis
         if arguments.uom_symbols:
             self.unit_of_measure = True
             self.unit_symbol_mapping = True
+
+
+class LisSymbolMapBuilder(object):
+    EPS = 1e-15
+
+    def __init__(self):
+        self.lis_dictionary = {}
+        path = os.path.join(Utility.get_current_root(), 'EnergisticsMappings', 'OSDU', 'LIS-Units-OSDD.csv')
+        self.__build_dictionary(path)
+        self.units = self.__load_energistcs_catalog()
+        self.mappings = self.__create_mappings()
+        map_path = path.replace('.csv', '-Map.json')
+        Utility.save_json(self.mappings, map_path)
+
+    def __create_mappings(self) -> dict:
+        mappings = {}
+        for key, value in self.lis_dictionary.items():
+            std = value.get('Standard Form')
+            if std is not None:
+                if std in self.units:
+                    match = self.__compare_lis_to_energistics(value, self.units[std])
+                    state = 'identical' if match else 'corrected'
+                    mappings[key] = {'mapsFrom': key, 'mapsTo': std, 'state': state}
+                else:
+                    mappings[key] = {'mapsFrom': key, 'mapsTo': '', 'state': 'unsupported'}
+        return {'unitMappingSet': {'@version': '1.0',
+                                   'title': 'Mapping from the legacy namespace LIS in '
+                                            'Schlumberger Oilfield Services Data Dictionary (OSDD) to '
+                                            'Energistics unit symbols.',
+                                   'Originator': 'OSDU',
+                                   "description": "This document asserts a mapping from one dictionary to another. "
+                                                  "\n\t\tThe mapping is between items which appear to have the same "
+                                                  "semantics (i.e., are aliases). \n\t\tAll items in the \"from\" "
+                                                  "dictionary are listed. \n\t\tFor each \"from\" item, if no \"to\" "
+                                                  "item is listed then there does not appear to be a direct mapping. "
+                                                  "\n\t\tThis mapping is provided as an aid to migration and "
+                                                  "OSDU makes no guarantee of its accuracy. \n\t\tThe "
+                                                  "Legacy unit symbol definitions from the "
+                                                  "Schlumberger Oilfield Services Data Dictionary was submitted "
+                                                  "to OSDU in September 2021.",
+                                   'unitMap': mappings
+                                   }}
+
+    @staticmethod
+    def __compare_lis_to_energistics(lis: dict, e_uom: dict) -> bool:
+        sc = lis.get('Scale')
+        of = lis.get('Offset')
+        a_c = Unit.get_number(e_uom, 'A')
+        b_c = Unit.get_number(e_uom, 'B')
+        c_c = Unit.get_number(e_uom, 'C')
+        if sc is not None and of is not None:
+            if of == 0:
+                return Utility.almost_equal(sc, b_c / c_c, LisSymbolMapBuilder.EPS)
+            else:
+                return Utility.almost_equal(of, -a_c / b_c, LisSymbolMapBuilder.EPS) and \
+                       Utility.almost_equal(sc, b_c / c_c, LisSymbolMapBuilder.EPS)
+        return False
+
+    @staticmethod
+    def __load_energistcs_catalog():
+        path = os.path.join(Constants.ENERGISTICS_ROOT, Constants.RAW_E_UOM)
+        catalog = EnergisticsUoMCatalog(Utility.load_json(path))
+        uom = EnergisticsUoMCatalog(catalog.catalog)
+        return {u.get('symbol'): u for u in uom.get_units()}
+
+    def __build_dictionary(self, path):
+        with open(path) as f:
+            content = f.read()
+        headers = []
+        for record in content.split('\n'):
+            if headers:
+                one = {}
+                key = None
+                for i, v in enumerate(record.split(',')):
+                    if i >= len(headers):
+                        continue
+                    if headers[i] == 'Code':
+                        if v == '""""':
+                            v = '"'
+                        key = v
+                    elif v is not None and v != '':
+                        one[headers[i]] = float(v) if headers[i] in ['Scale', 'Offset'] else v
+                if key:
+                    self.lis_dictionary[key] = one
+            else:
+                headers = record.split(',')
 
 
 class LogCurvesConverter(object):
@@ -428,7 +526,7 @@ class UnitQuantityFromManifest(object):
 
 
 class EnergisticsUoM(object):
-    UOM = 'EnergisticsUoM.json'
+    UOM = Constants.RAW_E_UOM
 
     def __init__(self):
         print()
@@ -711,7 +809,7 @@ class UnitOfMeasureConverter(object):
     def __init__(self, options: GeneratorOptions):
         self.uq_mappings = UnitQuantityAliasMappings()
         self.uom_mappings = UnitOfMeasureAliasMappings()
-        path = os.path.join(Constants.ENERGISTICS_ROOT, 'EnergisticsUoM.json')
+        path = os.path.join(Constants.ENERGISTICS_ROOT, Constants.RAW_E_UOM)
         self.options = options
         self.units = []
         self.measurements = {}
@@ -905,10 +1003,10 @@ class Unit(object):
         prp['IsBaseUnit'] = 'isBase' in energistics_unit
         dim = catalog.get_dimension(energistics_unit['dimension'])
         prp['UnitDimensionName'] = dim['name']
-        a = self.__get_number(energistics_unit, 'A')
-        b = self.__get_number(energistics_unit, 'B')
-        c = self.__get_number(energistics_unit, 'C')
-        d = self.__get_number(energistics_unit, 'D')
+        a = self.get_number(energistics_unit, 'A')
+        b = self.get_number(energistics_unit, 'B')
+        c = self.get_number(energistics_unit, 'C')
+        d = self.get_number(energistics_unit, 'D')
         prp['CoefficientA'] = a
         prp['CoefficientB'] = b
         prp['CoefficientC'] = c
@@ -929,7 +1027,7 @@ class Unit(object):
         return json.dumps(pr, separators=(',', ':'))
 
     @staticmethod
-    def __get_number(energistics_unit: dict, coefficient: str):
+    def get_number(energistics_unit: dict, coefficient: str):
         default = '0'
         if coefficient in {'B', 'C'}:
             default = '1'
@@ -948,6 +1046,8 @@ class Unit(object):
 if __name__ == '__main__':
     generator_options = GeneratorOptions()
     pc = None
+    if generator_options.lis:
+        LisSymbolMapBuilder()
     if generator_options.property_type or generator_options.families:
         pc = EnergisticsPropertyConverter()
     if generator_options.families:
