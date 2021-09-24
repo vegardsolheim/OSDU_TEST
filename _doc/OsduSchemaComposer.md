@@ -43,13 +43,15 @@ usage: OsduSchemaComposer.py [-h] [-e E]
 Compose a complete OSDU compliant production schema(s).
 
 optional arguments:
-  -h, --help          show this help message and exit
-  -e E                The entity name to compose (must match a file name with
-                      the same name); no argument: generate all schemas
-  -speculative        Create speculative schema definitions from proposals,
-                      independent of review status.
-  -force              Force the re-parsing of all proposal workbooks,
-                      independent of git modified state.
+  -h, --help    show this help message and exit
+  -e E          The entity name to compose (must match a file name with the
+                same name); no argument: generate all schemas
+  -speculative  Create speculative schema definitions from proposals,
+                independent of review status.
+  -force        Force the re-parsing of all proposal workbooks, independent of
+                timestamps.
+  -orphans      Report types, which are not referenced by others (potential
+                orphans).
 ```
 
 # Environment Variables

@@ -15,6 +15,7 @@ from Scripts.Utility import Utility
 from Scripts.ChangeReport import ChangeReport
 from Scripts.ExcelProposalParser import ExcelProposalParser
 from Scripts.OsduSpellChecker import OsduSpellChecker
+from Scripts.EntityDependencies import EntityDependencies
 from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelationships
 
 
@@ -34,6 +35,9 @@ class OsduSchemaComposer(object):
                             default=False)
         parser.add_argument('-force', action='store_true',
                             help='Force the re-parsing of all proposal workbooks, independent of timestamps.',
+                            default=False)
+        parser.add_argument('-orphans', action='store_true',
+                            help='Report types, which are not referenced by others (potential orphans).',
                             default=False)
         arguments = parser.parse_args()
         self.recursion_level = 0
@@ -108,6 +112,8 @@ class OsduSchemaComposer(object):
         self.__save_dependencies()
         self.__check_and_record_reference_value_dependencies()
         self.__save_type_repo()
+        if arguments.orphans:
+            self.__check_for_orphans()
         ChangeReport(self.entity_dependencies)
         Logger.report()
         self.spell.export()
@@ -1204,3 +1210,47 @@ class OsduSchemaComposer(object):
                         if other not in cyc:
                             cyc.append(other)
         return merge
+
+    @staticmethod
+    def __check_for_orphans():
+        to_skip = [Constants.DATASET_DATA_GROUP_TYPE + Constants.SEPARATOR_UNESCAPED,  # no explicitly usage
+                   Constants.MANIFEST_KIND,  # not used by schemas
+                   Constants.TYPE + Constants.SEPARATOR_UNESCAPED,  # type--Type
+                   'OSDUJsonExtensions',  # declaration of custom OSDU JSON schema tags
+                   'LegalStatus', 'LicenseState',  # enumerations hard-coded in Storage
+                   Constants.SEPARATOR_UNESCAPED + 'Generic',  # all Generic (not real schemas)
+                   Constants.DATA_COLLECTION_KIND,
+                   'AbstractPersistableReference',  # this is the schema for the serialized JSON in persistableReference
+                   'schema-namespace:source-context:entity-type']
+        dependencies = EntityDependencies()
+        kinds_not_orphaned = []
+        kinds_to_test = []
+        for values in dependencies.ENTITY_DEPENDENCIES.values():
+            kind = values.get(Constants.SYS_KIND)
+            if kind is not None:
+                skip = any(try_this in kind for try_this in to_skip)
+                if not skip:
+                    kinds_to_test.append(kind)
+        used_by = dependencies.find_orphaned_types()
+        to_match = used_by.keys()
+        for kind in kinds_to_test:
+            for pattern in to_match:
+                match = re.compile(pattern)
+                matches = match.search(kind)
+                if matches:
+                    kinds_not_orphaned.append(kind)
+                    break
+        print('\nOrphan survey:')
+        hot_candidates = []
+        candidates = []
+
+        for kind in kinds_to_test:
+            if kind not in kinds_not_orphaned:
+                if ':work-product' in kind or ':master-data' in kind:
+                    candidates.append(kind)
+                else:
+                    hot_candidates.append(kind)
+        for one in candidates:
+            print('Unreferenced type: {}'.format(one))
+        for one in hot_candidates:
+            print('Orphaned type? {}'.format(one))
