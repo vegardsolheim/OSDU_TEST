@@ -184,7 +184,7 @@
       "x-osdu-attribution-authority": "Shell",
       "x-osdu-attribution-publication": "RockSample",
       "x-osdu-attribution-revision": "1.0.0",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RockSampleType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
     "Source": {
       "type": "string",

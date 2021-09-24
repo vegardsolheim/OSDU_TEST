@@ -1029,6 +1029,14 @@
       }
     ]
   },
+  "AbstractRockStorageLocation.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractRockStorageLocation",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractRockStorageLocation:1.0.0",
+    "relations": []
+  },
   "AbstractSample.1.0.0": {
     "dependencies": [
       "AbstractSampleStorageLocation.1.0.0"
@@ -1069,7 +1077,7 @@
       {
         "cardinality": "1",
         "name": "SampleTypeID",
-        "targetEntity": "SampleType",
+        "targetEntity": "RockSampleType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -2101,7 +2109,7 @@
   "Core.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.0.0",
-      "AbstractSampleStorageLocation.1.0.0"
+      "AbstractRockStorageLocation.1.0.0"
     ],
     "entity_name": "Core",
     "group": "master-data",
@@ -2146,30 +2154,9 @@
       {
         "cardinality": "*",
         "name": "CoreStorageLocations[]",
-        "targetEntity": "AbstractSampleStorageLocation.1.0.0",
+        "targetEntity": "AbstractRockStorageLocation.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "CoreSections[].RecoveredAmountUOM",
-        "targetEntity": "UnitOfMeasure",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "CoreSections[].DepthUOM",
-        "targetEntity": "UnitOfMeasure",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "CoreShifts[].DepthUOM",
-        "targetEntity": "UnitOfMeasure",
-        "targetGroup": "reference-data",
-        "type": "relation"
       }
     ]
   },
@@ -5349,7 +5336,8 @@
   "RockSample.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.0.0",
-      "AbstractSample.1.0.0"
+      "AbstractAliasNames.1.0.0",
+      "AbstractRockStorageLocation.1.0.0"
     ],
     "entity_name": "RockSample",
     "group": "master-data",
@@ -5365,8 +5353,80 @@
       },
       {
         "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CoreID",
+        "targetEntity": "Core",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentSampleID",
+        "targetEntity": "RockSample",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SampleAliases[]",
+        "targetEntity": "AbstractAliasNames.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SampleTypeID",
+        "targetEntity": "RockSampleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DepthUOM",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SampleAmountUOM",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SampleStorageLocations[]",
+        "targetEntity": "AbstractRockStorageLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "RockSampleType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "RockSampleType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--RockSampleType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractSample.1.0.0",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -5418,29 +5478,6 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFacility.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "SampleType.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "SampleType",
-    "group": "reference-data",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
-        "name": "ReferenceType"
-      }
-    ],
-    "kind": "osdu:wks:reference-data--SampleType:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }

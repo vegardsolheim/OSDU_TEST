@@ -166,25 +166,18 @@ class "CoreAnalysis" <<work-product-component>>
    class "RockSample" <<master-data>>
    "CoreAnalysis" --> "1" "RockSample" : "CoreSampleID"
    "RockSample" *-- "1" "AbstractMaster" : "allOf"
-   abstract class "AbstractSample" <<abstract>>
-   "RockSample" *-- "1" "AbstractSample" : "allOf"
+   "RockSample" --> "1" "Wellbore" : "WellboreID"
    class "Core" <<master-data>>
-   "AbstractSample" --> "1" "Core" : "CoreID"
+   "RockSample" --> "1" "Core" : "CoreID"
    "Core" *-- "1" "AbstractMaster" : "allOf"
    "Core" --> "1" "Wellbore" : "WellboreID"
-   abstract class "AbstractSampleStorageLocation" <<abstract>>
-   "Core" *-- "*" "AbstractSampleStorageLocation" : "CoreStorageLocations[]"
-   class "SampleStorageFacility" <<master-data>>
-   "AbstractSampleStorageLocation" --> "1" "SampleStorageFacility" : "SampleStorageFacilityID"
-   "SampleStorageFacility" *-- "1" "AbstractMaster" : "allOf"
-   "SampleStorageFacility" *-- "1" "AbstractFacility" : "allOf"
-   "Core" --> "*" "UnitOfMeasure" : "CoreSections[].RecoveredAmountUOM"
-   "Core" --> "*" "UnitOfMeasure" : "CoreSections[].DepthUOM"
-   "Core" --> "*" "UnitOfMeasure" : "CoreShifts[].DepthUOM"
-   "AbstractSample" --> "1" "RockSample" : "ParentSampleID"
-   "AbstractSample" --> "1" "Organisation" : "CollectedByOrganisationID"
-   "AbstractSample" --> "1" "Organisation" : "CollectedForOrganisationID"
-   "AbstractSample" *-- "*" "AbstractSampleStorageLocation" : "SampleStorageLocations[]"
+   abstract class "AbstractRockStorageLocation" <<abstract>>
+   "Core" *-- "*" "AbstractRockStorageLocation" : "CoreStorageLocations[]"
+   "RockSample" --> "1" "RockSample" : "ParentSampleID"
+   "RockSample" *-- "*" "AbstractAliasNames" : "SampleAliases[]"
+   "RockSample" --> "1" "UnitOfMeasure" : "DepthUOM"
+   "RockSample" --> "1" "UnitOfMeasure" : "SampleAmountUOM"
+   "RockSample" *-- "*" "AbstractRockStorageLocation" : "SampleStorageLocations[]"
    class "CoreInterval" <<master-data>>
    "CoreAnalysis" --> "1" "CoreInterval" : "CoreIntervalID"
    "CoreInterval" *-- "1" "AbstractMaster" : "allOf"

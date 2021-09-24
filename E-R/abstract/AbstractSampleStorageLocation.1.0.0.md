@@ -28,7 +28,6 @@ A schema fragment holding the reference to the sample storage facility and dates
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Included by | [AbstractSample.1.0.0](AbstractSample.1.0.0.md) | SampleStorageLocations[] | many (as array) |
-| Included by | [Core.1.0.0](../master-data/Core.1.0.0.md) | CoreStorageLocations[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

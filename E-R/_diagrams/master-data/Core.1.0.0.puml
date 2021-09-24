@@ -98,12 +98,13 @@ class "Core" <<master-data>>
    abstract class "AbstractSpatialLocation" <<abstract>>
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
    abstract class "AbstractFeatureCollection" <<abstract>>
-   abstract class "AbstractSampleStorageLocation" <<abstract>>
-   class "SampleStorageFacility" <<master-data>>
-   "AbstractSampleStorageLocation" --> "1" "SampleStorageFacility" : "SampleStorageFacilityID"
-   "SampleStorageFacility" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractRockStorageLocation" <<abstract>>
+   "Core" *-- "1" "AbstractMaster" : "allOf"
+   class "Wellbore" <<master-data>>
+   "Core" --> "1" "Wellbore" : "WellboreID"
+   "Wellbore" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractFacility" <<abstract>>
-   "SampleStorageFacility" *-- "1" "AbstractFacility" : "allOf"
+   "Wellbore" *-- "1" "AbstractFacility" : "allOf"
    abstract class "AbstractFacilityOperator" <<abstract>>
    "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperators[]"
    "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
@@ -120,11 +121,6 @@ class "Core" <<master-data>>
    abstract class "AbstractFacilitySpecification" <<abstract>>
    "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications[]"
    "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
-   "Core" *-- "1" "AbstractMaster" : "allOf"
-   class "Wellbore" <<master-data>>
-   "Core" --> "1" "Wellbore" : "WellboreID"
-   "Wellbore" *-- "1" "AbstractMaster" : "allOf"
-   "Wellbore" *-- "1" "AbstractFacility" : "allOf"
    class "Well" <<master-data>>
    "Wellbore" --> "1" "Well" : "WellID"
    "Well" *-- "1" "AbstractMaster" : "allOf"
@@ -170,10 +166,7 @@ class "Core" <<master-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
-   "Core" *-- "*" "AbstractSampleStorageLocation" : "CoreStorageLocations[]"
-   "Core" --> "*" "UnitOfMeasure" : "CoreSections[].RecoveredAmountUOM"
-   "Core" --> "*" "UnitOfMeasure" : "CoreSections[].DepthUOM"
-   "Core" --> "*" "UnitOfMeasure" : "CoreShifts[].DepthUOM"
+   "Core" *-- "*" "AbstractRockStorageLocation" : "CoreStorageLocations[]"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

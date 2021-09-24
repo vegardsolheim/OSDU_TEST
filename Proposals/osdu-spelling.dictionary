@@ -69,6 +69,7 @@ discretised
 dotnet
 downhole
 drillstem
+drillstring
 drillstrings
 ds
 dtm
@@ -167,6 +168,7 @@ nondisclosure
 northing
 noscale
 optionally
+orig
 orthorhombic
 osdu
 ovds
@@ -187,6 +189,7 @@ pk
 placeholder
 plugback
 pm
+polycrystalline
 polyline
 poststack
 pp
@@ -269,6 +272,7 @@ twt
 uad
 uint
 underbalance
+undrilled
 unitless
 unordered
 uo

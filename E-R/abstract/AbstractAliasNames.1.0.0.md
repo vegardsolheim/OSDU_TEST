@@ -39,6 +39,7 @@ A list of alternative names for an object.  The preferred name is in a separate,
 | Included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | OrganisationNameAliases[] | many (as array) |
 | Included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | PlayNameAliases[] | many (as array) |
 | Included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | ProspectNameAliases[] | many (as array) |
+| Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | SampleAliases[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

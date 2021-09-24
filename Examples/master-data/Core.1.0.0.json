@@ -29,7 +29,33 @@
   "ancestry": {
     "parents": []
   },
-  "meta": [],
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m/m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/m\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m%2Fm:",
+      "propertyNames": [
+        "CoreSections[].RecoveredAmount"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "CoreSections[].TopDepth",
+        "CoreSections[].BottomDepth",
+        "CoreSections[].LogTopDepth",
+        "CoreSections[].LogBottomDepth",
+        "CoreShifts[].OrigTopDepth",
+        "CoreShifts[].OrigBottomDepth",
+        "CoreShifts[].NewTopDepth",
+        "CoreShifts[].NewBottomDepth"
+      ]
+    }
+  ],
   "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
@@ -163,42 +189,37 @@
     "CoreSlabFlag": true,
     "CoreStorageLocations": [
       {
-        "SampleStorageFacilityID": "namespace:master-data--SampleStorageFacility:SomeUniqueSampleStorageFacilityID:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
+        "RockStorageLocationID": "Example RockStorageLocationID"
       }
     ],
     "CoreRemarks": [
       {
         "RemarkObservationNo": 2,
         "Remark": "Example Remark",
-        "DataSource": "Example Data Source"
+        "DataSource": "Example DataSource"
       }
     ],
     "CoreSections": [
       {
         "CoreSectionNo": 2,
         "RecoveredAmount": 12345.6,
-        "RecoveredAmountUOM": "namespace:reference-data--UnitOfMeasure:m:",
-        "RecoveryDate": "Example Recovery Date",
+        "RecoveryDate": "2020-02-13T09:13:15.55Z",
         "TopDepth": 12345.6,
         "BottomDepth": 12345.6,
         "LogTopDepth": 12345.6,
-        "LogBottomDepth": 12345.6,
-        "DepthUOM": "namespace:reference-data--UnitOfMeasure:m:"
+        "LogBottomDepth": 12345.6
       }
     ],
     "CoreShifts": [
       {
         "ShiftObservationNo": 2,
-        "ShiftDataSource": "Example Shift Data Source",
-        "OriginalTopDepth": 12345.6,
-        "OriginalBottomDepth": 12345.6,
+        "ShiftDataSource": "Example ShiftDataSource",
+        "OrigTopDepth": 12345.6,
+        "OrigBottomDepth": 12345.6,
         "NewTopDepth": 12345.6,
         "NewBottomDepth": 12345.6,
-        "DepthUOM": "namespace:reference-data--UnitOfMeasure:m:",
-        "CoreShiftMethod": "Example Core Shift Method",
-        "CoreShiftDescription": "Example Core Shift Description"
+        "CoreShiftMethod": "Example CoreShiftMethod",
+        "CoreShiftDescription": "Example CoreShiftDescription"
       }
     ],
     "ExtensionProperties": {}

@@ -103,7 +103,7 @@
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
-    "Source": "Example Data Source",
+    "Source": "Example Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "NameAliases": [
       {
@@ -235,7 +235,7 @@
     "SampleQualityDescription": "Example Sample Quality Description",
     "SampleReferenceNum": "Example Sample Reference Num",
     "SampleNo": "Example Sample Number",
-    "SampleTypeID": "namespace:reference-data--SampleType:CORE:",
+    "SampleTypeID": "namespace:reference-data--RockSampleType:SomeUniqueRockSampleTypeID:",
     "DataSource": "Example Data Source",
     "DesignatedSource": "Example DesignatedSource",
     "StoredEquipmentID": "Example Stored Equipment ID",

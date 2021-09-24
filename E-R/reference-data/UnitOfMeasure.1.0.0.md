@@ -229,9 +229,6 @@ Used to describe the unit of measures.
 | Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping[].UoM | many (as array) |
 | Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | HorizontalAxisUnitID | one |
 | Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | VerticalAxisUnitID | one |
-| Referred to by | [Core.1.0.0](../master-data/Core.1.0.0.md) | CoreSections[].RecoveredAmountUOM | many (as array) |
-| Referred to by | [Core.1.0.0](../master-data/Core.1.0.0.md) | CoreSections[].DepthUOM | many (as array) |
-| Referred to by | [Core.1.0.0](../master-data/Core.1.0.0.md) | CoreShifts[].DepthUOM | many (as array) |
 | Referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | Measurements[].DepthUnitID | many (as array) |
 | Referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | Measurements[].MeasurementUnitID | many (as array) |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | SeismicDomainUOM | one |
@@ -244,6 +241,8 @@ Used to describe the unit of measures.
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveUOM | many (as array) |
 | Referred to by | [ParameterType.1.0.0](ParameterType.1.0.0.md) | DefaultUnitOfMeasureID | one |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | DepthUOM | one |
+| Referred to by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | SampleAmountUOM | one |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicDomainUOM | one |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicAttributes[].SeismicAttributeUOM | many (as array) |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | TraceDomainUOM | one |

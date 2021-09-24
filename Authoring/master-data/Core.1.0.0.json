@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/master-data/Core.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Core",
-  "description": "No Description",
+  "description": "A cylindrical sample of rock. A core bit is used to collect this, in conjunction with a core barrel and core catcher. The bit is usually a drag bit fitted with either polycrystalline diamond compact or natural diamond cutting structures, but the core bit is unusual in that it has a hole in its center. This allows the bit to drill around a central cylinder of rock, which is taken in through the bit and into the core barrel. The core barrel itself may be thought of as a special storage chamber for holding the rock core. The core catcher serves to grip the bottom of the core and, as tension is applied to the drillstring, the rock under the core breaks away from the undrilled formation below it. The core catcher also retains the core so that it does not fall out the bottom of the drillstring, which is open in the middle at that point.",
   "type": "object",
   "allOf": [
     {
@@ -14,163 +14,98 @@
       "properties": {
         "CoreIdentifier": {
           "type": "string",
-          "description": "Business key that identifies this Core. E.g. 421112222200-Core1 with format: <uwbi>-'Core'<sequence number>",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0"
+          "description": "Business key that identifies this Core. E.g. 421112222200-Core1 with format: <uwbi>-'Core'<sequence number>"
         },
         "WellboreID": {
           "type": "string",
           "description": "Unique wellbore identifier.",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "DataSource": {
           "type": "string",
-          "description": "The name company that extracted the well core.",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0"
+          "description": "The name company that extracted the well core."
         },
         "DesignatedSource": {
           "type": "string",
-          "description": "The individual, company, state, or government agency designated as the source of information for this row.",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0"
+          "description": "The individual, company, state, or government agency designated as the source of information for this row."
         },
         "CoreTypeID": {
           "type": "string",
           "description": "The name identifying the type of coring procedure used to extract the core.",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoreType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "TopDepth": {
           "type": "number",
-          "description": "The depth of the top of the well core.",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0"
+          "description": "The depth of the top of the well core."
         },
         "BottomDepth": {
           "type": "number",
-          "description": "The depth of the base of the well core.",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0"
+          "description": "The depth of the base of the well core."
         },
         "RunNumber": {
           "type": "number",
-          "description": "The sidewall core run number.",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0"
+          "description": "The sidewall core run number."
         },
         "CoreDiameter": {
           "type": "number",
-          "description": "The diameter of the well core.",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0"
+          "description": "The diameter of the well core."
         },
         "ReportedCoreNo": {
           "type": "string",
-          "description": "The data vendor assigned core number -usually internal.",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0"
+          "description": "The data vendor assigned core number -usually internal."
         },
         "DigitAvailableIndicator": {
           "type": "boolean",
-          "description": "Indicates if the core is available in digital form (Y or N).",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0"
+          "description": "Indicates if the core is available in digital form (Y or N)."
         },
         "CoreOrientedIndicator": {
           "type": "boolean",
-          "description": "Indicates if the core was oriented.",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0"
+          "description": "Indicates if the core was oriented."
         },
         "CoringFluidTypeID": {
           "type": "string",
           "description": "Identifies the type of drilling fluid used during coring.",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoringFluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "CoreBarrelSize": {
           "type": "number",
-          "description": "The diameter of the core barrel used during the coring operation.",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0"
+          "description": "The diameter of the core barrel used during the coring operation."
         },
         "CorePreservationTypeID": {
           "type": "string",
           "description": "Is a code describing the core packaging and preservation used to prevent residual fluid loss between time of recovery and analysis.",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CorePreservationType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "CoreSlabFlag": {
           "type": "boolean",
-          "description": "A flag to denote whether a particular core has been slabbed or not.",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0"
+          "description": "A flag to denote whether a particular core has been slabbed or not."
         },
         "CoreStorageLocations": {
           "type": "array",
           "description": "An array contains the name of the locations where the material sample is stored. It can be stored in more than one location over time.",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0",
           "items": {
-            "$ref": "../abstract/AbstractSampleStorageLocation.1.0.0.json"
+            "$ref": "../abstract/AbstractRockStorageLocation.1.0.0.json"
           }
         },
         "CoreRemarks": {
           "type": "array",
           "description": "An array contains narrative remarks pertaining to a core.",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0",
           "items": {
             "type": "object",
+            "title": "CoreRemark",
             "description": "An array contains narrative remarks pertaining to a core.",
             "properties": {
               "RemarkObservationNo": {
                 "type": "integer",
-                "title": "Remark Observation Number",
-                "description": "A sequential counter of remark records.",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0"
+                "description": "A sequential counter of remark records."
               },
               "Remark": {
                 "type": "string",
-                "title": "Remark",
-                "description": "A descriptive comment for this remark",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0"
+                "description": "A descriptive comment for this remark"
               },
               "DataSource": {
                 "type": "string",
-                "title": "Data Source",
-                "description": "The person, vendor, interpreter or other provider of information.",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0"
+                "description": "The person, vendor, interpreter or other provider of information."
               }
             }
           }
@@ -178,92 +113,44 @@
         "CoreSections": {
           "type": "array",
           "description": "An array of core sections.",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0",
           "items": {
             "type": "object",
+            "title": "CoreSection",
             "description": "An array of core sections.",
             "properties": {
               "CoreSectionNo": {
                 "type": "integer",
-                "title": "Core Section Number",
-                "description": "A sequential number to the core section.",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0"
+                "description": "A sequential number to the core section."
               },
               "RecoveredAmount": {
                 "type": "number",
-                "title": "Recovered Amount",
                 "description": "The measured amount of core recovered.",
-                "x-osdu-frame-of-reference": "UOM_via_property:RecoveredAmountUOM",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0"
-              },
-              "RecoveredAmountUOM": {
-                "type": "string",
-                "title": "Recovered Amount UOM",
-                "description": "Unit of measure of recovered_amount.",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                "x-osdu-frame-of-reference": "UOM:length per length"
               },
               "RecoveryDate": {
                 "type": "string",
-                "title": "Recovery Date",
                 "description": "The date of the coring operation.",
-                "format": "date-time",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0"
+                "format": "date-time"
               },
               "TopDepth": {
                 "type": "number",
-                "title": "Top Depth",
                 "description": "The measured depth at the Drill top of this curve.",
-                "x-osdu-frame-of-reference": "UOM_via_property:DepthUOM",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0"
+                "x-osdu-frame-of-reference": "UOM:length"
               },
               "BottomDepth": {
                 "type": "number",
-                "title": "Bottom Depth",
                 "description": "The measured depth at the Drill base of this curve.",
-                "x-osdu-frame-of-reference": "UOM_via_property:DepthUOM",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0"
+                "x-osdu-frame-of-reference": "UOM:length"
               },
               "LogTopDepth": {
                 "type": "number",
-                "title": "Log Top Depth",
                 "description": "The measured depth at the Log top of this curve.",
-                "x-osdu-frame-of-reference": "UOM_via_property:DepthUOM",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0"
+                "x-osdu-frame-of-reference": "UOM:length"
               },
               "LogBottomDepth": {
                 "type": "number",
-                "title": "Log Bottom Depth",
                 "description": "The measured depth at the Log base of this curve.",
-                "x-osdu-frame-of-reference": "UOM_via_property:DepthUOM",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0"
-              },
-              "DepthUOM": {
-                "type": "string",
-                "title": "Depth UOM",
-                "description": "The unit of measure used for a given depth.",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                "x-osdu-frame-of-reference": "UOM:length"
               }
             }
           }
@@ -271,85 +158,45 @@
         "CoreShifts": {
           "type": "array",
           "description": "An array of core shifts.",
-          "x-osdu-attribution-authority": "Shell",
-          "x-osdu-attribution-publication": "Core",
-          "x-osdu-attribution-revision": "1.0.0",
           "items": {
             "type": "object",
+            "title": "CoreShift",
             "description": "An array of core shifts.",
             "properties": {
               "ShiftObservationNo": {
                 "type": "integer",
-                "title": "Shift Observation Number",
-                "description": "The observation number defining the uniqueness for each core shift depth.",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0"
+                "description": "The observation number defining the uniqueness for each core shift depth."
               },
               "ShiftDataSource": {
                 "type": "string",
-                "title": "Shift Data Source",
-                "description": "The person, vendor, interpreter or other provider of core shift information.",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0"
+                "description": "The person, vendor, interpreter or other provider of core shift information."
               },
-              "OriginalTopDepth": {
+              "OrigTopDepth": {
                 "type": "number",
-                "title": "Original Top Depth",
                 "description": "The measured depth from the surface to the top of the cored interval.",
-                "x-osdu-frame-of-reference": "UOM_via_property:DepthUOM",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0"
+                "x-osdu-frame-of-reference": "UOM:length"
               },
-              "OriginalBottomDepth": {
+              "OrigBottomDepth": {
                 "type": "number",
-                "title": "Original Bottom Depth",
                 "description": "The measured depth from the surface to the bottom of the cored interval.",
-                "x-osdu-frame-of-reference": "UOM_via_property:DepthUOM",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0"
+                "x-osdu-frame-of-reference": "UOM:length"
               },
               "NewTopDepth": {
                 "type": "number",
-                "title": "New Top Depth",
                 "description": "The measured depth from the surface to the top of the cored interval.",
-                "x-osdu-frame-of-reference": "UOM_via_property:DepthUOM",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0"
+                "x-osdu-frame-of-reference": "UOM:length"
               },
               "NewBottomDepth": {
                 "type": "number",
-                "title": "New Bottom Depth",
                 "description": "The measured depth from the surface to the bottom of the cored interval.",
-                "x-osdu-frame-of-reference": "UOM_via_property:DepthUOM",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0"
-              },
-              "DepthUOM": {
-                "type": "string",
-                "title": "Depth UOM",
-                "description": "The unit of measure used for a given depth.",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                "x-osdu-frame-of-reference": "UOM:length"
               },
               "CoreShiftMethod": {
                 "type": "string",
-                "title": "Core Shift Method",
-                "description": "The method used to record depth shifting of correct core depths to adjusted wireline log depths.",
-                "x-osdu-attribution-authority": "Shell",
-                "x-osdu-attribution-publication": "Core",
-                "x-osdu-attribution-revision": "1.0.0"
+                "description": "The method used to record depth shifting of correct core depths to adjusted wireline log depths."
               },
               "CoreShiftDescription": {
                 "type": "string",
-                "title": "Core Shift Description",
                 "description": "A descriptive comment for this record."
               }
             }
