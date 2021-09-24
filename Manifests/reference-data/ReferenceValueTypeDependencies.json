@@ -137,7 +137,7 @@
     "ResourceCurationStatus.1.0.0",
     "ResourceLifecycleStatus.1.0.0",
     "ResourceSecurityClassification.1.0.0",
-    "SampleType.1.0.0",
+    "RockSampleType.1.0.0",
     "SchemaFormatType.1.0.0",
     "SectionType.1.0.0",
     "SeismicAttributeType.1.0.0",

@@ -652,7 +652,7 @@
       },
       "data": {
         "Name": "Core",
-        "Description": "No Description",
+        "Description": "A cylindrical sample of rock. A core bit is used to collect this, in conjunction with a core barrel and core catcher. The bit is usually a drag bit fitted with either polycrystalline diamond compact or natural diamond cutting structures, but the core bit is unusual in that it has a hole in its center. This allows the bit to drill around a central cylinder of rock, which is taken in through the bit and into the core barrel. The core barrel itself may be thought of as a special storage chamber for holding the rock core. The core catcher serves to grip the bottom of the core and, as tension is applied to the drillstring, the rock under the core breaks away from the undrilled formation below it. The core catcher also retains the core so that it does not fall out the bottom of the drillstring, which is open in the middle at that point.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Core.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--Core:1.0.0",
@@ -940,7 +940,7 @@
       },
       "data": {
         "Name": "RockSample",
-        "Description": "The sample table is used to store the physical properties and the most primary information about the sample. A row in this table may be a complete initial sample or a portion of that sample that is used for analysis. A sample may be collected during onshore or offshore well drilling operations, from a stratigraphic field station (i.e., outcrop), measured section or from any other location. These samples are used in a variety of technical analysis, including chemical, biostratigraphic, geochemical and radiometric.",
+        "Description": "A rock sample retrieved from a Well.  It can be core, sample cut from core, cutting, outcrop, etc.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/RockSample.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--RockSample:1.0.0",
@@ -4361,7 +4361,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:SampleType",
+      "id": "{{NAMESPACE}}:type--Type:RockSampleType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -4380,11 +4380,11 @@
         ]
       },
       "data": {
-        "Name": "SampleType",
-        "Description": "The classification of rock and fluid samples.",
+        "Name": "RockSampleType",
+        "Description": "The classification of rock samples.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SampleType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RockSampleType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--RockSampleType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [

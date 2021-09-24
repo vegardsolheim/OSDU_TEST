@@ -420,9 +420,9 @@
     "FileName": "Manifests/reference-data/LOCAL/ResourceSecurityClassification.1.0.0.json"
   },
   {
-    "kind": "reference-data--SampleType:1.0.0",
-    "Key": "SampleType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/SampleType.1.0.0.json"
+    "kind": "reference-data--RockSampleType:1.0.0",
+    "Key": "RockSampleType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/RockSampleType.1.0.0.json"
   },
   {
     "kind": "reference-data--SchemaFormatType:1.0.0",
