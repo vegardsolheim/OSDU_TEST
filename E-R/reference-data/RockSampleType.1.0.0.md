@@ -92,6 +92,27 @@ The classification of rock samples.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for RockSampleType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+
+
+|`id` with prefix `namespace:reference-data--RockSampleType:`|Name|NameAlias[].AliasName|ID|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|CCHIP|Core Chip|CCHIP|CCHIP|A small piece of core, either taken directly form the core or from the end of the core plug or sidewall core.|CoreChip|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.|
+|CORE|Core|CORE|CORE|Standard or conventional cylindrical continuous core, typically stored in 1-metre lengths|Core|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.|
+|CSLAB|Core Slab|CSLAB|CSLAB|Core half-moon or slice section cut vertically along the length of the core|CoreSlab|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.|
+|CUTT|Cuttings|CUTT|CUTT|Drill cuttings, created from the disintegration of rock by a standard drill bit.|Cuttings|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.|
+|Outcrop|Outcrop Sample|None|-|A sample taken from an outcrop.|Outcrop|OSDU|Petrophysics DDSC|DD-2021|Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.|
+|PLUG|Core Plug|PLUG|PLUG|Cylindrical small core plug cut from conventional core.  Core plugs are typically 7cm long and 2.5cm wide.|CorePlug|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.|
+|SLIDE|Slides|SLIDE|SLIDE|Any part of the core, sidewall core, or cuttings that have been prepared and mounted onto a glass slide for analysis.  Examples include petrology and biostratigraphy.|Slides|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # RockSampleType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
