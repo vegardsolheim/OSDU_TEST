@@ -90,6 +90,8 @@ Used to describe the type of facilities.
 
 |`id` with prefix `namespace:reference-data--FacilityType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|Source|
 |-----|-----|-----|-----|-----|-----|-----|
+|Heliport|Heliport|An airport or take-off and landing place for helicopters.|Heliport|Wikipedia|https://en.wikipedia.org/wiki/Heliport|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 52aa3710.|
+|Rig|Rig|The facility or machine used to drill a wellbore. In onshore operations, the rig includes virtually everything except living quarters. Major components of the rig include the mud tanks, the mud pumps, the derrick or mast, the drawworks, the rotary table or topdrive, the drillstring, the power generation equipment and auxiliary equipment. Offshore, the rig includes the same components as onshore, but not those of the vessel or drilling platform itself. The rig is sometimes referred to as the drilling package, particularly offshore.|Rig|Schlumberger|https://glossary.oilfield.slb.com/en/terms/r/rig|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 52aa3710.|
 |Wellbore|Wellbore|A Wellbore is a path of drilled footage, from the Well (top/start) to a terminating point (bottom/end).|Wellbore|PPDM|https://whatisawell.ppdm.org/components|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 38615b34.|
 |Well|Well|A Well is a permitted or actual drilled hole in the ground designed to exchange (or facilitate the exchange of) fluids between a subsurface reservoir and the surface (or another reservoir), or to enable the detection and measurement of rock properties.|Well|PPDM|https://whatisawell.ppdm.org/components|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 38615b34.|
 

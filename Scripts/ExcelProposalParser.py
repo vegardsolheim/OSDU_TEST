@@ -572,22 +572,31 @@ class ProposalRecord(object):
                 typ, item = self.__item_type_and_item_from_format(self.format)
                 if item is not None:
                     prp_dict[Constants.ITEMS] = {Constants.TYPE: typ, Constants.ITEMS: item}
-                else:
+                elif typ is not None:
                     prp_dict[Constants.ITEMS] = {Constants.TYPE: self.format}
+                else:
+                    Logger.error_abort('Error: Unable to derive the value type for the array property "{}"'.format(
+                        self.prp.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM],
+                                     'No Property Name')))
 
     @staticmethod
-    def __item_type_and_item_from_format(format_str: str) -> Tuple[str, Union[dict, None]]:
+    def __item_type_and_item_from_format(format_str: str) -> Tuple[Union[str, None], Union[dict, None]]:
         # This supports nested array(array(type)) which is not supported by the Proposal workbooks yet.
         if format_str in ProposalConstants.PRIMITIVES:
             return format_str, None
+        elif format_str is None:  # this is a hopeless situation
+            return None, None
         elif format_str.startswith(Constants.ARRAY):
             typ = Constants.ARRAY
-            item_typ = format_str[format_str.find("(")+1:format_str.rfind(")")]
+            item_typ = format_str[format_str.find("(") + 1:format_str.rfind(")")]
             item_typ, item_schema = ProposalRecord.__item_type_and_item_from_format(item_typ)
             if item_schema is not None:
                 item = {Constants.TYPE: item_typ, Constants.ITEMS: item_schema}
-            else:
+            elif item_typ is not None:
                 item = {Constants.TYPE: item_typ}
+            else:
+                typ = None
+                item = None
             return typ, item
         else:
             return format_str, None

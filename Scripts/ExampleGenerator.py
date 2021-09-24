@@ -482,6 +482,12 @@ class ExampleGenerator(object):
                     continue
                 elif key not in d:
                     d = self.__merge_add_dict(keys, key, i, d, value)
+                elif i + 1 == len(keys) and isinstance(value, str) and key in d:
+                    # Override values typically initially added by an Abstract fragment (i.e. relationship)
+                    # This may not be entirely stable since this is based on the assumption that the abstract
+                    # definitions come first and are replaced by the narrower, more detailed example of the
+                    # concrete schema.
+                    d[key] = value
                 d = d[key]
 
     @staticmethod
