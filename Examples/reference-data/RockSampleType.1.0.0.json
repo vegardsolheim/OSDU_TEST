@@ -1,6 +1,6 @@
 {
-  "id": "namespace:reference-data--SampleType:5744f048-6778-561d-af88-f9b9403c3c60",
-  "kind": "osdu:wks:reference-data--SampleType:1.0.0",
+  "id": "namespace:reference-data--RockSampleType:5df96ffb-f9cb-528f-bc06-dcbd657db814",
+  "kind": "osdu:wks:reference-data--RockSampleType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

@@ -3,24 +3,24 @@
 
 [[_TOC_]]
 
-# SampleType [Status: Pending]
-The classification of rock and fluid samples.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleType:1.0.0`
+# RockSampleType [Status: Pending]
+The classification of rock samples.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RockSampleType:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook SampleType.1.0.0.xlsx](../../Proposals/reference-data/SampleType.1.0.0.xlsx)
-* Link to &rarr; [Authoring Schema SampleType.1.0.0.json](../../Authoring/reference-data/SampleType.1.0.0.json)
-* Link to &rarr; [Generated Schema SampleType.1.0.0.json](../../Generated/reference-data/SampleType.1.0.0.json)
-* Link to &rarr; [Example Record SampleType.1.0.0.json](../../Examples/reference-data/SampleType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook RockSampleType.1.0.0.xlsx](../../Proposals/reference-data/RockSampleType.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema RockSampleType.1.0.0.json](../../Authoring/reference-data/RockSampleType.1.0.0.json)
+* Link to &rarr; [Generated Schema RockSampleType.1.0.0.json](../../Generated/reference-data/RockSampleType.1.0.0.json)
+* Link to &rarr; [Example Record RockSampleType.1.0.0.json](../../Examples/reference-data/RockSampleType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## 1. Table of SampleType System Properties (Version 1.0.0)
+## 1. Table of RockSampleType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-SampleType:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--SampleType:5744f048-6778-561d-af88-f9b9403c3c60|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--SampleType:1.0.0|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-RockSampleType:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--RockSampleType:5df96ffb-f9cb-528f-bc06-dcbd657db814|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--RockSampleType:1.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -42,7 +42,7 @@ The classification of rock and fluid samples.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of SampleType Data Properties, Section AbstractCommonResources
+## 2. Table of RockSampleType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +51,7 @@ The classification of rock and fluid samples.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of SampleType Data Properties, Section AbstractReferenceType
+## 3. Table of RockSampleType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -74,7 +74,7 @@ The classification of rock and fluid samples.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of SampleType Data Properties, Section IndividualProperties
+## 4. Table of RockSampleType Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -83,7 +83,7 @@ The classification of rock and fluid samples.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 5. Table of SampleType Data Properties, Section ExtensionProperties
+## 5. Table of RockSampleType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -92,39 +92,20 @@ The classification of rock and fluid samples.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for SampleType.1.0.0
-
-* Status: Authoring
-* Governance: OPEN
-
-
-|`id` with prefix `namespace:reference-data--SampleType:`|Name|NameAlias[].AliasName|ID|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CCHIP|Core Chip|CCHIP|CCHIP|A small piece of core, either taken directly form the core or from the end of the core plug or sidewall core.|CoreChip|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/SampleType.1.0.0.xlsx; commit SHA c2c2f72c.|
-|CORE|Core|CORE|CORE|Standard or conventional cylindrical continuous core, typically stored in 1-metre lengths|Core|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/SampleType.1.0.0.xlsx; commit SHA c2c2f72c.|
-|CSLAB|Core Slab|CSLAB|CSLAB|Core half-moon or slice section cut vertically along the length of the core|CoreSlab|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/SampleType.1.0.0.xlsx; commit SHA c2c2f72c.|
-|CUTT|Cuttings|CUTT|CUTT|Drill cuttings, created from the disintegration of rock by a standard drill bit.|Cuttings|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/SampleType.1.0.0.xlsx; commit SHA c2c2f72c.|
-|PLUG|Core Plug|PLUG|PLUG|Cylindrical small core plug cut from conventional core.  Core plugs are typically 7cm long and 2.5cm wide.|CorePlug|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/SampleType.1.0.0.xlsx; commit SHA c2c2f72c.|
-|SLIDE|Slides|SLIDE|SLIDE|Any part of the core, sidewall core, or cuttings that have been prepared and mounted onto a glass slide for analysis.  Examples include petrology and biostratigraphy.|Slides|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/SampleType.1.0.0.xlsx; commit SHA c2c2f72c.|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# SampleType.1.0.0 Usage
+# RockSampleType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractSample.1.0.0](../abstract/AbstractSample.1.0.0.md) | SampleTypeID | one |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | SampleTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
-# E-R Diagram SampleType
+# E-R Diagram RockSampleType
  
-![SampleType.1.0.0](../_diagrams/reference-data/SampleType.1.0.0.png)
+![RockSampleType.1.0.0](../_diagrams/reference-data/RockSampleType.1.0.0.png)
  
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
