@@ -17,9 +17,10 @@ class LocalRepo(object):
         for item in self.repo.index.diff(None):  # inplace changes, normal edits
             if item.b_path.endswith(extension):
                 result.append(item.b_path)
-        for item in self.repo.index.diff('HEAD'):  # renames
-            if item.b_path.endswith(extension):
-                result.append(item.b_path)
+        if len(self.repo.heads) > 0:  # started from a new, empty repo?
+            for item in self.repo.index.diff('HEAD'):  # renames
+                if item.b_path.endswith(extension):
+                    result.append(item.b_path)
         return result
 
     @staticmethod

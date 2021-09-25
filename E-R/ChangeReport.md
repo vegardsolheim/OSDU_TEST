@@ -122,7 +122,9 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
       [`osdu:wks:AbstractSpatialReference:1.0.0`](./abstract/AbstractSpatialReference.1.0.0.md)
    3. Reference values for EncodingFormatType and SchemaFormatType are delivered in parallel.
    4. For further details and examples, please refer to the [WorkedExamples](../Examples/WorkedExamples/GenericGeometries/README.md)
-5. **Governance Change** for `EncodingFormatType`, `SchemaFormatType` <br>
+5. **Governance Change** for `EncodingFormatType`, `SchemaFormatType` `AliasNameTypeClass` <br>
    New reference values have been added to support generic geometries and images.
    1. [`osdu:wks:reference-data--EncodingFormatType:1.0.0`](./reference-data/EncodingFormatType.1.0.0.md) changed from LOCAL to OPEN. 
    2. [`osdu:wks:reference-data--SchemaFormatType:1.0.0`](./reference-data/SchemaFormatType.1.0.0.md) changed from LOCAL to OPEN.
+   3. [`osdu:wks:reference-data--AliasNameTypeClass:1.0.0`](./reference-data/AliasNameTypeClass.1.0.0.md) changed from LOCAL to OPEN 
+      to match the governance model for the related types being merged into `ANT_ANTC_OT_SO.json` manifest (reference values).
