@@ -751,7 +751,7 @@
         "NameAlias": [
           {
             "AliasName": "X70",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Inductry:"
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Industry:"
           },
           {
             "AliasName": "X80",
@@ -768,7 +768,7 @@
         ],
         "Description": "'L485' Required Grade for tubing Component - as defined from international industry members",
         "Code": "L485",
-        "Source": "Workbook Published/TubularComponentGrade.1.0.0.xlsx; commit SHA 633c18d7."
+        "Source": "Workbook Published/TubularComponentGrade.1.0.0.xlsx; commit SHA 0ba94b9d."
       }
     },
     {

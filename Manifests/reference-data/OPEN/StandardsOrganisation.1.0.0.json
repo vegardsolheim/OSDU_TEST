@@ -366,16 +366,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:"
           }
         ],
-        "Description": "Baker Hughes Inteq",
+        "Description": "Baker Hughes Inteq. Company code used by PWLS 3.0 Logs.",
         "Code": "BakerHughesInteq",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerAtlas",
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerAtlas%28formerlyDresserAtlas%29",
       "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
       "acl": {
         "owners": [
@@ -407,16 +407,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:"
           }
         ],
-        "Description": "Baker Atlas (formerly Dresser Atlas)",
-        "Code": "BakerAtlas",
+        "Description": "Baker Atlas (formerly Dresser Atlas). Company code used by PWLS 3.0 Logs.",
+        "Code": "BakerAtlas(formerlyDresserAtlas)",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Halliburton",
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:HalliburtonLogging",
       "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
       "acl": {
         "owners": [
@@ -443,12 +443,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:"
           }
         ],
-        "Description": "Halliburton Logging",
-        "Code": "Halliburton",
+        "Description": "Halliburton Logging. Company code used by PWLS 3.0 Logs.",
+        "Code": "HalliburtonLogging",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
       }
     },
     {
@@ -508,12 +508,127 @@
       },
       "data": {
         "Name": "Schlumberger:LIS",
-        "Description": "Schlumberger LIS Log Information Standard (1979)",
+        "Description": "Schlumberger LIS Log Information Standard (1979). Company code used by PWLS 3.0 Logs.",
         "Code": "Schlumberger:LIS",
         "AttributionAuthority": "Schlumberger",
         "AttributionPublication": "http://w3.energistics.org/LIS/lis-79.pdf",
         "AttributionRevision": "1986",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISCWSA",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Industry Steering Committee on Wellbore Survey Accuracy",
+        "Description": "Industry Steering Committee on Wellbore Survey Accuracy (ISCWSA) produces, maintains, and publishes standards for the industry, promoting a collaborative understanding of issues associated with wellbore surveying.",
+        "Code": "ISCWSA",
+        "AttributionAuthority": "ISCWSA",
+        "AttributionPublication": "https://www.iscwsa.net",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:NumarMRILogging",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Numar MRI Logging",
+        "Description": "Numar MRI Logging, code used by PWLS 3.0 Logs.",
+        "Code": "NumarMRILogging",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PWLS",
+        "AttributionRevision": "V3.0",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Pason",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pason",
+        "Description": "Pason, code used by PWLS 3.0 Logs.",
+        "Code": "Pason",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PWLS",
+        "AttributionRevision": "V3.0",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BP",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BP",
+        "Description": "BP, code used by PWLS 3.0 Logs.",
+        "Code": "BP",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PWLS",
+        "AttributionRevision": "V3.0",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
       }
     },
     {
