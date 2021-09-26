@@ -112,6 +112,33 @@
         "AttributionPublication": "https://en.wikipedia.org/wiki/Heliport",
         "Source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 52aa3710."
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FacilityType:Storage",
+      "kind": "osdu:wks:reference-data--FacilityType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Storage",
+        "Description": "A facility to store artefacts, e.g. rock samples from cores or outcrops. ",
+        "Code": "Storage",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 1561ebbe."
+      }
     }
   ]
 }
