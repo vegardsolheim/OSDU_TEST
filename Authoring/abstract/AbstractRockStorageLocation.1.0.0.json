@@ -3,11 +3,27 @@
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractRockStorageLocation.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractRockStorageLocation",
-  "description": "Enter a meaningful description for AbstractRockStorageLocation.",
+  "description": "A record about the rock sample storage location, where (facility), by whom (organisation), when(date) and how (description).",
   "type": "object",
   "properties": {
-    "RockStorageLocationID": {
-      "type": "string"
+    "StorageLocationDesc": {
+      "type": "string",
+      "description": "The name of the location where the material sample is stored. It can be stored in more than one location over time."
+    },
+    "StorageDate": {
+      "type": "string",
+      "description": "The date the material arrived at the storage location.",
+      "format": "date-time"
+    },
+    "StorageFacilityID": {
+      "type": "string",
+      "description": "Identifies the warehouse in which the material is stored.",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-RockStorageFacility:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    },
+    "StorageOrganisationID": {
+      "type": "string",
+      "description": "Identifies the organisation with which the material is stored.",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     }
   }
 }
