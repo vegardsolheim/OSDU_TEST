@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # AbstractRockStorageLocation [Status: Pending]
-Enter a meaningful description for AbstractRockStorageLocation.
+A record about the rock sample storage location, where (facility), by whom (organisation), when(date) and how (description).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractRockStorageLocation:1.0.0`
 * Link to &rarr; [Proposal workbook AbstractRockStorageLocation.1.0.0.xlsx](../../Proposals/abstract/AbstractRockStorageLocation.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractRockStorageLocation.1.0.0.json](../../Authoring/abstract/AbstractRockStorageLocation.1.0.0.json)
@@ -16,7 +16,10 @@ Enter a meaningful description for AbstractRockStorageLocation.
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|RockStorageLocationID| |string|optional|Rock Storage Location Id|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|StorageLocationDesc| |string|optional|Storage Location Desc|The name of the location where the material sample is stored. It can be stored in more than one location over time.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|StorageDate| |string|optional|Storage Date|The date the material arrived at the storage location.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|StorageFacilityID| |string|optional|Storage Facility Id|Identifies the warehouse in which the material is stored.|<code>^[\w\-\.]+:master-data\-\-RockStorageFacility:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|StorageOrganisationID &rarr; [Organisation](../master-data/Organisation.1.0.0.md)| |string|optional|Storage Organisation Id|Identifies the organisation with which the material is stored.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

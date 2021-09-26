@@ -113,6 +113,7 @@
 |&rarr; [`osdu:wks:master-data--Play:1.0.0`](../master-data/Play.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Prospect:1.0.0`](../master-data/Prospect.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--RockSample:1.0.0`](../master-data/RockSample.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:master-data--RockStorageFacility:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Sample:1.0.0`](../master-data/Sample.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--SampleStorageFacility:1.0.0`](../master-data/SampleStorageFacility.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0`](../master-data/Seismic2DInterpretationSet.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
@@ -468,7 +469,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 24**
+**Number of new Schemas: 25**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -483,6 +484,7 @@
 |&rarr; [`osdu:wks:master-data--CoreSample:1.0.0`](../master-data/CoreSample.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--FluidSample:1.0.0`](../master-data/FluidSample.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--RockSample:1.0.0`](../master-data/RockSample.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:master-data--RockStorageFacility:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Sample:1.0.0`](../master-data/Sample.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--SampleStorageFacility:1.0.0`](../master-data/SampleStorageFacility.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--CoreAnalysisType:1.0.0`](../reference-data/CoreAnalysisType.1.0.0.md)|**New schema**|DEVELOPMENT|-|

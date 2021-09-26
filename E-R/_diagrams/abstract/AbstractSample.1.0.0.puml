@@ -165,6 +165,11 @@ abstract class "AbstractSample" <<abstract>>
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
    abstract class "AbstractRockStorageLocation" <<abstract>>
    "Core" *-- "*" "AbstractRockStorageLocation" : "CoreStorageLocations[]"
+   class "RockStorageFacility" <<master-data>>
+   "AbstractRockStorageLocation" --> "1" "RockStorageFacility" : "StorageFacilityID"
+   "RockStorageFacility" *-- "1" "AbstractMaster" : "allOf"
+   "RockStorageFacility" *-- "1" "AbstractFacility" : "allOf"
+   "AbstractRockStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
    class "RockSample" <<master-data>>
    "AbstractSample" --> "1" "RockSample" : "ParentSampleID"
    "RockSample" *-- "1" "AbstractMaster" : "allOf"

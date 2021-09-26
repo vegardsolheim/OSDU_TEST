@@ -100,12 +100,11 @@ class "RockSample" <<master-data>>
    abstract class "AbstractFeatureCollection" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
    abstract class "AbstractRockStorageLocation" <<abstract>>
-   "RockSample" *-- "1" "AbstractMaster" : "allOf"
-   class "Wellbore" <<master-data>>
-   "RockSample" --> "1" "Wellbore" : "WellboreID"
-   "Wellbore" *-- "1" "AbstractMaster" : "allOf"
+   class "RockStorageFacility" <<master-data>>
+   "AbstractRockStorageLocation" --> "1" "RockStorageFacility" : "StorageFacilityID"
+   "RockStorageFacility" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractFacility" <<abstract>>
-   "Wellbore" *-- "1" "AbstractFacility" : "allOf"
+   "RockStorageFacility" *-- "1" "AbstractFacility" : "allOf"
    abstract class "AbstractFacilityOperator" <<abstract>>
    "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperators[]"
    "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
@@ -122,6 +121,12 @@ class "RockSample" <<master-data>>
    abstract class "AbstractFacilitySpecification" <<abstract>>
    "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications[]"
    "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
+   "AbstractRockStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
+   "RockSample" *-- "1" "AbstractMaster" : "allOf"
+   class "Wellbore" <<master-data>>
+   "RockSample" --> "1" "Wellbore" : "WellboreID"
+   "Wellbore" *-- "1" "AbstractMaster" : "allOf"
+   "Wellbore" *-- "1" "AbstractFacility" : "allOf"
    class "Well" <<master-data>>
    "Wellbore" --> "1" "Well" : "WellID"
    "Well" *-- "1" "AbstractMaster" : "allOf"

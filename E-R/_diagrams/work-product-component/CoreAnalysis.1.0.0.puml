@@ -173,6 +173,11 @@ class "CoreAnalysis" <<work-product-component>>
    "Core" --> "1" "Wellbore" : "WellboreID"
    abstract class "AbstractRockStorageLocation" <<abstract>>
    "Core" *-- "*" "AbstractRockStorageLocation" : "CoreStorageLocations[]"
+   class "RockStorageFacility" <<master-data>>
+   "AbstractRockStorageLocation" --> "1" "RockStorageFacility" : "StorageFacilityID"
+   "RockStorageFacility" *-- "1" "AbstractMaster" : "allOf"
+   "RockStorageFacility" *-- "1" "AbstractFacility" : "allOf"
+   "AbstractRockStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
    "RockSample" --> "1" "RockSample" : "ParentSampleID"
    "RockSample" *-- "*" "AbstractAliasNames" : "SampleAliases[]"
    "RockSample" --> "1" "UnitOfMeasure" : "DepthUOM"

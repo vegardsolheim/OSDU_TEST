@@ -235,7 +235,7 @@
     "SampleQualityDescription": "Example Sample Quality Description",
     "SampleReferenceNum": "Example Sample Reference Num",
     "SampleNo": "Example Sample Number",
-    "SampleTypeID": "namespace:reference-data--RockSampleType:SomeUniqueRockSampleTypeID:",
+    "SampleTypeID": "namespace:reference-data--RockSampleType:CORE:",
     "DataSource": "Example Data Source",
     "DesignatedSource": "Example DesignatedSource",
     "StoredEquipmentID": "Example Stored Equipment ID",

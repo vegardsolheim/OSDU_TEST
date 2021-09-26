@@ -75,6 +75,7 @@
   "osdu:wks:master-data--RockSample:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--RockSampleShell:0.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--RockStorageFacility:0.0.0": "DEVELOPMENT",
+  "osdu:wks:master-data--RockStorageFacility:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--Sample:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--SampleStorageFacility:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0": "DEVELOPMENT",

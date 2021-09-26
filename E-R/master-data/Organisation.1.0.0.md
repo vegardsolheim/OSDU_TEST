@@ -136,6 +136,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Operator | one |
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Contractors[].ContractorOrganisationID | many (as array) |
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Personnel[].CompanyOrganisationID | many (as array) |
+| Referred to by | [AbstractRockStorageLocation.1.0.0](../abstract/AbstractRockStorageLocation.1.0.0.md) | StorageOrganisationID | one |
 | Referred to by | [AbstractSample.1.0.0](../abstract/AbstractSample.1.0.0.md) | CollectedByOrganisationID | one |
 | Referred to by | [AbstractSample.1.0.0](../abstract/AbstractSample.1.0.0.md) | CollectedForOrganisationID | one |
 | Referred to by | [Agreement.1.0.0](Agreement.1.0.0.md) | Counterparties[] | many (as array) |

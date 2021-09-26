@@ -87,6 +87,7 @@
 * [Play.1.0.0](master-data/Play.1.0.0.md)
 * [Prospect.1.0.0](master-data/Prospect.1.0.0.md)
 * [RockSample.1.0.0](master-data/RockSample.1.0.0.md)
+* [RockStorageFacility.1.0.0](master-data/RockStorageFacility.1.0.0.md)
 * [Sample.1.0.0](master-data/Sample.1.0.0.md)
 * [SampleStorageFacility.1.0.0](master-data/SampleStorageFacility.1.0.0.md)
 * [Seismic2DInterpretationSet.1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)
