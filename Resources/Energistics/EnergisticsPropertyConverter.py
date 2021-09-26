@@ -55,6 +55,7 @@ class Constants(object):
     RAW_E_UOM = 'EnergisticsUoM.json'
     POSC = 'Energistics.POSC'
     OPEN_SPIRIT = 'Energistics.OpenSpirit'
+    OPEN_SPIRIT_JSON = 'OpenSpirit.json'
     EPSG = 'Energistics.EPSG'
     RP66_V1 = 'Energistics.RP66_V1'
     RP66_V2 = 'Energistics.RP66_V2'
@@ -71,6 +72,7 @@ class Constants(object):
                      'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1'
                      }
     SUCCESS = 'Reference value workbook {} was created successfully.'
+    XLS_ERROR = 'Error: no permission to write {} - file opened in Excel?'
 
 
 class GeneratorOptions(object):
@@ -109,27 +111,45 @@ class GeneratorOptions(object):
 
 class LisSymbolMapBuilder(object):
     EPS = 1e-15
+    STANDARD_FORM = 'Standard Form'
 
     def __init__(self):
         self.lis_dictionary = {}
         path = os.path.join(Utility.get_current_root(), 'EnergisticsMappings', 'OSDU', 'LIS-Units-OSDD.csv')
         self.__build_dictionary(path)
+        self.summary = []
         self.units = self.__load_energistcs_catalog()
+        self.other_maps = UnitOfMeasureAliasMappings(
+            sources=['EPSG.json', Constants.OPEN_SPIRIT_JSON, 'POSC.json', 'RP66_V1.json', 'RP66_V2.json'],
+            def_organizations=[Constants.EPSG, Constants.OPEN_SPIRIT, Constants.POSC, Constants.RP66_V1,
+                               Constants.RP66_V2]
+        )
         self.mappings = self.__create_mappings()
         map_path = path.replace('.csv', '-Map.json')
         Utility.save_json(self.mappings, map_path)
+        self.__save_summary()
 
     def __create_mappings(self) -> dict:
         mappings = {}
         for key, value in self.lis_dictionary.items():
-            std = value.get('Standard Form')
+            std = value.get(LisSymbolMapBuilder.STANDARD_FORM)
             if std is not None:
                 if std in self.units:
-                    match = self.__compare_lis_to_energistics(value, self.units[std])
-                    state = 'identical' if match else 'corrected'
-                    mappings[key] = {'mapsFrom': key, 'mapsTo': std, 'state': state}
+                    mappings[key] = self.__compare_to_energistics(key, std, value)
+                elif std in self.other_maps.look_up:
+                    other = self.other_maps.look_up[std]
+                    if isinstance(other, str):
+                        mappings[key] = self.__compare_to_energistics(key, other, value)
+                    elif isinstance(other, list):
+                        attempts = [self.__compare_to_energistics(key, one, value) for one in other]
+                        for attempt in attempts:
+                            if attempt['state'] == 'identical':
+                                mappings[key] = attempt  # let the goo one survive
+                        if key not in mappings:
+                            mappings[key] = attempts[0]  # if no good mapping was found, assign at least one
                 else:
                     mappings[key] = {'mapsFrom': key, 'mapsTo': '', 'state': 'unsupported'}
+                self.__add_summary_record(key, value, mappings[key])
         return {'unitMappingSet': {'@version': '1.0',
                                    'title': 'Mapping from the legacy namespace LIS in '
                                             'Schlumberger Oilfield Services Data Dictionary (OSDD) to '
@@ -148,20 +168,32 @@ class LisSymbolMapBuilder(object):
                                    'unitMap': mappings
                                    }}
 
+    def __compare_to_energistics(self, key: str, std: str, value: dict) -> dict:
+        match = self.__compare_lis_to_energistics(value, self.units[std])
+        state = 'identical' if match else 'corrected'
+        return {'mapsFrom': key, 'mapsTo': std, 'state': state}
+
     @staticmethod
     def __compare_lis_to_energistics(lis: dict, e_uom: dict) -> bool:
         sc = lis.get('Scale')
         of = lis.get('Offset')
+        e_sc, e_of = LisSymbolMapBuilder.__energistics_scale_offset(e_uom)
+        if sc is not None and of is not None:
+            if of == 0:
+                return Utility.almost_equal(sc, e_sc, LisSymbolMapBuilder.EPS)
+            else:
+                return Utility.almost_equal(of, e_of, LisSymbolMapBuilder.EPS) and \
+                       Utility.almost_equal(sc, e_sc, LisSymbolMapBuilder.EPS)
+        return False
+
+    @staticmethod
+    def __energistics_scale_offset(e_uom: dict) -> Tuple[float, float]:
         a_c = Unit.get_number(e_uom, 'A')
         b_c = Unit.get_number(e_uom, 'B')
         c_c = Unit.get_number(e_uom, 'C')
-        if sc is not None and of is not None:
-            if of == 0:
-                return Utility.almost_equal(sc, b_c / c_c, LisSymbolMapBuilder.EPS)
-            else:
-                return Utility.almost_equal(of, -a_c / b_c, LisSymbolMapBuilder.EPS) and \
-                       Utility.almost_equal(sc, b_c / c_c, LisSymbolMapBuilder.EPS)
-        return False
+        sc = b_c / c_c
+        of = -a_c / b_c
+        return sc, of
 
     @staticmethod
     def __load_energistcs_catalog():
@@ -192,6 +224,41 @@ class LisSymbolMapBuilder(object):
             else:
                 headers = record.split(',')
 
+    def __add_summary_record(self, key: str, value: dict, mapping: dict):
+        maps_to = mapping.get('mapsTo', '')
+        if maps_to in self.units:
+            e_sc, e_of = self.__energistics_scale_offset(self.units[maps_to])
+        else:
+            e_sc = ''
+            e_of = ''
+        self.summary.append({'Key': key,
+                             'Dimension': value.get('Dimension', ''),
+                             'Name': value.get('Name', ''),
+                             LisSymbolMapBuilder.STANDARD_FORM: value.get(LisSymbolMapBuilder.STANDARD_FORM, ''),
+                             'Scale': value.get('Scale', ''),
+                             'Offset': value.get('Offset,', ''),
+                             'Energistics': maps_to,
+                             'Mapping State': mapping.get('state', ''),
+                             'Energistics Scale': e_sc,
+                             'Energistics Offset': e_of
+                             })
+
+    def __save_summary(self):
+        xls_path = os.path.join(Utility.get_current_root(), 'EnergisticsMappings', 'OSDU', 'LIS-Units-OSDD.xlsx')
+        wb = openpyxl.Workbook()
+        ws = wb.create_sheet('Legacy Unit Symbol Mapping', 0)
+        for i, record in enumerate(self.summary):
+            if i == 0:
+                for c, header in enumerate(record.keys()):
+                    ws.cell(i + 1, c + 1, header)
+            for c, value in enumerate(record.values()):
+                ws.cell(i + 2, c + 1, value)
+        if wb is not None:
+            try:
+                wb.save(xls_path)
+            except PermissionError:
+                print(Constants.XLS_ERROR.format(xls_path))
+
 
 class LogCurvesConverter(object):
     LOGS_XLSX = 'PWLS v3.0 Logs.xlsx'
@@ -208,7 +275,7 @@ class LogCurvesConverter(object):
     CODE = 'Code'
     SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
     DATE = '2021-02-25T12:00:00Z'
-    WARN = 'Error: no permission to write {} - file opened in Excel?'
+    WARN = Constants.XLS_ERROR
 
     def __init__(self):
         self.wb = None
@@ -306,7 +373,7 @@ class EnergisticsPropertyConverter(object):
     UNIT_QUANTITY = 'UnitQuantity'
     SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
     DATE = '2021-02-25T12:00:00Z'
-    WARN = 'Error: no permission to write {} - file opened in Excel?'
+    WARN = Constants.XLS_ERROR
     NON_DIM = ['address', 'code', 'type', 'count', 'data mask', 'description',
                'formula', 'geometry', 'grade', 'identifier', 'flag', 'explicit index', 'name', 'ordinal number',
                'direction', 'remarks', 'response equation', 'source']
@@ -741,7 +808,7 @@ class AliasMap(object):
 class UnitQuantityAliasMappings(object):
     def __init__(self):
         self.alias_dict = {}
-        sources = ['OpenSpirit.json', 'POSC_QuantityClass.json', 'POSC_UnitDictionary.json']
+        sources = [Constants.OPEN_SPIRIT_JSON, 'POSC_QuantityClass.json', 'POSC_UnitDictionary.json']
         def_organizations = [Constants.OPEN_SPIRIT, Constants.POSC, Constants.POSC]
         for i, source in enumerate(sources):
             fn = os.path.join(Constants.ENERGISTICS_ROOT, 'EnergisticsMappings', 'UQ-Mappings', source)
@@ -763,11 +830,14 @@ class UnitQuantityAliasMappings(object):
 
 
 class UnitOfMeasureAliasMappings(object):
-    def __init__(self):
+    def __init__(self, sources=None, def_organizations=None):
+        if sources is None:
+            sources = ['EPSG.json', Constants.OPEN_SPIRIT_JSON, 'POSC.json', 'RP66_V1.json', 'RP66_V2.json']
+        if def_organizations is None:
+            def_organizations = [Constants.EPSG, Constants.OPEN_SPIRIT, Constants.POSC,
+                                 Constants.RP66_V1, Constants.RP66_V2]
         self.alias_dict = {}
-        sources = ['EPSG.json', 'OpenSpirit.json', 'POSC.json', 'RP66_V1.json', 'RP66_V2.json']
-        def_organizations = [Constants.EPSG, Constants.OPEN_SPIRIT, Constants.POSC,
-                             Constants.RP66_V1, Constants.RP66_V2]
+        self.look_up = {}
         for i, source in enumerate(sources):
             fn = os.path.join(Constants.ENERGISTICS_ROOT, 'EnergisticsMappings', 'UoM-Mappings', source)
             mapping_jsn = Utility.load_json(fn)
@@ -777,6 +847,7 @@ class UnitOfMeasureAliasMappings(object):
                 src = mapping.get('mapsFrom', '')
                 state = mapping.get('state', '')
                 if state == 'identical' and len(target) > 0 and len(src) > 0:
+                    self.__merge_look_op(src, target)
                     aliases = self.alias_dict.get(target, [])
                     alias = AliasMap(src, def_org, 'IndustryCode')
                     if alias not in aliases:
@@ -794,6 +865,17 @@ class UnitOfMeasureAliasMappings(object):
                 aliases.append(alias)
                 n_aliases = sorted(aliases, key=attrgetter('a_t', 'def_org', 'src'))
                 self.alias_dict[target] = n_aliases
+
+    def __merge_look_op(self, src: str, target: str):
+        if src not in self.look_up:
+            self.look_up[src] = target
+        else:
+            existing_target = self.look_up[src]
+            if isinstance(existing_target, list):
+                if target not in existing_target:
+                    existing_target.append(target)
+            elif isinstance(existing_target, str) and existing_target != target:
+                self.look_up[src] = [existing_target, target]
 
     def get_alias_properties(self, key: str) -> Tuple[Union[str, None], Union[str, None], Union[str, None]]:
         return AliasMap.get_alias_properties_from_dict(self.alias_dict, key)

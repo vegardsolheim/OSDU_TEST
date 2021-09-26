@@ -42,8 +42,8 @@
       },
       "% LS": {
         "mapsFrom": "% LS",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "%[vol]",
+        "state": "identical"
       },
       "%/CM": {
         "mapsFrom": "%/CM",
@@ -57,18 +57,18 @@
       },
       "%DOL": {
         "mapsFrom": "%DOL",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "%[vol]",
+        "state": "identical"
       },
       "%LIM": {
         "mapsFrom": "%LIM",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "%[vol]",
+        "state": "identical"
       },
       "%SAN": {
         "mapsFrom": "%SAN",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "%[vol]",
+        "state": "identical"
       },
       ".1IN": {
         "mapsFrom": ".1IN",
@@ -337,8 +337,8 @@
       },
       "BTU": {
         "mapsFrom": "BTU",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "Btu[IT]",
+        "state": "identical"
       },
       "C/C3": {
         "mapsFrom": "C/C3",
@@ -372,8 +372,8 @@
       },
       "CAL": {
         "mapsFrom": "CAL",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "cal[IT]",
+        "state": "identical"
       },
       "CC": {
         "mapsFrom": "CC",
@@ -552,18 +552,18 @@
       },
       "DC/F": {
         "mapsFrom": "DC/F",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "deltaC/ft",
+        "state": "identical"
       },
       "DC/K": {
         "mapsFrom": "DC/K",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "deltaC/km",
+        "state": "identical"
       },
       "DC/M": {
         "mapsFrom": "DC/M",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "deltaC/m",
+        "state": "identical"
       },
       "DCHM": {
         "mapsFrom": "DCHM",
@@ -572,18 +572,18 @@
       },
       "DCPH": {
         "mapsFrom": "DCPH",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "deltaC/h",
+        "state": "identical"
       },
       "DCPM": {
         "mapsFrom": "DCPM",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "deltaC/min",
+        "state": "identical"
       },
       "DCPS": {
         "mapsFrom": "DCPS",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "deltaC/s",
+        "state": "identical"
       },
       "DECN": {
         "mapsFrom": "DECN",
@@ -632,18 +632,18 @@
       },
       "DFPH": {
         "mapsFrom": "DFPH",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "deltaF/h",
+        "state": "identical"
       },
       "DFPM": {
         "mapsFrom": "DFPM",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "deltaF/min",
+        "state": "identical"
       },
       "DFPS": {
         "mapsFrom": "DFPS",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "deltaF/s",
+        "state": "identical"
       },
       "DG": {
         "mapsFrom": "DG",
@@ -657,8 +657,8 @@
       },
       "DGFM": {
         "mapsFrom": "DGFM",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "deltaF/m",
+        "state": "identical"
       },
       "DIM": {
         "mapsFrom": "DIM",
@@ -667,8 +667,8 @@
       },
       "DK/M": {
         "mapsFrom": "DK/M",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "deltaK/m",
+        "state": "identical"
       },
       "DM": {
         "mapsFrom": "DM",
@@ -912,8 +912,8 @@
       },
       "GAL": {
         "mapsFrom": "GAL",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "gal[US]",
+        "state": "corrected"
       },
       "GAMA": {
         "mapsFrom": "GAMA",
@@ -1127,8 +1127,8 @@
       },
       "JSMC": {
         "mapsFrom": "JSMC",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "J/(s.m2.deltaC)",
+        "state": "identical"
       },
       "K": {
         "mapsFrom": "K",
@@ -2482,8 +2482,8 @@
       },
       "PU": {
         "mapsFrom": "PU",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "%[vol]",
+        "state": "identical"
       },
       "PU/F": {
         "mapsFrom": "PU/F",
@@ -2542,8 +2542,8 @@
       },
       "REV": {
         "mapsFrom": "REV",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "rev",
+        "state": "identical"
       },
       "RKPA": {
         "mapsFrom": "RKPA",
@@ -2722,8 +2722,8 @@
       },
       "STON": {
         "mapsFrom": "STON",
-        "mapsTo": "",
-        "state": "unsupported"
+        "mapsTo": "ton[US]",
+        "state": "identical"
       },
       "T": {
         "mapsFrom": "T",
