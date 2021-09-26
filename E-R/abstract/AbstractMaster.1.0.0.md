@@ -72,6 +72,7 @@ Properties shared with all master-data schema instances.
 | Included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | allOf | one |
 | Included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | allOf | one |
 | Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | allOf | one |
+| Included by | [RockStorageFacility.1.0.0](../master-data/RockStorageFacility.1.0.0.md) | allOf | one |
 | Included by | [Sample.1.0.0](../master-data/Sample.1.0.0.md) | allOf | one |
 | Included by | [SampleStorageFacility.1.0.0](../master-data/SampleStorageFacility.1.0.0.md) | allOf | one |
 | Included by | [Seismic2DInterpretationSet.1.0.0](../master-data/Seismic2DInterpretationSet.1.0.0.md) | allOf | one |

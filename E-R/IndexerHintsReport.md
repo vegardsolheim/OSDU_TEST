@@ -128,6 +128,13 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--RockSample:1.0.0](master-data/RockSample.1.0.0.md)|data.SampleAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--RockSample:1.0.0](master-data/RockSample.1.0.0.md)|data.SampleStorageLocations[]|flattened|-|
 |&rarr; [osdu:wks:master-data--RockSample:1.0.0](master-data/RockSample.1.0.0.md)|data.SampleRemarks[]|flattened|-|
+|&rarr; [osdu:wks:master-data--RockStorageFacility:1.0.0](master-data/RockStorageFacility.1.0.0.md)|data.NameAliases[]|flattened|-|
+|&rarr; [osdu:wks:master-data--RockStorageFacility:1.0.0](master-data/RockStorageFacility.1.0.0.md)|data.GeoContexts[]|flattened|-|
+|&rarr; [osdu:wks:master-data--RockStorageFacility:1.0.0](master-data/RockStorageFacility.1.0.0.md)|data.FacilityOperators[]|nested|-|
+|&rarr; [osdu:wks:master-data--RockStorageFacility:1.0.0](master-data/RockStorageFacility.1.0.0.md)|data.FacilityNameAliases[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--RockStorageFacility:1.0.0](master-data/RockStorageFacility.1.0.0.md)|data.FacilityStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--RockStorageFacility:1.0.0](master-data/RockStorageFacility.1.0.0.md)|data.FacilityEvents[]|flattened|-|
+|&rarr; [osdu:wks:master-data--RockStorageFacility:1.0.0](master-data/RockStorageFacility.1.0.0.md)|data.FacilitySpecifications[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Sample:1.0.0](master-data/Sample.1.0.0.md)|data.NameAliases[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Sample:1.0.0](master-data/Sample.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--SampleStorageFacility:1.0.0](master-data/SampleStorageFacility.1.0.0.md)|data.NameAliases[]|flattened|-|
