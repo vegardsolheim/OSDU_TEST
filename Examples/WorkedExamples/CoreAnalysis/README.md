@@ -1,6 +1,18 @@
 [[_TOC_]]
 
-# Core and Core Analysis
+# 2021-09-27
+![E-R Status 2021-09-27](_Illustrations/e-r-2021-09-27.png)
+* [master-data--Core](../../../E-R/master-data/Core.1.0.0.md)
+* [master-data--RockSample](../../../E-R/master-data/RockSample.1.0.0.md)
+* [master-data--RockStorageFacility](../../../E-R/master-data/RockStorageFacility.1.0.0.md)
+
+* [reference-data--CoreType](../../../E-R/reference-data/CoreType.1.0.0.md)
+* [reference-data--CorePreservationType](../../../E-R/reference-data/CorePreservationType.1.0.0.md)
+* [reference-data--CoringFluidType](../../../E-R/reference-data/CoringFluidType.1.0.0.md)
+* [reference-data--RockSampleType](../../../E-R/reference-data/RockSampleType.1.0.0.md)
+
+
+# Core and Core Analysis (not updated)
 This section contains worked examples for the Core Analysis model. 
 The [presentation](_Illustrations/OSDU_Ingestion.pptx) sketches the ingestion 
 and curation process.
