@@ -100,6 +100,9 @@
           "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
         },
         {
+          "$ref": "../abstract/AbstractInterpretation.1.0.0.json"
+        },
+        {
           "type": "object",
           "properties": {
             "FaultThrowDescriptions": {
@@ -139,9 +142,9 @@
                 }
               }
             },
-            "FaultIsListric": {
+            "IsListric": {
               "type": "boolean",
-              "title": "FaultIsListric",
+              "title": "IsListric",
               "description": "Specifies whether the fault is considered listric"
             },
             "MaximumFaultThrowValue": {
@@ -150,16 +153,36 @@
               "description": "Indicates the maximum current fault throw value",
               "x-osdu-frame-of-reference": "UOM:length"
             },
-            "MeanAzimuth": {
-              "type": "number",
-              "title": "MeanAzimuth",
-              "description": "indicates the mean azimuth value of the fault plane",
-              "x-osdu-frame-of-reference": "UOM:plane angle"
+            "RepresentativeDipDirection": {
+              "type": "object",
+              "title": "RepresentativeDipDirection",
+              "description": "Indicates the representative azimuth value of the fault plane",
+              "properties": {
+                "Value": {
+                  "type": "number",
+                  "title": "Value",
+                  "description": "The azimuth value",
+                  "x-osdu-frame-of-reference": "UOM:plane angle"
+                },
+                "NorthKind": {
+                  "type": "string",
+                  "title": "North Kind",
+                  "description": "The kind of north which is used as a reference for the azimuth value",
+                  "format": "uri-reference",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AzimuthReferenceType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                  "x-osdu-relationship": [
+                    {
+                      "GroupType": "reference-data",
+                      "EntityType": "AzimuthReferenceType"
+                    }
+                  ]
+                }
+              }
             },
-            "MeanDip": {
+            "RepresentativeDipAngle": {
               "type": "number",
-              "title": "MeanDip",
-              "description": "indicates the mean dip value of the fault plane",
+              "title": "RepresentativeDipAngle",
+              "description": "Indicates the representative dip angle value of the fault plane",
               "x-osdu-frame-of-reference": "UOM:plane angle"
             },
             "OlderPossibleAge": {
@@ -211,6 +234,11 @@
                   "EntityType": "FeatureType"
                 }
               ]
+            },
+            "IsSealed": {
+              "type": "boolean",
+              "title": "Is Sealed",
+              "description": "Specifies whether the fault is considered sealed"
             }
           },
           "title": "IndividualProperties"

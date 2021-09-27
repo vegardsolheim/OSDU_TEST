@@ -255,7 +255,8 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "InterpretationID": "namespace:work-product-component--StratigraphicUnitInterpretation:StratigraphicUnitInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "InterpretationID": "namespace:work-product-component--FaultInterpretation:FaultInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "InterpretationName": "My Interpretation",
     "TimeSeries": {
       "TimeIndex": 3,
       "TimeSeriesID": "namespace:work-product-component--TimeSeries:85348741-3433-406B-9189-22B298C3E2D2:"

@@ -150,10 +150,43 @@
               ],
               "items": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:(work-product-component\\-\\-FaultInterpretation|work-product-component\\-\\-EarthModelInterpretation|work-product-component\\-\\-GeobodyBoundaryInterpretation|work-product-component\\-\\-GeobodyInterpretation|work-product-component\\-\\-HorizonInterpretation|work-product-component\\-\\-RockFluidOrganizationInterpretation|work-product-component\\-\\-RockFluidUnitInterpretation|work-product-component\\-\\-StratigraphicUnitInterpretation|work-product-component\\-\\-StructuralOrganizationInterpretation):[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "x-osdu-relationship": [
                   {
-                    "GroupType": "work-product-component"
+                    "GroupType": "work-product-component",
+                    "EntityType": "FaultInterpretation"
+                  },
+                  {
+                    "GroupType": "work-product-component",
+                    "EntityType": "EarthModelInterpretation"
+                  },
+                  {
+                    "GroupType": "work-product-component",
+                    "EntityType": "GeobodyBoundaryInterpretation"
+                  },
+                  {
+                    "GroupType": "work-product-component",
+                    "EntityType": "GeobodyInterpretation"
+                  },
+                  {
+                    "GroupType": "work-product-component",
+                    "EntityType": "HorizonInterpretation"
+                  },
+                  {
+                    "GroupType": "work-product-component",
+                    "EntityType": "RockFluidOrganizationInterpretation"
+                  },
+                  {
+                    "GroupType": "work-product-component",
+                    "EntityType": "RockFluidUnitInterpretation"
+                  },
+                  {
+                    "GroupType": "work-product-component",
+                    "EntityType": "StratigraphicUnitInterpretation"
+                  },
+                  {
+                    "GroupType": "work-product-component",
+                    "EntityType": "StructuralOrganizationInterpretation"
                   }
                 ]
               }

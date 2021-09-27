@@ -31,12 +31,17 @@
     "FeatureID": {
       "type": "string",
       "title": "FeatureID",
-      "description": "Reference to the Feature the Interpretation refers to. The actual type of the target is specified in the specialisation, i.e. the type, which includes this schema fragment."
+      "description": "Reference to the Feature the Interpretation refers to. The actual type of the target is specified in the specialisation, i.e. the type, which includes this schema fragment.",
+      "pattern": "^[\\w\\-\\.]+:(work-product-component\\-\\-LocalBoundaryFeature|work-product-component\\-\\-LocalModelFeature|work-product-component\\-\\-LocalRockVolumeFeature):[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
     "FeatureName": {
       "type": "string",
       "title": "FeatureName",
-      "description": "Name of the feature the Interpretation refers to"
+      "description": "Name of the feature the Interpretation refers to",
+      "x-osdu-is-derived": {
+        "RelationshipPropertyName": "FeatureID",
+        "TargetPropertyName": "Name"
+      }
     }
   }
 }

@@ -255,7 +255,8 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "InterpretationID": "namespace:work-product-component--StratigraphicUnitInterpretation:StratigraphicUnitInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "InterpretationID": "namespace:work-product-component--EarthModelInterpretation:EarthModelInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "InterpretationName": "My Interpretation",
     "TimeSeries": {
       "TimeIndex": 3,
       "TimeSeriesID": "namespace:work-product-component--TimeSeries:85348741-3433-406B-9189-22B298C3E2D2:"
@@ -294,43 +295,6 @@
     "HasNoGeometry": true,
     "IjkGridPatches": [
       {
-        "InterpretationID": "namespace:work-product-component--StratigraphicUnitInterpretation:StratigraphicUnitInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-        "TimeSeries": {
-          "TimeIndex": 3,
-          "TimeSeriesID": "namespace:work-product-component--TimeSeries:85348741-3433-406B-9189-22B298C3E2D2:"
-        },
-        "RealizationIndex": 10,
-        "IndexableElementCount": [
-          {
-            "Count": 10000,
-            "IndexableElementID": "namespace:reference-data--IndexableElement:cells:"
-          }
-        ],
-        "ActiveCellCount": 800000,
-        "HasNaNGeometry": true,
-        "ParentGridID": "namespace:work-product-component--IjkGridRepresentation:85348741-3433-406B-9189-22B298C3E2D2:",
-        "StratigraphicUnits": {
-          "StratigraphicUnitsIndices": [
-            [
-              0,
-              1,
-              2
-            ],
-            [
-              3,
-              4
-            ],
-            [
-              5
-            ]
-          ],
-          "StratigraphicOrganizationInterpretationID": "namespace:work-product-component--StratigraphicColumnRankInterpretation:85348741-3433-406B-9189-22B298C3E2D2:"
-        },
-        "RockFluidOrganizationInterpretationIDS": [
-          "namespace:work-product-component--RockFluidOrganizationInterpretation:85348741-3433-406B-9189-22B298C3E2D2:"
-        ],
-        "HasFiniteElementSubnodes": true,
-        "HasNoGeometry": true,
         "Nk": 100,
         "KDirectionID": "namespace:reference-data--KDirectionType:Down:",
         "HasCollocatedNodeInKDirection": true,
@@ -349,43 +313,6 @@
     ],
     "UnstructuredColumnLayerGridPatches": [
       {
-        "InterpretationID": "namespace:work-product-component--StratigraphicUnitInterpretation:StratigraphicUnitInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-        "TimeSeries": {
-          "TimeIndex": 3,
-          "TimeSeriesID": "namespace:work-product-component--TimeSeries:85348741-3433-406B-9189-22B298C3E2D2:"
-        },
-        "RealizationIndex": 10,
-        "IndexableElementCount": [
-          {
-            "Count": 10000,
-            "IndexableElementID": "namespace:reference-data--IndexableElement:cells:"
-          }
-        ],
-        "ActiveCellCount": 800000,
-        "HasNaNGeometry": true,
-        "ParentGridID": "namespace:work-product-component--IjkGridRepresentation:85348741-3433-406B-9189-22B298C3E2D2:",
-        "StratigraphicUnits": {
-          "StratigraphicUnitsIndices": [
-            [
-              0,
-              1,
-              2
-            ],
-            [
-              3,
-              4
-            ],
-            [
-              5
-            ]
-          ],
-          "StratigraphicOrganizationInterpretationID": "namespace:work-product-component--StratigraphicColumnRankInterpretation:85348741-3433-406B-9189-22B298C3E2D2:"
-        },
-        "RockFluidOrganizationInterpretationIDS": [
-          "namespace:work-product-component--RockFluidOrganizationInterpretation:85348741-3433-406B-9189-22B298C3E2D2:"
-        ],
-        "HasFiniteElementSubnodes": true,
-        "HasNoGeometry": true,
         "Nk": 100,
         "KDirectionID": "namespace:reference-data--KDirectionType:Down:",
         "HasCollocatedNodeInKDirection": true,
@@ -401,43 +328,6 @@
     ],
     "UnstructuredGridPatches": [
       {
-        "InterpretationID": "namespace:work-product-component--StratigraphicUnitInterpretation:StratigraphicUnitInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-        "TimeSeries": {
-          "TimeIndex": 3,
-          "TimeSeriesID": "namespace:work-product-component--TimeSeries:85348741-3433-406B-9189-22B298C3E2D2:"
-        },
-        "RealizationIndex": 10,
-        "IndexableElementCount": [
-          {
-            "Count": 10000,
-            "IndexableElementID": "namespace:reference-data--IndexableElement:cells:"
-          }
-        ],
-        "ActiveCellCount": 800000,
-        "HasNaNGeometry": true,
-        "ParentGridID": "namespace:work-product-component--IjkGridRepresentation:85348741-3433-406B-9189-22B298C3E2D2:",
-        "StratigraphicUnits": {
-          "StratigraphicUnitsIndices": [
-            [
-              0,
-              1,
-              2
-            ],
-            [
-              3,
-              4
-            ],
-            [
-              5
-            ]
-          ],
-          "StratigraphicOrganizationInterpretationID": "namespace:work-product-component--StratigraphicColumnRankInterpretation:85348741-3433-406B-9189-22B298C3E2D2:"
-        },
-        "RockFluidOrganizationInterpretationIDS": [
-          "namespace:work-product-component--RockFluidOrganizationInterpretation:85348741-3433-406B-9189-22B298C3E2D2:"
-        ],
-        "HasFiniteElementSubnodes": true,
-        "HasNoGeometry": true,
         "FaceCount": 2,
         "NodeCount": 2,
         "CellShapeID": "namespace:reference-data--CellShapeType:Polyhedral:"

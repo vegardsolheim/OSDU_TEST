@@ -12,10 +12,16 @@
     {
       "type": "object",
       "properties": {
+        "InterpretationID": {
+          "type": "string",
+          "title": "ID of the interpretation",
+          "description": "The reference to the EarthModelInterpretation this grid belongs to.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-EarthModelInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
         "ActiveCellCount": {
           "type": "integer",
           "title": "Total count of active cells",
-          "description": "Total count of active cells in the grid",
+          "description": "Total count of active cells in the grid. It is an approximation since the real count of active cells can be modified with some properties.",
           "example": 800000
         },
         "HasNaNGeometry": {

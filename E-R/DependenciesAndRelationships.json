@@ -223,22 +223,13 @@
       }
     ]
   },
-  "AbstractColumnLayerGridRepresentation.1.0.0": {
-    "dependencies": [
-      "AbstractGridRepresentation.1.0.0"
-    ],
-    "entity_name": "AbstractColumnLayerGridRepresentation",
+  "AbstractColumnLayerGridPatch.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractColumnLayerGridPatch",
     "group": "abstract",
     "inherited_from": [],
-    "kind": "osdu:wks:AbstractColumnLayerGridRepresentation:1.0.0",
+    "kind": "osdu:wks:AbstractColumnLayerGridPatch:1.0.0",
     "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractGridRepresentation.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
       {
         "cardinality": "1",
         "name": "KDirectionID",
@@ -842,6 +833,13 @@
       },
       {
         "cardinality": "1",
+        "name": "InterpretationID",
+        "targetEntity": "EarthModelInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "ParentGridID",
         "targetEntity": "GpGridRepresentation",
         "targetGroup": "work-product-component",
@@ -884,19 +882,19 @@
       }
     ]
   },
-  "AbstractIjkGridRepresentation.1.0.0": {
+  "AbstractIjkGridPatch.1.0.0": {
     "dependencies": [
-      "AbstractColumnLayerGridRepresentation.1.0.0"
+      "AbstractColumnLayerGridPatch.1.0.0"
     ],
-    "entity_name": "AbstractIjkGridRepresentation",
+    "entity_name": "AbstractIjkGridPatch",
     "group": "abstract",
     "inherited_from": [],
-    "kind": "osdu:wks:AbstractIjkGridRepresentation:1.0.0",
+    "kind": "osdu:wks:AbstractIjkGridPatch:1.0.0",
     "relations": [
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractColumnLayerGridRepresentation.1.0.0",
+        "targetEntity": "AbstractColumnLayerGridPatch.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -914,6 +912,27 @@
         "name": "DomainTypeID",
         "targetEntity": "DomainType",
         "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "LocalBoundaryFeature",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "LocalModelFeature",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "LocalRockVolumeFeature",
+        "targetGroup": "work-product-component",
         "type": "relation"
       }
     ]
@@ -1219,7 +1238,7 @@
       {
         "cardinality": "1",
         "name": "InterpretationID",
-        "targetEntity": "FaultInterpretation",
+        "targetEntity": "EarthModelInterpretation",
         "targetGroup": "work-product-component",
         "type": "relation"
       },
@@ -1247,6 +1266,13 @@
       {
         "cardinality": "1",
         "name": "InterpretationID",
+        "targetEntity": "RockFluidOrganizationInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpretationID",
         "targetEntity": "RockFluidUnitInterpretation",
         "targetGroup": "work-product-component",
         "type": "relation"
@@ -1255,6 +1281,20 @@
         "cardinality": "1",
         "name": "InterpretationID",
         "targetEntity": "StratigraphicUnitInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpretationID",
+        "targetEntity": "StructuralOrganizationInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpretationID",
+        "targetEntity": "FaultInterpretation",
         "targetGroup": "work-product-component",
         "type": "relation"
       },
@@ -1328,6 +1368,29 @@
       }
     ]
   },
+  "AbstractSpatialReference.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractSpatialReference",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractSpatialReference:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "CoordinateReferenceSystemID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalCoordinateReferenceSystemID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractSystemProperties.1.0.0": {
     "dependencies": [
       "AbstractAccessControlList.1.0.0",
@@ -1370,19 +1433,19 @@
       }
     ]
   },
-  "AbstractUnstructuredColumnLayerGridRepresentation.1.0.0": {
+  "AbstractUnstructuredColumnLayerGridPatch.1.0.0": {
     "dependencies": [
-      "AbstractColumnLayerGridRepresentation.1.0.0"
+      "AbstractColumnLayerGridPatch.1.0.0"
     ],
-    "entity_name": "AbstractUnstructuredColumnLayerGridRepresentation",
+    "entity_name": "AbstractUnstructuredColumnLayerGridPatch",
     "group": "abstract",
     "inherited_from": [],
-    "kind": "osdu:wks:AbstractUnstructuredColumnLayerGridRepresentation:1.0.0",
+    "kind": "osdu:wks:AbstractUnstructuredColumnLayerGridPatch:1.0.0",
     "relations": [
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractColumnLayerGridRepresentation.1.0.0",
+        "targetEntity": "AbstractColumnLayerGridPatch.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -1395,22 +1458,13 @@
       }
     ]
   },
-  "AbstractUnstructuredGridRepresentation.1.0.0": {
-    "dependencies": [
-      "AbstractGridRepresentation.1.0.0"
-    ],
-    "entity_name": "AbstractUnstructuredGridRepresentation",
+  "AbstractUnstructuredGridPatch.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractUnstructuredGridPatch",
     "group": "abstract",
     "inherited_from": [],
-    "kind": "osdu:wks:AbstractUnstructuredGridRepresentation:1.0.0",
+    "kind": "osdu:wks:AbstractUnstructuredGridPatch:1.0.0",
     "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractGridRepresentation.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
       {
         "cardinality": "1",
         "name": "CellShapeID",
@@ -2793,6 +2847,73 @@
       }
     ]
   },
+  "EarthModelInterpretation.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractInterpretation.1.0.0"
+    ],
+    "entity_name": "EarthModelInterpretation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--EarthModelInterpretation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "LocalModelFeature",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "StructuralOrganizationInterpretationIDs[]",
+        "targetEntity": "StructuralOrganizationInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellboreCollectionIDs[]",
+        "targetEntity": "PersistedCollection",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "RockFluidOrganizationInterpretationIDs[]",
+        "targetEntity": "RockFluidOrganizationInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ]
+  },
   "EncodingFormatType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -2957,7 +3078,8 @@
   "FaultInterpretation.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractInterpretation.1.0.0"
     ],
     "entity_name": "FaultInterpretation",
     "group": "work-product-component",
@@ -2984,9 +3106,23 @@
         "type": "composition"
       },
       {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
         "cardinality": "*",
         "name": "FaultThrowDescriptions[].FaultThrowTypeID",
         "targetEntity": "FaultThrowType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NorthKind",
+        "targetEntity": "AzimuthReferenceType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -3307,6 +3443,41 @@
       }
     ]
   },
+  "File.GeoJSON.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractFile.1.0.0"
+    ],
+    "entity_name": "File.GeoJSON",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.0",
+        "name": "File"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.GeoJSON:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "File.WITSML.1.0.0": {
     "dependencies": [
       "AbstractDataset.1.0.0",
@@ -3372,6 +3543,49 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "FileCollection.Esri.Shape.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractFileCollection.1.0.0",
+      "AbstractSpatialReference.1.0.0"
+    ],
+    "entity_name": "FileCollection.Esri.Shape",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.0",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SpatialReference",
+        "targetEntity": "AbstractSpatialReference.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -4247,9 +4461,9 @@
       "AbstractWPCGroupType.1.0.0",
       "AbstractWorkProductComponent.1.0.0",
       "AbstractGridRepresentation.1.0.0",
-      "AbstractIjkGridRepresentation.1.0.0",
-      "AbstractUnstructuredColumnLayerGridRepresentation.1.0.0",
-      "AbstractUnstructuredGridRepresentation.1.0.0"
+      "AbstractIjkGridPatch.1.0.0",
+      "AbstractUnstructuredColumnLayerGridPatch.1.0.0",
+      "AbstractUnstructuredGridPatch.1.0.0"
     ],
     "entity_name": "GpGridRepresentation",
     "group": "work-product-component",
@@ -4285,21 +4499,21 @@
       {
         "cardinality": "*",
         "name": "IjkGridPatches[]",
-        "targetEntity": "AbstractIjkGridRepresentation.1.0.0",
+        "targetEntity": "AbstractIjkGridPatch.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "*",
         "name": "UnstructuredColumnLayerGridPatches[]",
-        "targetEntity": "AbstractUnstructuredColumnLayerGridRepresentation.1.0.0",
+        "targetEntity": "AbstractUnstructuredColumnLayerGridPatch.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "*",
         "name": "UnstructuredGridPatches[]",
-        "targetEntity": "AbstractUnstructuredGridRepresentation.1.0.0",
+        "targetEntity": "AbstractUnstructuredGridPatch.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -4373,7 +4587,63 @@
       {
         "cardinality": "*",
         "name": "InterpretationIDs[]",
-        "targetEntity": "AnyObject",
+        "targetEntity": "FaultInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationIDs[]",
+        "targetEntity": "EarthModelInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationIDs[]",
+        "targetEntity": "GeobodyBoundaryInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationIDs[]",
+        "targetEntity": "GeobodyInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationIDs[]",
+        "targetEntity": "HorizonInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationIDs[]",
+        "targetEntity": "RockFluidOrganizationInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationIDs[]",
+        "targetEntity": "RockFluidUnitInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationIDs[]",
+        "targetEntity": "StratigraphicUnitInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "InterpretationIDs[]",
+        "targetEntity": "StructuralOrganizationInterpretation",
         "targetGroup": "work-product-component",
         "type": "relation"
       }
@@ -4496,7 +4766,8 @@
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
       "AbstractWorkProductComponent.1.0.0",
-      "AbstractIjkGridRepresentation.1.0.0"
+      "AbstractGridRepresentation.1.0.0",
+      "AbstractIjkGridPatch.1.0.0"
     ],
     "entity_name": "IjkGridRepresentation",
     "group": "work-product-component",
@@ -4525,7 +4796,14 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractIjkGridRepresentation.1.0.0",
+        "targetEntity": "AbstractGridRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractIjkGridPatch.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -6577,6 +6855,13 @@
         "type": "composition"
       },
       {
+        "cardinality": "1",
+        "name": "InterpretationID",
+        "targetEntity": "StructuralOrganizationInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
         "cardinality": "*",
         "name": "GenericRepresentationIDs[]",
         "targetEntity": "GenericRepresentation",
@@ -8568,6 +8853,13 @@
         "type": "composition"
       },
       {
+        "cardinality": "1",
+        "name": "InterpretationID",
+        "targetEntity": "StructuralOrganizationInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
         "cardinality": "*",
         "name": "GenericRepresentationIDs[]",
         "targetEntity": "GenericRepresentation",
@@ -8594,7 +8886,8 @@
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
       "AbstractWorkProductComponent.1.0.0",
-      "AbstractUnstructuredColumnLayerGridRepresentation.1.0.0"
+      "AbstractGridRepresentation.1.0.0",
+      "AbstractUnstructuredColumnLayerGridPatch.1.0.0"
     ],
     "entity_name": "UnstructuredColumnLayerGridRepresentation",
     "group": "work-product-component",
@@ -8623,7 +8916,14 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractUnstructuredColumnLayerGridRepresentation.1.0.0",
+        "targetEntity": "AbstractGridRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractUnstructuredColumnLayerGridPatch.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -8633,7 +8933,8 @@
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
       "AbstractWorkProductComponent.1.0.0",
-      "AbstractUnstructuredGridRepresentation.1.0.0"
+      "AbstractGridRepresentation.1.0.0",
+      "AbstractUnstructuredGridPatch.1.0.0"
     ],
     "entity_name": "UnstructuredGridRepresentation",
     "group": "work-product-component",
@@ -8662,7 +8963,14 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractUnstructuredGridRepresentation.1.0.0",
+        "targetEntity": "AbstractGridRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractUnstructuredGridPatch.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }

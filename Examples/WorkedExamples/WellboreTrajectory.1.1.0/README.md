@@ -154,10 +154,10 @@ Now the construction of the completed WellboreTrajectory remains.
 1. Register [8816.completed.csv](./datasets/8816.completed.csv) as dataset 
    [dataset--File.Generic.CSV](./datasets/File.Generic.CSV.8816.completed.json).
 1. Register [8816.completed.geojson.json](./datasets/8816.completed.geojson.json) as dataset
-   [dataset--File.Generic.GeoJSON](./datasets/File.Generic.GeoJSON.8816.completed.json), 
+   [dataset--File.GeoJSON](./datasets/File.GeoJSON.8816.completed.json), 
    which will become an artefact.
 1. Register [8816](./datasets/8816.completed.geojson.3d.json) as dataset
-   [dataset--File.Generic.GeoJSON](./datasets/File.Generic.GeoJSON.8816.completed.3d.json),
+   [dataset--File.GeoJSON](./datasets/File.GeoJSON.8816.completed.3d.json),
    which will also become an artefact
 1. Register the 
    [completed WellboreTrajectory record](./work-product-component/WellboreTrajectory.8816.completed.json).

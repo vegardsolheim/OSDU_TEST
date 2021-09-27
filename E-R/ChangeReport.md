@@ -111,3 +111,18 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
       [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](work-product-component/PersistedCollection.1.0.0.md).
    2. The collection purpose or intent is classified by a new reference value type
       [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../E-R/reference-data/CollectionPurpose.1.0.0.md).
+4. **Generic Geometry Datasets** <br>
+   In preparation of Generic Geometry Representations, we need content descriptions, which are specific enough 
+   to let consumers understand whether they can parse the data content or not.
+   1. [`osdu:wks:dataset--File.GeoJSON:1.0.0`](./dataset/File.GeoJSON.1.0.0.md) for WGS 84 vector geometries.
+   2. [`osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0`](./dataset/FileCollection.Esri.Shape.1.0.0.md) for 
+      shapefiles. Shapefiles can refer to any coordinate reference system (CRS) but not necessarily to a complete 
+      spatial reference allowing the geometry to be placed on the world map. The full CRS specification is provided 
+      in the dataset via the schema fragment 
+      [`osdu:wks:AbstractSpatialReference:1.0.0`](./abstract/AbstractSpatialReference.1.0.0.md)
+   3. Reference values for EncodingFormatType and SchemaFormatType are delivered in parallel.
+   4. For further details and examples, please refer to the [WorkedExamples](../Examples/WorkedExamples/GenericGeometries/README.md)
+5. **Governance Change** for `EncodingFormatType`, `SchemaFormatType` <br>
+   New reference values have been added to support generic geometries and images.
+   1. [`osdu:wks:reference-data--EncodingFormatType:1.0.0`](./reference-data/EncodingFormatType.1.0.0.md) changed from LOCAL to OPEN. 
+   2. [`osdu:wks:reference-data--SchemaFormatType:1.0.0`](./reference-data/SchemaFormatType.1.0.0.md) changed from LOCAL to OPEN.

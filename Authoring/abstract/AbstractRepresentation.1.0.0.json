@@ -11,7 +11,17 @@
       "title": "ID of the interpretation",
       "description": "Allow to link an interpretation with this representation",
       "format": "uri-reference",
-      "pattern": "^[\\w\\-\\.]+:(work-product-component\\-\\-FaultInterpretation|work-product-component\\-\\-GeobodyBoundaryInterpretation|work-product-component\\-\\-GeobodyInterpretation|work-product-component\\-\\-HorizonInterpretation|work-product-component\\-\\-RockFluidUnitInterpretation|work-product-component\\-\\-StratigraphicUnitInterpretation):[\\w\\-\\.\\:\\%]+:[0-9]*$"
+      "pattern": "^[\\w\\-\\.]+:(work-product-component\\-\\-EarthModelInterpretation|work-product-component\\-\\-GeobodyBoundaryInterpretation|work-product-component\\-\\-GeobodyInterpretation|work-product-component\\-\\-HorizonInterpretation|work-product-component\\-\\-RockFluidOrganizationInterpretation|work-product-component\\-\\-RockFluidUnitInterpretation|work-product-component\\-\\-StratigraphicUnitInterpretation|work-product-component\\-\\-StructuralOrganizationInterpretation|work-product-component\\-\\-FaultInterpretation):[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    },
+    "InterpretationName": {
+      "type": "string",
+      "title": "Name of the interpretation",
+      "description": "Name of the interpretation the representation refers to",
+      "example": "My Interpretation",
+      "x-osdu-is-derived": {
+        "RelationshipPropertyName": "InterpretationID",
+        "TargetPropertyName": "Name"
+      }
     },
     "TimeSeries": {
       "type": "object",

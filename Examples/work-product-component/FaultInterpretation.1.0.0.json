@@ -275,6 +275,11 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
+    "OlderPossibleAge": 100000000,
+    "YoungerPossibleAge": 80000000,
+    "DomainTypeID": "namespace:reference-data--DomainType:Time:",
+    "FeatureID": "namespace:work-product-component--LocalBoundaryFeature:LocalBoundaryFeature-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "FeatureName": "Example FeatureName",
     "FaultThrowDescriptions": [
       {
         "FaultThrowTypeID": "namespace:reference-data--FaultThrowType:Reverse:",
@@ -286,10 +291,6 @@
     "MaximumFaultThrowValue": 12345.6,
     "MeanAzimuth": 12345.6,
     "MeanDip": 12345.6,
-    "OlderPossibleAge": 2,
-    "YoungerPossibleAge": 2,
-    "DomainTypeID": "namespace:reference-data--DomainType:Time:",
-    "FeatureID": "namespace:work-product-component--LocalBoundaryFeature:LocalBoundaryFeature-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "FeatureTypeID": "namespace:reference-data--FeatureType:Base:",
     "ExtensionProperties": {}
   }
