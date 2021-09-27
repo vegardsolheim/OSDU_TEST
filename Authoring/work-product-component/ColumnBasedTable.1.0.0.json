@@ -92,9 +92,38 @@
                 "items": {
                   "type": "number"
                 }
+              },
+              "StringColumn": {
+                "type": "array",
+                "title": "String Column",
+                "description": "A columns of only string values",
+                "example": "[\"foo\", \"bar\", \"foo again\", 'bar again\", \"foo bar\"]",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "UndefinedValueRows": {
+                "type": "array",
+                "title": "Undefined value rows",
+                "description": "The row indexes for which the values are flagged as undefined.",
+                "format": "integer",
+                "pattern": "^[0-9]+$",
+                "example": [
+                  3,
+                  4
+                ],
+                "items": {
+                  "type": "integer"
+                }
               }
             }
           }
+        },
+        "ColumnBasedTableType": {
+          "type": "object",
+          "title": "The type of the column based table",
+          "description": "Quickly indicate the type of the column based table (KrPc, PVT, Facies, ...) instead of having to infer it based on column description.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ColumnBasedTableType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }
