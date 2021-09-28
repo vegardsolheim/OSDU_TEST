@@ -1,0 +1,52 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/Image.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Image",
+  "description": "A work-product-component for an image representation, e.g., associated to dataset--File.Image.JPEG, dataset--File.Image.PNG, dataset--File.Image.TIFF or dataset--File.OGC.GeoTIFF. Geo-referenced images may in addition refer to a world file.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "IsGeoReferenced": {
+          "type": "boolean",
+          "title": "Is Geo-Referenced",
+          "description": "a flag that determines if the image file is geo-referenced or a conventional file."
+        },
+        "HasCompanionFile": {
+          "type": "boolean",
+          "title": "Has Companion File",
+          "description": "a flag that determines if the geo-referencing information is captured in a 'world' file."
+        },
+        "SourceBinGridID": {
+          "type": "string",
+          "title": "Source BinGridID",
+          "description": "Identifier of the source bin grid as stored in a corporate database/application. This may be an integer in some systems or may be a string (e.g., the survey name if sourced from an application that does not use numbers)."
+        },
+        "BinGridID": {
+          "type": "string",
+          "title": "Bin Grid ID",
+          "description": "For 3D only. Identifies the bin grid associated with the image file.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicBinGrid:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "BinGrid": {
+          "$ref": "../abstract/AbstractBinGrid.1.0.0.json",
+          "title": "Bin Grid",
+          "description": "The embedded bin grid definition describing the mapping from pixel coordinate system to DataCRS ('world coordinates'). BinGrid member properties are only populated if BinGridID is absent. A populated BinGridID overrides any embedded BinGrid values."
+        },
+        "SeismicReferenceDatum": {
+          "$ref": "../abstract/AbstractSeismicReferenceDatum.1.0.0.json",
+          "title": "Seismic Reference Datum",
+          "description": "Seismic Reference Datum for image file."
+        }
+      }
+    }
+  ]
+}
