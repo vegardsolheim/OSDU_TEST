@@ -128,3 +128,6 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
    2. [`osdu:wks:reference-data--SchemaFormatType:1.0.0`](./reference-data/SchemaFormatType.1.0.0.md) changed from LOCAL to OPEN.
    3. [`osdu:wks:reference-data--AliasNameTypeClass:1.0.0`](./reference-data/AliasNameTypeClass.1.0.0.md) changed from LOCAL to OPEN 
       to match the governance model for the related types being merged into `ANT_ANTC_OT_SO.json` manifest (reference values).
+6. **AbstractFacility** and **FacilityType**
+   1. Add a description to `AbstractFacility` clarifying the term facility in OSDU.
+   2. Update the description for `FacilityType` accordingly.
