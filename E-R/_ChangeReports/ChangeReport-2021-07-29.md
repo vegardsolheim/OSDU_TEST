@@ -75,6 +75,10 @@
 |&rarr; [`osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0`](../dataset/File.CompressedVectorHeaders.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:dataset--File.Generic:1.0.0`](../dataset/File.Generic.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:dataset--File.GeoJSON:1.0.0`](../dataset/File.GeoJSON.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:dataset--File.Image.JPEG:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:dataset--File.Image.PNG:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:dataset--File.Image.TIFF:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:dataset--File.Image.WorldFile:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0`](../dataset/File.OGC.GeoTIFF.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--File.WITSML:1.0.0`](../dataset/File.WITSML.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0`](../dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
@@ -260,6 +264,7 @@
 |&rarr; [`osdu:wks:work-product-component--Document:1.0.0`](../work-product-component/Document.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--FaultSystem:1.0.0`](../work-product-component/FaultSystem.1.0.0.md)|Changes: Differences: Different values for ReplacementVelocity.x-osdu-frame-of-reference; <br />title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--GeoReferencedImage:1.0.0`](../work-product-component/GeoReferencedImage.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:work-product-component--Image:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--NotionalSeismicLine:1.0.0`](../work-product-component/NotionalSeismicLine.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--PPFGDataset:1.0.0`](../work-product-component/PPFGDataset.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](../work-product-component/PersistedCollection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -457,13 +462,17 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 13**
+**Number of new Schemas: 18**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractSeismicReferenceDatum:1.0.0`](../abstract/AbstractSeismicReferenceDatum.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractSpatialReference:1.0.0`](../abstract/AbstractSpatialReference.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--File.GeoJSON:1.0.0`](../dataset/File.GeoJSON.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:dataset--File.Image.JPEG:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:dataset--File.Image.PNG:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:dataset--File.Image.TIFF:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:dataset--File.Image.WorldFile:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0`](../dataset/File.OGC.GeoTIFF.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0`](../dataset/FileCollection.Esri.Shape.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--FileCollection.GeoImage.JPEG:1.0.0`](../dataset/FileCollection.GeoImage.JPEG.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -471,6 +480,7 @@
 |&rarr; [`osdu:wks:dataset--FileCollection.GeoImage.TIFF:1.0.0`](../dataset/FileCollection.GeoImage.TIFF.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--MarkerPropertyType:1.0.0`](../reference-data/MarkerPropertyType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--GeoReferencedImage:1.0.0`](../work-product-component/GeoReferencedImage.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:work-product-component--Image:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](../work-product-component/PersistedCollection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../work-product-component/WellboreMarkerSet.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product--SeismicGeoRefImageWorkProduct:1.0.0`](../work-product/SeismicGeoRefImageWorkProduct.1.0.0.md)|**New schema**|DEVELOPMENT|-|

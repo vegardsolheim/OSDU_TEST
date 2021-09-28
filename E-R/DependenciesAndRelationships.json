@@ -2756,6 +2756,106 @@
       }
     ]
   },
+  "File.Image.JPEG.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0"
+    ],
+    "entity_name": "File.Image.JPEG",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.Image.JPEG:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "File.Image.PNG.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0"
+    ],
+    "entity_name": "File.Image.PNG",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.Image.PNG:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "File.Image.TIFF.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0"
+    ],
+    "entity_name": "File.Image.TIFF",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.Image.TIFF:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "File.Image.WorldFile.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractSpatialReference.1.0.0"
+    ],
+    "entity_name": "File.Image.WorldFile",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.Image.WorldFile:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SpatialReference",
+        "targetEntity": "AbstractSpatialReference.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "File.OGC.GeoTIFF.1.0.0": {
     "dependencies": [
       "AbstractDataset.1.0.0"
@@ -3606,6 +3706,60 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "Image.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractBinGrid.1.0.0",
+      "AbstractSeismicReferenceDatum.1.0.0"
+    ],
+    "entity_name": "Image",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--Image:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "BinGridID",
+        "targetEntity": "SeismicBinGrid",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BinGrid",
+        "targetEntity": "AbstractBinGrid.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicReferenceDatum",
+        "targetEntity": "AbstractSeismicReferenceDatum.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }

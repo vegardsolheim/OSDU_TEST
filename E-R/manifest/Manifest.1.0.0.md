@@ -10,8 +10,8 @@ Load manifest applicable for all types defined as 'kind', i.e. registered as sch
 * Link to &rarr; [Authoring Schema Manifest.1.0.0.json](../../Authoring/manifest/Manifest.1.0.0.json)
 * Link to &rarr; [Generated Schema Manifest.1.0.0.json](../../Generated/manifest/Manifest.1.0.0.json)
 * Link to &rarr; [Example Record Manifest.1.0.0.json](../../Examples/manifest/Manifest.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellboreMarkerSet:1.1.0`](../../Examples/WorkedExamples/WellboreMarkerSet.1.1.0/README.md)
+* Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

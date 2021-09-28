@@ -85,7 +85,7 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 # Reference Values for AliasNameTypeClass.1.0.0
 
 * Status: Published
-* Governance: LOCAL
+* Governance: OPEN
 
 
 |`id` with prefix `namespace:reference-data--AliasNameTypeClass:`|Name|ID|Description|Code|AttributionAuthority|Source|

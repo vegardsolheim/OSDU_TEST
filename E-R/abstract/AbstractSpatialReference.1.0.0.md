@@ -30,6 +30,7 @@ A schema fragment providing a spatial reference context, i.e. relationship(s) to
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Included by | [File.Image.WorldFile.1.0.0](../dataset/File.Image.WorldFile.1.0.0.md) | SpatialReference | one |
 | Included by | [FileCollection.Esri.Shape.1.0.0](../dataset/FileCollection.Esri.Shape.1.0.0.md) | SpatialReference | one |
 | Included by | [FileCollection.GeoImage.JPEG.1.0.0](../dataset/FileCollection.GeoImage.JPEG.1.0.0.md) | SpatialReference | one |
 | Included by | [FileCollection.GeoImage.PNG.1.0.0](../dataset/FileCollection.GeoImage.PNG.1.0.0.md) | SpatialReference | one |
