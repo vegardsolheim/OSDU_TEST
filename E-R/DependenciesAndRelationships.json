@@ -2305,7 +2305,8 @@
   },
   "ColumnBasedTableType.1.0.0": {
     "dependencies": [
-      "AbstractReferenceType.1.0.0"
+      "AbstractReferenceType.1.0.0",
+      "AbstractReferencePropertyType.1.0.0"
     ],
     "entity_name": "ColumnBasedTableType",
     "group": "reference-data",
@@ -2321,6 +2322,20 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "KeyColumns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Columns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }

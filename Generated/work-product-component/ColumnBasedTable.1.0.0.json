@@ -105,7 +105,7 @@
             "KeyColumns": {
               "type": "array",
               "title": "Key columns",
-              "description": "A columns whose values are considered as keys/indices.",
+              "description": "A columns whose values are considered as keys/indices. Do not use this attribute if you want to follow a given ColumnBasedTableType.",
               "items": {
                 "$ref": "../abstract/AbstractReferencePropertyType.1.0.0.json"
               }
@@ -113,7 +113,7 @@
             "Columns": {
               "type": "array",
               "title": "Common columns",
-              "description": "A common colum storing values of a particular property kind.",
+              "description": "A common colum storing values of a particular property kind. Do not use this attribute if you want to follow a given ColumnBasedTableType.",
               "items": {
                 "$ref": "../abstract/AbstractReferencePropertyType.1.0.0.json"
               }
@@ -209,7 +209,7 @@
             "ColumnBasedTableType": {
               "type": "object",
               "title": "The type of the column based table",
-              "description": "Quickly indicate the type of the column based table (KrPc, PVT, Facies, ...) instead of having to infer it based on column description.",
+              "description": "Quickly indicate the type of the column based table (KrPc, PVT, Facies, ...) and its standard columns definition. It is supposed to be used when you don't use KeyColumns neither Columns as attributes of this WPC.",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ColumnBasedTableType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {

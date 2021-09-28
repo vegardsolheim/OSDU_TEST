@@ -98,7 +98,24 @@
         },
         {
           "type": "object",
-          "properties": {},
+          "properties": {
+            "KeyColumns": {
+              "type": "array",
+              "title": "Key columns",
+              "description": "A columns whose values are considered as keys/indices.",
+              "items": {
+                "$ref": "../abstract/AbstractReferencePropertyType.1.0.0.json"
+              }
+            },
+            "Columns": {
+              "type": "array",
+              "title": "Common columns",
+              "description": "A common colum storing values of a particular property kind.",
+              "items": {
+                "$ref": "../abstract/AbstractReferencePropertyType.1.0.0.json"
+              }
+            }
+          },
           "title": "IndividualProperties"
         },
         {
