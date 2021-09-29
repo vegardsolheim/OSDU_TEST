@@ -28,7 +28,7 @@
 |&rarr; [`osdu:wks:AbstractCompressionInfo:1.0.0`](../abstract/AbstractCompressionInfo.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractCoordinates:1.0.0`](../abstract/AbstractCoordinates.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractDataset:1.0.0`](../abstract/AbstractDataset.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:AbstractFacility:1.0.0`](../abstract/AbstractFacility.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractFacility:1.0.0`](../abstract/AbstractFacility.1.0.0.md)|Changes: Differences: Different values for description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFacilityEvent:1.0.0`](../abstract/AbstractFacilityEvent.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFacilityOperator:1.0.0`](../abstract/AbstractFacilityOperator.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFacilitySpecification:1.0.0`](../abstract/AbstractFacilitySpecification.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -135,7 +135,7 @@
 |&rarr; [`osdu:wks:reference-data--ActualIndicatorType:1.0.0`](../reference-data/ActualIndicatorType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--AgreementType:1.0.0`](../reference-data/AgreementType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--AliasNameType:1.0.0`](../reference-data/AliasNameType.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--AliasNameTypeClass:1.0.0`](../reference-data/AliasNameTypeClass.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--AliasNameTypeClass:1.0.0`](../reference-data/AliasNameTypeClass.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />Different values for index 0: current "OSDU" versus baseline "None"; <br />Different values for x-osdu-governance-model|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--AnisotropyType:1.0.0`](../reference-data/AnisotropyType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ArtefactRole:1.0.0`](../reference-data/ArtefactRole.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ArtificialLiftType:1.0.0`](../reference-data/ArtificialLiftType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
@@ -164,10 +164,10 @@
 |&rarr; [`osdu:wks:reference-data--ExistenceKind:1.0.0`](../reference-data/ExistenceKind.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FacetRole:1.0.0`](../reference-data/FacetRole.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FacetType:1.0.0`](../reference-data/FacetType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--FacilityEventType:1.0.0`](../reference-data/FacilityEventType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FacilityStateType:1.0.0`](../reference-data/FacilityStateType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FacilityType:1.0.0`](../reference-data/FacilityType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FaultThrowType:1.0.0`](../reference-data/FaultThrowType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--FacilityType:1.0.0`](../reference-data/FacilityType.1.0.0.md)|Changes: Differences: Different values for description; <br />Different array length; current schema 4, baseline 3; <br />ExtensionProperties removed from current schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FeatureType:1.0.0`](../reference-data/FeatureType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FluidContactType:1.0.0`](../reference-data/FluidContactType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FluidPhaseType:1.0.0`](../reference-data/FluidPhaseType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -331,7 +331,7 @@
 |&rarr; [`osdu:wks:work-product-component--UnstructuredGridRepresentation:1.0.0`](../work-product-component/UnstructuredGridRepresentation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--VelocityModeling:1.0.0`](../work-product-component/VelocityModeling.1.0.0.md)|Changes: Differences: Different values for ReplacementVelocity.x-osdu-frame-of-reference; <br />title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.0.0`](../work-product-component/WellLog.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:work-product-component--WellLog:1.1.0`](../work-product-component/WellLog.1.1.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema; Conformal with semantic versioning|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:work-product-component--WellLog:1.1.0`](../work-product-component/WellLog.1.1.0.md)|Changes: Differences: Different values for TopDepth.description; <br />Different values for BaseDepth.description; <br />Different values for DepthUnit.description; <br />title added to baseline schema; <br />title added to baseline schema; Conformal with semantic versioning|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.0.0`](../work-product-component/WellboreMarkerSet.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../work-product-component/WellboreMarkerSet.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.0.0`](../work-product-component/WellboreTrajectory.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
@@ -344,10 +344,11 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of Changed Schemas
-**Number of changed Schemas: 165**
+**Number of changed Schemas: 166**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|&rarr; [`osdu:wks:AbstractFacility:1.0.0`](../abstract/AbstractFacility.1.0.0.md)|Changes: Differences: Different values for description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0`](../dataset/File.CompressedVectorHeaders.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:dataset--File.Generic:1.0.0`](../dataset/File.Generic.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:dataset--File.WITSML:1.0.0`](../dataset/File.WITSML.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
@@ -374,7 +375,7 @@
 |&rarr; [`osdu:wks:reference-data--ActualIndicatorType:1.0.0`](../reference-data/ActualIndicatorType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--AgreementType:1.0.0`](../reference-data/AgreementType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--AliasNameType:1.0.0`](../reference-data/AliasNameType.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--AliasNameTypeClass:1.0.0`](../reference-data/AliasNameTypeClass.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--AliasNameTypeClass:1.0.0`](../reference-data/AliasNameTypeClass.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />Different values for index 0: current "OSDU" versus baseline "None"; <br />Different values for x-osdu-governance-model|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--AnisotropyType:1.0.0`](../reference-data/AnisotropyType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ArtefactRole:1.0.0`](../reference-data/ArtefactRole.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ArtificialLiftType:1.0.0`](../reference-data/ArtificialLiftType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
@@ -398,7 +399,7 @@
 |&rarr; [`osdu:wks:reference-data--ExistenceKind:1.0.0`](../reference-data/ExistenceKind.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FacilityEventType:1.0.0`](../reference-data/FacilityEventType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FacilityStateType:1.0.0`](../reference-data/FacilityStateType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--FacilityType:1.0.0`](../reference-data/FacilityType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--FacilityType:1.0.0`](../reference-data/FacilityType.1.0.0.md)|Changes: Differences: Different values for description; <br />Different array length; current schema 4, baseline 3; <br />ExtensionProperties removed from current schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FeatureType:1.0.0`](../reference-data/FeatureType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0`](../reference-data/GeoPoliticalEntityType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--GeologicalFormation:1.0.0`](../reference-data/GeologicalFormation.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
@@ -508,7 +509,7 @@
 |&rarr; [`osdu:wks:work-product-component--TubularUmbilical:1.0.0`](../work-product-component/TubularUmbilical.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--VelocityModeling:1.0.0`](../work-product-component/VelocityModeling.1.0.0.md)|Changes: Differences: Different values for ReplacementVelocity.x-osdu-frame-of-reference; <br />title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.0.0`](../work-product-component/WellLog.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:work-product-component--WellLog:1.1.0`](../work-product-component/WellLog.1.1.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema; Conformal with semantic versioning|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:work-product-component--WellLog:1.1.0`](../work-product-component/WellLog.1.1.0.md)|Changes: Differences: Different values for TopDepth.description; <br />Different values for BaseDepth.description; <br />Different values for DepthUnit.description; <br />title added to baseline schema; <br />title added to baseline schema; Conformal with semantic versioning|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.0.0`](../work-product-component/WellboreMarkerSet.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.0.0`](../work-product-component/WellboreTrajectory.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.1.0`](../work-product-component/WellboreTrajectory.1.1.0.md)|Changes: Differences: Different values for TrajectoryStationPropertyTypeID.description; <br />Different values for Name.description; <br />title added to baseline schema; <br />title added to baseline schema; Conformal with semantic versioning|DEVELOPMENT|DEVELOPMENT|

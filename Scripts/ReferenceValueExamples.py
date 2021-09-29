@@ -40,13 +40,13 @@ class ReferenceValueExamples(object):
     def __parse_one_file(file: str):
         et = os.path.basename(file).split('.')[0]
         manifest = Utility.load_json(file)
-        if manifest:
-            items = manifest.get(Constants.MANIFEST_REF_DATA, list())
+        if manifest and Constants.MANIFEST_REF_DATA in manifest:
+            items = manifest.get(Constants.MANIFEST_REF_DATA)
             for item in items:
                 iid = item.get(Constants.SYS_ID).replace(Constants.MANIFEST_SRN_NAMESPACE,
                                                          Constants.SRN_NAMESPACE_PREFIX)
                 if et not in ReferenceValueExamples.EXAMPLE:
-                    ReferenceValueExamples.EXAMPLE[et] = dict()
+                    ReferenceValueExamples.EXAMPLE[et] = {}
                 if et not in ['UnitOfMeasure', 'UnitQuantity']:
                     ReferenceValueExamples.EXAMPLE[et]['default'] = iid
                     break
