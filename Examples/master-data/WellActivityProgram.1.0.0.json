@@ -220,7 +220,7 @@
     ],
     "Phases": [
       {
-        "TypeID": "namespace:reference-data--WellActivityPhaseType:RMOVE:",
+        "TypeID": "namespace:reference-data--WellActivityPhaseType:SomeUniqueWellActivityPhaseTypeID:",
         "WellActivityPlanID": "namespace:master-data--ActivityPlan:SomeUniqueActivityPlanID:",
         "SequenceNo": 12345.6,
         "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",

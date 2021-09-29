@@ -92,31 +92,6 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for RiskCategory.1.0.0
-
-* Status: Authoring
-* Governance: FIXED
-
-
-|`id` with prefix `namespace:reference-data--RiskCategory:`|Name|Description|Code|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|
-|Bit|Bit|Use to categorize a risk as related to the Bit with examples being bit balling, excessive bit wear, low ROP …|Bit|WITSML|Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
-|Completion|Completion|Use to categorize a risk as related to Completion with examples being completion collapse, unable to land completion …|Completion|WITSML|Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
-|Csg|Casing|Use to categorize a risk as related to Casing with examples being casing collapse, casing wear ..|Csg|WITSML|Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
-|DirectionalDrilling|Directional Drilling|Use to categorize a risk as related to Directional Drilling with examples being excessive doglegs, well collision …|DirectionalDrilling|WITSML|Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
-|EquipmentFailure|Equipment Failure|Use to categorize a risk as related to Equipment Failure with examples being BOP events, downhole tool failure …|EquipmentFailure|WITSML|Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
-|HealthSafetyAndEnvironment|Health Safety and Environment|Use to categorize a risk as related to HSE with examples being personnel, information, environment …|HealthSafetyAndEnvironment|WITSML|Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
-|Hyd|Hydraulics|Use to categorize a risk as related to Hydraulics with examples being poor hole cleaning, drilling fluid stability …|Hyd|WITSML|Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c055fc9.|
-|Mech|Mechanical|Use to categorize a risk as related to Mechanical with examples being stuck pipe, drillstring fatigue, drilling dynamics …|Mech|WITSML|Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
-|Other|Other|Use to categorize a risk as related to Other with an example being delay due to political unrest|Other|WITSML|Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
-|TimeRelated|Time Related|Use to categorize a risk as Time related with examples being waiting on resources, waiting on weather …|TimeRelated|WITSML|Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c055fc9.|
-|WellboreStability|Wellbore Stability|Use to categorize a risk as related to Wellbore Stability with examples being ballooning, breakouts, drilling induced fractures …|WellboreStability|WITSML|Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c055fc9.|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # RiskCategory.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

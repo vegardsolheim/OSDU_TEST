@@ -92,22 +92,6 @@ The status of the Bottom Hole Assembly. Proposed reference values: final, progre
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for BhaStatus.1.0.0
-
-* Status: Authoring
-* Governance: OPEN
-
-
-|`id` with prefix `namespace:reference-data--BhaStatus:`|Name|Description|AttributionAuthority|ID|Code|Source|
-|-----|-----|-----|-----|-----|-----|-----|
-|Final|Final|Status as during execution|WITSML|Final|Final|Workbook Authoring/BhaStatus.1.0.0.xlsx; commit SHA ebf3670b.|
-|Planned|Planned|Status in the planning phase|WITSML|Planned|Planned|Workbook Authoring/BhaStatus.1.0.0.xlsx; commit SHA ebf3670b.|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # BhaStatus.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

@@ -281,17 +281,17 @@
         "IntervalTVDTop": 12345.6,
         "IntervalTVDBase": 12345.6,
         "LithostratigraphicIDs": [
-          "namespace:reference-data--LithoStratigraphy:Bed:"
+          "namespace:reference-data--LithoStratigraphy:SomeUniqueLithoStratigraphyID:"
         ],
         "ChronostratigraphicIDs": [
-          "namespace:reference-data--ChronoStratigraphy:Phanerozoic:"
+          "namespace:reference-data--ChronoStratigraphy:SomeUniqueChronoStratigraphyID:"
         ],
         "Description": "Example Description",
         "ReferenceWellboreTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "ReferenceDatum": "Example Reference Datum",
-        "LithologyTypeID": "namespace:reference-data--LithologyType:ANH:",
+        "LithologyTypeID": "namespace:reference-data--LithologyType:alkali%20feldspar%20rhyolite:",
         "LithologyTypeIDs": [
-          "namespace:reference-data--LithologyType:ANH:"
+          "namespace:reference-data--LithologyType:alkali%20feldspar%20rhyolite:"
         ]
       }
     ],

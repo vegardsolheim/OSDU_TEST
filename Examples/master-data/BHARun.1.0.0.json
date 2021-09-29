@@ -255,10 +255,10 @@
     "DrillingStopDateTime": "Example Drilling Stop Date-Time",
     "Dogleg": 12345.6,
     "MaximumDogleg": 12345.6,
-    "StatusBhaID": "namespace:reference-data--BhaStatus:Final:",
+    "StatusBhaID": "namespace:reference-data--BhaStatus:SomeUniqueBhaStatusID:",
     "BitRunNumber": "Example Bit Run Number",
     "StringRunNumber": 12345.6,
-    "TripReasonID": "namespace:reference-data--ReasonTripType:BHA:",
+    "TripReasonID": "namespace:reference-data--ReasonTripType:SomeUniqueReasonTripTypeID:",
     "ObjectiveBha": "Example Objective Bha",
     "RunParameterPlans": [
       {

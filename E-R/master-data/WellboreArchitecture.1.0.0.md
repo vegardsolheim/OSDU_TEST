@@ -11,6 +11,7 @@ Describes the physical structures for a borehole
 * Link to &rarr; [Authoring Schema WellboreArchitecture.1.0.0.json](../../Authoring/master-data/WellboreArchitecture.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreArchitecture.1.0.0.json](../../Generated/master-data/WellboreArchitecture.1.0.0.json)
 * Link to &rarr; [Example Record WellboreArchitecture.1.0.0.json](../../Examples/master-data/WellboreArchitecture.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Well Planning](../../Examples/WorkedExamples/WellPlanning/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -338,7 +338,7 @@
         ],
         "TestFluids": [
           {
-            "TestFluidTypeID": "namespace:reference-data--FluidType:WBM%20-%20PAD%20Mud:",
+            "TestFluidTypeID": "namespace:reference-data--FluidType:SomeUniqueFluidTypeID:",
             "FluidDensityTest": 12345.6,
             "FluidDensitySystem": 12345.6,
             "AmbientTemperature": 12345.6,

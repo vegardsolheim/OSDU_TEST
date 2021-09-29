@@ -1,0 +1,38 @@
+{
+    "id": "osdu:master-data--WellActivityProgram:cbafdcae-1c2f-4fda-a18f-247fce0a91ee",
+    "kind": "osdu:wks:master-data--WellActivityProgram:1.0.0",
+    "version": 1631633665033,
+    "legal": {
+      "legaltags": [
+        "slb-osdu-dev-sis-internal-hq-public-usa-dataset-1"
+      ],
+      "otherRelevantDataCountries": [
+        "US"
+      ]
+    },
+    "acl": {
+      "viewers": [
+        "data.default.owners@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
+      ],
+      "owners": [
+        "data.default.owners@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
+      ]
+    },
+    "data": {
+      "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
+      "RigID": "namespace:master-data--Rig:d78e77ba-4ef6-4f14-a2c6-729cf6f35b41:1631633658713",
+      "Phases": [
+        {
+          "TypeID": "namespace:reference-data--WellActivityPhaseType:Primary:",
+          "WellActivityPlanID": "namespace:master-data--ActivityPlan:unknown:",
+          "WellboreID": "namespace:master-data--Wellbore:a019994e-6237-4d1f-b1ce-088d2ff09c50:1631633656317",
+          "BHARunIDs": [
+            "namespace:master-data--BHARun:94426b49-0fa4-40bb-be92-2fcd943e9ec1:1631633659682",
+            "namespace:master-data--BHARun:1e30ac5a-14b0-4a12-ac36-528f4b5116c4:1631633661507"
+          ],
+          "WellboreArchitectureID": "namespace:master-data--WellboreArchitecture:wa_a019994e-6237-4d1f-b1ce-088d2ff09c50:1631633661916"
+        }
+      ],
+      "TypeID": "namespace:reference-data--WellActivityProgramType:Primary:"
+    }
+  }

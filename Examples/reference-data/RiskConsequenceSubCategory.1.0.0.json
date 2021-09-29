@@ -57,7 +57,7 @@
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
-    "RiskConsequenceCategoryID": "namespace:reference-data--RiskConsequenceCategory:Environment:",
+    "RiskConsequenceCategoryID": "namespace:reference-data--RiskConsequenceCategory:SomeUniqueRiskConsequenceCategoryID:",
     "ExtensionProperties": {}
   }
 }

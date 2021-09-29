@@ -1,0 +1,74 @@
+{
+    "id": "osdu:master-data--Rig:d78e77ba-4ef6-4f14-a2c6-729cf6f35b41",
+    "kind": "osdu:wks:master-data--Rig:1.0.0",
+    "version": 1631633658713,
+    "legal": {
+      "legaltags": [
+        "slb-osdu-dev-sis-internal-hq-public-usa-dataset-1"
+      ],
+      "otherRelevantDataCountries": [
+        "US"
+      ]
+    },
+    "acl": {
+      "viewers": [
+        "data.default.owners@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
+      ],
+      "owners": [
+        "data.default.owners@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
+      ]
+    },
+    "data": {
+      "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
+      "TypeRig": "namespace:reference-data--RigType:land:",
+      "ExtensionProperties": {
+        "YearEntService": 0.0,
+        "Name": "Precision 462",
+        "IsOffshore": false,
+        "NumDerricks": 0.0,
+        "TypeDerrick": "namespace:reference-data--TypeDerrick:triple:",
+        "HTDerrick": 6.096,
+        "RatingHkld": 3780988.372971425,
+        "WTBlock": 200169.9726867225,
+        "NumBlockLines": 0.0,
+        "TypeDrawWorks": "namespace:reference-data--TypeDrawWorks:mechanical:",
+        "RotSystem": "namespace:reference-data--RotSystem:coiledtubing:",
+        "RatingTqRotSys": 67790.89741657,
+        "NumBunks": 0.0,
+        "BunksPerRoom": 0.0,
+        "NumCranes": 0.0,
+        "NumAnch": 0.0,
+        "NumGuideTens": 0.0,
+        "NumRiserTens": 0.0,
+        "NumThrusters": 0.0,
+        "Azimuthing": false
+      }
+    },
+    "meta": [
+      {
+        "kind": "Unit",
+        "name": "m",
+        "persistableReference": "",
+        "propertyNames": [
+          "HTDerrick"
+        ]
+      },
+      {
+        "kind": "Unit",
+        "name": "N",
+        "persistableReference": "",
+        "propertyNames": [
+          "RatingHkld",
+          "WTBlock"
+        ]
+      },
+      {
+        "kind": "Unit",
+        "name": "J",
+        "persistableReference": "",
+        "propertyNames": [
+          "RatingTqRotSys"
+        ]
+      }
+    ]
+  }

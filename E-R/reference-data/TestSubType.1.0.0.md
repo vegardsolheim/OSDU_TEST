@@ -92,68 +92,6 @@ Well Barrier Element test sub-types for the barrier component being tested such 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for TestSubType.1.0.0
-
-* Status: Authoring
-* Governance: FIXED
-
-
-|`id` with prefix `namespace:reference-data--TestSubType:`|Name|Description|AttributionAuthority|ID|Code|Source|
-|-----|-----|-----|-----|-----|-----|-----|
-|Abandoned%20Test|Abandoned Test|Abandoned Test|IPTGlobal|Abandoned%20Test|Abandoned Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|BOP%20Connector%20Test|BOP Connector Test|BOP Connector Test|IPTGlobal|BOP%20Connector%20Test|BOP Connector Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Break%20Test|Break Test|Break Test|IPTGlobal|Break%20Test|Break Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Casing%20%2F%20BOP%20Test|Casing / BOP Test|Casing / BOP Test|IPTGlobal|Casing%20%2F%20BOP%20Test|Casing / BOP Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Casing%20%2F%20Liner%20Test|Casing / Liner Test|Casing / Liner Test|IPTGlobal|Casing%20%2F%20Liner%20Test|Casing / Liner Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Casing%20Seal%20Assembly%20Test|Casing Seal Assembly Test|Casing Seal Assembly Test|IPTGlobal|Casing%20Seal%20Assembly%20Test|Casing Seal Assembly Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Cement%20Unit%20Test|Cement Unit Test|Cement Unit Test|IPTGlobal|Cement%20Unit%20Test|Cement Unit Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Coiled%20Tubing%20BOP%20Test|Coiled Tubing BOP Test|Coiled Tubing BOP Test|IPTGlobal|Coiled%20Tubing%20BOP%20Test|Coiled Tubing BOP Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Crown%20Plugs%20Test|Crown Plugs Test|Crown Plugs Test|IPTGlobal|Crown%20Plugs%20Test|Crown Plugs Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Deck%20Test|Deck Test|Deck Test|IPTGlobal|Deck%20Test|Deck Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Diverter%20Test|Diverter Test|Diverter Test|IPTGlobal|Diverter%20Test|Diverter Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Emergency%20System%20Test|Emergency System Test|Emergency System Test|IPTGlobal|Emergency%20System%20Test|Emergency System Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|FIT%20%2F%20LOT|FIT / LOT|FIT / LOT|IPTGlobal|FIT%20%2F%20LOT|FIT / LOT|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Function%20Test|Function Test|Function Test|IPTGlobal|Function%20Test|Function Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|IRS%20%2F%20CWOR%20%2F%20WCP%20Test|IRS / CWOR / WCP Test|IRS / CWOR / WCP Test|IPTGlobal|IRS%20%2F%20CWOR%20%2F%20WCP%20Test|IRS / CWOR / WCP Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Injection%20Test|Injection Test|Injection Test|IPTGlobal|Injection%20Test|Injection Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Line%20Test|Line Test|Line Test|IPTGlobal|Line%20Test|Line Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Lower%20Completions%20Test|Lower Completions Test|Lower Completions Test|IPTGlobal|Lower%20Completions%20Test|Lower Completions Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Lubricator%20Test|Lubricator Test|Lubricator Test|IPTGlobal|Lubricator%20Test|Lubricator Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|MPD%20Manifold%20Test|MPD Manifold Test|MPD Manifold Test|IPTGlobal|MPD%20Manifold%20Test|MPD Manifold Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Manifold%20Test|Manifold Test|Manifold Test|IPTGlobal|Manifold%20Test|Manifold Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Miscellaneous%20Test|Miscellaneous Test|Miscellaneous Test|IPTGlobal|Miscellaneous%20Test|Miscellaneous Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Negative%20%2F%20Inflow%20Test|Negative / Inflow Test|Negative / Inflow Test|IPTGlobal|Negative%20%2F%20Inflow%20Test|Negative / Inflow Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Operator%20Test|Operator Test|Operator Test|IPTGlobal|Operator%20Test|Operator Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Packer%20%2F%20Hanger%20Test|Packer / Hanger Test|Packer / Hanger Test|IPTGlobal|Packer%20%2F%20Hanger%20Test|Packer / Hanger Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Pilot%20Test|Pilot Test|Pilot Test|IPTGlobal|Pilot%20Test|Pilot Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Plug%20Test|Plug Test|Plug Test|IPTGlobal|Plug%20Test|Plug Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Quick%20Test%20Sub|Quick Test Sub|Quick Test Sub|IPTGlobal|Quick%20Test%20Sub|Quick Test Sub|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|ROV%20Verification%20Test|ROV Verification Test|ROV Verification Test|IPTGlobal|ROV%20Verification%20Test|ROV Verification Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Recommission%20BOP%20Component|Recommission BOP Component|Recommission BOP Component|IPTGlobal|Recommission%20BOP%20Component|Recommission BOP Component|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Rigid%20Conduit%20%2F%20Boost%20Line%20Test|Rigid Conduit / Boost Line Test|Rigid Conduit / Boost Line Test|IPTGlobal|Rigid%20Conduit%20%2F%20Boost%20Line%20Test|Rigid Conduit / Boost Line Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Riser%20Test|Riser Test|Riser Test|IPTGlobal|Riser%20Test|Riser Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|SCSSV%20Test|SCSSV Test|SCSSV Test|IPTGlobal|SCSSV%20Test|SCSSV Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Shear%20Rams%20Test|Shear Rams Test|Shear Rams Test|IPTGlobal|Shear%20Rams%20Test|Shear Rams Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Shop%20Test|Shop Test|Shop Test|IPTGlobal|Shop%20Test|Shop Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Stump%20BOP%20Test|Stump BOP Test|Stump BOP Test|IPTGlobal|Stump%20BOP%20Test|Stump BOP Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Subsea%20BOP%20Interval%20Test|Subsea BOP Interval Test|Subsea BOP Interval Test|IPTGlobal|Subsea%20BOP%20Interval%20Test|Subsea BOP Interval Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Subsea%20BOP%20Latch-up%20Test|Subsea BOP Latch-up Test|Subsea BOP Latch-up Test|IPTGlobal|Subsea%20BOP%20Latch-up%20Test|Subsea BOP Latch-up Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Subsea%20Tree%20Test|Subsea Tree Test|Subsea Tree Test|IPTGlobal|Subsea%20Tree%20Test|Subsea Tree Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Surface%20BOP%20Latch-up%20Test|Surface BOP Latch-up Test|Surface BOP Latch-up Test|IPTGlobal|Surface%20BOP%20Latch-up%20Test|Surface BOP Latch-up Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Surface%20BOP%20Test|Surface BOP Test|Surface BOP Test|IPTGlobal|Surface%20BOP%20Test|Surface BOP Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Surface%20PCE%20Test|Surface PCE Test|Surface PCE Test|IPTGlobal|Surface%20PCE%20Test|Surface PCE Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Surface%20Tree%20Test|Surface Tree Test|Surface Tree Test|IPTGlobal|Surface%20Tree%20Test|Surface Tree Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Termination%20Test|Termination Test|Termination Test|IPTGlobal|Termination%20Test|Termination Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Top%20Drive%20Test%20-%20TIWs%2C%20IBOPs%20%26%20Kelly%20Hose|Top Drive Test - TIWs, IBOPs &amp; Kelly Hose |Top Drive (TIWs, IBOPs &amp; Kelly Hose) Test|IPTGlobal|Top%20Drive%20Test%20-%20TIWs%2C%20IBOPs%20%26%20Kelly%20Hose|Top Drive Test - TIWs, IBOPs &amp; Kelly Hose |Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Tubing%20%2F%20Tubing%20Hanger%20Test|Tubing / Tubing Hanger Test|Tubing / Tubing Hanger Test|IPTGlobal|Tubing%20%2F%20Tubing%20Hanger%20Test|Tubing / Tubing Hanger Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Upper%20Completions%20Test|Upper Completions Test|Upper Completions Test|IPTGlobal|Upper%20Completions%20Test|Upper Completions Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-|Wireline%20PCE%20Test|Wireline PCE Test|Wireline PCE Test|IPTGlobal|Wireline%20PCE%20Test|Wireline PCE Test|Workbook Authoring/TestSubType.1.0.0.xlsx; commit SHA bee7a827.|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # TestSubType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

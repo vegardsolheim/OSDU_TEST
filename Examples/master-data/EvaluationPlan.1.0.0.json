@@ -268,7 +268,7 @@
     ],
     "FormationIntegrityEvaluations": [
       {
-        "PressureTestType": "namespace:reference-data--FormationPressureTestType:FIT:",
+        "PressureTestType": "namespace:reference-data--FormationPressureTestType:SomeUniqueFormationPressureTestTypeID:",
         "DesignKickTolerance": 12345.6,
         "EquivalentMudWeightEstimated": 12345.6,
         "MeasuredDepthCasingShoe": 12345.6,

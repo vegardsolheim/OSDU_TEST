@@ -285,7 +285,7 @@
     "VersionCreationReason": "Example VersionCreationReason",
     "Name": "Example Name",
     "WellboreID": "namespace:master-data--WellPlanningWellbore:SomeUniqueWellPlanningWellboreID:",
-    "JobTypeID": "namespace:reference-data--CementJobType:Primary:",
+    "JobTypeID": "namespace:reference-data--CementJobType:SomeUniqueCementJobTypeID:",
     "JobConfig": "Example Job Config",
     "NameCementedString": "Example Name Cemented String",
     "WorkStringID": "namespace:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
@@ -338,7 +338,7 @@
           "Density": 12345.6,
           "PumpedVolume": 12345.6,
           "OtherVolume": 12345.6,
-          "FluidRheologicalModelID": "namespace:reference-data--FluidRheologicalModelType:Newtonian:",
+          "FluidRheologicalModelID": "namespace:reference-data--FluidRheologicalModelType:SomeUniqueFluidRheologicalModelTypeID:",
           "Viscosity": 12345.6,
           "YieldPoint": 12345.6,
           "N": 12345.6,
@@ -359,7 +359,7 @@
           "CementAdditives": [
             {
               "AdditiveName": "Example Additive Name",
-              "AdditiveTypeID": "namespace:reference-data--AdditiveType:Accelerator:",
+              "AdditiveTypeID": "namespace:reference-data--AdditiveType:SomeUniqueAdditiveTypeID:",
               "AdditiveFormulation": "Example Additive Formulation",
               "AdditiveDensity": 12345.6,
               "AdditiveAmount": 12345.6,
@@ -392,7 +392,7 @@
         "VolDisplaceFluid": 12345.6
       }
     ],
-    "PlugTypeID": "namespace:reference-data--PlugType:Abandonment:",
+    "PlugTypeID": "namespace:reference-data--PlugType:SomeUniquePlugTypeID:",
     "TypeSqueeze": "Example Type Squeeze",
     "SqueezeMeasuredDepth": 12345.6,
     "IsCoilTubing": true,

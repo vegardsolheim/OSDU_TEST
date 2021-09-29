@@ -239,7 +239,7 @@
           "ActivityDepthEnd": 12345.6
         },
         "ParentID": "Example Parent ID",
-        "ActivityCodeID": "namespace:reference-data--ActivityCode:root:",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:SomeUniqueActivityCodeID:",
         "PredecessorsID": "Example Predecessors ID",
         "ProductiveTimeDuration": 12345.6,
         "NonProductiveTimeDuration": 12345.6,
@@ -266,7 +266,7 @@
           "Example ObjectReferenceIDs"
         ],
         "ActivityCodeCatalogVersion": "Example Catalog Version",
-        "ActivityLevel": "namespace:reference-data--ActivityLevel:L1:",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:SomeUniqueActivityLevelID:",
         "PlannedStartTime": "Example Planned Start Time",
         "PlannedEndTime": "Example Planned End Time",
         "PlannedDuration": "Example Planned Duration",

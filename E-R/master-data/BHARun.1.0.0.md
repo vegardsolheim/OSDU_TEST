@@ -11,6 +11,7 @@ A single bottom hole assembly run. This represents the period beginning when the
 * Link to &rarr; [Authoring Schema BHARun.1.0.0.json](../../Authoring/master-data/BHARun.1.0.0.json)
 * Link to &rarr; [Generated Schema BHARun.1.0.0.json](../../Generated/master-data/BHARun.1.0.0.json)
 * Link to &rarr; [Example Record BHARun.1.0.0.json](../../Examples/master-data/BHARun.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Well Planning](../../Examples/WorkedExamples/WellPlanning/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

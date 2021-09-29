@@ -92,25 +92,6 @@ Consequence category of the risk for possible effects on Asset, Business & Reput
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for RiskConsequenceCategory.1.0.0
-
-* Status: Authoring
-* Governance: OPEN
-
-
-|`id` with prefix `namespace:reference-data--RiskConsequenceCategory:`|Name|Description|Code|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|
-|Asset|Asset|Consequences to physical assets such as equipment, products, computing infrastructure|Asset|Well Delivery Schema Group|Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
-|BusinessAndReputation|Business &amp; Reputation|Business consequences should the risk occur. for example: Financial consequences; consequences related to financial audit findings and/or incorrect financial reporting; media and reputational consequences; government, legal and or regulatory consequences; consequences related to damaged relationships with key stakeholders|BusinessAndReputation|Well Delivery Schema Group|Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
-|Environment|Environment|Environmental consequences should the risk occur|Environment|Well Delivery Schema Group|Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
-|HealthAndSafety|Health &amp; Safety|Health and or safety consequences should the risk occur|HealthAndSafety|Well Delivery Schema Group|Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
-|Information|Information|Consequences related damage to or loss of data and information|Information|Well Delivery Schema Group|Workbook Authoring/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 4c34fb7b.|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # RiskConsequenceCategory.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

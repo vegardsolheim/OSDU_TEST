@@ -173,7 +173,7 @@
         "IntervalBaseMeasuredDepth": 12345.6,
         "HoleSectionID": "namespace:master-data--HoleSection:SomeUniqueHoleSectionID:",
         "InstalledTubularAssemblyID": "namespace:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-        "FluidTypeID": "namespace:reference-data--FluidType:WBM%20-%20PAD%20Mud:",
+        "FluidTypeID": "namespace:reference-data--FluidType:SomeUniqueFluidTypeID:",
         "LabReferenceNumber": 12345.6,
         "ViscosityFunnel": 12345.6,
         "Comments": "Example Comments",
@@ -185,7 +185,7 @@
               "FluidPropertyNameID": "namespace:reference-data--FluidPropertyName:MW:",
               "FluidFacets": [
                 {
-                  "Name": "namespace:reference-data--FluidPropertyFacetName:Measured:",
+                  "Name": "namespace:reference-data--FluidPropertyFacetName:SomeUniqueFluidPropertyFacetNameID:",
                   "FluidPropertyFacetNameID": 12345.6,
                   "FluidPropertyUnit": "namespace:reference-data--UnitOfMeasure:m:",
                   "MeasuredPropertyID": "namespace:reference-data--UnitQuantity:API%20neutron:"
