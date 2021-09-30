@@ -28,14 +28,21 @@ abstract class "AbstractSystemProperties" <<abstract>>
    abstract class "AbstractMetaItem" <<abstract>>
    class "UnitOfMeasure" <<reference-data>>
    "AbstractMetaItem" --> "1" "UnitOfMeasure" : "unitOfMeasureID"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "UnitOfMeasure" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractAliasNames" <<abstract>>
+   "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias[]"
    class "UnitQuantity" <<reference-data>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   "UnitQuantity" *-- "1" "AbstractReferenceType" : "allOf"
    class "CoordinateReferenceSystem" <<reference-data>>
    "AbstractMetaItem" --> "1" "CoordinateReferenceSystem" : "coordinateReferenceSystemID"
+   "CoordinateReferenceSystem" *-- "1" "AbstractReferenceType" : "allOf"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    class "CoordinateTransformation" <<reference-data>>
    "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
+   "CoordinateTransformation" *-- "1" "AbstractReferenceType" : "allOf"
    "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations[].TransformationID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"

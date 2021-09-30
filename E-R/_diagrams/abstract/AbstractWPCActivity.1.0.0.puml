@@ -26,20 +26,30 @@ abstract class "AbstractWPCActivity" <<abstract>>
    "AbstractActivityParameter" --> "1" "any-group-type/AnyObject" : "DataObjectParameter"
    class "ParameterKind" <<reference-data>>
    "AbstractActivityParameter" --> "1" "ParameterKind" : "ParameterKindID"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "ParameterKind" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractAliasNames" <<abstract>>
+   "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias[]"
    class "ParameterRole" <<reference-data>>
    "AbstractActivityParameter" --> "1" "ParameterRole" : "ParameterRoleID"
+   "ParameterRole" *-- "1" "AbstractReferenceType" : "allOf"
    class "UnitOfMeasure" <<reference-data>>
    "AbstractActivityParameter" --> "1" "UnitOfMeasure" : "DataQuantityParameterUOMID"
+   "UnitOfMeasure" *-- "1" "AbstractReferenceType" : "allOf"
    class "UnitQuantity" <<reference-data>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   "UnitQuantity" *-- "1" "AbstractReferenceType" : "allOf"
    class "ActivityTemplate" <<master-data>>
    "AbstractWPCActivity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
    abstract class "AbstractMaster" <<abstract>>
    "ActivityTemplate" *-- "1" "AbstractMaster" : "allOf"
-   abstract class "AbstractAliasNames" <<abstract>>
    "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases[]"
+   class "AliasNameType" <<reference-data>>
+   "AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
+   "AliasNameType" *-- "1" "AbstractReferenceType" : "allOf"
    class "StandardsOrganisation" <<reference-data>>
    "AbstractAliasNames" --> "1" "StandardsOrganisation" : "DefinitionOrganisationID"
+   "StandardsOrganisation" *-- "1" "AbstractReferenceType" : "allOf"
    class "Organisation" <<master-data>>
    "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
    "Organisation" *-- "1" "AbstractMaster" : "allOf"
@@ -54,14 +64,20 @@ abstract class "AbstractWPCActivity" <<abstract>>
    "AbstractMaster" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
    class "QuantitativeAccuracyBand" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+   "QuantitativeAccuracyBand" *-- "1" "AbstractReferenceType" : "allOf"
+   class "QualitativeSpatialAccuracyType" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "QualitativeSpatialAccuracyType" : "QualitativeSpatialAccuracyTypeID"
+   "QualitativeSpatialAccuracyType" *-- "1" "AbstractReferenceType" : "allOf"
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
    "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
    class "CoordinateReferenceSystem" <<reference-data>>
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
+   "CoordinateReferenceSystem" *-- "1" "AbstractReferenceType" : "allOf"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    class "CoordinateTransformation" <<reference-data>>
    "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
+   "CoordinateTransformation" *-- "1" "AbstractReferenceType" : "allOf"
    "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations[].TransformationID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
@@ -73,15 +89,29 @@ abstract class "AbstractWPCActivity" <<abstract>>
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    abstract class "AbstractFeatureCollection" <<abstract>>
    "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+   class "SpatialParameterType" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "SpatialParameterType" : "SpatialParameterTypeID"
+   "SpatialParameterType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "SpatialGeometryType" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "SpatialGeometryType" : "SpatialGeometryTypeID"
+   "SpatialGeometryType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "GeoPoliticalEntityType" <<reference-data>>
+   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
+   "GeoPoliticalEntityType" *-- "1" "AbstractReferenceType" : "allOf"
    "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases[]"
    "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntityType" : "GeoTypeID"
    abstract class "AbstractGeoBasinContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
    class "Basin" <<master-data>>
    "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
    "Basin" *-- "1" "AbstractMaster" : "allOf"
    "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAliases[]"
+   class "BasinType" <<reference-data>>
+   "Basin" --> "1" "BasinType" : "BasinTypeID"
+   "BasinType" *-- "1" "AbstractReferenceType" : "allOf"
    "Basin" --> "1" "Basin" : "ParentBasinID"
+   "AbstractGeoBasinContext" --> "1" "BasinType" : "GeoTypeID"
    abstract class "AbstractGeoFieldContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
    class "Field" <<master-data>>
@@ -94,15 +124,28 @@ abstract class "AbstractWPCActivity" <<abstract>>
    "AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
    "Play" *-- "1" "AbstractMaster" : "allOf"
    "Play" *-- "*" "AbstractAliasNames" : "PlayNameAliases[]"
+   class "PlayType" <<reference-data>>
+   "Play" --> "1" "PlayType" : "PlayTypeID"
+   "PlayType" *-- "1" "AbstractReferenceType" : "allOf"
+   "AbstractGeoPlayContext" --> "1" "PlayType" : "GeoTypeID"
    abstract class "AbstractGeoProspectContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
    class "Prospect" <<master-data>>
    "AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
+   class "ProspectType" <<reference-data>>
+   "Prospect" --> "1" "ProspectType" : "ProspectTypeID"
+   "ProspectType" *-- "1" "AbstractReferenceType" : "allOf"
+   "AbstractGeoProspectContext" --> "1" "ProspectType" : "GeoTypeID"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   class "OrganisationType" <<reference-data>>
+   "Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
+   "OrganisationType" *-- "1" "AbstractReferenceType" : "allOf"
    "ActivityTemplate" --> "*" "ParameterKind" : "Parameters[].AllowedParameterKind"
    "ActivityTemplate" *-- "*" "AbstractActivityParameter" : "Parameters[].DefaultValue"
+   abstract class "AbstractPropertyType" <<abstract>>
+   "ActivityTemplate" *-- "*" "AbstractPropertyType" : "Parameters[].PropertyType"
    "ActivityTemplate" --> "*" "UnitQuantity" : "Parameters[].UnitQuantityID"
    class "*Project*" <<master-data>>
    "AbstractWPCActivity" --> "1" "*Project*" : "ParentProjectID"

@@ -61,14 +61,14 @@
       },
       "Name": "TM 5 NE"
     },
-    "RevisionDate": "2021-07-21T00:00:00",
+    "RevisionDate": "2021-07-21T00:00:00+00:00",
     "SourceCRS": {
       "AuthorityCode": {
         "Authority": "EPSG",
         "Code": 23095
       },
       "Name": "ED50 / TM 5 NE",
-      "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23095"
+      "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23095:"
     },
     "Transformation": {
       "AuthorityCode": {
