@@ -92,6 +92,27 @@ Role of the contact within the associated organisation, such as Account owner, S
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for ContactRoleType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+
+
+|`id` with prefix `namespace:reference-data--ContactRoleType:`|Name|Description|Code|Source|
+|-----|-----|-----|-----|-----|
+|AccountOwner|Account Owner|The owner of the Account|AccountOwner|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
+|ClientRepresentative|Client Representative|The client representative associated with the operation|ClientRepresentative|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
+|PartyChief|Party Chief|The party chief associated with the operation|PartyChief|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
+|ProjectManager|Project Manager|The project manager associated with the operation|ProjectManager|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
+|SalesRepresentative|Sales Representative|The sales representative associated with the operation|SalesRepresentative|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
+|SeniorObserver|Senior Observer|The senior observer associated with the operation|SeniorObserver|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
+|TechnicalSupport|Technical Support|The technical support person associated with the operation|TechnicalSupport|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # ContactRoleType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

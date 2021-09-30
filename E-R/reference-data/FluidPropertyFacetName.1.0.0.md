@@ -92,6 +92,25 @@ Reference list of facet names, includes items such as such as  Minimum, Maximum 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for FluidPropertyFacetName.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+
+
+|`id` with prefix `namespace:reference-data--FluidPropertyFacetName:`|Name|Description|AttributionAuthority|Code|Source|
+|-----|-----|-----|-----|-----|-----|
+|Average|Average|The average value of the property measured over the period of time or depth|OSDU|Average|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c.|
+|Estimated|Estimated|The estimated value of the property|OSDU|Estimated|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c.|
+|Maximum|Maximum|The maximum value of the property measured over the period of time or depth|OSDU|Maximum|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c.|
+|Measured|Measured|The measured value of the property|OSDU|Measured|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c.|
+|Minimum|Minimum|The minimum value of the property measured over the period of time or depth|OSDU|Minimum|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c.|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # FluidPropertyFacetName.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

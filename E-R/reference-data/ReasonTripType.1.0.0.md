@@ -92,6 +92,40 @@ BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Dril
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for ReasonTripType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+
+
+|`id` with prefix `namespace:reference-data--ReasonTripType:`|Name|Description|Code|AttributionAuthority|ID|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|BHA|Change Bottomhole Assembly|Change Bottomhole Assembly|BHA|IADC|BHA|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|CM|Condition Mud|Condition Mud|CM|IADC|CM|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|CP|Core Point|Core Point|CP|IADC|CP|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|DMF|Downhole Motor Failure|Downhole Motor Failure|DMF|IADC|DMF|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|DP|Drill Plug|Drill Plug|DP|IADC|DP|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|DSF|Drillstring Fatigue|Drillstring Fatigue|DSF|IADC|DSF|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|DST|Drill Stem Failure|Drill Stem Failure|DST|IADC|DST|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|DTF|Downhole Tool Failure|Downhole Tool Failure|DTF|IADC|DTF|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|FM|Formation Change|Formation Change|FM|IADC|FM|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|HP|Hole Problems|Hole Problems|HP|IADC|HP|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|HR|Hours|Hours|HR|IADC|HR|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|LOG|Run Logs|Run Logs|LOG|IADC|LOG|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|PP|Pump Pressure|Pump Pressure|PP|IADC|PP|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|PR|Penetration Rate|Penetration Rate|PR|IADC|PR|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|RIG|Rig Repair|Rig Repair|RIG|IADC|RIG|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|TD|Total Depth/CSG. Depth|Total Depth/CSG. Depth|TD|IADC|TD|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|TQ|Torque|Torque|TQ|IADC|TQ|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|TW|Twist-Off|Twist-Off|TW|IADC|TW|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|WC|Weather Conditions|Weather Conditions|WC|IADC|WC|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|WO|Washout-Drillstring|Washout-Drillstring|WO|IADC|WO|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # ReasonTripType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

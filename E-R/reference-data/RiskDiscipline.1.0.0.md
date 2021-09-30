@@ -92,6 +92,32 @@ Organisational unit accountable for maintaining appropriate focus on a risk and 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for RiskDiscipline.1.0.0
+
+* Status: Authoring
+* Governance: FIXED
+
+
+|`id` with prefix `namespace:reference-data--RiskDiscipline:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|CEM|Cementing|discipline with specific expertise in wellbore cement and cementing operations|CEM|OSDU|Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4.|
+|DIRLWD|Well Placement|discipline with specific expertise in placement of the wellbore in 3d space and formation measurement/logging while drilling|DIRLWD|OSDU|Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4.|
+|EVAL|Formation Evaluation|Discipline with specific expertise in downhole formation measurement, sampling and evaluation|EVAL|OSDU|Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4.|
+|FLUID|Drilling Fluids|discipline with specific expertise in the fluids used during wellbore construction and interventions|FLUID|OSDU|Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4.|
+|GEOL|Geology|discipline with specific expertise in wellbore geology|GEOL|OSDU|Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4.|
+|GEOMAT|Geomatics|discipline with specific expertise in geomatics|GEOMAT|OSDU|Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4.|
+|GEOMECH|Geomechanics|discipline with specific expertise in wellbore stability and geomechanics|GEOMECH|OSDU|Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4.|
+|LEGAL|Legal|discipline with specific expertise in legal matters|LEGAL|OSDU|Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4.|
+|LOGIST|Logistics|discipline with specific expertise in logistics|LOGIST|OSDU|Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4.|
+|MLOG|Mud Logging|discipline with specific expertise in surface data logging and rock cuttings sample analysis|MLOG|OSDU|Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4.|
+|PP|Pore Pressure|discipline with specific expertise in formation pressures and their management|PP|OSDU|Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4.|
+|SCHAIN|Supply Chain|discipline with specific expertise in supply chain|SCHAIN|OSDU|Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4.|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # RiskDiscipline.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

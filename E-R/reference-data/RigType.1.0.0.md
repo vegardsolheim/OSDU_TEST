@@ -92,6 +92,60 @@ Types of Drilling Rigs. Possible reference values: Barge, Coiled Tubing, Floater
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for RigType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+
+
+|`id` with prefix `namespace:reference-data--RigType:`|Name|Description|AttributionAuthority|ID|Code|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|Barge|Barge|Barge|IADC|Barge|Barge|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Completion%20Package|Completion Package|Completion Package|Shell|Completion%20Package|Completion Package|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Coring%20Unit|Coring Unit|Coring Unit|Shell|Coring%20Unit|Coring Unit|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Crane|Crane|Crane|Shell|Crane|Crane|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Drill%20Ship|Drill Ship|Drill Ship|IADC|Drill%20Ship|Drill Ship|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Floater|Floater|Floater|IADC|Floater|Floater|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Flushby%20Unit|Flushby Unit|Flushby Unit|Shell|Flushby%20Unit|Flushby Unit|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Fracking%20Unit|Fracking Unit|Fracking Unit|Shell|Fracking%20Unit|Fracking Unit|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Heli-Rig|Heli-Rig|Heli-Rig|Shell|Heli-Rig|Heli-Rig|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Hoist%2FLight%20Rig|Hoist/Light Rig|Hoist/Light Rig|Shell|Hoist%2FLight%20Rig|Hoist/Light Rig|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Hydraulic%20W%2FO%20Unit|Hydraulic W/O Unit|Hydraulic W/O Unit|Shell|Hydraulic%20W%2FO%20Unit|Hydraulic W/O Unit|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Jack-up%20over%20Platform|Jack-up over Platform|Jack-up over Platform|Shell|Jack-up%20over%20Platform|Jack-up over Platform|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Jack-up|Jack-up|Jack-up|IADC|Jack-up|Jack-up|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Land|Land|Land|IADC|Land|Land|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Lift%20Boat|Lift Boat|Lift Boat|Shell|Lift%20Boat|Lift Boat|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Motorised%20%28Land%29%20Cantilever|Motorised (Land) Cantilever|Motorised (Land) Cantilever|Shell|Motorised%20%28Land%29%20Cantilever|Motorised (Land) Cantilever|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Other|Other|Other|Shell|Other|Other|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Permanently%20Moored%20Vessel%20for%20Production|Permanently Moored Vessel for Production|Permanently Moored Vessel for Production|Shell|Permanently%20Moored%20Vessel%20for%20Production|Permanently Moored Vessel for Production|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Platform%20-%20Tethered%20Leg%20%28TLP%29|Platform - Tethered Leg (TLP)|Platform - Tethered Leg (TLP)|Shell|Platform%20-%20Tethered%20Leg%20%28TLP%29|Platform - Tethered Leg (TLP)|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Platform%20-%20rigid%20leg|Platform - rigid leg|Platform - rigid leg|Shell|Platform%20-%20rigid%20leg|Platform - rigid leg|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Platform%20Tender-Assisted%20Jack-Up%20Type|Platform Tender-Assisted Jack-Up Type|Platform Tender-Assisted Jack-Up Type|Shell|Platform%20Tender-Assisted%20Jack-Up%20Type|Platform Tender-Assisted Jack-Up Type|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Platform%20Tender-Assisted%20Semi-Sub%20Type|Platform Tender-Assisted Semi-Sub Type|Platform Tender-Assisted Semi-Sub Type|Shell|Platform%20Tender-Assisted%20Semi-Sub%20Type|Platform Tender-Assisted Semi-Sub Type|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Platform|Platform|Platform|IADC|Platform|Platform|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Pro-Rod%20Unit|Pro-Rod Unit|Pro-Rod Unit|Shell|Pro-Rod%20Unit|Pro-Rod Unit|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Pump%20%2F%20Integrity%20Unit|Pump / Integrity Unit|Pump / Integrity Unit|Shell|Pump%20%2F%20Integrity%20Unit|Pump / Integrity Unit|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Pumping%20Unit|Pumping Unit|Pumping Unit|Shell|Pumping%20Unit|Pumping Unit|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Rig%20%2F%20Work%20Unit%20list%20-%20Coil%20Tubing%20Unit|Rig / Work Unit list - Coil Tubing Unit|Rig / Work Unit list - Coil Tubing Unit|Shell|Rig%20%2F%20Work%20Unit%20list%20-%20Coil%20Tubing%20Unit|Rig / Work Unit list - Coil Tubing Unit|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Rigless%20Abandonment%20Unit|Rigless Abandonment Unit|Rigless Abandonment Unit|Shell|Rigless%20Abandonment%20Unit|Rigless Abandonment Unit|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Semi-submersible|Semi-submersible|Semi-submersible|IADC|Semi-submersible|Semi-submersible|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Slickline%20Unit|Slickline Unit|Slickline Unit|Shell|Slickline%20Unit|Slickline Unit|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Snubbing%20Unit|Snubbing Unit|Snubbing Unit|Shell|Snubbing%20Unit|Snubbing Unit|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Spar%20Platform%20Rig|Spar Platform Rig|Spar Platform Rig|Shell|Spar%20Platform%20Rig|Spar Platform Rig|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Swab%20Rig|Swab Rig|Swab Rig|Shell|Swab%20Rig|Swab Rig|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Swamp%20Barge|Swamp Barge|Swamp Barge|Shell|Swamp%20Barge|Swamp Barge|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Tender%20Barge|Tender Barge|Tender Barge|Shell|Tender%20Barge|Tender Barge|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Vessel%20of%20opportunity|Vessel of opportunity|Vessel of opportunity|Shell|Vessel%20of%20opportunity|Vessel of opportunity|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Well%20Intervention%20Vessel|Well Intervention Vessel|Well Intervention Vessel|Shell|Well%20Intervention%20Vessel|Well Intervention Vessel|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Well%20Test%20Unit|Well Test Unit|Well Test Unit|Shell|Well%20Test%20Unit|Well Test Unit|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Wellhead%20Maintenance%20Unit|Wellhead Maintenance Unit|Wellhead Maintenance Unit|Shell|Wellhead%20Maintenance%20Unit|Wellhead Maintenance Unit|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+|Wireline%20Unit|Wireline Unit|Wireline Unit|Shell|Wireline%20Unit|Wireline Unit|Workbook Authoring/RigType.1.0.0.xlsx; commit SHA 3eae1dbf.|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # RigType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

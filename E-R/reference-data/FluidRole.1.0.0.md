@@ -92,6 +92,31 @@ Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole C
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for FluidRole.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+
+
+|`id` with prefix `namespace:reference-data--FluidRole:`|Name|Description|AttributionAuthority|ID|Code|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|Cement%20Displacement|Cement Displacement|Cement Displacement|OSDU|Cement%20Displacement|Cement Displacement|Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a.|
+|Chemical%20Wash|Chemical Wash|Chemical Wash|OSDU|Chemical%20Wash|Chemical Wash|Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a.|
+|Completion%20Fluid|Completion Fluid|Completion Fluid|OSDU|Completion%20Fluid|Completion Fluid|Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a.|
+|Drilling%20Fluid|Drilling Fluid|Drilling Fluid|OSDU|Drilling%20Fluid|Drilling Fluid|Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a.|
+|Flush|Flush|Flush|OSDU|Flush|Flush|Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a.|
+|Hole%20Cleaning%20Sweep|Hole Cleaning Sweep|Hole Cleaning Sweep|OSDU|Hole%20Cleaning%20Sweep|Hole Cleaning Sweep|Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a.|
+|Packer%20Fluid|Packer Fluid|Packer Fluid|OSDU|Packer%20Fluid|Packer Fluid|Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a.|
+|Pipe%20Release%20Pill|Pipe Release Pill|Pipe Release Pill|OSDU|Pipe%20Release%20Pill|Pipe Release Pill|Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a.|
+|Plug|Plug|Plug|OSDU|Plug|Plug|Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a.|
+|Spacer|Spacer|Spacer|OSDU|Spacer|Spacer|Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a.|
+|Suspension%20Fluid|Suspension Fluid|Suspension Fluid|OSDU|Suspension%20Fluid|Suspension Fluid|Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a.|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # FluidRole.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
