@@ -131,3 +131,11 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
 6. **AbstractFacility** and **FacilityType**
    1. Add a description to `AbstractFacility` clarifying the term facility in OSDU.
    2. Update the description for `FacilityType` accordingly.
+6. **WellLog:1.1.0 Corrections**<br>
+   Based on issue 
+   [#255](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/issues/255) 
+   "Well Log Curve depths and units in WellLog_1.1.0", some 
+   deprecated properties (`data.Curves[].TopDepth`, `data.Curves[].BaseDepth`,
+   `data.Curves[].DepthUnit`) have been revived. The names stay unchanged to 
+   avoid disruptions for consumers. The description have been updated to note that
+   the values may refer to other references than only depth.
