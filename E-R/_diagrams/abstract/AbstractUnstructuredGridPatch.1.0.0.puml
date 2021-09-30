@@ -20,6 +20,10 @@ package "AbstractUnstructuredGridPatch.1.0.0 Entity" <<rectangle>>
 {
 abstract class "AbstractUnstructuredGridPatch" <<abstract>>
    note top of "AbstractUnstructuredGridPatch" : Class evaluated\nin this E-R diagram
+   class "CellShapeType" <<reference-data>>
+   "AbstractUnstructuredGridPatch" --> "1" "CellShapeType" : "CellShapeID"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "CellShapeType" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

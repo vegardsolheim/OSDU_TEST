@@ -20,6 +20,13 @@ package "AbstractGeologicUnitInterpretation.1.0.0 Entity" <<rectangle>>
 {
 abstract class "AbstractGeologicUnitInterpretation" <<abstract>>
    note top of "AbstractGeologicUnitInterpretation" : Class evaluated\nin this E-R diagram
+   class "LithologyType" <<reference-data>>
+   "AbstractGeologicUnitInterpretation" --> "1" "LithologyType" : "LithologyTypeID"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "LithologyType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "GeologicUnitShapeType" <<reference-data>>
+   "AbstractGeologicUnitInterpretation" --> "1" "GeologicUnitShapeType" : "GeologicUnitShapeTypeID"
+   "GeologicUnitShapeType" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>
