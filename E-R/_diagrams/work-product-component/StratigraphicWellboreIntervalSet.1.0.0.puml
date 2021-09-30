@@ -182,6 +182,7 @@ class "StratigraphicWellboreIntervalSet" <<work-product-component>>
    "IsolatedInterval" --> "*" "Wellbore" : "IsolatedIntervalBases[].WellboreID"
    "IsolatedInterval" *-- "*" "AbstractFacilityVerticalMeasurement" : "IsolatedIntervalBases[].VerticalMeasurement"
    abstract class "AbstractSingleProperty" <<abstract>>
+   abstract class "AbstractPropertyType" <<abstract>>
    "StratigraphicWellboreIntervalSet" *-- "1" "AbstractWPCGroupType" : "allOf"
    "StratigraphicWellboreIntervalSet" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "StratigraphicWellboreIntervalSet" --> "1" "Wellbore" : "WellboreID"

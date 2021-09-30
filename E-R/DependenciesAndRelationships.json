@@ -1314,7 +1314,9 @@
     ]
   },
   "AbstractSingleProperty.1.0.0": {
-    "dependencies": [],
+    "dependencies": [
+      "AbstractPropertyType.1.0.0"
+    ],
     "entity_name": "AbstractSingleProperty",
     "group": "abstract",
     "inherited_from": [],
@@ -1322,10 +1324,10 @@
     "relations": [
       {
         "cardinality": "1",
-        "name": "PropertyTypeID",
-        "targetEntity": "PropertyType",
-        "targetGroup": "reference-data",
-        "type": "relation"
+        "name": "PropertyType",
+        "targetEntity": "AbstractPropertyType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -3844,7 +3846,8 @@
   "GenericProperty.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractPropertyType.1.0.0"
     ],
     "entity_name": "GenericProperty",
     "group": "work-product-component",
@@ -3949,10 +3952,10 @@
       },
       {
         "cardinality": "1",
-        "name": "PropertyTypeID",
-        "targetEntity": "PropertyType",
-        "targetGroup": "reference-data",
-        "type": "relation"
+        "name": "PropertyType",
+        "targetEntity": "AbstractPropertyType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       },
       {
         "cardinality": "*",

@@ -20,6 +20,8 @@ package "AbstractSingleProperty.1.0.0 Entity" <<rectangle>>
 {
 abstract class "AbstractSingleProperty" <<abstract>>
    note top of "AbstractSingleProperty" : Class evaluated\nin this E-R diagram
+   abstract class "AbstractPropertyType" <<abstract>>
+   "AbstractSingleProperty" *-- "1" "AbstractPropertyType" : "PropertyType"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>
