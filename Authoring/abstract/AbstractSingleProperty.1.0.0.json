@@ -6,13 +6,11 @@
   "description": "One or more generic properties that describes an aspect of the entire interval or zone.  These can be measured or interpreted and represent the entire interval with a single value (e.g., sum, average, min, max, standard deviation).  Often these properties can be used to describe aspects of the interval such as it's gross thickness, porosity, permeability, and reservoir Net to Gross.",
   "type": "object",
   "properties": {
-    "PropertyTypeID": {
-      "type": "string",
-      "title": "Property Type ID",
+    "PropertyType": {
+      "$ref": "../abstract/AbstractPropertyType.1.0.0.json",
+      "title": "Property Type and Name",
       "description": "The relationship to the PropertyType reference data item, typically containing an Energistics PWLS 3 uuid. For better traceability and usability the property name is to be populated in the Name property.",
-      "example": "namespace:reference-data--PropertyType:ace68d4c-7400-431d-9a33-0541b8bfc4b4:",
-      "x-osdu-existing-standard": "Energistics PWLS 3",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PropertyType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+      "x-osdu-existing-standard": "Energistics PWLS 3"
     },
     "Value": {
       "type": "number",
@@ -23,7 +21,7 @@
     }
   },
   "required": [
-    "PropertyTypeID",
+    "PropertyType",
     "Value"
   ]
 }
