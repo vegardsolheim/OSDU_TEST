@@ -36,7 +36,11 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "VerticalDatumOffset"
+        "VerticalDatumOffset",
+        "Faults[0].SeismicFaultLength",
+        "Faults[0].FaultHeaveNumber",
+        "Faults[0].FaultNetSlipNumber",
+        "Faults[0].StratigraphicFaultOffset"
       ]
     },
     {
@@ -46,6 +50,24 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
       "propertyNames": [
         "ReplacementVelocity"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m2",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m2\",\"baseMeasurement\":{\"ancestry\":\"L2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m2:",
+      "propertyNames": [
+        "Faults[0].SeismicFaultSurfaceArea"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "rad",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad:",
+      "propertyNames": [
+        "Faults[0].VerticalFaultDipAngle"
       ]
     }
   ],

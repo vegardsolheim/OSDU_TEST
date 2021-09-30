@@ -64,14 +64,14 @@
           },
           "Name": "New Mexico CS27 East zone"
         },
-        "RevisionDate": "2021-07-29T00:00:00",
+        "RevisionDate": "2021-07-29T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
             "Code": 32012
           },
           "Name": "NAD27 / New Mexico East",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::32012"
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::32012:"
         },
         "Transformation": {
           "AuthorityCode": {
@@ -174,7 +174,7 @@
             "Name": "Horizontal component of 3D system."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00",
+        "RevisionDate": "2020-03-14T00:00:00+00:00",
         "Usages": [
           {
             "AuthorityCode": {
@@ -273,7 +273,7 @@
             "Name": "Geodesy."
           }
         },
-        "RevisionDate": "2019-09-17T00:00:00",
+        "RevisionDate": "2019-09-17T00:00:00+00:00",
         "Usages": [
           {
             "AuthorityCode": {
@@ -380,7 +380,7 @@
           },
           "Name": "New Mexico CS27 East zone"
         },
-        "RevisionDate": "2000-03-07T00:00:00",
+        "RevisionDate": "2000-03-07T00:00:00+00:00",
         "Usages": [
           {
             "AuthorityCode": {
@@ -469,7 +469,7 @@
             "Name": "Hydrography, drilling."
           }
         },
-        "RevisionDate": "2012-08-10T00:00:00",
+        "RevisionDate": "2012-08-10T00:00:00+00:00",
         "Usages": [
           {
             "AuthorityCode": {
