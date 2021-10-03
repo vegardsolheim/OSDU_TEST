@@ -43,7 +43,7 @@
   "osdu:wks:AbstractReferencePropertyType:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractReferenceType:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractRepresentation:1.0.0": "DEVELOPMENT",
-  "osdu:wks:AbstractSingleProperty:1.0.0": "DEVELOPMENT",
+  "osdu:wks:AbstractSingleValueProperty:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractSpatialLocation:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractSpatialReference:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractUnstructuredColumnLayerGridPatch:1.0.0": "DEVELOPMENT",
@@ -284,6 +284,5 @@
   "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": "DEVELOPMENT",
-  "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": "DEVELOPMENT",
-  "schema-namespace:source-context:entity-type:0.0.0": "DEVELOPMENT"
+  "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": "DEVELOPMENT"
 }
