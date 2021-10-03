@@ -1313,14 +1313,14 @@
       }
     ]
   },
-  "AbstractSingleProperty.1.0.0": {
+  "AbstractSingleValueProperty.1.0.0": {
     "dependencies": [
       "AbstractPropertyType.1.0.0"
     ],
-    "entity_name": "AbstractSingleProperty",
+    "entity_name": "AbstractSingleValueProperty",
     "group": "abstract",
     "inherited_from": [],
-    "kind": "osdu:wks:AbstractSingleProperty:1.0.0",
+    "kind": "osdu:wks:AbstractSingleValueProperty:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -8054,7 +8054,7 @@
       "AbstractWorkProductComponent.1.0.0",
       "AbstractFacilityVerticalMeasurement.1.0.0",
       "AbstractAssociatedWellComponent.1.0.0",
-      "AbstractSingleProperty.1.0.0"
+      "AbstractSingleValueProperty.1.0.0"
     ],
     "entity_name": "StratigraphicWellboreIntervalSet",
     "group": "work-product-component",
@@ -8118,7 +8118,7 @@
       {
         "cardinality": "*",
         "name": "StratigraphicIntervals[].Properties[]",
-        "targetEntity": "AbstractSingleProperty.1.0.0",
+        "targetEntity": "AbstractSingleValueProperty.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },

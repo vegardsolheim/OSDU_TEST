@@ -49,7 +49,7 @@
 * [AbstractReferencePropertyType.1.0.0](abstract/AbstractReferencePropertyType.1.0.0.md)
 * [AbstractReferenceType.1.0.0](abstract/AbstractReferenceType.1.0.0.md)
 * [AbstractRepresentation.1.0.0](abstract/AbstractRepresentation.1.0.0.md)
-* [AbstractSingleProperty.1.0.0](abstract/AbstractSingleProperty.1.0.0.md)
+* [AbstractSingleValueProperty.1.0.0](abstract/AbstractSingleValueProperty.1.0.0.md)
 * [AbstractSpatialLocation.1.0.0](abstract/AbstractSpatialLocation.1.0.0.md)
 * [AbstractSpatialReference.1.0.0](abstract/AbstractSpatialReference.1.0.0.md)
 * [AbstractSystemProperties.1.0.0](abstract/AbstractSystemProperties.1.0.0.md)
