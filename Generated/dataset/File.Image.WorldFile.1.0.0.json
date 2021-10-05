@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:dataset--File.Image.WorldFile:1.0.0",
   "title": "File.Image.WorldFile",
-  "description": "Enter a meaningful description for File.Image.WorldFile.",
+  "description": "An file accompanying an File.Image.JPEG, File.Image.PNG or File.Image.TIFF containing the original pixel to 'world' coordinate transformation instructions. Typical file extensions are .jgw, .j2w, .pgw, .tfw, depending on the image type in context.",
   "type": "object",
   "properties": {
     "id": {

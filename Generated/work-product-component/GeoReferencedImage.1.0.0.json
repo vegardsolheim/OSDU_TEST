@@ -128,6 +128,26 @@
               "$ref": "../abstract/AbstractSeismicReferenceDatum.1.0.0.json",
               "title": "Seismic Reference Datum",
               "description": "Seismic Reference Datum for image file."
+            },
+            "AssociatedObjectID": {
+              "type": "string",
+              "title": "Associated Object ID",
+              "description": "The ID of the object (master-data, reference-data, work-product-component or work-product), to which this generic image has been associated.",
+              "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-[\\w\\-\\.]+|reference-data\\-\\-[\\w\\-\\.]+|work-product-component\\-\\-[\\w\\-\\.]+|work-product\\-\\-[\\w\\-\\.]+):[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data"
+                },
+                {
+                  "GroupType": "reference-data"
+                },
+                {
+                  "GroupType": "work-product-component"
+                },
+                {
+                  "GroupType": "work-product"
+                }
+              ]
             }
           },
           "title": "IndividualProperties"
