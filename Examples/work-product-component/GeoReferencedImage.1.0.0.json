@@ -398,6 +398,7 @@
       "SeismicReplacementVelocity": 12345.6,
       "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:"
     },
+    "AssociatedObjectID": "namespace:work-product--AnyWorkProduct:AnyWorkProduct-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ExtensionProperties": {}
   }
 }
