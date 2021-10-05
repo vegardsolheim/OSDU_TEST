@@ -3312,6 +3312,65 @@
       }
     ]
   },
+  "GenericImage.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
+    ],
+    "entity_name": "GenericImage",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--GenericImage:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "AssociatedObjectID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AssociatedObjectID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AssociatedObjectID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AssociatedObjectID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product",
+        "type": "relation"
+      }
+    ]
+  },
   "GenericMasterData.1.0.0": {
     "dependencies": [
       "AbstractAccessControlList.1.0.0",
@@ -3662,6 +3721,34 @@
         "targetEntity": "AbstractSeismicReferenceDatum.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "AssociatedObjectID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AssociatedObjectID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AssociatedObjectID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AssociatedObjectID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product",
+        "type": "relation"
       }
     ]
   },

@@ -125,6 +125,14 @@ class "GeoReferencedImage" <<work-product-component>>
    "SeismicBinGrid" *-- "1" "AbstractBinGrid" : "allOf"
    "GeoReferencedImage" *-- "1" "AbstractBinGrid" : "BinGrid"
    "GeoReferencedImage" *-- "1" "AbstractSeismicReferenceDatum" : "SeismicReferenceDatum"
+   class "master-data/AnyObject" <<master-data>>
+   "GeoReferencedImage" --> "1" "master-data/AnyObject" : "AssociatedObjectID"
+   class "reference-data/AnyObject" <<reference-data>>
+   "GeoReferencedImage" --> "1" "reference-data/AnyObject" : "AssociatedObjectID"
+   class "work-product-component/AnyObject" <<work-product-component>>
+   "GeoReferencedImage" --> "1" "work-product-component/AnyObject" : "AssociatedObjectID"
+   class "work-product/AnyObject" <<work-product>>
+   "GeoReferencedImage" --> "1" "work-product/AnyObject" : "AssociatedObjectID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

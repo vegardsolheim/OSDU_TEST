@@ -225,6 +225,7 @@
 * [DataQuality.1.0.0](work-product-component/DataQuality.1.0.0.md)
 * [Document.1.0.0](work-product-component/Document.1.0.0.md)
 * [FaultSystem.1.0.0](work-product-component/FaultSystem.1.0.0.md)
+* [GenericImage.1.0.0](work-product-component/GenericImage.1.0.0.md)
 * [GeoReferencedImage.1.0.0](work-product-component/GeoReferencedImage.1.0.0.md)
 * [Image.1.0.0](work-product-component/Image.1.0.0.md)
 * [NotionalSeismicLine.1.0.0](work-product-component/NotionalSeismicLine.1.0.0.md)

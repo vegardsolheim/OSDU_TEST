@@ -85,7 +85,7 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 # Reference Values for AliasNameTypeClass.1.0.0
 
 * Status: Published
-* Governance: OPEN
+* Governance: LOCAL
 
 
 |`id` with prefix `namespace:reference-data--AliasNameTypeClass:`|Name|ID|Description|Code|AttributionAuthority|Source|
@@ -106,6 +106,8 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AliasNameType.1.0.0](AliasNameType.1.0.0.md) | AliasNameTypeClassID | one |
+| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one |
+| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -172,6 +172,7 @@ An image representation which contains a coordinate reference system or relates 
 |data.SeismicReferenceDatum.SeismicDatumOffset|[AbstractSeismicReferenceDatum.1.0.0](../abstract/AbstractSeismicReferenceDatum.1.0.0.md)|number|optional|Seismic Datum Offset|Amount shift from geodetic vertical reference surface (Vertical CRS id) to seismic datum, positive up.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SeismicReferenceDatum.SeismicReplacementVelocity|[AbstractSeismicReferenceDatum.1.0.0](../abstract/AbstractSeismicReferenceDatum.1.0.0.md)|number|optional|Seismic Replacement Velocity|Value used to produce vertical static shifts in data|(No pattern)|(No format)|UOM:length per time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SeismicReferenceDatum.VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.0.md)|[AbstractSeismicReferenceDatum.1.0.0](../abstract/AbstractSeismicReferenceDatum.1.0.0.md)|string|optional|Vertical Measurement Type ID|Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.AssociatedObjectID| |string|optional|Associated Object ID|The ID of the object (master-data, reference-data, work-product-component or work-product), to which this generic image has been associated.|<code>^[\w\-\.]+:(master-data\-\-[\w\-\.]+&#124;reference-data\-\-[\w\-\.]+&#124;work-product-component\-\-[\w\-\.]+&#124;work-product\-\-[\w\-\.]+):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -190,6 +191,7 @@ An image representation which contains a coordinate reference system or relates 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [SeismicGeoRefImageWorkProduct.1.0.0](../work-product/SeismicGeoRefImageWorkProduct.1.0.0.md) | Components[] | many (as array) |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) |

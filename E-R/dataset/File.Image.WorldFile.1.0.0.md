@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # File.Image.WorldFile [Status: Pending]
-Enter a meaningful description for File.Image.WorldFile.
+An file accompanying an File.Image.JPEG, File.Image.PNG or File.Image.TIFF containing the original pixel to 'world' coordinate transformation instructions. Typical file extensions are .jgw, .j2w, .pgw, .tfw, depending on the image type in context.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Image.WorldFile:1.0.0`
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook File.Image.WorldFile.1.0.0.xlsx](../../Proposals/dataset/File.Image.WorldFile.1.0.0.xlsx)
@@ -98,6 +98,14 @@ Enter a meaningful description for File.Image.WorldFile.
 | Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Datasets[] | many (as array) |
 | Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | many (as array) |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | TraceRelationFileID | one |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram File.Image.WorldFile
+ 
+![File.Image.WorldFile.1.0.0](../_diagrams/dataset/File.Image.WorldFile.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
