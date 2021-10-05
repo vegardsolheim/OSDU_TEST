@@ -36,10 +36,13 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
+        "FacilitySpecifications[0].FacilitySpecificationQuantity",
+        "VerticalMeasurement.VerticalMeasurement",
         "MeasuredDepthTop",
         "TrueVerticalDepthTop",
         "IsolatedIntervalBases[].MeasuredDepthBase",
-        "IsolatedIntervalBases[].TrueVerticalDepthBase"
+        "IsolatedIntervalBases[].TrueVerticalDepthBase",
+        "IsolatedIntervalBases[0].VerticalMeasurement.VerticalMeasurement"
       ]
     }
   ],

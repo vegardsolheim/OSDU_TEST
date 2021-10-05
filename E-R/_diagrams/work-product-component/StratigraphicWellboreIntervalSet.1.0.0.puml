@@ -181,7 +181,8 @@ class "StratigraphicWellboreIntervalSet" <<work-product-component>>
    "IsolatedInterval" *-- "*" "AbstractAssociatedWellComponent" : "AssociatedWellComponents[]"
    "IsolatedInterval" --> "*" "Wellbore" : "IsolatedIntervalBases[].WellboreID"
    "IsolatedInterval" *-- "*" "AbstractFacilityVerticalMeasurement" : "IsolatedIntervalBases[].VerticalMeasurement"
-   abstract class "AbstractSingleProperty" <<abstract>>
+   abstract class "AbstractSingleValueProperty" <<abstract>>
+   abstract class "AbstractPropertyType" <<abstract>>
    "StratigraphicWellboreIntervalSet" *-- "1" "AbstractWPCGroupType" : "allOf"
    "StratigraphicWellboreIntervalSet" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "StratigraphicWellboreIntervalSet" --> "1" "Wellbore" : "WellboreID"
@@ -222,7 +223,7 @@ class "StratigraphicWellboreIntervalSet" <<work-product-component>>
    "GeobodyInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
    "GeobodyInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    "StratigraphicWellboreIntervalSet" *-- "*" "AbstractAssociatedWellComponent" : "StratigraphicIntervals[].AssociatedWellComponents[]"
-   "StratigraphicWellboreIntervalSet" *-- "*" "AbstractSingleProperty" : "StratigraphicIntervals[].Properties[]"
+   "StratigraphicWellboreIntervalSet" *-- "*" "AbstractSingleValueProperty" : "StratigraphicIntervals[].Properties[]"
    class "HorizonInterpretation" <<work-product-component>>
    "StratigraphicWellboreIntervalSet" --> "*" "HorizonInterpretation" : "StratigraphicIntervalBoundaries[].HorizonInterpretationID"
    "HorizonInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"

@@ -32,25 +32,28 @@
   "meta": [
     {
       "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "SampleInterval",
+        "StartDepth",
+        "EndDepth",
+        "TraceLength",
+        "VerticalDatumOffset",
+        "ShiftApplied",
+        "StackOffsetRangeMax",
+        "StackOffsetRangeMin"
+      ]
+    },
+    {
+      "kind": "Unit",
       "name": "s",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"s\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:s:",
       "propertyNames": [
         "StartTime",
         "EndTime"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-      "propertyNames": [
-        "StartDepth",
-        "EndDepth",
-        "VerticalDatumOffset",
-        "StackOffsetRangeMax",
-        "StackOffsetRangeMin"
       ]
     },
     {

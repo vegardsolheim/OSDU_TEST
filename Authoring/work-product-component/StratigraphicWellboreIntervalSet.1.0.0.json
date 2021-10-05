@@ -105,7 +105,7 @@
                 "title": "Properties",
                 "description": "One or more generic properties that describes an aspect of the entire interval or zone.  These can be measured or interpreted and represent the entire interval with a single value (e.g., sum, average, min, max, standard deviation).  Often these properties can be used to describe aspects of the interval such as it's gross thickness, porosity, permeability, and reservoir Net to Gross.",
                 "items": {
-                  "$ref": "../abstract/AbstractSingleProperty.1.0.0.json"
+                  "$ref": "../abstract/AbstractSingleValueProperty.1.0.0.json"
                 }
               }
             }
