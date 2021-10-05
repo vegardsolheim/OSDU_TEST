@@ -15,7 +15,7 @@ It is the data loader's responsibility to populate data records with this contex
 If this is not possible, the data become unavailable to general workflows.
 
 ### Enable Cross-computation, Comparability, Analytics-Readiness
-The first principle is an obstacle to consumers. It is error prone to expect that
+The first principle is an obstacle to consumers. It is error-prone to expect that
 consumers remember to convert data before using them. Instead, the ecosystem must
 offer a service, which provides a normalized view.
 * Unit of Measure &rarr; base unit, usually the SI base unit {scale=1.0, offset=0.0} 
@@ -63,8 +63,8 @@ frame of reference context is carried forward.
    property names and provide the self-contained `PersistableReference` string.
 1. Comparison with the schema's property tags, it is possible to report missing
    items in the `meta`.
-1. Individual unit of measure of CRS identifiers next to the property names are not 
-   longer required ad _were_ generally removed from the schema.
+1. Individual unit of measure of CRS identifiers next to the property names are no
+   longer required and _were_ generally removed from the schema.
 
 ## Property Tagging - Schema Level
 Properties, which are subject to frame of reference conversions are marked with
@@ -79,7 +79,17 @@ the `x-osdu-frame-of-reference`:
     a sibling property. <br/>
     `"x-osdu-frame-of-reference": UOM_via_property:UnitOfMeasureID` <br/>
     where `UnitOfMeasureID` is the property name containing the unit reference.
-    This option is currently not yet supported by the normalizer.
+    This option is currently not yet supported by the normalizer. However, recently 
+    (after R3 milestone 7)
+    the Normalizer handles such definitions via the `meta[]` using the `[]` as array 
+    notation for property name reference in the `propertyNames[]` array. This way it 
+    is possible to provide unit contexts for objects in arrays.
+    Examples:
+    * `"VerticalMeasurements[].VerticalMeasurement"` &rarr; **_all_** objects in the `
+      VerticalMeasurements[]` array refer to the same unit as declare in the given `
+      ` element.
+    * `"VerticalMeasurements[2].VerticalMeasurement"` &rarr; the unit context in the 
+      given `meta[]` array element applies **_only to the third object_**.
 * Coordinate Reference System
   * The property is tagged by<br>
     `"x-osdu-frame-of-reference": "CRS:"` for structured spatial structures, e.g.

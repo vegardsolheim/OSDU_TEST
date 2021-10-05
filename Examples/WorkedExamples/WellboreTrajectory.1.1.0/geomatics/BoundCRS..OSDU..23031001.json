@@ -61,14 +61,14 @@
       },
       "Name": "UTM zone 31N"
     },
-    "RevisionDate": "2021-07-21T00:00:00",
+    "RevisionDate": "2021-07-21T00:00:00+00:00",
     "SourceCRS": {
       "AuthorityCode": {
         "Authority": "EPSG",
         "Code": 23031
       },
       "Name": "ED50 / UTM zone 31N",
-      "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031"
+      "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:ProjectedCRS::EPSG::23031:"
     },
     "Transformation": {
       "AuthorityCode": {
