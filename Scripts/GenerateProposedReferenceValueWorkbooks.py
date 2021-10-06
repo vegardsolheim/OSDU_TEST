@@ -13,7 +13,7 @@ class GenerateProposedReferenceValueWorkbooks(object):
     and check whether a proposal workbook in the reference-values repo path (via environment REFERENCE_VALUES_REPO)
     exists. If not, create an empty workbook with the schema's properties."""
     SKIP = ['UnitOfMeasureConfiguration']
-    
+
     def __init__(self):
         if Constants.REFERENCE_VALUES_REPO is None:
             Logger.log_error_or_warning('Warning: Environment setting "REFERENCE_VALUES_REPO" to connect to the '
