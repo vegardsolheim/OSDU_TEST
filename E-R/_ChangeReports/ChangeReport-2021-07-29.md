@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 259-meta-examples</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 257-UoM-Mappings</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2021-07-29 14:00:18+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [SLB]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|73c01258ba113fbb38c7e927300cf7f877aced09|_To be updated manually when publishing to the community repository._|
@@ -128,6 +128,7 @@
 |&rarr; [`osdu:wks:reference-data--BasinType:1.0.0`](../reference-data/BasinType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--BinGridDefinitionMethodType:1.0.0`](../reference-data/BinGridDefinitionMethodType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CalculationMethodType:1.0.0`](../reference-data/CalculationMethodType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
+|`osdu:wks:reference-data--CatalogMapStateType:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../reference-data/CollectionPurpose.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CompressionMethodType:1.0.0`](../reference-data/CompressionMethodType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ContractorType:1.0.0`](../reference-data/ContractorType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
@@ -142,6 +143,9 @@
 |&rarr; [`osdu:wks:reference-data--DrillingReasonType:1.0.0`](../reference-data/DrillingReasonType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--EncodingFormatType:1.0.0`](../reference-data/EncodingFormatType.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />Different values for x-osdu-governance-model|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ExistenceKind:1.0.0`](../reference-data/ExistenceKind.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
+|`osdu:wks:reference-data--ExternalCatalogNamespace:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:reference-data--ExternalUnitQuantity:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FacilityEventType:1.0.0`](../reference-data/FacilityEventType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FacilityStateType:1.0.0`](../reference-data/FacilityStateType.1.0.0.md)|Changes: Differences: title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FacilityType:1.0.0`](../reference-data/FacilityType.1.0.0.md)|Changes: Differences: Different values for description; <br />Different array length; current schema 4, baseline 3; <br />ExtensionProperties removed from current schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
@@ -451,13 +455,17 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 6**
+**Number of new Schemas: 10**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractSpatialReference:1.0.0`](../abstract/AbstractSpatialReference.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--File.GeoJSON:1.0.0`](../dataset/File.GeoJSON.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0`](../dataset/FileCollection.Esri.Shape.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:reference-data--CatalogMapStateType:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:reference-data--ExternalCatalogNamespace:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:reference-data--ExternalUnitQuantity:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--MarkerPropertyType:1.0.0`](../reference-data/MarkerPropertyType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](../work-product-component/PersistedCollection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../work-product-component/WellboreMarkerSet.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
