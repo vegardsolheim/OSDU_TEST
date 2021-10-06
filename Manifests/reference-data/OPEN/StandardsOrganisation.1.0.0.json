@@ -839,6 +839,40 @@
         "AttributionRevision": "R3",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64800a36."
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:CWLS",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Canadian Well Logging Society",
+        "NameAlias": [
+          {
+            "AliasName": "CWLS",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
+        "Description": "Canadian Well Logging Society - The oldest organization devoted to log analysis, incorporated in Calgary, Canada in 1957.",
+        "Code": "CWLS",
+        "AttributionAuthority": "CWLS",
+        "AttributionPublication": "https://www.cwls.org",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA ac0571ae."
+      }
     }
   ]
 }

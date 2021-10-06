@@ -55,6 +55,11 @@
     "FileName": "Manifests/reference-data/OPEN/CalculationMethodType.1.0.0.json"
   },
   {
+    "kind": "reference-data--CatalogMapStateType:1.0.0",
+    "Key": "CatalogMapStateType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/CatalogMapStateType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--CollectionPurpose:1.0.0",
     "Key": "CollectionPurpose.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/CollectionPurpose.1.0.0.json"
@@ -138,6 +143,21 @@
     "kind": "reference-data--ExistenceKind:1.0.0",
     "Key": "ExistenceKind.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/ExistenceKind.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--ExternalCatalogNamespace:1.0.0",
+    "Key": "ExternalCatalogNamespace.1.0.0",
+    "FileName": "Manifests/reference-data/LOCAL/ExternalCatalogNamespace.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--ExternalUnitQuantity:1.0.0",
+    "Key": "ExternalUnitQuantity.1.0.0",
+    "FileName": "Missing"
+  },
+  {
+    "kind": "reference-data--ExternalUnitOfMeasure:1.0.0",
+    "Key": "ExternalUnitOfMeasure.1.0.0",
+    "FileName": "Missing"
   },
   {
     "kind": "reference-data--FacilityEventType:1.0.0",
