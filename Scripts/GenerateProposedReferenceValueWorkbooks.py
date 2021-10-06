@@ -12,7 +12,8 @@ class GenerateProposedReferenceValueWorkbooks(object):
     """Scan all Generated/reference-data schema definitions, which include AbstractReferenceType.1.0.0.json
     and check whether a proposal workbook in the reference-values repo path (via environment REFERENCE_VALUES_REPO)
     exists. If not, create an empty workbook with the schema's properties."""
-
+    SKIP = ['UnitOfMeasureConfiguration']
+    
     def __init__(self):
         if Constants.REFERENCE_VALUES_REPO is None:
             Logger.log_error_or_warning('Warning: Environment setting "REFERENCE_VALUES_REPO" to connect to the '
@@ -38,9 +39,16 @@ class GenerateProposedReferenceValueWorkbooks(object):
             entity = os.path.splitext(os.path.basename(file))[0]
             existing.add(entity)
         for entity in defined:
-            if entity not in existing:
+            if entity not in existing and self.__process_this_one(entity):
                 book = ReferenceValueProposalWorkbook(entity)
                 book.save_wb()
+
+    @staticmethod
+    def __process_this_one(entity: str) -> bool:
+        return all(
+            one not in entity
+            for one in GenerateProposedReferenceValueWorkbooks.SKIP
+        )
 
     @staticmethod
     def __is_reference(path: str) -> bool:
