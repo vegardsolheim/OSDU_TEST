@@ -360,6 +360,11 @@
     "FileName": "Manifests/reference-data/LOCAL/PlayType.1.0.0.json"
   },
   {
+    "kind": "reference-data--PressureMeasurementType:1.0.0",
+    "Key": "PressureMeasurementType.1.0.0",
+    "FileName": "Missing"
+  },
+  {
     "kind": "reference-data--ProcessingParameterType:1.0.0",
     "Key": "ProcessingParameterType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ProcessingParameterType.1.0.0.json"
@@ -418,6 +423,21 @@
     "kind": "reference-data--ResourceSecurityClassification:1.0.0",
     "Key": "ResourceSecurityClassification.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ResourceSecurityClassification.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--RockSampleAnalysisFluidType:1.0.0",
+    "Key": "RockSampleAnalysisFluidType.1.0.0",
+    "FileName": "Missing"
+  },
+  {
+    "kind": "reference-data--RockSampleAnalysisMethodType:1.0.0",
+    "Key": "RockSampleAnalysisMethodType.1.0.0",
+    "FileName": "Missing"
+  },
+  {
+    "kind": "reference-data--RockSampleAnalysisType:1.0.0",
+    "Key": "RockSampleAnalysisType.1.0.0",
+    "FileName": "Missing"
   },
   {
     "kind": "reference-data--RockSampleType:1.0.0",
