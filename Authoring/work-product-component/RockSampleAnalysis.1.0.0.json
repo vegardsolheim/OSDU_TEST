@@ -1,0 +1,174 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/RockSampleAnalysis.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RockSampleAnalysis",
+  "description": "The meta-data about a rock sample analysis related to core or outcrop rock samples.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore ID",
+          "description": "Unique wellbore identifier. Required\u00a0when\u00a0RockSampleAnalysis does not have relationship with master-data Core.  E.g. analysis for sidewall core.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "CoreIDs": {
+          "type": "array",
+          "title": "Core IDs",
+          "description": "Identifies the Core(s) on which this batch of analysis was performed.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Core:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "RockSampleNames": {
+          "type": "array",
+          "description": "An array of rock sample names.  e.g. for samples not recorded as RockSample master-data.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "AnalysisDate": {
+          "type": "string",
+          "description": "The date the batch of rock sample analysis was performed.",
+          "format": "date-time"
+        },
+        "TopDepth": {
+          "type": "number",
+          "description": "The first depth index from the analysis result."
+        },
+        "BottomDepth": {
+          "type": "number",
+          "description": "The last depth index from the analysis result."
+        },
+        "DepthUOM": {
+          "type": "string",
+          "description": "Unit of measure for TopDepth and BottomDepth.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "RockSampleCount": {
+          "type": "number",
+          "description": "The number of rock samples involved in this batch of analysis."
+        },
+        "Analyses": {
+          "type": "array",
+          "description": "Analyses performed",
+          "x-osdu-indexing": {
+            "type": "flattened"
+          },
+          "items": {
+            "type": "object",
+            "description": "Analyses performed",
+            "properties": {
+              "AnalysisDescription": {
+                "type": "string",
+                "description": "A descriptive comment for this analysis."
+              },
+              "AnalysisTypeID": {
+                "type": "string",
+                "description": "Identifies the Rock Sample Analysis Type. e.g. Horizontal Permeability.",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RockSampleAnalysisType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "AnalysisMethodTypeID": {
+                "type": "string",
+                "description": "Identifies the Rock Sample Analysis Method. e.g. Klinkenberg.",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RockSampleAnalysisMethodType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "SaturatingFluidTypeID": {
+                "type": "string",
+                "description": "Identifies the saturating fluid used in the analysis. E.g. Air, Brine",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RockSampleAnalysisFluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "DisplacingFluidTypeID": {
+                "type": "string",
+                "description": "Identifies the displacing fluid used in the analysis. E.g. Helium, Oil",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RockSampleAnalysisFluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "PressureMeasurementTypeID": {
+                "type": "string",
+                "description": "Identifies the environment where the pressure was measured. E.g. Ambient, Overburden",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PressureMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "AnalysisSpecifications": {
+                "type": "array",
+                "description": "Parameters (e.g. Pressure, Time) and parameter values involved in the analysis.",
+                "x-osdu-indexing": {
+                  "type": "flattened"
+                },
+                "items": {
+                  "type": "object",
+                  "title": "AbstractSpecification",
+                  "description": "An array element of an analysis specifying the numeric, text or date-time value associated with a ParameterType.",
+                  "properties": {
+                    "EffectiveDateTime": {
+                      "type": "string",
+                      "description": "The date and time at which this specification becomes effective.",
+                      "format": "date-time"
+                    },
+                    "TerminationDateTime": {
+                      "type": "string",
+                      "description": "The first point in time when this specification is no longer in effect.",
+                      "format": "date-time"
+                    },
+                    "SpecificationQuantity": {
+                      "type": "number",
+                      "description": "The numeric value of the parameter.",
+                      "x-osdu-frame-of-reference": "UOM_via_property:UnitOfMeasureID"
+                    },
+                    "SpecificationDate": {
+                      "type": "string",
+                      "description": "The date value of the parameter.",
+                      "format": "date"
+                    },
+                    "SpecificationDateTime": {
+                      "type": "string",
+                      "description": "The date and time value of the parameter.",
+                      "format": "date-time"
+                    },
+                    "SpecificationIndicator": {
+                      "type": "boolean",
+                      "description": "The indicator value of the parameter."
+                    },
+                    "SpecificationText": {
+                      "type": "string",
+                      "description": "The text value of the parameter."
+                    },
+                    "SpecificationTime": {
+                      "type": "string",
+                      "description": "The time value of the parameter.",
+                      "format": "time"
+                    },
+                    "UnitOfMeasureID": {
+                      "type": "string",
+                      "description": "The unit for the quantity parameter, like metre (m in SI units system) for quantity Length.",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                    },
+                    "ParameterTypeID": {
+                      "type": "string",
+                      "description": "Parameter representing a property or characteristic.",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ParameterType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "DepthShifts": {
+          "type": "string",
+          "description": "The WellLog representation carrying the core-depth to logging-depth correction or mapping used or to be used with this analysis.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellLog:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      }
+    }
+  ]
+}
