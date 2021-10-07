@@ -39,7 +39,8 @@
         "TopDepthMeasuredDepth",
         "ExtrapolatedMeasuredDepth",
         "BaseDepthMeasuredDepth",
-        "TieMeasuredDepth"
+        "TieMeasuredDepth",
+        "VerticalMeasurement.VerticalMeasurement"
       ]
     }
   ],

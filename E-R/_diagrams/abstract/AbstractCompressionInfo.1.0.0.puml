@@ -20,6 +20,10 @@ package "AbstractCompressionInfo.1.0.0 Entity" <<rectangle>>
 {
 abstract class "AbstractCompressionInfo" <<abstract>>
    note top of "AbstractCompressionInfo" : Class evaluated\nin this E-R diagram
+   class "CompressionMethodType" <<reference-data>>
+   "AbstractCompressionInfo" --> "1" "CompressionMethodType" : "CompressionMethodTypeID"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "CompressionMethodType" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

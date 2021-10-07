@@ -23,6 +23,11 @@ abstract class "AbstractReferencePropertyType" <<abstract>>
    abstract class "AbstractPropertyType" <<abstract>>
    class "UnitQuantity" <<reference-data>>
    "AbstractReferencePropertyType" --> "1" "UnitQuantity" : "UnitQuantityID"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "UnitQuantity" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractAliasNames" <<abstract>>
+   "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias[]"
+   "AbstractReferencePropertyType" *-- "1" "AbstractPropertyType" : "PropertyType"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>
