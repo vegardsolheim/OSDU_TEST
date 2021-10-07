@@ -362,7 +362,7 @@
   {
     "kind": "reference-data--PressureMeasurementType:1.0.0",
     "Key": "PressureMeasurementType.1.0.0",
-    "FileName": "Missing"
+    "FileName": "Manifests/reference-data/FIXED/PressureMeasurementType.1.0.0.json"
   },
   {
     "kind": "reference-data--ProcessingParameterType:1.0.0",
@@ -427,17 +427,17 @@
   {
     "kind": "reference-data--RockSampleAnalysisFluidType:1.0.0",
     "Key": "RockSampleAnalysisFluidType.1.0.0",
-    "FileName": "Missing"
+    "FileName": "Manifests/reference-data/OPEN/RockSampleAnalysisFluidType.1.0.0.json"
   },
   {
     "kind": "reference-data--RockSampleAnalysisMethodType:1.0.0",
     "Key": "RockSampleAnalysisMethodType.1.0.0",
-    "FileName": "Missing"
+    "FileName": "Manifests/reference-data/OPEN/RockSampleAnalysisMethodType.1.0.0.json"
   },
   {
     "kind": "reference-data--RockSampleAnalysisType:1.0.0",
     "Key": "RockSampleAnalysisType.1.0.0",
-    "FileName": "Missing"
+    "FileName": "Manifests/reference-data/OPEN/RockSampleAnalysisType.1.0.0.json"
   },
   {
     "kind": "reference-data--RockSampleType:1.0.0",

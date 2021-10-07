@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:GRAINDEN",
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:AIR",
       "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
       "acl": {
         "owners": [
@@ -21,15 +21,15 @@
         ]
       },
       "data": {
-        "Name": "Grain Density",
+        "Name": "Air",
         "NameAlias": [
           {
-            "AliasName": "GRAINDEN"
+            "AliasName": "AIR"
           }
         ],
-        "ID": "GRAINDEN",
-        "Description": "Grain Density of the Rock Plug or Sample",
-        "Code": "GRAINDEN",
+        "ID": "AIR",
+        "Description": "Air",
+        "Code": "AIR",
         "AttributionAuthority": "Shell",
         "AttributionPublication": "OSDU Model Donation",
         "AttributionRevision": "DD-2021",
@@ -37,7 +37,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:POR",
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:BRINE",
       "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
       "acl": {
         "owners": [
@@ -56,15 +56,15 @@
         ]
       },
       "data": {
-        "Name": "Total Porosity",
+        "Name": "Brine",
         "NameAlias": [
           {
-            "AliasName": "POR"
+            "AliasName": "BRINE"
           }
         ],
-        "ID": "POR",
-        "Description": "Total Porosity of the Rock Plug or Sample",
-        "Code": "POR",
+        "ID": "BRINE",
+        "Description": "Brine (Salt water)",
+        "Code": "BRINE",
         "AttributionAuthority": "Shell",
         "AttributionPublication": "OSDU Model Donation",
         "AttributionRevision": "DD-2021",
@@ -72,7 +72,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:HPERM",
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:OIL",
       "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
       "acl": {
         "owners": [
@@ -91,15 +91,15 @@
         ]
       },
       "data": {
-        "Name": "Horizontal Permeability",
+        "Name": "Oil",
         "NameAlias": [
           {
-            "AliasName": "HPERM"
+            "AliasName": "OIL"
           }
         ],
-        "ID": "HPERM",
-        "Description": "Permeability of the horizontal Rock Plug or Sample",
-        "Code": "HPERM",
+        "ID": "OIL",
+        "Description": "Oil (Synthetic or oilfield)",
+        "Code": "OIL",
         "AttributionAuthority": "Shell",
         "AttributionPublication": "OSDU Model Donation",
         "AttributionRevision": "DD-2021",
@@ -107,7 +107,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:VPERM",
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:GAS",
       "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
       "acl": {
         "owners": [
@@ -126,15 +126,15 @@
         ]
       },
       "data": {
-        "Name": "Vertical Permeability",
+        "Name": "Gas",
         "NameAlias": [
           {
-            "AliasName": "VPERM"
+            "AliasName": "GAS"
           }
         ],
-        "ID": "VPERM",
-        "Description": "Permeability of the vertical Rock Plug er Sample",
-        "Code": "VPERM",
+        "ID": "GAS",
+        "Description": "Gas ",
+        "Code": "GAS",
         "AttributionAuthority": "Shell",
         "AttributionPublication": "OSDU Model Donation",
         "AttributionRevision": "DD-2021",
@@ -142,7 +142,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:CAPPRESS",
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:MERCURY",
       "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
       "acl": {
         "owners": [
@@ -161,15 +161,15 @@
         ]
       },
       "data": {
-        "Name": "Drainage Capillary Pressure",
+        "Name": "Mercury",
         "NameAlias": [
           {
-            "AliasName": "CAPPRESS"
+            "AliasName": "MERCURY"
           }
         ],
-        "ID": "CAPPRESS",
-        "Description": "Drainage Capillary Pressure of the Rock Plug or Sample",
-        "Code": "CAPPRESS",
+        "ID": "MERCURY",
+        "Description": "Mercury (Hg)",
+        "Code": "MERCURY",
         "AttributionAuthority": "Shell",
         "AttributionPublication": "OSDU Model Donation",
         "AttributionRevision": "DD-2021",
@@ -177,7 +177,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:IMBCAPPRESS",
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:HELIUM",
       "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
       "acl": {
         "owners": [
@@ -196,474 +196,19 @@
         ]
       },
       "data": {
-        "Name": "Imbibition Capillary Pressure",
+        "Name": "Helium",
         "NameAlias": [
           {
-            "AliasName": "CAPPRESS"
+            "AliasName": "HELIUM"
           }
         ],
-        "ID": "IMBCAPPRESS",
-        "Description": "Imbibition Capillary Pressure of the Rock Plug or Sample",
-        "Code": "IMBCAPPRESS",
+        "ID": "HELIUM",
+        "Description": "Helium (He)",
+        "Code": "HELIUM",
         "AttributionAuthority": "Shell",
         "AttributionPublication": "OSDU Model Donation",
         "AttributionRevision": "DD-2021",
-        "(COMPANY: insert comment)": "Change code to achieve uniqueness",
-        "Source": "Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:RESIND",
-      "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Resistivity Index",
-        "NameAlias": [
-          {
-            "AliasName": "RESIND"
-          }
-        ],
-        "ID": "RESIND",
-        "Description": "Resistivity Index of the Rock Plug or Sample",
-        "Code": "RESIND",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:SATEXP",
-      "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Saturation Exponent",
-        "NameAlias": [
-          {
-            "AliasName": "SATEXP"
-          }
-        ],
-        "ID": "SATEXP",
-        "Description": "Saturation Exponent of the Rock Plug or Sample",
-        "Code": "SATEXP",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:FRFACTOR",
-      "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Formation Resistivity Factor",
-        "NameAlias": [
-          {
-            "AliasName": "FRFACTOR"
-          }
-        ],
-        "ID": "FRFACTOR",
-        "Description": "Formation Resistivity Factor of the Rock Plug or Sample",
-        "Code": "FRFACTOR",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:CEMEXP",
-      "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Cementation Exponent",
-        "NameAlias": [
-          {
-            "AliasName": "CEMEXP"
-          }
-        ],
-        "ID": "CEMEXP",
-        "Description": "Cementation Exponent of the Rock Plug or Sample",
-        "Code": "CEMEXP",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:NMR",
-      "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "NMR",
-        "NameAlias": [
-          {
-            "AliasName": "NMR"
-          }
-        ],
-        "ID": "NMR",
-        "Description": "Nuclear Magnetic Resonance of the Rock Plug or Sample",
-        "Code": "NMR",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:WETTAB",
-      "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Wettability",
-        "NameAlias": [
-          {
-            "AliasName": "WETTAB"
-          }
-        ],
-        "ID": "WETTAB",
-        "Description": "Wettability of the Rock Plug or Sample",
-        "Code": "WETTAB",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:COMPRESS",
-      "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Compressibility",
-        "NameAlias": [
-          {
-            "AliasName": "COMPRESS"
-          }
-        ],
-        "ID": "COMPRESS",
-        "Description": "Compressibility of the Rock Plug or Sample",
-        "Code": "COMPRESS",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:FLCOMP",
-      "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Fluid Compatibility",
-        "NameAlias": [
-          {
-            "AliasName": "FLCOMP"
-          }
-        ],
-        "ID": "FLCOMP",
-        "Description": "Fluid Compatibility of the Rock Plug or Sample",
-        "Code": "FLCOMP",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:GRAINSIZE",
-      "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Grain Size Analysis",
-        "NameAlias": [
-          {
-            "AliasName": "GRAINSIZE"
-          }
-        ],
-        "ID": "GRAINSIZE",
-        "Description": "Grain Size Analysis of the Rock Plug or Sample",
-        "Code": "GRAINSIZE",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:SW",
-      "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Water Saturation",
-        "NameAlias": [
-          {
-            "AliasName": "SW"
-          }
-        ],
-        "ID": "SW",
-        "Description": "Water Saturation of the Rock Plug or Sample",
-        "Code": "SW",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:CEC",
-      "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Cation Exchange Capacity",
-        "NameAlias": [
-          {
-            "AliasName": "CEC"
-          }
-        ],
-        "ID": "CEC",
-        "Description": "Cation Exchange Capacity of the Rock Plug or Sample",
-        "Code": "CEC",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:QV",
-      "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "QV",
-        "NameAlias": [
-          {
-            "AliasName": "QV"
-          }
-        ],
-        "ID": "QV",
-        "Description": "QV of the Rock Plug or Sample",
-        "Code": "QV",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisFluidType:IFT",
-      "kind": "osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Interfacial tension",
-        "NameAlias": [
-          {
-            "AliasName": "IFT"
-          }
-        ],
-        "ID": "IFT",
-        "Description": "Interfacial tension of the Rock Plug or Sample",
-        "Code": "IFT",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
+        "ExistenceKind": "fixed spelling error in code",
         "Source": "Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa."
       }
     }

@@ -6497,7 +6497,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:RockSampleAnalysisWorkProductComponent",
+      "id": "{{NAMESPACE}}:type--Type:RockSampleAnalysis",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -6516,11 +6516,11 @@
         ]
       },
       "data": {
-        "Name": "RockSampleAnalysisWorkProductComponent",
-        "Description": "No Description",
+        "Name": "RockSampleAnalysis",
+        "Description": "The meta-data about a rock sample analysis related to core or outcrop rock samples.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockSampleAnalysisWorkProductComponent.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--RockSampleAnalysisWorkProductComponent:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockSampleAnalysis.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
