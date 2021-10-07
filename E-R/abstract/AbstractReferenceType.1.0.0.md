@@ -108,6 +108,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ParameterType.1.0.0](../reference-data/ParameterType.1.0.0.md) | allOf | one |
 | Included by | [PetroleumSystemElementType.1.0.0](../reference-data/PetroleumSystemElementType.1.0.0.md) | allOf | one |
 | Included by | [PlayType.1.0.0](../reference-data/PlayType.1.0.0.md) | allOf | one |
+| Included by | [PressureMeasurementType.1.0.0](../reference-data/PressureMeasurementType.1.0.0.md) | allOf | one |
 | Included by | [ProcessingParameterType.1.0.0](../reference-data/ProcessingParameterType.1.0.0.md) | allOf | one |
 | Included by | [ProjectRole.1.0.0](../reference-data/ProjectRole.1.0.0.md) | allOf | one |
 | Included by | [ProjectStateType.1.0.0](../reference-data/ProjectStateType.1.0.0.md) | allOf | one |
@@ -121,6 +122,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ResourceCurationStatus.1.0.0](../reference-data/ResourceCurationStatus.1.0.0.md) | allOf | one |
 | Included by | [ResourceLifecycleStatus.1.0.0](../reference-data/ResourceLifecycleStatus.1.0.0.md) | allOf | one |
 | Included by | [ResourceSecurityClassification.1.0.0](../reference-data/ResourceSecurityClassification.1.0.0.md) | allOf | one |
+| Included by | [RockSampleAnalysisFluidType.1.0.0](../reference-data/RockSampleAnalysisFluidType.1.0.0.md) | allOf | one |
+| Included by | [RockSampleAnalysisMethodType.1.0.0](../reference-data/RockSampleAnalysisMethodType.1.0.0.md) | allOf | one |
+| Included by | [RockSampleAnalysisType.1.0.0](../reference-data/RockSampleAnalysisType.1.0.0.md) | allOf | one |
 | Included by | [RockSampleType.1.0.0](../reference-data/RockSampleType.1.0.0.md) | allOf | one |
 | Included by | [SchemaFormatType.1.0.0](../reference-data/SchemaFormatType.1.0.0.md) | allOf | one |
 | Included by | [SectionType.1.0.0](../reference-data/SectionType.1.0.0.md) | allOf | one |

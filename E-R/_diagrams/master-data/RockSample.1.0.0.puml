@@ -177,6 +177,23 @@ class "RockSample" <<master-data>>
    "Core" *-- "1" "AbstractMaster" : "allOf"
    "Core" --> "1" "Wellbore" : "WellboreID"
    "Core" *-- "*" "AbstractRockStorageLocation" : "CoreStorageLocations[]"
+   class "WellLog" <<work-product-component>>
+   "Core" --> "1" "WellLog" : "PreferredDepthShifts"
+   "WellLog" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "WellLog" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "WellLog" --> "1" "Wellbore" : "WellboreID"
+   "WellLog" --> "1" "Organisation" : "ServiceCompanyID"
+   "WellLog" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   "WellLog" --> "*" "UnitOfMeasure" : "Curves[].DepthUnit"
+   "WellLog" --> "*" "UnitOfMeasure" : "Curves[].CurveUnit"
+   class "LogCurveBusinessValue" <<reference-data>>
+   "WellLog" --> "*" "LogCurveBusinessValue" : "Curves[].LogCurveBusinessValueID"
+   class "LogCurveMainFamily" <<reference-data>>
+   "WellLog" --> "*" "LogCurveMainFamily" : "Curves[].LogCurveMainFamilyID"
+   class "LogCurveFamily" <<reference-data>>
+   "WellLog" --> "*" "LogCurveFamily" : "Curves[].LogCurveFamilyID"
+   "WellLog" --> "1" "Organisation" : "CompanyID"
+   "WellLog" *-- "1" "AbstractFacilityVerticalMeasurement" : "SeismicReferenceElevation"
    class "RockSample" <<master-data>>
    "RockSample" --> "1" "RockSample" : "ParentSampleID"
    "RockSample" *-- "*" "AbstractAliasNames" : "SampleAliases[]"

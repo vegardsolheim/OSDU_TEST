@@ -197,8 +197,10 @@ A well log is a data type that correlates a particular measurement or multiple m
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Referred to by | [Core.1.0.0](../master-data/Core.1.0.0.md) | PreferredDepthShifts | one |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [RockSampleAnalysis.1.0.0](RockSampleAnalysis.1.0.0.md) | DepthShifts | one |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

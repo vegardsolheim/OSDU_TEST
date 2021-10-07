@@ -183,7 +183,7 @@
     "SampleAcquiredDate": "2020-02-13T09:13:15.55Z",
     "SampleStorageLocations": [
       {
-        "StorageLocationDesc": "Example StorageLocationDesc",
+        "StorageLocationDescription": "Example StorageLocationDescription",
         "StorageDate": "2020-02-13T09:13:15.55Z",
         "StorageFacilityID": "namespace:master-data--RockStorageFacility:SomeUniqueRockStorageFacilityID:",
         "StorageOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:"

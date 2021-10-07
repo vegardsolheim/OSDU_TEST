@@ -11,7 +11,7 @@ A document can be any document that is required to be stored in an electronic fo
 * Link to &rarr; [Authoring Schema Document.1.0.0.json](../../Authoring/work-product-component/Document.1.0.0.json)
 * Link to &rarr; [Generated Schema Document.1.0.0.json](../../Generated/work-product-component/Document.1.0.0.json)
 * Link to &rarr; [Example Record Document.1.0.0.json](../../Examples/work-product-component/Document.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Core and Core Analysis](../../Examples/WorkedExamples/CoreAnalysis/README.md)
+* Link to worked examples in context &rarr; [Topic: 2021-09-27](../../Examples/WorkedExamples/CoreAnalysis/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
