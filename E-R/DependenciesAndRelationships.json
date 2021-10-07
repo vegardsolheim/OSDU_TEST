@@ -3931,7 +3931,8 @@
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
       "AbstractWorkProductComponent.1.0.0",
-      "AbstractPropertyType.1.0.0"
+      "AbstractPropertyType.1.0.0",
+      "AbstractFacet.1.0.0"
     ],
     "entity_name": "GenericProperty",
     "group": "work-product-component",
