@@ -6,7 +6,7 @@
   "description": "A record about the rock sample storage location, where (facility), by whom (organisation), when(date) and how (description).",
   "type": "object",
   "properties": {
-    "StorageLocationDesc": {
+    "StorageLocationDescription": {
       "type": "string",
       "description": "The name of the location where the material sample is stored. It can be stored in more than one location over time."
     },

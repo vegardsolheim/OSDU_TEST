@@ -48,11 +48,7 @@
         "CoreSections[].TopDepth",
         "CoreSections[].BottomDepth",
         "CoreSections[].LogTopDepth",
-        "CoreSections[].LogBottomDepth",
-        "CoreShifts[].OrigTopDepth",
-        "CoreShifts[].OrigBottomDepth",
-        "CoreShifts[].NewTopDepth",
-        "CoreShifts[].NewBottomDepth"
+        "CoreSections[].LogBottomDepth"
       ]
     }
   ],
@@ -189,7 +185,7 @@
     "CoreSlabFlag": true,
     "CoreStorageLocations": [
       {
-        "StorageLocationDesc": "Example StorageLocationDesc",
+        "StorageLocationDescription": "Example StorageLocationDescription",
         "StorageDate": "2020-02-13T09:13:15.55Z",
         "StorageFacilityID": "namespace:master-data--RockStorageFacility:SomeUniqueRockStorageFacilityID:",
         "StorageOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:"
@@ -213,18 +209,7 @@
         "LogBottomDepth": 12345.6
       }
     ],
-    "CoreShifts": [
-      {
-        "ShiftObservationNo": 2,
-        "ShiftDataSource": "Example ShiftDataSource",
-        "OrigTopDepth": 12345.6,
-        "OrigBottomDepth": 12345.6,
-        "NewTopDepth": 12345.6,
-        "NewBottomDepth": 12345.6,
-        "CoreShiftMethod": "Example CoreShiftMethod",
-        "CoreShiftDescription": "Example CoreShiftDescription"
-      }
-    ],
+    "PreferredDepthShifts": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ExtensionProperties": {}
   }
 }

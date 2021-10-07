@@ -194,6 +194,9 @@
             "CoreStorageLocations": {
               "type": "array",
               "description": "An array contains the name of the locations where the material sample is stored. It can be stored in more than one location over time.",
+              "x-osdu-indexing": {
+                "type": "flattened"
+              },
               "items": {
                 "$ref": "../abstract/AbstractRockStorageLocation.1.0.0.json"
               }
@@ -201,6 +204,9 @@
             "CoreRemarks": {
               "type": "array",
               "description": "An array contains narrative remarks pertaining to a core.",
+              "x-osdu-indexing": {
+                "type": "flattened"
+              },
               "items": {
                 "type": "object",
                 "title": "CoreRemark",
@@ -224,6 +230,9 @@
             "CoreSections": {
               "type": "array",
               "description": "An array of core sections.",
+              "x-osdu-indexing": {
+                "type": "flattened"
+              },
               "items": {
                 "type": "object",
                 "title": "CoreSection",
@@ -266,52 +275,16 @@
                 }
               }
             },
-            "CoreShifts": {
-              "type": "array",
-              "description": "An array of core shifts.",
-              "items": {
-                "type": "object",
-                "title": "CoreShift",
-                "description": "An array of core shifts.",
-                "properties": {
-                  "ShiftObservationNo": {
-                    "type": "integer",
-                    "description": "The observation number defining the uniqueness for each core shift depth."
-                  },
-                  "ShiftDataSource": {
-                    "type": "string",
-                    "description": "The person, vendor, interpreter or other provider of core shift information."
-                  },
-                  "OrigTopDepth": {
-                    "type": "number",
-                    "description": "The measured depth from the surface to the top of the cored interval.",
-                    "x-osdu-frame-of-reference": "UOM:length"
-                  },
-                  "OrigBottomDepth": {
-                    "type": "number",
-                    "description": "The measured depth from the surface to the bottom of the cored interval.",
-                    "x-osdu-frame-of-reference": "UOM:length"
-                  },
-                  "NewTopDepth": {
-                    "type": "number",
-                    "description": "The measured depth from the surface to the top of the cored interval.",
-                    "x-osdu-frame-of-reference": "UOM:length"
-                  },
-                  "NewBottomDepth": {
-                    "type": "number",
-                    "description": "The measured depth from the surface to the bottom of the cored interval.",
-                    "x-osdu-frame-of-reference": "UOM:length"
-                  },
-                  "CoreShiftMethod": {
-                    "type": "string",
-                    "description": "The method used to record depth shifting of correct core depths to adjusted wireline log depths."
-                  },
-                  "CoreShiftDescription": {
-                    "type": "string",
-                    "description": "A descriptive comment for this record."
-                  }
+            "PreferredDepthShifts": {
+              "type": "string",
+              "description": "The WellLog representation carrying the preferred core-depth to logging-depth correction or mapping.",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellLog:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "work-product-component",
+                  "EntityType": "WellLog"
                 }
-              }
+              ]
             }
           },
           "title": "IndividualProperties"
