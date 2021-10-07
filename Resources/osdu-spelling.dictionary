@@ -15,25 +15,6 @@ aaed
 aaenp
 aaenph
 aaf
-buoyanc
-cappress
-cemexp
-centrif
-equil
-flcomp
-frfactor
-grainden
-grainsize
-hperm
-hydros
-imbcappress
-imbibition
-resind
-satexp
-unst
-usbm
-vperm
-wettab
 aafbf
 aafcr
 aafcrv
@@ -1383,6 +1364,7 @@ bufi
 bujqc
 bulkley
 bullnose
+buoyanc
 bupr
 buqc
 burkina
@@ -1472,6 +1454,7 @@ capacitive
 capc
 capla
 caplacanada
+cappress
 carbonates
 cardinality
 caseid
@@ -1735,6 +1718,7 @@ cem
 cemc
 cementation
 cementitious
+cemexp
 cemm
 cemo
 cemr
@@ -1769,6 +1753,7 @@ centoff
 centralising
 centralizer
 centralizers
+centrif
 centsta
 ceql
 cerex
@@ -3965,6 +3950,7 @@ epwa
 eqlz
 eqmw
 equalising
+equil
 equilibration
 equivalentmeasurement
 erav
@@ -4533,6 +4519,7 @@ flbi
 flbs
 flc
 flch
+flcomp
 flcp
 fld
 fldden
@@ -4763,6 +4750,7 @@ freg
 frep
 frev
 frf
+frfactor
 frg
 frgi
 fric
@@ -5190,6 +5178,8 @@ gradm
 gradmode
 gradx
 grafm
+grainden
+grainsize
 gral
 gralfm
 gralm
@@ -5718,6 +5708,7 @@ hpdp
 hpdssp
 hpef
 hpel
+hperm
 hpes
 hpf
 hpfg
@@ -5923,6 +5914,7 @@ hydril
 hydrocarb
 hydrolog
 hydrophilic
+hydros
 hydroxylapatite
 hydrpres
 hydtelbtemp
@@ -6117,6 +6109,8 @@ imaxm
 imaxx
 imb
 imbc
+imbcappress
+imbibition
 imbricate
 imea
 imeb
@@ -10437,6 +10431,7 @@ resdensity
 resh
 resi
 residualpct
+resind
 resisitivity
 resisitvity
 resistivities
@@ -11330,6 +11325,7 @@ satb
 satc
 satdensity
 satdev
+satexp
 satf
 satg
 satn
@@ -13622,6 +13618,7 @@ unrecog
 unreferenced
 unsmooth
 unsmoothed
+unst
 unstacked
 untd
 unv
@@ -13672,6 +13669,7 @@ urzm
 usam
 usbi
 usbl
+usbm
 usec
 usez
 usf
@@ -13902,6 +13900,7 @@ vp
 vpap
 vpar
 vpc
+vperm
 vpmd
 vpos
 vpot
@@ -14135,6 +14134,7 @@ wellset
 wellsite
 wetea
 weti
+wettab
 wettability
 weva
 wf

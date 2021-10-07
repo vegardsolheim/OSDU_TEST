@@ -1,0 +1,216 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisType:AIR",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Air",
+        "NameAlias": [
+          {
+            "AliasName": "AIR"
+          }
+        ],
+        "ID": "AIR",
+        "Description": "Air",
+        "Code": "AIR",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisType:BRINE",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Brine",
+        "NameAlias": [
+          {
+            "AliasName": "BRINE"
+          }
+        ],
+        "ID": "BRINE",
+        "Description": "Brine (Salt water)",
+        "Code": "BRINE",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisType:OIL",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Oil",
+        "NameAlias": [
+          {
+            "AliasName": "OIL"
+          }
+        ],
+        "ID": "OIL",
+        "Description": "Oil (Synthetic or oilfield)",
+        "Code": "OIL",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisType:GAS",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas",
+        "NameAlias": [
+          {
+            "AliasName": "GAS"
+          }
+        ],
+        "ID": "GAS",
+        "Description": "Gas ",
+        "Code": "GAS",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisType:MERCURY",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mercury",
+        "NameAlias": [
+          {
+            "AliasName": "MERCURY"
+          }
+        ],
+        "ID": "MERCURY",
+        "Description": "Mercury (Hg)",
+        "Code": "MERCURY",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisType:HELIUM",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Helium",
+        "NameAlias": [
+          {
+            "AliasName": "HELIUM"
+          }
+        ],
+        "ID": "HELIUM",
+        "Description": "Helium (He)",
+        "Code": "HELIUM",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "ExistenceKind": "fixed spelling error in code",
+        "Source": "Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    }
+  ]
+}

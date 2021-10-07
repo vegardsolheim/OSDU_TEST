@@ -1,0 +1,950 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:AIR",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Air",
+        "NameAlias": [
+          {
+            "AliasName": "AIR"
+          }
+        ],
+        "ID": "AIR",
+        "Description": "Method used for measurement of Permeability",
+        "Code": "AIR",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:AMOTT",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Amott",
+        "NameAlias": [
+          {
+            "AliasName": "AMOTT"
+          }
+        ],
+        "ID": "AMOTT",
+        "Description": "Method used for measurement of Wettability",
+        "Code": "AMOTT",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:BOYLE",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Boyles Law",
+        "NameAlias": [
+          {
+            "AliasName": "BOYLE"
+          }
+        ],
+        "ID": "BOYLE",
+        "Description": "Method used for measurement of Grain Density",
+        "Code": "BOYLE",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:BRINE",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Brine Saturation",
+        "NameAlias": [
+          {
+            "AliasName": "BRINE"
+          }
+        ],
+        "ID": "BRINE",
+        "Description": "Method used for measurement of Porosity",
+        "Code": "BRINE",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:BUOYANC",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Buoyancy",
+        "NameAlias": [
+          {
+            "AliasName": "BUOYANC"
+          }
+        ],
+        "ID": "BUOYANC",
+        "Description": "Method used for measurement of Grain Density",
+        "Code": "BUOYANC",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:CENTRIF",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Centrifuge",
+        "NameAlias": [
+          {
+            "AliasName": "CENTRIF"
+          }
+        ],
+        "ID": "CENTRIF",
+        "Description": "Method used for measurement of Capillary Pressure",
+        "Code": "CENTRIF",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:CONTIN",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Continuous Injection",
+        "NameAlias": [
+          {
+            "AliasName": "CONTIN"
+          }
+        ],
+        "ID": "CONTIN",
+        "Description": "Method used for measurement of Resistivity Index and Saturation Exponent",
+        "Code": "CONTIN",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:DEAN",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dean Stark",
+        "NameAlias": [
+          {
+            "AliasName": "DEAN "
+          }
+        ],
+        "ID": "DEAN ",
+        "Description": "Method used for measurement of Water Saturation",
+        "Code": "DEAN ",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:HELIUM",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Helium Injection",
+        "NameAlias": [
+          {
+            "AliasName": "HELIUM"
+          }
+        ],
+        "ID": "HELIUM",
+        "Description": "Method used for measurement of Porosity",
+        "Code": "HELIUM",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:HI_PRESS",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "High-pressure",
+        "NameAlias": [
+          {
+            "AliasName": "HI_PRESS"
+          }
+        ],
+        "ID": "HI_PRESS",
+        "Description": "Method used for measurement of Capillary Pressure",
+        "Code": "HI_PRESS",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:HYDROS",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hydrostatic",
+        "NameAlias": [
+          {
+            "AliasName": "HYDROS"
+          }
+        ],
+        "ID": "HYDROS",
+        "Description": "Method used for measurement of Formation Resisitvity Factor, Cementation Exponent, and Compressibility",
+        "Code": "HYDROS",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:KLINK",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Klinkenberg",
+        "NameAlias": [
+          {
+            "AliasName": "KLINK"
+          }
+        ],
+        "ID": "KLINK",
+        "Description": "Method used for measurement of Permeability",
+        "Code": "KLINK",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:LPSA",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LPSA",
+        "NameAlias": [
+          {
+            "AliasName": "LPSA"
+          }
+        ],
+        "ID": "LPSA",
+        "Description": "Method used for measurement of Grain -size Analysis.  Laser Particle Size Analysis",
+        "Code": "LPSA",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:MEMBRANE",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Membrane Potential",
+        "NameAlias": [
+          {
+            "AliasName": "MEMBRANE"
+          }
+        ],
+        "ID": "MEMBRANE",
+        "Description": "Method used for measurement of Qv (Electrical Potential)",
+        "Code": "MEMBRANE",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:MULTI_SAL",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Multiple Salinity",
+        "NameAlias": [
+          {
+            "AliasName": "MULTI_SAL"
+          }
+        ],
+        "ID": "MULTI_SAL",
+        "Description": "Method used for measurement of Qv (Electrical Potential)",
+        "Code": "MULTI_SAL",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:PENDANT",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pendant Drop",
+        "NameAlias": [
+          {
+            "AliasName": "PENDANT"
+          }
+        ],
+        "ID": "PENDANT",
+        "Description": "Method used for measurement of Interfacial Tension",
+        "Code": "PENDANT",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:POR_PLATE",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Porous Plate",
+        "NameAlias": [
+          {
+            "AliasName": "POR_PLATE"
+          }
+        ],
+        "ID": "POR_PLATE",
+        "Description": "Method used for measurement of  Capillary Pressure",
+        "Code": "POR_PLATE",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:PRES_EQUIL",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pressure equilibrium",
+        "NameAlias": [
+          {
+            "AliasName": "PRES_EQUIL"
+          }
+        ],
+        "ID": "PRES_EQUIL",
+        "Description": "Method used for measurement of Capillary Pressure, Resistivity Index, and Saturation Exponent",
+        "Code": "PRES_EQUIL",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:PROBE",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Probe",
+        "NameAlias": [
+          {
+            "AliasName": "PROBE"
+          }
+        ],
+        "ID": "PROBE",
+        "Description": "Method used for measurement of  Permeability",
+        "Code": "PROBE",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:STEAD_STATE",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Relative - Steady state",
+        "NameAlias": [
+          {
+            "AliasName": "STEAD_STATE"
+          }
+        ],
+        "ID": "STEAD_STATE",
+        "Description": "Method used for measurement of Permeability",
+        "Code": "STEAD_STATE",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:UNST_STATE",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Relative - Unsteady state",
+        "NameAlias": [
+          {
+            "AliasName": "UNST_STATE"
+          }
+        ],
+        "ID": "UNST_STATE",
+        "Description": "Method used for measurement of Permeability",
+        "Code": "UNST_STATE",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:RETORT",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Retort",
+        "NameAlias": [
+          {
+            "AliasName": "RETORT"
+          }
+        ],
+        "ID": "RETORT",
+        "Description": "Method used for measurement of Water Saturation",
+        "Code": "RETORT",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:SIEVE",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sieve Analysis",
+        "NameAlias": [
+          {
+            "AliasName": "SIEVE"
+          }
+        ],
+        "ID": "SIEVE",
+        "Description": "Method used for measurement of  Grain-size Analysis",
+        "Code": "SIEVE",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:TITRATION",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Titration",
+        "NameAlias": [
+          {
+            "AliasName": "TITRATION"
+          }
+        ],
+        "ID": "TITRATION",
+        "Description": "Method used for measurement of  Cation Exchange Capacity",
+        "Code": "TITRATION",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:TRIAXIAL",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Triaxial",
+        "NameAlias": [
+          {
+            "AliasName": "TRIAXIAL"
+          }
+        ],
+        "ID": "TRIAXIAL",
+        "Description": "Method used for measurement of  Compressibility",
+        "Code": "TRIAXIAL",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:UNIAXIAL",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Uniaxial",
+        "NameAlias": [
+          {
+            "AliasName": "UNIAXIAL"
+          }
+        ],
+        "ID": "UNIAXIAL",
+        "Description": "Method used for measurement of Compressibility",
+        "Code": "UNIAXIAL",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleAnalysisMethodType:USBM",
+      "kind": "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "USBM",
+        "NameAlias": [
+          {
+            "AliasName": "USBM"
+          }
+        ],
+        "ID": "USBM",
+        "Description": "Method used for measurement of Wettability. United states Bureau of Mines",
+        "Code": "USBM",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa."
+      }
+    }
+  ]
+}
