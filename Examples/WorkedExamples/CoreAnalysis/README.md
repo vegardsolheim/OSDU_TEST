@@ -2,15 +2,35 @@
 
 # 2021-09-27
 ![E-R Status 2021-09-27](_Illustrations/e-r-2021-09-27.png)
-* [master-data--Core](../../../E-R/master-data/Core.1.0.0.md)
-* [master-data--RockSample](../../../E-R/master-data/RockSample.1.0.0.md)
-* [master-data--RockStorageFacility](../../../E-R/master-data/RockStorageFacility.1.0.0.md)
 
-* [reference-data--CoreType](../../../E-R/reference-data/CoreType.1.0.0.md)
-* [reference-data--CorePreservationType](../../../E-R/reference-data/CorePreservationType.1.0.0.md)
-* [reference-data--CoringFluidType](../../../E-R/reference-data/CoringFluidType.1.0.0.md)
-* [reference-data--RockSampleType](../../../E-R/reference-data/RockSampleType.1.0.0.md)
+* **master-data**
+  * [master-data--Core](../../../E-R/master-data/Core.1.0.0.md)  updated, DepthShifts[] swapped for WellLog relationship
+  * [master-data--RockSample](../../../E-R/master-data/RockSample.1.0.0.md)
+  * [master-data--RockStorageFacility](../../../E-R/master-data/RockStorageFacility.1.0.0.md)
+* **reference-data** (unchanged)
+  * [reference-data--CoreType](../../../E-R/reference-data/CoreType.1.0.0.md)
+  * [reference-data--CorePreservationType](../../../E-R/reference-data/CorePreservationType.1.0.0.md)
+  * [reference-data--CoringFluidType](../../../E-R/reference-data/CoringFluidType.1.0.0.md)
+  * [reference-data--RockSampleType](../../../E-R/reference-data/RockSampleType.1.0.0.md)
 
+# 2021-10-07
+
+![E-R Status 2021-10-07](_Illustrations/e-r-2021-10-07.png)
+
+* **master-data**
+  * [master-data--Core](../../../E-R/master-data/Core.1.0.0.md)  updated, DepthShifts[] swapped for WellLog relationship
+  * [master-data--RockSample](../../../E-R/master-data/RockSample.1.0.0.md) unchanged
+* **reference-data**
+  * [reference-data--PressureMeasurementType](../../../E-R/reference-data/PressureMeasurementType.1.0.0.md) new
+  * [reference-data--RockSampleAnalysisFluidType](../../../E-R/reference-data/RockSampleAnalysisFluidType.1.0.0.md) new
+  * [reference-data--RockSampleAnalysisMethodType](../../../E-R/reference-data/RockSampleAnalysisMethodType.1.0.0.md) new
+  * [reference-data--RockSampleAnalysisType](../../../E-R/reference-data/RockSampleAnalysisType.1.0.0.md) new
+  * [reference-data--CoreType](../../../E-R/reference-data/CoreType.1.0.0.md) unchanged
+  * [reference-data--CorePreservationType](../../../E-R/reference-data/CorePreservationType.1.0.0.md) unchanged
+  * [reference-data--CoringFluidType](../../../E-R/reference-data/CoringFluidType.1.0.0.md ) unchanged
+  * [reference-data--RockSampleType](../../../E-R/reference-data/RockSampleType.1.0.0.md) unchanged
+* **work-product-component**
+  * [work-product-component--RockSampleAnalysis](../../../E-R/work-product-component/RockSampleAnalysis.1.0.0.md) new
 
 # Core and Core Analysis (not updated)
 This section contains worked examples for the Core Analysis model. 
