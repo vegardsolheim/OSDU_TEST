@@ -22,8 +22,16 @@ abstract class "AbstractFacilitySpecification" <<abstract>>
    note top of "AbstractFacilitySpecification" : Class evaluated\nin this E-R diagram
    class "UnitOfMeasure" <<reference-data>>
    "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "UnitOfMeasure" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractAliasNames" <<abstract>>
+   "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias[]"
    class "UnitQuantity" <<reference-data>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   "UnitQuantity" *-- "1" "AbstractReferenceType" : "allOf"
+   class "ParameterType" <<reference-data>>
+   "AbstractFacilitySpecification" --> "1" "ParameterType" : "ParameterTypeID"
+   "ParameterType" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

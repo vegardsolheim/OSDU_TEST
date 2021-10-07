@@ -10,6 +10,17 @@
       "viewgroup@testcompany.com"
     ]
   },
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "VerticalMeasurements[].VerticalMeasurement"
+      ]
+    }
+  ],
   "data": {
     "NameAliases": [
       {
@@ -58,6 +69,14 @@
     "SequenceNumber": 1,
     "VerticalMeasurements": [
       {
+        "VerticalMeasurementID": "Measured_From",
+        "VerticalMeasurement": 42.51,
+        "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:RT:",
+        "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
+      },
+      {
         "VerticalMeasurementID": "TD-Original",
         "VerticalMeasurement": 2790.0,
         "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:TD:",
@@ -72,14 +91,6 @@
         "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:TVD:",
         "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
         "VerticalReferenceID": "Measured_From"
-      },
-      {
-        "VerticalMeasurementID": "Measured_From",
-        "VerticalMeasurement": 42.51,
-        "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:RT:",
-        "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
-        "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
       }
     ],
     "DefaultVerticalMeasurementID": "Measured_From",

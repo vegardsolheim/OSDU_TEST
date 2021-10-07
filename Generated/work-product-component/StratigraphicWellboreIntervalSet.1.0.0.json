@@ -1,0 +1,294 @@
+{
+  "x-osdu-license": "Copyright 2021, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/StratigraphicWellboreIntervalSet.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "x-osdu-schema-source": "osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0",
+  "title": "StratigraphicWellboreIntervalSet",
+  "description": "Define the stratigraphy along the wellbore based on markers  (defined in one or several marker sets)",
+  "type": "object",
+  "properties": {
+    "id": {
+      "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
+      "title": "Entity ID",
+      "type": "string",
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-StratigraphicWellboreIntervalSet:[\\w\\-\\.\\:\\%]+$",
+      "example": "namespace:work-product-component--StratigraphicWellboreIntervalSet:252e1871-3ee1-57cf-a786-d48ddde295b7"
+    },
+    "kind": {
+      "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
+      "title": "Entity Kind",
+      "type": "string",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
+      "example": "osdu:wks:work-product-component--StratigraphicWellboreIntervalSet:1.0.0"
+    },
+    "version": {
+      "description": "The version number of this OSDU resource; set by the framework.",
+      "title": "Version Number",
+      "type": "integer",
+      "format": "int64",
+      "example": 1562066009929332
+    },
+    "acl": {
+      "description": "The access control tags associated with this entity.",
+      "title": "Access Control List",
+      "$ref": "../abstract/AbstractAccessControlList.1.0.0.json"
+    },
+    "legal": {
+      "description": "The entity's legal tags and compliance status. The actual contents associated with the legal tags is managed by the Compliance Service.",
+      "title": "Legal Tags",
+      "$ref": "../abstract/AbstractLegalTags.1.0.0.json"
+    },
+    "tags": {
+      "title": "Tag Dictionary",
+      "description": "A generic dictionary of string keys mapping to string value. Only strings are permitted as keys and values.",
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "example": {
+        "NameOfKey": "String value"
+      }
+    },
+    "createTime": {
+      "description": "Timestamp of the time at which initial version of this OSDU resource object was created. Set by the System. The value is a combined date-time string in ISO-8601 given in UTC.",
+      "title": "Resource Object Creation DateTime",
+      "type": "string",
+      "format": "date-time",
+      "example": "2020-12-16T11:46:20.163Z"
+    },
+    "createUser": {
+      "title": "Resource Object Creation User Reference",
+      "description": "The user reference, which created the first version of this resource object. Set by the System.",
+      "type": "string",
+      "example": "some-user@some-company-cloud.com"
+    },
+    "modifyTime": {
+      "description": "Timestamp of the time at which this version of the OSDU resource object was created. Set by the System. The value is a combined date-time string in ISO-8601 given in UTC.",
+      "title": "Resource Object Version Creation DateTime",
+      "type": "string",
+      "format": "date-time",
+      "example": "2020-12-16T11:52:24.477Z"
+    },
+    "modifyUser": {
+      "title": "Resource Object Version Creation User Reference",
+      "description": "The user reference, which created this version of this resource object. Set by the System.",
+      "type": "string",
+      "example": "some-user@some-company-cloud.com"
+    },
+    "ancestry": {
+      "description": "The links to data, which constitute the inputs.",
+      "title": "Ancestry",
+      "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
+    },
+    "meta": {
+      "description": "The Frame of Reference meta data section linking the named properties to self-contained definitions.",
+      "title": "Frame of Reference Meta Data",
+      "type": "array",
+      "items": {
+        "$ref": "../abstract/AbstractMetaItem.1.0.0.json"
+      }
+    },
+    "data": {
+      "allOf": [
+        {
+          "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
+        },
+        {
+          "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+        },
+        {
+          "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "WellboreID": {
+              "type": "string",
+              "title": "WellboreID",
+              "description": "WellboreID of associated with this WellboreIntervalSet",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "Wellbore"
+                }
+              ]
+            },
+            "VerticalMeasurement": {
+              "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+              "title": "VerticalMeasurement",
+              "description": "References an entry in the Vertical Measurement array for the Wellbore identified by WellboreID, which defines the vertical reference datum for all marker measured depths of the WellboreIntervalSet Interval array."
+            },
+            "OrganizationID": {
+              "type": "string",
+              "title": "OrganizationID",
+              "description": "Reference the organization (stratigraphic column level) the set is based on.",
+              "format": "uri-reference",
+              "example": "namespace:work-product-component--StratigraphicColumnRank:85348741-3433-406B-9189-22B298C3E2D1:"
+            },
+            "StratigraphicIntervals": {
+              "type": "array",
+              "title": "Interval",
+              "description": "Array of Stratigraphic intervals.",
+              "x-osdu-indexing": {
+                "type": "nested"
+              },
+              "items": {
+                "type": "object",
+                "title": "Stratigraphic Interval",
+                "properties": {
+                  "InterpretationIDs": {
+                    "type": "array",
+                    "title": "Interpretation Ids",
+                    "description": "An array of stratigraphic unit or geobody interpretation record Ids that references stratigraphic unit interpretations and/or geobody interpretation.",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:(work-product-component\\-\\-StratigraphicUnitInterpretation|work-product-component\\-\\-GeobodyInterpretation):[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "work-product-component",
+                          "EntityType": "StratigraphicUnitInterpretation"
+                        },
+                        {
+                          "GroupType": "work-product-component",
+                          "EntityType": "GeobodyInterpretation"
+                        }
+                      ]
+                    }
+                  },
+                  "TopMarkerName": {
+                    "type": "string",
+                    "title": "TopMarkerName",
+                    "description": "Denormalization of Name of the Marker",
+                    "example": "TopKimmeridgian"
+                  },
+                  "BaseMarkerName": {
+                    "type": "string",
+                    "title": "BaseMarkerName",
+                    "description": "Denormalization of Name of the Marker",
+                    "example": "TopOxfordian"
+                  },
+                  "TopBoundaryIndex": {
+                    "type": "integer",
+                    "title": "TopBoundaryIndex",
+                    "description": "Index of the top boundary in the interval set.",
+                    "example": 1
+                  },
+                  "BaseBoundaryIndex": {
+                    "type": "integer",
+                    "title": "BaseBoundaryIndex",
+                    "description": "Index of the base boundary in the interval set.",
+                    "example": 2
+                  },
+                  "TopMarkerMD": {
+                    "type": "number",
+                    "title": "TopMarkerMD",
+                    "description": "MeasuredDepth of top marker. Denormalization of MarkerDepth"
+                  },
+                  "BaseMarkerMD": {
+                    "type": "number",
+                    "title": "BaseMarkerMD",
+                    "description": "MeasuredDepth of base marker. Denormalization of MarkerDepth"
+                  },
+                  "AssociatedWellComponents": {
+                    "type": "array",
+                    "title": "AssociatedWellComponent",
+                    "description": "An array of Well Master components associated with this WellboreInterval. This is intended for associations with WellboreSection, WellheadStream, and WellReportingStream",
+                    "x-osdu-indexing": {
+                      "type": "flattened"
+                    },
+                    "x-osdu-attribution-authority": "The Open Group",
+                    "x-osdu-attribution-publication": "The Open Group",
+                    "items": {
+                      "$ref": "../abstract/AbstractAssociatedWellComponent.1.0.0.json"
+                    }
+                  },
+                  "Properties": {
+                    "type": "array",
+                    "title": "Properties",
+                    "description": "One or more generic properties that describes an aspect of the entire interval or zone.  These can be measured or interpreted and represent the entire interval with a single value (e.g., sum, average, min, max, standard deviation).  Often these properties can be used to describe aspects of the interval such as it's gross thickness, porosity, permeability, and reservoir Net to Gross.",
+                    "items": {
+                      "$ref": "../abstract/AbstractSingleValueProperty.1.0.0.json"
+                    }
+                  }
+                }
+              }
+            },
+            "StratigraphicIntervalBoundaries": {
+              "type": "array",
+              "title": "StratigraphicIntervalBoundary",
+              "description": "Array of Stratigraphic interval boundaries.",
+              "x-osdu-indexing": {
+                "type": "nested"
+              },
+              "items": {
+                "type": "object",
+                "properties": {
+                  "MarkerName": {
+                    "type": "string",
+                    "description": "Denormalization of Name of the Marker",
+                    "example": "TopBrent"
+                  },
+                  "MarkerSetID": {
+                    "type": "string",
+                    "description": "Reference to the WellboreMarkerSet containing the marker.",
+                    "format": "uri-reference",
+                    "example": "namespace:work-product-component--WellboreMarkerSet:85348741-3433-406B-9189-22B298C3E2D2:"
+                  },
+                  "MarkerID": {
+                    "type": "string",
+                    "description": "Reference to the marker in the WellboreMarkerSet.",
+                    "format": "uri-reference"
+                  },
+                  "HorizonInterpretationID": {
+                    "type": "string",
+                    "description": "Interpretation is a geological concept associated to specific representations or measures. This is the relationship defines the interpretation of the Stratigraphic Horizon Interval.",
+                    "format": "uri-reference",
+                    "example": "namespace:work-product-component--HorizonInterpretation:85348741-3433-406B-9189-22B298C3E2D2:",
+                    "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-HorizonInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "work-product-component",
+                        "EntityType": "HorizonInterpretation"
+                      }
+                    ]
+                  },
+                  "Qualifier": {
+                    "type": "string",
+                    "description": "Description of what the marker represent"
+                  }
+                }
+              }
+            }
+          },
+          "required": [
+            "WellboreID"
+          ],
+          "title": "IndividualProperties"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "ExtensionProperties": {
+              "type": "object"
+            }
+          },
+          "title": "ExtensionProperties"
+        }
+      ]
+    }
+  },
+  "required": [
+    "kind",
+    "acl",
+    "legal"
+  ],
+  "additionalProperties": false,
+  "x-osdu-review-status": "Pending",
+  "x-osdu-inheriting-from-kind": [
+    {
+      "name": "WorkProductComponent",
+      "kind": "osdu:wks:AbstractWPCGroupType:1.0.0"
+    }
+  ]
+}

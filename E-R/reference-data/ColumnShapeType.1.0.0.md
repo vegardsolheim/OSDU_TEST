@@ -4,10 +4,10 @@
 [[_TOC_]]
 
 # ColumnShapeType [Status: Accepted]
-A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.
+An enumeration for column shape types based on RESQML, i.e. triangular, quadrilateral, polygonal.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ColumnShapeType:1.0.0`
 * Governance Authorities: OSDU
-* Reference value type, governance model: LOCAL
+* Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook ColumnShapeType.1.0.0.xlsx](../../Proposals/reference-data/ColumnShapeType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ColumnShapeType.1.0.0.json](../../Authoring/reference-data/ColumnShapeType.1.0.0.json)
 * Link to &rarr; [Generated Schema ColumnShapeType.1.0.0.json](../../Generated/reference-data/ColumnShapeType.1.0.0.json)

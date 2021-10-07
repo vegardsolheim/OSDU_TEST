@@ -3,9 +3,10 @@
 
 [[_TOC_]]
 
-# AbstractFacility 
-
+# AbstractFacility [Status: Accepted]
+The schema fragment included by facilities. A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. Clarifications: (1) A facility may be surface or subsurface located. (2) Usually facility equipment is commonly owned or operated. (3) Industry definitions may vary and differ from this one. This schema fragment is included by Well, Wellbore, Rig, as well as Tank Batteries, Compression Stations, Storage Facilities, Wind Farms, Wind Turbines, Mining Facilities, etc., once these types are included in to the OSDU.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacility:1.0.0`
+* Link to &rarr; [Proposal workbook AbstractFacility.1.0.0.xlsx](../../Proposals/abstract/AbstractFacility.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractFacility.1.0.0.json](../../Authoring/abstract/AbstractFacility.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacility.1.0.0.json](../../Generated/abstract/AbstractFacility.1.0.0.json)
  
@@ -58,8 +59,10 @@
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
+| Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | allOf | one |
 | Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | allOf | one |
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | allOf | one |
+| Included by | [WellboreOpeningInterval.1.0.0](../master-data/WellboreOpeningInterval.1.0.0.md) | allOf | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

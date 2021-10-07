@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--ColumnShapeType:1.0.0",
   "title": "ColumnShapeType",
-  "description": "A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.",
+  "description": "An enumeration for column shape types based on RESQML, i.e. triangular, quadrilateral, polygonal.",
   "type": "object",
   "properties": {
     "id": {
@@ -120,7 +120,7 @@
   ],
   "additionalProperties": false,
   "x-osdu-review-status": "Accepted",
-  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-governance-model": "FIXED",
   "x-osdu-governance-authorities": [
     "OSDU"
   ],

@@ -1,0 +1,287 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
+    BackgroundColor<<Dataset>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    packageStyle rectangle
+}
+package "AbstractAssociatedWellComponent.1.0.0 Entity" <<rectangle>>
+{
+abstract class "AbstractAssociatedWellComponent" <<abstract>>
+   note top of "AbstractAssociatedWellComponent" : Class evaluated\nin this E-R diagram
+   class "WellComponentType" <<reference-data>>
+   "AbstractAssociatedWellComponent" --> "1" "WellComponentType" : "WellComponentTypeID"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "WellComponentType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "WellboreOpeningInterval" <<master-data>>
+   "AbstractAssociatedWellComponent" --> "1" "WellboreOpeningInterval" : "WellComponentID"
+   abstract class "AbstractMaster" <<abstract>>
+   "WellboreOpeningInterval" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractAliasNames" <<abstract>>
+   "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases[]"
+   class "AliasNameType" <<reference-data>>
+   "AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
+   "AliasNameType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "StandardsOrganisation" <<reference-data>>
+   "AbstractAliasNames" --> "1" "StandardsOrganisation" : "DefinitionOrganisationID"
+   "StandardsOrganisation" *-- "1" "AbstractReferenceType" : "allOf"
+   "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias[]"
+   class "Organisation" <<master-data>>
+   "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+   "Organisation" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractGeoContext" <<abstract>>
+   "AbstractMaster" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
+   abstract class "AbstractGeoPoliticalContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
+   class "GeoPoliticalEntity" <<master-data>>
+   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+   "GeoPoliticalEntity" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractSpatialLocation" <<abstract>>
+   "AbstractMaster" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
+   class "QuantitativeAccuracyBand" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+   "QuantitativeAccuracyBand" *-- "1" "AbstractReferenceType" : "allOf"
+   class "QualitativeSpatialAccuracyType" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "QualitativeSpatialAccuracyType" : "QualitativeSpatialAccuracyTypeID"
+   "QualitativeSpatialAccuracyType" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
+   class "CoordinateReferenceSystem" <<reference-data>>
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
+   "CoordinateReferenceSystem" *-- "1" "AbstractReferenceType" : "allOf"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   class "CoordinateTransformation" <<reference-data>>
+   "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
+   "CoordinateTransformation" *-- "1" "AbstractReferenceType" : "allOf"
+   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations[].TransformationID"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   class "UnitOfMeasure" <<reference-data>>
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
+   "UnitOfMeasure" *-- "1" "AbstractReferenceType" : "allOf"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   "UnitQuantity" *-- "1" "AbstractReferenceType" : "allOf"
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
+   abstract class "AbstractFeatureCollection" <<abstract>>
+   "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+   class "SpatialParameterType" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "SpatialParameterType" : "SpatialParameterTypeID"
+   "SpatialParameterType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "SpatialGeometryType" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "SpatialGeometryType" : "SpatialGeometryTypeID"
+   "SpatialGeometryType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "GeoPoliticalEntityType" <<reference-data>>
+   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
+   "GeoPoliticalEntityType" *-- "1" "AbstractReferenceType" : "allOf"
+   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases[]"
+   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntityType" : "GeoTypeID"
+   abstract class "AbstractGeoBasinContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
+   class "Basin" <<master-data>>
+   "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
+   "Basin" *-- "1" "AbstractMaster" : "allOf"
+   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAliases[]"
+   class "BasinType" <<reference-data>>
+   "Basin" --> "1" "BasinType" : "BasinTypeID"
+   "BasinType" *-- "1" "AbstractReferenceType" : "allOf"
+   "Basin" --> "1" "Basin" : "ParentBasinID"
+   "AbstractGeoBasinContext" --> "1" "BasinType" : "GeoTypeID"
+   abstract class "AbstractGeoFieldContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
+   class "Field" <<master-data>>
+   "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
+   "Field" *-- "1" "AbstractMaster" : "allOf"
+   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAliases[]"
+   abstract class "AbstractGeoPlayContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
+   class "Play" <<master-data>>
+   "AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
+   "Play" *-- "1" "AbstractMaster" : "allOf"
+   "Play" *-- "*" "AbstractAliasNames" : "PlayNameAliases[]"
+   class "PlayType" <<reference-data>>
+   "Play" --> "1" "PlayType" : "PlayTypeID"
+   "PlayType" *-- "1" "AbstractReferenceType" : "allOf"
+   "AbstractGeoPlayContext" --> "1" "PlayType" : "GeoTypeID"
+   abstract class "AbstractGeoProspectContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
+   class "Prospect" <<master-data>>
+   "AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
+   "Prospect" *-- "1" "AbstractMaster" : "allOf"
+   "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
+   class "ProspectType" <<reference-data>>
+   "Prospect" --> "1" "ProspectType" : "ProspectTypeID"
+   "ProspectType" *-- "1" "AbstractReferenceType" : "allOf"
+   "AbstractGeoProspectContext" --> "1" "ProspectType" : "GeoTypeID"
+   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   class "OrganisationType" <<reference-data>>
+   "Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
+   "OrganisationType" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractFacility" <<abstract>>
+   "WellboreOpeningInterval" *-- "1" "AbstractFacility" : "allOf"
+   class "FacilityType" <<reference-data>>
+   "AbstractFacility" --> "1" "FacilityType" : "FacilityTypeID"
+   "FacilityType" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractFacilityOperator" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperators[]"
+   "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
+   "AbstractFacility" --> "1" "Organisation" : "InitialOperatorID"
+   "AbstractFacility" --> "1" "Organisation" : "CurrentOperatorID"
+   "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
+   class "OperatingEnvironment" <<reference-data>>
+   "AbstractFacility" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
+   "OperatingEnvironment" *-- "1" "AbstractReferenceType" : "allOf"
+   "AbstractFacility" *-- "*" "AbstractAliasNames" : "FacilityNameAliases[]"
+   abstract class "AbstractFacilityState" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityStates[]"
+   class "FacilityStateType" <<reference-data>>
+   "AbstractFacilityState" --> "1" "FacilityStateType" : "FacilityStateTypeID"
+   "FacilityStateType" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractFacilityEvent" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvents[]"
+   class "FacilityEventType" <<reference-data>>
+   "AbstractFacilityEvent" --> "1" "FacilityEventType" : "FacilityEventTypeID"
+   "FacilityEventType" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractFacilitySpecification" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications[]"
+   "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
+   class "ParameterType" <<reference-data>>
+   "AbstractFacilitySpecification" --> "1" "ParameterType" : "ParameterTypeID"
+   "ParameterType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "Wellbore" <<master-data>>
+   "WellboreOpeningInterval" --> "1" "Wellbore" : "WellboreID"
+   "Wellbore" *-- "1" "AbstractMaster" : "allOf"
+   "Wellbore" *-- "1" "AbstractFacility" : "allOf"
+   class "Well" <<master-data>>
+   "Wellbore" --> "1" "Well" : "WellID"
+   "Well" *-- "1" "AbstractMaster" : "allOf"
+   "Well" *-- "1" "AbstractFacility" : "allOf"
+   "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
+   abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
+   "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
+   class "VerticalMeasurementType" <<reference-data>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementType" : "VerticalMeasurementTypeID"
+   "VerticalMeasurementType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "VerticalMeasurementPath" <<reference-data>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
+   "VerticalMeasurementPath" *-- "1" "AbstractReferenceType" : "allOf"
+   class "VerticalMeasurementSource" <<reference-data>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
+   "VerticalMeasurementSource" *-- "1" "AbstractReferenceType" : "allOf"
+   class "WellboreTrajectory" <<work-product-component>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+   abstract class "AbstractWPCGroupType" <<abstract>>
+   "WellboreTrajectory" *-- "1" "AbstractWPCGroupType" : "allOf"
+   class "dataset/AnyObject" <<dataset>>
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets[]"
+   class "ArtefactRole" <<reference-data>>
+   "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts[].RoleID"
+   "ArtefactRole" *-- "1" "AbstractReferenceType" : "allOf"
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts[].ResourceID"
+   abstract class "AbstractWorkProductComponent" <<abstract>>
+   "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+   "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
+   class "any-group-type/AnyObject" <<any-group-type>>
+   "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
+   class "LineageRelationshipType" <<reference-data>>
+   "AbstractWorkProductComponent" --> "*" "LineageRelationshipType" : "LineageAssertions[].LineageRelationshipType"
+   "LineageRelationshipType" *-- "1" "AbstractReferenceType" : "allOf"
+   "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
+   "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
+   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
+   "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   abstract class "AbstractWellboreDrillingReason" <<abstract>>
+   "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
+   class "DrillingReasonType" <<reference-data>>
+   "AbstractWellboreDrillingReason" --> "1" "DrillingReasonType" : "DrillingReasonTypeID"
+   "DrillingReasonType" *-- "1" "AbstractReferenceType" : "allOf"
+   "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
+   class "WellboreTrajectoryType" <<reference-data>>
+   "Wellbore" --> "1" "WellboreTrajectoryType" : "TrajectoryTypeID"
+   "WellboreTrajectoryType" *-- "1" "AbstractReferenceType" : "allOf"
+   "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
+   class "AzimuthReferenceType" <<reference-data>>
+   "WellboreTrajectory" --> "1" "AzimuthReferenceType" : "AzimuthReferenceType"
+   "AzimuthReferenceType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "CalculationMethodType" <<reference-data>>
+   "WellboreTrajectory" --> "1" "CalculationMethodType" : "CalculationMethodType"
+   "CalculationMethodType" *-- "1" "AbstractReferenceType" : "allOf"
+   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
+   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
+   class "SurveyToolType" <<reference-data>>
+   "WellboreTrajectory" --> "1" "SurveyToolType" : "SurveyToolTypeID"
+   "SurveyToolType" *-- "1" "AbstractReferenceType" : "allOf"
+   "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   class "TrajectoryStationPropertyType" <<reference-data>>
+   "WellboreTrajectory" --> "*" "TrajectoryStationPropertyType" : "AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID"
+   "TrajectoryStationPropertyType" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractReferencePropertyType" <<abstract>>
+   "TrajectoryStationPropertyType" *-- "1" "AbstractReferencePropertyType" : "allOf"
+   "WellboreTrajectory" --> "*" "UnitOfMeasure" : "AvailableTrajectoryStationProperties[].StationPropertyUnitID"
+   "WellboreTrajectory" --> "1" "Organisation" : "CompanyID"
+   class "GeologicalFormation" <<reference-data>>
+   "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
+   "GeologicalFormation" *-- "1" "AbstractReferenceType" : "allOf"
+   class "MaterialType" <<reference-data>>
+   "Wellbore" --> "1" "MaterialType" : "PrimaryMaterialID"
+   "MaterialType" *-- "1" "AbstractReferenceType" : "allOf"
+   "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
+   "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   class "WellInterestType" <<reference-data>>
+   "Well" --> "1" "WellInterestType" : "InterestTypeID"
+   "WellInterestType" *-- "1" "AbstractReferenceType" : "allOf"
+   "WellboreOpeningInterval" --> "1" "Wellbore" : "VerticalMeasurementID"
+   class "ModelFeature" <<master-data>>
+   "WellboreOpeningInterval" --> "1" "ModelFeature" : "UnitID"
+   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractAssociatedWellComponent" <<abstract>>
+   "WellboreOpeningInterval" *-- "*" "AbstractAssociatedWellComponent" : "AssociatedWellComponents[]"
+   class "IsolatedInterval" <<master-data>>
+   "AbstractAssociatedWellComponent" --> "1" "IsolatedInterval" : "WellComponentID"
+   "IsolatedInterval" *-- "1" "AbstractMaster" : "allOf"
+   "IsolatedInterval" *-- "1" "AbstractFacility" : "allOf"
+   "IsolatedInterval" --> "1" "Wellbore" : "WellboreID"
+   "IsolatedInterval" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   "IsolatedInterval" --> "1" "IsolatedInterval" : "IsolatedIntervalID"
+   class "IntervalType" <<reference-data>>
+   "IsolatedInterval" --> "1" "IntervalType" : "IntervalTypeID"
+   "IntervalType" *-- "1" "AbstractReferenceType" : "allOf"
+   "IsolatedInterval" *-- "*" "AbstractAssociatedWellComponent" : "AssociatedWellComponents[]"
+   "IsolatedInterval" --> "*" "Wellbore" : "IsolatedIntervalBases[].WellboreID"
+   "IsolatedInterval" *-- "*" "AbstractFacilityVerticalMeasurement" : "IsolatedIntervalBases[].VerticalMeasurement"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
+   class ReferenceEntity << reference-data >>
+   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+}
+@enduml

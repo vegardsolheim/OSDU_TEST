@@ -1,13 +1,13 @@
 {
   "x-osdu-review-status": "Accepted",
-  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-governance-model": "FIXED",
   "x-osdu-governance-authorities": [
     "OSDU"
   ],
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/ColumnShapeType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "CollectionPurpose",
-  "description": "A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.",
+  "title": "ColumnShapeType",
+  "description": "An enumeration for column shape types based on RESQML, i.e. triangular, quadrilateral, polygonal.",
   "type": "object",
   "allOf": [
     {

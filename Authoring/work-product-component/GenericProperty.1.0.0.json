@@ -87,14 +87,13 @@
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-ColumnBasedTable:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "PropertyTypeID": {
-          "type": "string",
+        "PropertyType": {
+          "$ref": "../abstract/AbstractPropertyType.1.0.0.json",
           "title": "PropertyTypeID",
           "description": "A description of a property name relative to a standard definition. For example, you may specify if the property kind is abstract, the dictionary in which the property is unique, and the representative unit of measure. Property Kind Name provides global semantics about the meaning of the property values (for example, porosity, permeability, saturation, etc",
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "x-osdu-existing-standard": "PWLS 3.0",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PropertyType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "x-osdu-existing-standard": "PWLS 3.0"
         },
         "RealizationIndices": {
           "type": "array",

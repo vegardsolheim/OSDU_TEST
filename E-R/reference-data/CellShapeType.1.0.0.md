@@ -4,10 +4,10 @@
 [[_TOC_]]
 
 # CellShapeType [Status: Accepted]
-A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.
+An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, pyramidal, prism, hexahedral, polyhedral.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CellShapeType:1.0.0`
 * Governance Authorities: OSDU
-* Reference value type, governance model: LOCAL
+* Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook CellShapeType.1.0.0.xlsx](../../Proposals/reference-data/CellShapeType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema CellShapeType.1.0.0.json](../../Authoring/reference-data/CellShapeType.1.0.0.json)
 * Link to &rarr; [Generated Schema CellShapeType.1.0.0.json](../../Generated/reference-data/CellShapeType.1.0.0.json)

@@ -20,6 +20,13 @@ package "AbstractColumnLayerGridPatch.1.0.0 Entity" <<rectangle>>
 {
 abstract class "AbstractColumnLayerGridPatch" <<abstract>>
    note top of "AbstractColumnLayerGridPatch" : Class evaluated\nin this E-R diagram
+   class "KDirectionType" <<reference-data>>
+   "AbstractColumnLayerGridPatch" --> "1" "KDirectionType" : "KDirectionID"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "KDirectionType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "PillarShapeType" <<reference-data>>
+   "AbstractColumnLayerGridPatch" --> "1" "PillarShapeType" : "PillarShapeID"
+   "PillarShapeType" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

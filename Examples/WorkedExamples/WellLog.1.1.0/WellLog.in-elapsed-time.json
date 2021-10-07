@@ -48,7 +48,9 @@
       "propertyNames": [
         "SamplingInterval",
         "SamplingStart",
-        "SamplingStop"
+        "SamplingStop",
+        "Curves[].TopDepth",
+        "Curves[].BaseDepth"
       ]
     }
   ],
@@ -116,12 +118,18 @@
       {
         "Mnemonic": "RHOB",
         "CurveUnit": "partition-id:reference-data--UnitOfMeasure:g%2Fcm3:",
-        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:RHOB:"
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:RHOB:",
+        "TopDepth": 600210016,
+        "BaseDepth": 1100210016,
+        "DepthUnit": "partition-id:reference-data--UnitOfMeasure:us:"
       },
       {
         "Mnemonic": "DRHO",
         "CurveUnit": "partition-id:reference-data--UnitOfMeasure:g%2Fcm3:",
-        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:DRHO:"
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:DRHO:",
+        "TopDepth": 600210016,
+        "BaseDepth": 1100210016,
+        "DepthUnit": "partition-id:reference-data--UnitOfMeasure:us:"
       },
       {
         "Mnemonic": "NPHI",

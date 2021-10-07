@@ -4,10 +4,10 @@
 [[_TOC_]]
 
 # KDirectionType [Status: Accepted]
-A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.
+An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not monotonic.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--KDirectionType:1.0.0`
 * Governance Authorities: OSDU
-* Reference value type, governance model: LOCAL
+* Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook KDirectionType.1.0.0.xlsx](../../Proposals/reference-data/KDirectionType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema KDirectionType.1.0.0.json](../../Authoring/reference-data/KDirectionType.1.0.0.json)
 * Link to &rarr; [Generated Schema KDirectionType.1.0.0.json](../../Generated/reference-data/KDirectionType.1.0.0.json)

@@ -22,15 +22,23 @@ abstract class "AbstractCommonResources" <<abstract>>
    note top of "AbstractCommonResources" : Class evaluated\nin this E-R diagram
    class "OSDURegion" <<reference-data>>
    "AbstractCommonResources" --> "1" "OSDURegion" : "ResourceHomeRegionID"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "OSDURegion" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractAliasNames" <<abstract>>
+   "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias[]"
    "AbstractCommonResources" --> "*" "OSDURegion" : "ResourceHostRegionIDs[]"
    class "ResourceCurationStatus" <<reference-data>>
    "AbstractCommonResources" --> "1" "ResourceCurationStatus" : "ResourceCurationStatus"
+   "ResourceCurationStatus" *-- "1" "AbstractReferenceType" : "allOf"
    class "ResourceLifecycleStatus" <<reference-data>>
    "AbstractCommonResources" --> "1" "ResourceLifecycleStatus" : "ResourceLifecycleStatus"
+   "ResourceLifecycleStatus" *-- "1" "AbstractReferenceType" : "allOf"
    class "ResourceSecurityClassification" <<reference-data>>
    "AbstractCommonResources" --> "1" "ResourceSecurityClassification" : "ResourceSecurityClassification"
+   "ResourceSecurityClassification" *-- "1" "AbstractReferenceType" : "allOf"
    class "ExistenceKind" <<reference-data>>
    "AbstractCommonResources" --> "1" "ExistenceKind" : "ExistenceKind"
+   "ExistenceKind" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

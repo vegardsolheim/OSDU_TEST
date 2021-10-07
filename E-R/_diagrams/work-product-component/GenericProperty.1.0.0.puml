@@ -107,6 +107,7 @@ class "GenericProperty" <<work-product-component>>
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
+   abstract class "AbstractPropertyType" <<abstract>>
    "GenericProperty" *-- "1" "AbstractWPCGroupType" : "allOf"
    "GenericProperty" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "GenericRepresentation" <<work-product-component>>
