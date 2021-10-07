@@ -98,27 +98,14 @@ A RockSampleAnalysisFluid classification, such as Air, Brine, Helium, Mercury, O
 * Governance: OPEN
 
 
-|`id` with prefix `namespace:reference-data--RockSampleAnalysisFluidType:`|Name|NameAlias[].AliasName|ID|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|(COMPANY: insert comment)|
+|`id` with prefix `namespace:reference-data--RockSampleAnalysisFluidType:`|Name|NameAlias[].AliasName|ID|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|ExistenceKind|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CAPPRESS|Drainage Capillary Pressure|CAPPRESS|CAPPRESS|Drainage Capillary Pressure of the Rock Plug or Sample|CAPPRESS|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
-|CEC|Cation Exchange Capacity|CEC|CEC|Cation Exchange Capacity of the Rock Plug or Sample|CEC|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
-|CEMEXP|Cementation Exponent|CEMEXP|CEMEXP|Cementation Exponent of the Rock Plug or Sample|CEMEXP|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
-|COMPRESS|Compressibility|COMPRESS|COMPRESS|Compressibility of the Rock Plug or Sample|COMPRESS|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
-|FLCOMP|Fluid Compatibility|FLCOMP|FLCOMP|Fluid Compatibility of the Rock Plug or Sample|FLCOMP|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
-|FRFACTOR|Formation Resistivity Factor|FRFACTOR|FRFACTOR|Formation Resistivity Factor of the Rock Plug or Sample|FRFACTOR|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
-|GRAINDEN|Grain Density|GRAINDEN|GRAINDEN|Grain Density of the Rock Plug or Sample|GRAINDEN|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
-|GRAINSIZE|Grain Size Analysis|GRAINSIZE|GRAINSIZE|Grain Size Analysis of the Rock Plug or Sample|GRAINSIZE|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
-|HPERM|Horizontal Permeability|HPERM|HPERM|Permeability of the horizontal Rock Plug or Sample|HPERM|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
-|IFT|Interfacial tension|IFT|IFT|Interfacial tension of the Rock Plug or Sample|IFT|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
-|IMBCAPPRESS|Imbibition Capillary Pressure|CAPPRESS|IMBCAPPRESS|Imbibition Capillary Pressure of the Rock Plug or Sample|IMBCAPPRESS|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|Change code to achieve uniqueness|
-|NMR|NMR|NMR|NMR|Nuclear Magnetic Resonance of the Rock Plug or Sample|NMR|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
-|POR|Total Porosity|POR|POR|Total Porosity of the Rock Plug or Sample|POR|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
-|QV|QV|QV|QV|QV of the Rock Plug or Sample|QV|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
-|RESIND|Resistivity Index|RESIND|RESIND|Resistivity Index of the Rock Plug or Sample|RESIND|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
-|SATEXP|Saturation Exponent|SATEXP|SATEXP|Saturation Exponent of the Rock Plug or Sample|SATEXP|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
-|SW|Water Saturation|SW|SW|Water Saturation of the Rock Plug or Sample|SW|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
-|VPERM|Vertical Permeability|VPERM|VPERM|Permeability of the vertical Rock Plug er Sample|VPERM|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
-|WETTAB|Wettability|WETTAB|WETTAB|Wettability of the Rock Plug or Sample|WETTAB|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
+|AIR|Air|AIR|AIR|Air|AIR|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
+|BRINE|Brine|BRINE|BRINE|Brine (Salt water)|BRINE|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
+|GAS|Gas|GAS|GAS|Gas |GAS|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
+|HELIUM|Helium|HELIUM|HELIUM|Helium (He)|HELIUM|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|fixed spelling error in code|
+|MERCURY|Mercury|MERCURY|MERCURY|Mercury (Hg)|MERCURY|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
+|OIL|Oil|OIL|OIL|Oil (Synthetic or oilfield)|OIL|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx; commit SHA 3ab762fa.|-|
 
 
  
