@@ -150,6 +150,7 @@ A rock sample retrieved from a Well.  It can be core, sample cut from core, cutt
 | Referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | CoreSampleID | one |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | RockSampleIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

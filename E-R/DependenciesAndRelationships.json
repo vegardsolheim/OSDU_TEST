@@ -5498,6 +5498,13 @@
         "type": "relation"
       },
       {
+        "cardinality": "*",
+        "name": "RockSampleIDs[]",
+        "targetEntity": "RockSample",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
         "cardinality": "1",
         "name": "DepthUOM",
         "targetEntity": "UnitOfMeasure",

@@ -269,6 +269,9 @@
     "CoreIDs": [
       "namespace:master-data--Core:SomeUniqueCoreID:"
     ],
+    "RockSampleIDs": [
+      "namespace:master-data--RockSample:SomeUniqueRockSampleID:"
+    ],
     "RockSampleNames": [
       "Example RockSampleNames"
     ],
@@ -280,10 +283,10 @@
     "Analyses": [
       {
         "AnalysisDescription": "Example AnalysisDescription",
-        "AnalysisTypeID": "namespace:reference-data--RockSampleAnalysisType:AIR:",
+        "AnalysisTypeID": "namespace:reference-data--RockSampleAnalysisType:GRAINDEN:",
         "AnalysisMethodTypeID": "namespace:reference-data--RockSampleAnalysisMethodType:AIR:",
-        "SaturatingFluidTypeID": "namespace:reference-data--RockSampleAnalysisFluidType:GRAINDEN:",
-        "DisplacingFluidTypeID": "namespace:reference-data--RockSampleAnalysisFluidType:GRAINDEN:",
+        "SaturatingFluidTypeID": "namespace:reference-data--RockSampleAnalysisFluidType:AIR:",
+        "DisplacingFluidTypeID": "namespace:reference-data--RockSampleAnalysisFluidType:AIR:",
         "PressureMeasurementTypeID": "namespace:reference-data--PressureMeasurementType:AMB:",
         "AnalysisSpecifications": [
           {

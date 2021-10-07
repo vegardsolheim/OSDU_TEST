@@ -129,6 +129,21 @@
                 ]
               }
             },
+            "RockSampleIDs": {
+              "type": "array",
+              "title": "Rock Sample IDs",
+              "description": "Identifies the RockSample(s) on which this batch of analysis was performed.",
+              "items": {
+                "type": "string",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-RockSample:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "x-osdu-relationship": [
+                  {
+                    "GroupType": "master-data",
+                    "EntityType": "RockSample"
+                  }
+                ]
+              }
+            },
             "RockSampleNames": {
               "type": "array",
               "description": "An array of rock sample names.  e.g. for samples not recorded as RockSample master-data.",

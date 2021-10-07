@@ -11,6 +11,7 @@ The meta-data about a rock sample analysis related to core or outcrop rock sampl
 * Link to &rarr; [Authoring Schema RockSampleAnalysis.1.0.0.json](../../Authoring/work-product-component/RockSampleAnalysis.1.0.0.json)
 * Link to &rarr; [Generated Schema RockSampleAnalysis.1.0.0.json](../../Generated/work-product-component/RockSampleAnalysis.1.0.0.json)
 * Link to &rarr; [Example Record RockSampleAnalysis.1.0.0.json](../../Examples/work-product-component/RockSampleAnalysis.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: 2021-09-27](../../Examples/WorkedExamples/CoreAnalysis/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -131,6 +132,7 @@ The meta-data about a rock sample analysis related to core or outcrop rock sampl
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellboreID &rarr; [Wellbore](../master-data/Wellbore.1.0.0.md)| |string|optional|Wellbore ID|Unique wellbore identifier. Required when RockSampleAnalysis does not have relationship with master-data Core.  E.g. analysis for sidewall core.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CoreIDs[] &rarr; [Core](../master-data/Core.1.0.0.md)| |string|optional|Core IDs|Identifies the Core(s) on which this batch of analysis was performed.|<code>^[\w\-\.]+:master-data\-\-Core:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Core](../master-data/Core.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.RockSampleIDs[] &rarr; [RockSample](../master-data/RockSample.1.0.0.md)| |string|optional|Rock Sample IDs|Identifies the RockSample(s) on which this batch of analysis was performed.|<code>^[\w\-\.]+:master-data\-\-RockSample:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RockSample](../master-data/RockSample.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RockSampleNames[]| |string|optional|Rock Sample Names|An array of rock sample names.  e.g. for samples not recorded as RockSample master-data.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AnalysisDate| |string|optional|Analysis Date|The date the batch of rock sample analysis was performed.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TopDepth| |number|optional|Top Depth|The first depth index from the analysis result.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

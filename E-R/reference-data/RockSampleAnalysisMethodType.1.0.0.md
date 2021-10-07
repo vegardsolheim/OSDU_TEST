@@ -12,6 +12,7 @@ A RockSampleAnalysisMethod classification, such as 'Amott', 'Klinkenberg', etc.
 * Link to &rarr; [Authoring Schema RockSampleAnalysisMethodType.1.0.0.json](../../Authoring/reference-data/RockSampleAnalysisMethodType.1.0.0.json)
 * Link to &rarr; [Generated Schema RockSampleAnalysisMethodType.1.0.0.json](../../Generated/reference-data/RockSampleAnalysisMethodType.1.0.0.json)
 * Link to &rarr; [Example Record RockSampleAnalysisMethodType.1.0.0.json](../../Examples/reference-data/RockSampleAnalysisMethodType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: 2021-09-27](../../Examples/WorkedExamples/CoreAnalysis/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
