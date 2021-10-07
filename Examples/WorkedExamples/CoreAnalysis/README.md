@@ -22,7 +22,7 @@
   * [master-data--RockSample](../../../E-R/master-data/RockSample.1.0.0.md) unchanged
 * **work-product-component**
   * [work-product-component--RockSampleAnalysis](../../../E-R/work-product-component/RockSampleAnalysis.1.0.0.md) new
-  * [work-product-component--WellLog](../../../E-R/work-product-component/WellLog.1.1.0.md)
+  * [work-product-component--WellLog](../../../E-R/work-product-component/WellLog.1.1.0.md) referenced from Core and RockSampleAnalysis
 * **reference-data**
   * [reference-data--PressureMeasurementType](../../../E-R/reference-data/PressureMeasurementType.1.0.0.md) new
   * [reference-data--RockSampleAnalysisFluidType](../../../E-R/reference-data/RockSampleAnalysisFluidType.1.0.0.md) new
@@ -33,7 +33,38 @@
   * [reference-data--CoringFluidType](../../../E-R/reference-data/CoringFluidType.1.0.0.md ) unchanged
   * [reference-data--RockSampleType](../../../E-R/reference-data/RockSampleType.1.0.0.md) unchanged
 
+# Reference Value Overview
+Below the names of the donated values per reference value type:
 
+| RockSampleAnalysisType        | RockSampleAnalysisMethodType | RockSampleAnalysisFluidType | PressureMeasurementType |
+|-------------------------------|------------------------------|-----------------------------|-------------------------|
+| Cation Exchange Capacity      | Air                          | Air                         | Ambient                 |
+| Cementation Exponent          | Amott                        | Brine                       | Overburden              |
+| Compressibility               | Boyles Law                   | Gas                         |                         |
+| Drainage Capillary Pressure   | Brine Saturation             | Helium                      |                         |
+| Fluid Compatibility           | Buoyancy                     | Mercury                     |                         |
+| Formation Resistivity Factor  | Centrifuge                   | Oil                         |                         |
+| Grain Density                 | Continuous Injection         |                             |                         |
+| Grain Size Analysis           | Dean Stark                   |                             |                         |
+| Horizontal Permeability       | Helium Injection             |                             |                         |
+| Imbibition Capillary Pressure | High-pressure                |                             |                         |
+| Interfacial tension           | Hydrostatic                  |                             |                         |
+| NMR                           | Klinkenberg                  |                             |                         |
+| QV                            | LPSA                         |                             |                         |
+| Resistivity Index             | Membrane Potential           |                             |                         |
+| Saturation Exponent           | Multiple Salinity            |                             |                         |
+| Total Porosity                | Pendant Drop                 |                             |                         |
+| Vertical Permeability         | Porous Plate                 |                             |                         |
+| Water Saturation              | Pressure equilibrium         |                             |                         |
+| Wettability                   | Probe                        |                             |                         |
+|                               | Relative - Steady state      |                             |                         |
+|                               | Relative - Unsteady state    |                             |                         |
+|                               | Retort                       |                             |                         |
+|                               | Sieve Analysis               |                             |                         |
+|                               | Titration                    |                             |                         |
+|                               | Triaxial                     |                             |                         |
+|                               | Uniaxial                     |                             |                         |
+|                               | USBM                         |                             |                         |
 
 # Core and Core Analysis (not updated)
 This section contains worked examples for the Core Analysis model. 
