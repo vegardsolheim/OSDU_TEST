@@ -1,25 +1,25 @@
 {
   "x-osdu-license": "Copyright 2021, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
-  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/ClassificationTable.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/ColumnBasedTableType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "x-osdu-schema-source": "osdu:wks:work-product-component--ClassificationTable:1.0.0",
-  "title": "ClassificationTable",
-  "description": "Missing Description!",
+  "x-osdu-schema-source": "osdu:wks:reference-data--ColumnBasedTableType:1.0.0",
+  "title": "ColumnBasedTableType",
+  "description": "ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types.",
   "type": "object",
   "properties": {
     "id": {
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-ClassificationTable:[\\w\\-\\.\\:\\%]+$",
-      "example": "namespace:work-product-component--ClassificationTable:a7f99c77-086a-5d7b-8c49-6e6f9a440d74"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ColumnBasedTableType:[\\w\\-\\.\\:\\%]+$",
+      "example": "namespace:reference-data--ColumnBasedTableType:bb9db23e-7544-5a81-a861-b77f99178e82"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "osdu:wks:work-product-component--ClassificationTable:1.0.0"
+      "example": "osdu:wks:reference-data--ColumnBasedTableType:1.0.0"
     },
     "version": {
       "description": "The version number of this OSDU resource; set by the framework.",
@@ -94,41 +94,26 @@
           "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
         },
         {
-          "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
-        },
-        {
-          "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+          "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
         },
         {
           "type": "object",
           "properties": {
-            "PropertyTableLookupName": {
-              "type": "string",
-              "title": "Property Type Numerical Table Lookup Name",
-              "description": "Name of the lookup table"
+            "KeyColumns": {
+              "type": "array",
+              "title": "Key columns",
+              "description": "A columns whose values are considered as keys/indices.",
+              "items": {
+                "$ref": "../abstract/AbstractReferencePropertyType.1.0.0.json"
+              }
             },
-            "PropertyTableLookupID": {
-              "type": "string",
-              "title": "Property Type Numerical Table Lookup ID",
-              "description": "UID of the table lookup associates indices to a cell inside a table of values. Example of use: storage of indices associated with empirical tables, such as PVT table, relative permeability etc\u2026",
-              "example": "Categorical",
-              "x-osdu-attribution-authority": "Energistics",
-              "x-osdu-attribution-publication": "The OSDU Data Platform"
-            },
-            "PropertyTableLookupTypeID": {
-              "type": "string",
-              "title": "Property Table Lookup Type ID",
-              "description": "Defines the type of Property table lookup. It can be either a StringTableLookup or a DoubleTableLookup. \nString to Integer Lookup table, used to associate a integer to a string value, commonly used in Facies property description.\nDouble lookup table, used to associated key value pairs.",
-              "example": "namespace:reference-data--PropertyTableLookupType:StringTableLookup:",
-              "x-osdu-attribution-authority": "Energistics",
-              "x-osdu-attribution-publication": "The OSDU Data Platform",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PropertyTableLookupType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "PropertyTableLookupType"
-                }
-              ]
+            "Columns": {
+              "type": "array",
+              "title": "Common columns",
+              "description": "A common colum storing values of a particular property kind.",
+              "items": {
+                "$ref": "../abstract/AbstractReferencePropertyType.1.0.0.json"
+              }
             }
           },
           "title": "IndividualProperties"
@@ -151,11 +136,15 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "NOT APPROVED!",
+  "x-osdu-review-status": "Pending",
+  "x-osdu-governance-model": "OPEN",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
   "x-osdu-inheriting-from-kind": [
     {
-      "name": "WorkProductComponent",
-      "kind": "osdu:wks:AbstractWPCGroupType:1.0.0"
+      "name": "ReferenceType",
+      "kind": "osdu:wks:AbstractReferenceType:1.0.0"
     }
   ]
 }
