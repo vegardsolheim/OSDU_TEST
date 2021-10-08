@@ -103,6 +103,8 @@ class "ExternalUnitOfMeasure" <<reference-data>>
    class "ExternalCatalogNamespace" <<reference-data>>
    "ExternalUnitOfMeasure" --> "1" "ExternalCatalogNamespace" : "NamespaceID"
    "ExternalCatalogNamespace" *-- "1" "AbstractReferenceType" : "allOf"
+   class "ExternalUnitOfMeasure" <<reference-data>>
+   "ExternalUnitOfMeasure" --> "1" "ExternalUnitOfMeasure" : "CorrectToExternalUnitOfMeasureID"
    "ExternalUnitOfMeasure" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
    class "ExternalUnitQuantity" <<reference-data>>
    "ExternalUnitOfMeasure" --> "1" "ExternalUnitQuantity" : "ExternalUnitQuantityID"

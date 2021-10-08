@@ -92,21 +92,6 @@ A namespace for a group of catalog records. This is used in conjunction with ext
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for ExternalCatalogNamespace.1.0.0
-
-* Status: Authoring
-* Governance: LOCAL
-
-
-|`id` with prefix `namespace:reference-data--ExternalCatalogNamespace:`|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|LIS-LAS|LIS-LAS|LIS, <br>LAS|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:, <br>{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger:, <br>{{NAMESPACE}}:reference-data--StandardsOrganisation:CWLS:|LIS-LAS|Schlumberger|Oilfield Services Data Dictionary|Extraction September 2021|Workbook Authoring/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 9945718d.|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # ExternalCatalogNamespace.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|

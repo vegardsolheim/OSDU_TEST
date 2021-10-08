@@ -2441,6 +2441,13 @@
       },
       {
         "cardinality": "1",
+        "name": "CorrectToExternalUnitOfMeasureID",
+        "targetEntity": "ExternalUnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "UnitOfMeasureID",
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",

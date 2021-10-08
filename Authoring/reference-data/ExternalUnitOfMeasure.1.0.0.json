@@ -27,6 +27,12 @@
           "example": "partition-id:reference-data--CatalogMapStateType:identical:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CatalogMapStateType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
+        "CorrectToExternalUnitOfMeasureID": {
+          "type": "string",
+          "title": "Correct to External Unit of Measure ID",
+          "description": "For CatalogMapStateType:Corrected or CatalogMapStateType:Convert, use a conversion to this intermediate unit before swapping the reference to the platform standard UnitOfMeasure. Absent for other map states.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ExternalUnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
         "UnitOfMeasureID": {
           "type": "string",
           "title": "Unit of Measure ID",

@@ -92,26 +92,6 @@ A qualification of a mapping between catalog items. Mappings can be between 'ide
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for CatalogMapStateType.1.0.0
-
-* Status: Authoring
-* Governance: FIXED
-
-
-|`id` with prefix `namespace:reference-data--CatalogMapStateType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|conditional|conditional|Indicates a mapping to a similar alternative with a different underlying conversion factor in the less significant digits. Other mapping alternatives may be available.|conditional|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Authoring/CatalogMapStateType.1.0.0.xlsx; commit SHA 9945718d.|
-|conversion|conversion|A direct mapping is not specified, but the value can be converted to a supported item if the source definition is presumed to be valid.|conversion|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Authoring/CatalogMapStateType.1.0.0.xlsx; commit SHA 9945718d.|
-|corrected|corrected|Indicates that the target conversion factor represents a correction to the source conversion factor. That is, the source conversion factor has a problem. The value should be treated the same as for a state of precision.|corrected|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Authoring/CatalogMapStateType.1.0.0.xlsx; commit SHA 9945718d.|
-|identical|identical|Indicates that the target conversion factor is identical to the source conversion factor. A copy of the value should be assigned the target unit.|identical|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Authoring/CatalogMapStateType.1.0.0.xlsx; commit SHA 9945718d.|
-|precision|precision|Indicates that the target conversion factor has greater precision (i.e., changes in least significant digits). If there is knowledge that the value was converted from a different unit in the source dictionary, then consider using that conversion factor to reproduce the original value before converting to the target unit using a more precise target conversion factor. Otherwise, a copy of the value should be assigned the unit mapsTo.|precision|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Authoring/CatalogMapStateType.1.0.0.xlsx; commit SHA 9945718d.|
-|unsupported|unsupported|A mapping is not specified because the underlying concept is not supported.|unsupported|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Authoring/CatalogMapStateType.1.0.0.xlsx; commit SHA 9945718d.|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # CatalogMapStateType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
