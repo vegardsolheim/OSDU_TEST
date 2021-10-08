@@ -157,7 +157,7 @@
   {
     "kind": "reference-data--ExternalUnitOfMeasure:1.0.0",
     "Key": "ExternalUnitOfMeasure.1.0.0",
-    "FileName": "Missing"
+    "FileName": "Manifests/reference-data/LOCAL/ExternalUnitOfMeasure.1.0.0.json"
   },
   {
     "kind": "reference-data--FacilityEventType:1.0.0",

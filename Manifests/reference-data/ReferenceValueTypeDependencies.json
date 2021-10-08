@@ -181,6 +181,7 @@
     "PropertyType.1.0.0",
     "UnitOfMeasureConfiguration.1.0.0",
     "CRS_CT",
+    "ExternalUnitOfMeasure.1.0.0",
     "SeismicGeometryType.1.0.0"
   ]
 }
