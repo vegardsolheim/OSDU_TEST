@@ -66,7 +66,24 @@ Below the names of the donated values per reference value type:
 |                               | Uniaxial                     |                             |                         |
 |                               | USBM                         |                             |                         |
 
-# Core and Core Analysis (not updated)
+# Depth Shift via WellLog
+The situation is sketched below, a depth annotated picture by Chris Shield [Shell]. 
+The original core sections 1-3 retrieved from the wellbore are shown on the left. 
+For transport reasons the original sections are cut - and in this example we record the cut sections
+in the `data.CoreSections[]` array of the `master-data--Core`.
+
+Later analysis will depth match the cores by correlation of, e.g., a log GR and a core GR. 
+Both will be represented as [`work-product-component--WellLog`](../../../E-R/work-product-component/WellLog.1.1.0.md). 
+
+The results of the matching is recorded in another WellLog instance based on the correlations, see annotated depths on core GR and log GR.
+The [example WellLog record is available here](./records/work-product-component/DepthMatchingWellLog.json). It would be referred to by `master-data--Core` in `data.PreferredDepthShifts`)
+the actual log dataset - here for convenience presented as CSV - can be viewed [here](./records/data/CoreToLogDepth.csv).
+
+![CoreSections.png](_Illustrations/CoreSections.png)
+
+---
+---
+# Previous Proposals Core and Core Analysis (not updated)
 This section contains worked examples for the Core Analysis model. 
 The [presentation](_Illustrations/OSDU_Ingestion.pptx) sketches the ingestion 
 and curation process.
