@@ -52,6 +52,7 @@ class Utility(object):
 
 
 class Constants(object):
+    PARTITION = '{{NAMESPACE}}'
     RAW_E_UOM = 'EnergisticsUoM.json'
     POSC = 'Energistics.POSC'
     OPEN_SPIRIT = 'Energistics.OpenSpirit'
@@ -109,14 +110,44 @@ class GeneratorOptions(object):
             self.unit_symbol_mapping = True
 
 
+class UnitEssence(object):
+    def __init__(self, code: str, scale: float, offset: float, dim: str):
+        self.essence = {
+            "scaleOffset": {
+                "scale": scale,
+                "offset": offset
+            },
+            "symbol": code,
+            "baseMeasurement": {
+                "ancestry": dim,
+                "type": "UM"
+            },
+            "type": "USO"
+        }
+
+    def persistable_reference(self) -> str:
+        return json.dumps(self.essence, separators=(',', ':'))
+
+
 class LisSymbolMapBuilder(object):
     EPS = 1e-15
     STANDARD_FORM = 'Standard Form'
+    REL_PATH = ['EnergisticsMappings', 'OSDU']
+    UOM_ID = Constants.PARTITION + ':reference-data--UnitOfMeasure:{}:'
+    EX_UOM_ID = Constants.PARTITION + ':reference-data--ExternalUnitOfMeasure:{}::{}:'
+    EX_DIM_ID = Constants.PARTITION + ':reference-data--ExternalUnitQuantity:{}::{}:'
+    MAP_STATE_ID = Constants.PARTITION + ':reference-data--CatalogMapStateType:{}:'
+    LIS_LAS = 'LIS-LAS'
+    SLB_DIM = 'SLB-OSDD'
+    EXT_NAMESPACE_ID = Constants.PARTITION + ':reference-data--ExternalCatalogNamespace:{}:'
 
     def __init__(self):
         self.lis_dictionary = {}
-        path = os.path.join(Utility.get_current_root(), 'EnergisticsMappings', 'OSDU', 'LIS-Units-OSDD.csv')
-        self.__build_dictionary(path)
+        self.lis_dim_dictionary = {}
+        path = os.path.join(Utility.get_current_root(), *self.REL_PATH, 'Slb-UnitDimension.csv')
+        self.__build_unit_dimension_dictionary(path)
+        path = os.path.join(Utility.get_current_root(), *self.REL_PATH, 'LIS-Units-OSDD.csv')
+        self.__build_unit_dictionary(path)
         self.summary = []
         self.units = self.__load_energistcs_catalog()
         self.other_maps = UnitOfMeasureAliasMappings(
@@ -125,9 +156,36 @@ class LisSymbolMapBuilder(object):
                                Constants.RP66_V2]
         )
         self.mappings = self.__create_mappings()
-        map_path = path.replace('.csv', '-Map.json')
-        Utility.save_json(self.mappings, map_path)
+        #  map_path = path.replace('.csv', '-Map.json')
+        #  Utility.save_json(self.mappings, map_path)
         self.__save_summary()
+        self.__save_external_unit_of_measure()
+
+    def __save_external_unit_of_measure(self):
+        root = Utility.get_repo_root()
+        target = os.path.join(root, 'Authoring', 'ExternalUnitOfMeasure.1.0.0.xlsx')
+        columns = ["Name", "AliasName_1", "AliasNameTypeID_1", "DefinitionOrganisationID_1", "EffectiveDateTime_1",
+                   "TerminationDateTime_1", "ID", "InactiveIndicator", "Description", "Code", "Authority",
+                   "Publication", "Revision", "CoefficientA", "CoefficientB", "CoefficientC", "CoefficientD",
+                   "ExistenceKind", "CorrectToExternalUnitOfMeasureID", "ExternalUnitQuantityID", "IsBaseUnit",
+                   "MapState", "NamespaceID", "PersistableReference", "Source", "UnitDimensionCode",
+                   "UnitDimensionName", "UnitOfMeasureID", "UnitQuantityID"]
+        translate = {col: col for col in columns}
+        translate['Remarks'] = 'Description'
+        translate['Namespace'] = 'NamespaceID'
+        if os.path.exists(target):
+            wb = openpyxl.load_workbook(filename=target, data_only=True)
+            ws = wb['ExternalUnitOfMeasure']
+            fixed = {
+                'Authority': 'Schlumberger',
+                'Revision': '2021-10-08T12:00:00Z'
+            }
+            ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.lis_dictionary)
+            try:
+                wb.save(target)
+                print(Constants.SUCCESS.format(target))
+            except PermissionError:
+                print(EnergisticsPropertyConverter.WARN.format(target))
 
     def __create_mappings(self) -> dict:
         mappings = {}
@@ -135,21 +193,36 @@ class LisSymbolMapBuilder(object):
             std = value.get(LisSymbolMapBuilder.STANDARD_FORM)
             if std is not None:
                 if std in self.units:
-                    mappings[key] = self.__compare_to_energistics(key, std, value)
+                    mapping = self.__compare_to_energistics(key, std, value)
+                    mappings[key] = mapping
                 elif std in self.other_maps.look_up:
+                    mapping = {'mapsTo': '', 'state': 'unsupported'}
                     other = self.other_maps.look_up[std]
                     if isinstance(other, str):
-                        mappings[key] = self.__compare_to_energistics(key, other, value)
+                        mapping = self.__compare_to_energistics(key, other, value)
+                        mappings[key] = mapping
                     elif isinstance(other, list):
                         attempts = [self.__compare_to_energistics(key, one, value) for one in other]
                         for attempt in attempts:
                             if attempt['state'] == 'identical':
-                                mappings[key] = attempt  # let the goo one survive
+                                mapping = attempt
+                                mappings[key] = attempt  # let the good one survive
                         if key not in mappings:
+                            mapping = attempts[0]
                             mappings[key] = attempts[0]  # if no good mapping was found, assign at least one
                 else:
-                    mappings[key] = {'mapsFrom': key, 'mapsTo': '', 'state': 'unsupported'}
-                self.__add_summary_record(key, value, mappings[key])
+                    mapping = {'mapsFrom': key, 'mapsTo': '', 'state': 'unsupported'}
+                    mappings[key] = mapping
+                value['Code'] = '{}::{}'.format(self.LIS_LAS, key)
+                value['Namespace'] = self.EXT_NAMESPACE_ID.format(self.LIS_LAS)
+                if mapping.get('state', 'unsupported') == 'identical':
+                    value['UnitOfMeasureID'] = \
+                        self.UOM_ID.format(urllib.parse.quote(mapping.get('mapsTo', 'Error'), safe=':'))
+                value['ExternalUnitQuantityID'] = self.EX_DIM_ID.format(self.SLB_DIM, value.get('Dimension', 'Error'))
+                value['MapState'] = self.MAP_STATE_ID.format(mapping.get('state', 'unsupported'))
+                value['PersistableReference'] = \
+                    UnitEssence(key, value['Scale'], value['Offset'], value['Dimension']).persistable_reference()
+                self.__add_summary_record(key, value, mapping)
         return {'unitMappingSet': {'@version': '1.0',
                                    'title': 'Mapping from the legacy namespace LIS in '
                                             'Schlumberger Oilfield Services Data Dictionary (OSDD) to '
@@ -202,7 +275,7 @@ class LisSymbolMapBuilder(object):
         uom = EnergisticsUoMCatalog(catalog.catalog)
         return {u.get('symbol'): u for u in uom.get_units()}
 
-    def __build_dictionary(self, path):
+    def __build_unit_dictionary(self, path):
         with open(path) as f:
             content = f.read()
         headers = []
@@ -220,7 +293,34 @@ class LisSymbolMapBuilder(object):
                     elif v is not None and v != '':
                         one[headers[i]] = float(v) if headers[i] in ['Scale', 'Offset'] else v
                 if key:
+                    of = one['Offset']
+                    one['CoefficientA'] = 0.0 if of == 0.0 else -of
+                    one['CoefficientB'] = one['Scale']
+                    one['CoefficientC'] = 1.0
+                    one['CoefficientD'] = 0.0
                     self.lis_dictionary[key] = one
+            else:
+                headers = record.split(',')
+
+    def __build_unit_dimension_dictionary(self, path):
+        with open(path) as f:
+            content = f.read()
+        headers = []
+        for record in content.split('\n'):
+            if headers:
+                one = {}
+                key = None
+                for i, v in enumerate(record.split(',')):
+                    if i >= len(headers):
+                        continue
+                    if headers[i] == 'Code':
+                        if v == '""""':
+                            v = '"'
+                        key = v
+                    elif v is not None and v != '':
+                        one[headers[i]] = v
+                if key:
+                    self.lis_dim_dictionary[key] = one
             else:
                 headers = record.split(',')
 
@@ -231,6 +331,10 @@ class LisSymbolMapBuilder(object):
         else:
             e_sc = ''
             e_of = ''
+            value['UnitOfMeasureID'] = self.UOM_ID.format(urllib.parse.quote(mapping.get('mapsTo', 'Error'), safe=':'))
+            value['MapState'] = self.MAP_STATE_ID.format(mapping.get('state', 'unsupported'))
+            value['ExternalUnitQuantityID'] = self.EX_DIM_ID.format(self.SLB_DIM, value.get('Dimension', 'Error'))
+
         self.summary.append({'Key': key,
                              'Dimension': value.get('Dimension', ''),
                              'Name': value.get('Name', ''),
@@ -240,11 +344,14 @@ class LisSymbolMapBuilder(object):
                              'Energistics': maps_to,
                              'Mapping State': mapping.get('state', ''),
                              'Energistics Scale': e_sc,
-                             'Energistics Offset': e_of
+                             'Energistics Offset': e_of,
+                             'UnitOfMeasureID': value.get('UnitOfMeasureID', 'Error'),
+                             'MapState': value.get('MapState', 'Error'),
+                             'ExternalUnitQuantityID': value.get('ExternalUnitQuantityID', 'Error')
                              })
 
     def __save_summary(self):
-        xls_path = os.path.join(Utility.get_current_root(), 'EnergisticsMappings', 'OSDU', 'LIS-Units-OSDD.xlsx')
+        xls_path = os.path.join(Utility.get_current_root(), *self.REL_PATH, 'LIS-Units-OSDD.xlsx')
         wb = openpyxl.Workbook()
         ws = wb.create_sheet('Legacy Unit Symbol Mapping', 0)
         for i, record in enumerate(self.summary):
