@@ -542,30 +542,29 @@ class Report(object):
         name = cumulative_name.split('.')[-1].replace('[]', '')
         ref_obj, ref_obj_ver, ref_obj_gt = self.__reference_object_from_pattern(schema, name)
         p_type = schema.get(Constants.TYPE, Constants.OBJECT)  # Default for $ref is object
-        parts = [
+        return [
             str(counter),
-            name,      # name - leaf node name = name_components[-1]
-            schema.get(Constants.TITLE, self.__camel_case_split(name)),      # title
-            schema.get(Constants.DESCRIPTION, '-'),      # description
-            p_type,      # Type
-            schema.get(Constants.FORMAT, 'n/a'),      # Format
-            schema.get('const', 'n/a'),      # Constant
-            schema.get(Constants.EXAMPLE, 'n/a'),      # Example
-            'The Open Group',      # Attribution Authority
-            'The OSDU Data Platform',      # Publication
-            'Evergreen',      # Revision
+            name,  # name - leaf node name = name_components[-1]
+            schema.get(Constants.TITLE, self.__camel_case_split(name)),  # title
+            schema.get(Constants.DESCRIPTION, '-'),  # description
+            p_type,  # Type
+            schema.get(Constants.FORMAT, 'n/a'),  # Format
+            schema.get('const', 'n/a'),  # Constant
+            schema.get(Constants.EXAMPLE, 'n/a'),  # Example
+            'The Open Group',  # Attribution Authority
+            'The OSDU Data Platform',  # Publication
+            'Evergreen',  # Revision
             ref_obj,
             ref_obj_ver,
             ref_obj_gt,
-            'n/a',      # Existing standard
-            self.__boolean_to_y_n(self.__is_required(required, name)),      # is required
-            self.__boolean_to_y_n(schema.get(Constants.OSDU_DERIVED_TAG, False)),      # is derived
-            self.__boolean_to_y_n(not schema.get(Constants.OSDU_INDEXING_TAG, False)),      # indexing
-            'No Change',      # Proposal action
-            'High',      # Priority
-            '',      # Proposal
+            'n/a',  # Existing standard
+            self.__boolean_to_y_n(self.__is_required(required, name)),  # is required
+            self.__boolean_to_y_n(schema.get(Constants.OSDU_DERIVED_TAG, False)),  # is derived
+            self.__boolean_to_y_n(not schema.get(Constants.OSDU_INDEXING_TAG, False)),  # indexing
+            'No Change',  # Proposal action
+            'High',  # Priority
+            '',  # Proposal
             'OSDU Data Definition']  # Operators
-        return parts
 
     @staticmethod
     def __boolean_to_y_n(flag: bool) -> str:
