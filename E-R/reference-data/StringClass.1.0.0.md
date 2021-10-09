@@ -86,9 +86,10 @@ Used to describe the string classes.
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 7 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--StringClass:`|Name|Code|Source|
+|`id` with prefix `namespace:reference-data--StringClass:`|Code|Name|Source|
 |-----|-----|-----|-----|
 |Conductor|Conductor|Conductor|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|
 |Drilling|Drilling|Drilling|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|

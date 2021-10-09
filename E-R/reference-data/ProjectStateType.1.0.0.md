@@ -86,18 +86,19 @@ The Project life cycle state from planning to completion.
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ProjectStateType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--ProjectStateType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|Demob|Demobilization|Project goals completed or terminated and execution components getting removed.|Demob|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
-|Exec|Execution|Project underway.|Exec|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
-|Mob|Mobilization|Execution approved and getting staged.|Mob|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
-|Plan|Planning|Provisionally accepted while details are fleshed out.|Plan|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
-|Postmort|Postmortem|Execution completed and under review.|Postmort|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
-|Proc|Procurement|Funding approved and materiel and personnel getting acquired.|Proc|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
-|Prop|Proposal|Under consideration for action.|Prop|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
-|Reg|Regulatory|Government approvals in progress.|Reg|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Demob|Demob|Demobilization|Project goals completed or terminated and execution components getting removed.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Exec|Exec|Execution|Project underway.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Mob|Mob|Mobilization|Execution approved and getting staged.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Plan|Plan|Planning|Provisionally accepted while details are fleshed out.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Postmort|Postmort|Postmortem|Execution completed and under review.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Proc|Proc|Procurement|Funding approved and materiel and personnel getting acquired.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Prop|Prop|Proposal|Under consideration for action.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
+|Reg|Reg|Regulatory|Government approvals in progress.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|
 
 
  
