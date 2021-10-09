@@ -96,20 +96,21 @@ Reference value type describing how an activity  parameter was used by an activi
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 10 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ParameterRole:`|Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|`id` with prefix `namespace:reference-data--ParameterRole:`|Code|Name|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Agent|Agent|The related object is an agent to the activity.|Agent|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
-|Constraint|Constraint|The related object &#x27;constrains&#x27; the activity.|Constraint|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
-|Control|Control|The related object &#x27;controls&#x27; the activity.|Control|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
-|InputDirect|Input Direct|The related object is a direct input to the activity|InputDirect|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
-|InputIndirect|Input Indirect|The related object is a indirect input to the activity|InputIndirect|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
-|InputReference|Input Reference|The related object is a reference used as input to the activity|InputReference|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
-|Input|Input|The related object is an input to the activity where is unknown if the type is direct, indirect, or reference. |Input|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
-|Output|Output|The related object is an output to the activity.|Output|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
-|Predecessor|Predecessor|The related object is a predecessor to the activity.|Predecessor|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
-|Successor|Successor|The related object is a successor to the activity.|Successor|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
+|Agent|Agent|Agent|The related object is an agent to the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
+|Constraint|Constraint|Constraint|The related object &#x27;constrains&#x27; the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
+|Control|Control|Control|The related object &#x27;controls&#x27; the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
+|InputDirect|InputDirect|Input Direct|The related object is a direct input to the activity|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
+|InputIndirect|InputIndirect|Input Indirect|The related object is a indirect input to the activity|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
+|InputReference|InputReference|Input Reference|The related object is a reference used as input to the activity|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
+|Input|Input|Input|The related object is an input to the activity where is unknown if the type is direct, indirect, or reference. |OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
+|Output|Output|Output|The related object is an output to the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
+|Predecessor|Predecessor|Predecessor|The related object is a predecessor to the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
+|Successor|Successor|Successor|The related object is a successor to the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|
 
 
  

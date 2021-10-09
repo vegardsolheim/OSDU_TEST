@@ -86,13 +86,14 @@ Describes the physical dimension a curve index is defined from - can be Depth, T
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--CurveIndexDimensionType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--CurveIndexDimensionType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|Depth|Depth|Curve describing depth series|Depth|Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|
-|Time|Time |Curve describing time series|Time |Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|
-|Unitless|Unitless|Curve describing series which sequence being not associated to any physical growth|Unitless|Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|
+|Depth|Depth|Depth|Curve describing depth series|Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|
+|Time|Time |Time |Curve describing time series|Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|
+|Unitless|Unitless|Unitless|Curve describing series which sequence being not associated to any physical growth|Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

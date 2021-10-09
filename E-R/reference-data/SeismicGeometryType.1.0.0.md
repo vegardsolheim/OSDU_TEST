@@ -96,14 +96,15 @@ Standard values for the general geometrical layout of the seismic acquisition su
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicGeometryType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--SeismicGeometryType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|2D|2D|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface.|2D|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|
-|3D|3D|Receivers and energy source distributed spatially near Earth&#x27;s surface.|3D|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|
-|4D|4D|Recorded intentionally with time lapse.|4D|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|
-|Borehole|Borehole|Receivers and/or energy sources in wellbore(s).|Borehole|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|
+|2D|2D|2D|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface.|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|
+|3D|3D|3D|Receivers and energy source distributed spatially near Earth&#x27;s surface.|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|
+|4D|4D|4D|Recorded intentionally with time lapse.|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|
+|Borehole|Borehole|Borehole|Receivers and/or energy sources in wellbore(s).|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|
 
 
  
