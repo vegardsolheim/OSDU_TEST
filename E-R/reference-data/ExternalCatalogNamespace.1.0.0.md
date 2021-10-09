@@ -96,12 +96,13 @@ A namespace for a group of catalog records. This is used in conjunction with ext
 
 * Status: Authoring
 * Governance: LOCAL
+* The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ExternalCatalogNamespace:`|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|`id` with prefix `namespace:reference-data--ExternalCatalogNamespace:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|LIS-LAS|LIS-LAS|LIS, <br>LAS|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:, <br>{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger:, <br>{{NAMESPACE}}:reference-data--StandardsOrganisation:CWLS:|A namespace for legacy unit of measure symbols frequently used in conjunction with LIS and LAS datasets.|LIS-LAS|Schlumberger|Oilfield Services Data Dictionary|Extraction September 2021|Workbook Authoring/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 09ef5955.|
-|SLB-OSDD|SLB-OSDD|None|None|None|A namspeace for Schlumberger Oilfield Services Dictionary content.|SLB-OSDD|Schlumberger|Oilfield Services Data Dictionary|Extraction Octobe 8, 2021|Workbook Authoring/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 09ef5955.|
+|LIS-LAS|LIS-LAS|LIS-LAS|LIS, <br>LAS|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:, <br>{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger:, <br>{{NAMESPACE}}:reference-data--StandardsOrganisation:CWLS:|A namespace for legacy unit of measure symbols frequently used in conjunction with LIS and LAS datasets.|Schlumberger|Oilfield Services Data Dictionary|Extraction September 2021|Workbook Authoring/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 09ef5955.|
+|SLB-OSDD|SLB-OSDD|SLB-OSDD|None|None|None|A namspeace for Schlumberger Oilfield Services Dictionary content.|Schlumberger|Oilfield Services Data Dictionary|Extraction Octobe 8, 2021|Workbook Authoring/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 09ef5955.|
 
 
  
