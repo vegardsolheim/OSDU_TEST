@@ -86,23 +86,24 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 13 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicFilteringType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--SeismicFilteringType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|Bandpass|Bandpass|Lower and upper frequencies filtered out.|Bandpass|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|Decon|Spiking Deconvolution|Time-domain, least squares prediction of flat spectrum..|Decon|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|Demultiple|Multiple Elimination|General class of multiple removal.|Demultiple|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|FK|F-K|Signal removal in frequency-wavenumber space.|FK|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|HighCut|High Cut|Upper frequencies filtered out (aka Low pass)|HighCut|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|KL|K-L|Karhunen–Loève filter.|KL|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|LowCut|Low Cut|Lower frequencies filtered out (aka High pass)|LowCut|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|MaxEntropy|Maximum Entropy|Signal prediction with maximum uncertainty using burg method.|MaxEntropy|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|MinEntropy|Minimum Entropy|Signal prediction maximizing spikiness.|MinEntropy|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|Notch|Notch|Specific, narrow band of frequencies filtered out.|Notch|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|PredDecon|Predictive Deconvolution|Time domain, least squares prediction and removal of time shifted signal.|PredDecon|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|TauP|Tau-P|Signal removal in ray parameter-intercept time space.|TauP|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|Wiener|Wiener|General class least-squares filtering using wiener-levinson method.|Wiener|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|Bandpass|Bandpass|Bandpass|Lower and upper frequencies filtered out.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|Decon|Decon|Spiking Deconvolution|Time-domain, least squares prediction of flat spectrum..|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|Demultiple|Demultiple|Multiple Elimination|General class of multiple removal.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|FK|FK|F-K|Signal removal in frequency-wavenumber space.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|HighCut|HighCut|High Cut|Upper frequencies filtered out (aka Low pass)|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|KL|KL|K-L|Karhunen–Loève filter.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|LowCut|LowCut|Low Cut|Lower frequencies filtered out (aka High pass)|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|MaxEntropy|MaxEntropy|Maximum Entropy|Signal prediction with maximum uncertainty using burg method.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|MinEntropy|MinEntropy|Minimum Entropy|Signal prediction maximizing spikiness.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|Notch|Notch|Notch|Specific, narrow band of frequencies filtered out.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|PredDecon|PredDecon|Predictive Deconvolution|Time domain, least squares prediction and removal of time shifted signal.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|TauP|TauP|Tau-P|Signal removal in ray parameter-intercept time space.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|Wiener|Wiener|Wiener|General class least-squares filtering using wiener-levinson method.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
 
 
  
