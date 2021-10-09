@@ -152,7 +152,7 @@
   {
     "kind": "reference-data--ExternalUnitQuantity:1.0.0",
     "Key": "ExternalUnitQuantity.1.0.0",
-    "FileName": "Missing"
+    "FileName": "Manifests/reference-data/LOCAL/ExternalUnitQuantity.1.0.0.json"
   },
   {
     "kind": "reference-data--ExternalUnitOfMeasure:1.0.0",

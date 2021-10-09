@@ -50,6 +50,11 @@ class Utility(object):
         else:
             return rel_diff < epsilon
 
+    @staticmethod
+    def camel_case_split(text):
+        words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text)
+        return words.title()
+
 
 class Constants(object):
     PARTITION = '{{NAMESPACE}}'
@@ -74,6 +79,10 @@ class Constants(object):
                      }
     SUCCESS = 'Reference value workbook {} was created successfully.'
     XLS_ERROR = 'Error: no permission to write {} - file opened in Excel?'
+
+    @staticmethod
+    def create_id(fmt: str, codes: list):
+        return Constants.PARTITION + fmt.format(*codes)
 
 
 class GeneratorOptions(object):
@@ -129,17 +138,30 @@ class UnitEssence(object):
         return json.dumps(self.essence, separators=(',', ':'))
 
 
+class UnitQuantityEssence(object):
+    def __init__(self, dim: str):
+        self.essence = {
+            "baseMeasurement": {
+                "ancestry": dim,
+                "type": "UM"
+            }}
+
+    def persistable_reference(self) -> str:
+        return json.dumps(self.essence, separators=(',', ':'))
+
+
 class LisSymbolMapBuilder(object):
     EPS = 1e-15
     STANDARD_FORM = 'Standard Form'
     REL_PATH = ['EnergisticsMappings', 'OSDU']
-    UOM_ID = Constants.PARTITION + ':reference-data--UnitOfMeasure:{}:'
-    EX_UOM_ID = Constants.PARTITION + ':reference-data--ExternalUnitOfMeasure:{}::{}:'
-    EX_DIM_ID = Constants.PARTITION + ':reference-data--ExternalUnitQuantity:{}::{}:'
-    MAP_STATE_ID = Constants.PARTITION + ':reference-data--CatalogMapStateType:{}:'
+    UOM_ID = ':reference-data--UnitOfMeasure:{}:'
+    DIM_ID = ':reference-data--UnitQuantity:{}:'
+    EX_UOM_ID = ':reference-data--ExternalUnitOfMeasure:{}::{}:'
+    EX_DIM_ID = ':reference-data--ExternalUnitQuantity:{}::{}:'
+    MAP_STATE_ID = ':reference-data--CatalogMapStateType:{}:'
     LIS_LAS = 'LIS-LAS'
     SLB_DIM = 'SLB-OSDD'
-    EXT_NAMESPACE_ID = Constants.PARTITION + ':reference-data--ExternalCatalogNamespace:{}:'
+    EXT_NAMESPACE_ID = ':reference-data--ExternalCatalogNamespace:{}:'
 
     def __init__(self):
         self.lis_dictionary = {}
@@ -149,17 +171,22 @@ class LisSymbolMapBuilder(object):
         path = os.path.join(Utility.get_current_root(), *self.REL_PATH, 'LIS-Units-OSDD.csv')
         self.__build_unit_dictionary(path)
         self.summary = []
-        self.units = self.__load_energistcs_catalog()
+        self.units = {}
+        self.unit_quantities = {}
+        self.__load_energistcs_catalog()
+        self.other_dim_maps = UnitQuantityAliasMappings()
         self.other_maps = UnitOfMeasureAliasMappings(
             sources=['EPSG.json', Constants.OPEN_SPIRIT_JSON, 'POSC.json', 'RP66_V1.json', 'RP66_V2.json'],
             def_organizations=[Constants.EPSG, Constants.OPEN_SPIRIT, Constants.POSC, Constants.RP66_V1,
                                Constants.RP66_V2]
         )
+        self.__complete_external_unit_quantity()
         self.mappings = self.__create_mappings()
         #  map_path = path.replace('.csv', '-Map.json')
         #  Utility.save_json(self.mappings, map_path)
         self.__save_summary()
         self.__save_external_unit_of_measure()
+        self.__save_external_unit_quantity()
 
     def __save_external_unit_of_measure(self):
         root = Utility.get_repo_root()
@@ -186,6 +213,61 @@ class LisSymbolMapBuilder(object):
                 print(Constants.SUCCESS.format(target))
             except PermissionError:
                 print(EnergisticsPropertyConverter.WARN.format(target))
+
+    def __save_external_unit_quantity(self):
+        root = Utility.get_repo_root()
+        target = os.path.join(root, 'Authoring', 'ExternalUnitQuantity.1.0.0.xlsx')
+        columns = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1', 'EffectiveDateTime_1',
+                   'TerminationDateTime_1', 'ID', 'InactiveIndicator', 'Description', 'Code', 'Authority',
+                   'Publication', 'Revision', 'BaseForConversion', 'ExistenceKind', 'MemberUnits[]', 'MapState',
+                   'NamespaceID', 'ParentUnitQuantity', 'PersistableReference', 'UnitDimension', 'UnitQuantityID']
+        translate = {col: col for col in columns}
+        translate['Remarks'] = 'Description'
+        translate['Namespace'] = 'NamespaceID'
+        translate['MemberUnits'] = 'MemberUnits[]'
+        if os.path.exists(target):
+            wb = openpyxl.load_workbook(filename=target, data_only=True)
+            ws = wb['ExternalUnitQuantity']
+            fixed = {
+                'Authority': 'Schlumberger',
+                'Revision': '2021-10-08T12:00:00Z'
+            }
+            ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.lis_dim_dictionary)
+            try:
+                wb.save(target)
+                print(Constants.SUCCESS.format(target))
+            except PermissionError:
+                print(EnergisticsPropertyConverter.WARN.format(target))
+
+    def __complete_external_unit_quantity(self):
+        ns_id = Constants.create_id(self.EXT_NAMESPACE_ID, [self.SLB_DIM])
+        for key, value in self.lis_dim_dictionary.items():
+            energistics, map_state = self.other_dim_maps.find_map_to_energistics(key)
+            value['Name'] = key
+            value['PersistableReference'] = UnitQuantityEssence(key).persistable_reference()
+            value['NamespaceID'] = ns_id
+            value['Code'] = '{}::{}'.format(self.SLB_DIM, key)
+            if energistics:
+                value['UnitQuantityID'] = Constants.create_id(self.DIM_ID, [urllib.parse.quote(energistics, safe=':')])
+                value['MapState'] = Constants.create_id(self.MAP_STATE_ID, [map_state])
+            else:
+                cf = value['Canonical Form']
+                eu = self.units.get(cf)
+                if eu:
+                    value['UnitQuantityID'] = Constants.create_id(self.DIM_ID,
+                                                                  [urllib.parse.quote(eu['dimension'], safe=':')])
+                    map_state = 'identical'
+            eq = self.__code_from_id(value.get('UnitQuantityID'))
+            if eq and eq in self.unit_quantities:
+                value['UnitDimension'] = self.unit_quantities[eq]['dimension']
+            value['MapState'] = Constants.create_id(self.MAP_STATE_ID, [map_state])
+
+    @staticmethod
+    def __code_from_id(record_id: Union[str, None]) -> Union[str, None]:
+        if record_id:
+            rid = record_id[:-1]  # strip trailing colon
+            return urllib.parse.unquote(':'.join(rid.split(':')[2:]))
+        return record_id
 
     def __create_mappings(self) -> dict:
         mappings = {}
@@ -214,12 +296,15 @@ class LisSymbolMapBuilder(object):
                     mapping = {'mapsFrom': key, 'mapsTo': '', 'state': 'unsupported'}
                     mappings[key] = mapping
                 value['Code'] = '{}::{}'.format(self.LIS_LAS, key)
-                value['Namespace'] = self.EXT_NAMESPACE_ID.format(self.LIS_LAS)
+                value['Namespace'] = Constants.create_id(self.EXT_NAMESPACE_ID, [self.LIS_LAS])
                 if mapping.get('state', 'unsupported') == 'identical':
                     value['UnitOfMeasureID'] = \
-                        self.UOM_ID.format(urllib.parse.quote(mapping.get('mapsTo', 'Error'), safe=':'))
-                value['ExternalUnitQuantityID'] = self.EX_DIM_ID.format(self.SLB_DIM, value.get('Dimension', 'Error'))
-                value['MapState'] = self.MAP_STATE_ID.format(mapping.get('state', 'unsupported'))
+                        Constants.create_id(self.UOM_ID,
+                                            [urllib.parse.quote(mapping.get('mapsTo', 'Error'), safe=':')])
+                value['ExternalUnitQuantityID'] = \
+                    Constants.create_id(self.EX_DIM_ID, [self.SLB_DIM, value.get('Dimension', 'Error')])
+                value['MapState'] = \
+                    Constants.create_id(self.MAP_STATE_ID, [mapping.get('state', 'unsupported')])
                 value['PersistableReference'] = \
                     UnitEssence(key, value['Scale'], value['Offset'], value['Dimension']).persistable_reference()
                 self.__add_summary_record(key, value, mapping)
@@ -268,12 +353,14 @@ class LisSymbolMapBuilder(object):
         of = -a_c / b_c
         return sc, of
 
-    @staticmethod
-    def __load_energistcs_catalog():
+    def __load_energistcs_catalog(self):
         path = os.path.join(Constants.ENERGISTICS_ROOT, Constants.RAW_E_UOM)
         catalog = EnergisticsUoMCatalog(Utility.load_json(path))
         uom = EnergisticsUoMCatalog(catalog.catalog)
-        return {u.get('symbol'): u for u in uom.get_units()}
+        self.units = {u.get('symbol'): u for u in uom.get_units()}
+        dims = {u.get('dimension'): u for u in uom.get_dimensions()}
+        qs = {u.get('name'): u for u in uom.get_quantities()}
+        self.unit_quantities = {**dims, **qs}
 
     def __build_unit_dictionary(self, path):
         with open(path) as f:
@@ -331,9 +418,6 @@ class LisSymbolMapBuilder(object):
         else:
             e_sc = ''
             e_of = ''
-            value['UnitOfMeasureID'] = self.UOM_ID.format(urllib.parse.quote(mapping.get('mapsTo', 'Error'), safe=':'))
-            value['MapState'] = self.MAP_STATE_ID.format(mapping.get('state', 'unsupported'))
-            value['ExternalUnitQuantityID'] = self.EX_DIM_ID.format(self.SLB_DIM, value.get('Dimension', 'Error'))
 
         self.summary.append({'Key': key,
                              'Dimension': value.get('Dimension', ''),
@@ -345,9 +429,9 @@ class LisSymbolMapBuilder(object):
                              'Mapping State': mapping.get('state', ''),
                              'Energistics Scale': e_sc,
                              'Energistics Offset': e_of,
-                             'UnitOfMeasureID': value.get('UnitOfMeasureID', 'Error'),
+                             'UnitOfMeasureID': value.get('UnitOfMeasureID', 'Undefined'),
                              'MapState': value.get('MapState', 'Error'),
-                             'ExternalUnitQuantityID': value.get('ExternalUnitQuantityID', 'Error')
+                             'ExternalUnitQuantityID': value.get('ExternalUnitQuantityID', 'Undefined')
                              })
 
     def __save_summary(self):
@@ -655,6 +739,8 @@ class ReferenceDataWorkBook(object):
 
     @staticmethod
     def __handle_relationships(column_name: str, raw_value: str) -> str:
+        if isinstance(raw_value, str) and raw_value.startswith(Constants.PARTITION):
+            return raw_value
         if column_name == 'ParentPropertyTypeID':
             value = '{}:reference-data--PropertyType:{}:'.format(EnergisticsPropertyConverter.SRN_NAMESPACE_PREFIX,
                                                                  raw_value)
@@ -934,6 +1020,14 @@ class UnitQuantityAliasMappings(object):
 
     def get_alias_properties(self, key: str) -> Tuple[Union[str, None], Union[str, None], Union[str, None]]:
         return AliasMap.get_alias_properties_from_dict(self.alias_dict, key)
+
+    def find_map_to_energistics(self, external_code: str) -> Tuple[Union[str, None], Union[str, None]]:
+        search = Utility.camel_case_split(external_code).lower()
+        for key, aliases in self.alias_dict.items():
+            for alias in aliases:
+                if alias.src == search:
+                    return key, 'identical'
+        return None, 'unsupported'
 
 
 class UnitOfMeasureAliasMappings(object):
