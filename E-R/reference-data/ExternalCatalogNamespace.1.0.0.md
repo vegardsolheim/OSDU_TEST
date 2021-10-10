@@ -12,6 +12,7 @@ A namespace for a group of catalog records. This is used in conjunction with ext
 * Link to &rarr; [Authoring Schema ExternalCatalogNamespace.1.0.0.json](../../Authoring/reference-data/ExternalCatalogNamespace.1.0.0.json)
 * Link to &rarr; [Generated Schema ExternalCatalogNamespace.1.0.0.json](../../Generated/reference-data/ExternalCatalogNamespace.1.0.0.json)
 * Link to &rarr; [Example Record ExternalCatalogNamespace.1.0.0.json](../../Examples/reference-data/ExternalCatalogNamespace.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: UnitOfMeasure Look-Up/Association](../../Examples/WorkedExamples/UnitOfMeasureLookUp/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -102,7 +103,7 @@ A namespace for a group of catalog records. This is used in conjunction with ext
 |`id` with prefix `namespace:reference-data--ExternalCatalogNamespace:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |LIS-LAS|LIS-LAS|LIS-LAS|LIS, <br>LAS|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:, <br>{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger:, <br>{{NAMESPACE}}:reference-data--StandardsOrganisation:CWLS:|A namespace for legacy unit of measure symbols frequently used in conjunction with LIS and LAS datasets.|Schlumberger|Oilfield Services Data Dictionary|Extraction September 2021|Workbook Authoring/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 09ef5955.|
-|SLB-OSDD|SLB-OSDD|SLB-OSDD|None|None|None|A namspeace for Schlumberger Oilfield Services Dictionary content.|Schlumberger|Oilfield Services Data Dictionary|Extraction Octobe 8, 2021|Workbook Authoring/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 09ef5955.|
+|SLB-OSDD|SLB-OSDD|SLB-OSDD|None|None|None|A namespace for Schlumberger Oilfield Services Dictionary content.|Schlumberger|Oilfield Services Data Dictionary|Extraction October 8, 2021|Workbook Authoring/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 03f4a56b.|
 
 
  

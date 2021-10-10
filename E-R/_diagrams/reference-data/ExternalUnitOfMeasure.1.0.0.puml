@@ -110,6 +110,7 @@ class "ExternalUnitOfMeasure" <<reference-data>>
    "ExternalUnitOfMeasure" --> "1" "ExternalUnitQuantity" : "ExternalUnitQuantityID"
    "ExternalUnitQuantity" *-- "1" "AbstractReferenceType" : "allOf"
    "ExternalUnitQuantity" --> "1" "ExternalCatalogNamespace" : "NamespaceID"
+   "ExternalUnitQuantity" --> "1" "UnitQuantity" : "UnitQuantityID"
    "ExternalUnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

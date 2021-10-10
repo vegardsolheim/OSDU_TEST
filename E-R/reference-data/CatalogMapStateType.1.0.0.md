@@ -12,6 +12,7 @@ A qualification of a mapping between catalog items. Mappings can be between 'ide
 * Link to &rarr; [Authoring Schema CatalogMapStateType.1.0.0.json](../../Authoring/reference-data/CatalogMapStateType.1.0.0.json)
 * Link to &rarr; [Generated Schema CatalogMapStateType.1.0.0.json](../../Generated/reference-data/CatalogMapStateType.1.0.0.json)
 * Link to &rarr; [Example Record CatalogMapStateType.1.0.0.json](../../Examples/reference-data/CatalogMapStateType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: UnitOfMeasure Look-Up/Association](../../Examples/WorkedExamples/UnitOfMeasureLookUp/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -117,7 +118,8 @@ A qualification of a mapping between catalog items. Mappings can be between 'ide
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [ExternalUnitOfMeasure.1.0.0](ExternalUnitOfMeasure.1.0.0.md) | MapState | one |
+| Referred to by | [ExternalUnitOfMeasure.1.0.0](ExternalUnitOfMeasure.1.0.0.md) | MapStateID | one |
+| Referred to by | [ExternalUnitQuantity.1.0.0](ExternalUnitQuantity.1.0.0.md) | MapStateID | one |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

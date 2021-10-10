@@ -2434,7 +2434,7 @@
       },
       {
         "cardinality": "1",
-        "name": "MapState",
+        "name": "MapStateID",
         "targetEntity": "CatalogMapStateType",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -2494,6 +2494,20 @@
         "cardinality": "1",
         "name": "NamespaceID",
         "targetEntity": "ExternalCatalogNamespace",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "MapStateID",
+        "targetEntity": "CatalogMapStateType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "UnitQuantityID",
+        "targetEntity": "UnitQuantity",
         "targetGroup": "reference-data",
         "type": "relation"
       }

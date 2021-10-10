@@ -103,6 +103,7 @@ class "ExternalUnitQuantity" <<reference-data>>
    class "ExternalCatalogNamespace" <<reference-data>>
    "ExternalUnitQuantity" --> "1" "ExternalCatalogNamespace" : "NamespaceID"
    "ExternalCatalogNamespace" *-- "1" "AbstractReferenceType" : "allOf"
+   "ExternalUnitQuantity" --> "1" "UnitQuantity" : "UnitQuantityID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>
