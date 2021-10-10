@@ -63,12 +63,12 @@
       },
       "data": {
         "Name": "SLB-OSDD",
-        "Description": "A namspeace for Schlumberger Oilfield Services Dictionary content.",
+        "Description": "A namespace for Schlumberger Oilfield Services Dictionary content.",
         "Code": "SLB-OSDD",
         "AttributionAuthority": "Schlumberger",
         "AttributionPublication": "Oilfield Services Data Dictionary",
-        "AttributionRevision": "Extraction Octobe 8, 2021",
-        "Source": "Workbook Authoring/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 09ef5955."
+        "AttributionRevision": "Extraction October 8, 2021",
+        "Source": "Workbook Authoring/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 03f4a56b."
       }
     }
   ]
