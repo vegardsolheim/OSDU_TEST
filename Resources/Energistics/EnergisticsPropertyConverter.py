@@ -246,6 +246,7 @@ class LisSymbolMapBuilder(object):
             value['Name'] = key
             value['PersistableReference'] = UnitQuantityEssence(key).persistable_reference()
             value['NamespaceID'] = ns_id
+            value['ID'] = key
             value['Code'] = '{}::{}'.format(self.SLB_DIM, key)
             if energistics:
                 value['UnitQuantityID'] = Constants.create_id(self.DIM_ID, [urllib.parse.quote(energistics, safe=':')])
@@ -295,6 +296,7 @@ class LisSymbolMapBuilder(object):
                 else:
                     mapping = {'mapsFrom': key, 'mapsTo': '', 'state': 'unsupported'}
                     mappings[key] = mapping
+                value['ID'] = key
                 value['Code'] = '{}::{}'.format(self.LIS_LAS, key)
                 value['Namespace'] = Constants.create_id(self.EXT_NAMESPACE_ID, [self.LIS_LAS])
                 if mapping.get('state', 'unsupported') == 'identical':
