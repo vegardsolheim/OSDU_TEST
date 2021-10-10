@@ -184,7 +184,7 @@ class LisSymbolMapBuilder(object):
         self.mappings = self.__create_mappings()
         #  map_path = path.replace('.csv', '-Map.json')
         #  Utility.save_json(self.mappings, map_path)
-        self.__save_summary()
+        # self.__save_summary()
         self.__save_external_unit_of_measure()
         self.__save_external_unit_quantity()
 
@@ -195,7 +195,7 @@ class LisSymbolMapBuilder(object):
                    "TerminationDateTime_1", "ID", "InactiveIndicator", "Description", "Code", "Authority",
                    "Publication", "Revision", "CoefficientA", "CoefficientB", "CoefficientC", "CoefficientD",
                    "ExistenceKind", "CorrectToExternalUnitOfMeasureID", "ExternalUnitQuantityID", "IsBaseUnit",
-                   "MapState", "NamespaceID", "PersistableReference", "Source", "UnitDimensionCode",
+                   "MapStateID", "NamespaceID", "PersistableReference", "Source", "UnitDimensionCode",
                    "UnitDimensionName", "UnitOfMeasureID", "UnitQuantityID"]
         translate = {col: col for col in columns}
         translate['Remarks'] = 'Description'
@@ -219,7 +219,7 @@ class LisSymbolMapBuilder(object):
         target = os.path.join(root, 'Authoring', 'ExternalUnitQuantity.1.0.0.xlsx')
         columns = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1', 'EffectiveDateTime_1',
                    'TerminationDateTime_1', 'ID', 'InactiveIndicator', 'Description', 'Code', 'Authority',
-                   'Publication', 'Revision', 'BaseForConversion', 'ExistenceKind', 'MemberUnits[]', 'MapState',
+                   'Publication', 'Revision', 'BaseForConversion', 'ExistenceKind', 'MemberUnits[]', 'MapStateID',
                    'NamespaceID', 'ParentUnitQuantity', 'PersistableReference', 'UnitDimension', 'UnitQuantityID']
         translate = {col: col for col in columns}
         translate['Remarks'] = 'Description'
@@ -249,7 +249,7 @@ class LisSymbolMapBuilder(object):
             value['Code'] = '{}::{}'.format(self.SLB_DIM, key)
             if energistics:
                 value['UnitQuantityID'] = Constants.create_id(self.DIM_ID, [urllib.parse.quote(energistics, safe=':')])
-                value['MapState'] = Constants.create_id(self.MAP_STATE_ID, [map_state])
+                value['MapStateID'] = Constants.create_id(self.MAP_STATE_ID, [map_state])
             else:
                 cf = value['Canonical Form']
                 eu = self.units.get(cf)
@@ -260,7 +260,7 @@ class LisSymbolMapBuilder(object):
             eq = self.__code_from_id(value.get('UnitQuantityID'))
             if eq and eq in self.unit_quantities:
                 value['UnitDimension'] = self.unit_quantities[eq]['dimension']
-            value['MapState'] = Constants.create_id(self.MAP_STATE_ID, [map_state])
+            value['MapStateID'] = Constants.create_id(self.MAP_STATE_ID, [map_state])
 
     @staticmethod
     def __code_from_id(record_id: Union[str, None]) -> Union[str, None]:
@@ -303,7 +303,7 @@ class LisSymbolMapBuilder(object):
                                             [urllib.parse.quote(mapping.get('mapsTo', 'Error'), safe=':')])
                 value['ExternalUnitQuantityID'] = \
                     Constants.create_id(self.EX_DIM_ID, [self.SLB_DIM, value.get('Dimension', 'Error')])
-                value['MapState'] = \
+                value['MapStateID'] = \
                     Constants.create_id(self.MAP_STATE_ID, [mapping.get('state', 'unsupported')])
                 value['PersistableReference'] = \
                     UnitEssence(key, value['Scale'], value['Offset'], value['Dimension']).persistable_reference()
@@ -430,7 +430,7 @@ class LisSymbolMapBuilder(object):
                              'Energistics Scale': e_sc,
                              'Energistics Offset': e_of,
                              'UnitOfMeasureID': value.get('UnitOfMeasureID', 'Undefined'),
-                             'MapState': value.get('MapState', 'Error'),
+                             'MapState': value.get('MapStateID', 'Error'),
                              'ExternalUnitQuantityID': value.get('ExternalUnitQuantityID', 'Undefined')
                              })
 
