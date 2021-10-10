@@ -22,6 +22,7 @@
       },
       "data": {
         "Name": "Acceleration",
+        "ID": "Acceleration",
         "Code": "SLB-OSDD::Acceleration",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -30,7 +31,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Acceleration\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:L%2FT2:",
         "UnitDimension": "L/T2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -54,6 +55,7 @@
       },
       "data": {
         "Name": "AmountOfSubstance",
+        "ID": "AmountOfSubstance",
         "Code": "SLB-OSDD::AmountOfSubstance",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -62,7 +64,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"AmountOfSubstance\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:amount%20of%20substance:",
         "UnitDimension": "N",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -86,6 +88,7 @@
       },
       "data": {
         "Name": "AmountOfSubstancePerTimePerArea",
+        "ID": "AmountOfSubstancePerTimePerArea",
         "Code": "SLB-OSDD::AmountOfSubstancePerTimePerArea",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -94,7 +97,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"AmountOfSubstancePerTimePerArea\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:N%2FL2T:",
         "UnitDimension": "N/L2T",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -118,6 +121,7 @@
       },
       "data": {
         "Name": "AnglePerVolume",
+        "ID": "AnglePerVolume",
         "Code": "SLB-OSDD::AnglePerVolume",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -126,7 +130,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"AnglePerVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:angle%20per%20volume:",
         "UnitDimension": "A/L3",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -150,6 +154,7 @@
       },
       "data": {
         "Name": "APIGammaRay",
+        "ID": "APIGammaRay",
         "Code": "SLB-OSDD::APIGammaRay",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -158,7 +163,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"APIGammaRay\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "UnitDimension": "none",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -182,6 +187,7 @@
       },
       "data": {
         "Name": "APINeutron",
+        "ID": "APINeutron",
         "Code": "SLB-OSDD::APINeutron",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -190,7 +196,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"APINeutron\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "UnitDimension": "none",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -214,6 +220,7 @@
       },
       "data": {
         "Name": "APIOilGravity",
+        "ID": "APIOilGravity",
         "Code": "SLB-OSDD::APIOilGravity",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -222,7 +229,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"APIOilGravity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "UnitDimension": "none",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -246,6 +253,7 @@
       },
       "data": {
         "Name": "Area",
+        "ID": "Area",
         "Code": "SLB-OSDD::Area",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -254,7 +262,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Area\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:area:",
         "UnitDimension": "L2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -278,6 +286,7 @@
       },
       "data": {
         "Name": "AreaPerMass",
+        "ID": "AreaPerMass",
         "Description": "Added for Epicentre compatibility 29-May-95",
         "Code": "SLB-OSDD::AreaPerMass",
         "AttributionAuthority": "Schlumberger",
@@ -287,7 +296,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"AreaPerMass\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:L2%2FM:",
         "UnitDimension": "L2/M",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -311,6 +320,7 @@
       },
       "data": {
         "Name": "AreaPerTime",
+        "ID": "AreaPerTime",
         "Description": "Formerly called FlowratePerLength",
         "Code": "SLB-OSDD::AreaPerTime",
         "AttributionAuthority": "Schlumberger",
@@ -320,7 +330,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"AreaPerTime\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:area%20per%20time:",
         "UnitDimension": "L2/T",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -344,6 +354,7 @@
       },
       "data": {
         "Name": "AreaSquared",
+        "ID": "AreaSquared",
         "Code": "SLB-OSDD::AreaSquared",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -352,7 +363,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"AreaSquared\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:L4:",
         "UnitDimension": "L4",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -376,6 +387,7 @@
       },
       "data": {
         "Name": "Attenuation",
+        "ID": "Attenuation",
         "Code": "SLB-OSDD::Attenuation",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -384,7 +396,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Attenuation\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:attenuation%20per%20frequency%20interval:",
         "UnitDimension": "none",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -408,6 +420,7 @@
       },
       "data": {
         "Name": "AttenuationPerLength",
+        "ID": "AttenuationPerLength",
         "Code": "SLB-OSDD::AttenuationPerLength",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -416,7 +429,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"AttenuationPerLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:logarithmic%20power%20ratio%20per%20length:",
         "UnitDimension": "none",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -440,6 +453,7 @@
       },
       "data": {
         "Name": "Capacitance",
+        "ID": "Capacitance",
         "Code": "SLB-OSDD::Capacitance",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -448,7 +462,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Capacitance\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:capacitance:",
         "UnitDimension": "I2T4/L2M",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -472,13 +486,14 @@
       },
       "data": {
         "Name": "CapacitancePerLength",
+        "ID": "CapacitancePerLength",
         "Code": "SLB-OSDD::CapacitancePerLength",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"CapacitancePerLength\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -502,6 +517,7 @@
       },
       "data": {
         "Name": "Conductance",
+        "ID": "Conductance",
         "Code": "SLB-OSDD::Conductance",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -510,7 +526,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Conductance\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20conductance:",
         "UnitDimension": "I2T3/L2M",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -534,6 +550,7 @@
       },
       "data": {
         "Name": "Conductivity",
+        "ID": "Conductivity",
         "Code": "SLB-OSDD::Conductivity",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -542,7 +559,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Conductivity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20conductivity:",
         "UnitDimension": "I2T3/L3M",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -566,6 +583,7 @@
       },
       "data": {
         "Name": "CounterionConductivity",
+        "ID": "CounterionConductivity",
         "Description": "Added to support unit \"(S/m)/(meq/cm3)\"",
         "Code": "SLB-OSDD::CounterionConductivity",
         "AttributionAuthority": "Schlumberger",
@@ -573,7 +591,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"CounterionConductivity\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -597,6 +615,7 @@
       },
       "data": {
         "Name": "CurrentDensity",
+        "ID": "CurrentDensity",
         "Code": "SLB-OSDD::CurrentDensity",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -605,7 +624,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"CurrentDensity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20current%20density:",
         "UnitDimension": "I/L2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -629,6 +648,7 @@
       },
       "data": {
         "Name": "DensityPerLength",
+        "ID": "DensityPerLength",
         "Code": "SLB-OSDD::DensityPerLength",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -637,7 +657,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"DensityPerLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:M%2FL4:",
         "UnitDimension": "M/L4",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -661,6 +681,7 @@
       },
       "data": {
         "Name": "Dimensionless",
+        "ID": "Dimensionless",
         "Code": "SLB-OSDD::Dimensionless",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -669,7 +690,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Dimensionless\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
         "UnitDimension": "1",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -693,13 +714,14 @@
       },
       "data": {
         "Name": "DipoleMoment",
+        "ID": "DipoleMoment",
         "Code": "SLB-OSDD::DipoleMoment",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"DipoleMoment\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -723,6 +745,7 @@
       },
       "data": {
         "Name": "ElectricCharge",
+        "ID": "ElectricCharge",
         "Code": "SLB-OSDD::ElectricCharge",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -731,7 +754,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricCharge\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20charge:",
         "UnitDimension": "IT",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -755,13 +778,14 @@
       },
       "data": {
         "Name": "ElectricChargePerArea",
+        "ID": "ElectricChargePerArea",
         "Code": "SLB-OSDD::ElectricChargePerArea",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricChargePerArea\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -785,6 +809,7 @@
       },
       "data": {
         "Name": "ElectricChargePerMass",
+        "ID": "ElectricChargePerMass",
         "Code": "SLB-OSDD::ElectricChargePerMass",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -793,7 +818,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricChargePerMass\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:IT%2FM:",
         "UnitDimension": "IT/M",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -817,6 +842,7 @@
       },
       "data": {
         "Name": "ElectricChargePerVolume",
+        "ID": "ElectricChargePerVolume",
         "Code": "SLB-OSDD::ElectricChargePerVolume",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -825,7 +851,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricChargePerVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:IT%2FL3:",
         "UnitDimension": "IT/L3",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -849,6 +875,7 @@
       },
       "data": {
         "Name": "ElectricCurrent",
+        "ID": "ElectricCurrent",
         "Code": "SLB-OSDD::ElectricCurrent",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -857,7 +884,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricCurrent\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20current:",
         "UnitDimension": "I",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -881,6 +908,7 @@
       },
       "data": {
         "Name": "ElectricPotential",
+        "ID": "ElectricPotential",
         "Code": "SLB-OSDD::ElectricPotential",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -889,7 +917,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricPotential\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20potential%20difference:",
         "UnitDimension": "L2M/IT3",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -913,13 +941,14 @@
       },
       "data": {
         "Name": "ElectricPotentialPerAttenuation",
+        "ID": "ElectricPotentialPerAttenuation",
         "Code": "SLB-OSDD::ElectricPotentialPerAttenuation",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricPotentialPerAttenuation\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -943,13 +972,14 @@
       },
       "data": {
         "Name": "ElectricPotentialPerLength",
+        "ID": "ElectricPotentialPerLength",
         "Code": "SLB-OSDD::ElectricPotentialPerLength",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricPotentialPerLength\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -973,13 +1003,14 @@
       },
       "data": {
         "Name": "ElectricPotentialPerTime",
+        "ID": "ElectricPotentialPerTime",
         "Code": "SLB-OSDD::ElectricPotentialPerTime",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricPotentialPerTime\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1003,13 +1034,14 @@
       },
       "data": {
         "Name": "ElectricResistance",
+        "ID": "ElectricResistance",
         "Code": "SLB-OSDD::ElectricResistance",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricResistance\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1033,13 +1065,14 @@
       },
       "data": {
         "Name": "ElectricResistancePerLength",
+        "ID": "ElectricResistancePerLength",
         "Code": "SLB-OSDD::ElectricResistancePerLength",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricResistancePerLength\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1063,6 +1096,7 @@
       },
       "data": {
         "Name": "ElectromagneticMoment",
+        "ID": "ElectromagneticMoment",
         "Code": "SLB-OSDD::ElectromagneticMoment",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -1071,7 +1105,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectromagneticMoment\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electromagnetic%20moment:",
         "UnitDimension": "IL2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1095,6 +1129,7 @@
       },
       "data": {
         "Name": "Energy",
+        "ID": "Energy",
         "Code": "SLB-OSDD::Energy",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -1103,7 +1138,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Energy\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:energy:",
         "UnitDimension": "L2M/T2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1127,6 +1162,7 @@
       },
       "data": {
         "Name": "EnergyPerMass",
+        "ID": "EnergyPerMass",
         "Description": "\"Energy absorbed",
         "Code": "SLB-OSDD::EnergyPerMass",
         "AttributionAuthority": "Schlumberger",
@@ -1134,7 +1170,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"EnergyPerMass\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1158,6 +1194,7 @@
       },
       "data": {
         "Name": "EnergyPerMassPerTime",
+        "ID": "EnergyPerMassPerTime",
         "Description": "\"Energy absorbed",
         "Code": "SLB-OSDD::EnergyPerMassPerTime",
         "AttributionAuthority": "Schlumberger",
@@ -1165,7 +1202,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"EnergyPerMassPerTime\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1189,13 +1226,14 @@
       },
       "data": {
         "Name": "EnergyPerVolume",
+        "ID": "EnergyPerVolume",
         "Code": "SLB-OSDD::EnergyPerVolume",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"EnergyPerVolume\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1219,13 +1257,14 @@
       },
       "data": {
         "Name": "ErosionalVelocityCoefficient",
+        "ID": "ErosionalVelocityCoefficient",
         "Code": "SLB-OSDD::ErosionalVelocityCoefficient",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ErosionalVelocityCoefficient\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1249,6 +1288,7 @@
       },
       "data": {
         "Name": "ExtensiveHeatCapacity",
+        "ID": "ExtensiveHeatCapacity",
         "Description": "\"Typically called HeatCapacity",
         "Code": "SLB-OSDD::ExtensiveHeatCapacity",
         "AttributionAuthority": "Schlumberger",
@@ -1256,7 +1296,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ExtensiveHeatCapacity\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1280,6 +1320,7 @@
       },
       "data": {
         "Name": "ExtensiveHeatCapacityPerTemperature",
+        "ID": "ExtensiveHeatCapacityPerTemperature",
         "Description": "Gradient of heat capacity per change in temperature. Note that this is not Heat Capacity per unit of mass (See definition of ExtensiveHeatCapacity)",
         "Code": "SLB-OSDD::ExtensiveHeatCapacityPerTemperature",
         "AttributionAuthority": "Schlumberger",
@@ -1287,7 +1328,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ExtensiveHeatCapacityPerTemperature\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1311,13 +1352,14 @@
       },
       "data": {
         "Name": "FilterSlope",
+        "ID": "FilterSlope",
         "Code": "SLB-OSDD::FilterSlope",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"FilterSlope\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1341,6 +1383,7 @@
       },
       "data": {
         "Name": "Flowrate",
+        "ID": "Flowrate",
         "Code": "SLB-OSDD::Flowrate",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -1349,7 +1392,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Flowrate\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:L3%2FT:",
         "UnitDimension": "L3/T",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1373,6 +1416,7 @@
       },
       "data": {
         "Name": "FlowrateLength",
+        "ID": "FlowrateLength",
         "Code": "SLB-OSDD::FlowrateLength",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -1381,7 +1425,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"FlowrateLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:L4%2FT:",
         "UnitDimension": "L4/T",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1405,13 +1449,14 @@
       },
       "data": {
         "Name": "FlowratePerPressure",
+        "ID": "FlowratePerPressure",
         "Code": "SLB-OSDD::FlowratePerPressure",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"FlowratePerPressure\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1435,6 +1480,7 @@
       },
       "data": {
         "Name": "FlowratePerPressurePerPressure",
+        "ID": "FlowratePerPressurePerPressure",
         "Description": "Flow rate per pressure squared",
         "Code": "SLB-OSDD::FlowratePerPressurePerPressure",
         "AttributionAuthority": "Schlumberger",
@@ -1442,7 +1488,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"FlowratePerPressurePerPressure\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1466,6 +1512,7 @@
       },
       "data": {
         "Name": "Force",
+        "ID": "Force",
         "Code": "SLB-OSDD::Force",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -1474,7 +1521,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Force\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force:",
         "UnitDimension": "LM/T2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1498,6 +1545,7 @@
       },
       "data": {
         "Name": "ForceArea",
+        "ID": "ForceArea",
         "Code": "SLB-OSDD::ForceArea",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -1506,7 +1554,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ForceArea\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20area:",
         "UnitDimension": "L3M/T2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1530,6 +1578,7 @@
       },
       "data": {
         "Name": "ForcePerLength",
+        "ID": "ForcePerLength",
         "Code": "SLB-OSDD::ForcePerLength",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -1538,7 +1587,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ForcePerLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20per%20length:",
         "UnitDimension": "M/T2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1562,6 +1611,7 @@
       },
       "data": {
         "Name": "ForcePerVolume",
+        "ID": "ForcePerVolume",
         "Code": "SLB-OSDD::ForcePerVolume",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -1570,7 +1620,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ForcePerVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20per%20volume:",
         "UnitDimension": "M/L2T2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1594,6 +1644,7 @@
       },
       "data": {
         "Name": "Frequency",
+        "ID": "Frequency",
         "Code": "SLB-OSDD::Frequency",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -1602,7 +1653,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Frequency\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:frequency:",
         "UnitDimension": "1/T",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1626,13 +1677,14 @@
       },
       "data": {
         "Name": "HeatTransfer",
+        "ID": "HeatTransfer",
         "Code": "SLB-OSDD::HeatTransfer",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"HeatTransfer\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1656,6 +1708,7 @@
       },
       "data": {
         "Name": "Illuminance",
+        "ID": "Illuminance",
         "Code": "SLB-OSDD::Illuminance",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -1664,7 +1717,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Illuminance\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:illuminance:",
         "UnitDimension": "JS/L2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1688,6 +1741,7 @@
       },
       "data": {
         "Name": "Impulse",
+        "ID": "Impulse",
         "Code": "SLB-OSDD::Impulse",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -1696,7 +1750,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Impulse\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:momentum:",
         "UnitDimension": "LM/T",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1720,13 +1774,14 @@
       },
       "data": {
         "Name": "Inductance",
+        "ID": "Inductance",
         "Code": "SLB-OSDD::Inductance",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Inductance\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1750,6 +1805,7 @@
       },
       "data": {
         "Name": "InductancePerLength",
+        "ID": "InductancePerLength",
         "Description": "Usually called Magnetic Permeability",
         "Code": "SLB-OSDD::InductancePerLength",
         "AttributionAuthority": "Schlumberger",
@@ -1757,7 +1813,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InductancePerLength\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1781,6 +1837,7 @@
       },
       "data": {
         "Name": "InverseArea",
+        "ID": "InverseArea",
         "Description": "Inverse of Area",
         "Code": "SLB-OSDD::InverseArea",
         "AttributionAuthority": "Schlumberger",
@@ -1790,7 +1847,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseArea\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1%2FL2:",
         "UnitDimension": "1/L2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1814,13 +1871,14 @@
       },
       "data": {
         "Name": "InverseAreaSquared",
+        "ID": "InverseAreaSquared",
         "Code": "SLB-OSDD::InverseAreaSquared",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseAreaSquared\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1844,13 +1902,14 @@
       },
       "data": {
         "Name": "InverseElectricPotential",
+        "ID": "InverseElectricPotential",
         "Code": "SLB-OSDD::InverseElectricPotential",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseElectricPotential\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1874,6 +1933,7 @@
       },
       "data": {
         "Name": "InverseEnergy",
+        "ID": "InverseEnergy",
         "Description": "Inverse of Energy",
         "Code": "SLB-OSDD::InverseEnergy",
         "AttributionAuthority": "Schlumberger",
@@ -1881,7 +1941,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseEnergy\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1905,13 +1965,14 @@
       },
       "data": {
         "Name": "InverseForce",
+        "ID": "InverseForce",
         "Code": "SLB-OSDD::InverseForce",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseForce\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1935,6 +1996,7 @@
       },
       "data": {
         "Name": "InverseLength",
+        "ID": "InverseLength",
         "Code": "SLB-OSDD::InverseLength",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -1943,7 +2005,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1%2FL:",
         "UnitDimension": "1/L",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1967,6 +2029,7 @@
       },
       "data": {
         "Name": "InverseMass",
+        "ID": "InverseMass",
         "Code": "SLB-OSDD::InverseMass",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -1975,7 +2038,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseMass\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1%2FM:",
         "UnitDimension": "1/M",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -1999,13 +2062,14 @@
       },
       "data": {
         "Name": "InversePressure",
+        "ID": "InversePressure",
         "Code": "SLB-OSDD::InversePressure",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InversePressure\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2029,13 +2093,14 @@
       },
       "data": {
         "Name": "InverseTemperature",
+        "ID": "InverseTemperature",
         "Code": "SLB-OSDD::InverseTemperature",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseTemperature\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2059,6 +2124,7 @@
       },
       "data": {
         "Name": "InverseTemperatureSquared",
+        "ID": "InverseTemperatureSquared",
         "Description": "Inverse of temperature squared",
         "Code": "SLB-OSDD::InverseTemperatureSquared",
         "AttributionAuthority": "Schlumberger",
@@ -2066,7 +2132,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseTemperatureSquared\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2090,6 +2156,7 @@
       },
       "data": {
         "Name": "InverseVolume",
+        "ID": "InverseVolume",
         "Code": "SLB-OSDD::InverseVolume",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2098,7 +2165,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1%2FL3:",
         "UnitDimension": "1/L3",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2122,6 +2189,7 @@
       },
       "data": {
         "Name": "Length",
+        "ID": "Length",
         "Code": "SLB-OSDD::Length",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2130,7 +2198,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "UnitDimension": "L",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2154,13 +2222,14 @@
       },
       "data": {
         "Name": "LengthEighthPower",
+        "ID": "LengthEighthPower",
         "Code": "SLB-OSDD::LengthEighthPower",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"LengthEighthPower\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2184,6 +2253,7 @@
       },
       "data": {
         "Name": "LengthPerMass",
+        "ID": "LengthPerMass",
         "Code": "SLB-OSDD::LengthPerMass",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2192,7 +2262,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"LengthPerMass\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:L%2FM:",
         "UnitDimension": "L/M",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2216,13 +2286,14 @@
       },
       "data": {
         "Name": "LengthPerPressure",
+        "ID": "LengthPerPressure",
         "Code": "SLB-OSDD::LengthPerPressure",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"LengthPerPressure\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2246,13 +2317,14 @@
       },
       "data": {
         "Name": "LengthPerRotation",
+        "ID": "LengthPerRotation",
         "Code": "SLB-OSDD::LengthPerRotation",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"LengthPerRotation\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2276,6 +2348,7 @@
       },
       "data": {
         "Name": "LengthPerTemperature",
+        "ID": "LengthPerTemperature",
         "Code": "SLB-OSDD::LengthPerTemperature",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2284,7 +2357,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"LengthPerTemperature\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20temperature:",
         "UnitDimension": "L/D",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2308,6 +2381,7 @@
       },
       "data": {
         "Name": "LightExposure",
+        "ID": "LightExposure",
         "Code": "SLB-OSDD::LightExposure",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2316,7 +2390,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"LightExposure\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:light%20exposure:",
         "UnitDimension": "JST/L2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2340,6 +2414,7 @@
       },
       "data": {
         "Name": "Luminance",
+        "ID": "Luminance",
         "Code": "SLB-OSDD::Luminance",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2348,7 +2423,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Luminance\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:luminance:",
         "UnitDimension": "J/L2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2372,6 +2447,7 @@
       },
       "data": {
         "Name": "LuminousEfficacy",
+        "ID": "LuminousEfficacy",
         "Code": "SLB-OSDD::LuminousEfficacy",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2380,7 +2456,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"LuminousEfficacy\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:luminous%20efficacy:",
         "UnitDimension": "JST3/L2M",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2404,6 +2480,7 @@
       },
       "data": {
         "Name": "LuminousFlux",
+        "ID": "LuminousFlux",
         "Code": "SLB-OSDD::LuminousFlux",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2412,7 +2489,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"LuminousFlux\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:luminous%20flux:",
         "UnitDimension": "JS",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2436,6 +2513,7 @@
       },
       "data": {
         "Name": "LuminousIntensity",
+        "ID": "LuminousIntensity",
         "Code": "SLB-OSDD::LuminousIntensity",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2444,7 +2522,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"LuminousIntensity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:luminous%20intensity:",
         "UnitDimension": "J",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2468,6 +2546,7 @@
       },
       "data": {
         "Name": "MagneticDipoleMoment",
+        "ID": "MagneticDipoleMoment",
         "Code": "SLB-OSDD::MagneticDipoleMoment",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2476,7 +2555,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MagneticDipoleMoment\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:magnetic%20dipole%20moment:",
         "UnitDimension": "L3M/IT2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2500,6 +2579,7 @@
       },
       "data": {
         "Name": "MagneticFieldStrength",
+        "ID": "MagneticFieldStrength",
         "Code": "SLB-OSDD::MagneticFieldStrength",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2508,7 +2588,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MagneticFieldStrength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:magnetic%20field%20strength:",
         "UnitDimension": "I/L",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2532,6 +2612,7 @@
       },
       "data": {
         "Name": "MagneticFlux",
+        "ID": "MagneticFlux",
         "Code": "SLB-OSDD::MagneticFlux",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2540,7 +2621,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MagneticFlux\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:magnetic%20flux:",
         "UnitDimension": "L2M/IT2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2564,6 +2645,7 @@
       },
       "data": {
         "Name": "MagneticFluxDensity",
+        "ID": "MagneticFluxDensity",
         "Code": "SLB-OSDD::MagneticFluxDensity",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2572,7 +2654,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MagneticFluxDensity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:magnetic%20flux%20density:",
         "UnitDimension": "M/IT2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2596,13 +2678,14 @@
       },
       "data": {
         "Name": "MagneticFluxDensityPerLength",
+        "ID": "MagneticFluxDensityPerLength",
         "Code": "SLB-OSDD::MagneticFluxDensityPerLength",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MagneticFluxDensityPerLength\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2626,6 +2709,7 @@
       },
       "data": {
         "Name": "MagneticVectorPotential",
+        "ID": "MagneticVectorPotential",
         "Code": "SLB-OSDD::MagneticVectorPotential",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2634,7 +2718,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MagneticVectorPotential\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:magnetic%20vector%20potential:",
         "UnitDimension": "LM/IT2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2658,6 +2742,7 @@
       },
       "data": {
         "Name": "Mass",
+        "ID": "Mass",
         "Code": "SLB-OSDD::Mass",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2666,7 +2751,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Mass\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "UnitDimension": "M",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2690,6 +2775,7 @@
       },
       "data": {
         "Name": "MassLength",
+        "ID": "MassLength",
         "Code": "SLB-OSDD::MassLength",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2698,7 +2784,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MassLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20length:",
         "UnitDimension": "LM",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2722,6 +2808,7 @@
       },
       "data": {
         "Name": "MassPerArea",
+        "ID": "MassPerArea",
         "Code": "SLB-OSDD::MassPerArea",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2730,7 +2817,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MassPerArea\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20area:",
         "UnitDimension": "M/L2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2754,6 +2841,7 @@
       },
       "data": {
         "Name": "MassPerAreaPerTime",
+        "ID": "MassPerAreaPerTime",
         "Code": "SLB-OSDD::MassPerAreaPerTime",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2762,7 +2850,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MassPerAreaPerTime\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:M%2FL2T:",
         "UnitDimension": "M/L2T",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2786,6 +2874,7 @@
       },
       "data": {
         "Name": "MassPerEnergy",
+        "ID": "MassPerEnergy",
         "Code": "SLB-OSDD::MassPerEnergy",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2794,7 +2883,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MassPerEnergy\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20energy:",
         "UnitDimension": "T2/L2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2818,6 +2907,7 @@
       },
       "data": {
         "Name": "MassPerLength",
+        "ID": "MassPerLength",
         "Code": "SLB-OSDD::MassPerLength",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2826,7 +2916,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MassPerLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20length:",
         "UnitDimension": "M/L",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2850,6 +2940,7 @@
       },
       "data": {
         "Name": "MassPerLengthPerTime",
+        "ID": "MassPerLengthPerTime",
         "Code": "SLB-OSDD::MassPerLengthPerTime",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2858,7 +2949,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MassPerLengthPerTime\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:M%2FLT:",
         "UnitDimension": "M/LT",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2882,6 +2973,7 @@
       },
       "data": {
         "Name": "MassPerTime",
+        "ID": "MassPerTime",
         "Code": "SLB-OSDD::MassPerTime",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2890,7 +2982,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MassPerTime\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:M%2FT:",
         "UnitDimension": "M/T",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2914,6 +3006,7 @@
       },
       "data": {
         "Name": "MassPerVolume",
+        "ID": "MassPerVolume",
         "Code": "SLB-OSDD::MassPerVolume",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2922,7 +3015,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MassPerVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:M%2FL3:",
         "UnitDimension": "M/L3",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2946,6 +3039,7 @@
       },
       "data": {
         "Name": "MassPerVolumePerTime",
+        "ID": "MassPerVolumePerTime",
         "Description": "Mass per volume per time",
         "Code": "SLB-OSDD::MassPerVolumePerTime",
         "AttributionAuthority": "Schlumberger",
@@ -2953,7 +3047,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MassPerVolumePerTime\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -2977,6 +3071,7 @@
       },
       "data": {
         "Name": "Mobility",
+        "ID": "Mobility",
         "Code": "SLB-OSDD::Mobility",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -2985,7 +3080,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Mobility\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mobility:",
         "UnitDimension": "L3T/M",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3009,6 +3104,7 @@
       },
       "data": {
         "Name": "MolarArea",
+        "ID": "MolarArea",
         "Code": "SLB-OSDD::MolarArea",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -3017,7 +3113,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MolarArea\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:L2%2FN:",
         "UnitDimension": "L2/N",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3041,6 +3137,7 @@
       },
       "data": {
         "Name": "MolarEnergy",
+        "ID": "MolarEnergy",
         "Description": "\"Energy absorbed",
         "Code": "SLB-OSDD::MolarEnergy",
         "AttributionAuthority": "Schlumberger",
@@ -3048,7 +3145,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MolarEnergy\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3072,6 +3169,7 @@
       },
       "data": {
         "Name": "MolarHeatCapacity",
+        "ID": "MolarHeatCapacity",
         "Description": "Heat capacity per mole of a substance",
         "Code": "SLB-OSDD::MolarHeatCapacity",
         "AttributionAuthority": "Schlumberger",
@@ -3081,7 +3179,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MolarHeatCapacity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:molar%20heat%20capacity:",
         "UnitDimension": "L2M/DNT2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3105,6 +3203,7 @@
       },
       "data": {
         "Name": "MolarMass",
+        "ID": "MolarMass",
         "Description": "The mass of one mole of a substance. Molar masses of specific isotopes and those based on average natural molecular weight are both in this unit dimension",
         "Code": "SLB-OSDD::MolarMass",
         "AttributionAuthority": "Schlumberger",
@@ -3114,7 +3213,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MolarMass\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:M%2FN:",
         "UnitDimension": "M/N",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3138,6 +3237,7 @@
       },
       "data": {
         "Name": "MolarVolume",
+        "ID": "MolarVolume",
         "Description": "The volume occupied by one mole of a substance at actual pressure and temperature.",
         "Code": "SLB-OSDD::MolarVolume",
         "AttributionAuthority": "Schlumberger",
@@ -3147,7 +3247,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MolarVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:molar%20volume:",
         "UnitDimension": "L3/N",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3171,6 +3271,7 @@
       },
       "data": {
         "Name": "MolePerArea",
+        "ID": "MolePerArea",
         "Code": "SLB-OSDD::MolePerArea",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -3179,7 +3280,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MolePerArea\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:amount%20of%20substance%20per%20area:",
         "UnitDimension": "N/L2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3203,13 +3304,14 @@
       },
       "data": {
         "Name": "MolePerMass",
+        "ID": "MolePerMass",
         "Code": "SLB-OSDD::MolePerMass",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MolePerMass\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3233,6 +3335,7 @@
       },
       "data": {
         "Name": "MolePerTime",
+        "ID": "MolePerTime",
         "Description": "Also called MolarRate",
         "Code": "SLB-OSDD::MolePerTime",
         "AttributionAuthority": "Schlumberger",
@@ -3242,7 +3345,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MolePerTime\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:amount%20of%20substance%20per%20time:",
         "UnitDimension": "N/T",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3266,6 +3369,7 @@
       },
       "data": {
         "Name": "MolePerVolume",
+        "ID": "MolePerVolume",
         "Code": "SLB-OSDD::MolePerVolume",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -3274,7 +3378,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MolePerVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:N%2FL3:",
         "UnitDimension": "N/L3",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3298,6 +3402,7 @@
       },
       "data": {
         "Name": "MomentOfInertia",
+        "ID": "MomentOfInertia",
         "Code": "SLB-OSDD::MomentOfInertia",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -3306,7 +3411,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MomentOfInertia\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:moment%20of%20inertia:",
         "UnitDimension": "L2M",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3330,6 +3435,7 @@
       },
       "data": {
         "Name": "Momentum",
+        "ID": "Momentum",
         "Code": "SLB-OSDD::Momentum",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -3338,7 +3444,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Momentum\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:momentum:",
         "UnitDimension": "LM/T",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3362,13 +3468,14 @@
       },
       "data": {
         "Name": "NormalizedPower",
+        "ID": "NormalizedPower",
         "Code": "SLB-OSDD::NormalizedPower",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"NormalizedPower\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3392,6 +3499,7 @@
       },
       "data": {
         "Name": "PlaneAngle",
+        "ID": "PlaneAngle",
         "Code": "SLB-OSDD::PlaneAngle",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -3400,7 +3508,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PlaneAngle\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "UnitDimension": "A",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3424,6 +3532,7 @@
       },
       "data": {
         "Name": "Power",
+        "ID": "Power",
         "Code": "SLB-OSDD::Power",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -3432,7 +3541,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Power\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:power:",
         "UnitDimension": "L2M/T3",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3456,6 +3565,7 @@
       },
       "data": {
         "Name": "PowerPerArea",
+        "ID": "PowerPerArea",
         "Code": "SLB-OSDD::PowerPerArea",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -3464,7 +3574,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PowerPerArea\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:power%20per%20area:",
         "UnitDimension": "M/T3",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3488,13 +3598,14 @@
       },
       "data": {
         "Name": "PowerPerTemperature",
+        "ID": "PowerPerTemperature",
         "Code": "SLB-OSDD::PowerPerTemperature",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PowerPerTemperature\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3518,6 +3629,7 @@
       },
       "data": {
         "Name": "PowerPerVolume",
+        "ID": "PowerPerVolume",
         "Description": "Power per volume",
         "Code": "SLB-OSDD::PowerPerVolume",
         "AttributionAuthority": "Schlumberger",
@@ -3527,7 +3639,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PowerPerVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:power%20per%20volume:",
         "UnitDimension": "M/LT3",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3551,6 +3663,7 @@
       },
       "data": {
         "Name": "Pressure",
+        "ID": "Pressure",
         "Code": "SLB-OSDD::Pressure",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -3559,7 +3672,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Pressure\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "UnitDimension": "M/LT2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3583,13 +3696,14 @@
       },
       "data": {
         "Name": "PressureDensity",
+        "ID": "PressureDensity",
         "Code": "SLB-OSDD::PressureDensity",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PressureDensity\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3613,6 +3727,7 @@
       },
       "data": {
         "Name": "PressurePerFlowrate",
+        "ID": "PressurePerFlowrate",
         "Description": "\"Pressure per flow rate",
         "Code": "SLB-OSDD::PressurePerFlowrate",
         "AttributionAuthority": "Schlumberger",
@@ -3620,7 +3735,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PressurePerFlowrate\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3644,6 +3759,7 @@
       },
       "data": {
         "Name": "PressurePerFlowrateSquared",
+        "ID": "PressurePerFlowrateSquared",
         "Description": "Pressure per flowrate squared",
         "Code": "SLB-OSDD::PressurePerFlowrateSquared",
         "AttributionAuthority": "Schlumberger",
@@ -3651,7 +3767,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PressurePerFlowrateSquared\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3675,6 +3791,7 @@
       },
       "data": {
         "Name": "PressurePerLength",
+        "ID": "PressurePerLength",
         "Code": "SLB-OSDD::PressurePerLength",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -3683,7 +3800,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PressurePerLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20per%20volume:",
         "UnitDimension": "M/L2T2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3707,6 +3824,7 @@
       },
       "data": {
         "Name": "PressurePerTime",
+        "ID": "PressurePerTime",
         "Code": "SLB-OSDD::PressurePerTime",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -3715,7 +3833,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PressurePerTime\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure%20per%20time:",
         "UnitDimension": "M/LT3",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3739,13 +3857,14 @@
       },
       "data": {
         "Name": "PressurePerVolume",
+        "ID": "PressurePerVolume",
         "Code": "SLB-OSDD::PressurePerVolume",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PressurePerVolume\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3769,6 +3888,7 @@
       },
       "data": {
         "Name": "PressureSquared",
+        "ID": "PressureSquared",
         "Code": "SLB-OSDD::PressureSquared",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -3777,7 +3897,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PressureSquared\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure%20squared:",
         "UnitDimension": "M2/L2T4",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3801,6 +3921,7 @@
       },
       "data": {
         "Name": "PressureTimePerVolume",
+        "ID": "PressureTimePerVolume",
         "Code": "SLB-OSDD::PressureTimePerVolume",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -3809,7 +3930,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PressureTimePerVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure%20time%20per%20volume:",
         "UnitDimension": "M/L4T",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3833,6 +3954,7 @@
       },
       "data": {
         "Name": "QuantityOfLight",
+        "ID": "QuantityOfLight",
         "Code": "SLB-OSDD::QuantityOfLight",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -3841,7 +3963,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"QuantityOfLight\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:quantity%20of%20light:",
         "UnitDimension": "JST",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3865,6 +3987,7 @@
       },
       "data": {
         "Name": "Radiance",
+        "ID": "Radiance",
         "Code": "SLB-OSDD::Radiance",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -3873,7 +3996,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Radiance\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:radiance:",
         "UnitDimension": "M/ST3",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3897,6 +4020,7 @@
       },
       "data": {
         "Name": "RadiantIntensity",
+        "ID": "RadiantIntensity",
         "Code": "SLB-OSDD::RadiantIntensity",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -3905,7 +4029,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"RadiantIntensity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:radiant%20intensity:",
         "UnitDimension": "L2M/ST3",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3929,6 +4053,7 @@
       },
       "data": {
         "Name": "RadioNuclideActivityPerMass",
+        "ID": "RadioNuclideActivityPerMass",
         "Code": "SLB-OSDD::RadioNuclideActivityPerMass",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -3937,7 +4062,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"RadioNuclideActivityPerMass\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1%2FMT:",
         "UnitDimension": "1/MT",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3961,6 +4086,7 @@
       },
       "data": {
         "Name": "Reluctance",
+        "ID": "Reluctance",
         "Code": "SLB-OSDD::Reluctance",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -3969,7 +4095,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Reluctance\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:reluctance:",
         "UnitDimension": "I2T2/L2M",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -3993,13 +4119,14 @@
       },
       "data": {
         "Name": "Resistivity",
+        "ID": "Resistivity",
         "Code": "SLB-OSDD::Resistivity",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Resistivity\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4023,6 +4150,7 @@
       },
       "data": {
         "Name": "RotationalAcceleration",
+        "ID": "RotationalAcceleration",
         "Code": "SLB-OSDD::RotationalAcceleration",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -4031,7 +4159,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"RotationalAcceleration\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:A%2FT2:",
         "UnitDimension": "A/T2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4055,6 +4183,7 @@
       },
       "data": {
         "Name": "RotationalVelocity",
+        "ID": "RotationalVelocity",
         "Code": "SLB-OSDD::RotationalVelocity",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -4063,7 +4192,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"RotationalVelocity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:angular%20velocity:",
         "UnitDimension": "A/T",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4087,6 +4216,7 @@
       },
       "data": {
         "Name": "RotationPerLength",
+        "ID": "RotationPerLength",
         "Code": "SLB-OSDD::RotationPerLength",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -4095,7 +4225,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"RotationPerLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:A%2FL:",
         "UnitDimension": "A/L",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4119,6 +4249,7 @@
       },
       "data": {
         "Name": "SolidAngle",
+        "ID": "SolidAngle",
         "Code": "SLB-OSDD::SolidAngle",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -4127,7 +4258,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"SolidAngle\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:solid%20angle:",
         "UnitDimension": "S",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4151,6 +4282,7 @@
       },
       "data": {
         "Name": "SpecificHeatCapacity",
+        "ID": "SpecificHeatCapacity",
         "Description": "Supersedes previous HeatCapacity. This is the heat capacity per unit mass of a substance.",
         "Code": "SLB-OSDD::SpecificHeatCapacity",
         "AttributionAuthority": "Schlumberger",
@@ -4160,7 +4292,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"SpecificHeatCapacity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:specific%20heat%20capacity:",
         "UnitDimension": "L2/DT2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4184,6 +4316,7 @@
       },
       "data": {
         "Name": "SpecificHeatCapacityPerTemperature",
+        "ID": "SpecificHeatCapacityPerTemperature",
         "Description": "\"Gradient of specific heat capacity per change in temperature. The temperature is a temperature difference",
         "Code": "SLB-OSDD::SpecificHeatCapacityPerTemperature",
         "AttributionAuthority": "Schlumberger",
@@ -4191,7 +4324,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"SpecificHeatCapacityPerTemperature\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4215,13 +4348,14 @@
       },
       "data": {
         "Name": "SpecificHeatCapacityPerTemperatureCubed",
+        "ID": "SpecificHeatCapacityPerTemperatureCubed",
         "Code": "SLB-OSDD::SpecificHeatCapacityPerTemperatureCubed",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"SpecificHeatCapacityPerTemperatureCubed\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4245,13 +4379,14 @@
       },
       "data": {
         "Name": "SpecificHeatCapacityPerTemperatureSquared",
+        "ID": "SpecificHeatCapacityPerTemperatureSquared",
         "Code": "SLB-OSDD::SpecificHeatCapacityPerTemperatureSquared",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"SpecificHeatCapacityPerTemperatureSquared\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4275,6 +4410,7 @@
       },
       "data": {
         "Name": "SquareRootPressure",
+        "ID": "SquareRootPressure",
         "Description": "Square root pressure",
         "Code": "SLB-OSDD::SquareRootPressure",
         "AttributionAuthority": "Schlumberger",
@@ -4282,7 +4418,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"SquareRootPressure\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4306,6 +4442,7 @@
       },
       "data": {
         "Name": "Temperature",
+        "ID": "Temperature",
         "Code": "SLB-OSDD::Temperature",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -4314,7 +4451,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Temperature\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermodynamic%20temperature:",
         "UnitDimension": "K",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4338,6 +4475,7 @@
       },
       "data": {
         "Name": "TemperatureDifference",
+        "ID": "TemperatureDifference",
         "Code": "SLB-OSDD::TemperatureDifference",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -4346,7 +4484,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TemperatureDifference\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:D:",
         "UnitDimension": "D",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4370,6 +4508,7 @@
       },
       "data": {
         "Name": "TemperaturePerLength",
+        "ID": "TemperaturePerLength",
         "Code": "SLB-OSDD::TemperaturePerLength",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -4378,7 +4517,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TemperaturePerLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:temperature%20interval%20per%20length:",
         "UnitDimension": "D/L",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4402,6 +4541,7 @@
       },
       "data": {
         "Name": "TemperaturePerPressure",
+        "ID": "TemperaturePerPressure",
         "Description": "Added by Jerome Alperovitch (SRPC) 12-Jun-95",
         "Code": "SLB-OSDD::TemperaturePerPressure",
         "AttributionAuthority": "Schlumberger",
@@ -4409,7 +4549,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TemperaturePerPressure\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4433,6 +4573,7 @@
       },
       "data": {
         "Name": "TemperaturePerTime",
+        "ID": "TemperaturePerTime",
         "Code": "SLB-OSDD::TemperaturePerTime",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -4441,7 +4582,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TemperaturePerTime\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:temperature%20interval%20per%20time:",
         "UnitDimension": "D/T",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4465,6 +4606,7 @@
       },
       "data": {
         "Name": "ThermalConductivity",
+        "ID": "ThermalConductivity",
         "Code": "SLB-OSDD::ThermalConductivity",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -4473,7 +4615,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ThermalConductivity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermal%20conductivity:",
         "UnitDimension": "LM/DT3",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4497,6 +4639,7 @@
       },
       "data": {
         "Name": "ThermalInsulance",
+        "ID": "ThermalInsulance",
         "Code": "SLB-OSDD::ThermalInsulance",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -4505,7 +4648,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ThermalInsulance\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermal%20insulance:",
         "UnitDimension": "DT3/M",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4529,6 +4672,7 @@
       },
       "data": {
         "Name": "ThermalResistance",
+        "ID": "ThermalResistance",
         "Code": "SLB-OSDD::ThermalResistance",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -4537,7 +4681,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ThermalResistance\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermal%20resistance:",
         "UnitDimension": "DT3/L2M",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4561,13 +4705,14 @@
       },
       "data": {
         "Name": "ThermalResistivity",
+        "ID": "ThermalResistivity",
         "Code": "SLB-OSDD::ThermalResistivity",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ThermalResistivity\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4591,13 +4736,14 @@
       },
       "data": {
         "Name": "ThermalTransmissibility",
+        "ID": "ThermalTransmissibility",
         "Code": "SLB-OSDD::ThermalTransmissibility",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ThermalTransmissibility\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4621,6 +4767,7 @@
       },
       "data": {
         "Name": "Time",
+        "ID": "Time",
         "Code": "SLB-OSDD::Time",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -4629,7 +4776,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Time\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:",
         "UnitDimension": "T",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4653,6 +4800,7 @@
       },
       "data": {
         "Name": "TimePerLength",
+        "ID": "TimePerLength",
         "Code": "SLB-OSDD::TimePerLength",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -4661,7 +4809,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TimePerLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time%20per%20length:",
         "UnitDimension": "T/L",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4685,6 +4833,7 @@
       },
       "data": {
         "Name": "TimePerMass",
+        "ID": "TimePerMass",
         "Code": "SLB-OSDD::TimePerMass",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -4693,7 +4842,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TimePerMass\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:T%2FM:",
         "UnitDimension": "T/M",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4717,6 +4866,7 @@
       },
       "data": {
         "Name": "TimePerVolume",
+        "ID": "TimePerVolume",
         "Code": "SLB-OSDD::TimePerVolume",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -4725,7 +4875,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TimePerVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time%20per%20volume:",
         "UnitDimension": "T/L3",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4749,13 +4899,14 @@
       },
       "data": {
         "Name": "TorquePerAngularSpeed",
+        "ID": "TorquePerAngularSpeed",
         "Code": "SLB-OSDD::TorquePerAngularSpeed",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TorquePerAngularSpeed\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4779,13 +4930,14 @@
       },
       "data": {
         "Name": "TorquePerAngularSpeedOverTime",
+        "ID": "TorquePerAngularSpeedOverTime",
         "Code": "SLB-OSDD::TorquePerAngularSpeedOverTime",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TorquePerAngularSpeedOverTime\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4809,13 +4961,14 @@
       },
       "data": {
         "Name": "TorquePerPressure",
+        "ID": "TorquePerPressure",
         "Code": "SLB-OSDD::TorquePerPressure",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TorquePerPressure\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4839,6 +4992,7 @@
       },
       "data": {
         "Name": "Velocity",
+        "ID": "Velocity",
         "Code": "SLB-OSDD::Velocity",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -4847,7 +5001,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Velocity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20time:",
         "UnitDimension": "L/T",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4871,6 +5025,7 @@
       },
       "data": {
         "Name": "VelocitySquared",
+        "ID": "VelocitySquared",
         "Description": "WG: Ocean unit measurement for (m/sec)^2",
         "Code": "SLB-OSDD::VelocitySquared",
         "AttributionAuthority": "Schlumberger",
@@ -4878,7 +5033,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"VelocitySquared\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4902,6 +5057,7 @@
       },
       "data": {
         "Name": "Volume",
+        "ID": "Volume",
         "Code": "SLB-OSDD::Volume",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -4910,7 +5066,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Volume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "UnitDimension": "L3",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4934,6 +5090,7 @@
       },
       "data": {
         "Name": "VolumePerMass",
+        "ID": "VolumePerMass",
         "Code": "SLB-OSDD::VolumePerMass",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -4942,7 +5099,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"VolumePerMass\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20mass:",
         "UnitDimension": "L3/M",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4966,6 +5123,7 @@
       },
       "data": {
         "Name": "VolumePerMassPerTime",
+        "ID": "VolumePerMassPerTime",
         "Description": "Volume per mass per time",
         "Code": "SLB-OSDD::VolumePerMassPerTime",
         "AttributionAuthority": "Schlumberger",
@@ -4973,7 +5131,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"VolumePerMassPerTime\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -4997,13 +5155,14 @@
       },
       "data": {
         "Name": "VolumePerPressure",
+        "ID": "VolumePerPressure",
         "Code": "SLB-OSDD::VolumePerPressure",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"VolumePerPressure\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -5027,6 +5186,7 @@
       },
       "data": {
         "Name": "VolumePerRotation",
+        "ID": "VolumePerRotation",
         "Code": "SLB-OSDD::VolumePerRotation",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -5035,7 +5195,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"VolumePerRotation\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:L3%2FA:",
         "UnitDimension": "L3/A",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -5059,6 +5219,7 @@
       },
       "data": {
         "Name": "VolumePerTimePerTime",
+        "ID": "VolumePerTimePerTime",
         "Code": "SLB-OSDD::VolumePerTimePerTime",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -5067,7 +5228,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"VolumePerTimePerTime\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:%28volume%20per%20time%29%20per%20time:",
         "UnitDimension": "L3/T2",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -5091,6 +5252,7 @@
       },
       "data": {
         "Name": "VolumetricHeatCapacity",
+        "ID": "VolumetricHeatCapacity",
         "Description": "Extensive heat capacity per volume",
         "Code": "SLB-OSDD::VolumetricHeatCapacity",
         "AttributionAuthority": "Schlumberger",
@@ -5098,7 +5260,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"VolumetricHeatCapacity\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -5122,6 +5284,7 @@
       },
       "data": {
         "Name": "VolumetricHeatCapacityPerTemperature",
+        "ID": "VolumetricHeatCapacityPerTemperature",
         "Description": "\"Change in Volumetric Heat Capacity per change in temperature. The temperature is understood as temperature difference",
         "Code": "SLB-OSDD::VolumetricHeatCapacityPerTemperature",
         "AttributionAuthority": "Schlumberger",
@@ -5129,7 +5292,7 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"VolumetricHeatCapacityPerTemperature\",\"type\":\"UM\"}}",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     },
     {
@@ -5153,6 +5316,7 @@
       },
       "data": {
         "Name": "VolumetricHeatTransferCoefficient",
+        "ID": "VolumetricHeatTransferCoefficient",
         "Code": "SLB-OSDD::VolumetricHeatTransferCoefficient",
         "AttributionAuthority": "Schlumberger",
         "AttributionRevision": "2021-10-08T12:00:00Z",
@@ -5161,7 +5325,7 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"VolumetricHeatTransferCoefficient\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volumetric%20heat%20transfer%20coefficient:",
         "UnitDimension": "M/DLT3",
-        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 193451bb."
+        "Source": "Workbook Authoring/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 771f745a."
       }
     }
   ]
