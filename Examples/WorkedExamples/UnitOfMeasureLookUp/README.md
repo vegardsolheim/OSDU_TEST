@@ -1,3 +1,4 @@
+<a name="TOC"></a>
 [[_TOC_]]
 
 # UnitOfMeasure Look-Up/Association
@@ -18,6 +19,8 @@ In the selected context the unit symbols and unit quantity names are unique keys
 mappable to the standard unit or unit quantity.
 
 ![Overview-E-R.png](Illustrations/Overview-E-R.png)
+
+[Back to TOC](#TOC)
 
 ## Use Cases
 
@@ -53,7 +56,8 @@ records with the following query
 
 The unique response contains this record describing
 the [`partition-id:reference-data--ExternalUnitOfMeasure:LIS-LAS::F`](./records/LOCAL/LIS-LAS--F.json). This record
-associates the  [platform standard UnitOfMeasure ft](./records/OPEN/PlatformStandardUoM-ft.json) with [MapStateID identical](./records/FIXED/MapState-identical.json):
+associates the  [platform standard UnitOfMeasure ft](./records/OPEN/PlatformStandardUoM-ft.json)
+with [MapStateID identical](./records/FIXED/MapState-identical.json):
 
 ```json
 {
@@ -61,6 +65,18 @@ associates the  [platform standard UnitOfMeasure ft](./records/OPEN/PlatformStan
   "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:"
 }
 ```
-The diagram below shows the instance diagram with the codes:
+
+In other words, the symbol `F` matches exactly the UnitOfMeasure record
+with `"id": "partition-id:reference-data--UnitOfMeasure:ft"`; the Energistics platform standard unit can be assigned
+without any further effort. The diagram below shows the instance diagram with the codes:
 ![InstanceDiagram-LIS-LAS--F.png](Illustrations/InstanceDiagram-LIS-LAS--F.png)
 
+[Back to TOC](#TOC)
+
+### Legacy or non-standard Units with corrections/conversions
+
+[Back to TOC](#TOC)
+
+### Unsupported Legacy or non-standard Units
+
+[Back to TOC](#TOC)
