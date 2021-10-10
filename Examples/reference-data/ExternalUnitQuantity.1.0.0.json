@@ -58,6 +58,8 @@
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
     "NamespaceID": "partition-id:reference-data--ExternalCatalogNamespace:LIS-LAS:",
+    "MapStateID": "partition-id:reference-data--CatalogMapStateType:identical:",
+    "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
     "UnitDimension": "L",
     "BaseForConversion": "M",
     "MemberUnits": [

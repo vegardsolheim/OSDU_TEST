@@ -112,9 +112,9 @@
                 }
               ]
             },
-            "MapState": {
+            "MapStateID": {
               "type": "string",
-              "title": "Map State",
+              "title": "Map State ID",
               "description": "The mapping status declaring whether the mapping is straight forward, direct (identical) or whether special treatment is required (corrected). Items, which are known not to be mappable are declared as unsupported. In the latter case the UnitOfMeasureID is not expected to be populated.",
               "example": "partition-id:reference-data--CatalogMapStateType:identical:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CatalogMapStateType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
@@ -192,7 +192,7 @@
               "type": "string",
               "title": "Unit Dimension Name",
               "description": "The name of the unit dimension concept.",
-              "example": "length"
+              "example": "Length"
             },
             "CoefficientA": {
               "type": "number",
@@ -222,7 +222,7 @@
               "type": "string",
               "title": "Persistable Reference",
               "description": "The self-contained, stringified JSON reference for the unit. This value can be attached to data values and data records and carry the unit reference independent of a UnitOfMeasure instance.",
-              "example": "\"{\\\"scaleOffset\\\":{\\\"scale\\\":0.3048,\\\"offset\\\":0.0},\\\"symbol\\\":\\\"ft\\\",\\\"baseMeasurement\\\":{\\\"ancestry\\\":\\\"Length\\\",\\\"type\\\":\\\"UM\\\"},\\\"type\\\":\\\"USO\\\"}\""
+              "example": "\"{\\\"scaleOffset\\\":{\\\"scale\\\":0.3048,\\\"offset\\\":0.0},\\\"symbol\\\":\\\"F\\\",\\\"baseMeasurement\\\":{\\\"ancestry\\\":\\\"Length\\\",\\\"type\\\":\\\"UM\\\"},\\\"type\\\":\\\"USO\\\"}\""
             }
           },
           "title": "IndividualProperties"

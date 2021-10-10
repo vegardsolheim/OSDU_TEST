@@ -58,19 +58,19 @@
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
     "NamespaceID": "partition-id:reference-data--ExternalCatalogNamespace:LIS-LAS:",
-    "MapState": "partition-id:reference-data--CatalogMapStateType:identical:",
+    "MapStateID": "partition-id:reference-data--CatalogMapStateType:identical:",
     "CorrectToExternalUnitOfMeasureID": "namespace:reference-data--ExternalUnitOfMeasure:SomeUniqueExternalUnitOfMeasureID:",
     "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
     "ExternalUnitQuantityID": "partition-id:reference-data--ExternalUnitQuantity:Length:",
     "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
     "UnitDimensionCode": "L",
     "IsBaseUnit": false,
-    "UnitDimensionName": "length",
+    "UnitDimensionName": "Length",
     "CoefficientA": 0.0,
     "CoefficientB": 0.3048,
     "CoefficientC": 1.0,
     "CoefficientD": 0.0,
-    "PersistableReference": "\"{\\\"scaleOffset\\\":{\\\"scale\\\":0.3048,\\\"offset\\\":0.0},\\\"symbol\\\":\\\"ft\\\",\\\"baseMeasurement\\\":{\\\"ancestry\\\":\\\"Length\\\",\\\"type\\\":\\\"UM\\\"},\\\"type\\\":\\\"USO\\\"}\"",
+    "PersistableReference": "\"{\\\"scaleOffset\\\":{\\\"scale\\\":0.3048,\\\"offset\\\":0.0},\\\"symbol\\\":\\\"F\\\",\\\"baseMeasurement\\\":{\\\"ancestry\\\":\\\"Length\\\",\\\"type\\\":\\\"UM\\\"},\\\"type\\\":\\\"USO\\\"}\"",
     "ExtensionProperties": {}
   }
 }

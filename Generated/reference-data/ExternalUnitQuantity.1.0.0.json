@@ -112,6 +112,32 @@
                 }
               ]
             },
+            "MapStateID": {
+              "type": "string",
+              "title": "Map State ID",
+              "description": "The mapping status declaring whether the mapping is straight forward, direct (identical) or whether special treatment is required (corrected). Items, which are known not to be mappable are declared as unsupported. In the latter case the UnitQuantityID is not expected to be populated.",
+              "example": "partition-id:reference-data--CatalogMapStateType:identical:",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CatalogMapStateType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "CatalogMapStateType"
+                }
+              ]
+            },
+            "UnitQuantityID": {
+              "type": "string",
+              "title": "Unit Quantity ID",
+              "description": "The platform standard UnitQuantity record, to which this ExternalUnitQuantity record is mapped.",
+              "example": "partition-id:reference-data--UnitQuantity:length:",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitQuantity:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "UnitQuantity"
+                }
+              ]
+            },
             "UnitDimension": {
               "type": "string",
               "title": "UnitDimension",
