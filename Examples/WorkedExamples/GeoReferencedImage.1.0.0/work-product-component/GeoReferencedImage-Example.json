@@ -60,15 +60,9 @@
     "Source": "Example Data Source",
     "ExistenceKind": "partition-id:reference-data--ExistenceKind:Prototype:",
     "Datasets": [
-      "partition-id:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
+      "dataset--File.GenericImage.JPEG:22dca0b5-943d-52cb-9312-8e6c6fb9b25d:"
     ],
-    "Artefacts": [
-      {
-        "RoleID": "partition-id:reference-data--ArtefactRole:ConvertedContent:",
-        "ResourceKind": "partition-id:source_name:group_type--IndividualType:0.0.0",
-        "ResourceID": "partition-id:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
-      }
-    ],
+    "Artefacts": [],
     "IsExtendedLoad": true,
     "IsDiscoverable": true,
     "Name": "Example Name",
@@ -186,8 +180,6 @@
         "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "IsGeoReferenced": true,
-    "DataCRS": "partition-id:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031024:",
     "SourceBinGridID": "Example Source BinGridID",
     "BinGridID": "partition-id:work-product-component--SeismicBinGrid:ExampleSeismicBinGrid-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "SeismicReferenceDatum": {
@@ -197,6 +189,8 @@
       "SeismicDatumOffset": 0,
       "SeismicReplacementVelocity": 1480.0
     },
+    "AssociatedObjectID": "partition-id:work-product--AnyWorkProduct:AnyWorkProduct-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "ImageTypeID": "partition-id:reference-data--GeoReferencedImageType:HorizontalMap:",
     "ExtensionProperties": {}
   }
 }

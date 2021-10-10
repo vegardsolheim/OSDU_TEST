@@ -41,6 +41,13 @@
           "title": "Associated Object ID",
           "description": "The ID of the object (master-data, reference-data, work-product-component or work-product), to which this generic image has been associated.",
           "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-[\\w\\-\\.]+|reference-data\\-\\-[\\w\\-\\.]+|work-product-component\\-\\-[\\w\\-\\.]+|work-product\\-\\-[\\w\\-\\.]+):[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ImageTypeID": {
+          "type": "string",
+          "title": "Image Type ID",
+          "description": "The relationship to a GeoReferencedImageType record, which classifies this GeoReferencedImage, e.g., as horizontal map, vertical curtain.",
+          "example": "namespace:reference-data--GeoReferencedImageType:HorizontalMap:",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GeoReferencedImageType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

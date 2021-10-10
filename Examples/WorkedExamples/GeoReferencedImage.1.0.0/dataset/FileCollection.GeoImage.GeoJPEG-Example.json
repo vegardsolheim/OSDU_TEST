@@ -1,6 +1,6 @@
 {
-  "id": "partition-id:dataset--FileCollection.GeoImage.JPEG:22dca0b5-943d-52cb-9312-8e6c6fb9b25d",
-  "kind": "osdu:wks:dataset--FileCollection.GeoImage.JPEG:1.0.0",
+  "id": "partition-id:dataset--File.GenericImage.JPEG:22dca0b5-943d-52cb-9312-8e6c6fb9b25d",
+  "kind": "osdu:wks:dataset--File.GenericImage.JPEG:1.0.0",
   "version": 1628848344926332,
   "acl": {
     "owners": [

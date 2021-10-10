@@ -126,6 +126,7 @@
 * [FacilityType.1.0.0](reference-data/FacilityType.1.0.0.md)
 * [FeatureType.1.0.0](reference-data/FeatureType.1.0.0.md)
 * [GeoPoliticalEntityType.1.0.0](reference-data/GeoPoliticalEntityType.1.0.0.md)
+* [GeoReferencedImageType.1.0.0](reference-data/GeoReferencedImageType.1.0.0.md)
 * [GeologicalFormation.1.0.0](reference-data/GeologicalFormation.1.0.0.md)
 * [HeaderKeyName.1.0.0](reference-data/HeaderKeyName.1.0.0.md)
 * [InterpolationMethod.1.0.0](reference-data/InterpolationMethod.1.0.0.md)

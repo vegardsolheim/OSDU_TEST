@@ -11,7 +11,6 @@ An image representation which contains a coordinate reference system or relates 
 * Link to &rarr; [Authoring Schema GeoReferencedImage.1.0.0.json](../../Authoring/work-product-component/GeoReferencedImage.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoReferencedImage.1.0.0.json](../../Generated/work-product-component/GeoReferencedImage.1.0.0.json)
 * Link to &rarr; [Example Record GeoReferencedImage.1.0.0.json](../../Examples/work-product-component/GeoReferencedImage.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Geo-References Images](../../Examples/WorkedExamples/GeoReferencedImage.1.0.0/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -173,6 +172,7 @@ An image representation which contains a coordinate reference system or relates 
 |data.SeismicReferenceDatum.SeismicReplacementVelocity|[AbstractSeismicReferenceDatum.1.0.0](../abstract/AbstractSeismicReferenceDatum.1.0.0.md)|number|optional|Seismic Replacement Velocity|Value used to produce vertical static shifts in data|(No pattern)|(No format)|UOM:length per time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SeismicReferenceDatum.VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.0.md)|[AbstractSeismicReferenceDatum.1.0.0](../abstract/AbstractSeismicReferenceDatum.1.0.0.md)|string|optional|Vertical Measurement Type ID|Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AssociatedObjectID| |string|optional|Associated Object ID|The ID of the object (master-data, reference-data, work-product-component or work-product), to which this generic image has been associated.|<code>^[\w\-\.]+:(master-data\-\-[\w\-\.]+&#124;reference-data\-\-[\w\-\.]+&#124;work-product-component\-\-[\w\-\.]+&#124;work-product\-\-[\w\-\.]+):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ImageTypeID| |string|optional|Image Type ID|The relationship to a GeoReferencedImageType record, which classifies this GeoReferencedImage, e.g., as horizontal map, vertical curtain.|<code>^[\w\-\.]+:reference-data\-\-GeoReferencedImageType:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--GeoReferencedImageType:HorizontalMap:|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

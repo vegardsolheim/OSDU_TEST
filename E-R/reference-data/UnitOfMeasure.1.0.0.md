@@ -11,6 +11,7 @@ Used to describe the unit of measures.
 * Link to &rarr; [Authoring Schema UnitOfMeasure.1.0.0.json](../../Authoring/reference-data/UnitOfMeasure.1.0.0.json)
 * Link to &rarr; [Generated Schema UnitOfMeasure.1.0.0.json](../../Generated/reference-data/UnitOfMeasure.1.0.0.json)
 * Link to &rarr; [Example Record UnitOfMeasure.1.0.0.json](../../Examples/reference-data/UnitOfMeasure.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: ](../../Examples/WorkedExamples/UnitOfMeasureLookUp/README.md)
 * Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

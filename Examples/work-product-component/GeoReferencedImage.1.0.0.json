@@ -399,6 +399,7 @@
       "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:"
     },
     "AssociatedObjectID": "namespace:work-product--AnyWorkProduct:AnyWorkProduct-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "ImageTypeID": "namespace:reference-data--GeoReferencedImageType:HorizontalMap:",
     "ExtensionProperties": {}
   }
 }

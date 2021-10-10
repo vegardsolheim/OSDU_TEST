@@ -12,7 +12,6 @@ Instance of a given activity
 * Link to &rarr; [Generated Schema Activity.1.0.0.json](../../Generated/work-product-component/Activity.1.0.0.json)
 * Link to &rarr; [Example Record Activity.1.0.0.json](../../Examples/work-product-component/Activity.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Worked Examples, Activity](../../Examples/WorkedExamples/Activity/README.md)
-* Link to worked examples in context &rarr; [Topic: WorkProduct versus ActivityTemplate/Activity](../../Examples/WorkedExamples/GeoReferencedImage.1.0.0/work-product/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

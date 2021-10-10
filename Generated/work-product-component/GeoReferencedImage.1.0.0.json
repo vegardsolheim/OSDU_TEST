@@ -148,6 +148,19 @@
                   "GroupType": "work-product"
                 }
               ]
+            },
+            "ImageTypeID": {
+              "type": "string",
+              "title": "Image Type ID",
+              "description": "The relationship to a GeoReferencedImageType record, which classifies this GeoReferencedImage, e.g., as horizontal map, vertical curtain.",
+              "example": "namespace:reference-data--GeoReferencedImageType:HorizontalMap:",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GeoReferencedImageType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "GeoReferencedImageType"
+                }
+              ]
             }
           },
           "title": "IndividualProperties"
