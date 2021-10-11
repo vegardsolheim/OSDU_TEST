@@ -69,9 +69,6 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0](dataset/FileCollection.Esri.Shape.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Generic:1.0.0](dataset/FileCollection.Generic.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
-|&rarr; [osdu:wks:dataset--FileCollection.GeoImage.JPEG:1.0.0](dataset/FileCollection.GeoImage.JPEG.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
-|&rarr; [osdu:wks:dataset--FileCollection.GeoImage.PNG:1.0.0](dataset/FileCollection.GeoImage.PNG.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
-|&rarr; [osdu:wks:dataset--FileCollection.GeoImage.TIFF:1.0.0](dataset/FileCollection.GeoImage.TIFF.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.0.0](dataset/FileCollection.SEGY.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.0.0](dataset/FileCollection.SEGY.1.0.0.md)|data.VectorHeaderMapping[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0](dataset/FileCollection.Slb.OpenZGY.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
@@ -197,6 +194,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--FacilityType:1.0.0](reference-data/FacilityType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--FeatureType:1.0.0](reference-data/FeatureType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0](reference-data/GeoPoliticalEntityType.1.0.0.md)|data.NameAlias[]|flattened|-|
+|&rarr; [osdu:wks:reference-data--GeoReferencedImageType:1.0.0](reference-data/GeoReferencedImageType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--GeologicalFormation:1.0.0](reference-data/GeologicalFormation.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--HeaderKeyName:1.0.0](reference-data/HeaderKeyName.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--InterpolationMethod:1.0.0](reference-data/InterpolationMethod.1.0.0.md)|data.NameAlias[]|flattened|-|

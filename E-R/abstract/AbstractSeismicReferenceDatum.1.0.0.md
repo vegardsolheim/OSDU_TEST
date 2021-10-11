@@ -9,6 +9,7 @@ Schema fragment describing the seismic reference datum, specifically the level, 
 * Link to &rarr; [Proposal workbook AbstractSeismicReferenceDatum.1.0.0.xlsx](../../Proposals/abstract/AbstractSeismicReferenceDatum.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractSeismicReferenceDatum.1.0.0.json](../../Authoring/abstract/AbstractSeismicReferenceDatum.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractSeismicReferenceDatum.1.0.0.json](../../Generated/abstract/AbstractSeismicReferenceDatum.1.0.0.json)
+* Link to worked examples in context &rarr; [Topic: Geo-References Images](../../Examples/WorkedExamples/GeoReferencedImage.1.0.0/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

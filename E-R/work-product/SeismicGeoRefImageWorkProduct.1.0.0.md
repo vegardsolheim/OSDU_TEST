@@ -11,6 +11,8 @@ A WorkProduct associating GeoReferencedImage instances with SeismicTraceData.
 * Link to &rarr; [Authoring Schema SeismicGeoRefImageWorkProduct.1.0.0.json](../../Authoring/work-product/SeismicGeoRefImageWorkProduct.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicGeoRefImageWorkProduct.1.0.0.json](../../Generated/work-product/SeismicGeoRefImageWorkProduct.1.0.0.json)
 * Link to &rarr; [Example Record SeismicGeoRefImageWorkProduct.1.0.0.json](../../Examples/work-product/SeismicGeoRefImageWorkProduct.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Geo-References Images](../../Examples/WorkedExamples/GeoReferencedImage.1.0.0/README.md)
+* Link to worked examples in context &rarr; [Topic: WorkProduct versus ActivityTemplate/Activity](../../Examples/WorkedExamples/GeoReferencedImage.1.0.0/work-product/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

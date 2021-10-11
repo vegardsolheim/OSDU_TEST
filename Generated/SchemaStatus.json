@@ -58,9 +58,6 @@
   "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--FileCollection.Generic:1.0.0": "DEVELOPMENT",
-  "osdu:wks:dataset--FileCollection.GeoImage.JPEG:1.0.0": "DEVELOPMENT",
-  "osdu:wks:dataset--FileCollection.GeoImage.PNG:1.0.0": "DEVELOPMENT",
-  "osdu:wks:dataset--FileCollection.GeoImage.TIFF:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--FileCollection.SEGY:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--GenericDataset:1.0.0": "DEVELOPMENT",
@@ -112,6 +109,7 @@
   "osdu:wks:reference-data--FeatureType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--GenericReferenceData:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0": "DEVELOPMENT",
+  "osdu:wks:reference-data--GeoReferencedImageType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--GeologicalFormation:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--HeaderKeyName:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--InterpolationMethod:1.0.0": "DEVELOPMENT",
@@ -232,6 +230,5 @@
   "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": "DEVELOPMENT",
-  "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": "DEVELOPMENT",
-  "schema-namespace:source-context:entity-type:0.0.0": "DEVELOPMENT"
+  "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": "DEVELOPMENT"
 }

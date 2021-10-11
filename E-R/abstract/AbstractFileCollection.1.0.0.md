@@ -43,9 +43,6 @@ The schema fragment representing file collections.
 | Included by | [FileCollection.Bluware.OpenVDS.1.0.0](../dataset/FileCollection.Bluware.OpenVDS.1.0.0.md) | allOf | one |
 | Included by | [FileCollection.Esri.Shape.1.0.0](../dataset/FileCollection.Esri.Shape.1.0.0.md) | allOf | one |
 | Included by | [FileCollection.Generic.1.0.0](../dataset/FileCollection.Generic.1.0.0.md) | allOf | one |
-| Included by | [FileCollection.GeoImage.JPEG.1.0.0](../dataset/FileCollection.GeoImage.JPEG.1.0.0.md) | allOf | one |
-| Included by | [FileCollection.GeoImage.PNG.1.0.0](../dataset/FileCollection.GeoImage.PNG.1.0.0.md) | allOf | one |
-| Included by | [FileCollection.GeoImage.TIFF.1.0.0](../dataset/FileCollection.GeoImage.TIFF.1.0.0.md) | allOf | one |
 | Included by | [FileCollection.SEGY.1.0.0](../dataset/FileCollection.SEGY.1.0.0.md) | allOf | one |
 | Included by | [FileCollection.Slb.OpenZGY.1.0.0](../dataset/FileCollection.Slb.OpenZGY.1.0.0.md) | allOf | one |
  

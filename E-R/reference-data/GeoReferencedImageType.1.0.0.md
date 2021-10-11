@@ -11,6 +11,7 @@ The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain
 * Link to &rarr; [Proposal workbook GeoReferencedImageType.1.0.0.xlsx](../../Proposals/reference-data/GeoReferencedImageType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema GeoReferencedImageType.1.0.0.json](../../Authoring/reference-data/GeoReferencedImageType.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoReferencedImageType.1.0.0.json](../../Generated/reference-data/GeoReferencedImageType.1.0.0.json)
+* Link to &rarr; [Example Record GeoReferencedImageType.1.0.0.json](../../Examples/reference-data/GeoReferencedImageType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -91,6 +92,24 @@ The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for GeoReferencedImageType.1.0.0
+
+* Status: Authoring
+* Governance: FIXED
+
+
+|`id` with prefix `namespace:reference-data--GeoReferencedImageType:`|Name|Description|Code|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|HorizontalApproximateMap|Horizontal Approximate Map|An image, which does not deliver an exact affine transform from pixel to map CRS coordinates, but can be placed at least for one corner point on the map.|HorizontalApproximateMap|OSDU|Workbook Authoring/GeoReferencedImageType.1.0.0.xlsx; commit SHA e9c8ede7.|
+|HorizontalExactMap|Horizontal Exact Map|An image, which is precisely geo-referenced using a bin grid definition (affine transform from pixel to map CRS coordinates).|HorizontalExactMap|OSDU|Workbook Authoring/GeoReferencedImageType.1.0.0.xlsx; commit SHA e9c8ede7.|
+|VerticalColumn|Vertical Column|A vertical image geo-referenced at a map position (no horizontal extent).|VerticalColumn|OSDU|Workbook Authoring/GeoReferencedImageType.1.0.0.xlsx; commit SHA e9c8ede7.|
+|VerticalCurtain|Vertical Curtain|A vertical image, which is geo-referenced by a line segment or a polyline (GeoJSON type &quot;LineString&quot;).|VerticalCurtain|OSDU|Workbook Authoring/GeoReferencedImageType.1.0.0.xlsx; commit SHA e9c8ede7.|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # GeoReferencedImageType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
@@ -99,6 +118,14 @@ The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | ImageTypeID | one |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram GeoReferencedImageType
+ 
+![GeoReferencedImageType.1.0.0](../_diagrams/reference-data/GeoReferencedImageType.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
