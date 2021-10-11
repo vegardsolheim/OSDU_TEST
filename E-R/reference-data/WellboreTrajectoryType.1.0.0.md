@@ -86,13 +86,14 @@ Used to describe the type of wellbore trajectories.
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellboreTrajectoryType:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--WellboreTrajectoryType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|Directional|Directional|A wellbore path that is drilled into the earth and is guided, purposeful, and deliberately steered with greater than 5 degrees deviation is a Directional wellbore. A wellbore path may deviate 5 or more degrees, for example, because of the dip of a drilled formation. If the intention or actual final result was to drill a directional well, this facet value should be used. [PPDM]|Directional|PPDM|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34.|
-|Horizontal|Horizontal|A wellbore path that is drilled into the earth and is guided, purposeful, and deliberately steered at a constant angle or varying angle in the target formation with an angle greater than 80 degrees from vertical. [PPDM]|Horizontal|PPDM|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34.|
-|Vertical|Vertical|	 A wellbore path drilled into the earth with the intent to remain at 0 degrees and does not intentionally exceed an inclination of 5 degrees from vertical at any measured survey point in the wellbore.  Although a Vertical Wellbore may have some natural drift, the target is beneath the well origin and the top and bottom hole are intended to have the same location. A wellbore path may deviate more than 5 degrees, for example, because of the dip of a drilled formation. The intended trajectory of a wellbore may not be part of its permanent record, so the final trajectory should be used in classifying the wellbore.  A Vertical wellbore is often the first or main wellbore in a wellset. [PPDM]|Vertical|PPDM|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34.|
+|Directional|Directional|Directional|A wellbore path that is drilled into the earth and is guided, purposeful, and deliberately steered with greater than 5 degrees deviation is a Directional wellbore. A wellbore path may deviate 5 or more degrees, for example, because of the dip of a drilled formation. If the intention or actual final result was to drill a directional well, this facet value should be used. [PPDM]|PPDM|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34.|
+|Horizontal|Horizontal|Horizontal|A wellbore path that is drilled into the earth and is guided, purposeful, and deliberately steered at a constant angle or varying angle in the target formation with an angle greater than 80 degrees from vertical. [PPDM]|PPDM|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34.|
+|Vertical|Vertical|Vertical|	 A wellbore path drilled into the earth with the intent to remain at 0 degrees and does not intentionally exceed an inclination of 5 degrees from vertical at any measured survey point in the wellbore.  Although a Vertical Wellbore may have some natural drift, the target is beneath the well origin and the top and bottom hole are intended to have the same location. A wellbore path may deviate more than 5 degrees, for example, because of the dip of a drilled formation. The intended trajectory of a wellbore may not be part of its permanent record, so the final trajectory should be used in classifying the wellbore.  A Vertical wellbore is often the first or main wellbore in a wellset. [PPDM]|PPDM|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
@@ -103,7 +104,7 @@ Used to describe the type of wellbore trajectories.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | TrajectoryTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

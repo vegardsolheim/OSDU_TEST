@@ -86,20 +86,21 @@ Used to describe the service the umbilical is designed for (such as "Standard", 
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 10 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TubularUmbilicalServiceType:`|Name|Code|Source|
+|`id` with prefix `namespace:reference-data--TubularUmbilicalServiceType:`|Code|Name|Source|
 |-----|-----|-----|-----|
-|CO2Service|CO2 Service|CO2Service|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
+|CO2Service|CO2Service|CO2 Service|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
 |E1|E1|E1|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
 |E2|E2|E2|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
 |E3|E3|E3|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
 |E4|E4|E4|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
 |E5|E5|E5|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
-|H2SSourService|H2S Sour Service|H2SSourService|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
-|H2SSour|H2S Sour|H2SSour|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
-|SpecialService|Special Service|SpecialService|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
-|StandardService|Standard Service|StandardService|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
+|H2SSourService|H2SSourService|H2S Sour Service|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
+|H2SSour|H2SSour|H2S Sour|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
+|SpecialService|SpecialService|Special Service|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
+|StandardService|StandardService|Standard Service|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|
 
 
  
@@ -110,7 +111,7 @@ Used to describe the service the umbilical is designed for (such as "Standard", 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | ServiceTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

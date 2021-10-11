@@ -58,7 +58,7 @@
         "Name": "Military survey."
       }
     },
-    "RevisionDate": "2020-03-14T00:00:00",
+    "RevisionDate": "2020-03-14T00:00:00+00:00",
     "SourceCRS": {
       "AuthorityCode": {
         "Authority": "EPSG",

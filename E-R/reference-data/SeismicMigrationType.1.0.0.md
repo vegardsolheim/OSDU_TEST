@@ -86,18 +86,19 @@ Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicMigrationType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--SeismicMigrationType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|DepthMig-Kirch|Poststack Depth - Kirchhoff|Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm|DepthMig-Kirch|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
-|DepthMig|Poststack Depth|Imaging with lateral velocity gradients applied to stacked traces|DepthMig|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
-|PSDM-Kirch|Prestack Depth - Kirchhoff|Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm|PSDM-Kirch|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
-|PSDM|Prestack Depth|Imaging with lateral velocity gradients applied to gathers|PSDM|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
-|PSTM-Kirch|Prestack Time - Kirchhoff|Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm|PSTM-Kirch|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
-|PSTM|Prestack Time|Imaging with approximately flat earth assumption applied to gathers|PSTM|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
-|TimeMig-Kirch|Poststack Time - Kirchhoff|Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm|TimeMig-Kirch|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
-|TimeMig|Poststack Time|Imaging with approximately flat earth assumption applied to stacked traces|TimeMig|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
+|DepthMig-Kirch|DepthMig-Kirch|Poststack Depth - Kirchhoff|Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
+|DepthMig|DepthMig|Poststack Depth|Imaging with lateral velocity gradients applied to stacked traces|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
+|PSDM-Kirch|PSDM-Kirch|Prestack Depth - Kirchhoff|Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
+|PSDM|PSDM|Prestack Depth|Imaging with lateral velocity gradients applied to gathers|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
+|PSTM-Kirch|PSTM-Kirch|Prestack Time - Kirchhoff|Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
+|PSTM|PSTM|Prestack Time|Imaging with approximately flat earth assumption applied to gathers|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
+|TimeMig-Kirch|TimeMig-Kirch|Poststack Time - Kirchhoff|Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
+|TimeMig|TimeMig|Poststack Time|Imaging with approximately flat earth assumption applied to stacked traces|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
 
 
  
@@ -108,7 +109,7 @@ Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | SeismicMigrationTypeID | one |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicMigrationTypeID | one |
  

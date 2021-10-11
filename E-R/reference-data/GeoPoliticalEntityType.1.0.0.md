@@ -86,60 +86,61 @@ Used to describe the type of geopolitical entities.
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 50 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--GeoPoliticalEntityType:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--GeoPoliticalEntityType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|Area|Area|Generic Geopolitical Entity type|Area|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|AssociatedState|Associated State|Area governed by a Associated State-like related system|AssociatedState|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|AutonomousCommunity|Autonomous Community|Area governed by a Autonomous Community-like related system|AutonomousCommunity|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Barony|Barony|Area governed by a Barony-like related system|Barony|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Canton|Canton|Area governed by a Canton-like related system|Canton|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|CapitalCity|Capital City|Area governed by a Capital City-like related system|CapitalCity|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|City|City|Area governed by a City-like related system|City|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Community|Community|Area governed by a Community-like related system|Community|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|ConfederatedState|Confederated State|Area governed by a Confederated State-like related system|ConfederatedState|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Constituency|Constituency|Area governed by a Constituency-like related system|Constituency|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Country|Country|Area governed by a Country-like related system|Country|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|County|County|Area governed by a County-like related system|County|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|CrownDependency|Crown Dependency|Area governed by a Crown Dependency-like related system|CrownDependency|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Department|Department|Area governed by a Department-like related system|Department|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|District|District|Area governed by a District-like related system|District|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Division|Division|Area governed by a Division-like related system|Division|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Duchy|Duchy|Area governed by a Duchy-like related system|Duchy|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Empire|Empire|Area governed by a Empire-like related system|Empire|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Entity|Entity|Area governed by a Entity-like related system|Entity|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|FederatedState|Federated state|Area governed by a Federated state-like related system|FederatedState|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Governorate|Governorate|Area governed by a Governorate-like related system|Governorate|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Hundred|Hundred|Area governed by a Hundred-like related system|Hundred|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|IndianReservation|Indian Reservation|Area governed by a Indian Reservation-like related system|IndianReservation|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|InsularArea|Insular Area|Area governed by a Insular Area-like related system|InsularArea|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Kingdom|Kingdom|Area governed by a Kingdom-like related system|Kingdom|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|LicenseBlock|License Block|Area governed by the Licence/Block related terms definition|LicenseBlock|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|LocalCouncil|Local Council|Area governed by a Local Council-like related system|LocalCouncil|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|LocalGovernmentArea|Local Government Area|Area governed by a Local Government Area-like related system|LocalGovernmentArea|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|MetropolitanArea|Metropolitan Area|Area governed by a Metropolitan Area-like related system|MetropolitanArea|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Municipality|Municipality|Area governed by a Municipality-like related system|Municipality|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|NationalRecreationArea|National Recreation Area|Area governed by a National Recreation Area-like related system|NationalRecreationArea|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Oblast|Oblast|Area governed by a Oblast-like related system|Oblast|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Parish|Parish|Area governed by a Parish-like related system|Parish|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Prefecture|Prefecture|Area governed by a Prefecture-like related system|Prefecture|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Principality|Principality|Area governed by a Principality-like related system|Principality|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Province|Province|Area governed by a Province-like related system|Province|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Rancheria|Rancheria|Area governed by a Rancheria-like related system|Rancheria|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|RegionalCounty|Regional County|Area governed by a Regional County-like related system|RegionalCounty|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Region|Region|Area governed by a Region-like related system|Region|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Rural|Rural|Area governed by a Rural-like related system|Rural|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Shire|Shire|Area governed by a Shire-like related system|Shire|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|SovereignState|Sovereign State|Area governed by a Sovereign State-like related system|SovereignState|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|SpecialAdministrativeRegion|Special Administrative Region|Area governed by a Special Administrative Region-like related system|SpecialAdministrativeRegion|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|State|State|Area governed by a State-like related system|State|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Territory|Territory|Area governed by a Territory-like related system|Territory|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Township|Township|Area governed by a Township-like related system|Township|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Town|Town|Area governed by a Town-like related system|Town|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|UrbanArea|Urban area|Area governed by a Urban area-like related system|UrbanArea|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Village|Village|Area governed by a Village-like related system|Village|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Voivodeship|Voivodeship|Area governed by a Voivodeship-like related system|Voivodeship|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Area|Area|Area|Generic Geopolitical Entity type|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|AssociatedState|AssociatedState|Associated State|Area governed by a Associated State-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|AutonomousCommunity|AutonomousCommunity|Autonomous Community|Area governed by a Autonomous Community-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Barony|Barony|Barony|Area governed by a Barony-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Canton|Canton|Canton|Area governed by a Canton-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|CapitalCity|CapitalCity|Capital City|Area governed by a Capital City-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|City|City|City|Area governed by a City-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Community|Community|Community|Area governed by a Community-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|ConfederatedState|ConfederatedState|Confederated State|Area governed by a Confederated State-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Constituency|Constituency|Constituency|Area governed by a Constituency-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Country|Country|Country|Area governed by a Country-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|County|County|County|Area governed by a County-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|CrownDependency|CrownDependency|Crown Dependency|Area governed by a Crown Dependency-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Department|Department|Department|Area governed by a Department-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|District|District|District|Area governed by a District-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Division|Division|Division|Area governed by a Division-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Duchy|Duchy|Duchy|Area governed by a Duchy-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Empire|Empire|Empire|Area governed by a Empire-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Entity|Entity|Entity|Area governed by a Entity-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|FederatedState|FederatedState|Federated state|Area governed by a Federated state-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Governorate|Governorate|Governorate|Area governed by a Governorate-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Hundred|Hundred|Hundred|Area governed by a Hundred-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|IndianReservation|IndianReservation|Indian Reservation|Area governed by a Indian Reservation-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|InsularArea|InsularArea|Insular Area|Area governed by a Insular Area-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Kingdom|Kingdom|Kingdom|Area governed by a Kingdom-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|LicenseBlock|LicenseBlock|License Block|Area governed by the Licence/Block related terms definition|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|LocalCouncil|LocalCouncil|Local Council|Area governed by a Local Council-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|LocalGovernmentArea|LocalGovernmentArea|Local Government Area|Area governed by a Local Government Area-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|MetropolitanArea|MetropolitanArea|Metropolitan Area|Area governed by a Metropolitan Area-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Municipality|Municipality|Municipality|Area governed by a Municipality-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|NationalRecreationArea|NationalRecreationArea|National Recreation Area|Area governed by a National Recreation Area-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Oblast|Oblast|Oblast|Area governed by a Oblast-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Parish|Parish|Parish|Area governed by a Parish-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Prefecture|Prefecture|Prefecture|Area governed by a Prefecture-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Principality|Principality|Principality|Area governed by a Principality-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Province|Province|Province|Area governed by a Province-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Rancheria|Rancheria|Rancheria|Area governed by a Rancheria-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|RegionalCounty|RegionalCounty|Regional County|Area governed by a Regional County-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Region|Region|Region|Area governed by a Region-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Rural|Rural|Rural|Area governed by a Rural-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Shire|Shire|Shire|Area governed by a Shire-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|SovereignState|SovereignState|Sovereign State|Area governed by a Sovereign State-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|SpecialAdministrativeRegion|SpecialAdministrativeRegion|Special Administrative Region|Area governed by a Special Administrative Region-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|State|State|State|Area governed by a State-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Territory|Territory|Territory|Area governed by a Territory-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Township|Township|Township|Area governed by a Township-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Town|Town|Town|Area governed by a Town-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|UrbanArea|UrbanArea|Urban area|Area governed by a Urban area-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Village|Village|Village|Area governed by a Village-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|Voivodeship|Voivodeship|Voivodeship|Area governed by a Voivodeship-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
@@ -151,8 +152,8 @@ Used to describe the type of geopolitical entities.
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractGeoPoliticalContext.1.0.0](../abstract/AbstractGeoPoliticalContext.1.0.0.md) | GeoTypeID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | GeoPoliticalEntityTypeID | one |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

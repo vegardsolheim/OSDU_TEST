@@ -86,15 +86,16 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TectonicSettingType:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--TectonicSettingType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|Compressional|Compressional|Dataset computed within a compressional tectonic context|Compressional|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
-|Extensional|Extensional|Dataset computed within an extensional tectonic context|Extensional|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
-|StrikeSlip|Strike Slip|Dataset computed within a StrikeSlip tectonic context|StrikeSlip|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
-|Transpressional|Transpressional|Dataset computed within a transpressional tectonic context|Transpressional|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
-|Transtensional|Transtensional|Dataset computed within a transtensional tectonic context|Transtensional|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Compressional|Compressional|Compressional|Dataset computed within a compressional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Extensional|Extensional|Extensional|Dataset computed within an extensional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
+|StrikeSlip|StrikeSlip|Strike Slip|Dataset computed within a StrikeSlip tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Transpressional|Transpressional|Transpressional|Dataset computed within a transpressional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Transtensional|Transtensional|Transtensional|Dataset computed within a transtensional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
@@ -105,8 +106,8 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | TectonicSetting | one |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

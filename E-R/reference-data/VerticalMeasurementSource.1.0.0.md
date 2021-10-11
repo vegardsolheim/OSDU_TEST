@@ -87,12 +87,13 @@ Used to describe the type of vertical measurement sources.
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--VerticalMeasurementSource:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--VerticalMeasurementSource:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|DRL|Driller|Measurement was taken by the Drilling company|DRL|Workbook Published/VerticalMeasurementSource.1.0.0.xlsx; commit SHA c1d72417.|
-|LOG|Logger|Measurement was taken by the Logging company|LOG|Workbook Published/VerticalMeasurementSource.1.0.0.xlsx; commit SHA c1d72417.|
+|DRL|DRL|Driller|Measurement was taken by the Drilling company|Workbook Published/VerticalMeasurementSource.1.0.0.xlsx; commit SHA c1d72417.|
+|LOG|LOG|Logger|Measurement was taken by the Logging company|Workbook Published/VerticalMeasurementSource.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
@@ -104,7 +105,7 @@ Used to describe the type of vertical measurement sources.
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalMeasurementSourceID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -137,7 +137,7 @@ A set of picks related to seismic processing geometry which define a surface.  T
 |data.SeismicDomainUOM &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)| |string|optional|Seismic Domain Uom|Unit of measurement for vertical domain|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalDatumOffset| |number|optional|Vertical Datum Offset|Vertical reference datum points are stored in.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.0.md)| |string|optional|Vertical Measurement Type Id|Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ReplacementVelocity| |number|optional|Replacement Velocity|Value used to produce vertical static shifts in data|(No pattern)|(No format)|UOM:velocity|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ReplacementVelocity| |number|optional|Replacement Velocity|Value used to produce vertical static shifts in data|(No pattern)|(No format)|UOM:length per time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SeismicHorizonTypeID &rarr; [SeismicHorizonType](../reference-data/SeismicHorizonType.1.0.0.md)| |string|optional|Seismic Horizon Type Id|e.g. Peak (pk), Trough (tr), Plus to Minus Zero Crossing, Minus to Plus Zero Crossing, Envelope (env), Not Applicable (na)|<code>^[\w\-\.]+:reference-data\-\-SeismicHorizonType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicHorizonType](../reference-data/SeismicHorizonType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GeologicalUnitName| |string|optional|Geological Unit Name|Geological Unit (formation, bioevent, etc.) Name|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GeologicalUnitAgeYear| |string|optional|Geological Unit Age Year|Age of Geologic unit (geochronological).  Number expected but is a string type to be consistent with wellbore marker.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -177,8 +177,8 @@ A set of picks related to seismic processing geometry which define a surface.  T
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -86,14 +86,15 @@ Used to describe the type of spatial parameters.
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SpatialParameterType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--SpatialParameterType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|FederalOffshoreOutline|Federal Offshore Outline|Federal Offshore Outline|FederalOffshoreOutline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|
-|OnshoreOutline|Onshore Outline|Onshore Outline|OnshoreOutline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|FederalOffshoreOutline|FederalOffshoreOutline|Federal Offshore Outline|Federal Offshore Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|OnshoreOutline|OnshoreOutline|Onshore Outline|Onshore Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|
 |Outline|Outline|Outline|Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|
-|StateOffshoreOutline|State Offshore Outline|State Offshore Outline|StateOffshoreOutline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|StateOffshoreOutline|StateOffshoreOutline|State Offshore Outline|State Offshore Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
@@ -105,7 +106,7 @@ Used to describe the type of spatial parameters.
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md) | SpatialParameterTypeID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

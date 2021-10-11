@@ -86,14 +86,15 @@ Purpose or intended use of a work product component, such as Stacking, Depth Mig
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ObjectiveType:`|Name|Code|Source|
+|`id` with prefix `namespace:reference-data--ObjectiveType:`|Code|Name|Source|
 |-----|-----|-----|-----|
-|DepthMigration|Depth Migration|DepthMigration|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|
+|DepthMigration|DepthMigration|Depth Migration|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|
 |Stacking|Stacking|Stacking|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|
-|TimeDepthConversion|Time Depth Conversion|TimeDepthConversion|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|
-|TimeMigration|Time Migration|TimeMigration|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|
+|TimeDepthConversion|TimeDepthConversion|Time Depth Conversion|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|
+|TimeMigration|TimeMigration|Time Migration|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
@@ -104,7 +105,7 @@ Purpose or intended use of a work product component, such as Stacking, Depth Mig
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | ObjectiveType | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

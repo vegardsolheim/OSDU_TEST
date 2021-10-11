@@ -86,14 +86,15 @@ Used to describe the log curve business values.
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--LogCurveBusinessValue:`|Name|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|`id` with prefix `namespace:reference-data--LogCurveBusinessValue:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|
 |-----|-----|-----|-----|-----|-----|-----|
-|High|High|Those Curves that are commonly used for standard petrophysical analyses.|High|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|
-|Low|Low|These are Curves that are used early in the acquisition process and require specialised (usually acquisition) software to handle them.|Low|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|
-|Med|Medium|Those Curves that are direct pre-cursors of the primary (or High value) curves.|Med|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|
-|Undefined|Undefined|Curves that are of little or no interest beyond the acquisition phase.|Undefined|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|
+|High|High|High|Those Curves that are commonly used for standard petrophysical analyses.|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|
+|Low|Low|Low|These are Curves that are used early in the acquisition process and require specialised (usually acquisition) software to handle them.|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|
+|Med|Med|Medium|Those Curves that are direct pre-cursors of the primary (or High value) curves.|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|
+|Undefined|Undefined|Undefined|Curves that are of little or no interest beyond the acquisition phase.|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
@@ -104,7 +105,7 @@ Used to describe the log curve business values.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves[].LogCurveBusinessValueID | many (as array) |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | Curves[].LogCurveBusinessValueID | many (as array) |
  

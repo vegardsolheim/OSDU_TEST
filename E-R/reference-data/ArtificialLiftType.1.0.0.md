@@ -86,16 +86,17 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ArtificialLiftType:`|Name|Description|Code|AttributionAuthority|Source|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|Comment|
+|`id` with prefix `namespace:reference-data--ArtificialLiftType:`|Code|Name|Description|AttributionAuthority|Source|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|Comment|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|BeamPump|Beam Pump|Artificial lift applied with beam (or sucker-rod) pump.|BeamPump|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|Sucker-Rod Pump|None|-|
-|ElectricalSubmersiblePump|Electrical Submersible Pump|Artificial lift applied with an electrical, submersible, pump.|ElectricalSubmersiblePump|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|ESP|{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:|Acronym -&gt; Abbreviation|
-|GasLift|Gas Lift|Artificial lift applied with gas.|GasLift|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|None|None|-|
-|NoArtificialLift|No Artificial Lift|No artificial lift used|NoArtificialLift|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|None|None|-|
-|OtherLiftType|Other Lift Type|Artificial lift applied with an unreferenced method|OtherLiftType|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|None|None|-|
-|ProgressiveCavityPump|Progressive Cavity Pump|Artificial lift applied with a progressive cavity pump|ProgressiveCavityPump|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|PCP|{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:|Acronym -&gt; Abbreviation|
+|BeamPump|BeamPump|Beam Pump|Artificial lift applied with beam (or sucker-rod) pump.|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|Sucker-Rod Pump|None|-|
+|ElectricalSubmersiblePump|ElectricalSubmersiblePump|Electrical Submersible Pump|Artificial lift applied with an electrical, submersible, pump.|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|ESP|{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:|Acronym -&gt; Abbreviation|
+|GasLift|GasLift|Gas Lift|Artificial lift applied with gas.|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|None|None|-|
+|NoArtificialLift|NoArtificialLift|No Artificial Lift|No artificial lift used|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|None|None|-|
+|OtherLiftType|OtherLiftType|Other Lift Type|Artificial lift applied with an unreferenced method|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|None|None|-|
+|ProgressiveCavityPump|ProgressiveCavityPump|Progressive Cavity Pump|Artificial lift applied with a progressive cavity pump|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|PCP|{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:|Acronym -&gt; Abbreviation|
 
 
  
@@ -106,7 +107,7 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | ArtificialLiftTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

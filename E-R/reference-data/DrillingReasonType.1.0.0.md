@@ -86,18 +86,19 @@ Used to describe the type of drilling reasons.
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--DrillingReasonType:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--DrillingReasonType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|DeeperPoolTest|Deeper Pool Test|Exploratory well within known production but deeper than deepest test|DeeperPoolTest|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
-|Development|Development |A wellbore drilled in a zone in an area already proved productive. (POSC definition – Development)|Development|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
-|Extension|Extension|Well to significantly extend partly developed pool|Extension|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
-|NewFieldWildcat|New-field Wildcat|Exploratory well on untested structure|NewFieldWildcat|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
-|NewPoolWildcat|New-pool Wildcat|Exploratory well on tested structure outside known production|NewPoolWildcat|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
-|Service|Service|Well to support production (injection, disposal, observation)|Service|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
-|ShallowerPoolTest|Shallower Pool Test|Exploratory well within known production but shallower than deepest test|ShallowerPoolTest|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
-|StratigraphicTest|Stratigraphic Test |Wellbore drilled to test geology.|StratigraphicTest|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
+|DeeperPoolTest|DeeperPoolTest|Deeper Pool Test|Exploratory well within known production but deeper than deepest test|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
+|Development|Development|Development |A wellbore drilled in a zone in an area already proved productive. (POSC definition – Development)|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
+|Extension|Extension|Extension|Well to significantly extend partly developed pool|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
+|NewFieldWildcat|NewFieldWildcat|New-field Wildcat|Exploratory well on untested structure|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
+|NewPoolWildcat|NewPoolWildcat|New-pool Wildcat|Exploratory well on tested structure outside known production|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
+|Service|Service|Service|Well to support production (injection, disposal, observation)|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
+|ShallowerPoolTest|ShallowerPoolTest|Shallower Pool Test|Exploratory well within known production but shallower than deepest test|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
+|StratigraphicTest|StratigraphicTest|Stratigraphic Test |Wellbore drilled to test geology.|AAPG|Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
@@ -109,7 +110,7 @@ Used to describe the type of drilling reasons.
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractWellboreDrillingReason.1.0.0](../abstract/AbstractWellboreDrillingReason.1.0.0.md) | DrillingReasonTypeID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

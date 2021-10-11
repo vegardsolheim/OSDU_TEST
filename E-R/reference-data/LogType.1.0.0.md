@@ -86,15 +86,16 @@ Used to describe the type of logs.
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--LogType:`|Name|Description|Code|Source|(COMPANY: insert comment)|
+|`id` with prefix `namespace:reference-data--LogType:`|Code|Name|Description|Source|(COMPANY: insert comment)|
 |-----|-----|-----|-----|-----|-----|
-|Composite|Composite|A single log created by splicing together two logs of the same type run at different times in the well; or by splicing two different types of log run at the same time.|Composite|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|-|
-|Corrected|Corrected|A log, which has been environmentally corrected.|Corrected|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|-|
-|Edited|Edited|Logs, which have undergone depth shift, merge and other operations.|Edited|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|-|
-|Interpreted|Interpreted|An interpreted log.|Interpreted|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|Removed the synonymous &quot;Evaluated&quot;.|
-|Raw|Raw|As acquired from Field.|Raw|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Composite|Composite|Composite|A single log created by splicing together two logs of the same type run at different times in the well; or by splicing two different types of log run at the same time.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Corrected|Corrected|Corrected|A log, which has been environmentally corrected.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Edited|Edited|Edited|Logs, which have undergone depth shift, merge and other operations.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|-|
+|Interpreted|Interpreted|Interpreted|An interpreted log.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|Removed the synonymous &quot;Evaluated&quot;.|
+|Raw|Raw|Raw|As acquired from Field.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|-|
 
 
  
@@ -105,7 +106,7 @@ Used to describe the type of logs.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | WellLogTypeID | one |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | WellLogTypeID | one |
  

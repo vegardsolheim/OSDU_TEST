@@ -86,9 +86,10 @@ Specifies the types of components that can be used in a tubular string. These ar
 
 * Status: Published
 * Governance: LOCAL
+* The table below **is truncated** and shows only 100 of total 207 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TubularComponentType:`|Name|Code|Source|
+|`id` with prefix `namespace:reference-data--TubularComponentType:`|Code|Name|Source|
 |-----|-----|-----|-----|
 |Annular%20Safety%20Valve%20Packer|Annular Safety Valve Packer|Annular Safety Valve Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
 |Annulus%20Barrier|Annulus Barrier|Annulus Barrier|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|
@@ -202,7 +203,7 @@ Specifies the types of components that can be used in a tubular string. These ar
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

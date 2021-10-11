@@ -86,15 +86,16 @@ Picking method used for horizons, faults, and other feature types, such as Prima
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicPickingType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--SeismicPickingType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|Autotracked|Autotracked|Seismic picking performed using autotracking method |Autotracked|Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.|
-|InterpolatedSeed|Interpolated Seed|Interpolated Seed used as Seismic picking method |InterpolatedSeed|Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.|
-|Manual|Manual|Manual picking performed for Seismic Picking|Manual|Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.|
-|Mixed|Mixed|Seismic picking method used mixed methods (Primary seed, Interpolated seed, Autotracking or Manual)|Mixed|Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.|
-|PrimarySeed|Primary Seed|Primary Seed used as Seismic picking method |PrimarySeed|Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.|
+|Autotracked|Autotracked|Autotracked|Seismic picking performed using autotracking method |Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.|
+|InterpolatedSeed|InterpolatedSeed|Interpolated Seed|Interpolated Seed used as Seismic picking method |Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.|
+|Manual|Manual|Manual|Manual picking performed for Seismic Picking|Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.|
+|Mixed|Mixed|Mixed|Seismic picking method used mixed methods (Primary seed, Interpolated seed, Autotracking or Manual)|Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.|
+|PrimarySeed|PrimarySeed|Primary Seed|Primary Seed used as Seismic picking method |Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
@@ -105,9 +106,9 @@ Picking method used for horizons, faults, and other feature types, such as Prima
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | SeismicPickingTypeID | one |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | Faults[].SeismicPickingTypeID | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicPickingTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

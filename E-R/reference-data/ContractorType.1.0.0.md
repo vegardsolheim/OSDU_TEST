@@ -86,14 +86,15 @@ The role of a contractor providing services, such as Recording, Line Clearing, P
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ContractorType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--ContractorType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|DataProcessing|Data Processing|Transforms data.|DataProcessing|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|
-|LineClearing|Line Clearing|Prepares onshore swath access.|LineClearing|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|
-|Position|Positioning|Establishes location of surface equipment.|Position|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|
-|Record|Recording|Performs data acquisition.|Record|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|
+|DataProcessing|DataProcessing|Data Processing|Transforms data.|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|
+|LineClearing|LineClearing|Line Clearing|Prepares onshore swath access.|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|
+|Position|Position|Positioning|Establishes location of surface equipment.|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|
+|Record|Record|Recording|Performs data acquisition.|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
@@ -105,7 +106,7 @@ The role of a contractor providing services, such as Recording, Line Clearing, P
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Contractors[].ContractorTypeID | many (as array) |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

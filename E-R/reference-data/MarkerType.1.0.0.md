@@ -86,17 +86,18 @@ Used to describe the type of markers.
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 7 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--MarkerType:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--MarkerType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|BioStratigraphy|Bio Stratigraphy|A bio-stratigraphic marker. Bio-stratigraphy is the branch of stratigraphy which focuses on correlating and assigning relative ages of rock strata by using the fossil assemblages contained within them.|BioStratigraphy|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
-|ChronoStratigraphy|Chrono Stratigraphy|A chrono-stratigraphic marker. Chrono-stratigraphy is the branch of stratigraphy that studies the ages of rock strata in relation to time.|ChronoStratigraphy|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
-|FluidStratigraphy|Fluid Stratigraphy|A fluid stratigraphic marker. Typically identifying a change of pore fluid type.|FluidStratigraphy|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
-|LithoStratigraphy|Litho Stratigraphy|A litho-stratigraphic marker. Litho-stratigraphy is a sub-discipline of stratigraphy, the geological science associated with the study of strata or rock layers.|LithoStratigraphy|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
-|MagnetoStratigraphy|Magneto Stratigraphy|A magneto stratigraphic marker. Magneto-stratigraphy is a geophysical correlation technique used to date sedimentary and volcanic sequences.|MagnetoStratigraphy|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
-|Seismic|Seismic|A seismic marker, typically based on an interpretation of seismic reflection data.|Seismic|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
-|SequenceStratigraphy|Sequence Stratigraphy|A sequence stratigraphic marker. Sequence stratigraphy is a branch of geology that attempts to subdivide and link sedimentary deposits into unconformity bound units on a variety of scales and explain these stratigraphic units in terms of variations in sediment supply and variations in the rate of change in accommodation space.|SequenceStratigraphy|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
+|BioStratigraphy|BioStratigraphy|Bio Stratigraphy|A bio-stratigraphic marker. Bio-stratigraphy is the branch of stratigraphy which focuses on correlating and assigning relative ages of rock strata by using the fossil assemblages contained within them.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
+|ChronoStratigraphy|ChronoStratigraphy|Chrono Stratigraphy|A chrono-stratigraphic marker. Chrono-stratigraphy is the branch of stratigraphy that studies the ages of rock strata in relation to time.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
+|FluidStratigraphy|FluidStratigraphy|Fluid Stratigraphy|A fluid stratigraphic marker. Typically identifying a change of pore fluid type.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
+|LithoStratigraphy|LithoStratigraphy|Litho Stratigraphy|A litho-stratigraphic marker. Litho-stratigraphy is a sub-discipline of stratigraphy, the geological science associated with the study of strata or rock layers.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
+|MagnetoStratigraphy|MagnetoStratigraphy|Magneto Stratigraphy|A magneto stratigraphic marker. Magneto-stratigraphy is a geophysical correlation technique used to date sedimentary and volcanic sequences.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
+|Seismic|Seismic|Seismic|A seismic marker, typically based on an interpretation of seismic reflection data.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
+|SequenceStratigraphy|SequenceStratigraphy|Sequence Stratigraphy|A sequence stratigraphic marker. Sequence stratigraphy is a branch of geology that attempts to subdivide and link sedimentary deposits into unconformity bound units on a variety of scales and explain these stratigraphic units in terms of variations in sediment supply and variations in the rate of change in accommodation space.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
@@ -107,7 +108,7 @@ Used to describe the type of markers.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | Markers[].MarkerTypeID | many (as array) |
 | Referred to by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | Markers[].MarkerTypeID | many (as array) |
  

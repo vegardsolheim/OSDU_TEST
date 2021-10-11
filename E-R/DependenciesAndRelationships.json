@@ -1083,6 +1083,29 @@
       }
     ]
   },
+  "AbstractSpatialReference.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractSpatialReference",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractSpatialReference:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "CoordinateReferenceSystemID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalCoordinateReferenceSystemID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractSystemProperties.1.0.0": {
     "dependencies": [
       "AbstractAccessControlList.1.0.0",
@@ -1811,66 +1834,6 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      }
-    ]
-  },
-  "Collection.1.0.0": {
-    "dependencies": [
-      "AbstractMaster.1.0.0"
-    ],
-    "entity_name": "Collection",
-    "group": "master-data",
-    "inherited_from": [],
-    "kind": "osdu:wks:master-data--Collection:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "MemberIDs[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "MemberIDs[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "MemberIDs[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "MemberIDs[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "work-product",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "PurposeID",
-        "targetEntity": "CollectionPurpose",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ParentCollectionID",
-        "targetEntity": "Collection",
-        "targetGroup": "master-data",
-        "type": "relation"
       }
     ]
   },
@@ -2735,6 +2698,41 @@
       }
     ]
   },
+  "File.GeoJSON.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractFile.1.0.0"
+    ],
+    "entity_name": "File.GeoJSON",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.0",
+        "name": "File"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.GeoJSON:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "File.WITSML.1.0.0": {
     "dependencies": [
       "AbstractDataset.1.0.0",
@@ -2800,6 +2798,49 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "FileCollection.Esri.Shape.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractFileCollection.1.0.0",
+      "AbstractSpatialReference.1.0.0"
+    ],
+    "entity_name": "FileCollection.Esri.Shape",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.0",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SpatialReference",
+        "targetEntity": "AbstractSpatialReference.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -4293,6 +4334,79 @@
         "name": "DefaultUnitOfMeasureID",
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "PersistedCollection.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
+    ],
+    "entity_name": "PersistedCollection",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--PersistedCollection:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "MemberIDs[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "MemberIDs[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "MemberIDs[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "MemberIDs[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PurposeID",
+        "targetEntity": "CollectionPurpose",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentCollectionID",
+        "targetEntity": "PersistedCollection",
+        "targetGroup": "work-product-component",
         "type": "relation"
       }
     ]

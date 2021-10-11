@@ -87,13 +87,14 @@ Used to describe the vertical measurement paths.
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--VerticalMeasurementPath:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--VerticalMeasurementPath:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|ELEV|Elevation|Measurement is in the positive vertical direction and therefore represents an elevation|ELEV|Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA c1d72417.|
-|MD|Measured Depth|Measurement follows the route taken by the channel being measured and therefore represents the distance travelled|MD|Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA c1d72417.|
-|TVD|True Vertical Depth|Measurement is in the negative vertical direction and therefore represents a depth, measured from an equivalent point at the reference data directly in line vertically with the measurement location at depth.|TVD|Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA c1d72417.|
+|ELEV|ELEV|Elevation|Measurement is in the positive vertical direction and therefore represents an elevation|Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA c1d72417.|
+|MD|MD|Measured Depth|Measurement follows the route taken by the channel being measured and therefore represents the distance travelled|Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA c1d72417.|
+|TVD|TVD|True Vertical Depth|Measurement is in the negative vertical direction and therefore represents a depth, measured from an equivalent point at the reference data directly in line vertically with the measurement location at depth.|Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
@@ -105,7 +106,7 @@ Used to describe the vertical measurement paths.
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalMeasurementPathID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

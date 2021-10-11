@@ -86,13 +86,14 @@ Activity responsible for creating node list such as Acquisition, Processing, Vel
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicBinGridType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--SeismicBinGridType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|Acq|Acquisition|Created based on nominal acquisition design.|Acq|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|
-|Proc|Processing|Created by data processing activity.|Proc|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|
-|Vel|Velocity|Created from velocity modeling.|Vel|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|
+|Acq|Acq|Acquisition|Created based on nominal acquisition design.|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|
+|Proc|Proc|Processing|Created by data processing activity.|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|
+|Vel|Vel|Velocity|Created from velocity modeling.|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|
 
 
  
@@ -104,7 +105,7 @@ Activity responsible for creating node list such as Acquisition, Processing, Vel
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractBinGrid.1.0.0](../abstract/AbstractBinGrid.1.0.0.md) | BinGridTypeID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

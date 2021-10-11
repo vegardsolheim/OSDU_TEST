@@ -86,14 +86,15 @@ The record's license state. Typical values are: "Proprietary", "Licensed", "Unli
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--LicenseState:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--LicenseState:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|Licensed|Licensed|The data usage is under control of a license agreement (owned by other)|Licensed|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|
-|Open|Open|The data is under control of an open licensing|Open|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|
-|Proprietary|Proprietary|The data is owned by the company|Proprietary|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|
-|Unlicensed|Unlicensed|The data is public - without any license usage right that apply|Unlicensed|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|
+|Licensed|Licensed|Licensed|The data usage is under control of a license agreement (owned by other)|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|
+|Open|Open|Open|The data is under control of an open licensing|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|
+|Proprietary|Proprietary|Proprietary|The data is owned by the company|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|
+|Unlicensed|Unlicensed|Unlicensed|The data is public - without any license usage right that apply|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
@@ -104,7 +105,7 @@ The record's license state. Typical values are: "Proprietary", "Licensed", "Unli
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

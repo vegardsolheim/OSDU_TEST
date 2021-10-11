@@ -86,13 +86,14 @@ The type of topology used to represent the discrete velocity observations, such 
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PropertyFieldRepresentationType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--PropertyFieldRepresentationType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|Grid|Grid|Regularized set of nodes positioned with constant spacing along every cartesian axis.|Grid|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|
-|Mesh|Mesh|Irregular cloud of discrete velocity nodes.|Mesh|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|
-|Profile|Profile|Velocities specified at set of spatial locations and velocities vertically below this may be irregularly spaced, and different from each location.|Profile|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|
+|Grid|Grid|Grid|Regularized set of nodes positioned with constant spacing along every cartesian axis.|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|
+|Mesh|Mesh|Mesh|Irregular cloud of discrete velocity nodes.|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|
+|Profile|Profile|Profile|Velocities specified at set of spatial locations and velocities vertically below this may be irregularly spaced, and different from each location.|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|
 
 
  
@@ -103,7 +104,7 @@ The type of topology used to represent the discrete velocity observations, such 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | PropertyFieldRepresentationType | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

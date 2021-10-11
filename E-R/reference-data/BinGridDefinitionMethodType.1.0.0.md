@@ -86,12 +86,13 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
 
 * Status: Published
 * Governance: FIXED
+* The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--BinGridDefinitionMethodType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--BinGridDefinitionMethodType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|4Corner|4 Corner Points|Grid defined in metadata by ABCD properties.|4Corner|Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.|
-|P6|P6|Grid defined in metadata by SEG P6 properties.|P6|Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.|
+|4Corner|4Corner|4 Corner Points|Grid defined in metadata by ABCD properties.|Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.|
+|P6|P6|P6|Grid defined in metadata by SEG P6 properties.|Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.|
 
 
  
@@ -103,7 +104,7 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractBinGrid.1.0.0](../abstract/AbstractBinGrid.1.0.0.md) | BinGridDefinitionMethodTypeID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

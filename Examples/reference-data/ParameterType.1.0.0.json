@@ -29,7 +29,19 @@
   "ancestry": {
     "parents": []
   },
-  "meta": [],
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "ParameterTypeDefaultValueQuantity",
+        "ParameterTypeMaximumValueQuantity",
+        "ParameterTypeMinimumValueQuantity"
+      ]
+    }
+  ],
   "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
@@ -57,7 +69,7 @@
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
-    "QuantityTypeID": "namespace:reference-data--UnitQuantity:1:",
+    "QuantityTypeID": "namespace:reference-data--UnitQuantity:API%20neutron:",
     "DefaultUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
     "ParameterTypeDefaultValueQuantity": 12345.6,
     "ParameterTypeDefaultValueText": "Example ParameterTypeDefaultValueText",

@@ -86,12 +86,13 @@ Direction or orientation associated with the velocity model such as vertical, di
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--VelocityDirectionType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--VelocityDirectionType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|DipAzimuth|Dip-Azimuth|The velocity follows the Dip-Azimuth direction|DipAzimuth|Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34.|
-|Vertical|Vertical|The velocity follows the vertical direction|Vertical|Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34.|
+|DipAzimuth|DipAzimuth|Dip-Azimuth|The velocity follows the Dip-Azimuth direction|Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34.|
+|Vertical|Vertical|Vertical|The velocity follows the vertical direction|Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
@@ -102,7 +103,7 @@ Direction or orientation associated with the velocity model such as vertical, di
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | VelocityDirectionType | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

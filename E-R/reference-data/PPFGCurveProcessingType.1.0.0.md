@@ -86,18 +86,19 @@ Describes the level of processing each PPFG curve went through
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PPFGCurveProcessingType:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--PPFGCurveProcessingType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|Calibrated|Calibrated|Applies to PPFG Dataset that has been calibrated|Calibrated|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
-|Corrected|Corrected|Applies to PPFG Dataset that has been corrected|Corrected|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
-|Filtered|Filtered|Applies to PPFG Dataset that has been filtered|Filtered|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
-|Interpolated|Interpolated|Applies to PPFG Dataset that has been interpolated|Interpolated|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
-|Interpreted|Interpreted|Applies to PPFG Dataset that has been interpreted|Interpreted|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
-|Normalized|Normalized|Applies to PPFG Dataset that has been normalized|Normalized|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
-|Smoothed|Smoothed|Applies to PPFG Dataset that has been smoothed|Smoothed|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
-|Transformed|Transformed|Applies to PPFG Dataset that has been transformed|Transformed|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Calibrated|Calibrated|Calibrated|Applies to PPFG Dataset that has been calibrated|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Corrected|Corrected|Corrected|Applies to PPFG Dataset that has been corrected|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Filtered|Filtered|Filtered|Applies to PPFG Dataset that has been filtered|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Interpolated|Interpolated|Interpolated|Applies to PPFG Dataset that has been interpolated|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Interpreted|Interpreted|Interpreted|Applies to PPFG Dataset that has been interpreted|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Normalized|Normalized|Normalized|Applies to PPFG Dataset that has been normalized|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Smoothed|Smoothed|Smoothed|Applies to PPFG Dataset that has been smoothed|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Transformed|Transformed|Transformed|Applies to PPFG Dataset that has been transformed|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
@@ -108,8 +109,8 @@ Describes the level of processing each PPFG curve went through
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveDataProcessingTypeIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

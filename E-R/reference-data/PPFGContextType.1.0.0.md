@@ -86,18 +86,19 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PPFGContextType:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--PPFGContextType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|BasinModel|Basin Model|Dataset resulting from a general basin modeling|BasinModel|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
-|Estimated|Estimated|Dataset built as an estimation from other datasource|Estimated|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
-|Inferred|Inferred|Dataset deducted from a parent data|Inferred|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
-|InterpretationPostDrill|Interpretation- PostDrill|Dataset resulting from a PostDrill Interpretation|InterpretationPostDrill|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
-|InterpretationPreDrill|Interpretation- PreDrill|Dataset resulting from a PreDrill Interpretation|InterpretationPreDrill|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
-|Measured|Measured|Dataset resulting from raw measurement on site|Measured|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
-|RealTime|RealTime|Raw dataset resulting from a real time acquisition|RealTime|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
-|Transform|Transform|Dataset resulting from a transformation|Transform|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
+|BasinModel|BasinModel|Basin Model|Dataset resulting from a general basin modeling|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
+|Estimated|Estimated|Estimated|Dataset built as an estimation from other datasource|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
+|Inferred|Inferred|Inferred|Dataset deducted from a parent data|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
+|InterpretationPostDrill|InterpretationPostDrill|Interpretation- PostDrill|Dataset resulting from a PostDrill Interpretation|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
+|InterpretationPreDrill|InterpretationPreDrill|Interpretation- PreDrill|Dataset resulting from a PreDrill Interpretation|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
+|Measured|Measured|Measured|Dataset resulting from raw measurement on site|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
+|RealTime|RealTime|RealTime|Raw dataset resulting from a real time acquisition|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
+|Transform|Transform|Transform|Dataset resulting from a transformation|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
@@ -108,8 +109,8 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | ContextTypeID | one |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

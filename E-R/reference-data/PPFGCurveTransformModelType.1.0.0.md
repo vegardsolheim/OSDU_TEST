@@ -86,18 +86,19 @@ Name of the empirical calibrated model used for pressure calculation from a petr
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PPFGCurveTransformModelType:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--PPFGCurveTransformModelType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|ApparentPoissonsRatio|Apparent Poisson&#x27;s Ratio|PPFG curve computed based on an apparent Poisson&#x27;s Ratio calibrated model |ApparentPoissonsRatio|OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
-|Bowers|Bowers|PPFG curve computed based on a Bowers calibrated model |Bowers|OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
-|Diagenetic|Diagenetic|PPFG curve computed based on a Diagenetic calibrated model |Diagenetic|OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
-|EatonDaines|Eaton-Daines|PPFG curve computed based on an Eaton-Daines calibrated model |EatonDaines|OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
-|Eaton|Eaton|PPFG curve computed based on an Eaton calibrated model |Eaton|OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
-|EquivalentDepth|Equivalent Depth|PPFG curve computed based on an &quot;Equivalent Depth&quot; calibrated model |EquivalentDepth|OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
-|K0|K0|PPFG curve computed based on a K0 calibrated model |K0|OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
-|StressPath|Stress Path|PPFG curve computed based on a &quot;Stress Path&quot; calibrated model |StressPath|OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
+|ApparentPoissonsRatio|ApparentPoissonsRatio|Apparent Poisson&#x27;s Ratio|PPFG curve computed based on an apparent Poisson&#x27;s Ratio calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
+|Bowers|Bowers|Bowers|PPFG curve computed based on a Bowers calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
+|Diagenetic|Diagenetic|Diagenetic|PPFG curve computed based on a Diagenetic calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
+|EatonDaines|EatonDaines|Eaton-Daines|PPFG curve computed based on an Eaton-Daines calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
+|Eaton|Eaton|Eaton|PPFG curve computed based on an Eaton calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
+|EquivalentDepth|EquivalentDepth|Equivalent Depth|PPFG curve computed based on an &quot;Equivalent Depth&quot; calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
+|K0|K0|K0|PPFG curve computed based on a K0 calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
+|StressPath|StressPath|Stress Path|PPFG curve computed based on a &quot;Stress Path&quot; calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
@@ -108,8 +109,8 @@ Name of the empirical calibrated model used for pressure calculation from a petr
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveTransformModelTypeID | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

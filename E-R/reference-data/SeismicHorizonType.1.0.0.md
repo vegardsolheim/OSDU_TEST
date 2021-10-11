@@ -86,15 +86,16 @@ Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plu
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicHorizonType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--SeismicHorizonType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|Env|Envelope|Picked on peak of energy envelope.|Env|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|
-|Peak|Peak|Picked on local maximum.|Peak|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|
-|Trough|Trough|Picked on local minimum.|Trough|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|
-|ZeroDown|Plus to Minus Zero Crossing|Picked on zero crossing, high to low.|ZeroDown|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|
-|ZeroUp|Minus to Plus Zero Crossing|Picked on zero crossing, low to high.|ZeroUp|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|
+|Env|Env|Envelope|Picked on peak of energy envelope.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|
+|Peak|Peak|Peak|Picked on local maximum.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|
+|Trough|Trough|Trough|Picked on local minimum.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|
+|ZeroDown|ZeroDown|Plus to Minus Zero Crossing|Picked on zero crossing, high to low.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|
+|ZeroUp|ZeroUp|Minus to Plus Zero Crossing|Picked on zero crossing, low to high.|Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.|
 
 
  
@@ -105,7 +106,7 @@ Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plu
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicHorizonTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

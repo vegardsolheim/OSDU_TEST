@@ -20,6 +20,10 @@ package "AbstractWellboreDrillingReason.1.0.0 Entity" <<rectangle>>
 {
 abstract class "AbstractWellboreDrillingReason" <<abstract>>
    note top of "AbstractWellboreDrillingReason" : Class evaluated\nin this E-R diagram
+   class "DrillingReasonType" <<reference-data>>
+   "AbstractWellboreDrillingReason" --> "1" "DrillingReasonType" : "DrillingReasonTypeID"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "DrillingReasonType" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

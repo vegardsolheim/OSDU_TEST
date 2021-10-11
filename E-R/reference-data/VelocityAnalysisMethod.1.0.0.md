@@ -86,12 +86,13 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--VelocityAnalysisMethod:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--VelocityAnalysisMethod:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|NMO|NMO|Indicates that the velocity analysis method uses NMO (Normal Moveout)|NMO|Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34.|
-|Tomography|Tomography|Indicates that the velocity analysis method uses Tomography|Tomography|Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34.|
+|NMO|NMO|NMO|Indicates that the velocity analysis method uses NMO (Normal Moveout)|Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34.|
+|Tomography|Tomography|Tomography|Indicates that the velocity analysis method uses Tomography|Workbook Published/VelocityAnalysisMethod.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
@@ -102,7 +103,7 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | VelocityAnalysisMethodID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

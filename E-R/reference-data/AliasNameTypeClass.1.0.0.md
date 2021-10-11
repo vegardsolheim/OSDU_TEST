@@ -6,8 +6,8 @@
 # AliasNameTypeClass 
 Used to describe the type of alias name types. AliasNameTypeClass is intended to be used to categorize alias name types by their general purpose, with values like "Standard Identifier", "System Identifier", and "Moniker". Combined with the AliasNameType, and DefinitionOrganisation one can define a complete context for a particular identifier or name. For example, a standard identifier of type Regulatory ID, from API, is the US standards regulatory ID; a standard identifier of type company ID, from BigOil, is BigOil's Standard ID; System Identifiers would be particular to systems of record, or other systems, and Monikers, things like display names, plot labels, etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AliasNameTypeClass:1.0.0`
-* Governance Authorities: None
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema AliasNameTypeClass.1.0.0.json](../../Authoring/reference-data/AliasNameTypeClass.1.0.0.json)
 * Link to &rarr; [Generated Schema AliasNameTypeClass.1.0.0.json](../../Generated/reference-data/AliasNameTypeClass.1.0.0.json)
 * Link to &rarr; [Example Record AliasNameTypeClass.1.0.0.json](../../Examples/reference-data/AliasNameTypeClass.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -85,16 +85,17 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 # Reference Values for AliasNameTypeClass.1.0.0
 
 * Status: Published
-* Governance: LOCAL
+* Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--AliasNameTypeClass:`|Name|ID|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--AliasNameTypeClass:`|Code|Name|ID|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|-----|
-|Abbreviation|Abbreviation|Abbreviation|A shortened form of a word or phrase.|Abbreviation|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
-|Acronym|Acronym|Acronym|An abbreviation formed from the initial letters of the full name and pronounced as a word.|Acronym|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
-|Moniker|Moniker|Moniker|A nickname or an informal label, often drawing attention to a particular attribute.|Moniker|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
-|StandardIdentifier|Standard Identifier|StandardIdentifier|General purpose type for standard identifier.|StandardIdentifier|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
-|SystemIdentifier|System Identifier|SystemIdentifier|General purpose type for System Identifier.|SystemIdentifier|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
+|Abbreviation|Abbreviation|Abbreviation|Abbreviation|A shortened form of a word or phrase.|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
+|Acronym|Acronym|Acronym|Acronym|An abbreviation formed from the initial letters of the full name and pronounced as a word.|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
+|Moniker|Moniker|Moniker|Moniker|A nickname or an informal label, often drawing attention to a particular attribute.|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
+|StandardIdentifier|StandardIdentifier|Standard Identifier|StandardIdentifier|General purpose type for standard identifier.|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
+|SystemIdentifier|SystemIdentifier|System Identifier|SystemIdentifier|General purpose type for System Identifier.|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
 
 
  
@@ -106,7 +107,7 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AliasNameType.1.0.0](AliasNameType.1.0.0.md) | AliasNameTypeClassID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

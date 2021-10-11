@@ -86,31 +86,32 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 21 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PPFGCurveMainFamily:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--PPFGCurveMainFamily:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|CompactionTrendline|Compaction Trendline|Curve describing The Normal Compaction Trend Line eg the sonic and resistivity values if the pore pressure were normal |CompactionTrendline|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|EffectiveStressGradient|Effective Stress Gradient|Curve describing an Effective Stress test Gradient|EffectiveStressGradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|EffectiveStress|Effective Stress|Curve describing an Effective Stress test|EffectiveStress|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|FormationPressureGradient|Formation Pressure Gradient|Curve describing the values from a Formation Pressure Gradient|FormationPressureGradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|FormationPressure|Formation Pressure|Curve describing the values from a Formation Pressure Analysis|FormationPressure|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|FracturePressureGradient|Fracture Pressure Gradient|Curve describing the values from a Fracture Pressure Gradient|FracturePressureGradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|FracturePressure|Fracture Pressure|Curve describing the values from a Fracture Pressure Analysis|FracturePressure|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|Geomechnanics|Geomechnanics|Curve describing the value from a Geomechanical answer analysis|Geomechnanics|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|MPD|MPD |Curve displaying the Managed Pressure Drilling|MPD|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|Margin|Margin|Curve describing the margin used for the PPFG Study|Margin|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|OverpressureGradient|Overpressure Gradient|Curve from an Overpressure Gradient|OverpressureGradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|Overpressure|Overpressure|Curve from an Overpressure analysis|Overpressure|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|PorePressureGradient|Pore Pressure Gradient|Curve describing the values from a Pore Pressure Gradient|PorePressureGradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|PorePressure|Pore Pressure|Curve describing the values from a Pore Pressure Analysis|PorePressure|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|Reference|Reference |Reference curve|Reference|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|SedimentationRate|Sedimentation Rate|Curve describing the sedimentation rate|SedimentationRate|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|StressGradient|Stress Gradient|Curve describing a Stress test Gradient|StressGradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|Stress|Stress|Curve describing a Stress test|Stress|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|Temperature|Temperature|Temperature values curve|Temperature|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|TransformModelParameter|Transform Model Parameter|Curve describing the Transform Model applied to the data|TransformModelParameter|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|Window|Window|Curve describing the Window of PPFG calculation|Window|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|CompactionTrendline|CompactionTrendline|Compaction Trendline|Curve describing The Normal Compaction Trend Line eg the sonic and resistivity values if the pore pressure were normal |OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|EffectiveStressGradient|EffectiveStressGradient|Effective Stress Gradient|Curve describing an Effective Stress test Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|EffectiveStress|EffectiveStress|Effective Stress|Curve describing an Effective Stress test|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FormationPressureGradient|FormationPressureGradient|Formation Pressure Gradient|Curve describing the values from a Formation Pressure Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FormationPressure|FormationPressure|Formation Pressure|Curve describing the values from a Formation Pressure Analysis|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FracturePressureGradient|FracturePressureGradient|Fracture Pressure Gradient|Curve describing the values from a Fracture Pressure Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FracturePressure|FracturePressure|Fracture Pressure|Curve describing the values from a Fracture Pressure Analysis|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|Geomechnanics|Geomechnanics|Geomechnanics|Curve describing the value from a Geomechanical answer analysis|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|MPD|MPD|MPD |Curve displaying the Managed Pressure Drilling|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|Margin|Margin|Margin|Curve describing the margin used for the PPFG Study|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|OverpressureGradient|OverpressureGradient|Overpressure Gradient|Curve from an Overpressure Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|Overpressure|Overpressure|Overpressure|Curve from an Overpressure analysis|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureGradient|PorePressureGradient|Pore Pressure Gradient|Curve describing the values from a Pore Pressure Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressure|PorePressure|Pore Pressure|Curve describing the values from a Pore Pressure Analysis|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|Reference|Reference|Reference |Reference curve|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|SedimentationRate|SedimentationRate|Sedimentation Rate|Curve describing the sedimentation rate|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|StressGradient|StressGradient|Stress Gradient|Curve describing a Stress test Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|Stress|Stress|Stress|Curve describing a Stress test|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|Temperature|Temperature|Temperature|Temperature values curve|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|TransformModelParameter|TransformModelParameter|Transform Model Parameter|Curve describing the Transform Model applied to the data|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|Window|Window|Window|Curve describing the Window of PPFG calculation|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
@@ -121,8 +122,8 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveMainFamilyID | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

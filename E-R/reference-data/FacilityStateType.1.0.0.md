@@ -86,15 +86,16 @@ A general classification of the functional capability of a constructed object at
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FacilityStateType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|`id` with prefix `namespace:reference-data--FacilityStateType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|
 |-----|-----|-----|-----|-----|-----|-----|
-|Closed|Closed|The phase of the Life Cycle when the well [or facility] is permanently incapable of performing any Role.|Closed|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
-|Closing|Closing|The set of activities of the Life Cycle to make the well or [other facility] permanently incapable of any Role.|Closing|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
-|Constructing|Constructing|The approved activities of the Life Cycle prior to operation.|Constructing|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
-|Operating|Operating|The activities of the Life Cycle while the well [or facility] is capable of performing its intended Role. It includes periods where it is temporarily shut in [not active.]|Operating|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
-|Planning|Planning|All the activities of the Life Cycle before construction has commenced. It includes designing a well [or other facility] and obtaining management and regulatory approvals.|Planning|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
+|Closed|Closed|Closed|The phase of the Life Cycle when the well [or facility] is permanently incapable of performing any Role.|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
+|Closing|Closing|Closing|The set of activities of the Life Cycle to make the well or [other facility] permanently incapable of any Role.|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
+|Constructing|Constructing|Constructing|The approved activities of the Life Cycle prior to operation.|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
+|Operating|Operating|Operating|The activities of the Life Cycle while the well [or facility] is capable of performing its intended Role. It includes periods where it is temporarily shut in [not active.]|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
+|Planning|Planning|Planning|All the activities of the Life Cycle before construction has commenced. It includes designing a well [or other facility] and obtaining management and regulatory approvals.|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
@@ -106,7 +107,7 @@ A general classification of the functional capability of a constructed object at
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractFacilityState.1.0.0](../abstract/AbstractFacilityState.1.0.0.md) | FacilityStateTypeID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

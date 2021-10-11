@@ -86,17 +86,18 @@ Describes what main process or workflow manipulated the data before arriving at 
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 7 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicProcessingStageType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--SeismicProcessingStageType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|Field|Field|Indicates that the Seismic processing is at the Field stage|Field|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
-|Inversion|Inversion|Indicates that the Seismic processing is at the Inversion stage|Inversion|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
-|Migration|Migration|Indicates that the Seismic processing is at the Migration stage|Migration|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
-|ModelingResult|Modeling Result|Indicates that the Seismic processing is at the Modeling Result stage|ModelingResult|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
-|PhaseRotation|Phase Rotation|Indicates that the Seismic processing is at the Phase Rotation stage|PhaseRotation|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
-|Stack|Stack|Indicates that the Seismic processing is at the Stack stage|Stack|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
-|SyntheticModel|Synthetic Model|Indicates that the Seismic processing is at the Synthetic modeling stage|SyntheticModel|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
+|Field|Field|Field|Indicates that the Seismic processing is at the Field stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
+|Inversion|Inversion|Inversion|Indicates that the Seismic processing is at the Inversion stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
+|Migration|Migration|Migration|Indicates that the Seismic processing is at the Migration stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
+|ModelingResult|ModelingResult|Modeling Result|Indicates that the Seismic processing is at the Modeling Result stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
+|PhaseRotation|PhaseRotation|Phase Rotation|Indicates that the Seismic processing is at the Phase Rotation stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
+|Stack|Stack|Stack|Indicates that the Seismic processing is at the Stack stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
+|SyntheticModel|SyntheticModel|Synthetic Model|Indicates that the Seismic processing is at the Synthetic modeling stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
@@ -107,7 +108,7 @@ Describes what main process or workflow manipulated the data before arriving at 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | SeismicProcessingStageTypeID | one |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicProcessingStageTypeID | one |
  

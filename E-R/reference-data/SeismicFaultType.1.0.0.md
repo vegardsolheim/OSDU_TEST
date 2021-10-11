@@ -86,14 +86,15 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicFaultType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--SeismicFaultType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|Normal|Normal|Dip-slip fault with hanging wall moving down relative to foot wall.|Normal|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|
-|Reverse|Reverse|High angle dip-slip fault with hanging wall moving up relative to footwall.|Reverse|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|
-|Strikeslip|Strike-slip|Fault with lateral slip.|Strikeslip|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|
-|Thrust|Thrust|Low angle dip-slip fault with hanging wall moving up relative to footwall.|Thrust|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|
+|Normal|Normal|Normal|Dip-slip fault with hanging wall moving down relative to foot wall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|
+|Reverse|Reverse|Reverse|High angle dip-slip fault with hanging wall moving up relative to footwall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|
+|Strikeslip|Strikeslip|Strike-slip|Fault with lateral slip.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|
+|Thrust|Thrust|Thrust|Low angle dip-slip fault with hanging wall moving up relative to footwall.|Workbook Published/SeismicFaultType.1.0.0.xlsx; commit SHA 8a70fc32.|
 
 
  
@@ -104,8 +105,8 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | Faults[].SeismicFaultTypeID | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -86,9 +86,10 @@ Used to describe the string classes.
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 7 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--StringClass:`|Name|Code|Source|
+|`id` with prefix `namespace:reference-data--StringClass:`|Code|Name|Source|
 |-----|-----|-----|-----|
 |Conductor|Conductor|Conductor|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|
 |Drilling|Drilling|Drilling|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|
@@ -107,7 +108,7 @@ Used to describe the string classes.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | StringClassID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

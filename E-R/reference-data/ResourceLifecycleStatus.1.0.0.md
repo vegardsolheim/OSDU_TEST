@@ -86,14 +86,15 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 
 * Status: Published
 * Governance: FIXED
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ResourceLifecycleStatus:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--ResourceLifecycleStatus:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|ACCEPTED|ACCEPTED|When the ingestion process has completed successfully.|ACCEPTED|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|
-|LOADING|LOADING|When the ingestion process received a request to create a resource.|LOADING|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|
-|RECIEVED|RECIEVED|After RECEIVED, the resource records are created and the content file is placed into storage. |RECIEVED|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|
-|RESCINDED|RESCINDED|When a resource is logically deleted from the data platform.  This means that the data, metadata, and content file(s) should not be used. |RESCINDED|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|
+|ACCEPTED|ACCEPTED|ACCEPTED|When the ingestion process has completed successfully.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|
+|LOADING|LOADING|LOADING|When the ingestion process received a request to create a resource.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|
+|RECIEVED|RECIEVED|RECIEVED|After RECEIVED, the resource records are created and the content file is placed into storage. |OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|
+|RESCINDED|RESCINDED|RESCINDED|When a resource is logically deleted from the data platform.  This means that the data, metadata, and content file(s) should not be used. |OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
@@ -105,7 +106,7 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) | ResourceLifecycleStatus | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

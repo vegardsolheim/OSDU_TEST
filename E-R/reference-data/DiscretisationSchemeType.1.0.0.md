@@ -86,13 +86,14 @@ Describes geometrically where in a discretised cell representation of a velocity
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--DiscretisationSchemeType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--DiscretisationSchemeType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|Average|Average|Average Based Discretisation Scheme|Average|Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34.|
-|Center|Center|Center Discretisation Scheme|Center|Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34.|
-|Vertex|Vertex|Vertex-Centered Discretisation Schema|Vertex|Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34.|
+|Average|Average|Average|Average Based Discretisation Scheme|Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34.|
+|Center|Center|Center|Center Discretisation Scheme|Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34.|
+|Vertex|Vertex|Vertex|Vertex-Centered Discretisation Schema|Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
@@ -103,7 +104,7 @@ Describes geometrically where in a discretised cell representation of a velocity
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | DiscretisationSchemeType | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
