@@ -86,12 +86,13 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
 
 * Status: Published
 * Governance: FIXED
+* The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--BinGridDefinitionMethodType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--BinGridDefinitionMethodType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|4Corner|4 Corner Points|Grid defined in metadata by ABCD properties.|4Corner|Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.|
-|P6|P6|Grid defined in metadata by SEG P6 properties.|P6|Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.|
+|4Corner|4Corner|4 Corner Points|Grid defined in metadata by ABCD properties.|Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.|
+|P6|P6|P6|Grid defined in metadata by SEG P6 properties.|Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.|
 
 
  

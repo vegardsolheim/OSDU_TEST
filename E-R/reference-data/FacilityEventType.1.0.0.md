@@ -86,37 +86,38 @@ Used to describe the type of facility events.
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 27 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FacilityEventType:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--FacilityEventType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|Abandon|Abandon|Date of abandoning the facility.|Abandon|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Cancel|Cancel|This is the Cancellation event|Cancel|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Closeout|Closeout|Date data collected.|Closeout|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|CompletionReport|Completion Report|Date of completion report of the wellbore (latest if there are re-completions).|CompletionReport|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Completion|Completion|Date of completion.|Completion|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|ConfidentialityRemove|Confidentiality Remove|Date that confidential information about the facility can be released outside the organisation. |ConfidentialityRemove|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|ContractDate|Contract Date|Date that the contract was agreed for drilling the wellbore.|ContractDate|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Decomissioned|Decomissioned|Date of decomissioning the facility.|Decomissioned|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|EndOfWellReport|End of Well Report|Date of end of well report for the wellbore.|EndOfWellReport|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|LastCompletion|Last Completion|Date of installing the final completion in the wellbore.|LastCompletion|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|OnInjection|On Injection|Date when the wellbore first reported injection.|OnInjection|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|OnProduction|On Production|Date the wellbore first went on production accounting hydrocarbons.|OnProduction|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Permit|Permit|Date that the permit was issued.|Permit|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Plugged|Plugged|Date of plugging activity.|Plugged|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|ProductionFinish|Production Finish|Date of Production Finish|ProductionFinish|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|ProductionStart|Production Start|Date of Production Start. When the well is flowing, but not on line. |ProductionStart|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|PublicRelease|Public Release|Date that  the wellbore data was released to the public.|PublicRelease|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Reentry|Reentry|Date of re-entry of the wellbore with a drilling rig.|Reentry|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|ReportToGovernment|Report to Government|Date that the end of wellbore report was filed with the government.|ReportToGovernment|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Resume|Resume|Date of resuming activities after suspension.|Resume|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|RigRelease|Rig Release|Date of release of the drilling or workover rig following well operations. |RigRelease|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|ShutIn|Shut-in|Date when well was temporarily closed to stop production.|ShutIn|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Spud|Spud|Date the drillbit first penetrates the earth&#x27;s surface for a new well which may coincide with the drilling start of the well&#x27;s first wellbore.|Spud|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Suspension|Suspension|Date that the wellbore activities were suspended.|Suspension|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|TDReached|TD Reached|Date of reaching the total depth of the wellbore.|TDReached|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|WorkoverFinish|Workover Finish|End date of a workover event|WorkoverFinish|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|WorkoverStart|Workover Start|Start date of a workover event|WorkoverStart|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|Abandon|Abandon|Abandon|Date of abandoning the facility.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|Cancel|Cancel|Cancel|This is the Cancellation event|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|Closeout|Closeout|Closeout|Date data collected.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|CompletionReport|CompletionReport|Completion Report|Date of completion report of the wellbore (latest if there are re-completions).|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|Completion|Completion|Completion|Date of completion.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|ConfidentialityRemove|ConfidentialityRemove|Confidentiality Remove|Date that confidential information about the facility can be released outside the organisation. |OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|ContractDate|ContractDate|Contract Date|Date that the contract was agreed for drilling the wellbore.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|Decomissioned|Decomissioned|Decomissioned|Date of decomissioning the facility.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|EndOfWellReport|EndOfWellReport|End of Well Report|Date of end of well report for the wellbore.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|LastCompletion|LastCompletion|Last Completion|Date of installing the final completion in the wellbore.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|OnInjection|OnInjection|On Injection|Date when the wellbore first reported injection.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|OnProduction|OnProduction|On Production|Date the wellbore first went on production accounting hydrocarbons.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|Permit|Permit|Permit|Date that the permit was issued.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|Plugged|Plugged|Plugged|Date of plugging activity.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|ProductionFinish|ProductionFinish|Production Finish|Date of Production Finish|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|ProductionStart|ProductionStart|Production Start|Date of Production Start. When the well is flowing, but not on line. |OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|PublicRelease|PublicRelease|Public Release|Date that  the wellbore data was released to the public.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|Reentry|Reentry|Reentry|Date of re-entry of the wellbore with a drilling rig.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|ReportToGovernment|ReportToGovernment|Report to Government|Date that the end of wellbore report was filed with the government.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|Resume|Resume|Resume|Date of resuming activities after suspension.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|RigRelease|RigRelease|Rig Release|Date of release of the drilling or workover rig following well operations. |OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|ShutIn|ShutIn|Shut-in|Date when well was temporarily closed to stop production.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|Spud|Spud|Spud|Date the drillbit first penetrates the earth&#x27;s surface for a new well which may coincide with the drilling start of the well&#x27;s first wellbore.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|Suspension|Suspension|Suspension|Date that the wellbore activities were suspended.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|TDReached|TDReached|TD Reached|Date of reaching the total depth of the wellbore.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|WorkoverFinish|WorkoverFinish|Workover Finish|End date of a workover event|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|WorkoverStart|WorkoverStart|Workover Start|Start date of a workover event|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

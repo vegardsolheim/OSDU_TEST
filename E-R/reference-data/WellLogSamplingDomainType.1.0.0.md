@@ -97,16 +97,17 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellLogSamplingDomainType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|`id` with prefix `namespace:reference-data--WellLogSamplingDomainType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Depth|Depth|Sampling is along the wellbore from the vertical reference point as defined in WellLog data.VerticalMeasurement.|Depth|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
-|SeismicOneWayTravelTime|Seismic One-Way Travel Time|Sampling is in seismic one-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|SeismicOneWayTravelTime|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
-|SeismicTwoWayTravelTime|Seismic Two Way Travel Time|Sampling is in seismic two-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|SeismicTwoWayTravelTime|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
-|TimePast-1900-01-01|Time past Jan 1, 1900|Sampling is  in time past the Network Time Protocol epoch January 1, 1900. If WellLog data.ZeroTime is populated, it is measured relative to data.ZeroTime.|TimePast-1900-01-01|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
-|TimePast-1970-01-01|Time past Jan 1, 1970|Sampling is in time past 1970-01-01T00:00:00, the UNIX epoch. If WellLog data.ZeroTime is populated, it is measured relative to data.ZeroTime.|TimePast-1970-01-01|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
-|TimeUnreferenced|Time Unreferenced|Sampling is in non-absolute time, e.g. a simulated calendar time.|TimeUnreferenced|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
+|Depth|Depth|Depth|Sampling is along the wellbore from the vertical reference point as defined in WellLog data.VerticalMeasurement.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
+|SeismicOneWayTravelTime|SeismicOneWayTravelTime|Seismic One-Way Travel Time|Sampling is in seismic one-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
+|SeismicTwoWayTravelTime|SeismicTwoWayTravelTime|Seismic Two Way Travel Time|Sampling is in seismic two-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
+|TimePast-1900-01-01|TimePast-1900-01-01|Time past Jan 1, 1900|Sampling is  in time past the Network Time Protocol epoch January 1, 1900. If WellLog data.ZeroTime is populated, it is measured relative to data.ZeroTime.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
+|TimePast-1970-01-01|TimePast-1970-01-01|Time past Jan 1, 1970|Sampling is in time past 1970-01-01T00:00:00, the UNIX epoch. If WellLog data.ZeroTime is populated, it is measured relative to data.ZeroTime.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
+|TimeUnreferenced|TimeUnreferenced|Time Unreferenced|Sampling is in non-absolute time, e.g. a simulated calendar time.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
 
 
  

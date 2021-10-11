@@ -86,13 +86,14 @@ Used to describe the type of well interests.
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellInterestType:`|Name|Description|AttributionAuthority|Code|Source|
+|`id` with prefix `namespace:reference-data--WellInterestType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|Competitor|Competitor|Competitor|OSDU|Competitor|Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34.|
-|Non%20Operated%20Joint%20Venture|Non Operated Joint Venture|NonOperatedJointVenture|OSDU|Non Operated Joint Venture|Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34.|
-|Operated|Operated|Operated|OSDU|Operated|Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34.|
+|Competitor|Competitor|Competitor|Competitor|OSDU|Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34.|
+|Non%20Operated%20Joint%20Venture|Non Operated Joint Venture|Non Operated Joint Venture|NonOperatedJointVenture|OSDU|Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34.|
+|Operated|Operated|Operated|Operated|OSDU|Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

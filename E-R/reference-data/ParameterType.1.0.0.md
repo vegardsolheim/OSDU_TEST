@@ -108,12 +108,13 @@ Used to describe the type of parameters.
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ParameterType:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--ParameterType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|PermitNumber|Permit Number|Permit Number|PermitNumber|OSDU|Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 38615b34.|
-|SlotName|Slot Name|Slot Name|SlotName|OSDU|Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|PermitNumber|PermitNumber|Permit Number|Permit Number|OSDU|Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 38615b34.|
+|SlotName|SlotName|Slot Name|Slot Name|OSDU|Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

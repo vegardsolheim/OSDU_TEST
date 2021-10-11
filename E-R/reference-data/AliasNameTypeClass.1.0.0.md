@@ -86,15 +86,16 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--AliasNameTypeClass:`|Name|ID|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--AliasNameTypeClass:`|Code|Name|ID|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|-----|
-|Abbreviation|Abbreviation|Abbreviation|A shortened form of a word or phrase.|Abbreviation|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
-|Acronym|Acronym|Acronym|An abbreviation formed from the initial letters of the full name and pronounced as a word.|Acronym|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
-|Moniker|Moniker|Moniker|A nickname or an informal label, often drawing attention to a particular attribute.|Moniker|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
-|StandardIdentifier|Standard Identifier|StandardIdentifier|General purpose type for standard identifier.|StandardIdentifier|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
-|SystemIdentifier|System Identifier|SystemIdentifier|General purpose type for System Identifier.|SystemIdentifier|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
+|Abbreviation|Abbreviation|Abbreviation|Abbreviation|A shortened form of a word or phrase.|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
+|Acronym|Acronym|Acronym|Acronym|An abbreviation formed from the initial letters of the full name and pronounced as a word.|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
+|Moniker|Moniker|Moniker|Moniker|A nickname or an informal label, often drawing attention to a particular attribute.|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
+|StandardIdentifier|StandardIdentifier|Standard Identifier|StandardIdentifier|General purpose type for standard identifier.|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
+|SystemIdentifier|SystemIdentifier|System Identifier|SystemIdentifier|General purpose type for System Identifier.|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|
 
 
  

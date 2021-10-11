@@ -86,13 +86,14 @@ Used to describe the operating environments, e.g. for well facilities or seismic
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--OperatingEnvironment:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--OperatingEnvironment:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|Midshore|Midshore|Transitional marine environment|Midshore|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 38615b34.|
-|Offshore|Offshore|At sea with some distance from the shore|Offshore|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 38615b34.|
-|Onshore|Onshore|On land|Onshore|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 38615b34.|
+|Midshore|Midshore|Midshore|Transitional marine environment|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 38615b34.|
+|Offshore|Offshore|Offshore|At sea with some distance from the shore|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 38615b34.|
+|Onshore|Onshore|Onshore|On land|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

@@ -86,12 +86,13 @@ Nature of the vertical axis in the trace data set, usually Depth or Time.  Indic
 
 * Status: Published
 * Governance: FIXED
+* The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicDomainType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--SeismicDomainType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|Depth|Depth|Vertical dimension is in converted or imaged depth below datum.|Depth|Workbook Published/SeismicDomainType.1.0.0.xlsx; commit SHA 442d3234.|
-|Time|Time|Vertical dimension is in seismic time (ambiguous in one-way or two-way).|Time|Workbook Published/SeismicDomainType.1.0.0.xlsx; commit SHA 442d3234.|
+|Depth|Depth|Depth|Vertical dimension is in converted or imaged depth below datum.|Workbook Published/SeismicDomainType.1.0.0.xlsx; commit SHA 442d3234.|
+|Time|Time|Time|Vertical dimension is in seismic time (ambiguous in one-way or two-way).|Workbook Published/SeismicDomainType.1.0.0.xlsx; commit SHA 442d3234.|
 
 
  

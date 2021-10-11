@@ -86,12 +86,13 @@ Used to describe the type of tubular umbilical.
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TubularUmbilicalType:`|Name|Code|Source|
+|`id` with prefix `namespace:reference-data--TubularUmbilicalType:`|Code|Name|Source|
 |-----|-----|-----|-----|
-|BottomToTop|Bottom to Top|BottomToTop|Workbook Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA c1d72417.|
-|TopToBottom|Top to Bottom|TopToBottom|Workbook Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA c1d72417.|
+|BottomToTop|BottomToTop|Bottom to Top|Workbook Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA c1d72417.|
+|TopToBottom|TopToBottom|Top to Bottom|Workbook Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

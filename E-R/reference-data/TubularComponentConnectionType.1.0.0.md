@@ -86,20 +86,21 @@ Used to describe the type of tubular component connections.
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 10 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TubularComponentConnectionType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--TubularComponentConnectionType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|AnyCementedInPlace|Any.Cemented-in-Place|Cemented in Place typed connection for any type of Tubular Component|AnyCementedInPlace|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|CasingLanded|Casing.Landed|Landed typed connection of a Casing Component|CasingLanded|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|CasingSelfSealingThreaded|Casing.Self-Sealing-Threaded|Self-Sealing-Threaded  typed connection of a Casing Component|CasingSelfSealingThreaded|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|RodEatingNippleCup|Rod.Eating Nipple-Cup|Eating Nipple-Cup  typed connection of a Rod Component|RodEatingNippleCup|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|TubingDogsCompressionFitNotSealed|Tubing.DogsCompressionFit-NotSealed|Dogs Compression Fit NotSealed  typed connection of a Tubing Component|TubingDogsCompressionFitNotSealed|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|box|box|Component connection from &#x27;box&#x27; type|box|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|flange|flange|Component connection from &#x27;flange&#x27; type|flange|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|mandrel|mandrel|Component connection from &#x27;mandrel&#x27; type|mandrel|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|pin|pin|Component connection from &#x27;pin&#x27; type|pin|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|welded|welded|Component connection from &#x27;welded&#x27; type|welded|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|AnyCementedInPlace|AnyCementedInPlace|Any.Cemented-in-Place|Cemented in Place typed connection for any type of Tubular Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|CasingLanded|CasingLanded|Casing.Landed|Landed typed connection of a Casing Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|CasingSelfSealingThreaded|CasingSelfSealingThreaded|Casing.Self-Sealing-Threaded|Self-Sealing-Threaded  typed connection of a Casing Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|RodEatingNippleCup|RodEatingNippleCup|Rod.Eating Nipple-Cup|Eating Nipple-Cup  typed connection of a Rod Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|TubingDogsCompressionFitNotSealed|TubingDogsCompressionFitNotSealed|Tubing.DogsCompressionFit-NotSealed|Dogs Compression Fit NotSealed  typed connection of a Tubing Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|box|box|box|Component connection from &#x27;box&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|flange|flange|flange|Component connection from &#x27;flange&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|mandrel|mandrel|mandrel|Component connection from &#x27;mandrel&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|pin|pin|pin|Component connection from &#x27;pin&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|welded|welded|welded|Component connection from &#x27;welded&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

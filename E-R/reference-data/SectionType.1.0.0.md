@@ -86,18 +86,19 @@ Used to describe the type of sections.
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SectionType:`|Name|Code|Source|
+|`id` with prefix `namespace:reference-data--SectionType:`|Code|Name|Source|
 |-----|-----|-----|-----|
-|CasingScraper|Casing Scraper|CasingScraper|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|CasingScraper|CasingScraper|Casing Scraper|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
 |Casing|Casing|Casing|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|FloatCollar|Float Collar|FloatCollar|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|FloatCollar|FloatCollar|Float Collar|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
 |Hangers|Hangers|Hangers|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
 |Packer|Packer|Packer|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|PolishedBoreReceptacles|Polished Bore Receptacles|PolishedBoreReceptacles|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|PolishedBoreReceptacles|PolishedBoreReceptacles|Polished Bore Receptacles|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
 |Unknown|Unknown|Unknown|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|WellboreEquipment|Wellbore Equipment|WellboreEquipment|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|WellboreEquipment|WellboreEquipment|Wellbore Equipment|Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

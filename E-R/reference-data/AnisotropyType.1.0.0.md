@@ -86,15 +86,16 @@ Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HT
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--AnisotropyType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--AnisotropyType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|HTI|HTI|Horizontal transverse isotropy.|HTI|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
-|Isotropic|Isotropic|Media does not exhibit anisotropy.|Isotropic|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
-|Orthorhombic|Orthorhombic|Three orthogonal planes of symmetry.|Orthorhombic|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
-|TTI|TTI|Tilted transverse isotropy.|TTI|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
-|VTI|VTI|Vertical transverse isotropy.|VTI|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
+|HTI|HTI|HTI|Horizontal transverse isotropy.|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
+|Isotropic|Isotropic|Isotropic|Media does not exhibit anisotropy.|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
+|Orthorhombic|Orthorhombic|Orthorhombic|Three orthogonal planes of symmetry.|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
+|TTI|TTI|TTI|Tilted transverse isotropy.|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
+|VTI|VTI|VTI|Vertical transverse isotropy.|Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.|
 
 
  

@@ -86,12 +86,13 @@ The status of a legal status evaluation. Typical values are "compliant" and "inc
 
 * Status: Published
 * Governance: FIXED
+* The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--LegalStatus:`|Name|Description|Code|AttributionAuthority|AttributionRevision|Source|
+|`id` with prefix `namespace:reference-data--LegalStatus:`|Code|Name|Description|AttributionAuthority|AttributionRevision|Source|
 |-----|-----|-----|-----|-----|-----|-----|
-|compliant|Compliant|The Storage record status is compliant.|compliant|OSDU|R3|Workbook Published/LegalStatus.1.0.0.xlsx; commit SHA c1d72417.|
-|incompliant|Incompliant|The record fails to comply with the legal rules associated with the record&#x27;s legal tag, see Compliance Service.|incompliant|OSDU|R3|Workbook Published/LegalStatus.1.0.0.xlsx; commit SHA c1d72417.|
+|compliant|compliant|Compliant|The Storage record status is compliant.|OSDU|R3|Workbook Published/LegalStatus.1.0.0.xlsx; commit SHA c1d72417.|
+|incompliant|incompliant|Incompliant|The record fails to comply with the legal rules associated with the record&#x27;s legal tag, see Compliance Service.|OSDU|R3|Workbook Published/LegalStatus.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

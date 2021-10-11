@@ -86,14 +86,15 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicEnergySourceType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--SeismicEnergySourceType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|Airgun|Airgun|Uses impulsive release of compressed gas within water column.|Airgun|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|
-|Dynamite|Dynamite|Uses chemical explosives.|Dynamite|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|
-|Vibroseis|Vibroseis|Uses oscillating mass coupled to Earth&#x27;s surface onshore.|Vibroseis|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|
-|Watergun|Watergun|Uses impulsive release of water within water column.|Watergun|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|
+|Airgun|Airgun|Airgun|Uses impulsive release of compressed gas within water column.|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|
+|Dynamite|Dynamite|Dynamite|Uses chemical explosives.|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|
+|Vibroseis|Vibroseis|Vibroseis|Uses oscillating mass coupled to Earth&#x27;s surface onshore.|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|
+|Watergun|Watergun|Watergun|Uses impulsive release of water within water column.|Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.|
 
 
  

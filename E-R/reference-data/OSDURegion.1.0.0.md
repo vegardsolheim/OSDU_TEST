@@ -86,14 +86,15 @@ Used to describe the OSDU regions.
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--OSDURegion:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--OSDURegion:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|AWSEastUSA|AWSEastUSA|Amazon Web Services - Region for East USA (Ohio)|AWSEastUSA|Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.|
-|AWSEuropeMilano|AWSEuropeMilano|Amazon Web Services - European Region for Milano area|AWSEuropeMilano|Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.|
-|AzureAustralia|AzureAustralia|Microsoft Azure region for Australia|AzureAustralia|Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.|
-|AzureNorthEurope|AzureNorthEurope|Microsoft Azure region for Northern Europe|AzureNorthEurope|Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.|
+|AWSEastUSA|AWSEastUSA|AWSEastUSA|Amazon Web Services - Region for East USA (Ohio)|Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.|
+|AWSEuropeMilano|AWSEuropeMilano|AWSEuropeMilano|Amazon Web Services - European Region for Milano area|Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.|
+|AzureAustralia|AzureAustralia|AzureAustralia|Microsoft Azure region for Australia|Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.|
+|AzureNorthEurope|AzureNorthEurope|AzureNorthEurope|Microsoft Azure region for Northern Europe|Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
