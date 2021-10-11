@@ -2053,7 +2053,7 @@
       },
       "data": {
         "Name": "FacilityType",
-        "Description": "Used to describe the type of facilities.",
+        "Description": "Used to identify and describe the type of facility. A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. Clarifications: (1) A facility may be surface or subsurface located. (2) Usually facility equipment is commonly owned or operated. (3) Industry definitions may vary and differ from this one.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FacilityType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--FacilityType:1.0.0",
@@ -2460,14 +2460,14 @@
       },
       "data": {
         "Name": "LogCurveFamily",
-        "Description": "LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity",
+        "Description": "LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LogCurveFamily.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--LogCurveFamily:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LogCurveFamily.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--LogCurveFamily:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "None"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -2534,14 +2534,14 @@
       },
       "data": {
         "Name": "LogCurveType",
-        "Description": "LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list",
+        "Description": "LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LogCurveType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--LogCurveType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LogCurveType.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--LogCurveType:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "None"
+          "Energistics"
         ],
         "NaturalKeys": [
           "data.Code",
