@@ -400,6 +400,11 @@
     "FileName": "Manifests/reference-data/LOCAL/SectionType.1.0.0.json"
   },
   {
+    "kind": "reference-data--SeismicAcquisitionType:1.0.0",
+    "Key": "SeismicAcquisitionType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/SeismicAcquisitionType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--SeismicAttributeType:1.0.0",
     "Key": "SeismicAttributeType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/SeismicAttributeType.1.0.0.json"
@@ -430,6 +435,11 @@
     "FileName": "Manifests/reference-data/LOCAL/SeismicFilteringType.1.0.0.json"
   },
   {
+    "kind": "reference-data--SeismicGatherType:1.0.0",
+    "Key": "SeismicGatherType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/SeismicGatherType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--SeismicGeometryType:1.0.0",
     "Key": "SeismicGeometryType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/SeismicGeometryType.1.0.0.json"
@@ -455,6 +465,11 @@
     "FileName": "Manifests/reference-data/OPEN/SeismicProcessingStageType.1.0.0.json"
   },
   {
+    "kind": "reference-data--SeismicReceiverType:1.0.0",
+    "Key": "SeismicReceiverType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/SeismicReceiverType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--SeismicStackingType:1.0.0",
     "Key": "SeismicStackingType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/SeismicStackingType.1.0.0.json"
@@ -463,6 +478,11 @@
     "kind": "reference-data--SeismicTraceDataDimensionalityType:1.0.0",
     "Key": "SeismicTraceDataDimensionalityType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/SeismicTraceDataDimensionalityType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--SeismicTraceSortOrder:1.0.0",
+    "Key": "SeismicTraceSortOrder.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/SeismicTraceSortOrder.1.0.0.json"
   },
   {
     "kind": "reference-data--SeismicWaveType:1.0.0",
