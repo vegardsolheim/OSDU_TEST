@@ -56,6 +56,62 @@
         "AttributionPublication": "https://whatisawell.ppdm.org/components",
         "Source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 38615b34."
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FacilityType:Rig",
+      "kind": "osdu:wks:reference-data--FacilityType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rig",
+        "Description": "The facility or machine used to drill a wellbore. In onshore operations, the rig includes virtually everything except living quarters. Major components of the rig include the mud tanks, the mud pumps, the derrick or mast, the drawworks, the rotary table or topdrive, the drillstring, the power generation equipment and auxiliary equipment. Offshore, the rig includes the same components as onshore, but not those of the vessel or drilling platform itself. The rig is sometimes referred to as the drilling package, particularly offshore.",
+        "Code": "Rig",
+        "AttributionAuthority": "Schlumberger",
+        "AttributionPublication": "https://glossary.oilfield.slb.com/en/terms/r/rig",
+        "Source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 52aa3710."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FacilityType:Heliport",
+      "kind": "osdu:wks:reference-data--FacilityType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Heliport",
+        "Description": "An airport or take-off and landing place for helicopters.",
+        "Code": "Heliport",
+        "AttributionAuthority": "Wikipedia",
+        "AttributionPublication": "https://en.wikipedia.org/wiki/Heliport",
+        "Source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 52aa3710."
+      }
     }
   ]
 }
