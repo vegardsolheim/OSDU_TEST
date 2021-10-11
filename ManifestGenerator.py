@@ -412,13 +412,17 @@ class TypeCatalog(object):
                 kind_parts = data['SchemaKind'].split(':')[2:]  # strip osdu:wks
                 kind = ':'.join(kind_parts)
                 result[kind] = {Constants.SYS_KIND: kind, 'GovernanceModel': data.get('GovernanceModel', 'Missing')}
+                un_versioned_kind = ':'.join(kind.split(':')[:-1])
+                result[un_versioned_kind] = result[kind]
         return result
 
     def governance_model(self, kind: str) -> str:
         t = self.__types.get(kind)
         if t:
             return t.get('GovernanceModel', 'Missing')
-        return 'Missing'
+        un_versioned_kind = ':'.join(kind.split(':')[:-1])
+        t = self.__types.get(un_versioned_kind)
+        return 'Missing' if t is None else t.get('GovernanceModel', 'Missing')
 
 
 class WorkbookReader(object):
