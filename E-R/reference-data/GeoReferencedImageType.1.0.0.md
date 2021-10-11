@@ -96,14 +96,15 @@ The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain
 
 * Status: Authoring
 * Governance: FIXED
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--GeoReferencedImageType:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--GeoReferencedImageType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|HorizontalApproximateMap|Horizontal Approximate Map|An image, which does not deliver an exact affine transform from pixel to map CRS coordinates, but can be placed at least for one corner point on the map.|HorizontalApproximateMap|OSDU|Workbook Authoring/GeoReferencedImageType.1.0.0.xlsx; commit SHA e9c8ede7.|
-|HorizontalExactMap|Horizontal Exact Map|An image, which is precisely geo-referenced using a bin grid definition (affine transform from pixel to map CRS coordinates).|HorizontalExactMap|OSDU|Workbook Authoring/GeoReferencedImageType.1.0.0.xlsx; commit SHA e9c8ede7.|
-|VerticalColumn|Vertical Column|A vertical image geo-referenced at a map position (no horizontal extent).|VerticalColumn|OSDU|Workbook Authoring/GeoReferencedImageType.1.0.0.xlsx; commit SHA e9c8ede7.|
-|VerticalCurtain|Vertical Curtain|A vertical image, which is geo-referenced by a line segment or a polyline (GeoJSON type &quot;LineString&quot;).|VerticalCurtain|OSDU|Workbook Authoring/GeoReferencedImageType.1.0.0.xlsx; commit SHA e9c8ede7.|
+|HorizontalApproximateMap|HorizontalApproximateMap|Horizontal Approximate Map|An image, which does not deliver an exact affine transform from pixel to map CRS coordinates, but can be placed at least for one corner point on the map.|OSDU|Workbook Authoring/GeoReferencedImageType.1.0.0.xlsx; commit SHA e9c8ede7.|
+|HorizontalExactMap|HorizontalExactMap|Horizontal Exact Map|An image, which is precisely geo-referenced using a bin grid definition (affine transform from pixel to map CRS coordinates).|OSDU|Workbook Authoring/GeoReferencedImageType.1.0.0.xlsx; commit SHA e9c8ede7.|
+|VerticalColumn|VerticalColumn|Vertical Column|A vertical image geo-referenced at a map position (no horizontal extent).|OSDU|Workbook Authoring/GeoReferencedImageType.1.0.0.xlsx; commit SHA e9c8ede7.|
+|VerticalCurtain|VerticalCurtain|Vertical Curtain|A vertical image, which is geo-referenced by a line segment or a polyline (GeoJSON type &quot;LineString&quot;).|OSDU|Workbook Authoring/GeoReferencedImageType.1.0.0.xlsx; commit SHA e9c8ede7.|
 
 
  
