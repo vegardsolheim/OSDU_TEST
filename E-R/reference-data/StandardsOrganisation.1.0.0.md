@@ -133,6 +133,7 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md) | DefinitionOrganisationID | one |
+| Referred to by | [LogCurveType.1.1.0](LogCurveType.1.1.0.md) | AcquisitionCompanyID | one |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
