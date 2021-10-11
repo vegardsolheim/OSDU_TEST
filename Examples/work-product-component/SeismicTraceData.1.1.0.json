@@ -32,6 +32,24 @@
   "meta": [
     {
       "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "SampleInterval",
+        "StartDepth",
+        "EndDepth",
+        "TraceLength",
+        "VerticalDatumOffset",
+        "ShiftApplied",
+        "StackOffsetRangeMax",
+        "StackOffsetRangeMin",
+        "StackOffsetRanges[].Minimum",
+        "StackOffsetRanges[].Maximum"
+      ]
+    },
+    {
+      "kind": "Unit",
       "name": "s",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"s\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:s:",
@@ -42,20 +60,21 @@
     },
     {
       "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "name": "m/s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
       "propertyNames": [
-        "StartDepth",
-        "EndDepth",
-        "VerticalDatumOffset",
-        "ReplacementVelocity",
+        "ReplacementVelocity"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "kg/(m2.s)",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg/(m2.s)\",\"baseMeasurement\":{\"ancestry\":\"M/L2T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2F%28m2.s%29:",
+      "propertyNames": [
         "RangeAmplitudeMax",
-        "RangeAmplitudeMin",
-        "StackOffsetRangeMax",
-        "StackOffsetRangeMin",
-        "StackOffsetRanges[].Minimum",
-        "StackOffsetRanges[].Maximum"
+        "RangeAmplitudeMin"
       ]
     },
     {

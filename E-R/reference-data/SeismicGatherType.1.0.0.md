@@ -96,20 +96,21 @@ The type of gathers represented in seismic pre-stack datasets.
 
 * Status: Authoring
 * Governance: OPEN
+* The table below shows all 10 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicGatherType:`|Name|Description|Code|ID|Source|NameAlias[].AliasName|
+|`id` with prefix `namespace:reference-data--SeismicGatherType:`|Code|Name|Description|ID|Source|NameAlias[].AliasName|
 |-----|-----|-----|-----|-----|-----|-----|
-|CommonImagePoint|Common Image Point|Collection of traces from migrated partial images at a single location. |CommonImagePoint|CommonImagePoint|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|CIP|
-|CommonIncidenceAngleGather|Common Incidence Angle Gather|Migrated or moveout-corrected Common Image Point (CIP) or Common Merge Point (CMP) gathers decomposed into gathers of common incidence angle traces|CommonIncidenceAngleGather|CommonIncidenceAngleGather|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|None|
-|CommonMidPoint|Common Mid Point|Collection of traces originating from a several source and recorded by several receivers, which have a common trace midpoint|CommonMidPoint|CommonMidPoint|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|CMP|
-|CommonReceiver|Common Receiver|Collection of traces recorded at a single receiver and originating from several sources, with multiple offsets|CommonReceiver|CommonReceiver|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|None|
-|CommonShot|Common Shot|Collection of traces originating from a single source and recorded by several receivers, with multiple offsets.  2D: A single shot into a single common receiver line 3D: A single shot into multiple receiver lines|CommonShot|CommonShot|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|None|
-|ContinuousAcquisitionCableGather|Continuous Acquisition Cable Gather|A collection of traces associated with a common cabled receiver line that all have a constant GPS acquisition time|ContinuousAcquisitionCableGather|ContinuousAcquisitionCableGather|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|None|
-|ContinuousAcquisitionNodeGather|Continuous Acquisition Node Gather|A collection of traces associated with a common node that have increasing GPS acquisition time|ContinuousAcquisitionNodeGather|ContinuousAcquisitionNodeGather|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|None|
-|CrossSpread|Cross-Spread|Collection of traces from a combination of a single common source line into a single common receiver line i.e. all shots along a common source line that are then recorded into a common receiver line. Note: associated with orthogonal source/receiver line acquisition geometries|CrossSpread|CrossSpread|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|X-spread|
-|OffsetVectorTilePlane|Offset Vector Tile Plane|Offset Vector Tile - An offset vector tile is a collection of traces whose common mid-point locations fall within the surface area between a pair of adjacent source and adjacent receiver lines in an orthogonal source/receiver line geometry. The subsequent OVT plane is then constructed by taking the same relative OVT from every Xspread in the survey area to create notionally a single fold volume that represents a range of common offsets azimuths (depending on the tiles position relative to the Xspread).|OffsetVectorTilePlane|OffsetVectorTilePlane|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|OVT|
-|VectorImagePartition|Vector Image Partition|Collection of traces representing migrated energy partitioned into defined tiles at a single location. Tiles can be rectangular or circular.|VectorImagePartition|VectorImagePartition|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|VIP|
+|CommonImagePoint|CommonImagePoint|Common Image Point|Collection of traces from migrated partial images at a single location. |CommonImagePoint|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|CIP|
+|CommonIncidenceAngleGather|CommonIncidenceAngleGather|Common Incidence Angle Gather|Migrated or moveout-corrected Common Image Point (CIP) or Common Merge Point (CMP) gathers decomposed into gathers of common incidence angle traces|CommonIncidenceAngleGather|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|None|
+|CommonMidPoint|CommonMidPoint|Common Mid Point|Collection of traces originating from a several source and recorded by several receivers, which have a common trace midpoint|CommonMidPoint|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|CMP|
+|CommonReceiver|CommonReceiver|Common Receiver|Collection of traces recorded at a single receiver and originating from several sources, with multiple offsets|CommonReceiver|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|None|
+|CommonShot|CommonShot|Common Shot|Collection of traces originating from a single source and recorded by several receivers, with multiple offsets.  2D: A single shot into a single common receiver line 3D: A single shot into multiple receiver lines|CommonShot|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|None|
+|ContinuousAcquisitionCableGather|ContinuousAcquisitionCableGather|Continuous Acquisition Cable Gather|A collection of traces associated with a common cabled receiver line that all have a constant GPS acquisition time|ContinuousAcquisitionCableGather|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|None|
+|ContinuousAcquisitionNodeGather|ContinuousAcquisitionNodeGather|Continuous Acquisition Node Gather|A collection of traces associated with a common node that have increasing GPS acquisition time|ContinuousAcquisitionNodeGather|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|None|
+|CrossSpread|CrossSpread|Cross-Spread|Collection of traces from a combination of a single common source line into a single common receiver line i.e. all shots along a common source line that are then recorded into a common receiver line. Note: associated with orthogonal source/receiver line acquisition geometries|CrossSpread|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|X-spread|
+|OffsetVectorTilePlane|OffsetVectorTilePlane|Offset Vector Tile Plane|Offset Vector Tile - An offset vector tile is a collection of traces whose common mid-point locations fall within the surface area between a pair of adjacent source and adjacent receiver lines in an orthogonal source/receiver line geometry. The subsequent OVT plane is then constructed by taking the same relative OVT from every Xspread in the survey area to create notionally a single fold volume that represents a range of common offsets azimuths (depending on the tiles position relative to the Xspread).|OffsetVectorTilePlane|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|OVT|
+|VectorImagePartition|VectorImagePartition|Vector Image Partition|Collection of traces representing migrated energy partitioned into defined tiles at a single location. Tiles can be rectangular or circular.|VectorImagePartition|Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3.|VIP|
 
 
  
@@ -120,7 +121,7 @@ The type of gathers represented in seismic pre-stack datasets.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | GatherTypeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

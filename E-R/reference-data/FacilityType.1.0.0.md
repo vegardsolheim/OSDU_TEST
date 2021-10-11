@@ -84,7 +84,6 @@ Used to identify and describe the type of facility. A facility is a grouping of 
  
 
 ## 5. Table of FacilityType Data Properties, Section ExtensionProperties
-## 4. Table of FacilityType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

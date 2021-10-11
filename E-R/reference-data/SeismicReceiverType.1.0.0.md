@@ -96,16 +96,17 @@ A catalog member defining a receiver type in seismic data acquisition.
 
 * Status: Authoring
 * Governance: OPEN
+* The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicReceiverType:`|Name|Description|Code|ID|Source|
+|`id` with prefix `namespace:reference-data--SeismicReceiverType:`|Code|Name|Description|ID|Source|
 |-----|-----|-----|-----|-----|-----|
-|3-ComponentGeophone|3-Component Geophone|Three-component (three mutually orthogonal) geophone.|3-ComponentGeophone|3-ComponentGeophone|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
-|LandStreamer|Land Streamer|A towable geophone configuration for use on land.|LandStreamer|LandStreamer|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
-|MarineStreamer|Marine Streamer|A marine cable incorporating pressure sensors designed for continuous towing through the water.|MarineStreamer|MarineStreamer|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
-|OBC|Ocean Bottom Cable|A cable designed to be laid or dragged on the sea floor containing receivers for several stations, usually 3- or 4-component usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone)..|OBC|OBC|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
-|OBS|Ocean Bottom Seismometer|A seismometer designed for planting on the sea floor, usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone).|OBS|OBS|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
-|VerticalComponentGeophone|Vertical Component Geophone|A simple, single (vertical) component geophone.|VerticalComponentGeophone|VerticalComponentGeophone|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
+|3-ComponentGeophone|3-ComponentGeophone|3-Component Geophone|Three-component (three mutually orthogonal) geophone.|3-ComponentGeophone|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
+|LandStreamer|LandStreamer|Land Streamer|A towable geophone configuration for use on land.|LandStreamer|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
+|MarineStreamer|MarineStreamer|Marine Streamer|A marine cable incorporating pressure sensors designed for continuous towing through the water.|MarineStreamer|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
+|OBC|OBC|Ocean Bottom Cable|A cable designed to be laid or dragged on the sea floor containing receivers for several stations, usually 3- or 4-component usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone)..|OBC|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
+|OBS|OBS|Ocean Bottom Seismometer|A seismometer designed for planting on the sea floor, usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone).|OBS|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
+|VerticalComponentGeophone|VerticalComponentGeophone|Vertical Component Geophone|A simple, single (vertical) component geophone.|VerticalComponentGeophone|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
 
 
  
@@ -116,7 +117,7 @@ A catalog member defining a receiver type in seismic data acquisition.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | ReceiverConfigurations[].ReceiverTypeID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

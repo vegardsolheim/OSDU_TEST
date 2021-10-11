@@ -32,9 +32,29 @@
   "meta": [
     {
       "kind": "Unit",
-      "name": "TD[API]",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"TD[API]\",\"baseMeasurement\":{\"ancestry\":\"L2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:TD%5BAPI%5D:",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "ProjectSpecifications[0].ProjectSpecificationQuantity",
+        "Parameters[0].DataQuantityParameter",
+        "MinOffsetDistance",
+        "MaxOffsetDistance",
+        "SourceConfigurations[].ShotpointSpacing",
+        "SourceConfigurations[].SourceArraySpacing",
+        "SourceConfigurations[].SourceArrayDepth",
+        "ReceiverConfigurations[].CableLength",
+        "ReceiverConfigurations[].CableSpacing",
+        "ReceiverConfigurations[].CableDepth",
+        "ReceiverConfigurations[].ReceiverSpacingInterval",
+        "ReceiverConfigurations[].ReceiverGroupSpacing"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m2",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m2\",\"baseMeasurement\":{\"ancestry\":\"L2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m2:",
       "propertyNames": [
         "AreaCalculated",
         "AreaNominal"
@@ -62,31 +82,21 @@
     },
     {
       "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "name": "m3",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3\",\"baseMeasurement\":{\"ancestry\":\"L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3:",
       "propertyNames": [
-        "MinOffsetDistance",
-        "MaxOffsetDistance",
-        "SourceConfigurations[].ShotpointSpacing",
-        "SourceConfigurations[].SourceArraySpacing",
-        "SourceConfigurations[].SourceArrayDepth",
-        "SourceConfigurations[].SourceArraySweepFreqMin",
-        "SourceConfigurations[].SourceArraySweepFreqMax",
-        "ReceiverConfigurations[].CableLength",
-        "ReceiverConfigurations[].CableSpacing",
-        "ReceiverConfigurations[].CableDepth",
-        "ReceiverConfigurations[].ReceiverSpacingInterval",
-        "ReceiverConfigurations[].ReceiverGroupSpacing"
+        "SourceConfigurations[].SourceArrayVolume"
       ]
     },
     {
       "kind": "Unit",
-      "name": "bbl",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.158987294928,\"c\":1.0,\"d\":0.0},\"symbol\":\"bbl\",\"baseMeasurement\":{\"ancestry\":\"L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:bbl:",
+      "name": "Hz",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Hz\",\"baseMeasurement\":{\"ancestry\":\"1/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Hz:",
       "propertyNames": [
-        "SourceConfigurations[].SourceArrayVolume"
+        "SourceConfigurations[].SourceArraySweepFreqMin",
+        "SourceConfigurations[].SourceArraySweepFreqMax"
       ]
     }
   ],
