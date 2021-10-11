@@ -10,6 +10,7 @@ A collection of work product components such as might be produced by a business 
 * Link to &rarr; [Authoring Schema WorkProduct.1.0.0.json](../../Authoring/work-product/WorkProduct.1.0.0.json)
 * Link to &rarr; [Generated Schema WorkProduct.1.0.0.json](../../Generated/work-product/WorkProduct.1.0.0.json)
 * Link to &rarr; [Example Record WorkProduct.1.0.0.json](../../Examples/work-product/WorkProduct.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Time Depth Curves](../../Examples/WorkedExamples/CheckshotVSP/README.md)
 * Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
 * Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md)
  
