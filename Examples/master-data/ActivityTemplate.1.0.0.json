@@ -158,6 +158,8 @@
     "Parameters": [
       {
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:Integer:",
+        "Name": "Example Name",
+        "Description": "Example Description",
         "IsInput": true,
         "KeyConstraints": [
           "Example KeyConstraints"

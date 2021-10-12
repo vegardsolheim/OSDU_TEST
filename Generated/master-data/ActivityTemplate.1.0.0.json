@@ -123,6 +123,16 @@
                       }
                     ]
                   },
+                  "Name": {
+                    "type": "string",
+                    "title": "Name",
+                    "description": "The descriptive name of this activity template or workflow."
+                  },
+                  "Description": {
+                    "type": "string",
+                    "title": "Description",
+                    "description": "A detailed textual description of this activity template or workflow."
+                  },
                   "IsInput": {
                     "type": "boolean",
                     "title": "Is Input",
