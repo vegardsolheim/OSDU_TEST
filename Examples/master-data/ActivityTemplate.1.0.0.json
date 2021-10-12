@@ -155,11 +155,11 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
+    "Name": "Example Name",
+    "Description": "Example Description",
     "Parameters": [
       {
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:Integer:",
-        "Name": "Example Name",
-        "Description": "Example Description",
         "IsInput": true,
         "KeyConstraints": [
           "Example KeyConstraints"

@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--ActivityTemplate:1.0.0",
   "title": "ActivityTemplate",
-  "description": "Description of one type of activity.",
+  "description": "Description of one type of activity, e.g., a work-step in a workflow.",
   "type": "object",
   "properties": {
     "id": {
@@ -99,17 +99,27 @@
         {
           "type": "object",
           "properties": {
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "The descriptive name of this activity template or work-step in a workflow."
+            },
+            "Description": {
+              "type": "string",
+              "title": "Description",
+              "description": "A detailed textual description of this activity template or workflow."
+            },
             "Parameters": {
               "type": "array",
               "title": "Parameters",
-              "description": "Description of one parameter that participate in one type of activity.",
+              "description": "The parameters that participate in this type of activity.",
               "x-osdu-indexing": {
                 "type": "nested"
               },
               "items": {
                 "type": "object",
                 "title": "Parameter Template",
-                "description": "Description of one parameter that participates in one type of activity.\n[Without inheritance, combined specializations.]",
+                "description": "Description of one parameter that participates in one type of activity._x000D_[Without inheritance, combined specializations.]",
                 "properties": {
                   "AllowedParameterKind": {
                     "type": "string",
@@ -122,16 +132,6 @@
                         "EntityType": "ParameterKind"
                       }
                     ]
-                  },
-                  "Name": {
-                    "type": "string",
-                    "title": "Name",
-                    "description": "The descriptive name of this activity template or workflow."
-                  },
-                  "Description": {
-                    "type": "string",
-                    "title": "Description",
-                    "description": "A detailed textual description of this activity template or workflow."
                   },
                   "IsInput": {
                     "type": "boolean",
@@ -159,7 +159,7 @@
                   "DataObjectContentType": {
                     "type": "array",
                     "title": "Data Object Content Type",
-                    "description": "When parameter is limited to data object of given types, describe the allowed types. Used only when ParameterType is dataObject.  String is an OSDU kind of work product component.",
+                    "description": "When parameter is limited to data object of given types, describe the allowed types. Used only when ParameterType is dataObject",
                     "items": {
                       "type": "string"
                     }
@@ -172,7 +172,7 @@
                   "MinOccurs": {
                     "type": "integer",
                     "title": "Min Occurs",
-                    "description": "Minimum number of parameter of this type required by the activity. If the minimum number of parameters is infinite, use -1 value."
+                    "description": "When parameter is limited to data object of given types, describe the allowed types. Used only when ParameterType is dataObject.  String is an OSDU kind of work product component."
                   },
                   "Constraint": {
                     "type": "string",
