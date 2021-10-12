@@ -51,7 +51,7 @@ records with the following query
 ```json
 {
   "kind": "osdu:wks:reference-data--ExternalUnitOfMeasure:*.*.*",
-  "query": "data.NamespaceID:\"partition-id:reference-data--ExternalCatalogNamespace:LIS-LAS:\" AND data.ID:\"LIS-LAS::F\""
+  "query": "data.NamespaceID:\"partition-id:reference-data--ExternalCatalogNamespace:LIS-LAS:\" AND data.ID:\"F\""
 }
 ```
 
