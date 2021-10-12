@@ -111,7 +111,7 @@
             "UnitQuantityID": {
               "type": "string",
               "title": "Unit Quantity ID",
-              "description": "Only populated of the ValueType is \"number\". It holds the UnitQuantity associated with this reference property type. It is a relationship to UnitQuantity record.",
+              "description": "Only populated of the ValueType is \"number\". It holds the UnitQuantity associated with this reference property type. It is a relationship to UnitQuantity record.  Denormalized value: the UnitQuantityID is derived from the PropertyType's UnitQuantity.",
               "example": "namespace:reference-data--UnitQuantity:plane%20angle:",
               "x-osdu-existing-standard": "Energistics Unit of Measure V1.0",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitQuantity:[\\w\\-\\.\\:\\%]+:[0-9]*$",
@@ -143,7 +143,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "LOCAL",
   "x-osdu-governance-authorities": [
     "OSDU"
