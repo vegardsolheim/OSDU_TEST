@@ -12,7 +12,7 @@ A RockSampleAnalysis type classification, e.g. Grain Density, Total Porosity, Gr
 * Link to &rarr; [Authoring Schema RockSampleAnalysisType.1.0.0.json](../../Authoring/reference-data/RockSampleAnalysisType.1.0.0.json)
 * Link to &rarr; [Generated Schema RockSampleAnalysisType.1.0.0.json](../../Generated/reference-data/RockSampleAnalysisType.1.0.0.json)
 * Link to &rarr; [Example Record RockSampleAnalysisType.1.0.0.json](../../Examples/reference-data/RockSampleAnalysisType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: 2021-09-27](../../Examples/WorkedExamples/CoreAnalysis/README.md)
+* Link to worked examples in context &rarr; [Topic: Core and Rock Sample Analysis](../../Examples/WorkedExamples/CoreAnalysis/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

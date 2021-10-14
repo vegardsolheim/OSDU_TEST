@@ -1,19 +1,8 @@
 [[_TOC_]]
 
-# 2021-09-27
-![E-R Status 2021-09-27](_Illustrations/e-r-2021-09-27.png)
+# Core and Rock Sample Analysis
 
-* **master-data**
-  * [master-data--Core](../../../E-R/master-data/Core.1.0.0.md)  updated, DepthShifts[] swapped for WellLog relationship
-  * [master-data--RockSample](../../../E-R/master-data/RockSample.1.0.0.md)
-  * [master-data--RockStorageFacility](../../../E-R/master-data/RockStorageFacility.1.0.0.md)
-* **reference-data** (unchanged)
-  * [reference-data--CoreType](../../../E-R/reference-data/CoreType.1.0.0.md)
-  * [reference-data--CorePreservationType](../../../E-R/reference-data/CorePreservationType.1.0.0.md)
-  * [reference-data--CoringFluidType](../../../E-R/reference-data/CoringFluidType.1.0.0.md)
-  * [reference-data--RockSampleType](../../../E-R/reference-data/RockSampleType.1.0.0.md)
-
-# 2021-10-07
+## Status 2021-10-07
 
 ![E-R Status 2021-10-07](_Illustrations/e-r-2021-10-07.png)
 

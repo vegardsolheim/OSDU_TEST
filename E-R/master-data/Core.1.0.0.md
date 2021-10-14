@@ -11,7 +11,7 @@ A cylindrical sample of rock. A core bit is used to collect this, in conjunction
 * Link to &rarr; [Authoring Schema Core.1.0.0.json](../../Authoring/master-data/Core.1.0.0.json)
 * Link to &rarr; [Generated Schema Core.1.0.0.json](../../Generated/master-data/Core.1.0.0.json)
 * Link to &rarr; [Example Record Core.1.0.0.json](../../Examples/master-data/Core.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: 2021-09-27](../../Examples/WorkedExamples/CoreAnalysis/README.md)
+* Link to worked examples in context &rarr; [Topic: Core and Rock Sample Analysis](../../Examples/WorkedExamples/CoreAnalysis/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,7 +99,7 @@ A cylindrical sample of rock. A core bit is used to collect this, in conjunction
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.CoreIdentifier| |string|optional|Core Identifier|Business key that identifies this Core. E.g. 421112222200-Core1 with format: <uwbi>-'Core'<sequence number>|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CoreIdentifier| |string|optional|Core Identifier|Business key that identifies this Core. E.g. 421112222200-Core1 with format: <uwbi>-'Core'<sequence number>|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|421112222200-Core1|
 |data.WellboreID &rarr; [Wellbore](Wellbore.1.0.0.md)| |string|optional|Wellbore Id|Unique wellbore identifier.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DataSource| |string|optional|Data Source|The name company that extracted the well core.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DesignatedSource| |string|optional|Designated Source|The individual, company, state, or government agency designated as the source of information for this row.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -125,13 +125,11 @@ A cylindrical sample of rock. A core bit is used to collect this, in conjunction
 |data.CoreRemarks[].Remark| |string|optional|Remark|A descriptive comment for this remark|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CoreRemarks[].DataSource| |string|optional|Data Source|The person, vendor, interpreter or other provider of information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.CoreSections[]_| |_object_|_optional_|_CoreSection_|_An array of core sections._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.CoreSections[].CoreSectionNo| |integer|optional|Core Section No|A sequential number to the core section.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CoreSections[].CoreSectionID| |string|optional|Core Section ID|A sequential number to the core section.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2B|
 |data.CoreSections[].RecoveredAmount| |number|optional|Recovered Amount|The measured amount of core recovered.|(No pattern)|(No format)|UOM:length per length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CoreSections[].RecoveryDate| |string|optional|Recovery Date|The date of the coring operation.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.CoreSections[].TopDepth| |number|optional|Top Depth|The measured depth at the Drill top of this curve.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.CoreSections[].BottomDepth| |number|optional|Bottom Depth|The measured depth at the Drill base of this curve.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.CoreSections[].LogTopDepth| |number|optional|Log Top Depth|The measured depth at the Log top of this curve.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.CoreSections[].LogBottomDepth| |number|optional|Log Bottom Depth|The measured depth at the Log base of this curve.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CoreSections[].TopDepth| |number|optional|Top Depth|The measured depth at the top of this section, typically in driller's depth.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CoreSections[].BottomDepth| |number|optional|Bottom Depth|The measured depth at the base of this section, typically driller's depth.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PreferredDepthShifts &rarr; [WellLog](../work-product-component/WellLog.1.1.0.md)| |string|optional|Preferred Depth Shifts|The WellLog representation carrying the preferred core-depth to logging-depth correction or mapping.|<code>^[\w\-\.]+:work-product-component\-\-WellLog:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellLog](../work-product-component/WellLog.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -46,9 +46,7 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "CoreSections[].TopDepth",
-        "CoreSections[].BottomDepth",
-        "CoreSections[].LogTopDepth",
-        "CoreSections[].LogBottomDepth"
+        "CoreSections[].BottomDepth"
       ]
     }
   ],
@@ -167,7 +165,7 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "CoreIdentifier": "Example CoreIdentifier",
+    "CoreIdentifier": "421112222200-Core1",
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "DataSource": "Example DataSource",
     "DesignatedSource": "Example DesignatedSource",
@@ -200,13 +198,11 @@
     ],
     "CoreSections": [
       {
-        "CoreSectionNo": 2,
+        "CoreSectionID": "2B",
         "RecoveredAmount": 12345.6,
-        "RecoveryDate": "2020-02-13T09:13:15.55Z",
+        "RecoveryDate": "Example Recovery Date",
         "TopDepth": 12345.6,
-        "BottomDepth": 12345.6,
-        "LogTopDepth": 12345.6,
-        "LogBottomDepth": 12345.6
+        "BottomDepth": 12345.6
       }
     ],
     "PreferredDepthShifts": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",

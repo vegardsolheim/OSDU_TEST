@@ -12,7 +12,7 @@ The classification of the core, such as  Conventional Core, Mechanical Sidewall 
 * Link to &rarr; [Authoring Schema CoreType.1.0.0.json](../../Authoring/reference-data/CoreType.1.0.0.json)
 * Link to &rarr; [Generated Schema CoreType.1.0.0.json](../../Generated/reference-data/CoreType.1.0.0.json)
 * Link to &rarr; [Example Record CoreType.1.0.0.json](../../Examples/reference-data/CoreType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: 2021-09-27](../../Examples/WorkedExamples/CoreAnalysis/README.md)
+* Link to worked examples in context &rarr; [Topic: Core and Rock Sample Analysis](../../Examples/WorkedExamples/CoreAnalysis/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

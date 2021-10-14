@@ -12,7 +12,7 @@ The enumeration for PressureMeasurement types like Ambient or Overburden.
 * Link to &rarr; [Authoring Schema PressureMeasurementType.1.0.0.json](../../Authoring/reference-data/PressureMeasurementType.1.0.0.json)
 * Link to &rarr; [Generated Schema PressureMeasurementType.1.0.0.json](../../Generated/reference-data/PressureMeasurementType.1.0.0.json)
 * Link to &rarr; [Example Record PressureMeasurementType.1.0.0.json](../../Examples/reference-data/PressureMeasurementType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: 2021-09-27](../../Examples/WorkedExamples/CoreAnalysis/README.md)
+* Link to worked examples in context &rarr; [Topic: Core and Rock Sample Analysis](../../Examples/WorkedExamples/CoreAnalysis/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -101,7 +101,8 @@
           "properties": {
             "CoreIdentifier": {
               "type": "string",
-              "description": "Business key that identifies this Core. E.g. 421112222200-Core1 with format: <uwbi>-'Core'<sequence number>"
+              "description": "Business key that identifies this Core. E.g. 421112222200-Core1 with format: <uwbi>-'Core'<sequence number>",
+              "example": "421112222200-Core1"
             },
             "WellboreID": {
               "type": "string",
@@ -238,38 +239,34 @@
                 "title": "CoreSection",
                 "description": "An array of core sections.",
                 "properties": {
-                  "CoreSectionNo": {
-                    "type": "integer",
-                    "description": "A sequential number to the core section."
+                  "CoreSectionID": {
+                    "type": "string",
+                    "title": "Core Section ID",
+                    "description": "A sequential number to the core section.",
+                    "example": "2B"
                   },
                   "RecoveredAmount": {
                     "type": "number",
+                    "title": "Recovered Amount",
                     "description": "The measured amount of core recovered.",
                     "x-osdu-frame-of-reference": "UOM:length per length"
                   },
                   "RecoveryDate": {
                     "type": "string",
+                    "title": "Recovery Date",
                     "description": "The date of the coring operation.",
                     "format": "date-time"
                   },
                   "TopDepth": {
                     "type": "number",
-                    "description": "The measured depth at the Drill top of this curve.",
+                    "title": "Top Depth",
+                    "description": "The measured depth at the top of this section, typically in driller's depth.",
                     "x-osdu-frame-of-reference": "UOM:length"
                   },
                   "BottomDepth": {
                     "type": "number",
-                    "description": "The measured depth at the Drill base of this curve.",
-                    "x-osdu-frame-of-reference": "UOM:length"
-                  },
-                  "LogTopDepth": {
-                    "type": "number",
-                    "description": "The measured depth at the Log top of this curve.",
-                    "x-osdu-frame-of-reference": "UOM:length"
-                  },
-                  "LogBottomDepth": {
-                    "type": "number",
-                    "description": "The measured depth at the Log base of this curve.",
+                    "title": "Bottom Depth",
+                    "description": "The measured depth at the base of this section, typically driller's depth.",
                     "x-osdu-frame-of-reference": "UOM:length"
                   }
                 }
