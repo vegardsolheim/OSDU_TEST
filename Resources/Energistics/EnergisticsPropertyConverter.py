@@ -9,6 +9,7 @@ import math
 from typing import Tuple, Union
 import argparse
 import re
+from csv import reader, DictReader
 
 
 class Utility(object):
@@ -181,12 +182,65 @@ class LisSymbolMapBuilder(object):
                                Constants.RP66_V2]
         )
         self.__complete_external_unit_quantity()
-        self.mappings = self.__create_mappings()
-        #  map_path = path.replace('.csv', '-Map.json')
-        #  Utility.save_json(self.mappings, map_path)
-        # self.__save_summary()
+        self.__create_mappings()
+        self.__find_conversions()
+        self.__find_conversions()
+        for key, value in self.lis_dictionary.items():
+            self.__add_summary_record(key, value)
+        # map_path = path.replace('.csv', '-Map.json')
+        # Utility.save_json(self.mappings, map_path)
+        self.__save_summary()
         self.__save_external_unit_of_measure()
         self.__save_external_unit_quantity()
+
+    def __find_conversions(self):
+        for key, value in self.lis_dictionary.items():
+            state = self.__state_from_relationship(value)
+            if state in ['corrected', 'conversion', 'precision']:
+                base_of_conversion = self.__find_base_of_conversion(value)
+                if base_of_conversion:
+                    value['CorrectToExternalUnitOfMeasureID'] = base_of_conversion
+                else:
+                    print('{} ({}) {} - {}'.format(key, value['Name'], state, value['Dimension']))
+
+    def __find_base_of_conversion(self, ref_value: dict) -> Union[str, None]:
+        dim = ref_value.get('Dimension')
+        ref_code = ref_value.get('Code')
+        scale = ref_value.get('Scale')
+        if not dim and not scale:
+            return None
+        result = None
+        tn = 10000000
+        for value in self.lis_dictionary.values():
+            v_dim = value.get('Dimension', '')
+            ctn = value.get('Create Trans', 10000000)
+            state = self.__state_from_relationship(value)
+            if v_dim == dim and value.get('Offset', -1.0) == 0.0 and value.get('Scale', 2.0) == 1.0 and \
+                    state == 'identical' and ctn < tn:
+                tn = ctn
+                result = Constants.create_id(self.EX_UOM_ID,
+                                             [self.LIS_LAS, urllib.parse.quote(value.get('ID', 'Error'), safe=':')])
+        if result:
+            return result
+        s_ratio = 1e31
+        for value in self.lis_dictionary.values():
+            v_dim = value.get('Dimension', '')
+            code = value.get('Code')
+            ratio = value.get('Scale') / scale
+            uom = value.get('UnitOfMeasureID')
+            if not uom:
+                continue
+            if ratio < 1.0:
+                ratio = 1.0 / ratio
+            if v_dim == dim and ref_code != code and ratio < s_ratio:
+                s_ratio = ratio
+                result = Constants.create_id(self.EX_UOM_ID,
+                                             [self.LIS_LAS, urllib.parse.quote(value.get('ID', 'Error'), safe=':')])
+        return result
+
+    @staticmethod
+    def __state_from_relationship(value: dict) -> str:
+        return value.get('MapStateID', ':::').split(':')[2]
 
     def __save_external_unit_of_measure(self):
         root = Utility.get_repo_root()
@@ -270,7 +324,7 @@ class LisSymbolMapBuilder(object):
             return urllib.parse.unquote(':'.join(rid.split(':')[2:]))
         return record_id
 
-    def __create_mappings(self) -> dict:
+    def __create_mappings(self):
         mappings = {}
         for key, value in self.lis_dictionary.items():
             std = value.get(LisSymbolMapBuilder.STANDARD_FORM)
@@ -293,8 +347,16 @@ class LisSymbolMapBuilder(object):
                         if key not in mappings:
                             mapping = attempts[0]
                             mappings[key] = attempts[0]  # if no good mapping was found, assign at least one
+                    else:
+                        print('Oops')
                 else:
-                    mapping = {'mapsFrom': key, 'mapsTo': '', 'state': 'unsupported'}
+                    dim = value.get('Dimension', '')
+                    osdd_dim = self.lis_dim_dictionary.get(dim)
+                    if osdd_dim and osdd_dim.get('UnitQuantityID'):
+                        state = 'conversion'
+                    else:
+                        state = 'unsupported'
+                    mapping = {'mapsFrom': key, 'mapsTo': '', 'state': state}
                     mappings[key] = mapping
                 value['ID'] = key
                 value['Code'] = '{}::{}'.format(self.LIS_LAS, key)
@@ -309,24 +371,6 @@ class LisSymbolMapBuilder(object):
                     Constants.create_id(self.MAP_STATE_ID, [mapping.get('state', 'unsupported')])
                 value['PersistableReference'] = \
                     UnitEssence(key, value['Scale'], value['Offset'], value['Dimension']).persistable_reference()
-                self.__add_summary_record(key, value, mapping)
-        return {'unitMappingSet': {'@version': '1.0',
-                                   'title': 'Mapping from the legacy namespace LIS in '
-                                            'Schlumberger Oilfield Services Data Dictionary (OSDD) to '
-                                            'Energistics unit symbols.',
-                                   'Originator': 'OSDU',
-                                   "description": "This document asserts a mapping from one dictionary to another. "
-                                                  "\n\t\tThe mapping is between items which appear to have the same "
-                                                  "semantics (i.e., are aliases). \n\t\tAll items in the \"from\" "
-                                                  "dictionary are listed. \n\t\tFor each \"from\" item, if no \"to\" "
-                                                  "item is listed then there does not appear to be a direct mapping. "
-                                                  "\n\t\tThis mapping is provided as an aid to migration and "
-                                                  "OSDU makes no guarantee of its accuracy. \n\t\tThe "
-                                                  "Legacy unit symbol definitions from the "
-                                                  "Schlumberger Oilfield Services Data Dictionary was submitted "
-                                                  "to OSDU in September 2021.",
-                                   'unitMap': mappings
-                                   }}
 
     def __compare_to_energistics(self, key: str, std: str, value: dict) -> dict:
         match = self.__compare_lis_to_energistics(value, self.units[std])
@@ -365,22 +409,22 @@ class LisSymbolMapBuilder(object):
         self.unit_quantities = {**dims, **qs}
 
     def __build_unit_dictionary(self, path):
-        with open(path) as f:
-            content = f.read()
-        headers = []
-        for record in content.split('\n'):
-            if headers:
+        standard_form_swap = {'m3/(m.s)': 'm2/s',
+                              ' ': '----',
+                              '""""': '"'}
+        with open(path) as csv_file:
+            for record in DictReader(csv_file):
                 one = {}
                 key = None
-                for i, v in enumerate(record.split(',')):
-                    if i >= len(headers):
-                        continue
-                    if headers[i] == 'Code':
-                        if v == '""""':
-                            v = '"'
+                for k, v in record.items():
+                    if k == 'Code':
+                        v = standard_form_swap.get(v, v)
                         key = v
+                    elif k == 'Standard Form':
+                        v = standard_form_swap.get(v, v)
+                        one[k] = v
                     elif v is not None and v != '':
-                        one[headers[i]] = float(v) if headers[i] in ['Scale', 'Offset'] else v
+                        one[k] = float(v) if k in ['Scale', 'Offset', 'Create Trans'] else v
                 if key:
                     of = one['Offset']
                     one['CoefficientA'] = 0.0 if of == 0.0 else -of
@@ -388,8 +432,6 @@ class LisSymbolMapBuilder(object):
                     one['CoefficientC'] = 1.0
                     one['CoefficientD'] = 0.0
                     self.lis_dictionary[key] = one
-            else:
-                headers = record.split(',')
 
     def __build_unit_dimension_dictionary(self, path):
         with open(path) as f:
@@ -413,8 +455,8 @@ class LisSymbolMapBuilder(object):
             else:
                 headers = record.split(',')
 
-    def __add_summary_record(self, key: str, value: dict, mapping: dict):
-        maps_to = mapping.get('mapsTo', '')
+    def __add_summary_record(self, key: str, value: dict):
+        maps_to = self.__code_from_relationship(value, 'UnitOfMeasureID')
         if maps_to in self.units:
             e_sc, e_of = self.__energistics_scale_offset(self.units[maps_to])
         else:
@@ -428,13 +470,19 @@ class LisSymbolMapBuilder(object):
                              'Scale': value.get('Scale', ''),
                              'Offset': value.get('Offset,', ''),
                              'Energistics': maps_to,
-                             'Mapping State': mapping.get('state', ''),
                              'Energistics Scale': e_sc,
                              'Energistics Offset': e_of,
-                             'UnitOfMeasureID': value.get('UnitOfMeasureID', 'Undefined'),
-                             'MapState': value.get('MapStateID', 'Error'),
-                             'ExternalUnitQuantityID': value.get('ExternalUnitQuantityID', 'Undefined')
+                             'UnitOfMeasureID': self.__code_from_relationship(value, 'UnitOfMeasureID'),
+                             'MapState': self.__code_from_relationship(value, 'MapStateID'),
+                             'ExternalUnitQuantityID': self.__code_from_relationship(value, 'ExternalUnitQuantityID'),
+                             'CorrectToExternalUnitOfMeasureID':
+                                 self.__code_from_relationship(value, 'CorrectToExternalUnitOfMeasureID')
                              })
+
+    @staticmethod
+    def __code_from_relationship(value: dict, key: str) -> str:
+        code = ':'.join(value.get(key, ':::').split(':')[2:])[:-1]
+        return urllib.parse.unquote(code)
 
     def __save_summary(self):
         xls_path = os.path.join(Utility.get_current_root(), *self.REL_PATH, 'LIS-Units-OSDD.xlsx')
