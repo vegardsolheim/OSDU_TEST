@@ -163,6 +163,10 @@ class LisSymbolMapBuilder(object):
     LIS_LAS = 'LIS-LAS'
     SLB_DIM = 'SLB-OSDD'
     EXT_NAMESPACE_ID = ':reference-data--ExternalCatalogNamespace:{}:'
+    DEFAULT = {
+        'Authority': 'Schlumberger',
+        'Revision': '2021-10-08T12:00:00Z'
+    }
 
     def __init__(self):
         self.lis_dictionary = {}
@@ -187,8 +191,6 @@ class LisSymbolMapBuilder(object):
         self.__find_conversions()
         for key, value in self.lis_dictionary.items():
             self.__add_summary_record(key, value)
-        # map_path = path.replace('.csv', '-Map.json')
-        # Utility.save_json(self.mappings, map_path)
         self.__save_summary()
         self.__save_external_unit_of_measure()
         self.__save_external_unit_quantity()
@@ -201,7 +203,7 @@ class LisSymbolMapBuilder(object):
                 if base_of_conversion:
                     value['CorrectToExternalUnitOfMeasureID'] = base_of_conversion
                 else:
-                    print('{} ({}) {} - {}'.format(key, value['Name'], state, value['Dimension']))
+                    print('No conversion found: {} ({}) {} - {}'.format(key, value['Name'], state, value['Dimension']))
 
     def __find_base_of_conversion(self, ref_value: dict) -> Union[str, None]:
         dim = ref_value.get('Dimension')
@@ -257,11 +259,7 @@ class LisSymbolMapBuilder(object):
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['ExternalUnitOfMeasure']
-            fixed = {
-                'Authority': 'Schlumberger',
-                'Revision': '2021-10-08T12:00:00Z'
-            }
-            ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.lis_dictionary)
+            ReferenceDataWorkBook.populate_worksheet(ws, translate, {}, self.lis_dictionary)
             try:
                 wb.save(target)
                 print(Constants.SUCCESS.format(target))
@@ -371,6 +369,12 @@ class LisSymbolMapBuilder(object):
                     Constants.create_id(self.MAP_STATE_ID, [mapping.get('state', 'unsupported')])
                 value['PersistableReference'] = \
                     UnitEssence(key, value['Scale'], value['Offset'], value['Dimension']).persistable_reference()
+                if value.get('Remarks', '').startswith('OSDU'):
+                    value['Authority'] = 'OSDU'
+                    value['Revision'] = '2021-10-15T12:00:00Z'
+                else:
+                    for k, v in self.DEFAULT.items():
+                        value[k] = v
 
     def __compare_to_energistics(self, key: str, std: str, value: dict) -> dict:
         match = self.__compare_lis_to_energistics(value, self.units[std])
@@ -457,11 +461,19 @@ class LisSymbolMapBuilder(object):
 
     def __add_summary_record(self, key: str, value: dict):
         maps_to = self.__code_from_relationship(value, 'UnitOfMeasureID')
+        maps_indirectly_to = self.__code_from_relationship(value, 'CorrectToExternalUnitOfMeasureID')
         if maps_to in self.units:
             e_sc, e_of = self.__energistics_scale_offset(self.units[maps_to])
         else:
-            e_sc = ''
-            e_of = ''
+            lu = maps_indirectly_to.split('::')[-1]
+            if lu:
+                other_value = self.lis_dictionary[lu]
+                maps_to = self.__code_from_relationship(other_value, 'UnitOfMeasureID')
+                e_sc, e_of = self.__energistics_scale_offset(self.units[maps_to])
+                maps_to = '>> {}'.format(maps_to)
+            else:
+                e_sc = ''
+                e_of = ''
 
         self.summary.append({'Key': key,
                              'Dimension': value.get('Dimension', ''),
