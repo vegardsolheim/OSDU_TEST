@@ -86,7 +86,7 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
 
 * Status: Published
 * Governance: FIXED
-* The table below shows all 17 values in the reference-values repository's manifest.
+* The table below shows all 18 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--OSDUJsonExtensions:`|Code|Name|Description|Source|NameAlias[].TerminationDateTime|InactiveIndicator|AttributionAuthority|AttributionRevision|
@@ -94,6 +94,7 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
 |x-osdu-attribution-authority|x-osdu-attribution-authority|x-osdu-attribution-authority|This custom JSON tag indicates that a property is derived from a standard and declares the authority for the standard.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|OSDU|R3|
 |x-osdu-attribution-publication|x-osdu-attribution-publication|x-osdu-attribution-publication|This custom JSON tag indicates that a property is derived from a standard and declares the refers to the standard publication.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|OSDU|R3|
 |x-osdu-attribution-revision|x-osdu-attribution-revision|x-osdu-attribution-revision|This custom JSON tag indicates that a property is derived from a standard and refers to the standard revision.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|OSDU|R3|
+|x-osdu-default-spatial-priority|x-osdu-default-spatial-priority|x-osdu-default-spatial-priority|Some OSDU entities carry more than one spatial location property (a $ref to AbstractSpatialLocation). In order to disambiguate the selection of a default location, this tag has been created. The value ot this extension property is an array of strings. The order determines the priority. The first element has highest priority. Example for master-data--Wellbore:    &quot;x-osdu-default-spatial-priority&quot;: {     &quot;DefaultLocation&quot;: [       &quot;data.ProjectedBottomHoleLocation&quot;,       &quot;data.GeographicBottomHoleLocation&quot;,       &quot;data.SpatialLocation&quot;     ]   }|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 16b07d2b.|None|-|OSDU|R3 M7|
 |x-osdu-existing-standard|x-osdu-existing-standard|x-osdu-existing-standard|This custom JSON tag declares the property as derived from an existing standard. More details are provided via the x-osdu-attribution tags.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|OSDU|R3|
 |x-osdu-frame-of-reference|x-osdu-frame-of-reference|x-osdu-frame-of-reference|This custom JSON tag indicates that a property is subject to frame of reference conversions. The values contain instructions to consumers about what context the property has. The primary consumer is the normalizer available e.g. via the Storage service. Scope: Property.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|-|-|
 |x-osdu-governance-authorities|x-osdu-governance-authorities|x-osdu-governance-authorities|This JSON tag lists the governance authorities for the schema or reference values. Scope Schema.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|OSDU|R3|
