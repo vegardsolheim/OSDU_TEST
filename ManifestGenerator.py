@@ -731,10 +731,6 @@ class ManifestGenerator(object):
         return look_up, records
 
     @staticmethod
-    def __read_previous_manifest_records(file_path: str) -> list:
-        return ReferenceCatalogs.load_manifest_records(file_path)
-
-    @staticmethod
     def __create_data_block(row: dict) -> Tuple[dict, bool]:
         result = {}
         add_me = True
