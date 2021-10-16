@@ -102,7 +102,7 @@
         "Name": "x-osdu-skip-indexing",
         "NameAlias": [
           {
-            "TerminationDateTime": "2021-04-19"
+            "TerminationDateTime": "2021-04-19T00:00:00Z"
           }
         ],
         "InactiveIndicator": true,
@@ -110,7 +110,7 @@
         "Code": "x-osdu-skip-indexing",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "R3",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1."
+        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 5b3f32b3."
       }
     },
     {
