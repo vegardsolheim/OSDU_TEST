@@ -906,15 +906,21 @@ class Report(object):
                     lines.append('## "{}" Schemas'.format(new_group))
                     group = new_group
                 lines.append(fmt.format(entity, ref))
-        lines.append('## Supported File Formats')
+        lines.append('# Other Reports')
+        lines.append('### Supported File Formats')
         ref = pathlib.Path(os.path.relpath(SupportedFormatsReport.SUPPORTED_FORMATS_REPORT_PATH, dir_path)).as_posix()
         lines.append(fmt.format('Table of `work-product-component` types with supported bulk file formats',
                                 ref))
-        lines.append('## Indexer Hints Summary')
+        lines.append('### Indexer Hints Summary')
         ref = pathlib.Path(os.path.relpath(IndexerHintsReport.path(), dir_path)).as_posix()
-        lines.append(fmt.format('Table of schemas with arrays of objects and hints for the indexer',
+        lines.append(fmt.format('Table of schemas with arrays of objects and hints for the indexer.',
                                 ref))
-        lines.append('## Changes compared to Community Mirror Site')
+        lines.append('### Summary of Virtual Properties')
+        ref = pathlib.Path(os.path.relpath(VirtualPropertiesReport.path(), dir_path)).as_posix()
+        lines.append(fmt.format('Table of schemas and their selected default map location priority and default name.',
+                                ref))
+
+        lines.append('### Changes compared to Community Mirror Site')
         ref = pathlib.Path(os.path.relpath(ChangeReport.get_change_report_path(), dir_path)).as_posix()
         lines.append(fmt.format('Table of changes/additions of objects',
                                 ref))
