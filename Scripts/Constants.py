@@ -71,6 +71,9 @@ class Constants(object):
     SIDE_CAR = 'SideCar'
     NO_SYSTEM_PROPERTIES_GROUP_TYPES = ['abstract', 'manifest', 'data-collection']  # they are NOT group-types!
     GENERIC = 'Generic'
+    MASTER_DATA_GROUP_TYPE = GROUP_TYPES[0]
+    WP_GROUP_TYPE = GROUP_TYPES[1]
+    WPC_GROUP_TYPE = GROUP_TYPES[2]
     REFERENCE_DATA_GROUP_TYPE = GROUP_TYPES[3]  # watch that reference-data stays
     DATASET_DATA_GROUP_TYPE = GROUP_TYPES[5]  # watch that dataset stays
     TYPE_GROUP_TYPE = GROUP_TYPES[6]
@@ -168,6 +171,25 @@ class Constants(object):
     SCHEMA_STATUS_PUBLISHED = 'PUBLISHED'
     SCHEMA_STATUS_DEVELOPMENT = 'DEVELOPMENT'
     COL_SEP = '|'
+    MASTER_DATA_FACILITY = 'master-data/Facility'
+    MASTER_DATA_PROJECT = 'master-data/Project'
+    MASTER_DATA_SIDE_CAR = 'master-data/SideCar'
+    VIRTUAL_DEFAULT_NAME = 'data.VirtualProperties.DefaultName'
+    VIRTUAL_DEFAULT_LOCATION = 'data.VirtualProperties.DefaultLocation'
+    VIRTUAL_PRIORITY = 'priority'
+    PATH = 'path'
+
+    @staticmethod
+    def create_virtual_property_structure(p_type: str, priority: list) -> dict:
+        return {Constants.TYPE: p_type, Constants.VIRTUAL_PRIORITY: priority}
+
+    @staticmethod
+    def parse_virtual_property_dict(v_property:dict) -> Tuple[str, list]:
+        if not isinstance(v_property, dict):
+            return Constants.OBJECT, []
+        p_type = v_property.get(Constants.TYPE, Constants.OBJECT)
+        priorities = v_property.get(Constants.VIRTUAL_PRIORITY, [])
+        return p_type, priorities
 
     @staticmethod
     def skip_this(entity: str) -> bool:

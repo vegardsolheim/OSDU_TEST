@@ -13,6 +13,7 @@ from Scripts.OsduProposalTemplate import OsduProposalTemplate
 from Scripts.ProposalConstants import ProposalConstants as Pc
 from Scripts.ProposalGeneratorConstants import ProposalGeneratorConstants as Pgc
 from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelationships
+from Scripts.VirtualProperties import VirtualProperties
 
 
 class ProposalGenerator(object):
@@ -52,6 +53,7 @@ class ProposalGenerator(object):
         self.workbook = None
         self.workbook_path = None
         self.generated = None
+        self.virtual_properties = None
         self.hdr_lookup = {}
         self.rec_lookup = {}
         self.wb = None
@@ -119,6 +121,7 @@ class ProposalGenerator(object):
         self.workbook = OsduProposalTemplate(wb_path)
         self.entity_prp = self.__extract_entity_properties()
         self.__setup_main_sheet()
+        self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         self.workbook.save()
 
     def __scan_properties(self, ws: WS, schema=None, start_idx=0):
@@ -425,20 +428,44 @@ class ProposalGenerator(object):
             self.__set_master_sub_type(result, side_car)
         elif result[Pgc.HDR_GTY] == 'work-product-component':
             self.__set_wpc_sub_type(result, side_car)
+        self.__set_virtual_property_defaults(result)
         return result
+
+    def __set_virtual_property_defaults(self, result: dict):
+        vp = self.generated.get(Constants.OSDU_VIRTUAL_PROPERTIES, {})
+        if len(vp) == 0:
+            priorities = None
+            group_type = result[Pgc.HDR_GTY]
+            if group_type == Constants.MASTER_DATA_FACILITY:
+                priorities = [{Constants.PATH: 'data.FacilityName'}]
+            elif group_type == Constants.MASTER_DATA_PROJECT:
+                priorities = [{Constants.PATH: 'data.ProjectName'}]
+            if priorities:
+                vp[Constants.VIRTUAL_DEFAULT_NAME] = \
+                    Constants.create_virtual_property_structure(Constants.STRING, priorities)
+            priorities = None
+            if group_type.startswith('master-data'):
+                priorities = [{Constants.PATH: 'data.SpatialLocation'}]
+            elif group_type.startswith(Constants.WPC_GROUP_TYPE):
+                priorities = [{Constants.PATH: 'data.SpatialArea'},
+                              {Constants.PATH: 'data.SpatialPoint'}]
+            if priorities:
+                vp[Constants.VIRTUAL_DEFAULT_LOCATION] = \
+                    Constants.create_virtual_property_structure(Constants.OBJECT, priorities)
+        self.virtual_properties = VirtualProperties(vp)
 
     def __set_master_sub_type(self, result: dict, side_car: Union[list, None]):
         if side_car is not None:
-            result[Pgc.HDR_GTY] = 'master-data/SideCar'
+            result[Pgc.HDR_GTY] = Constants.MASTER_DATA_SIDE_CAR
         else:
             prp = self.generated.get(Constants.PROPERTIES,
                                      dict()).get(Constants.SYS_DATA, dict()).get(Constants.ALL_OF, dict())
             for one in prp:
                 d_ref = one.get(Constants.D_REF, '')
                 if 'AbstractProject' in d_ref:
-                    result[Pgc.HDR_GTY] = 'master-data/Project'
+                    result[Pgc.HDR_GTY] = Constants.MASTER_DATA_PROJECT
                 elif 'AbstractFacility' in d_ref:
-                    result[Pgc.HDR_GTY] = 'master-data/Facility'
+                    result[Pgc.HDR_GTY] = Constants.MASTER_DATA_FACILITY
 
     @staticmethod
     def __set_wpc_sub_type(result: dict, side_car: Union[list, None]):
@@ -484,6 +511,8 @@ class ProposalGenerator(object):
         }
 
     def __update_proposal(self, source: str):
+        if not source:
+            exit('Error: no proposal to update.')
         fn = os.path.splitext(os.path.basename(source))[0]
         self.sem_version = '.'.join(fn.split('.')[-3:])
         self.workbook_path = source.replace(Constants.EXCEL_EXTENSION, '.upd' + Constants.EXCEL_EXTENSION)
