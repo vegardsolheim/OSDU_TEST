@@ -15,6 +15,7 @@ from Scripts.ChangeReport import ChangeReport
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 from Scripts.IndexerHintsReport import IndexerHintsReport
+from Scripts.DefaultSpatialPriorityReport import DefaultSpatialPriorityReport
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
 from Scripts.ProposalInventory import ProposalInventory
 
@@ -71,6 +72,8 @@ class Report(object):
         self.current_structure = entity
         self.kind = schema.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:None:0.0.0')
         cumulative_name = ' '
+        self.spatial_priority = self.__get_spatial_priority(schema)
+        self.spatial_priority_actual = {}
         self.definitions = schema.get('definitions')
         self.__process_schema(schema, cumulative_name, all_properties, ' ')
         if self.__need_review_proposal():
@@ -83,6 +86,20 @@ class Report(object):
                     for item in value:
                         text_file.write('\t'.join(item) + '\n')
         self.__create_report(entity, schema, all_properties, path)
+
+    @staticmethod
+    def __get_spatial_priority(schema) -> list:
+        try:
+            array = schema.get(Constants.OSDU_VIRTUAL_PROPERTIES, {}).get(Constants.VIRTUAL_DEFAULT_LOCATION, {}).get(
+                Constants.VIRTUAL_PRIORITY, [])
+            result = [
+                element.get(Constants.PATH)
+                for element in array
+                if Constants.PATH in element
+            ]
+        except AttributeError:
+            result = []
+        return result
 
     def __create_report(self, entity, schema, all_properties, path):
         md_path = Utility.make_md_path(path)
@@ -324,6 +341,7 @@ class Report(object):
     def __process_schema(self, schema, cumulative_name, all_properties, parent_type, parent_schema=None, required=None):
         if isinstance(schema, dict):
             self.__record_indexer_hints(cumulative_name, parent_schema)
+            self.__record_spatial_priority(cumulative_name, schema)
             self.__add_object_description(schema, cumulative_name, all_properties, parent_type, parent_schema, required)
             if Constants.PROPERTIES in schema:
                 self.__process_schema_properties(all_properties, cumulative_name, parent_type, schema)
@@ -373,6 +391,20 @@ class Report(object):
                 if 'Manifest' in self.entity:
                     comments.append('Not persisted, thus not indexed')
                 IndexerHintsReport.add_indexer_hint(self.kind, cumulative_name, hint, ', '.join(comments))
+
+    def __record_spatial_priority(self, cumulative_name: str, schema):
+        if isinstance(schema, dict) and Constants.ABSTRACT_SPATIAL_LOCATION in schema.get(Constants.D_REF, ''):
+            idx = len(self.spatial_priority_actual)
+            comment = 'Not in list'
+            if isinstance(self.spatial_priority, list) and cumulative_name in self.spatial_priority:
+                idx = self.spatial_priority.index(cumulative_name)
+                comment = 'Schema Controlled Order'
+            if idx in self.spatial_priority_actual:
+                comment += ' conflict with ' + self.spatial_priority_actual[idx]
+            self.spatial_priority_actual[idx] = {'name': cumulative_name, 'comment': comment}
+            DefaultSpatialPriorityReport.add_default_spatial_priority(self.kind, cumulative_name,
+                                                                      self.spatial_priority_actual,
+                                                                      self.spatial_priority)
 
     def __watch_deprecation(self, cumulative_name, schema):
         description = schema.get(Constants.DESCRIPTION, '')

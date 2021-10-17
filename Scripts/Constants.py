@@ -156,6 +156,7 @@ class Constants(object):
     X_INHERITING_FROM = 'x-osdu-inheriting-from-kind'
     X_SUPPORTED_FORMATS = 'x-osdu-supported-file-formats'
     X_SIDE_CAR = 'x-osdu-side-car-type-to'
+    ABSTRACT_SPATIAL_LOCATION = 'AbstractSpatialLocation'
     ABSTRACTIONS = {'AbstractWPCActivity': 'Activity',
                     'AbstractProjectActivity': 'Activity',
                     'AbstractReferenceType': 'ReferenceType',
