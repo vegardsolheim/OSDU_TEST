@@ -1,9 +1,29 @@
 from copy import deepcopy
 from typing import Union
+from Scripts.Constants import Constants
+
 
 class VirtualProperties(object):
     ARRAY = '[]'
     NESTED = '.'
+    WPC_SPATIAL = [{Constants.PATH: 'data.SpatialArea'}, {Constants.PATH: 'data.SpatialPoint'}]
+    MST_SPATIAL = [{Constants.PATH: 'data.SpatialLocation'}]
+    DEFAULT_NAME = [{Constants.PATH: 'data.Name'}]
+    NAME_EXCEPTIONS = {
+        "osdu:wks:master-data--Agreement:1.0.0": "AgreementName",
+        "osdu:wks:master-data--Basin:1.0.0": "BasinName",
+        "osdu:wks:master-data--Field:1.0.0": "FieldName",
+        "osdu:wks:master-data--GeoPoliticalEntity:1.0.0": "GeoPoliticalEntityName",
+        "osdu:wks:master-data--Organisation:1.0.0": "OrganisationName",
+        "osdu:wks:master-data--Play:1.0.0": "PlayName",
+        "osdu:wks:master-data--Prospect:1.0.0": "ProspectName",
+        "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0": "ProjectName",
+        "osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0": "ProjectName",
+        "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0": "ProjectName",
+        "osdu:wks:master-data--SeismicProcessingProject:1.0.0": "ProjectName",
+        "osdu:wks:master-data--Well:1.0.0": "FacilityName",
+        "osdu:wks:master-data--Wellbore:1.0.0": "FacilityName"
+    }
 
     def __init__(self, v_properties: dict):
         self.virtual_properties = v_properties
@@ -25,6 +45,36 @@ class VirtualProperties(object):
             self.value_dict[key] = {}
             self.__recursive_name_extraction(key, value, [], headers, self.value_dict)
         return headers
+
+    @staticmethod
+    def default_virtual_properties(schema: dict) -> Union[dict, None]:
+        kind = Constants.get_kind(schema)
+        group_type = Constants.get_group_type(schema)
+        if group_type == '':
+            return None
+        entity = Constants.get_entity_type(schema)
+        vp_dict = {}
+        spatial = None
+        if group_type in [Constants.WP_GROUP_TYPE, Constants.WPC_GROUP_TYPE]:
+            spatial = VirtualProperties.WPC_SPATIAL
+        elif group_type == Constants.MASTER_DATA_GROUP_TYPE:
+            if entity == 'Wellbore':
+                spatial = [{Constants.PATH: 'data.ProjectedBottomHoleLocation'},
+                           {Constants.PATH: 'data.GeographicBottomHoleLocation'},
+                           {Constants.PATH: 'data.SpatialLocation'}]
+            else:
+                spatial = VirtualProperties.MST_SPATIAL
+        if spatial:
+            vp_dict[Constants.VIRTUAL_DEFAULT_LOCATION] = {Constants.TYPE: Constants.OBJECT,
+                                                           Constants.VIRTUAL_PRIORITY: spatial}
+        if kind in VirtualProperties.NAME_EXCEPTIONS:
+            name_priorities = [{Constants.PATH: 'data.{}'.format(VirtualProperties.NAME_EXCEPTIONS[kind])}]
+        else:
+            name_priorities = VirtualProperties.DEFAULT_NAME
+        vp_dict[Constants.VIRTUAL_DEFAULT_NAME] = {Constants.TYPE: Constants.STRING,
+                                                   Constants.VIRTUAL_PRIORITY: name_priorities}
+        vp = VirtualProperties(vp_dict)
+        return vp.virtual_properties
 
     @staticmethod
     def __recursive_name_extraction(key: str, value, cumulative_path: list, headers: list, value_dict: dict):

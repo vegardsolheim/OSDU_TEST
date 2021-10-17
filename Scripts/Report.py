@@ -15,7 +15,7 @@ from Scripts.ChangeReport import ChangeReport
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 from Scripts.IndexerHintsReport import IndexerHintsReport
-from Scripts.DefaultSpatialPriorityReport import DefaultSpatialPriorityReport
+from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
 from Scripts.ProposalInventory import ProposalInventory
 
@@ -72,7 +72,8 @@ class Report(object):
         self.current_structure = entity
         self.kind = schema.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:None:0.0.0')
         cumulative_name = ' '
-        self.spatial_priority = self.__get_spatial_priority(schema)
+        self.spatial_priority = self.__get_default_priority(schema, Constants.VIRTUAL_DEFAULT_LOCATION)
+        self.name_priority = self.__get_default_priority(schema, Constants.VIRTUAL_DEFAULT_NAME)
         self.spatial_priority_actual = {}
         self.definitions = schema.get('definitions')
         self.__process_schema(schema, cumulative_name, all_properties, ' ')
@@ -88,9 +89,9 @@ class Report(object):
         self.__create_report(entity, schema, all_properties, path)
 
     @staticmethod
-    def __get_spatial_priority(schema) -> list:
+    def __get_default_priority(schema, what: str) -> list:
         try:
-            array = schema.get(Constants.OSDU_VIRTUAL_PROPERTIES, {}).get(Constants.VIRTUAL_DEFAULT_LOCATION, {}).get(
+            array = schema.get(Constants.OSDU_VIRTUAL_PROPERTIES, {}).get(what, {}).get(
                 Constants.VIRTUAL_PRIORITY, [])
             result = [
                 element.get(Constants.PATH)
@@ -402,9 +403,10 @@ class Report(object):
             if idx in self.spatial_priority_actual:
                 comment += ' conflict with ' + self.spatial_priority_actual[idx]
             self.spatial_priority_actual[idx] = {'name': cumulative_name, 'comment': comment}
-            DefaultSpatialPriorityReport.add_default_spatial_priority(self.kind, cumulative_name,
-                                                                      self.spatial_priority_actual,
-                                                                      self.spatial_priority)
+            VirtualPropertiesReport.add_default_spatial_priority(self.kind, cumulative_name,
+                                                                 self.spatial_priority_actual,
+                                                                 self.spatial_priority,
+                                                                 self.name_priority)
 
     def __watch_deprecation(self, cumulative_name, schema):
         description = schema.get(Constants.DESCRIPTION, '')

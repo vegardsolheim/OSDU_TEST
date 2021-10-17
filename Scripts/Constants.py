@@ -354,6 +354,27 @@ class Constants(object):
         return ''
 
     @staticmethod
+    def get_entity_type(schema: dict) -> str:
+        try:
+            kind = schema[Constants.X_SCHEMA_SOURCE]
+            if Constants.SEPARATOR_UNESCAPED in kind.split(':')[2]:
+                return kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[1]
+            else:
+                return kind.split(':')[2]
+        except KeyError:
+            pass
+        return ''
+
+    @staticmethod
+    def get_semantic_version(schema: dict) -> str:
+        try:
+            kind = schema[Constants.X_SCHEMA_SOURCE]
+            return kind.split(':')[3]
+        except KeyError:
+            pass
+        return ''
+
+    @staticmethod
     def get_kind(schema: dict) -> str:
         try:
             return schema[Constants.X_SCHEMA_SOURCE]
