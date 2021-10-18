@@ -4,7 +4,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/ExternalUnitQuantity.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ExternalUnitQuantity",
-  "description": "An external unit quantity definition to map to a platform standard UnitQuantity record.",
+  "description": "An external unit quantity definition to map to a platform standard UnitQuantity record. An ExternalUnitQuantity record can be seen as an 'alias' for the UnitQuantityID it refers to. Adding NameAliases to UnitQuantity is, however, not recommended because local overrides may be lost when new OSDU updates are shipped.",
   "type": "object",
   "allOf": [
     {
@@ -30,7 +30,7 @@
         "UnitQuantityID": {
           "type": "string",
           "title": "Unit Quantity ID",
-          "description": "The platform standard UnitQuantity record, to which this ExternalUnitQuantity record is mapped.",
+          "description": "The platform standard UnitQuantity record, to which this ExternalUnitQuantity record is mapped. This record may be understood as an alias to the standard UniQuantity.",
           "example": "partition-id:reference-data--UnitQuantity:length:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitQuantity:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
