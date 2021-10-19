@@ -46,7 +46,22 @@
     "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:text%2Fcsv:",
     "SchemaFormatTypeID": "namespace:reference-data--SchemaFormatType:CWLS%20LAS3:",
     "Endian": "BIG",
-    "DatasetProperties": {},
+    "DatasetProperties": {
+      "FileSourceInfo": {
+        "FileSource": "s3://default_bucket/r1/data/provided/documents/1000.witsml",
+        "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/1000.witsml",
+        "PreloadFileCreateUser": "somebody@acme.org",
+        "PreloadFileCreateDate": "2019-12-16T11:46:20.163Z",
+        "PreloadFileModifyUser": "somebody.else@acme.org",
+        "PreloadFileModifyDate": "2019-12-20T17:20:05.356Z",
+        "Name": "1000.witsml",
+        "FileSize": "95463",
+        "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application%2Fgeo%2Bjson:",
+        "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
+        "ChecksumAlgorithm": "SHA-256"
+      }
+    },
+    "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
     "SpatialReference": {
       "CoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS.OSDU::32021::15851:",
       "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
