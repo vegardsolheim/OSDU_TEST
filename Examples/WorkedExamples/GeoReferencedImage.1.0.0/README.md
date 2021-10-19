@@ -28,7 +28,10 @@ geo-referenced image.
 ![VerticalCurtain.png](illustrations/VerticalCurtain.png)
 
 This example demonstrates a vertical spatial reference like a curtain. The curtain is hanging vertically from the
-polyline path on the map.
+polyline path on the map. The image example is [available here](./dataset/NPD-LithoChartNorthSea.png), the respective
+dataset record referring to the image is available here as [File.Image.PNG](./dataset/File.Image.PNG-Example.json). This
+dataset, in turn, is referred to b
+the [work-product-component--GeoReferencedImage record](./work-product-component/Curtain-Example.json)
 
 # Appendix
 
