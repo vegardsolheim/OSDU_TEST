@@ -2,7 +2,7 @@
 
 The examples below describe the same 'transaction', 
 * one [SeismicTraceData record](../../SeismicLoadingManifests/Examples/Records/seismic/seismic-wpc.json) as input to an image extraction, and
-* one [GeoReferencedImage output record](../work-product-component/GeoReferencedImage-Example.json).
+* one [GeoReferencedImage output record](../work-product-component/SeismicImage-Example.json).
 * the records are referenced by either 
   * a `work-product--SeismicGeoRefImageWorkProduct`, or
   * a (not required, but helpful for organization) `master-data--ActivityTemplate`, (which corresponds to the 'schema' of the `SeismicGeoRefImageWorkProduct`),  and 
