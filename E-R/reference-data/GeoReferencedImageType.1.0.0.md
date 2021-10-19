@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# GeoReferencedImageType [Status: Pending]
+# GeoReferencedImageType [Status: Accepted]
 The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GeoReferencedImageType:1.0.0`
 * Governance Authorities: OSDU

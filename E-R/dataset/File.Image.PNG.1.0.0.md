@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# File.Image.PNG [Status: Pending]
+# File.Image.PNG [Status: Accepted]
 An image file in Portable Network Graphics (PNG) format, https://en.wikipedia.org/wiki/Portable_Network_Graphics.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Image.PNG:1.0.0`
 * Governance Authorities: OSDU

@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# File.Image.TIFF [Status: Pending]
+# File.Image.TIFF [Status: Accepted]
 An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/TIFF.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Image.TIFF:1.0.0`
 * Governance Authorities: OSDU

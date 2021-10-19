@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# File.Image.JPEG [Status: Pending]
+# File.Image.JPEG [Status: Accepted]
 An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Image.JPEG:1.0.0`
 * Governance Authorities: OSDU
