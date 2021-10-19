@@ -99,7 +99,7 @@ the `"data"` block:
   "MapStateID": "partition-id:reference-data--CatalogMapStateType:conversion:"
 }
 ```
-
+**Note the absence of `"UnitOfMeasureID"`!**
 This means there is **_no direct mapping_**. The `CorrectToExternalUnitOfMeasureID` refers however to another
 legacy `reference-data--ExternalUnitOfMeasure` [record](./records/LOCAL/LIS-LAS--PA.json), which is mapped to a standard
 platform unit:
