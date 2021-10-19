@@ -97,6 +97,9 @@
           "$ref": "../abstract/AbstractDataset.1.0.0.json"
         },
         {
+          "$ref": "../abstract/AbstractFile.1.0.0.json"
+        },
+        {
           "type": "object",
           "properties": {
             "CoordinateReferenceSystemID": {
@@ -166,6 +169,10 @@
     {
       "name": "Dataset",
       "kind": "osdu:wks:AbstractDataset:1.0.0"
+    },
+    {
+      "name": "File",
+      "kind": "osdu:wks:AbstractFile:1.0.0"
     }
   ]
 }

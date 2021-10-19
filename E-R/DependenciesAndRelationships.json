@@ -2758,7 +2758,8 @@
   },
   "File.Image.JPEG.1.0.0": {
     "dependencies": [
-      "AbstractDataset.1.0.0"
+      "AbstractDataset.1.0.0",
+      "AbstractFile.1.0.0"
     ],
     "entity_name": "File.Image.JPEG",
     "group": "dataset",
@@ -2766,6 +2767,10 @@
       {
         "kind": "osdu:wks:AbstractDataset:1.0.0",
         "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.0",
+        "name": "File"
       }
     ],
     "kind": "osdu:wks:dataset--File.Image.JPEG:1.0.0",
@@ -2776,12 +2781,20 @@
         "targetEntity": "AbstractDataset.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
   "File.Image.PNG.1.0.0": {
     "dependencies": [
-      "AbstractDataset.1.0.0"
+      "AbstractDataset.1.0.0",
+      "AbstractFile.1.0.0"
     ],
     "entity_name": "File.Image.PNG",
     "group": "dataset",
@@ -2789,6 +2802,10 @@
       {
         "kind": "osdu:wks:AbstractDataset:1.0.0",
         "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.0",
+        "name": "File"
       }
     ],
     "kind": "osdu:wks:dataset--File.Image.PNG:1.0.0",
@@ -2799,12 +2816,20 @@
         "targetEntity": "AbstractDataset.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
   "File.Image.TIFF.1.0.0": {
     "dependencies": [
-      "AbstractDataset.1.0.0"
+      "AbstractDataset.1.0.0",
+      "AbstractFile.1.0.0"
     ],
     "entity_name": "File.Image.TIFF",
     "group": "dataset",
@@ -2812,6 +2837,10 @@
       {
         "kind": "osdu:wks:AbstractDataset:1.0.0",
         "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.0",
+        "name": "File"
       }
     ],
     "kind": "osdu:wks:dataset--File.Image.TIFF:1.0.0",
@@ -2822,12 +2851,20 @@
         "targetEntity": "AbstractDataset.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
   "File.Image.WorldFile.1.0.0": {
     "dependencies": [
       "AbstractDataset.1.0.0",
+      "AbstractFile.1.0.0",
       "AbstractSpatialReference.1.0.0"
     ],
     "entity_name": "File.Image.WorldFile",
@@ -2836,6 +2873,10 @@
       {
         "kind": "osdu:wks:AbstractDataset:1.0.0",
         "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.0",
+        "name": "File"
       }
     ],
     "kind": "osdu:wks:dataset--File.Image.WorldFile:1.0.0",
@@ -2844,6 +2885,13 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -2858,7 +2906,8 @@
   },
   "File.OGC.GeoTIFF.1.0.0": {
     "dependencies": [
-      "AbstractDataset.1.0.0"
+      "AbstractDataset.1.0.0",
+      "AbstractFile.1.0.0"
     ],
     "entity_name": "File.OGC.GeoTIFF",
     "group": "dataset",
@@ -2866,6 +2915,10 @@
       {
         "kind": "osdu:wks:AbstractDataset:1.0.0",
         "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.0",
+        "name": "File"
       }
     ],
     "kind": "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0",
@@ -2874,6 +2927,13 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },

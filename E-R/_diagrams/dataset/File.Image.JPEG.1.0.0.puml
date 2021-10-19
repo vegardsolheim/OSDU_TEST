@@ -20,10 +20,16 @@ package "File.Image.JPEG.1.0.0 Entity" <<rectangle>>
 {
 abstract class "Abstraction of Dataset" <<Dataset>>
 "Abstraction of Dataset" <|-- "File:Image:JPEG"
+abstract class "Abstraction of File" <<File>>
+"Abstraction of File" <|-- "File:Image:JPEG"
 class "File:Image:JPEG" <<dataset>>
    note top of "File:Image:JPEG" : Class evaluated\nin this E-R diagram
    abstract class "AbstractDataset" <<abstract>>
+   abstract class "AbstractFile" <<abstract>>
+   abstract class "AbstractFileSourceInfo" <<abstract>>
+   "AbstractFile" *-- "1" "AbstractFileSourceInfo" : "FileSourceInfo"
    "File:Image:JPEG" *-- "1" "AbstractDataset" : "allOf"
+   "File:Image:JPEG" *-- "1" "AbstractFile" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

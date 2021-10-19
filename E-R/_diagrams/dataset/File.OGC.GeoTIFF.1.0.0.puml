@@ -20,10 +20,16 @@ package "File.OGC.GeoTIFF.1.0.0 Entity" <<rectangle>>
 {
 abstract class "Abstraction of Dataset" <<Dataset>>
 "Abstraction of Dataset" <|-- "File:OGC:GeoTIFF"
+abstract class "Abstraction of File" <<File>>
+"Abstraction of File" <|-- "File:OGC:GeoTIFF"
 class "File:OGC:GeoTIFF" <<dataset>>
    note top of "File:OGC:GeoTIFF" : Class evaluated\nin this E-R diagram
    abstract class "AbstractDataset" <<abstract>>
+   abstract class "AbstractFile" <<abstract>>
+   abstract class "AbstractFileSourceInfo" <<abstract>>
+   "AbstractFile" *-- "1" "AbstractFileSourceInfo" : "FileSourceInfo"
    "File:OGC:GeoTIFF" *-- "1" "AbstractDataset" : "allOf"
+   "File:OGC:GeoTIFF" *-- "1" "AbstractFile" : "allOf"
    class "CoordinateReferenceSystem" <<reference-data>>
    "File:OGC:GeoTIFF" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"

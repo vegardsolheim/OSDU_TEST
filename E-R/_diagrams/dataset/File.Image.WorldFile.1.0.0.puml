@@ -20,9 +20,14 @@ package "File.Image.WorldFile.1.0.0 Entity" <<rectangle>>
 {
 abstract class "Abstraction of Dataset" <<Dataset>>
 "Abstraction of Dataset" <|-- "File:Image:WorldFile"
+abstract class "Abstraction of File" <<File>>
+"Abstraction of File" <|-- "File:Image:WorldFile"
 class "File:Image:WorldFile" <<dataset>>
    note top of "File:Image:WorldFile" : Class evaluated\nin this E-R diagram
    abstract class "AbstractDataset" <<abstract>>
+   abstract class "AbstractFile" <<abstract>>
+   abstract class "AbstractFileSourceInfo" <<abstract>>
+   "AbstractFile" *-- "1" "AbstractFileSourceInfo" : "FileSourceInfo"
    abstract class "AbstractSpatialReference" <<abstract>>
    class "CoordinateReferenceSystem" <<reference-data>>
    "AbstractSpatialReference" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
@@ -43,6 +48,7 @@ class "File:Image:WorldFile" <<dataset>>
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
    "AbstractSpatialReference" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    "File:Image:WorldFile" *-- "1" "AbstractDataset" : "allOf"
+   "File:Image:WorldFile" *-- "1" "AbstractFile" : "allOf"
    "File:Image:WorldFile" *-- "1" "AbstractSpatialReference" : "SpatialReference"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
