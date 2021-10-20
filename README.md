@@ -82,11 +82,13 @@ Given Authoring and Published workbooks, create reference value load
 manifests.
 
 optional arguments:
-  -h, --help     show this help message and exit
-  -r R           The reference value type name to parse the workbook(s) and
-                 generate the manifest(s) for (comma-separated filenames
-                 without extension); no argument: generate all manifests.
-  -no_manifests  Do not generate manifests, just update the README.md
+  -h, --help           show this help message and exit
+  -r R                 The reference value type name to parse the workbook(s)
+                       and generate the manifest(s) for (comma-separated
+                       filenames without extension); no argument: generate all
+                       manifests.
+  -no_manifests        Do not generate manifests, just update the README.md
+  -no_integrity_tests  Do not run the referential integrity tests
 ```
 
 Typically, the `ManifestGenerator` is executed at least twice in the editing process:
@@ -97,8 +99,22 @@ Typically, the `ManifestGenerator` is executed at least twice in the editing pro
    will put the correct commit SHA into the `Source` properties of any added/updated records.
    This will also update the [Manifests/README.md](./Manifests/README.md) report. 
 5. If the [Manifests/README.md](./Manifests/README.md)  does not contain any uncommitted 
-   workbooks and not contain any manifests in the Missing Governance folder - the
+   workbooks and does not contain any manifests in the Missing Governance folder - the
    commits can be pushed to the branch.
+
+##### Error Codes 
+The following table lists error messages and their meaning:
+
+Error message|Description
+---|---
+Error: {ReferenceValueType} contains unresolved references.<br>Original# {}, valid# {}<br>Scratch manifest: {}|The referential integrity of the manifest is broken; there are children records, which refer to non-existing parents. The original manifest is not overwritten, a scratch manifest file is generated to assist in finding the bad records. 
+Unresolved Reference(s) in record id {id}:<br>{list of references}'|A listing of the non-existing record ids.
+Error: Catalog {ReferenceValueType} member {id} refers to non-existing {id}|Each reference to non-existing external records is reported like this, followed by a summary of unique `id`s, see next row.
+Summary of missing record ids: {List}|The referential integrity test found `id`s, which are not found in OSDU reference value manifests.
+Error: missing record id in {ReferenceValueType}|Reference value records must have a prescribed `id`, which is found missing.
+Error: duplicate record id {RecordId} in {ReferenceValueType}<br>or<br>Error: duplicate id: {recordId}|There are redundant or conflicting records in this manifest.
+Warning: one or more reference value workbooks contain uncommitted changes.<br>- Please commit changed workbooks and re-run to update the manifests and report:<br>- >>> `python ManifestGenerator.py -r "<ValueType1.1.0.0.xlsx,ValueType2.1.0.0.xlsx>"`<br>- and commit the updated manifests and Manifests/README.md.|Follow the instructions, commit the workbooks and re-run the ManifestGenerator.
+Warning: multiple manifests for same type: {ReferenceValueType}|Did the governance type change? JSON manifests for the same type are found in different folders.
 
 ##### Spell Checking
 The generator also performs spell checking. Please pay attention to 
@@ -145,7 +161,10 @@ value types is listed with
 * `git` Status (committed or uncommitted changes)
 * hyperlink to the workbook
 * hyperlink to the loading manifest file (or 'Empty manifest file' if
-  the workbook did not contain values).
+  the workbook did not contain values). If the manifest is part of a merged manifest 
+  (cyclic schema dependencies) this is indicated and a link to the merged manifest is
+  provided. The loading sequence number is indicated behind the loadable manifest in square brackets.
+  The sequence starts at [0].
 * Last Commit Date (UTC)
   
 # Preparations 

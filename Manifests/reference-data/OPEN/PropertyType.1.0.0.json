@@ -60247,38 +60247,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:008c640f-1b7d-422a-996f-51f6fb59602b",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "dimensionless rectangle height",
-        "ID": "008c640f-1b7d-422a-996f-51f6fb59602b",
-        "Description": "Rectangle height divided by reference length (\"ByD\")",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "rectangle width",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:67625358-ebe3-470f-a9d8-30dd68570adf:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Code": "dimensionless rectangle height",
-        "Source": "Workbook Published/PropertyType.1.0.0.xlsx; commit SHA f596ae56."
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--PropertyType:9721804d-4013-4e1c-80d4-d9ccbad134ff",
       "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
       "acl": {
@@ -143764,6 +143732,38 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:6be368af-6bef-43ac-bed7-81a8744e5dac:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
         "Code": "water wettability index",
+        "Source": "Workbook Published/PropertyType.1.0.0.xlsx; commit SHA f596ae56."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:008c640f-1b7d-422a-996f-51f6fb59602b",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "dimensionless rectangle height",
+        "ID": "008c640f-1b7d-422a-996f-51f6fb59602b",
+        "Description": "Rectangle height divided by reference length (\"ByD\")",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "rectangle width",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:67625358-ebe3-470f-a9d8-30dd68570adf:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "Code": "dimensionless rectangle height",
         "Source": "Workbook Published/PropertyType.1.0.0.xlsx; commit SHA f596ae56."
       }
     }
