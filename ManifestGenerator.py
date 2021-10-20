@@ -636,6 +636,8 @@ class ManifestGenerator(object):
                             default=None)
         parser.add_argument('-no_manifests', help='Do not generate manifests, just update the README.md',
                             action='store_true', default=False)
+        parser.add_argument('-no_integrity_tests', help='Do not run the referential integrity tests',
+                            action='store_true', default=False)
         arguments = parser.parse_args()
         self.to_process = arguments.r
         if arguments.r is not None and isinstance(arguments.r, str):
@@ -655,7 +657,8 @@ class ManifestGenerator(object):
         self.ingestion_seq_path = os.path.join(Constants.ROOT, Constants.MANIFESTS, Constants.REF_DATA,
                                                Constants.INGESTION + Constants.JSON)
         self.sequence_look_up = self.__create_ingestion_sequence()
-        IntegrityTest(self.ingestion_seq_path)
+        if not arguments.no_integrity_tests:
+            IntegrityTest(self.ingestion_seq_path)
         self.report()
         if self.scanner.untracked_or_uncommitted:
             warn = 'Warning: one or more reference value workbooks contain uncommitted changes.\n' \
