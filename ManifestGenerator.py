@@ -840,11 +840,15 @@ class ManifestGenerator(object):
                 'Proposal {} Spelling [{}]: {}'.format(Constants.SPELL.context, record_id, ', '.join(errors)))
 
     @staticmethod
-    def __extract_array_elements(value: str) -> list:
-        if value.startswith('[') and value.endswith(']'):  # typed json serialized array
+    def __extract_array_elements(value) -> list:
+        if isinstance(value, str) and value.startswith('[') and value.endswith(']'):  # typed json serialized array
             return json.loads(value)
-        else:
+        elif isinstance(value, str):
             return value.split(Constants.ARRAY_LIST_SEPARATOR)
+        elif isinstance(value, list):
+            return value
+        else:
+            return [value]
 
     @staticmethod
     def __create_manifest_record(entity: str, identity: str, data: dict, path: str, sha: str) -> dict:

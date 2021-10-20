@@ -467,6 +467,7 @@ anhy
 anhydavg
 anhydavgbsmp
 anhydrite
+anhydrites
 anhydritic
 anis
 aniso
@@ -493,6 +494,7 @@ anticline
 antillean
 antu
 aoa
+aob
 aoc
 aocb
 aoco
@@ -517,6 +519,7 @@ apdc
 apedfm
 apedm
 apedx
+apel
 apelfm
 apelm
 apelx
@@ -1235,6 +1238,7 @@ bmkt
 bmm
 bmno
 bmodd
+bmr
 bmsf
 bmua
 bn
@@ -1346,6 +1350,7 @@ bsim
 bsiz
 bsl
 bsm
+bsn
 bss
 bstat
 bstm
@@ -1376,6 +1381,7 @@ bufi
 bujqc
 bulkley
 bullnose
+bundstone
 bupr
 buqc
 burkina
@@ -2398,6 +2404,7 @@ csgp
 csgr
 csgt
 csgw
+csh
 cshk
 csho
 csic
@@ -3160,6 +3167,7 @@ dogt
 dogx
 dohd
 dohm
+dolerite
 doleritic
 doli
 dolomitic
@@ -3611,6 +3619,7 @@ dydt
 dylv
 dyn
 dyrv
+dys
 dywf
 dyyw
 dz
@@ -3965,6 +3974,7 @@ epulse
 epwa
 eqlz
 eqmw
+eqn
 equalising
 equilibration
 equivalentmeasurement
@@ -4118,12 +4128,16 @@ eustatius
 eut
 evaltpmpvol
 evap
+evaporites
 evaporitic
 eventd
 eventu
+evg
+evh
 evlv
 evnt
 evr
+evt
 ewb
 ewdr
 ewf
@@ -4408,6 +4422,7 @@ ferd
 ferr
 ferranti
 ferrq
+fes
 feti
 fetr
 feul
@@ -4627,6 +4642,7 @@ fmpa
 fmpb
 fmpc
 fmpd
+fmr
 fmrpm
 fms
 fmt
@@ -4670,6 +4686,8 @@ formationdensity
 formpres
 formprqual
 formprsrc
+fos
+fossiliferous
 fourrier
 fowr
 fp
@@ -5070,6 +5088,7 @@ gfbm
 gfc
 gffd
 gfhm
+gfi
 gfnd
 gg
 ggauss
@@ -5127,6 +5146,7 @@ glauconite
 glit
 glse
 glst
+glt
 gm
 gma
 gmch
@@ -5269,6 +5289,7 @@ grdsurf
 grenadines
 grep
 grext
+greywacke
 grez
 grf
 grfc
@@ -5277,6 +5298,7 @@ grha
 grhc
 grho
 grhv
+gri
 grimaldi
 griq
 grix
@@ -5323,6 +5345,7 @@ grtu
 grtx
 gru
 grup
+grv
 grw
 grx
 grz
@@ -5716,6 +5739,7 @@ hnpo
 hnpu
 hnrh
 hntdt
+hof
 holesize
 hooke
 hookload
@@ -6071,8 +6095,10 @@ igfl
 iggt
 ighs
 igls
+igm
 igmt
 igne
+igr
 igrf
 igrh
 igrs
@@ -6137,6 +6163,7 @@ imaxx
 imb
 imbc
 imbricate
+imd
 imea
 imeb
 imfm
@@ -6144,6 +6171,7 @@ imfx
 img
 imhr
 imhy
+iml
 imla
 imll
 imlm
@@ -6569,6 +6597,8 @@ kmf
 kmg
 kmn
 kmol
+kmr
+kms
 kn
 kncr
 knml
@@ -6756,6 +6786,7 @@ lfr
 lfrex
 lfrp
 lfrs
+lfs
 lfst
 lft
 lftex
@@ -6846,6 +6877,7 @@ lm
 lmag
 lmod
 lmp
+lms
 lmtp
 lmvl
 ln
@@ -6971,6 +7003,7 @@ lsdisc
 lsdr
 lsdt
 lsdtf
+lsf
 lsfr
 lsfreq
 lsgt
@@ -6978,6 +7011,7 @@ lshv
 lshx
 lsin
 lsl
+lsm
 lsn
 lsni
 lsnr
@@ -6998,6 +7032,7 @@ lspuls
 lsr
 lsrh
 lsrr
+lss
 lssp
 lssr
 lstc
@@ -7036,6 +7071,7 @@ lwin
 lwr
 lwrp
 lwrpresvolt
+lws
 lwto
 lx
 lxom
@@ -7298,6 +7334,7 @@ mhvs
 mhyd
 miax
 mibyte
+micritic
 microampere
 microcline
 microcoulomb
@@ -7575,6 +7612,7 @@ mril
 mrilsid
 mrin
 mrk
+mrl
 mrm
 mrms
 mrod
@@ -8442,6 +8480,9 @@ onlapping
 onv
 onver
 onvo
+ooilitic
+ooph
+ooz
 opb
 openxmlformats
 opg
@@ -8685,6 +8726,7 @@ pcon
 pcont
 pcor
 pcost
+pcr
 pcrs
 pcsp
 pct
@@ -8860,6 +8902,7 @@ phaneritic
 phasings
 phasor
 phc
+phd
 phdi
 phds
 phex
@@ -8897,16 +8940,19 @@ phop
 phor
 photoactive
 php
+phr
 phs
 phsf
 phss
 phst
+pht
 phtl
 phtm
 phtt
 phun
 phur
 phwa
+phy
 phyd
 phyllite
 picerr
@@ -9593,6 +9639,7 @@ pxsd
 pxte
 pxx
 pyg
+pyr
 pyri
 pyroxenite
 pyw
@@ -10076,6 +10123,7 @@ quicklook
 quiescent
 qul
 qura
+qut
 quu
 qv
 qvcl
@@ -10131,6 +10179,7 @@ radcen
 radi
 radially
 radians
+radiolarite
 radionuclide
 radmon
 radn
@@ -10647,6 +10696,7 @@ rhsa
 rhte
 rhu
 rhx
+rhy
 ricf
 ricl
 riclc
@@ -11504,6 +11554,7 @@ sdm
 sdmax
 sdmean
 sdmin
+sdo
 sdou
 sdpb
 sdph
@@ -11869,7 +11920,9 @@ sigzse
 siha
 sii
 siir
+silestone
 sili
+silicious
 siltstone
 silu
 silv
@@ -11909,6 +11962,7 @@ slir
 slk
 sll
 slm
+sln
 sloani
 slos
 slovakia
@@ -12063,6 +12117,7 @@ spacecount
 spagw
 spap
 sparc
+sparitic
 sparsity
 spartek
 spatnu
@@ -12335,6 +12390,7 @@ ssdr
 ssdt
 ssdtf
 sseed
+ssf
 ssfrq
 ssg
 ssga
@@ -12349,6 +12405,7 @@ ssl
 sslipdx
 sslo
 sslt
+ssm
 ssmn
 ssmp
 ssmptim
@@ -12372,6 +12429,7 @@ ssptim
 ssr
 ssrh
 ssrr
+sss
 sssp
 ssspm
 sssv
@@ -12674,6 +12732,7 @@ sxrt
 sxsf
 sxur
 sxwi
+sye
 syenitoid
 sylv
 sylvinite
@@ -12831,6 +12890,7 @@ tenst
 tensupper
 tenw
 tenws
+tep
 tephrite
 tephritoid
 teqi
@@ -13255,6 +13315,7 @@ trpf
 trpm
 trqp
 trqpf
+trr
 trra
 trs
 trsp
@@ -13381,6 +13442,7 @@ tubext
 tubulars
 tuc
 tucc
+tuf
 tuffaciousness
 tuffite
 tugrik
@@ -13839,6 +13901,7 @@ vco
 vcoa
 vcol
 vcov
+vcr
 vcs
 vcsp
 vctrl
@@ -14114,10 +14177,12 @@ vxsf
 vxwa
 vz
 w
+wac
 wacke
 wackestone
 wagm
 wagn
+wakstone
 walb
 walkaway
 wangen

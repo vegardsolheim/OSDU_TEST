@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:alkali%20feldspar%20rhyolite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:AFR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -29,15 +29,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for alkali feldspar rhyolite",
+        "Code": "AFR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "alkali feldspar rhyolite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:alkali%20olivine%20basalt",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:AOB",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -64,15 +65,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for alkali olivine basalt",
+        "Code": "AOB",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "alkali olivine basalt",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:amphibolite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:AM",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -99,15 +101,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for amphibolite",
+        "Code": "AM",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "amphibolite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:andesite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:AND",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -134,15 +137,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for andesite",
+        "Code": "AND",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "andesite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:anhydrite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:ANH",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -169,15 +173,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for anhydrite",
+        "Code": "ANH",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "anhydrite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:anorthositic%20rock",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:ANO",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -204,15 +209,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for anorthositic rock",
+        "Code": "ANO",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "anorthositic rock",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:anthracite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:ANT",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -239,15 +245,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for anthracite",
+        "Code": "ANT",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "anthracite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:aplite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:APL",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -274,15 +281,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for aplite",
+        "Code": "APL",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "aplite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:arenite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:ARE",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -309,15 +317,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for arenite",
+        "Code": "ARE",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "arenite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:argillaceous",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:ARG",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -344,15 +353,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for argillaceous",
+        "Code": "ARG",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "argillaceous",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:arkose",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:ARK",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -379,15 +389,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for arkose",
+        "Code": "ARK",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "arkose",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:basalt",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:BAS",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -414,15 +425,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for basalt",
+        "Code": "BAS",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "basalt",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:basanite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:BSN",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -449,15 +461,17 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for basanite",
+        "Code": "BSN",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "basanite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Comment": "Changed Code from BAS to BSN, accepted by Marcus Apel on Oct182021.",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:bauxite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:BAU",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -484,15 +498,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for bauxite",
+        "Code": "BAU",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "bauxite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:bituminous%20coal",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:BIT",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -511,23 +526,21 @@
         ]
       },
       "data": {
-        "Name": "bituminous coal",
+        "Name": "bitumen",
         "NameAlias": [
           {
-            "AliasName": "bituminous coal",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+            "AliasName": "bitumen",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "AttributionAuthority": "Energistics",
-        "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "bituminous coal",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "Description": "Lithology type for bitumen",
+        "Code": "BIT",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:blueschist%20metamorphic%20rock",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:BMR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -554,15 +567,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for blueschist metamorphic rock",
+        "Code": "BMR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "blueschist metamorphic rock",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:boninite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:BON",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -589,15 +603,49 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for boninite",
+        "Code": "BON",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "boninite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:breccia",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:BO",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "boulders",
+        "NameAlias": [
+          {
+            "AliasName": "boulders",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for boulders",
+        "Code": "BO",
+        "AttributionAuthority": "SLB",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:BRE",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -624,15 +672,49 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for breccia",
+        "Code": "BRE",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "breccia",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:carbonate%20ooze",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:BU",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "bundstone",
+        "NameAlias": [
+          {
+            "AliasName": "bundstone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for bundstone",
+        "Code": "BU",
+        "AttributionAuthority": "SLB",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:CAO",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -659,15 +741,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for carbonate ooze",
+        "Code": "CAO",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "carbonate ooze",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:carbonatite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:CAR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -694,15 +777,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for carbonatite",
+        "Code": "CAR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "carbonatite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:chalk",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:CHA",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -729,15 +813,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for chalk",
+        "Code": "CHA",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "chalk",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:chert",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:CHE",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -764,15 +849,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for chert",
+        "Code": "CHE",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "chert",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:clay",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:CLA",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -799,15 +885,49 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for clay",
+        "Code": "CLA",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "clay",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:claystone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:CSH",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "clay shale",
+        "NameAlias": [
+          {
+            "AliasName": "clay shale",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for clay shale",
+        "Code": "CSH",
+        "AttributionAuthority": "SLB",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:CLS",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -834,15 +954,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for claystone",
+        "Code": "CLS",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "claystone",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:coal",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:CAL",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -869,15 +990,148 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for coal",
+        "Code": "CAL",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "coal",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:conglomerate",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:COA",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "coal anthracite",
+        "NameAlias": [
+          {
+            "AliasName": "coal anthracite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for coal anthracite",
+        "Code": "COA",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:COB",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "coal bituminous",
+        "NameAlias": [
+          {
+            "AliasName": "coal bituminous",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for coal bituminous",
+        "Code": "COB",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:COL",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "coal lignite",
+        "NameAlias": [
+          {
+            "AliasName": "coal lignite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for coal lignite",
+        "Code": "COL",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:CB",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "cobbles",
+        "NameAlias": [
+          {
+            "AliasName": "cobbles",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for cobbles",
+        "Code": "CB",
+        "AttributionAuthority": "SLB",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:CON",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -904,15 +1158,82 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for conglomerate",
+        "Code": "CON",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "conglomerate",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:dacite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:CGS",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "conglomerate grain supported",
+        "NameAlias": [
+          {
+            "AliasName": "conglomerate grain supported",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for conglomerate grain supported",
+        "Code": "CGS",
+        "AttributionAuthority": "EQN",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:CMS",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "conglomerate matrix supported",
+        "NameAlias": [
+          {
+            "AliasName": "conglomerate matrix supported",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for conglomerate matrix supported",
+        "Code": "CMS",
+        "AttributionAuthority": "EQN",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:DAC",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -939,50 +1260,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for dacite",
+        "Code": "DAC",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "dacite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:diabase",
-      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "diabase",
-        "NameAlias": [
-          {
-            "AliasName": "diabase",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
-          }
-        ],
-        "AttributionAuthority": "Energistics",
-        "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "diabase",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:diamictite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:DIM",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1009,15 +1296,49 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for diamictite",
+        "Code": "DIM",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "diamictite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:diorite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:DIA",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "diatomite",
+        "NameAlias": [
+          {
+            "AliasName": "diatomite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for diatomite",
+        "Code": "DIA",
+        "AttributionAuthority": "SLB",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:DIO",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1044,15 +1365,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for diorite",
+        "Code": "DIO",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "diorite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:dioritoid",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:DID",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1079,15 +1401,53 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for dioritoid",
+        "Code": "DID",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "dioritoid",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:doleritic%20rock",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:DOT",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "dolerite",
+        "NameAlias": [
+          {
+            "AliasName": "basalt dolerite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Description": "Lithology type for dolerite",
+        "Code": "DOT",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": "2.0.1",
+        "Comment": "dolerite (RESQML Code = DOT) = Well Planning basalt dolerite (SLB Code = BD) AliasName_1, accepted by Stuart Donaldson on Oct182021.",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:DOR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1114,15 +1474,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for doleritic rock",
+        "Code": "DOR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "doleritic rock",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:dolomite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:DOL",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1149,15 +1510,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for dolomite",
+        "Code": "DOL",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "dolomite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:dolomitic",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:DOC",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1184,15 +1546,49 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for dolomitic",
+        "Code": "DOC",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "dolomitic",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:eclogite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:DYS",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "dykes sills",
+        "NameAlias": [
+          {
+            "AliasName": "dykes sills",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for dykes sills",
+        "Code": "DYS",
+        "AttributionAuthority": "EQN",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:ECL",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1219,15 +1615,148 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for eclogite",
+        "Code": "ECL",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "eclogite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:exotic%20alkaline%20rock",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:EVT",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "evaporite",
+        "NameAlias": [
+          {
+            "AliasName": "evaporite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for evaporite",
+        "Code": "EVT",
+        "AttributionAuthority": "SLB",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:EVA",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "evaporites anhydrites",
+        "NameAlias": [
+          {
+            "AliasName": "evaporites anhydrites",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for evaporites anhydrites",
+        "Code": "EVA",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:EVG",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "evaporites gypsum",
+        "NameAlias": [
+          {
+            "AliasName": "evaporites gypsum",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for evaporites gypsum",
+        "Code": "EVG",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:EVH",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "evaporites halite",
+        "NameAlias": [
+          {
+            "AliasName": "evaporites halite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for evaporites halite",
+        "Code": "EVH",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:EAR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1254,15 +1783,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for exotic alkaline rock",
+        "Code": "EAR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "exotic alkaline rock",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:feldspar",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:FES",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1289,15 +1819,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for feldspar",
+        "Code": "FES",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "feldspar",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:feldspathic%20arenite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:FEA",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1324,15 +1855,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for feldspathic arenite",
+        "Code": "FEA",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "feldspathic arenite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:fine%20grained%20igneous%20rock",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:GFI",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1359,15 +1891,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for fine grained igneous rock",
+        "Code": "GFI",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "fine grained igneous rock",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:foid%20dioritoid",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:FOD",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1394,15 +1927,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for foid dioritoid",
+        "Code": "FOD",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "foid dioritoid",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:foid%20gabbroid",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:FOG",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1429,15 +1963,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for foid gabbroid",
+        "Code": "FOG",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "foid gabbroid",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:foid%20syenitoid",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:FOS",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1464,15 +1999,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for foid syenitoid",
+        "Code": "FOS",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "foid syenitoid",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:foidite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:FOI",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1499,15 +2035,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for foidite",
+        "Code": "FOI",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "foidite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:foiditoid",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:FOT",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1534,15 +2071,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for foiditoid",
+        "Code": "FOT",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "foiditoid",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:foidolite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:FOL",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1569,15 +2107,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for foidolite",
+        "Code": "FOL",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "foidolite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:foliated%20metamorphic%20rock",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:FMR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1604,15 +2143,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for foliated metamorphic rock",
+        "Code": "FMR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "foliated metamorphic rock",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:fragmental%20igneous%20rock",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:FIR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1639,15 +2179,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for fragmental igneous rock",
+        "Code": "FIR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "fragmental igneous rock",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:gabbro",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:GAB",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1674,15 +2215,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for gabbro",
+        "Code": "GAB",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "gabbro",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:gabbroic%20rock",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:GAR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1709,15 +2251,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for gabbroic rock",
+        "Code": "GAR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "gabbroic rock",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:gabbroid",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:GAD",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1744,15 +2287,49 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for gabbroid",
+        "Code": "GAD",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "gabbroid",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:glauconite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:GLA",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "glacial till",
+        "NameAlias": [
+          {
+            "AliasName": "glacial till",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for glacial till",
+        "Code": "GLA",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:GLT",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1779,15 +2356,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for glauconite",
+        "Code": "GLT",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "glauconite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:gneiss",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:GNA",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1814,15 +2392,49 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for gneiss",
+        "Code": "GNA",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "gneiss",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:granite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:GRN",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "grainstone",
+        "NameAlias": [
+          {
+            "AliasName": "grainstone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for grainstone",
+        "Code": "GRN",
+        "AttributionAuthority": "SLB",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:GRA",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1849,15 +2461,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for granite",
+        "Code": "GRA",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "granite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:granodiorite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:GRD",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1884,15 +2497,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for granodiorite",
+        "Code": "GRD",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "granodiorite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:granofels",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:GRF",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1919,15 +2533,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for granofels",
+        "Code": "GRF",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "granofels",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:granulite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:GRI",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1954,15 +2569,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for granulite",
+        "Code": "GRI",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "granulite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:gravel",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:GRV",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -1989,15 +2605,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for gravel",
+        "Code": "GRV",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "gravel",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:greenstone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:GRE",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2024,15 +2641,49 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for greenstone",
+        "Code": "GRE",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "greenstone",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:gumbo",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:GRW",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "greywacke",
+        "NameAlias": [
+          {
+            "AliasName": "greywacke",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for greywacke",
+        "Code": "GRW",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:GUM",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2059,15 +2710,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for gumbo",
+        "Code": "GUM",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "gumbo",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:gypsum",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:GYP",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2094,15 +2746,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for gypsum",
+        "Code": "GYP",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "gypsum",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:halite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:HAL",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2129,15 +2782,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for halite",
+        "Code": "HAL",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "halite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:hornfels",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:HOF",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2164,15 +2818,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for hornfels",
+        "Code": "HOF",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "hornfels",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:igneous%20rock",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:IGR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2199,15 +2854,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for igneous rock",
+        "Code": "IGR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "igneous rock",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:impact%20generated%20material",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:IGM",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2234,15 +2890,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for impact generated material",
+        "Code": "IGM",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "impact generated material",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:impure%20dolomite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:IMD",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2269,15 +2926,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for impure dolomite",
+        "Code": "IMD",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "impure dolomite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:impure%20limestone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:IML",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2304,15 +2962,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for impure limestone",
+        "Code": "IML",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "impure limestone",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:intrusive%20rock%20%28plutonic%29",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:IPR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2339,15 +2998,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for intrusive rock (plutonic)",
+        "Code": "IPR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "intrusive rock (plutonic)",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:iron%20rich%20sedimentary%20rock",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:IRS",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2374,15 +3034,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for iron rich sedimentary rock",
+        "Code": "IRS",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "iron rich sedimentary rock",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:kalsilitic%20and%20melilitic%20rocks",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:KMR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2409,15 +3070,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for kalsilitic and melilitic rocks",
+        "Code": "KMR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "kalsilitic and melilitic rocks",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:komatiitic%20rock",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:KOM",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2444,15 +3106,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for komatiitic rock",
+        "Code": "KOM",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "komatiitic rock",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:latitic%20rock",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:LAT",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2479,15 +3142,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for latitic rock",
+        "Code": "LAT",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "latitic rock",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:lignite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:LIG",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2514,15 +3178,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for lignite",
+        "Code": "LIG",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "lignite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:lime%20boundstone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:LBS",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2549,15 +3214,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for lime boundstone",
+        "Code": "LBS",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "lime boundstone",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:lime%20framestone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:LFS",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2584,15 +3250,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for lime framestone",
+        "Code": "LFS",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "lime framestone",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:lime%20grainstone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:LGS",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2619,15 +3286,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for lime grainstone",
+        "Code": "LGS",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "lime grainstone",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:lime%20mudstone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:LMS",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2654,15 +3322,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for lime mudstone",
+        "Code": "LMS",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "lime mudstone",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:lime%20packstone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:LPS",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2689,15 +3358,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for lime packstone",
+        "Code": "LPS",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "lime packstone",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:lime%20wackestone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:LWS",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2724,15 +3394,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for lime wackestone",
+        "Code": "LWS",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "lime wackestone",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:limestone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:LIS",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2759,15 +3430,247 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for limestone",
+        "Code": "LIS",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "limestone",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:marble",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:LSA",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "limestone argillaceous",
+        "NameAlias": [
+          {
+            "AliasName": "limestone argillaceous",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for limestone argillaceous",
+        "Code": "LSA",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:LSD",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "limestone dolomitic",
+        "NameAlias": [
+          {
+            "AliasName": "limestone dolomitic",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for limestone dolomitic",
+        "Code": "LSD",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:LSF",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "limestone fossiliferous",
+        "NameAlias": [
+          {
+            "AliasName": "limestone fossiliferous",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for limestone fossiliferous",
+        "Code": "LSF",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:LSM",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "limestone micritic",
+        "NameAlias": [
+          {
+            "AliasName": "limestone micritic",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for limestone micritic",
+        "Code": "LSM",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:LSO",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "limestone ooilitic",
+        "NameAlias": [
+          {
+            "AliasName": "limestone ooilitic",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for limestone ooilitic",
+        "Code": "LSO",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:LSP",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "limestone porous",
+        "NameAlias": [
+          {
+            "AliasName": "limestone porous",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for limestone porous",
+        "Code": "LSP",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:LSS",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "limestone sparitic",
+        "NameAlias": [
+          {
+            "AliasName": "limestone sparitic",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for limestone sparitic",
+        "Code": "LSS",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:MAR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2794,15 +3697,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for marble",
+        "Code": "MAR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "marble",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:marl",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:MRL",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2829,15 +3733,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for marl",
+        "Code": "MRL",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "marl",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:metamorphic%20rock",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:MET",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2864,15 +3769,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for metamorphic rock",
+        "Code": "MET",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "metamorphic rock",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:mica%20schist",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:MIS",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2899,15 +3805,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for mica schist",
+        "Code": "MIS",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "mica schist",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:migmatite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:MIG",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2934,15 +3841,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for migmatite",
+        "Code": "MIG",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "migmatite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:monzogabbro",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:MOG",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -2969,15 +3877,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for monzogabbro",
+        "Code": "MOG",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "monzogabbro",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:mud",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:MUD",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3004,15 +3913,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for mud",
+        "Code": "MUD",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "mud",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:mudstone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:MUS",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3039,15 +3949,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for mudstone",
+        "Code": "MUS",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "mudstone",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:mylonitic%20rock",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:MYR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3074,15 +3985,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for mylonitic rock",
+        "Code": "MYR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "mylonitic rock",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:no%20description",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:NOD",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3109,15 +4021,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for no description",
+        "Code": "NOD",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "no description",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:no%20sample",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:NOS",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3144,15 +4057,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for no sample",
+        "Code": "NOS",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "no sample",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:ooze",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:OOZ",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3179,15 +4093,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for ooze",
+        "Code": "OOZ",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "ooze",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:ophiolite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:OOPH",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3214,15 +4129,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for ophiolite",
+        "Code": "OOPH",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "ophiolite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:organic%20bearing%20mudstone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:OBM",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3249,15 +4165,49 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for organic bearing mudstone",
+        "Code": "OBM",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "organic bearing mudstone",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:peat",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:PAS",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "packstone",
+        "NameAlias": [
+          {
+            "AliasName": "packstone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for packstone",
+        "Code": "PAS",
+        "AttributionAuthority": "SLB",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:PEA",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3284,15 +4234,49 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for peat",
+        "Code": "PEA",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "peat",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:pegmatite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:PEB",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "pebbles",
+        "NameAlias": [
+          {
+            "AliasName": "pebbles",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for pebbles",
+        "Code": "PEB",
+        "AttributionAuthority": "SLB",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:PEG",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3319,15 +4303,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for pegmatite",
+        "Code": "PEG",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "pegmatite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:peridotite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:PER",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3354,15 +4339,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for peridotite",
+        "Code": "PER",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "peridotite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:phaneritic%20igneous%20rock",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:PIR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3389,15 +4375,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for phaneritic igneous rock",
+        "Code": "PIR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "phaneritic igneous rock",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:phonolite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:PHO",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3424,15 +4411,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for phonolite",
+        "Code": "PHO",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "phonolite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:phonolitoid",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:PHD",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3459,15 +4447,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for phonolitoid",
+        "Code": "PHD",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "phonolitoid",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:phosphate",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:PHT",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3494,15 +4483,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for phosphate",
+        "Code": "PHT",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "phosphate",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:phosphate%20rock",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:PHR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3529,15 +4519,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for phosphate rock",
+        "Code": "PHR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "phosphate rock",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:phyllite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:PHY",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3564,15 +4555,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for phyllite",
+        "Code": "PHY",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "phyllite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:porphyry",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:POR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3599,15 +4591,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for porphyry",
+        "Code": "POR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "porphyry",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:potassium%20and%20magnesium%20salts",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:KMS",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3629,20 +4622,22 @@
         "Name": "potassium and magnesium salts",
         "NameAlias": [
           {
-            "AliasName": "potassium and magnesium salts",
+            "AliasName": "K/Mg Salt",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for potassium and magnesium salts",
+        "Code": "KMS",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "potassium and magnesium salts",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Comment": "potassium and magnesium salts (RESQML Code = KMS) = Well Planning K/Mg Salt (Shell Code = KMG) AliasName_1, accepted by Stuart Donaldson on Oct182021.",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:pyroclastic%20breccia",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:PCB",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3669,15 +4664,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for pyroclastic breccia",
+        "Code": "PCB",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "pyroclastic breccia",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:pyroclastic%20rock",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:PCR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3704,15 +4700,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for pyroclastic rock",
+        "Code": "PCR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "pyroclastic rock",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:pyroxenite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:PYR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3739,15 +4736,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for pyroxenite",
+        "Code": "PYR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "pyroxenite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:quartz%20arenite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:QUA",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3774,15 +4772,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for quartz arenite",
+        "Code": "QUA",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "quartz arenite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:quartzite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:QUT",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3809,15 +4808,49 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for quartzite",
+        "Code": "QUT",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "quartzite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:rhyolite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:RAD",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "radiolarite",
+        "NameAlias": [
+          {
+            "AliasName": "radiolarite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for radiolarite",
+        "Code": "RAD",
+        "AttributionAuthority": "SLB",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:RHY",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3844,15 +4877,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for rhyolite",
+        "Code": "RHY",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "rhyolite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:rock%20salt",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:ROC",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3879,15 +4913,49 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for rock salt",
+        "Code": "ROC",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "rock salt",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:sand",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SAL",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "salt",
+        "NameAlias": [
+          {
+            "AliasName": "salt",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for salt",
+        "Code": "SAL",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SAN",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3914,15 +4982,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for sand",
+        "Code": "SAN",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "sand",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:sandstone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SAS",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3949,15 +5018,181 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for sandstone",
+        "Code": "SAS",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "sandstone",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:sandy",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SSC",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "sandstone coarse",
+        "NameAlias": [
+          {
+            "AliasName": "sandstone coarse",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for sandstone coarse",
+        "Code": "SSC",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SSF",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "sandstone fine",
+        "NameAlias": [
+          {
+            "AliasName": "sandstone fine",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for sandstone fine",
+        "Code": "SSF",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SFO",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "sandstone fossiliferous",
+        "NameAlias": [
+          {
+            "AliasName": "sandstone fossiliferous",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for sandstone fossiliferous",
+        "Code": "SFO",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SSM",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "sandstone medium",
+        "NameAlias": [
+          {
+            "AliasName": "sandstone medium",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for sandstone medium",
+        "Code": "SSM",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SSS",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "sandstone silty",
+        "NameAlias": [
+          {
+            "AliasName": "sandstone silty",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for sandstone silty",
+        "Code": "SSS",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SAY",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -3984,15 +5219,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for sandy",
+        "Code": "SAY",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "sandy",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:sapropel",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SAP",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4019,15 +5255,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for sapropel",
+        "Code": "SAP",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "sapropel",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:schist",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SCH",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4054,15 +5291,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for schist",
+        "Code": "SCH",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "schist",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:serpentinite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SER",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4089,15 +5327,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for serpentinite",
+        "Code": "SER",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "serpentinite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:shale",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SHA",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4124,15 +5363,215 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for shale",
+        "Code": "SHA",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "shale",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:siliceous%20ooze",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SCA",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "shale calcareous",
+        "NameAlias": [
+          {
+            "AliasName": "shale calcareous",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for shale calcareous",
+        "Code": "SCA",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SDO",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "shale dolomitic",
+        "NameAlias": [
+          {
+            "AliasName": "shale dolomitic",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for shale dolomitic",
+        "Code": "SDO",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SSA",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "shale sandy",
+        "NameAlias": [
+          {
+            "AliasName": "shale sandy",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for shale sandy",
+        "Code": "SSA",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SSI",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "shale silicious",
+        "NameAlias": [
+          {
+            "AliasName": "shale silicious",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for shale silicious",
+        "Code": "SSI",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SSL",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "shale silty",
+        "NameAlias": [
+          {
+            "AliasName": "shale silty",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for shale silty",
+        "Code": "SSL",
+        "AttributionAuthority": "Shell",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SLN",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "silestone",
+        "NameAlias": [
+          {
+            "AliasName": "silestone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for silestone",
+        "Code": "SLN",
+        "AttributionAuthority": "SLB",
+        "Comment": "Changed Code from SIS to SLN, accepted by Marcus Apel on Oct182021.",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SOO",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4159,15 +5598,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for siliceous ooze",
+        "Code": "SOO",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "siliceous ooze",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:silt",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SIL",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4194,15 +5634,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for silt",
+        "Code": "SIL",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "silt",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:siltstone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SIS",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4229,15 +5670,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for siltstone",
+        "Code": "SIS",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "siltstone",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:skarn",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SKA",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4264,15 +5706,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for skarn",
+        "Code": "SKA",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "skarn",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:slate",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SLA",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4299,15 +5742,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for slate",
+        "Code": "SLA",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "slate",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:spilite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SPI",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4334,15 +5778,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for spilite",
+        "Code": "SPI",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "spilite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:syenite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SYE",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4369,15 +5814,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for syenite",
+        "Code": "SYE",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "syenite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:syenitoid",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SYD",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4404,15 +5850,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for syenitoid",
+        "Code": "SYD",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "syenitoid",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:sylvite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:SYL",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4439,15 +5886,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for sylvite",
+        "Code": "SYL",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "sylvite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:tephrite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:TET",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4474,15 +5922,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for tephrite",
+        "Code": "TET",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "tephrite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:tephritoid",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:TEP",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4509,15 +5958,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for tephritoid",
+        "Code": "TEP",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "tephritoid",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:tholeiitic%20basalt",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:THO",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4544,15 +5994,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for tholeiitic basalt",
+        "Code": "THO",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "tholeiitic basalt",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:tonalite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:TON",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4579,15 +6030,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for tonalite",
+        "Code": "TON",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "tonalite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:trachyte",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:TRT",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4614,15 +6066,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for trachyte",
+        "Code": "TRT",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "trachyte",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:trachytic%20rock",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:TRR",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4649,15 +6102,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for trachytic rock",
+        "Code": "TRR",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "trachytic rock",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:trachytoid",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:TRD",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4684,15 +6138,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for trachytoid",
+        "Code": "TRD",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "trachytoid",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:travertine",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:TRI",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4719,15 +6174,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for travertine",
+        "Code": "TRI",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "travertine",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:tuff",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:TUF",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4754,15 +6210,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for tuff",
+        "Code": "TUF",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "tuff",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:tuffite",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:TUT",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4789,15 +6246,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for tuffite",
+        "Code": "TUT",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "tuffite",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:ultrabasic",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:ULT",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4824,15 +6282,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for ultrabasic",
+        "Code": "ULT",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "ultrabasic",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:undifferentiated",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:UND",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4859,15 +6318,16 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for undifferentiated",
+        "Code": "UND",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "undifferentiated",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:unknown",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:UNK",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4894,15 +6354,115 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for unknown",
+        "Code": "UNK",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "unknown",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyType:wacke",
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:VCR",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "volcanic clastic rock",
+        "NameAlias": [
+          {
+            "AliasName": "volcanic clastic rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for volcanic clastic rock",
+        "Code": "VCR",
+        "AttributionAuthority": "EQN",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:VOL",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "volcanic lava",
+        "NameAlias": [
+          {
+            "AliasName": "volcanic lava",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for volcanic lava",
+        "Code": "VOL",
+        "AttributionAuthority": "EQN",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:VOR",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "volcanic rock",
+        "NameAlias": [
+          {
+            "AliasName": "volcanic rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for volcanic rock",
+        "Code": "VOR",
+        "AttributionAuthority": "SLB",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:WAC",
       "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
       "acl": {
         "owners": [
@@ -4929,11 +6489,45 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Lithology type for wacke",
+        "Code": "WAC",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
-        "AttributionRevision": "2",
-        "Code": "wacke",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA e4fcb84f."
+        "AttributionRevision": "2.0.1",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LithologyType:WAK",
+      "kind": "osdu:wks:reference-data--LithologyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "wakstone",
+        "NameAlias": [
+          {
+            "AliasName": "wakstone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "Lithology type for wakstone",
+        "Code": "WAK",
+        "AttributionAuthority": "SLB",
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
       }
     }
   ]
