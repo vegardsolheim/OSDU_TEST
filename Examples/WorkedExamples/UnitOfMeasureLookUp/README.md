@@ -118,7 +118,7 @@ The data have to undergo conversion (scaling), which has to apply both to
 
 The instance diagram below shows the sequence:
 
-![InstanceDiagram-LAS-LIS--PSIG.png](Illustrations/InstanceDiagram-LAS-LIS--PSIG.png)
+![InstanceDiagram-LIS-LAS--PSIG.png](Illustrations/InstanceDiagram-LIS-LAS--PSIG.png)
 
 Note that the conversion happens in the external unit context. The governance of the actual conversion is entirely
 LOCAL, i.e., under the operator's control.
