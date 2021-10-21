@@ -86,12 +86,13 @@ Direction or orientation associated with the velocity model such as vertical, di
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--VelocityDirectionType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--VelocityDirectionType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|DipAzimuth|Dip-Azimuth|The velocity follows the Dip-Azimuth direction|DipAzimuth|Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34.|
-|Vertical|Vertical|The velocity follows the vertical direction|Vertical|Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34.|
+|DipAzimuth|DipAzimuth|Dip-Azimuth|The velocity follows the Dip-Azimuth direction|Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34.|
+|Vertical|Vertical|Vertical|The velocity follows the vertical direction|Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

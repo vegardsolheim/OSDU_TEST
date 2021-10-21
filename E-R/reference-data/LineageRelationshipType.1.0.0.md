@@ -86,13 +86,14 @@ Used by LineageAssertion to describe the nature of the line of descent of a work
 
 * Status: Published
 * Governance: FIXED
+* The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--LineageRelationshipType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--LineageRelationshipType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|Direct|Direct|A resource which was used to derive the asserting work product component through a set of processes and transformations.  The prior data type is usually the same as the derived data type.  For example, the input well log used in creating a new log curve. [Was Predecessor]|Direct|Workbook Published/LineageRelationshipType.1.0.0.xlsx; commit SHA 38615b34.|
-|Indirect|Indirect|A resource which was used during the derivation of the asserting work product component to control the process, but is not directly transformed.  The prior data type is usually different from the derived data type.  For example, the velocity model used in migrating a seismic volume, the horizons used to constrain a velocity model. [Was Source]|Indirect|Workbook Published/LineageRelationshipType.1.0.0.xlsx; commit SHA 38615b34.|
-|Reference|Reference|A resource which captures information about the process to create the asserting work product component, but is not used directly in the process.  The prior data type is not a required ancestor of the asserting object.  For example, a bibliography relative to a published paper, a published paper used as the basis for the processing algorithm, a geologic interpretation used to QC a seismic velocity model.|Reference|Workbook Published/LineageRelationshipType.1.0.0.xlsx; commit SHA 38615b34.|
+|Direct|Direct|Direct|A resource which was used to derive the asserting work product component through a set of processes and transformations.  The prior data type is usually the same as the derived data type.  For example, the input well log used in creating a new log curve. [Was Predecessor]|Workbook Published/LineageRelationshipType.1.0.0.xlsx; commit SHA 38615b34.|
+|Indirect|Indirect|Indirect|A resource which was used during the derivation of the asserting work product component to control the process, but is not directly transformed.  The prior data type is usually different from the derived data type.  For example, the velocity model used in migrating a seismic volume, the horizons used to constrain a velocity model. [Was Source]|Workbook Published/LineageRelationshipType.1.0.0.xlsx; commit SHA 38615b34.|
+|Reference|Reference|Reference|A resource which captures information about the process to create the asserting work product component, but is not used directly in the process.  The prior data type is not a required ancestor of the asserting object.  For example, a bibliography relative to a published paper, a published paper used as the basis for the processing algorithm, a geologic interpretation used to QC a seismic velocity model.|Workbook Published/LineageRelationshipType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

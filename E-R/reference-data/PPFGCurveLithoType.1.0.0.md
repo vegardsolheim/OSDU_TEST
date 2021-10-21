@@ -86,16 +86,17 @@ Reflects the lithological unit a PPFG curve is representing
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PPFGCurveLithoType:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--PPFGCurveLithoType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|Carbonate|Carbonate|Curve associated to a carbonate dominant lithology|Carbonate|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|
-|Composite|Composite|Curve associated to a composite lithology|Composite|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|
-|Igneous|Igneous|Curve associated to a igneous rock dominant lithology|Igneous|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|
-|Salt|Salt|Curve associated to a salt dominant lithology|Salt|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|
-|Sand|Sand|Curve associated to a sand dominant lithology|Sand|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|
-|Shale|Shale|Curve associated to a shale dominant lithology|Shale|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|
+|Carbonate|Carbonate|Carbonate|Curve associated to a carbonate dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|
+|Composite|Composite|Composite|Curve associated to a composite lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|
+|Igneous|Igneous|Igneous|Curve associated to a igneous rock dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|
+|Salt|Salt|Salt|Curve associated to a salt dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|
+|Sand|Sand|Sand|Curve associated to a sand dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|
+|Shale|Shale|Shale|Curve associated to a shale dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

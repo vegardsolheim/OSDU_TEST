@@ -86,19 +86,20 @@ The focus or area conducive to hydrocarbon discovery and includes the related ac
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 9 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PlayType:`|Name|NameAlias[].AliasName|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|`id` with prefix `namespace:reference-data--PlayType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|CarbonCaptureStorage|Carbon Capture Storage|Carbon Capture and Storage, <br>CCS, <br>CCUS|An intention or development to sequester and/or store CO2 in the subsurface.|CarbonCaptureStorage|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
-|CoalbedMethane|Coalbed Methane|Coalbed Methane, <br>CBM|An intention or development to produce hydrocarbons from an impermeable matrix of coal beds.|CoalbedMethane|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
-|Conventional|Conventional|Conventional|An intention or development to produce hydrocarbons from a typical, porous and permeable reservoir.|Conventional|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
-|GasHydrate|Gas Hydrate|Gas Hydrate|An intention or development to produce methane trapped within the molecular structure of solid water (ice.) Gas hydrates occur on some continental margins and polar regions.|GasHydrate|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
-|NonHydrocarbon|Non-hydrocarbon|Non-hydrocarbon|This Play Type does not have hydrocarbons as the main objective. Examples are geothermal, potash, uranium and sulphur.|NonHydrocarbon|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
-|OilSands|Oil Sands|Oil Sands|An intention or development to produce bitumen or very heavy oil from a sand reservoir.|OilSands|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
-|Shale|Shale|Shale|An intention or development to produce hydrocarbons from shale, using special methods to release the hydrocarbons from the very low permeability mudrock.|Shale|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
-|SubSalt|Sub-salt|Sub-Salt|An intention or development to produce hydrocarbons from beneath a salt layer.|SubSalt|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
-|TightSand|Tight Sand|Tight Sand|An intention or development to produce hydrocarbons from a low-permeability reservoir using special completion techniques.|TightSand|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
+|CarbonCaptureStorage|CarbonCaptureStorage|Carbon Capture Storage|Carbon Capture and Storage, <br>CCS, <br>CCUS|An intention or development to sequester and/or store CO2 in the subsurface.|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
+|CoalbedMethane|CoalbedMethane|Coalbed Methane|Coalbed Methane, <br>CBM|An intention or development to produce hydrocarbons from an impermeable matrix of coal beds.|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
+|Conventional|Conventional|Conventional|Conventional|An intention or development to produce hydrocarbons from a typical, porous and permeable reservoir.|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
+|GasHydrate|GasHydrate|Gas Hydrate|Gas Hydrate|An intention or development to produce methane trapped within the molecular structure of solid water (ice.) Gas hydrates occur on some continental margins and polar regions.|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
+|NonHydrocarbon|NonHydrocarbon|Non-hydrocarbon|Non-hydrocarbon|This Play Type does not have hydrocarbons as the main objective. Examples are geothermal, potash, uranium and sulphur.|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
+|OilSands|OilSands|Oil Sands|Oil Sands|An intention or development to produce bitumen or very heavy oil from a sand reservoir.|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
+|Shale|Shale|Shale|Shale|An intention or development to produce hydrocarbons from shale, using special methods to release the hydrocarbons from the very low permeability mudrock.|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
+|SubSalt|SubSalt|Sub-salt|Sub-Salt|An intention or development to produce hydrocarbons from beneath a salt layer.|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
+|TightSand|TightSand|Tight Sand|Tight Sand|An intention or development to produce hydrocarbons from a low-permeability reservoir using special completion techniques.|PPDM Well Status and Classification|www.ppdm.org|Workbook Published/PlayType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

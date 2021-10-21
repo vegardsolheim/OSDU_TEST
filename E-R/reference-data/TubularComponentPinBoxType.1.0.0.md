@@ -86,14 +86,15 @@ The type of collar used to couple the tubular with another tubing string.
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TubularComponentPinBoxType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--TubularComponentPinBoxType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|BoxBox|BoxBox|Component to component connection from &#x27;BoxBox&#x27; type|BoxBox|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|
-|BoxPin|BoxPin|Component to component connection from &#x27;BoxPin&#x27; type|BoxPin|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|
-|PinBox|PinBox|Component to component connection from &#x27;PinBox&#x27; type|PinBox|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|
-|PinPin|PinPin|Component to component connection from &#x27;PinPin&#x27; type|PinPin|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|
+|BoxBox|BoxBox|BoxBox|Component to component connection from &#x27;BoxBox&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|
+|BoxPin|BoxPin|BoxPin|Component to component connection from &#x27;BoxPin&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|
+|PinBox|PinBox|PinBox|Component to component connection from &#x27;PinBox&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|
+|PinPin|PinPin|PinPin|Component to component connection from &#x27;PinPin&#x27; type|Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
