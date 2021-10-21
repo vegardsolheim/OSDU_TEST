@@ -96,9 +96,10 @@ Describes the boundary relation of a body with surrounding stratigraphic units: 
 
 * Status: Authoring
 * Governance: FIXED
+* The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--BoundaryRelationType:`|Name|Code|Source|
+|`id` with prefix `namespace:reference-data--BoundaryRelationType:`|Code|Name|Source|
 |-----|-----|-----|-----|
 |Conformable|Conformable|Conformable|Workbook Authoring/BoundaryRelationType.1.0.0.xlsx; commit SHA da34e22f.|
 |Unconformable|Unconformable|Unconformable|Workbook Authoring/BoundaryRelationType.1.0.0.xlsx; commit SHA da34e22f.|

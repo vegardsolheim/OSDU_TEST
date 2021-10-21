@@ -96,15 +96,16 @@ Classification of the fluid contact type (free water contact, gas oil contact, g
 
 * Status: Authoring
 * Governance: FIXED
+* The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FluidContactType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|`id` with prefix `namespace:reference-data--FluidContactType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|
 |-----|-----|-----|-----|-----|-----|-----|
-|FreeWaterContact|Free Water Contact|Indicates that the fluid boundary contact is a free water contact.|FreeWaterContact|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/FluidContactType.1.0.0.xlsx; commit SHA 9cf9548e.|
-|GasOilContact|Gas Oil Contact|Indicates that the fluid boundary contact is a gas oil contact.|GasOilContact|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/FluidContactType.1.0.0.xlsx; commit SHA 9cf9548e.|
-|GasWaterContact|Gas Water Contact|Indicates that the fluid boundary contact is a gas water contact.|GasWaterContact|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/FluidContactType.1.0.0.xlsx; commit SHA 9cf9548e.|
-|OilWaterContact|Oil Water Contact|Indicates that the fluid boundary contact is a oil water contact.|OilWaterContact|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/FluidContactType.1.0.0.xlsx; commit SHA 9cf9548e.|
-|Seal|Seal|Indicates that the fluid boundary contact is a reservoir seal.|Seal|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/FluidContactType.1.0.0.xlsx; commit SHA 9cf9548e.|
+|FreeWaterContact|FreeWaterContact|Free Water Contact|Indicates that the fluid boundary contact is a free water contact.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/FluidContactType.1.0.0.xlsx; commit SHA 9cf9548e.|
+|GasOilContact|GasOilContact|Gas Oil Contact|Indicates that the fluid boundary contact is a gas oil contact.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/FluidContactType.1.0.0.xlsx; commit SHA 9cf9548e.|
+|GasWaterContact|GasWaterContact|Gas Water Contact|Indicates that the fluid boundary contact is a gas water contact.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/FluidContactType.1.0.0.xlsx; commit SHA 9cf9548e.|
+|OilWaterContact|OilWaterContact|Oil Water Contact|Indicates that the fluid boundary contact is a oil water contact.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/FluidContactType.1.0.0.xlsx; commit SHA 9cf9548e.|
+|Seal|Seal|Seal|Indicates that the fluid boundary contact is a reservoir seal.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/FluidContactType.1.0.0.xlsx; commit SHA 9cf9548e.|
 
 
  

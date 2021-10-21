@@ -96,13 +96,14 @@ The type of the vertical domain of models, interpretations and representations.
 
 * Status: Authoring
 * Governance: FIXED
+* The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--DomainType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|`id` with prefix `namespace:reference-data--DomainType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|
 |-----|-----|-----|-----|-----|-----|-----|
-|Depth|Depth|Indicated that the interpretation contains representations in depth domain - the CRS will define whether data is defined in elevation or depth|Depth|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/DomainType.1.0.0.xlsx; commit SHA 952a6869.|
-|Mixed|Mixed|Indicates that the interpretation can contain representations in both time and depth|Mixed|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/DomainType.1.0.0.xlsx; commit SHA 952a6869.|
-|Time|Time|Indicated that the interpretation contains representations in time domain|Time|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/DomainType.1.0.0.xlsx; commit SHA 952a6869.|
+|Depth|Depth|Depth|Indicated that the interpretation contains representations in depth domain - the CRS will define whether data is defined in elevation or depth|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/DomainType.1.0.0.xlsx; commit SHA 952a6869.|
+|Mixed|Mixed|Mixed|Indicates that the interpretation can contain representations in both time and depth|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/DomainType.1.0.0.xlsx; commit SHA 952a6869.|
+|Time|Time|Time|Indicated that the interpretation contains representations in time domain|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/DomainType.1.0.0.xlsx; commit SHA 952a6869.|
 
 
  

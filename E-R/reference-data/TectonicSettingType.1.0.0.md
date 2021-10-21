@@ -86,17 +86,18 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 7 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TectonicSettingType:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--TectonicSettingType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|Compressional|Compressional|Dataset computed within a compressional tectonic context|Compressional|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
-|Extensional|Extensional|Dataset computed within an extensional tectonic context|Extensional|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
-|Inversion|Inversion|Dataset computed within a inversion tectonic context|Inversion|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d.|
-|SaltTectonics|Salt Tectonics|Dataset computed within a salt-tectonic context|SaltTectonics|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d.|
-|StrikeSlip|Strike Slip|Dataset computed within a StrikeSlip tectonic context|StrikeSlip|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
-|Transpressional|Transpressional|Dataset computed within a transpressional tectonic context|Transpressional|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
-|Transtensional|Transtensional|Dataset computed within a transtensional tectonic context|Transtensional|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Compressional|Compressional|Compressional|Dataset computed within a compressional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Extensional|Extensional|Extensional|Dataset computed within an extensional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Inversion|Inversion|Inversion|Dataset computed within a inversion tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d.|
+|SaltTectonics|SaltTectonics|Salt Tectonics|Dataset computed within a salt-tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d.|
+|StrikeSlip|StrikeSlip|Strike Slip|Dataset computed within a StrikeSlip tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Transpressional|Transpressional|Transpressional|Dataset computed within a transpressional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
+|Transtensional|Transtensional|Transtensional|Dataset computed within a transtensional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

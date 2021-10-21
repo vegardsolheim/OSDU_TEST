@@ -86,24 +86,25 @@ The name given to a body of rock having a consistent set of physical (litho-stra
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 14 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--GeologicalFormation:`|Name|NameAlias[].AliasName|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|`id` with prefix `namespace:reference-data--GeologicalFormation:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Bakken|Bakken|Bakken Formation|USA|Bakken|PPDM Members|https://www.dmr.nd.gov/ndgs/documents/Publication_List/pdf/Strat-column-NDGS-(2009).pdf|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|EagleFord|Eagle Ford|Eagle Ford Formation|USA|EagleFord|PPDM Members|https://pubs.usgs.gov/of/1994/0461/report.pdf|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|Ekofisk|Ekofisk|Ekofisk Formation|North Sea|Ekofisk|PPDM Members|https://www.npd.no/en/facts/geology/lithostratigraphy/|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|KingFisher.Shale|Kingfisher Shale|Kingfisher Shale|Australia|KingFisher.Shale|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|KingFisher|Kingfisher|Kingfisher Formation|Australia|KingFisher|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|Kingfisher.HeartMember|Heart Member|Kingfisher Heart Member|Australia|Kingfisher.HeartMember|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|Lodgepole|Lodgepole|Lodgepole Formation|USA|Lodgepole|PPDM Members|https://www.dmr.nd.gov/ndgs/documents/Publication_List/pdf/Strat-column-NDGS-(2009).pdf|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|VikingASand|Viking A|Viking A Sand|Western Canada|VikingASand|PPDM Members|https://ags.aer.ca/publication/alberta-table-formations|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|VikingBSand|Viking B|Viking B Sand|Western Canada|VikingBSand|PPDM Members|https://ags.aer.ca/publication/alberta-table-formations|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|VikingFormation|Viking Formation|None|Western Canada|VikingFormation|PPDM Members|https://ags.aer.ca/publication/alberta-table-formations|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|VikingGroup.Melke|Melke|Melke Formation|Norway|VikingGroup.Melke|PPDM Members|http://nhm2.uio.no/norges/litho.html|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|VikingGroup.Rogn|Rogn|Rogn Formation|Norway|VikingGroup.Rogn|PPDM Members|http://nhm2.uio.no/norges/litho.html|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|VikingGroup.Spekk|Spekk|Spekk Formation|Norway|VikingGroup.Spekk|PPDM Members|http://nhm2.uio.no/norges/litho.html|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|VikingGroup|Viking Group|None|Norway|VikingGroup|PPDM Members|http://nhm2.uio.no/norges/litho.html|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
+|Bakken|Bakken|Bakken|Bakken Formation|USA|PPDM Members|https://www.dmr.nd.gov/ndgs/documents/Publication_List/pdf/Strat-column-NDGS-(2009).pdf|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
+|EagleFord|EagleFord|Eagle Ford|Eagle Ford Formation|USA|PPDM Members|https://pubs.usgs.gov/of/1994/0461/report.pdf|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
+|Ekofisk|Ekofisk|Ekofisk|Ekofisk Formation|North Sea|PPDM Members|https://www.npd.no/en/facts/geology/lithostratigraphy/|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
+|KingFisher.Shale|KingFisher.Shale|Kingfisher Shale|Kingfisher Shale|Australia|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
+|KingFisher|KingFisher|Kingfisher|Kingfisher Formation|Australia|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
+|Kingfisher.HeartMember|Kingfisher.HeartMember|Heart Member|Kingfisher Heart Member|Australia|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
+|Lodgepole|Lodgepole|Lodgepole|Lodgepole Formation|USA|PPDM Members|https://www.dmr.nd.gov/ndgs/documents/Publication_List/pdf/Strat-column-NDGS-(2009).pdf|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
+|VikingASand|VikingASand|Viking A|Viking A Sand|Western Canada|PPDM Members|https://ags.aer.ca/publication/alberta-table-formations|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
+|VikingBSand|VikingBSand|Viking B|Viking B Sand|Western Canada|PPDM Members|https://ags.aer.ca/publication/alberta-table-formations|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
+|VikingFormation|VikingFormation|Viking Formation|None|Western Canada|PPDM Members|https://ags.aer.ca/publication/alberta-table-formations|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
+|VikingGroup.Melke|VikingGroup.Melke|Melke|Melke Formation|Norway|PPDM Members|http://nhm2.uio.no/norges/litho.html|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
+|VikingGroup.Rogn|VikingGroup.Rogn|Rogn|Rogn Formation|Norway|PPDM Members|http://nhm2.uio.no/norges/litho.html|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
+|VikingGroup.Spekk|VikingGroup.Spekk|Spekk|Spekk Formation|Norway|PPDM Members|http://nhm2.uio.no/norges/litho.html|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
+|VikingGroup|VikingGroup|Viking Group|None|Norway|PPDM Members|http://nhm2.uio.no/norges/litho.html|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  

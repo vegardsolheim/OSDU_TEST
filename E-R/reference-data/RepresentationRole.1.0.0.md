@@ -96,22 +96,23 @@ A specification of the role, which the representation in context plays. For exam
 
 * Status: Authoring
 * Governance: OPEN
+* The table below shows all 12 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--RepresentationRole:`|Name|Description|Code|AttributionAuthority|Source|Comment|
+|`id` with prefix `namespace:reference-data--RepresentationRole:`|Code|Name|Description|AttributionAuthority|Source|Comment|
 |-----|-----|-----|-----|-----|-----|-----|
-|Contact|Contact|Used to represent non-sealed contact interpretation parts defined by a horizon/fault intersection.|Contact|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
-|DepositionLine|Deposition Line|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection.|DepositionLine|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
-|ErosionLine|Erosion Line|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection.|ErosionLine|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
-|FaultCenterLine|Fault Center Line|Represents fault lineaments on horizons.|FaultCenterLine|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
-|FaultSticks|Fault Sticks|Used to represent a set of fault polylines, typically picked on vertical sections, ideally oriented perpendicular to the fault. |FaultSticks|-|Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
-|InnerRing|Inner Ring|Closed polyline that delineates a hole in a surface|InnerRing|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
-|Map|Map|Representation support for properties|Map|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
-|OuterRing|Outer Ring|Closed polyline that delineates the extension of a surface|OuterRing|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
-|Pick|Pick|Representation support for 3D points picked in 2D or 3D.|Pick|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
-|StructuralClosure|Structural Closure|A polyline representing the isobath of the structure&#x27;s spill point|StructuralClosure|-|Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|Repsol: for Basin Modeling purpose|
-|TopOfStructure|Top of Structure|A point that represents the apex of the structure|TopOfStructure|-|Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|Repsol: for Basin Modeling purpose|
-|Trajectory|Trajectory|Polyline that is used to represent a well trajectory representation.|Trajectory|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|Contact|Contact|Contact|Used to represent non-sealed contact interpretation parts defined by a horizon/fault intersection.|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|DepositionLine|DepositionLine|Deposition Line|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection.|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|ErosionLine|ErosionLine|Erosion Line|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection.|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|FaultCenterLine|FaultCenterLine|Fault Center Line|Represents fault lineaments on horizons.|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|FaultSticks|FaultSticks|Fault Sticks|Used to represent a set of fault polylines, typically picked on vertical sections, ideally oriented perpendicular to the fault. |-|Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|InnerRing|InnerRing|Inner Ring|Closed polyline that delineates a hole in a surface|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|Map|Map|Map|Representation support for properties|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|OuterRing|OuterRing|Outer Ring|Closed polyline that delineates the extension of a surface|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|Pick|Pick|Pick|Representation support for 3D points picked in 2D or 3D.|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|StructuralClosure|StructuralClosure|Structural Closure|A polyline representing the isobath of the structure&#x27;s spill point|-|Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|Repsol: for Basin Modeling purpose|
+|TopOfStructure|TopOfStructure|Top of Structure|A point that represents the apex of the structure|-|Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|Repsol: for Basin Modeling purpose|
+|Trajectory|Trajectory|Trajectory|Polyline that is used to represent a well trajectory representation.|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
 
 
  

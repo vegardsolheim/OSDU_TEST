@@ -96,16 +96,17 @@ Enumerations of the type of qualifier that applies to a property type to provide
 
 * Status: Authoring
 * Governance: FIXED
+* The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FacetType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|`id` with prefix `namespace:reference-data--FacetType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|
 |-----|-----|-----|-----|-----|-----|-----|
-|conditions|conditions|Indicates condition of how the property was acquired, e.g., distinguishing surface condition of a fluid compared to reservoir conditions.|conditions|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
-|direction|direction|Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.|direction|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
-|netgross|netgross|Indicates that the property is of kind net or gross, i.e., indicates that the spatial support of a property is averaged only over the net rock or all of the rock. rock or all of the rock.|netgross|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
-|qualifier|qualifier|Used to capture any other context not covered by the other facet types listed here.|qualifier|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
-|statistics|statistics|Indicates values such as minimum, maximum, average, etc.|statistics|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
-|what|what|Indicates the element that is measured, for example, the concentration of a mineral.|what|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
+|conditions|conditions|conditions|Indicates condition of how the property was acquired, e.g., distinguishing surface condition of a fluid compared to reservoir conditions.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
+|direction|direction|direction|Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
+|netgross|netgross|netgross|Indicates that the property is of kind net or gross, i.e., indicates that the spatial support of a property is averaged only over the net rock or all of the rock. rock or all of the rock.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
+|qualifier|qualifier|qualifier|Used to capture any other context not covered by the other facet types listed here.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
+|statistics|statistics|statistics|Indicates values such as minimum, maximum, average, etc.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
+|what|what|what|Indicates the element that is measured, for example, the concentration of a mineral.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
 
 
  
@@ -116,7 +117,7 @@ Enumerations of the type of qualifier that applies to a property type to provide
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | FacetIDs[].FacetTypeID | many (as array) |
+| Referred to by | [AbstractFacet.1.0.0](../abstract/AbstractFacet.1.0.0.md) | FacetTypeID | one |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

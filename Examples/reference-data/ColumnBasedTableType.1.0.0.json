@@ -1,6 +1,6 @@
 {
-  "id": "namespace:reference-data--PropertyCategory:c21bcaed-3aad-59ac-b7bf-f1e547a1364d",
-  "kind": "osdu:wks:reference-data--PropertyCategory:1.0.0",
+  "id": "namespace:reference-data--ColumnBasedTableType:bb9db23e-7544-5a81-a861-b77f99178e82",
+  "kind": "osdu:wks:reference-data--ColumnBasedTableType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -57,6 +57,42 @@
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
+    "KeyColumns": [
+      {
+        "ValueType": "string",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:plane%20angle:",
+        "PropertyType": {
+          "PropertyTypeID": "namespace:reference-data--PropertyType:ace68d4c-7400-431d-9a33-0541b8bfc4b4:",
+          "Name": "dip azimuth"
+        },
+        "RelationshipTargetKind": "osdu:wks:reference-data--UnitOfMeasure:",
+        "FacetIDs": [
+          {
+            "FacetTypeID": "namespace:reference-data--FacetType:conditions:",
+            "FacetRoleID": "namespace:reference-data--FacetRole:I:"
+          }
+        ]
+      }
+    ],
+    "Columns": [
+      {
+        "ValueType": "string",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:plane%20angle:",
+        "PropertyType": {
+          "PropertyTypeID": "namespace:reference-data--PropertyType:ace68d4c-7400-431d-9a33-0541b8bfc4b4:",
+          "Name": "dip azimuth"
+        },
+        "RelationshipTargetKind": "osdu:wks:reference-data--UnitOfMeasure:",
+        "FacetIDs": [
+          {
+            "FacetTypeID": "namespace:reference-data--FacetType:conditions:",
+            "FacetRoleID": "namespace:reference-data--FacetRole:I:"
+          }
+        ]
+      }
+    ],
     "ExtensionProperties": {}
   }
 }

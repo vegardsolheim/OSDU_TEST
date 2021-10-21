@@ -96,13 +96,14 @@ An enumeration of the pillar shape type based on the RESQML model, i.e., vertica
 
 * Status: Authoring
 * Governance: FIXED
+* The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PillarShapeType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|ID|Source|
+|`id` with prefix `namespace:reference-data--PillarShapeType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|ID|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|curved|curved|The pillar is not straight|curved|Energistics|From RESQML 2.0.1 Data Exchange format|curved|Workbook Authoring/PillarShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
-|straight|straight|The pillar is straight as a segment/line and not vertical|straight|Energistics|From RESQML 2.0.1 Data Exchange format|straight|Workbook Authoring/PillarShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
-|vertical|vertical|The pillar is parallel to a vertical line|vertical|Energistics|From RESQML 2.0.1 Data Exchange format|vertical|Workbook Authoring/PillarShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
+|curved|curved|curved|The pillar is not straight|Energistics|From RESQML 2.0.1 Data Exchange format|curved|Workbook Authoring/PillarShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
+|straight|straight|straight|The pillar is straight as a segment/line and not vertical|Energistics|From RESQML 2.0.1 Data Exchange format|straight|Workbook Authoring/PillarShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
+|vertical|vertical|vertical|The pillar is parallel to a vertical line|Energistics|From RESQML 2.0.1 Data Exchange format|vertical|Workbook Authoring/PillarShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
 
 
  

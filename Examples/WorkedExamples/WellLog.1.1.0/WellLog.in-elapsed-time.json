@@ -86,65 +86,86 @@
     "TopMeasuredDepth": 2182.0,
     "BottomMeasuredDepth": 2481.0088,
     "FrameIdentifier": "0",
-    "ReferenceCurveID": "ETIM",
+    "ReferenceCurveID": "ElapsedTime",
     "SamplingInterval": 10.0,
     "SamplingStart": 0.0,
     "SamplingStop": 1200210016,
     "SamplingDomainTypeID": "partition-id:reference-data--WellLogSamplingDomainType:TimePast-1970-01-01:",
     "CompanyID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
     "CandidateReferenceCurveIDs": [
-      "DEPT",
-      "ETIM",
-      "TIME"
+      "MeasuredDepth",
+      "ElapsedLoggingTime",
+      "TravelTime"
     ],
     "ZeroTime": "2020-02-13T09:13:15.55Z",
     "IsRegular": true,
     "Curves": [
       {
-        "Mnemonic": "DEPT",
+        "CurveID": "MD",
+        "Mnemonic": "MD",
         "CurveUnit": "partition-id:reference-data--UnitOfMeasure:m:",
-        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:DEPT:"
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:MD:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Measured%20Depth:"
       },
       {
+        "CurveID": "GR",
         "Mnemonic": "GR",
         "CurveUnit": "partition-id:reference-data--UnitOfMeasure:GAPI:",
-        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:GR:"
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:GR:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Gamma%20Ray:",
+        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Gamma%20Ray:"
       },
       {
+        "CurveID": "Sonic",
         "Mnemonic": "DT",
         "CurveUnit": "partition-id:reference-data--UnitOfMeasure:us%2Fft:",
-        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:DT:"
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:DT:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Acoustic%20Slowness:",
+        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Geophysics:"
       },
       {
+        "CurveID": "Density",
         "Mnemonic": "RHOB",
         "CurveUnit": "partition-id:reference-data--UnitOfMeasure:g%2Fcm3:",
         "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:RHOB:",
-        "TopDepth": 600210016,
-        "BaseDepth": 1100210016,
-        "DepthUnit": "partition-id:reference-data--UnitOfMeasure:us:"
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Bulk%20Density%20Correction:",
+        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Density:",
+        "TopDepth": 106527391.0,
+        "BaseDepth": 1200180316.0
       },
       {
+        "CurveID": "DensityCorrection",
         "Mnemonic": "DRHO",
         "CurveUnit": "partition-id:reference-data--UnitOfMeasure:g%2Fcm3:",
         "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:DRHO:",
-        "TopDepth": 600210016,
-        "BaseDepth": 1100210016,
-        "DepthUnit": "partition-id:reference-data--UnitOfMeasure:us:"
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Bulk%20Density:",
+        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Density:",
+        "TopDepth": 1069385702.0,
+        "BaseDepth": 1200170516.0
       },
       {
+        "CurveID": "NeutronPorosity",
         "Mnemonic": "NPHI",
         "CurveUnit": "partition-id:reference-data--UnitOfMeasure:m3%2Fm3:",
-        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:NPHI:"
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:NPHI:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Neutron%20Porosity:",
+        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Porosity:",
+        "TopDepth": 1065211244.0,
+        "BaseDepth": 1200192283.0
       },
       {
+        "CurveID": "ElapsedLoggingTime",
         "Mnemonic": "ETIM",
         "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:ETIM:",
-        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:us:"
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:us:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Time:"
       },
       {
+        "CurveID": "TravelTime",
         "Mnemonic": "TIME",
         "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:TIME:",
-        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:ms:"
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:ms:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Two-Way%20Time:"
       }
     ],
     "ExtensionProperties": {}

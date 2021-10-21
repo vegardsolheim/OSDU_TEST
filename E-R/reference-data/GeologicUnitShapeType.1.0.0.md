@@ -96,20 +96,21 @@ GeologicUnitShapeType holds the values for 3D shape classifications correspondin
 
 * Status: Authoring
 * Governance: OPEN
+* The table below shows all 10 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--GeologicUnitShapeType:`|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|`id` with prefix `namespace:reference-data--GeologicUnitShapeType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Channel|Channel|channel|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Channel|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
-|Delta|Delta|delta|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Delta|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
-|Dome|Dome|dome|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Dome|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
-|Dune|Dune|dune|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Dune|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
-|Dyke|Dyke|dyke|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Dyke|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
-|Fan|Fan|fan|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Fan|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
-|Mushroom|Mushroom|mushroom|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Mushroom|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
-|Reef|Reef|reef|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Reef|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
-|Sheet|Sheet|sheet|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Sheet|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
-|Wedge|Wedge|wedge|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Wedge|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
+|Channel|Channel|Channel|channel|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
+|Delta|Delta|Delta|delta|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
+|Dome|Dome|Dome|dome|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
+|Dune|Dune|Dune|dune|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
+|Dyke|Dyke|Dyke|dyke|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
+|Fan|Fan|Fan|fan|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
+|Mushroom|Mushroom|Mushroom|mushroom|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
+|Reef|Reef|Reef|reef|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
+|Sheet|Sheet|Sheet|sheet|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
+|Wedge|Wedge|Wedge|wedge|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f.|
 
 
  
