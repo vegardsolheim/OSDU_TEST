@@ -118,11 +118,12 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
 
 * Status: Authoring
 * Governance: OPEN
+* The table below shows all 1 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ColumnBasedTableType:`|Name|Description|Code|AttributionAuthority|Columns[].PropertyType.Name|Columns[].PropertyType.PropertyTypeID|Columns[].UnitQuantityID|Columns[].ValueCount|Columns[].ValueType|KeyColumns[].PropertyType.Name|KeyColumns[].PropertyType.PropertyTypeID|KeyColumns[].UnitQuantityID|KeyColumns[].ValueCount|KeyColumns[].ValueType|Source|
+|`id` with prefix `namespace:reference-data--ColumnBasedTableType:`|Code|Name|Description|AttributionAuthority|Columns[].PropertyType.Name|Columns[].PropertyType.PropertyTypeID|Columns[].UnitQuantityID|Columns[].ValueCount|Columns[].ValueType|KeyColumns[].PropertyType.Name|KeyColumns[].PropertyType.PropertyTypeID|KeyColumns[].UnitQuantityID|KeyColumns[].ValueCount|KeyColumns[].ValueType|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Facies|Facies|A table consisting of a lookup between an integer code and a facies|Facies|OSDU Data Definitions subcommittee|facies type|{{NAMESPACE}}:reference-data--PropertyType:838b1a9b-2fca-4e2e-aae3-323ef1bc59c7:|{{NAMESPACE}}:reference-data--UnitQuantity:non-dimensional:|1|string|ordinal number|{{NAMESPACE}}:reference-data--PropertyType:323df361-784e-4062-a346-ff4ba80a78f0:|{{NAMESPACE}}:reference-data--UnitQuantity:non-dimensional:|1|integer|Workbook Authoring/ColumnBasedTableType.1.0.0.xlsx; commit SHA f14e03d8.|
+|Facies|Facies|Facies|A table consisting of a lookup between an integer code and a facies|OSDU Data Definitions subcommittee|facies type|{{NAMESPACE}}:reference-data--PropertyType:838b1a9b-2fca-4e2e-aae3-323ef1bc59c7:|{{NAMESPACE}}:reference-data--UnitQuantity:non-dimensional:|1|string|ordinal number|{{NAMESPACE}}:reference-data--PropertyType:323df361-784e-4062-a346-ff4ba80a78f0:|{{NAMESPACE}}:reference-data--UnitQuantity:non-dimensional:|1|integer|Workbook Authoring/ColumnBasedTableType.1.0.0.xlsx; commit SHA f14e03d8.|
 
 
  

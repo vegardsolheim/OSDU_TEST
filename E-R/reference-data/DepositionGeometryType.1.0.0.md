@@ -96,14 +96,15 @@ The Deposition Geometry classification (corresponding to Energistics RESQML Depo
 
 * Status: Authoring
 * Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--DepositionGeometryType:`|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|`id` with prefix `namespace:reference-data--DepositionGeometryType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|ParallelToAnotherBoundary|Parallel to another Boundary|parallel to another boundary|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|ParallelToAnotherBoundary|Energistics|RESQML|2|Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA 00862106.|
-|ParallelToBottom|Parallel to Bottom|parallel to bottom|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|ParallelToBottom|Energistics|RESQML|2|Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA 00862106.|
-|ParallelToTop|Parallel to Top|parallel to top|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|ParallelToTop|Energistics|RESQML|2|Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA 00862106.|
-|ProportionalBetweenTopAndBottom|Proportional between Top and Bottom|proportional between top and bottom|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|ProportionalBetweenTopAndBottom|Energistics|RESQML|2|Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA 00862106.|
+|ParallelToAnotherBoundary|ParallelToAnotherBoundary|Parallel to another Boundary|parallel to another boundary|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA 00862106.|
+|ParallelToBottom|ParallelToBottom|Parallel to Bottom|parallel to bottom|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA 00862106.|
+|ParallelToTop|ParallelToTop|Parallel to Top|parallel to top|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA 00862106.|
+|ProportionalBetweenTopAndBottom|ProportionalBetweenTopAndBottom|Proportional between Top and Bottom|proportional between top and bottom|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA 00862106.|
 
 
  

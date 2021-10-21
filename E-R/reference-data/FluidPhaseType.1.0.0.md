@@ -96,14 +96,15 @@ The fluid phase present in a geological unit's pore space. Examples: aquifer, ga
 
 * Status: Authoring
 * Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FluidPhaseType:`|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|`id` with prefix `namespace:reference-data--FluidPhaseType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Aquifer|Aquifer|aquifer|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Aquifer|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f.|
-|GasCap|Gas Cap|gas cap|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|GasCap|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f.|
-|OilColumn|Oil Column|oil column|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|OilColumn|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f.|
-|Seal|Seal|seal|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Seal|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f.|
+|Aquifer|Aquifer|Aquifer|aquifer|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f.|
+|GasCap|GasCap|Gas Cap|gas cap|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f.|
+|OilColumn|OilColumn|Oil Column|oil column|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f.|
+|Seal|Seal|Seal|seal|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f.|
 
 
  

@@ -96,14 +96,15 @@ The type of WellComponent, e.g.  WellboreCompletion, WellboreContactInterval, We
 
 * Status: Authoring
 * Governance: FIXED
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellComponentType:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--WellComponentType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|WellReportingStream|WellReportingStream|This represents a segmented  stream of fluids to support the allocation and aggregation of volumes.|WellReportingStream|OSDU|Workbook Authoring/WellComponentType.1.0.0.xlsx; commit SHA ad4b6615.|
-|WellboreCompletion|WellboreCompletion|An isolated interval in the Wellbore that functions to produce or inject fluids. A Wellbore Completion must be capable of isolating a fluid flow for continuous measurement.|WellboreCompletion|OSDU|Workbook Authoring/WellComponentType.1.0.0.xlsx; commit SHA ad4b6615.|
-|WellboreContactInterval|WellboreContactInterval|A measured depth range within a Wellbore that is intended to put the Wellbore in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreContactIntervals ranges are always stratigraphically aligned, regardless of type.|WellboreContactInterval|OSDU|Workbook Authoring/WellComponentType.1.0.0.xlsx; commit SHA ad4b6615.|
-|WellheadStream|WellheadStream|This object represents a flow of fluids through a conduit determined by an installed wellhead configuration.|WellheadStream|OSDU|Workbook Authoring/WellComponentType.1.0.0.xlsx; commit SHA ad4b6615.|
+|WellReportingStream|WellReportingStream|WellReportingStream|This represents a segmented  stream of fluids to support the allocation and aggregation of volumes.|OSDU|Workbook Authoring/WellComponentType.1.0.0.xlsx; commit SHA ad4b6615.|
+|WellboreCompletion|WellboreCompletion|WellboreCompletion|An isolated interval in the Wellbore that functions to produce or inject fluids. A Wellbore Completion must be capable of isolating a fluid flow for continuous measurement.|OSDU|Workbook Authoring/WellComponentType.1.0.0.xlsx; commit SHA ad4b6615.|
+|WellboreContactInterval|WellboreContactInterval|WellboreContactInterval|A measured depth range within a Wellbore that is intended to put the Wellbore in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreContactIntervals ranges are always stratigraphically aligned, regardless of type.|OSDU|Workbook Authoring/WellComponentType.1.0.0.xlsx; commit SHA ad4b6615.|
+|WellheadStream|WellheadStream|WellheadStream|This object represents a flow of fluids through a conduit determined by an installed wellhead configuration.|OSDU|Workbook Authoring/WellComponentType.1.0.0.xlsx; commit SHA ad4b6615.|
 
 
  

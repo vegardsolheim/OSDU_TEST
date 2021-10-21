@@ -96,12 +96,13 @@ Description missing!
 
 * Status: Authoring
 * Governance: FIXED
+* The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PropertyTableLookupType:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--PropertyTableLookupType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|DoubleTableLookup|Double Table Lookup|A Double lookup table, used to associated key value pairs|DoubleTableLookup|OSDU|Workbook Authoring/PropertyTableLookupType.1.0.0.xlsx; commit SHA dac613a6.|
-|StringTableLookup|String Table Lookup|A String to Integer Lookup table, used to associate a integer to a string value, commonly used in Facies property description.|StringTableLookup|OSDU|Workbook Authoring/PropertyTableLookupType.1.0.0.xlsx; commit SHA dac613a6.|
+|DoubleTableLookup|DoubleTableLookup|Double Table Lookup|A Double lookup table, used to associated key value pairs|OSDU|Workbook Authoring/PropertyTableLookupType.1.0.0.xlsx; commit SHA dac613a6.|
+|StringTableLookup|StringTableLookup|String Table Lookup|A String to Integer Lookup table, used to associate a integer to a string value, commonly used in Facies property description.|OSDU|Workbook Authoring/PropertyTableLookupType.1.0.0.xlsx; commit SHA dac613a6.|
 
 
  

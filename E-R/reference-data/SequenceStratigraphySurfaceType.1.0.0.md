@@ -96,12 +96,13 @@ Describes the horizon sequence stratigraphic information (flooding, ravinement, 
 
 * Status: Authoring
 * Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SequenceStratigraphySurfaceType:`|Name|Code|Source|
+|`id` with prefix `namespace:reference-data--SequenceStratigraphySurfaceType:`|Code|Name|Source|
 |-----|-----|-----|-----|
 |Flooding|Flooding|Flooding|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f.|
-|MaximumFlooding|Maximum Flooding|MaximumFlooding|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f.|
+|MaximumFlooding|MaximumFlooding|Maximum Flooding|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f.|
 |Ravinement|Ravinement|Ravinement|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f.|
 |Transgressive|Transgressive|Transgressive|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f.|
 

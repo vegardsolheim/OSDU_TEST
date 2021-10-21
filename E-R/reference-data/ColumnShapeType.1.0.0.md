@@ -96,13 +96,14 @@ An enumeration for column shape types based on RESQML, i.e. triangular, quadrila
 
 * Status: Authoring
 * Governance: FIXED
+* The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ColumnShapeType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|ID|Source|
+|`id` with prefix `namespace:reference-data--ColumnShapeType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|ID|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|polygonal|polygonal|A column looking as a stack of polygons|polygonal|Energistics|From RESQML 2.0.1 Data Exchange format|polygonal|Workbook Authoring/ColumnShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
-|quadrilateral|quadrilateral|A column looking as a stack of quadrilaterals|quadrilateral|Energistics|From RESQML 2.0.1 Data Exchange format|quadrilateral|Workbook Authoring/ColumnShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
-|triangular|triangular|A column looking as a stack of triangles|triangular|Energistics|From RESQML 2.0.1 Data Exchange format|triangular|Workbook Authoring/ColumnShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
+|polygonal|polygonal|polygonal|A column looking as a stack of polygons|Energistics|From RESQML 2.0.1 Data Exchange format|polygonal|Workbook Authoring/ColumnShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
+|quadrilateral|quadrilateral|quadrilateral|A column looking as a stack of quadrilaterals|Energistics|From RESQML 2.0.1 Data Exchange format|quadrilateral|Workbook Authoring/ColumnShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
+|triangular|triangular|triangular|A column looking as a stack of triangles|Energistics|From RESQML 2.0.1 Data Exchange format|triangular|Workbook Authoring/ColumnShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
 
 
  

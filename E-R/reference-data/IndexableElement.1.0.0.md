@@ -96,37 +96,38 @@ IndexableElement follows the RESQML pattern. IndexableElement is used to 1) cont
 
 * Status: Authoring
 * Governance: FIXED
+* The table below shows all 27 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--IndexableElement:`|Name|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|`id` with prefix `namespace:reference-data--IndexableElement:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|
 |-----|-----|-----|-----|-----|-----|-----|
-|I0%20edges|I0 edges|Allows to select representation&#x27;s I0 edges|I0 edges|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|I0|I0|Allows to select representation&#x27;s I0|I0|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|J0%20edges|J0 edges|Allows to select representation&#x27;s J0 edges|J0 edges|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|J0|J0|Allows to select representation&#x27;s J0|J0|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|cells|cells|Allows to select representation&#x27;s cells|cells|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|column%20edges|column edges|Allows to select representation&#x27;s column edges|column edges|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|columns|columns|Allows to select representation&#x27;s columns|columns|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|contacts|contacts|Allows to select representation&#x27;s contacts|contacts|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|coordinate%20lines|coordinate lines|Allows to select representation&#x27;s coordinate lines|coordinate lines|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|edges%20per%20column|edges per column|Allows to select representation&#x27;s edges per column|edges per column|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|edges|edges|Allows to select representation&#x27;s edges|edges|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|enumerated%20elements|enumerated elements|Allows to select representation&#x27;s enumerated elements|enumerated elements|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|faces%20per%20cell|faces per cell|Allows to select representation&#x27;s faces per cell|faces per cell|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|faces|faces|Allows to select representation&#x27;s faces|faces|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|interval%20edges|interval edges|Allows to select representation&#x27;s interval edges|interval edges|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|intervals|intervals|Allows to select representation&#x27;s intervals|intervals|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|layers|layers|Allows to select representation&#x27;s layers|layers|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|nodes%20per%20cell|nodes per cell|Allows to select representation&#x27;s nodes per cell|nodes per cell|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|nodes%20per%20edge|nodes per edge|Allows to select representation&#x27;s nodes per edge|nodes per edge|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|nodes%20per%20face|nodes per face|Allows to select representation&#x27;s nodes per face|nodes per face|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|nodes|nodes|Allows to select representation&#x27;s nodes|nodes|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|patches|patches|Allows to select representation&#x27;s patches|patches|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|pillars|pillars|Allows to select representation&#x27;s pillars|pillars|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|regions|regions|Allows to select representation&#x27;s regions|regions|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|representation|representation|Allows to select representation&#x27;s representation|representation|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|subnodes|subnodes|Allows to select representation&#x27;s subnodes|subnodes|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
-|triangles|triangles|Allows to select representation&#x27;s triangles|triangles|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|I0%20edges|I0 edges|I0 edges|Allows to select representation&#x27;s I0 edges|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|I0|I0|I0|Allows to select representation&#x27;s I0|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|J0%20edges|J0 edges|J0 edges|Allows to select representation&#x27;s J0 edges|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|J0|J0|J0|Allows to select representation&#x27;s J0|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|cells|cells|cells|Allows to select representation&#x27;s cells|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|column%20edges|column edges|column edges|Allows to select representation&#x27;s column edges|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|columns|columns|columns|Allows to select representation&#x27;s columns|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|contacts|contacts|contacts|Allows to select representation&#x27;s contacts|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|coordinate%20lines|coordinate lines|coordinate lines|Allows to select representation&#x27;s coordinate lines|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|edges%20per%20column|edges per column|edges per column|Allows to select representation&#x27;s edges per column|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|edges|edges|edges|Allows to select representation&#x27;s edges|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|enumerated%20elements|enumerated elements|enumerated elements|Allows to select representation&#x27;s enumerated elements|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|faces%20per%20cell|faces per cell|faces per cell|Allows to select representation&#x27;s faces per cell|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|faces|faces|faces|Allows to select representation&#x27;s faces|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|interval%20edges|interval edges|interval edges|Allows to select representation&#x27;s interval edges|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|intervals|intervals|intervals|Allows to select representation&#x27;s intervals|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|layers|layers|layers|Allows to select representation&#x27;s layers|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|nodes%20per%20cell|nodes per cell|nodes per cell|Allows to select representation&#x27;s nodes per cell|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|nodes%20per%20edge|nodes per edge|nodes per edge|Allows to select representation&#x27;s nodes per edge|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|nodes%20per%20face|nodes per face|nodes per face|Allows to select representation&#x27;s nodes per face|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|nodes|nodes|nodes|Allows to select representation&#x27;s nodes|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|patches|patches|patches|Allows to select representation&#x27;s patches|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|pillars|pillars|pillars|Allows to select representation&#x27;s pillars|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|regions|regions|regions|Allows to select representation&#x27;s regions|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|representation|representation|representation|Allows to select representation&#x27;s representation|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|subnodes|subnodes|subnodes|Allows to select representation&#x27;s subnodes|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
+|triangles|triangles|triangles|Allows to select representation&#x27;s triangles|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/IndexableElement.1.0.0.xlsx; commit SHA ae720efd.|
 
 
  

@@ -96,9 +96,10 @@ Describes the horizon stratigraphic role (chronostratigraphic, lithostratigraphi
 
 * Status: Authoring
 * Governance: FIXED
+* The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--HorizonStratigraphicRoleType:`|Name|Code|Source|
+|`id` with prefix `namespace:reference-data--HorizonStratigraphicRoleType:`|Code|Name|Source|
 |-----|-----|-----|-----|
 |Biostratigraphic|Biostratigraphic|Biostratigraphic|Workbook Authoring/HorizonStratigraphicRoleType.1.0.0.xlsx; commit SHA da34e22f.|
 |Chronostratigraphic|Chronostratigraphic|Chronostratigraphic|Workbook Authoring/HorizonStratigraphicRoleType.1.0.0.xlsx; commit SHA da34e22f.|

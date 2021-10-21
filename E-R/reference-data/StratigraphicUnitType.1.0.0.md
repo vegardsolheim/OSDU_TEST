@@ -96,13 +96,14 @@ Classification values for stratigraphic units, e.g. chronostratigraphic, lithost
 
 * Status: Authoring
 * Governance: OPEN
+* The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--StratigraphicUnitType:`|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|`id` with prefix `namespace:reference-data--StratigraphicUnitType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Biostratigraphic|Biostratigraphic|biostratigraphic|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Biostratigraphic|Energistics|RESQML|2|Workbook Authoring/StratigraphicUnitType.1.0.0.xlsx; commit SHA b679877f.|
-|Chronostratigraphic|Chronostratigraphic|chronostratigraphic|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Chronostratigraphic|Energistics|RESQML|2|Workbook Authoring/StratigraphicUnitType.1.0.0.xlsx; commit SHA b679877f.|
-|Lithostratigraphic|Lithostratigraphic|lithostratigraphic|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Lithostratigraphic|Energistics|RESQML|2|Workbook Authoring/StratigraphicUnitType.1.0.0.xlsx; commit SHA b679877f.|
+|Biostratigraphic|Biostratigraphic|Biostratigraphic|biostratigraphic|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/StratigraphicUnitType.1.0.0.xlsx; commit SHA b679877f.|
+|Chronostratigraphic|Chronostratigraphic|Chronostratigraphic|chronostratigraphic|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/StratigraphicUnitType.1.0.0.xlsx; commit SHA b679877f.|
+|Lithostratigraphic|Lithostratigraphic|Lithostratigraphic|lithostratigraphic|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Energistics|RESQML|2|Workbook Authoring/StratigraphicUnitType.1.0.0.xlsx; commit SHA b679877f.|
 
 
  

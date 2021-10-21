@@ -96,21 +96,22 @@ The type of a representation, such as, for example, 'PointSet', 'Polyline', 'Pol
 
 * Status: Authoring
 * Governance: OPEN
+* The table below shows all 11 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--RepresentationType:`|Name|Description|Code|AttributionAuthority|Source|NameAlias[].AliasName|
+|`id` with prefix `namespace:reference-data--RepresentationType:`|Code|Name|Description|AttributionAuthority|Source|NameAlias[].AliasName|
 |-----|-----|-----|-----|-----|-----|-----|
-|Graph2D|Graph 2D|A representation composed of connected edges. Similar as a polylineSet where the polylines are connected to each other.|Graph2D|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
-|Irregular2DGrid|Irregular 2D Grid|2D grid representation where the I axis and J axis are not cartesian ones.|Irregular2DGrid|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
-|NonSealedSurfaceFramework|Non-Sealed Surface Framework|An organization of surfacic representations which all together correspond to a sealed representation of a structural model|NonSealedSurfaceFramework|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
-|PlaneSet|Plane Set|2D plane, horizontal or tilted, used to represent fluid contacts|PlaneSet|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
-|PointSet|Point Set|1D representation composed of a set of  points|PointSet|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
-|PolylineSet|Polyline Set|2D representation: Set of polylines (used to define the same geological object)|PolylineSet|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
-|Polyline|Polyline|2D representation: continuous line composed of one or more line segments |Polyline|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
-|Regular2DGrid|Regular 2D Grid|A regular 2D grid which is not based on a seismic lattice. If your 2d grid is based on a seismic lattice, please use SeismicHorizon instead.|Regular2DGrid|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|Regular Height Field|
-|SealedSurfaceFramework|Sealed Surface Framework|An organization of surfacic representations which all together correspond to a non sealed representation of a structural model|SealedSurfaceFramework|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
-|SealedVolumeFramework|Sealed Volume Framework|A boundary representation (BREP) which represents the volume region of a structural model|SealedVolumeFramework|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
-|TriangulatedSurface|Triangulated Surface|2D representation composed of a set of triangles|TriangulatedSurface|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|Graph2D|Graph2D|Graph 2D|A representation composed of connected edges. Similar as a polylineSet where the polylines are connected to each other.|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|Irregular2DGrid|Irregular2DGrid|Irregular 2D Grid|2D grid representation where the I axis and J axis are not cartesian ones.|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|NonSealedSurfaceFramework|NonSealedSurfaceFramework|Non-Sealed Surface Framework|An organization of surfacic representations which all together correspond to a sealed representation of a structural model|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|PlaneSet|PlaneSet|Plane Set|2D plane, horizontal or tilted, used to represent fluid contacts|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|PointSet|PointSet|Point Set|1D representation composed of a set of  points|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|PolylineSet|PolylineSet|Polyline Set|2D representation: Set of polylines (used to define the same geological object)|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|Polyline|Polyline|Polyline|2D representation: continuous line composed of one or more line segments |Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|Regular2DGrid|Regular2DGrid|Regular 2D Grid|A regular 2D grid which is not based on a seismic lattice. If your 2d grid is based on a seismic lattice, please use SeismicHorizon instead.|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|Regular Height Field|
+|SealedSurfaceFramework|SealedSurfaceFramework|Sealed Surface Framework|An organization of surfacic representations which all together correspond to a non sealed representation of a structural model|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|SealedVolumeFramework|SealedVolumeFramework|Sealed Volume Framework|A boundary representation (BREP) which represents the volume region of a structural model|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
+|TriangulatedSurface|TriangulatedSurface|Triangulated Surface|2D representation composed of a set of triangles|Energistics |Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.|None|
 
 
  

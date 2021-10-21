@@ -96,14 +96,15 @@ A classification of the interpretation target.
 
 * Status: Authoring
 * Governance: LOCAL
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--InterpretationType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|`id` with prefix `namespace:reference-data--InterpretationType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|
 |-----|-----|-----|-----|-----|-----|-----|
-|Fault|Fault|The interpretation represents a fault (normal, reverse, strike etc.).|Fault|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/InterpretationType.1.0.0.xlsx; commit SHA 9cf9548e.|
-|FluidBoundary|Fluid Boundary|The interpretation represents a fluid boundary, like oil-water contact.|FluidBoundary|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/InterpretationType.1.0.0.xlsx; commit SHA 9cf9548e.|
-|GeobodyBoundary|Geobody Boundary|The interpretation represents the boundary of a geobody.|GeobodyBoundary|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/InterpretationType.1.0.0.xlsx; commit SHA 9cf9548e.|
-|Horizon|Horizon |The interpretation represents a stratigraphic boundary: stratigraphic horizon, stratigraphic unconformity (erosion, baselap, stratigraphic hiatus).|Horizon |Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/InterpretationType.1.0.0.xlsx; commit SHA 9cf9548e.|
+|Fault|Fault|Fault|The interpretation represents a fault (normal, reverse, strike etc.).|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/InterpretationType.1.0.0.xlsx; commit SHA 9cf9548e.|
+|FluidBoundary|FluidBoundary|Fluid Boundary|The interpretation represents a fluid boundary, like oil-water contact.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/InterpretationType.1.0.0.xlsx; commit SHA 9cf9548e.|
+|GeobodyBoundary|GeobodyBoundary|Geobody Boundary|The interpretation represents the boundary of a geobody.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/InterpretationType.1.0.0.xlsx; commit SHA 9cf9548e.|
+|Horizon|Horizon |Horizon |The interpretation represents a stratigraphic boundary: stratigraphic horizon, stratigraphic unconformity (erosion, baselap, stratigraphic hiatus).|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/InterpretationType.1.0.0.xlsx; commit SHA 9cf9548e.|
 
 
  
