@@ -101,8 +101,13 @@ class "MarkerPropertyType" <<reference-data>>
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
    abstract class "AbstractReferencePropertyType" <<abstract>>
    abstract class "AbstractPropertyType" <<abstract>>
+   abstract class "AbstractFacet" <<abstract>>
+   class "FacetRole" <<reference-data>>
+   "AbstractFacet" --> "1" "FacetRole" : "FacetRoleID"
+   "FacetRole" *-- "1" "AbstractReferenceType" : "allOf"
    "AbstractReferencePropertyType" --> "1" "UnitQuantity" : "UnitQuantityID"
    "AbstractReferencePropertyType" *-- "1" "AbstractPropertyType" : "PropertyType"
+   "AbstractReferencePropertyType" *-- "*" "AbstractFacet" : "FacetIDs[]"
    "MarkerPropertyType" *-- "1" "AbstractReferenceType" : "allOf"
    "MarkerPropertyType" *-- "1" "AbstractReferencePropertyType" : "allOf"
 }

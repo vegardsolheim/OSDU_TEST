@@ -255,7 +255,7 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "LithologyTypeID": "namespace:reference-data--LithologyType:alkali%20feldspar%20rhyolite:",
+    "LithologyTypeID": "namespace:reference-data--LithologyType:AFR:",
     "IsIntrusive": true,
     "GeologicUnitShapeTypeID": "namespace:reference-data--GeologicUnitShapeType:Sheet:",
     "OlderPossibleAge": 100000000,

@@ -95,7 +95,7 @@ The type of WellComponent, e.g.  WellboreCompletion, WellboreContactInterval, We
 # Reference Values for WellComponentType.1.0.0
 
 * Status: Authoring
-* Governance: Missing
+* Governance: FIXED
 
 
 |`id` with prefix `namespace:reference-data--WellComponentType:`|Name|Description|Code|AttributionAuthority|Source|

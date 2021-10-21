@@ -184,7 +184,13 @@
                     "type": "array",
                     "title": "String Column",
                     "description": "A columns of only string values",
-                    "example": "[\"foo\", \"bar\", \"foo again\", 'bar again\", \"foo bar\"]",
+                    "example": [
+                      "foo",
+                      "bar",
+                      "foo again",
+                      "bar again",
+                      "foo bar"
+                    ],
                     "items": {
                       "type": "string"
                     }

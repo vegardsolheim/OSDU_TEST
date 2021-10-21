@@ -107,7 +107,11 @@ class "GenericProperty" <<work-product-component>>
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
+   abstract class "AbstractReferencePropertyType" <<abstract>>
    abstract class "AbstractPropertyType" <<abstract>>
+   abstract class "AbstractFacet" <<abstract>>
+   class "FacetRole" <<reference-data>>
+   "AbstractFacet" --> "1" "FacetRole" : "FacetRoleID"
    "GenericProperty" *-- "1" "AbstractWPCGroupType" : "allOf"
    "GenericProperty" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "GenericRepresentation" <<work-product-component>>
@@ -293,15 +297,11 @@ class "GenericProperty" <<work-product-component>>
    "GenericProperty" --> "1" "UnstructuredColumnLayerGridRepresentation" : "PropertyTopologyID"
    "GenericProperty" --> "1" "UnstructuredGridRepresentation" : "PropertyTopologyID"
    "GenericProperty" --> "1" "IndexableElement" : "IndexableElementID"
-   class "PropertyCategory" <<reference-data>>
-   "GenericProperty" --> "1" "PropertyCategory" : "CategoryID"
    "GenericProperty" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
-   class "ClassificationTable" <<work-product-component>>
-   "GenericProperty" --> "1" "ClassificationTable" : "ClassificationTableID"
-   "ClassificationTable" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "ClassificationTable" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "FacetRole" <<reference-data>>
-   "GenericProperty" --> "*" "FacetRole" : "FacetIDs[].FacetRoleID"
+   class "ColumnBasedTable" <<work-product-component>>
+   "GenericProperty" --> "1" "ColumnBasedTable" : "ClassificationTableID"
+   "ColumnBasedTable" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "ColumnBasedTable" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "GenericProperty" --> "1" "TimeSeries" : "TimeSeriesID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

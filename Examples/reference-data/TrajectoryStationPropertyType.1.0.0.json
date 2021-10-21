@@ -65,6 +65,12 @@
       "Name": "dip azimuth"
     },
     "RelationshipTargetKind": "osdu:wks:reference-data--UnitOfMeasure:",
+    "FacetIDs": [
+      {
+        "FacetTypeID": "namespace:reference-data--FacetType:conditions:",
+        "FacetRoleID": "namespace:reference-data--FacetRole:I:"
+      }
+    ],
     "ExtensionProperties": {}
   }
 }

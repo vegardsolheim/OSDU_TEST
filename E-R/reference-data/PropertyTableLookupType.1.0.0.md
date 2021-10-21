@@ -112,7 +112,6 @@ Description missing!
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [ClassificationTable.1.0.0](../work-product-component/ClassificationTable.1.0.0.md) | PropertyTableLookupTypeID | one |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
