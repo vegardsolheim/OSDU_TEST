@@ -1,0 +1,74 @@
+{
+  "id": "osdu:master-data--SurveyProgram:sp_46b6d29b-3d00-52d6-a513-221737f70dc4",
+  "kind": "osdu:wks:master-data--SurveyProgram:1.0.0",
+  "version": 1634822392873,
+  "legal": {
+    "legaltags": [
+      "default-prod-des-prod-testing-default-legal"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ]
+  },
+  "acl": {
+    "viewers": [
+      "data.default.viewers@default-prod-des-prod-testing.enterprisedata.slb.com"
+    ],
+    "owners": [
+      "data.default.viewers@default-prod-des-prod-testing.enterprisedata.slb.com"
+    ]
+  },
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
+    "NameWell": "Jorge_Well-01",
+    "NameWellbore": "Jorge_Well-01",
+    "WellboreID": "namespace:master-data--Wellbore:600c38ea-5f1c-4a0a-a7b3-745015f63701:1634822384242",
+    "SurveySections": [
+      {
+        "Sequence": 1.0,
+        "MeasuredDepthStart": 0.0,
+        "MeasuredDepthEnd": 274.32,
+        "SurveyCompanyID": "namespace:master-data--Organisation:Schlumberger:",
+        "SurveyToolName": "NAL_MWD_2.0_DEG",
+        "SurveyToolTypeID": "namespace:reference-data--SurveyToolType:Unknown:",
+        "IsOverwrite": false,
+        "FrequencyMx": 30.48,
+        "SurveySectionExistenceKind": "actual"
+      },
+      {
+        "Sequence": 2.0,
+        "MeasuredDepthStart": 274.32,
+        "MeasuredDepthEnd": 1066.8,
+        "SurveyCompanyID": "namespace:master-data--Organisation:Schlumberger:",
+        "SurveyToolName": "NAL_MWD_2.0_DEG",
+        "SurveyToolTypeID": "namespace:reference-data--SurveyToolType:Unknown:",
+        "IsOverwrite": false,
+        "FrequencyMx": 30.48,
+        "SurveySectionExistenceKind": "actual"
+      },
+      {
+        "Sequence": 3.0,
+        "MeasuredDepthStart": 1066.8,
+        "MeasuredDepthEnd": 3289.1160096812737,
+        "SurveyCompanyID": "namespace:master-data--Organisation:Schlumberger:",
+        "SurveyToolName": "NAL_MWD_2.0_DEG",
+        "SurveyToolTypeID": "namespace:reference-data--SurveyToolType:Unknown:",
+        "IsOverwrite": false,
+        "FrequencyMx": 30.48,
+        "SurveySectionExistenceKind": "actual"
+      }
+    ]
+  },
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "",
+      "propertyNames": [
+        "MeasuredDepthStart",
+        "MeasuredDepthEnd",
+        "FrequencyMx"
+      ]
+    }
+  ]
+}

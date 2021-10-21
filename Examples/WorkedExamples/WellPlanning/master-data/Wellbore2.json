@@ -1,0 +1,26 @@
+{
+  "id": "osdu:master-data--Wellbore:600c38ea-5f1c-4a0a-a7b3-745015f63701",
+  "kind": "osdu:wks:master-data--Wellbore:1.0.0",
+  "version": 1634822384242,
+  "legal": {
+    "legaltags": [
+      "default-prod-des-prod-testing-default-legal"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ]
+  },
+  "acl": {
+    "viewers": [
+      "data.default.viewers@default-prod-des-prod-testing.enterprisedata.slb.com"
+    ],
+    "owners": [
+      "data.default.viewers@default-prod-des-prod-testing.enterprisedata.slb.com"
+    ]
+  },
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
+    "WellID": "namespace:master-data--Well:aa0ca7c6-305b-4ba1-922b-e96cc2e314ae:1634822377271",
+    "DefinitiveTrajectoryID": "namespace:work-product-component--WellboreTrajectory:46b6d29b-3d00-52d6-a513-221737f70dc4:1634822391984"
+  }
+}

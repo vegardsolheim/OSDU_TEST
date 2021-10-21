@@ -1,0 +1,109 @@
+{
+  "id": "osdu:work-product-component--PPFGDataset:ppfg_600c38ea-5f1c-4a0a-a7b3-745015f63701",
+  "kind": "osdu:wks:work-product-component--PPFGDataset:1.0.0",
+  "version": 1634822393789,
+  "legal": {
+    "legaltags": [
+      "default-prod-des-prod-testing-default-legal"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ]
+  },
+  "acl": {
+    "viewers": [
+      "data.default.viewers@default-prod-des-prod-testing.enterprisedata.slb.com"
+    ],
+    "owners": [
+      "data.default.viewers@default-prod-des-prod-testing.enterprisedata.slb.com"
+    ]
+  },
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
+    "WellboreID": "namespace:master-data--Wellbore:600c38ea-5f1c-4a0a-a7b3-745015f63701:1634822384242",
+    "ExtensionProperties": {
+      "Logs": [
+        {
+          "Name": "Pressure Window",
+          "ObjectGrowing": false,
+          "DataUpateRate": 0.0,
+          "CurveSensorsAligned": false,
+          "BhaRunNumber": 0.0,
+          "IndexType": "verticaldepth",
+          "Direction": "increasing",
+          "IndexCurve": "TVD",
+          "NullValue": "-999.25",
+          "LogCurveInfo": [
+            {
+              "Mnemonic": "TVD",
+              "Unit": "m",
+              "traceState": "depthadjusted",
+              "traceOrigin": "realtime",
+              "typeLogData": "double"
+            },
+            {
+              "Mnemonic": "PorePressure",
+              "Unit": "Pa",
+              "traceState": "depthadjusted",
+              "traceOrigin": "realtime",
+              "typeLogData": "double"
+            }
+          ],
+          "LogData": [
+            {
+              "MnemonicList": "TVD, PorePressure",
+              "UnitList": "m, Pa",
+              "Data": [
+                "0, 89613.93223174104",
+                "600.456, 6205281.563851525",
+                "1194.7398, 13789514.58633672",
+                "1697.736, 20684271.879505083",
+                "2185.416, 28440873.834319487"
+              ]
+            }
+          ]
+        },
+        {
+          "Name": "Pressure Window",
+          "ObjectGrowing": false,
+          "DataUpateRate": 0.0,
+          "CurveSensorsAligned": false,
+          "BhaRunNumber": 0.0,
+          "IndexType": "verticaldepth",
+          "Direction": "increasing",
+          "IndexCurve": "TVD",
+          "NullValue": "-999.25",
+          "LogCurveInfo": [
+            {
+              "Mnemonic": "TVD",
+              "Unit": "m",
+              "traceState": "depthadjusted",
+              "traceOrigin": "realtime",
+              "typeLogData": "double"
+            },
+            {
+              "Mnemonic": "PorePressure",
+              "Unit": "Pa",
+              "traceState": "depthadjusted",
+              "traceOrigin": "realtime",
+              "typeLogData": "double"
+            }
+          ],
+          "LogData": [
+            {
+              "MnemonicList": "TVD, PorePressure",
+              "UnitList": "m, Pa",
+              "Data": [
+                "0, 89613.93223174104",
+                "600.456, 6205281.563851525",
+                "1194.7398, 13789514.58633672",
+                "1697.736, 20684271.879505083",
+                "2185.416, 28440873.834319487"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "id": "osdu:work-product-component--WellboreTrajectory:46b6d29b-3d00-52d6-a513-221737f70dc4",
+  "kind": "osdu:wks:work-product-component--WellboreTrajectory:1.0.0",
+  "version": 1634822391984,
+  "legal": {
+    "legaltags": [
+      "default-prod-des-prod-testing-default-legal"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ]
+  },
+  "acl": {
+    "viewers": [
+      "data.default.viewers@default-prod-des-prod-testing.enterprisedata.slb.com"
+    ],
+    "owners": [
+      "data.default.viewers@default-prod-des-prod-testing.enterprisedata.slb.com"
+    ]
+  },
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
+    "WellboreID": "namespace:master-data--Wellbore:600c38ea-5f1c-4a0a-a7b3-745015f63701:1634822384242",
+    "TopDepthMeasuredDepth": 0.0,
+    "BaseDepthMeasuredDepth": 0.0,
+    "AzimuthReferenceType": "namespace:reference-data--AzimuthReferenceType:gridnorth:",
+    "VerticalMeasurement": {},
+    "ExtensionProperties": {
+      "NameWell": "Jorge_Well-01",
+      "NameWellbore": "Jorge_Well-01",
+      "Name": "Jorge_Well-01 Trajectory",
+      "ObjectGrowing": false,
+      "GridCorUsed": -0.03279294331749094,
+      "AziVertSect": 5.820434956537854,
+      "DispNsVertSectOrig": 0.0,
+      "DispEwVertSectOrig": 0.0,
+      "Definitive": false,
+      "Memory": false,
+      "FinalTraj": false,
+      "TrajectoryStation ": [
+        {
+          "TypeTrajStation": "unknown",
+          "MD": 0.0,
+          "TVD": 0.0,
+          "Incl": 0.0,
+          "Azi": 5.061454830783557,
+          "DispNs": 0.0,
+          "DispEw": 0.0,
+          "GravAccelCorUsed": false,
+          "MagXAxialCorUsed": false,
+          "SagCorUsed": false,
+          "MagDrlstrCorUsed": false,
+          "InfieldRefCorUsed": false,
+          "InterpolatedInfieldRefCorUsed": false,
+          "InHoleRefCorUsed": false,
+          "AxialMagInterferenceCorUsed": false,
+          "CosagCorUsed": false,
+          "MSACorUsed": false,
+          "GravTotalFieldReference": 9.79125785782753,
+          "MagTotalFieldReference": 4.76151983621522E-5,
+          "MagDipAngleReference": 1.042466932989667,
+          "GeoModelUsed": "HDGM 2021",
+          "StatusTrajStation": "open",
+          "ExtensionProperties": {
+            "autoCalcGeoMag": true,
+            "dTimeGeoMagCalc": "2021-08-31T17:00:00.0000000Z",
+            "Declination": 0.11604972659722643
+          }
+        },
+        {
+          "TypeTrajStation": "unknown",
+          "MD": 91.44,
+          "TVD": 91.44,
+          "Incl": 0.0,
+          "Azi": 5.061454830783557,
+          "DispNs": 0.0,
+          "DispEw": 0.0,
+          "Dls": 0.0,
+          "GravAccelCorUsed": false,
+          "MagXAxialCorUsed": false,
+          "SagCorUsed": false,
+          "MagDrlstrCorUsed": false,
+          "InfieldRefCorUsed": false,
+          "InterpolatedInfieldRefCorUsed": false,
+          "InHoleRefCorUsed": false,
+          "AxialMagInterferenceCorUsed": false,
+          "CosagCorUsed": false,
+          "MSACorUsed": false,
+          "GravTotalFieldReference": 9.79125785782753,
+          "MagTotalFieldReference": 4.76151983621522E-5,
+          "MagDipAngleReference": 1.042466932989667,
+          "GeoModelUsed": "HDGM 2021",
+          "StatusTrajStation": "open",
+          "ExtensionProperties": {
+            "autoCalcGeoMag": true,
+            "dTimeGeoMagCalc": "2021-08-31T17:00:00.0000000Z",
+            "Declination": 0.11604972659722643
+          }
+        },
+        {
+          "TypeTrajStation": "unknown",
+          "MD": 243.83999999999975,
+          "TVD": 243.64664157855114,
+          "Incl": 0.08726646259971649,
+          "Azi": 5.061454830783557,
+          "DispNs": 2.2728898991624824,
+          "DispEw": -6.244713674855391,
+          "Dls": 5.726145839876419E-4,
+          "GravAccelCorUsed": false,
+          "MagXAxialCorUsed": false,
+          "SagCorUsed": false,
+          "MagDrlstrCorUsed": false,
+          "InfieldRefCorUsed": false,
+          "InterpolatedInfieldRefCorUsed": false,
+          "InHoleRefCorUsed": false,
+          "AxialMagInterferenceCorUsed": false,
+          "CosagCorUsed": false,
+          "MSACorUsed": false,
+          "GravTotalFieldReference": 9.79125785782753,
+          "MagTotalFieldReference": 4.76151983621522E-5,
+          "MagDipAngleReference": 1.042466932989667,
+          "GeoModelUsed": "HDGM 2021",
+          "StatusTrajStation": "open",
+          "ExtensionProperties": {
+            "autoCalcGeoMag": true,
+            "dTimeGeoMagCalc": "2021-08-31T17:00:00.0000000Z",
+            "Declination": 0.11604972659722643
+          }
+        },
+        {
+          "TypeTrajStation": "unknown",
+          "MD": 615.9213798509509,
+          "TVD": 614.3121394447295,
+          "Incl": 0.08726646259971649,
+          "Azi": 5.061454830783557,
+          "DispNs": 13.364271053686508,
+          "DispEw": -36.71803294747458,
+          "Dls": 0.0,
+          "GravAccelCorUsed": false,
+          "MagXAxialCorUsed": false,
+          "SagCorUsed": false,
+          "MagDrlstrCorUsed": false,
+          "InfieldRefCorUsed": false,
+          "InterpolatedInfieldRefCorUsed": false,
+          "InHoleRefCorUsed": false,
+          "AxialMagInterferenceCorUsed": false,
+          "CosagCorUsed": false,
+          "MSACorUsed": false,
+          "GravTotalFieldReference": 9.79125785782753,
+          "MagTotalFieldReference": 4.76151983621522E-5,
+          "MagDipAngleReference": 1.042466932989667,
+          "GeoModelUsed": "HDGM 2021",
+          "StatusTrajStation": "open",
+          "ExtensionProperties": {
+            "autoCalcGeoMag": true,
+            "dTimeGeoMagCalc": "2021-08-31T17:00:00.0000000Z",
+            "Declination": 0.11604972659722643
+          }
+        },
+        {
+          "TypeTrajStation": "unknown",
+          "MD": 768.3213798509506,
+          "TVD": 766.5187810232807,
+          "Incl": 0.0,
+          "Azi": 5.061454830783557,
+          "DispNs": 15.637160952848992,
+          "DispEw": -42.96274662232997,
+          "Dls": 5.726145839876419E-4,
+          "GravAccelCorUsed": false,
+          "MagXAxialCorUsed": false,
+          "SagCorUsed": false,
+          "MagDrlstrCorUsed": false,
+          "InfieldRefCorUsed": false,
+          "InterpolatedInfieldRefCorUsed": false,
+          "InHoleRefCorUsed": false,
+          "AxialMagInterferenceCorUsed": false,
+          "CosagCorUsed": false,
+          "MSACorUsed": false,
+          "GravTotalFieldReference": 9.79125785782753,
+          "MagTotalFieldReference": 4.76151983621522E-5,
+          "MagDipAngleReference": 1.042466932989667,
+          "GeoModelUsed": "HDGM 2021",
+          "StatusTrajStation": "open",
+          "ExtensionProperties": {
+            "autoCalcGeoMag": true,
+            "dTimeGeoMagCalc": "2021-08-31T17:00:00.0000000Z",
+            "Declination": 0.11604972659722643
+          }
+        },
+        {
+          "TypeTrajStation": "unknown",
+          "MD": 1909.8527483355929,
+          "TVD": 1908.050149507923,
+          "Incl": 0.0,
+          "Azi": 5.061454830783557,
+          "DispNs": 15.637160952848992,
+          "DispEw": -42.96274662232997,
+          "Dls": 0.0,
+          "GravAccelCorUsed": false,
+          "MagXAxialCorUsed": false,
+          "SagCorUsed": false,
+          "MagDrlstrCorUsed": false,
+          "InfieldRefCorUsed": false,
+          "InterpolatedInfieldRefCorUsed": false,
+          "InHoleRefCorUsed": false,
+          "AxialMagInterferenceCorUsed": false,
+          "CosagCorUsed": false,
+          "MSACorUsed": false,
+          "GravTotalFieldReference": 9.79125785782753,
+          "MagTotalFieldReference": 4.76151983621522E-5,
+          "MagDipAngleReference": 1.042466932989667,
+          "GeoModelUsed": "HDGM 2021",
+          "StatusTrajStation": "open",
+          "ExtensionProperties": {
+            "autoCalcGeoMag": true,
+            "dTimeGeoMagCalc": "2021-08-31T17:00:00.0000000Z",
+            "Declination": 0.11604972659722643
+          }
+        },
+        {
+          "TypeTrajStation": "unknown",
+          "MD": 1986.0114364489739,
+          "TVD": 1982.6732715432577,
+          "Incl": 0.3488766040887046,
+          "Azi": 0.18579740814667425,
+          "DispNs": 28.561615415112392,
+          "DispEw": -40.533397679342364,
+          "Dls": 0.004580916671901118,
+          "GravAccelCorUsed": false,
+          "MagXAxialCorUsed": false,
+          "SagCorUsed": false,
+          "MagDrlstrCorUsed": false,
+          "InfieldRefCorUsed": false,
+          "InterpolatedInfieldRefCorUsed": false,
+          "InHoleRefCorUsed": false,
+          "AxialMagInterferenceCorUsed": false,
+          "CosagCorUsed": false,
+          "MSACorUsed": false,
+          "GravTotalFieldReference": 9.79125785782753,
+          "MagTotalFieldReference": 4.76151983621522E-5,
+          "MagDipAngleReference": 1.042466932989667,
+          "GeoModelUsed": "HDGM 2021",
+          "StatusTrajStation": "open",
+          "ExtensionProperties": {
+            "autoCalcGeoMag": true,
+            "dTimeGeoMagCalc": "2021-08-31T17:00:00.0000000Z",
+            "Declination": 0.11604972659722643
+          }
+        },
+        {
+          "TypeTrajStation": "unknown",
+          "MD": 2188.3582402875136,
+          "TVD": 2105.941889256791,
+          "Incl": 1.4311699866353516,
+          "Azi": 5.820376757178472,
+          "DispNs": 168.18208414931013,
+          "DispEw": -83.83093719527764,
+          "Dls": 0.0057261458398764255,
+          "GravAccelCorUsed": false,
+          "MagXAxialCorUsed": false,
+          "SagCorUsed": false,
+          "MagDrlstrCorUsed": false,
+          "InfieldRefCorUsed": false,
+          "InterpolatedInfieldRefCorUsed": false,
+          "InHoleRefCorUsed": false,
+          "AxialMagInterferenceCorUsed": false,
+          "CosagCorUsed": false,
+          "MSACorUsed": false,
+          "GravTotalFieldReference": 9.79125785782753,
+          "MagTotalFieldReference": 4.76151983621522E-5,
+          "MagDipAngleReference": 1.042466932989667,
+          "GeoModelUsed": "HDGM 2021",
+          "StatusTrajStation": "open",
+          "ExtensionProperties": {
+            "autoCalcGeoMag": true,
+            "dTimeGeoMagCalc": "2021-08-31T17:00:00.0000000Z",
+            "Declination": 0.11604972659722643
+          }
+        },
+        {
+          "TypeTrajStation": "unknown",
+          "MD": 2257.3603422685146,
+          "TVD": 2111.477616,
+          "Incl": 1.5497048163957112,
+          "Azi": 5.820376757178401,
+          "DispNs": 229.69003913675095,
+          "DispEw": -114.52043072281312,
+          "Dls": 0.001717843751962758,
+          "GravAccelCorUsed": false,
+          "MagXAxialCorUsed": false,
+          "SagCorUsed": false,
+          "MagDrlstrCorUsed": false,
+          "InfieldRefCorUsed": false,
+          "InterpolatedInfieldRefCorUsed": false,
+          "InHoleRefCorUsed": false,
+          "AxialMagInterferenceCorUsed": false,
+          "CosagCorUsed": false,
+          "MSACorUsed": false,
+          "GravTotalFieldReference": 9.79125785782753,
+          "MagTotalFieldReference": 4.76151983621522E-5,
+          "MagDipAngleReference": 1.042466932989667,
+          "GeoModelUsed": "HDGM 2021",
+          "StatusTrajStation": "open",
+          "ExtensionProperties": {
+            "autoCalcGeoMag": true,
+            "dTimeGeoMagCalc": "2021-08-31T17:00:00.0000000Z",
+            "Declination": 0.11604972659722643
+          }
+        },
+        {
+          "TypeTrajStation": "unknown",
+          "MD": 3289.1160096812737,
+          "TVD": 2133.2372880000003,
+          "Incl": 1.5497048163957112,
+          "Azi": 5.820376757178401,
+          "DispNs": 1152.7018523932104,
+          "DispEw": -575.0586663795541,
+          "Dls": 0.0,
+          "GravAccelCorUsed": false,
+          "MagXAxialCorUsed": false,
+          "SagCorUsed": false,
+          "MagDrlstrCorUsed": false,
+          "InfieldRefCorUsed": false,
+          "InterpolatedInfieldRefCorUsed": false,
+          "InHoleRefCorUsed": false,
+          "AxialMagInterferenceCorUsed": false,
+          "CosagCorUsed": false,
+          "MSACorUsed": false,
+          "GravTotalFieldReference": 9.79125785782753,
+          "MagTotalFieldReference": 4.76151983621522E-5,
+          "MagDipAngleReference": 1.042466932989667,
+          "GeoModelUsed": "HDGM 2021",
+          "StatusTrajStation": "open",
+          "ExtensionProperties": {
+            "autoCalcGeoMag": true,
+            "dTimeGeoMagCalc": "2021-08-31T17:00:00.0000000Z",
+            "Declination": 0.11604972659722643
+          }
+        }
+      ]
+    }
+  },
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "rad",
+      "persistableReference": "",
+      "propertyNames": [
+        "GridCorUsed",
+        "AziVertSect",
+        "Incl",
+        "Azi",
+        "MagDipAngleReference",
+        "Declination"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "",
+      "propertyNames": [
+        "DispNsVertSectOrig",
+        "DispEwVertSectOrig",
+        "MD",
+        "TVD",
+        "DispNs",
+        "DispEw"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m/s2",
+      "persistableReference": "",
+      "propertyNames": [
+        "GravTotalFieldReference"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "T",
+      "persistableReference": "",
+      "propertyNames": [
+        "MagTotalFieldReference"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "rad/m",
+      "persistableReference": "",
+      "propertyNames": [
+        "Dls"
+      ]
+    },
+    {
+      "kind": "DateTime",
+      "name": "UTC",
+      "persistableReference": "",
+      "propertyNames": [
+        "dTimeGeoMagCalc"
+      ]
+    }
+  ]
+}

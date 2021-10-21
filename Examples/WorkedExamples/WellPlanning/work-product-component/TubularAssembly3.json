@@ -1,0 +1,32 @@
+{
+  "id": "osdu:work-product-component--TubularAssembly:b46cf4bf-99ba-47e6-9c37-73dcfea10d1d",
+  "kind": "osdu:wks:work-product-component--TubularAssembly:1.0.0",
+  "version": 1634822388666,
+  "legal": {
+    "legaltags": [
+      "default-prod-des-prod-testing-default-legal"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ]
+  },
+  "acl": {
+    "viewers": [
+      "data.default.viewers@default-prod-des-prod-testing.enterprisedata.slb.com"
+    ],
+    "owners": [
+      "data.default.viewers@default-prod-des-prod-testing.enterprisedata.slb.com"
+    ]
+  },
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
+    "TubularAssemblyTypeID": "namespace:reference-data--TubularAssemblyType:drilling:",
+    "ExtensionProperties": {
+      "NameWell": "Jorge_Well-01",
+      "NameWellbore": "Jorge_Well-01",
+      "Name": "12.25in MWD Motor BHA",
+      "ValveFloat": false,
+      "SourceNuclear": false
+    }
+  }
+}

@@ -1,0 +1,560 @@
+{
+
+  "id": "osdu:master-data--BHARun:c09f5e74-479f-4b34-a977-e0b8fab07d64",
+  "kind": "osdu:wks:master-data--BHARun:1.0.0",
+  "version": 1634822389109,
+  "legal": {
+    "legaltags": [
+      "default-prod-des-prod-testing-default-legal"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ]
+  },
+  "acl": {
+    "viewers": [
+      "data.default.viewers@default-prod-des-prod-testing.enterprisedata.slb.com"
+    ],
+    "owners": [
+      "data.default.viewers@default-prod-des-prod-testing.enterprisedata.slb.com"
+    ]
+  },
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
+    "WellboreID": "namespace:master-data--Wellbore:600c38ea-5f1c-4a0a-a7b3-745015f63701:1634822384242",
+    "Name": "Drilling run",
+    "TubularID": "namespace:work-product-component--TubularAssembly:b46cf4bf-99ba-47e6-9c37-73dcfea10d1d:1634822388666",
+    "StatusBhaID": "namespace:reference-data--BhaStatus:final:",
+    "StringRunNumber": 0.0,
+    "TripReasonID": "namespace:reference-data--ReasonTripType:none:",
+    "RunParameterPlans": [
+      {
+        "RunStartHoleMeasuredDepth": 274.32,
+        "RunEndHoleMeasuredDepth": 1066.8,
+        "OperationParameterPlan": {
+          "RealizationStrategy": "linearInterpolation",
+          "TorqueOnBottomGroup": {
+            "MaximumTorqueOnBottom": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 274.31999999999994,
+                  "Value": 13558.179483314,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:J:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 13558.179483314,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:J:",
+                      "Description": "System default"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 13558.179483314,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:J:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 13558.179483314,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:J:",
+                      "Description": "System default"
+                    }
+                  ]
+                }
+              ]
+            },
+            "MinimumTorqueOnBottom": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 274.31999999999994,
+                  "Value": 2711.6358966628,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:J:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 2711.6358966628,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:J:",
+                      "Description": "System default"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 2711.6358966628,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:J:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 2711.6358966628,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:J:",
+                      "Description": "System default"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "RPMGroup": {
+            "MaximumRPM": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 274.31999999999994,
+                  "Value": 12.5663706143592,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 12.5663706143592,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 12.5663706143592,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 12.5663706143592,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            },
+            "MinimumRPM": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 274.31999999999994,
+                  "Value": 4.1887902047864,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Tool Spec",
+                      "Value": 0.0,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                      "Description": "Comp#2: DynaForce ABH Sleeve  7.75 7/8 4.0"
+                    },
+                    {
+                      "Name": "Manual Input",
+                      "Value": 4.1887902047864,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 4.1887902047864,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Tool Spec",
+                      "Value": 0.0,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                      "Description": "Comp#2: DynaForce ABH Sleeve  7.75 7/8 4.0"
+                    },
+                    {
+                      "Name": "Manual Input",
+                      "Value": 4.1887902047864,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            },
+            "RecommendedRPM": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 274.31999999999994,
+                  "Value": 10.471975511966,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 10.471975511966,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 10.471975511966,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 10.471975511966,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "ROPGroup": {
+            "MaximumROP": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 274.31999999999994,
+                  "Value": 0.0016933333333333336,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.0016933333333333336,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 0.0016933333333333336,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.0016933333333333336,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            },
+            "MinimumROP": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 274.31999999999994,
+                  "Value": 4.233333333333334E-4,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 4.233333333333334E-4,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 4.233333333333334E-4,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 4.233333333333334E-4,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            },
+            "RecommendedROP": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 274.31999999999994,
+                  "Value": 0.00127,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.00127,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 0.00127,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.00127,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "WOBGroup": {
+            "MaximumWOB": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 274.31999999999994,
+                  "Value": 44482.216152605,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 44482.216152605,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 44482.216152605,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 44482.216152605,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            },
+            "MinimumWOB": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 274.31999999999994,
+                  "Value": 22241.1080763025,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 22241.1080763025,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 22241.1080763025,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 22241.1080763025,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            },
+            "RecommendedWOB": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 274.31999999999994,
+                  "Value": 35585.772922084,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 35585.772922084,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 35585.772922084,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 35585.772922084,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "FlowratePumpGroup": {
+            "MaximumFlowratePump": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 274.31999999999994,
+                  "Value": 0.050472159999999995,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.050472159999999995,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Batch Input"
+                    },
+                    {
+                      "Name": "Tool Spec",
+                      "Value": 0.056781,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Comp#2: DynaForce ABH Sleeve  7.75 7/8 4.0"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 0.050472159999999995,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.050472159999999995,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Batch Input"
+                    },
+                    {
+                      "Name": "Tool Spec",
+                      "Value": 0.056781,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Comp#2: DynaForce ABH Sleeve  7.75 7/8 4.0"
+                    }
+                  ]
+                }
+              ]
+            },
+            "MinimumFlowratePump": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 274.31999999999994,
+                  "Value": 0.0315451,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Tool Spec",
+                      "Value": 0.025236,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Comp#2: DynaForce ABH Sleeve  7.75 7/8 4.0"
+                    },
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.0315451,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 0.0315451,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Tool Spec",
+                      "Value": 0.025236,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Comp#2: DynaForce ABH Sleeve  7.75 7/8 4.0"
+                    },
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.0315451,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            },
+            "RecommendedFlowratePump": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 274.31999999999994,
+                  "Value": 0.04416314,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.04416314,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 0.04416314,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.04416314,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "HoleSectionID": "namespace:master-data--HoleSection:f82c69ad-f025-458d-8026-26eec5e33087:1634822388281"
+  },
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "",
+      "propertyNames": [
+        "RunStartHoleMeasuredDepth",
+        "RunEndHoleMeasuredDepth",
+        "ObservationMeasuredDepth"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "J",
+      "persistableReference": "",
+      "propertyNames": [
+        "Value"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "rad/s",
+      "persistableReference": "",
+      "propertyNames": [
+        "Value"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m/s",
+      "persistableReference": "",
+      "propertyNames": [
+        "Value"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "N",
+      "persistableReference": "",
+      "propertyNames": [
+        "Value"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m3/s",
+      "persistableReference": "",
+      "propertyNames": [
+        "Value"
+      ]
+    }
+  ]
+
+}
