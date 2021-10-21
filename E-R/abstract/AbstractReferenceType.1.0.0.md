@@ -124,7 +124,6 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ProcessingParameterType.1.0.0](../reference-data/ProcessingParameterType.1.0.0.md) | allOf | one |
 | Included by | [ProjectRole.1.0.0](../reference-data/ProjectRole.1.0.0.md) | allOf | one |
 | Included by | [ProjectStateType.1.0.0](../reference-data/ProjectStateType.1.0.0.md) | allOf | one |
-| Included by | [PropertyCategory.1.0.0](../reference-data/PropertyCategory.1.0.0.md) | allOf | one |
 | Included by | [PropertyFieldRepresentationType.1.0.0](../reference-data/PropertyFieldRepresentationType.1.0.0.md) | allOf | one |
 | Included by | [PropertyNameType.1.0.0](../reference-data/PropertyNameType.1.0.0.md) | allOf | one |
 | Included by | [PropertyTableLookupType.1.0.0](../reference-data/PropertyTableLookupType.1.0.0.md) | allOf | one |
