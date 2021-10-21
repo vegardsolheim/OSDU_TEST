@@ -1240,6 +1240,39 @@
       }
     ]
   },
+  "AbstractReferencePropertyType.1.1.0": {
+    "dependencies": [
+      "AbstractPropertyType.1.0.0",
+      "AbstractFacet.1.0.0"
+    ],
+    "entity_name": "AbstractReferencePropertyType",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractReferencePropertyType:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "UnitQuantityID",
+        "targetEntity": "UnitQuantity",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PropertyType",
+        "targetEntity": "AbstractPropertyType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "FacetIDs[]",
+        "targetEntity": "AbstractFacet.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "AbstractReferenceType.1.0.0": {
     "dependencies": [
       "AbstractAliasNames.1.0.0"
@@ -3931,8 +3964,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
       "AbstractWorkProductComponent.1.0.0",
-      "AbstractPropertyType.1.0.0",
-      "AbstractFacet.1.0.0"
+      "AbstractReferencePropertyType.1.1.0"
     ],
     "entity_name": "GenericProperty",
     "group": "work-product-component",
@@ -3955,6 +3987,13 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferencePropertyType.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -4016,13 +4055,6 @@
       },
       {
         "cardinality": "1",
-        "name": "CategoryID",
-        "targetEntity": "PropertyCategory",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "UnitOfMeasureID",
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
@@ -4034,20 +4066,6 @@
         "targetEntity": "ColumnBasedTable",
         "targetGroup": "work-product-component",
         "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "PropertyType",
-        "targetEntity": "AbstractPropertyType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "FacetIDs[]",
-        "targetEntity": "AbstractFacet.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
       },
       {
         "cardinality": "1",

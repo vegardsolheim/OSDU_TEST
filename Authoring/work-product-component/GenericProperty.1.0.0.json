@@ -13,6 +13,9 @@
       "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
     },
     {
+      "$ref": "../abstract/AbstractReferencePropertyType.1.1.0.json"
+    },
+    {
       "type": "object",
       "properties": {
         "PropertyTopologyID": {
@@ -32,14 +35,6 @@
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-existing-standard": "RESQML",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-IndexableElement:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
-        "CategoryID": {
-          "type": "string",
-          "title": "CategoryID",
-          "description": "The category the property belongs to. It can be either discrete, categorical, Continuous, Comment or a Boolean",
-          "x-osdu-attribution-authority": "Energistics",
-          "x-osdu-existing-standard": "RESQML",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PropertyCategory:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "MaxValue": {
           "type": "number",
@@ -87,14 +82,6 @@
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-ColumnBasedTable:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "PropertyType": {
-          "$ref": "../abstract/AbstractPropertyType.1.0.0.json",
-          "title": "PropertyTypeID",
-          "description": "A description of a property name relative to a standard definition. For example, you may specify if the property kind is abstract, the dictionary in which the property is unique, and the representative unit of measure. Property Kind Name provides global semantics about the meaning of the property values (for example, porosity, permeability, saturation, etc",
-          "x-osdu-attribution-authority": "Energistics",
-          "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "x-osdu-existing-standard": "PWLS 3.0"
-        },
         "RealizationIndices": {
           "type": "array",
           "title": "RealizationIndices",
@@ -103,17 +90,6 @@
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "items": {
             "type": "number"
-          }
-        },
-        "FacetIDs": {
-          "type": "array",
-          "title": "Facet Ids",
-          "description": "Ordered array with: FacetType, FacetRole, both calling specific references\n\nFacetType: Enumerations of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). \n\nFacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as \"maximum\", \"minimum\" which apply to a lot of different property types.",
-          "x-osdu-attribution-authority": "Energistics",
-          "x-osdu-attribution-publication": "The OSDU Data Platform",
-          "x-osdu-existing-standard": "RESQML",
-          "items": {
-            "$ref": "../abstract/AbstractFacet.1.0.0.json"
           }
         },
         "TimeValues": {
