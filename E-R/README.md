@@ -1,3 +1,4 @@
+<a name="TOC"></a>
 ### Table of Contents
  
 [[_TOC_]]
@@ -244,3 +245,5 @@
 * [Table of schemas and their selected default map location priority and default name.](VirtualPropertiesReport.md)
 ### Changes compared to Community Mirror Site
 * [Table of changes/additions of objects](ChangeReport.md)
+
+[Back to TOC](#TOC)

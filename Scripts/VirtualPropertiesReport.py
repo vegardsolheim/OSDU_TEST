@@ -12,32 +12,46 @@ class VirtualPropertiesReport(object):
     ACTUAL = 'actual'
     SCHEMA = 'schema'
     NAME = 'name'
+    COMMENT = 'comment'
     SPC_PRIORITY = dict()
 
     def __init__(self):
         pass  # all static
 
     @staticmethod
-    def add_default_spatial_priority(kind: str, ck: str, actual_priority: dict, priority: list, name_priority: list):
+    def add_virtual_location(kind: str, ck: str, actual_priority: dict, priority: list):
         if ck.endswith('meta[]'):
             return
-        VirtualPropertiesReport.SPC_PRIORITY[kind] = {VirtualPropertiesReport.ACTUAL: actual_priority,
-                                                      VirtualPropertiesReport.SCHEMA: priority,
-                                                      VirtualPropertiesReport.NAME: name_priority}
+        vps = VirtualPropertiesReport.SPC_PRIORITY.get(kind, {})
+        vps[VirtualPropertiesReport.ACTUAL] = actual_priority
+        vps[VirtualPropertiesReport.SCHEMA] = priority
+
+        VirtualPropertiesReport.SPC_PRIORITY[kind] = vps
+
+    @staticmethod
+    def add_virtual_name(kind: str, ck: str, name_priority: list):
+        if ck.endswith('meta[]'):
+            return
+        vps = VirtualPropertiesReport.SPC_PRIORITY.get(kind, {})
+        vps[VirtualPropertiesReport.NAME] = name_priority
+        VirtualPropertiesReport.SPC_PRIORITY[kind] = vps
 
     @staticmethod
     def __header() -> list:
-        h_loc = '{}<br>({})'.format(Constants.VIRTUAL_DEFAULT_LOCATION, 'Priority List')
-        h_nam = '{}<br>({})'.format(Constants.VIRTUAL_DEFAULT_NAME, 'Priority List')
-        return [VirtualPropertiesReport.__FMT.format('|'.join(['Kind', h_loc, 'Comment', h_nam])),
+        h_loc = '`{}`<br>({})'.format(Constants.VIRTUAL_DEFAULT_LOCATION, 'Priority List')
+        h_nam = '`{}`<br>({})'.format(Constants.VIRTUAL_DEFAULT_NAME, 'Priority List')
+        return [VirtualPropertiesReport.__FMT.format('|'.join(['Kind', h_loc, h_nam, 'Comment'])),
                 VirtualPropertiesReport.__FMT.format('|'.join(['----', '----', '----', '----']))]
 
     @staticmethod
     def report(et_to_md: EntityTypeToMarkdown) -> list:
-        lines = ['### Table of Contents', ' ', '[[_TOC_]]', ' ',
-                 '# List of Default Priorities for Spatial Location Properties',
-                 'The tables below list entity types with spatial location information - '
-                 'and the suggested default priority order for selection, e.g., in a spatial indexer.']
+        lines = [Constants.TOC_ANCHOR, '### Table of Contents', ' ', '[[_TOC_]]', ' ',
+                 '# List of Default Virtual Priorities',
+                 'The tables below list entity types with spatial location information and/or names.',
+                 '1. `data.VirtualProperties.DefaultLocation`: '
+                 'Suggested default priority order for location selection, e.g., in a spatial indexer.',
+                 '2. `data.VirtualProperties.DefaultName`: '
+                 'Cumulative property name for where to get the default name.']
         last_gt = ''
         e_r_path = os.path.dirname(VirtualPropertiesReport.path())
         for k in sorted(VirtualPropertiesReport.SPC_PRIORITY.keys()):
@@ -52,11 +66,12 @@ class VirtualPropertiesReport(object):
                 gt = gt_it.lower()
             else:
                 gt = 'unknown group-type'
-            if gt in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
-                continue
+            pr, pc, nm = VirtualPropertiesReport.__get_priority_order_and_comments(k)
+            if gt == Constants.TYPE or gt in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES or \
+                    (not pr and not pc and not nm):
+                continue  # skip this
             if gt != last_gt:
-                lines.append('\n')
-                lines.append('## {}'.format(gt))
+                lines.extend(['', Constants.BACK_TO_TOC, '', '## {}'.format(gt)])
                 last_gt = gt
                 lines.extend(VirtualPropertiesReport.__header())
 
@@ -68,10 +83,10 @@ class VirtualPropertiesReport(object):
                 Logger.log_error_or_warning(
                     'Warning: md-file for {} does not yet exist. Re-run.'.format(link)
                 )
-            pr, pc, nm = VirtualPropertiesReport.__get_priority_order_and_comments(k)
-            r = '{} | {} | {} | {}'.format(link, '<br>'.join(pr), '<br>'.join(pc), '<br>'.join(nm))
+            r = '{} | {} | {} | {}'.format(link, '<br>'.join(pr), '<br>'.join(nm), '<br>'.join(pc))
             r = VirtualPropertiesReport.__FMT.format(r)
             lines.append(r)
+        lines.extend(['', Constants.BACK_TO_TOC])
         return lines
 
     @staticmethod
@@ -79,22 +94,22 @@ class VirtualPropertiesReport(object):
         pr = []
         pc = []
         c_prefix = ''
-        if VirtualPropertiesReport.SPC_PRIORITY[k][VirtualPropertiesReport.SCHEMA] is None or \
-                len(VirtualPropertiesReport.SPC_PRIORITY[k][VirtualPropertiesReport.SCHEMA]) == 0:
-            c_prefix = 'Undefined spatial priority definition; '
-        elif len(VirtualPropertiesReport.SPC_PRIORITY[k][VirtualPropertiesReport.ACTUAL]) < \
-                len(VirtualPropertiesReport.SPC_PRIORITY[k][VirtualPropertiesReport.SCHEMA]):
+        if VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.SCHEMA, []) == 0:
+            c_prefix = 'No spatial property; '
+        elif len(VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.ACTUAL, [])) < \
+                len(VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.SCHEMA, [])):
             c_prefix = 'Incorrect spatial priority definition; '
-        for idx in sorted(VirtualPropertiesReport.SPC_PRIORITY[k][VirtualPropertiesReport.ACTUAL].keys()):
+        for idx in sorted(VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.ACTUAL, {}).keys()):
             item = VirtualPropertiesReport.SPC_PRIORITY[k][VirtualPropertiesReport.ACTUAL][idx]
-            pr.append('{}: {}'.format(idx + 1, item.get('name', 'error')))
-            pc.append(c_prefix + item.get('comment', 'error'))
-        nm = VirtualPropertiesReport.SPC_PRIORITY[k][VirtualPropertiesReport.NAME]
+            pr.append('{}: {}'.format(idx + 1, item.get(VirtualPropertiesReport.NAME, 'error')))
+            pc.append(c_prefix + item.get(VirtualPropertiesReport.COMMENT, 'error'))
+        nm = VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.NAME, [])
         if len(pc) == 1:
             pr[0] = pr[0][2:]
+            pc = []  # if there is only one choice, no comment
         elif VirtualPropertiesReport.__all_equal_in_list(pc):
-            pc = [pc[0]]
-        if c_prefix != '':
+            pc = [pc[0]] if pc else []
+        if c_prefix not in ['', 'No spatial property; ']:
             Logger.log_error_or_warning('Error {} for kind {}'.format(c_prefix[:-2], k))
         return pr, pc, nm
 
@@ -112,3 +127,17 @@ class VirtualPropertiesReport(object):
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding='utf-8') as text_file:
             text_file.writelines('\n'.join(VirtualPropertiesReport.report(e_to_md)))
+
+    @classmethod
+    def finalize(cls, kind: str):
+        if kind not in VirtualPropertiesReport.SPC_PRIORITY:
+            VirtualPropertiesReport.SPC_PRIORITY[kind] = {VirtualPropertiesReport.ACTUAL: {},
+                                                          VirtualPropertiesReport.SCHEMA: [],
+                                                          VirtualPropertiesReport.NAME: []}
+        else:
+            vpr = VirtualPropertiesReport.SPC_PRIORITY[kind]
+            if len(vpr.get(VirtualPropertiesReport.NAME, [])) == 0:
+                vpr[VirtualPropertiesReport.NAME] = ['No name found']
+            if len(vpr.get(VirtualPropertiesReport.ACTUAL, [])) == 0:
+                VirtualPropertiesReport.SPC_PRIORITY[kind][VirtualPropertiesReport.ACTUAL] = {
+                    0: {VirtualPropertiesReport.NAME: 'No location', VirtualPropertiesReport.COMMENT: '-'}}

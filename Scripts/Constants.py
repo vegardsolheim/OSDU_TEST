@@ -179,6 +179,9 @@ class Constants(object):
     VIRTUAL_DEFAULT_LOCATION = 'data.VirtualProperties.DefaultLocation'
     VIRTUAL_PRIORITY = 'priority'
     PATH = 'path'
+    # frequently used
+    TOC_ANCHOR = '<a name="TOC"></a>'
+    BACK_TO_TOC = '[Back to TOC](#TOC)'
 
     @staticmethod
     def create_virtual_property_structure(p_type: str, priority: list) -> dict:
