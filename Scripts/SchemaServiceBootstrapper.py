@@ -1,10 +1,13 @@
 import os
 import pathlib
 import argparse
+import functools
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.SchemaInfo import SchemaInfo
+from Scripts.SemanticVersionComparison import SemanticVersionComparison
+from Scripts.Logger import Logger
 
 
 class SchemaServiceBootstrapper(object):
@@ -45,6 +48,7 @@ class SchemaServiceBootstrapper(object):
                 schema_info = self.__make_schema_info(schema)
                 self.__save_bootstrap_file(schema_info, schema, path)
         self.__build_dependency_list()
+        Logger.report(False)
 
     def __make_schema_info(self, schema: dict) -> dict:
         kind = schema.get(Constants.X_SCHEMA_SOURCE)
@@ -52,24 +56,60 @@ class SchemaServiceBootstrapper(object):
             print('Could not find kind in schema.')
             exit(-1)
         kind = kind.replace(self.OSDU_WKS, self.custom_wks)
-        si = SchemaInfo(kind).get_info()
-        return si
+        return SchemaInfo(kind).get_info()
 
     def __build_dependency_list(self):
-        done = list()
+        done = []
         for key, dep_info in self.dependencies.items():
             if '*' not in key:  # no wildcard abstract types
                 self.__insert_one_schema(dep_info, key, done)
+        done = self.__reverse_order_incremental_schemas(done)
         done = self.__re_order_dependencies(done)
+        self.__validate_incremental_sequence(done)
         load_sequence = self.__make_load_sequence(done)
         Utility.save_json(load_sequence, self.load_seq_path)
 
     @staticmethod
+    def __validate_incremental_sequence(sequence: list):
+        majors = SchemaServiceBootstrapper.__create_dictionary_by_major_versions(sequence)
+        ok = True
+        for value in majors.values():
+            if len(value) > 1:
+                for i in range(1,len(value)):
+                    i1 = value[i - 1]
+                    i2 = value[i]
+                    cmp = SemanticVersionComparison.compare(i1, i2)
+                    if cmp <= 0:
+                        Logger.log_error_or_warning(
+                            "Error: higher incremental versions should go first {}, {}".format(i1, i2))
+                    ok = ok and cmp > 0
+
+    @staticmethod
+    def __reverse_order_incremental_schemas(sequence: list) -> list:
+        majors = SchemaServiceBootstrapper.__create_dictionary_by_major_versions(sequence)
+        result = []
+        for key, value in majors.items():
+            result.extend(value)
+        return result
+
+    @staticmethod
+    def __create_dictionary_by_major_versions(sequence) -> dict:
+        majors = {}
+        for item in sequence:
+            major = '.'.join(item.split('.')[:-2])
+            incremental_versions = majors.get(major, [])
+            if item not in incremental_versions:
+                incremental_versions.append(item)
+            if len(incremental_versions) > 1:
+                incremental_versions = sorted(incremental_versions,
+                                              key=functools.cmp_to_key(SemanticVersionComparison.compare))
+                incremental_versions = list(reversed(incremental_versions))
+            majors[major] = incremental_versions
+        return majors
+
+    @staticmethod
     def __insert_one_schema(dep_info: dict, key: str, done: list):
-        if key in done:
-            idx = done.index(key)
-        else:
-            idx = len(done)
+        idx = done.index(key) if key in done else len(done)
         for dep in dep_info["dependencies"]:
             if dep not in done or SchemaServiceBootstrapper.__do_not_skip_me(dep):
                 done.insert(idx, dep)
@@ -88,7 +128,7 @@ class SchemaServiceBootstrapper(object):
     def __make_load_sequence(self, file_names: list) -> list:
         top = os.path.join(Constants.SCHEMA_ROOT, SchemaServiceBootstrapper.TARGET_FOLDERS[0])
         ext = Constants.JSON_EXTENSION
-        load_sequence = list()
+        load_sequence = []
         ftp = self.__file_to_path()
         for file_name in file_names:
             if self.__do_not_skip_me(file_name):
@@ -100,7 +140,7 @@ class SchemaServiceBootstrapper(object):
         return load_sequence
 
     def __re_order_dependencies(self, done: list) -> list:
-        n_done = list()
+        n_done = []
         give_up = 0
         swap = True
         while swap and give_up < 5:
@@ -115,12 +155,14 @@ class SchemaServiceBootstrapper(object):
                 if key not in n_done:
                     n_done.append(key)
             done = n_done
-            n_done = list()
+            n_done = []
+        if give_up >= 5:
+            Logger.log_error_or_warning('Error: the dependency sequence ordering did not converge.')
         return done
 
     @staticmethod
     def __file_to_path() -> dict:
-        file_to_path = dict()
+        file_to_path = {}
         paths = Utility.find_files(SchemaServiceBootstrapper.TARGET_FOLDERS, Constants.SCHEMA_ROOT)  # all load files
         for path in paths:
             file_name = os.path.basename(path)
@@ -146,11 +188,10 @@ class SchemaServiceBootstrapper(object):
                 assert (kind is not None)
                 kind = kind.replace(self.OSDU_WKS, self.custom_wks)
                 schema[key] = kind
-            else:
-                if isinstance(value, dict):
-                    self.__swap_file_reference_with_kind(value)
-                elif isinstance(value, list):
-                    self.__swap_file_reference_with_kind_in_list(value)
+            elif isinstance(value, dict):
+                self.__swap_file_reference_with_kind(value)
+            elif isinstance(value, list):
+                self.__swap_file_reference_with_kind_in_list(value)
 
     def __swap_file_reference_with_kind_in_list(self, schema: list):
         for item in schema:

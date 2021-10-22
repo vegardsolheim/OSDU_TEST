@@ -3,11 +3,12 @@
 
 [[_TOC_]]
 
-# FacilityType 
-Used to describe the type of facilities.
+# FacilityType [Status: Accepted]
+Used to identify and describe the type of facility. A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. Clarifications: (1) A facility may be surface or subsurface located. (2) Usually facility equipment is commonly owned or operated. (3) Industry definitions may vary and differ from this one.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FacilityType:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Link to &rarr; [Proposal workbook FacilityType.1.0.0.xlsx](../../Proposals/reference-data/FacilityType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema FacilityType.1.0.0.json](../../Authoring/reference-data/FacilityType.1.0.0.json)
 * Link to &rarr; [Generated Schema FacilityType.1.0.0.json](../../Generated/reference-data/FacilityType.1.0.0.json)
 * Link to &rarr; [Example Record FacilityType.1.0.0.json](../../Examples/reference-data/FacilityType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -73,7 +74,16 @@ Used to describe the type of facilities.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of FacilityType Data Properties, Section ExtensionProperties
+## 4. Table of FacilityType Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 5. Table of FacilityType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -86,12 +96,15 @@ Used to describe the type of facilities.
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FacilityType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|Source|
+|`id` with prefix `namespace:reference-data--FacilityType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|
 |-----|-----|-----|-----|-----|-----|-----|
-|Wellbore|Wellbore|A Wellbore is a path of drilled footage, from the Well (top/start) to a terminating point (bottom/end).|Wellbore|PPDM|https://whatisawell.ppdm.org/components|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 38615b34.|
-|Well|Well|A Well is a permitted or actual drilled hole in the ground designed to exchange (or facilitate the exchange of) fluids between a subsurface reservoir and the surface (or another reservoir), or to enable the detection and measurement of rock properties.|Well|PPDM|https://whatisawell.ppdm.org/components|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 38615b34.|
+|Heliport|Heliport|Heliport|An airport or take-off and landing place for helicopters.|Wikipedia|https://en.wikipedia.org/wiki/Heliport|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 52aa3710.|
+|Rig|Rig|Rig|The facility or machine used to drill a wellbore. In onshore operations, the rig includes virtually everything except living quarters. Major components of the rig include the mud tanks, the mud pumps, the derrick or mast, the drawworks, the rotary table or topdrive, the drillstring, the power generation equipment and auxiliary equipment. Offshore, the rig includes the same components as onshore, but not those of the vessel or drilling platform itself. The rig is sometimes referred to as the drilling package, particularly offshore.|Schlumberger|https://glossary.oilfield.slb.com/en/terms/r/rig|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 52aa3710.|
+|Wellbore|Wellbore|Wellbore|A Wellbore is a path of drilled footage, from the Well (top/start) to a terminating point (bottom/end).|PPDM|https://whatisawell.ppdm.org/components|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 38615b34.|
+|Well|Well|Well|A Well is a permitted or actual drilled hole in the ground designed to exchange (or facilitate the exchange of) fluids between a subsurface reservoir and the surface (or another reservoir), or to enable the detection and measurement of rock properties.|PPDM|https://whatisawell.ppdm.org/components|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

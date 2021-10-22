@@ -25,12 +25,19 @@ abstract class "AbstractActivityParameter" <<abstract>>
    "AbstractActivityParameter" --> "1" "any-group-type/AnyObject" : "DataObjectParameter"
    class "ParameterKind" <<reference-data>>
    "AbstractActivityParameter" --> "1" "ParameterKind" : "ParameterKindID"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "ParameterKind" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractAliasNames" <<abstract>>
+   "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias[]"
    class "ParameterRole" <<reference-data>>
    "AbstractActivityParameter" --> "1" "ParameterRole" : "ParameterRoleID"
+   "ParameterRole" *-- "1" "AbstractReferenceType" : "allOf"
    class "UnitOfMeasure" <<reference-data>>
    "AbstractActivityParameter" --> "1" "UnitOfMeasure" : "DataQuantityParameterUOMID"
+   "UnitOfMeasure" *-- "1" "AbstractReferenceType" : "allOf"
    class "UnitQuantity" <<reference-data>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   "UnitQuantity" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

@@ -36,14 +36,14 @@ Given the context, the projected coordinates in _"ED50 / UTM zone 31N * DMA-mean
 can be subjected to CRS operations using the
 [CRS Converter service](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service).
 The `AsIngestedCoordinates`
-([here](./master-data/Well.8816.1.json#L35))
+([here](./master-data/Well.8816.1.json#L47))
 structure is _**almost**_ ready to be sent to
 `crs-converter/v1/convertGeoJson`.
 
 * It is required that
     * the `persistableReferenceCrs` is populated and
     * the relationship `CoordinateReferenceSystemID` is removed from the request payload.
-    * Of course, the target CRS _"WGS 84"
+    * Of course, the target CRS _"WGS 84"_
       _[GeodeticCRS::EPSG::4326](./geomatics/GeodeticCRS..EPSG..4326.json) must be specified in `toCRS` as persistable
       reference string.
 
@@ -52,10 +52,10 @@ Then
 * The [request](./crs_operations/wrp_23031001_to_4326_request.json) is passed to the CRS converter, which returns this
 * [response](./crs_operations/wrp_23031001_to_4326_response.json).
 * The resulting GeoJSON can be inserted in the Well's `data.SpatialLocation.Wgs84Coordinates`
-  ([here](./master-data/Well.8816.2.json#L54)) (after some cleaning of null properties).
+  ([here](./master-data/Well.8816.2.json#L66)) (after some cleaning of null properties).
 * The individual coordinate operations performed are recorded in the converter's 
   [response](./crs_operations/wrp_23031001_to_23095001_response.json#L26) and copied into the 
-  Well record [here](./master-data/Well.8816.2.json#L70)
+  Well record [here](./master-data/Well.8816.2.json#L82)
 
 ## Raw Trajectory
 
@@ -198,15 +198,15 @@ With the completed trajectory ready the Wellbore record can be enriched by addin
    The [request](./crs_operations/landing_23095001_to_23031001_request.json) to the CRS converter 
    service leads to this [response](./crs_operations/landing_23095001_to_23031001_response.json).
    The result is placed in 
-   [data.ProjectedBottomHoleLocation.AsIngestedCoordinates](./master-data/Wellbore.8816.2.json#L95)
-1. The [data.ProjectedBottomHoleLocation.Wgs84Coordinates](./master-data/Wellbore.8816.2.json#115) 
+   [data.ProjectedBottomHoleLocation.AsIngestedCoordinates](./master-data/Wellbore.8816.2.json#L108)
+1. The [data.ProjectedBottomHoleLocation.Wgs84Coordinates](./master-data/Wellbore.8816.2.json#127) 
    can be taken from the completed WellboreTrajectory CSV. 
 1. Record the `OperationsApplied` - including the EPSG:23095 &rarr; EPSG:23031, together with the 
-   _WGS 84_ transformation [here](./master-data/Wellbore.8816.2.json#L132).
+   _WGS 84_ transformation [here](./master-data/Wellbore.8816.2.json#L144).
    
 ### Set the `DefinitiveTrajectoryID`
 1. Set the `id` if the completed WellboreTrajectory work-product-component to as the
-   [DefinitiveTrajectoryID](./master-data/Wellbore.8816.2.json#L139) relationship.
+   [DefinitiveTrajectoryID](./master-data/Wellbore.8816.2.json#L151) relationship.
    
 
 

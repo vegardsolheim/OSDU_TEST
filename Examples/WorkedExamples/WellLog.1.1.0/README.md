@@ -40,25 +40,25 @@ The purpose of the changes were
    **new** `SamplingStart`</br>
    **new** `SamplingStop`</br>
    The unit context is associated via the meta[] elements, which refer to the property names.
-   1. Example sampling [depth indexed log](WellLog.in-depth.json#L80) with 
+   1. Example sampling [depth indexed log](WellLog.in-depth.json#L82) with 
       [unit context](WellLog.in-depth.json#L41)
-   1. Example sampling [elapsed time indexed log](WellLog.in-elapsed-time.json#L88) with 
+   1. Example sampling [elapsed time indexed log](WellLog.in-elapsed-time.json#L90) with 
       [unit context](WellLog.in-elapsed-time.json#L49)
    1. Example sampling [seismic time indexed log](WellLog.in-seismic-time.json#L88) with
       [unit context](WellLog.in-seismic-time.json#L49)
 1. Indicate multiple index candidates via the new `CandidateReferenceCurveIDs` string array, 
    which lists the `CurveID`s, which can act as alternative reference or index curves. The
-   hypothetical [example](WellLog.in-depth.json#L85) lists all candidates. In simple, single
+   hypothetical [example](WellLog.in-depth.json#L87) lists all candidates. In simple, single
    reference or index curve cases the array can be omitted.
    
 1. Special, extra reference points for index values are clarified.
    1. Vertical references for depth measurements are continued to be defined via the 
       `VerticalMeasurement` referring to 
       [AbstractFacilityVerticalMeasurement](../../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) 
-      (unchanged). The [example](WellLog.in-depth.json#L57) uses an 
+      (unchanged). The [example](WellLog.in-depth.json#L64) uses an 
       absolute reference from NAP as used in the TNO dataset. </br>
    1. For elapsed times with offset **new** property `ZeroTime`:
-      Example [elapsed time indexed log](WellLog.in-elapsed-time.json#L98). The 
+      Example [elapsed time indexed log](WellLog.in-elapsed-time.json#L100). The 
       value is given as date time string.
    1. For elapsed times with absolute reference, the `ZeroTime` is omitted. The absolute 
       reference is implied by the `WellLogSamplingDomainType`, </br>e.g.
@@ -76,7 +76,4 @@ The purpose of the changes were
 
 # Deprecations
 1. `data.VerticalMeasurementID` duplicate of data.VerticalMeasurement.VerticalReferenceID
-1. `data.Curves[].TopDepth` - since it is too specific for depth sampling.
-1. `data.Curves[].BaseDepth` - since it is too specific for depth sampling.
 1. `data.Curves[].DepthCoding` - moved out of Curves into boolean `data.IsRegular`
-1. `data.Curves[].DepthUnit` - covered by the sampling properties and meta[] content.

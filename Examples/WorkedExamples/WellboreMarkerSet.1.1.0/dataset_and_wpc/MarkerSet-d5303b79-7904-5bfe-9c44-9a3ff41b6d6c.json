@@ -32,7 +32,8 @@
         "Markers[].MarkerMeasuredDepth",
         "Markers[].MarkerSubSeaVerticalDepth",
         "Markers[].PositiveVerticalDelta",
-        "Markers[].NegativeVerticalDelta"
+        "Markers[].NegativeVerticalDelta",
+        "VerticalMeasurement.VerticalMeasurement"
       ]
     },
     {

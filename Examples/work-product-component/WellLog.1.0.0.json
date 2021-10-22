@@ -37,7 +37,10 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "TopMeasuredDepth",
-        "BottomMeasuredDepth"
+        "BottomMeasuredDepth",
+        "VerticalMeasurement.VerticalMeasurement",
+        "Curves[0].TopDepth",
+        "Curves[0].BaseDepth"
       ]
     }
   ],
