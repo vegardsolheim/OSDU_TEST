@@ -440,11 +440,6 @@
     "FileName": "Manifests/reference-data/LOCAL/ProjectStateType.1.0.0.json"
   },
   {
-    "kind": "reference-data--PropertyCategory:1.0.0",
-    "Key": "PropertyCategory.1.0.0",
-    "FileName": "Manifests/reference-data/FIXED/PropertyCategory.1.0.0.json"
-  },
-  {
     "kind": "reference-data--PropertyFieldRepresentationType:1.0.0",
     "Key": "PropertyFieldRepresentationType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/PropertyFieldRepresentationType.1.0.0.json"
