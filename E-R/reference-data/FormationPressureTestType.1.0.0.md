@@ -96,18 +96,19 @@ FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Of
 
 * Status: Authoring
 * Governance: OPEN
+* The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FormationPressureTestType:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--FormationPressureTestType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|FIT|Formation Integrity Test|Standard Formation Integrity Test|FIT|OSDU|Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA cc9cbc89.|
-|LFIT|Leaky Formation Integrity/Leak Off Test|Leaky Formation Integrity/Leak Off Test|LFIT|Shell|Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA cc9cbc89.|
-|LOT|Leak Off Test|Leak Off Test|LOT|OSDU|Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA cc9cbc89.|
-|MSFIT|Multi-slope Formation Integrity Test|Multi-slope Formation Integrity Test|MSFIT|Shell|Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA cc9cbc89.|
-|OFIT|Open Hole Formation Integrity Test|Open Hole Formation Integrity Test|OFIT|Shell|Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA cc9cbc89.|
-|OTHR|Other type of test not listed|Other type of test not listed|OTHR|Shell|Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA cc9cbc89.|
-|PFPT|Pore Fluid Pressure Test|Pore Fluid Pressure Test|PFPT|Shell|Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA cc9cbc89.|
-|XLOT|Extended Leak Off Test|Extended Leak Off Test|XLOT|OSDU|Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA cc9cbc89.|
+|FIT|FIT|Formation Integrity Test|Standard Formation Integrity Test|OSDU|Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA cc9cbc89.|
+|LFIT|LFIT|Leaky Formation Integrity/Leak Off Test|Leaky Formation Integrity/Leak Off Test|Shell|Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA cc9cbc89.|
+|LOT|LOT|Leak Off Test|Leak Off Test|OSDU|Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA cc9cbc89.|
+|MSFIT|MSFIT|Multi-slope Formation Integrity Test|Multi-slope Formation Integrity Test|Shell|Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA cc9cbc89.|
+|OFIT|OFIT|Open Hole Formation Integrity Test|Open Hole Formation Integrity Test|Shell|Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA cc9cbc89.|
+|OTHR|OTHR|Other type of test not listed|Other type of test not listed|Shell|Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA cc9cbc89.|
+|PFPT|PFPT|Pore Fluid Pressure Test|Pore Fluid Pressure Test|Shell|Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA cc9cbc89.|
+|XLOT|XLOT|Extended Leak Off Test|Extended Leak Off Test|OSDU|Workbook Authoring/FormationPressureTestType.1.0.0.xlsx; commit SHA cc9cbc89.|
 
 
  

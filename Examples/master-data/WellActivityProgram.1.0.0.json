@@ -32,6 +32,15 @@
   "meta": [
     {
       "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "ProjectSpecifications[0].ProjectSpecificationQuantity"
+      ]
+    },
+    {
+      "kind": "Unit",
       "name": "m3",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3\",\"baseMeasurement\":{\"ancestry\":\"L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3:",
@@ -220,7 +229,7 @@
     ],
     "Phases": [
       {
-        "TypeID": "namespace:reference-data--WellActivityPhaseType:SomeUniqueWellActivityPhaseTypeID:",
+        "TypeID": "namespace:reference-data--WellActivityPhaseType:RMOVE:",
         "WellActivityPlanID": "namespace:master-data--ActivityPlan:SomeUniqueActivityPlanID:",
         "SequenceNo": 12345.6,
         "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",

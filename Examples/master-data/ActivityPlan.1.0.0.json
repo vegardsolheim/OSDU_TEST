@@ -36,6 +36,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
+        "ProjectSpecifications[0].ProjectSpecificationQuantity",
         "WellPlanningActivities[].DepthRange.HoleDepthStart",
         "WellPlanningActivities[].DepthRange.HoleDepthEnd",
         "WellPlanningActivities[].DepthRange.ActivityDepthStart",
@@ -239,7 +240,7 @@
           "ActivityDepthEnd": 12345.6
         },
         "ParentID": "Example Parent ID",
-        "ActivityCodeID": "namespace:reference-data--ActivityCode:SomeUniqueActivityCodeID:",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:root:",
         "PredecessorsID": "Example Predecessors ID",
         "ProductiveTimeDuration": 12345.6,
         "NonProductiveTimeDuration": 12345.6,
@@ -266,7 +267,7 @@
           "Example ObjectReferenceIDs"
         ],
         "ActivityCodeCatalogVersion": "Example Catalog Version",
-        "ActivityLevel": "namespace:reference-data--ActivityLevel:SomeUniqueActivityLevelID:",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L1:",
         "PlannedStartTime": "Example Planned Start Time",
         "PlannedEndTime": "Example Planned End Time",
         "PlannedDuration": "Example Planned Duration",

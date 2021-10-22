@@ -160,12 +160,12 @@
       {
         "Name": "Example Name",
         "Description": "Example Description",
-        "Status": "namespace:reference-data--RiskResponseStatus:SomeUniqueRiskResponseStatusID:",
+        "Status": "namespace:reference-data--RiskResponseStatus:In%20Progress:",
         "Responsibles": [
           {
             "EmailAddress": "support@company.com",
             "PhoneNumber": "1-555-281-5555",
-            "RoleTypeID": "namespace:reference-data--ContactRoleType:SomeUniqueContactRoleTypeID:",
+            "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
             "Comment": "Example Comment",
             "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
             "Name": "Example Name"
@@ -177,8 +177,8 @@
     ],
     "Cause": "Example Cause",
     "Consequence": "Example Consequence",
-    "ConsequenceCategoryID": "namespace:reference-data--RiskConsequenceCategory:SomeUniqueRiskConsequenceCategoryID:",
-    "ConsequenceSubCategoryID": "namespace:reference-data--RiskConsequenceSubCategory:SomeUniqueRiskConsequenceSubCategoryID:",
+    "ConsequenceCategoryID": "namespace:reference-data--RiskConsequenceCategory:Environment:",
+    "ConsequenceSubCategoryID": "namespace:reference-data--RiskConsequenceSubCategory:Asset-Equipment:",
     "ResidualSeverity": 12345.6,
     "ResidualProbability": 12345.6,
     "RiskAssociatedObjectIDs": [
@@ -189,20 +189,20 @@
     "InitialProbability": 12345.6,
     "InitialRiskScore": 12345.6,
     "ResidualRiskScore": 12345.6,
-    "RiskHierarchyLevelID": "namespace:reference-data--RiskHierarchyLevel:SomeUniqueRiskHierarchyLevelID:",
-    "RiskCategoryID": "namespace:reference-data--RiskCategory:SomeUniqueRiskCategoryID:",
-    "RiskSubCategoryID": "namespace:reference-data--RiskSubCategory:SomeUniqueRiskSubCategoryID:",
-    "RiskDisciplineID": "namespace:reference-data--RiskDiscipline:SomeUniqueRiskDisciplineID:",
+    "RiskHierarchyLevelID": "namespace:reference-data--RiskHierarchyLevel:GLOB:",
+    "RiskCategoryID": "namespace:reference-data--RiskCategory:Hyd:",
+    "RiskSubCategoryID": "namespace:reference-data--RiskSubCategory:AbnormalTendencyChanges:",
+    "RiskDisciplineID": "namespace:reference-data--RiskDiscipline:FLUID:",
     "Mitigations": [
       {
         "Name": "Example Name",
         "Description": "Example Description",
-        "Status": "namespace:reference-data--RiskResponseStatus:SomeUniqueRiskResponseStatusID:",
+        "Status": "namespace:reference-data--RiskResponseStatus:In%20Progress:",
         "Responsibles": [
           {
             "EmailAddress": "support@company.com",
             "PhoneNumber": "1-555-281-5555",
-            "RoleTypeID": "namespace:reference-data--ContactRoleType:SomeUniqueContactRoleTypeID:",
+            "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
             "Comment": "Example Comment",
             "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
             "Name": "Example Name"
@@ -217,13 +217,13 @@
     "Summary": "Example Summary",
     "EffectiveDateTime": "Example Effective Data Time",
     "TerminationDateTime": "Example Termination Date Time",
-    "TypeID": "namespace:reference-data--RiskType:SomeUniqueRiskTypeID:",
+    "TypeID": "namespace:reference-data--RiskType:BP:",
     "AffectedPersonnel": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "RiskResponsibles": [
       {
         "EmailAddress": "support@company.com",
         "PhoneNumber": "1-555-281-5555",
-        "RoleTypeID": "namespace:reference-data--ContactRoleType:SomeUniqueContactRoleTypeID:",
+        "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
         "Comment": "Example Comment",
         "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
         "Name": "Example Name"

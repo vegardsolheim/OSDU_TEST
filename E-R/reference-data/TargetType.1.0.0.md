@@ -96,15 +96,16 @@ Target Category such as geological target or driller target
 
 * Status: Authoring
 * Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TargetType:`|Name|Description|AttributionAuthority|ID|Code|Source|
+|`id` with prefix `namespace:reference-data--TargetType:`|Code|Name|Description|AttributionAuthority|ID|Source|
 |-----|-----|-----|-----|-----|-----|-----|
-|Drillers|Drillers|Drillers|OSDU|Drillers|Drillers|Workbook Authoring/TargetType.1.0.0.xlsx; commit SHA 405c52d2.|
-|Geological|Geological|Geological|OSDU|Geological|Geological|Workbook Authoring/TargetType.1.0.0.xlsx; commit SHA 405c52d2.|
-|Other|Other|Other|OSDU|Other|Other|Workbook Authoring/TargetType.1.0.0.xlsx; commit SHA 405c52d2.|
-|Seismic|Seismic|Seismic|OSDU|Seismic|Seismic|Workbook Authoring/TargetType.1.0.0.xlsx; commit SHA 405c52d2.|
-|Unknown|Unknown|Unknown|OSDU|Unknown|Unknown|Workbook Authoring/TargetType.1.0.0.xlsx; commit SHA 405c52d2.|
+|Drillers|Drillers|Drillers|Drillers|OSDU|Drillers|Workbook Authoring/TargetType.1.0.0.xlsx; commit SHA 405c52d2.|
+|Geological|Geological|Geological|Geological|OSDU|Geological|Workbook Authoring/TargetType.1.0.0.xlsx; commit SHA 405c52d2.|
+|Other|Other|Other|Other|OSDU|Other|Workbook Authoring/TargetType.1.0.0.xlsx; commit SHA 405c52d2.|
+|Seismic|Seismic|Seismic|Seismic|OSDU|Seismic|Workbook Authoring/TargetType.1.0.0.xlsx; commit SHA 405c52d2.|
+|Unknown|Unknown|Unknown|Unknown|OSDU|Unknown|Workbook Authoring/TargetType.1.0.0.xlsx; commit SHA 405c52d2.|
 
 
  

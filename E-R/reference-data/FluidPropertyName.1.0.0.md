@@ -96,23 +96,24 @@ Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio
 
 * Status: Authoring
 * Governance: OPEN
+* The table below shows all 21 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FluidPropertyName:`|Name|Description|ID|Code|Source|
+|`id` with prefix `namespace:reference-data--FluidPropertyName:`|Code|Name|Description|ID|Source|
 |-----|-----|-----|-----|-----|-----|
-|6%20rpm|6 rpm|6 rpm|6%20rpm|6 rpm|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
+|6%20rpm|6 rpm|6 rpm|6 rpm|6%20rpm|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
 |Chlorides|Chlorides|Chlorides|Chlorides|Chlorides|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
 |Comments|Comments|Comments|Comments|Comments|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
 |Density|Density|Density|Density|Density|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
 |ElectStab|ElectStab|ElectStab|ElectStab|ElectStab|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|Filtrate%20API%20FL|Filtrate API FL|Filtrate API FL|Filtrate%20API%20FL|Filtrate API FL|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
+|Filtrate%20API%20FL|Filtrate API FL|Filtrate API FL|Filtrate API FL|Filtrate%20API%20FL|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
 |FiltrateHthp|FiltrateHthp|FiltrateHthp|FiltrateHthp|FiltrateHthp|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
 |Gel10Min|Gel10Min|Gel10Min|Gel10Min|Gel10Min|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
 |Gel10Sec|Gel10Sec|Gel10Sec|Gel10Sec|Gel10Sec|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
 |Gel30Min|Gel30Min|Gel30Min|Gel30Min|Gel30Min|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|HTHP%20Temp%20%28Deg%20F%29|HTHP Temp (Deg F)|HTHP Temp (Deg F)|HTHP%20Temp%20%28Deg%20F%29|HTHP Temp (Deg F)|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
+|HTHP%20Temp%20%28Deg%20F%29|HTHP Temp (Deg F)|HTHP Temp (Deg F)|HTHP Temp (Deg F)|HTHP%20Temp%20%28Deg%20F%29|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
 |Lime|Lime|Lime|Lime|Lime|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|Oil%2FWater%20Ratio|Oil/Water Ratio|Oil/Water Ratio|Oil%2FWater%20Ratio|Oil/Water Ratio|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
+|Oil%2FWater%20Ratio|Oil/Water Ratio|Oil/Water Ratio|Oil/Water Ratio|Oil%2FWater%20Ratio|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
 |Ph|Ph|Ph|Ph|Ph|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
 |Potassium|Potassium|Potassium|Potassium|Potassium|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
 |Pv|Pv|Pv|Pv|Pv|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|

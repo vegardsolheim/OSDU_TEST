@@ -32,6 +32,28 @@
   "meta": [
     {
       "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "ProjectSpecifications[0].ProjectSpecificationQuantity",
+        "FormationIntegrityEvaluations[].MeasuredDepthCasingShoe",
+        "FormationIntegrityEvaluations[].TrueVerticalDepthCasingShoe",
+        "FormationIntegrityEvaluations[].DrilledIntervalBeforeTest",
+        "FormationEvaluationCorings[].MeasuredDepthTop",
+        "FormationEvaluationCorings[].Length",
+        "FormationEvaluationCorings[].CoreDiameter",
+        "FormationEvaluationCorings[].MeasuredDepthBase",
+        "ReservoirEvaluations[].MinimumDepthTestStart",
+        "ReservoirEvaluations[].MaximumDepthTestStart",
+        "ReservoirEvaluations[].PackerDepth",
+        "ReservoirEvaluations[].DepthPerforationTop",
+        "ReservoirEvaluations[].DepthPerforationBase",
+        "ReservoirEvaluations[].TestIntervalLength"
+      ]
+    },
+    {
+      "kind": "Unit",
       "name": "m3",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3\",\"baseMeasurement\":{\"ancestry\":\"L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3:",
@@ -48,27 +70,6 @@
       "propertyNames": [
         "FormationIntegrityEvaluations[].EquivalentMudWeightEstimated",
         "FormationIntegrityEvaluations[].TestFluidDensity"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-      "propertyNames": [
-        "FormationIntegrityEvaluations[].MeasuredDepthCasingShoe",
-        "FormationIntegrityEvaluations[].TrueVerticalDepthCasingShoe",
-        "FormationIntegrityEvaluations[].DrilledIntervalBeforeTest",
-        "FormationEvaluationCorings[].MeasuredDepthTop",
-        "FormationEvaluationCorings[].Length",
-        "FormationEvaluationCorings[].CoreDiameter",
-        "FormationEvaluationCorings[].MeasuredDepthBase",
-        "ReservoirEvaluations[].MinimumDepthTestStart",
-        "ReservoirEvaluations[].MaximumDepthTestStart",
-        "ReservoirEvaluations[].PackerDepth",
-        "ReservoirEvaluations[].DepthPerforationTop",
-        "ReservoirEvaluations[].DepthPerforationBase",
-        "ReservoirEvaluations[].TestIntervalLength"
       ]
     },
     {
@@ -268,7 +269,7 @@
     ],
     "FormationIntegrityEvaluations": [
       {
-        "PressureTestType": "namespace:reference-data--FormationPressureTestType:SomeUniqueFormationPressureTestTypeID:",
+        "PressureTestType": "namespace:reference-data--FormationPressureTestType:FIT:",
         "DesignKickTolerance": 12345.6,
         "EquivalentMudWeightEstimated": 12345.6,
         "MeasuredDepthCasingShoe": 12345.6,

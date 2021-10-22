@@ -96,17 +96,18 @@ Role of the contact within the associated organisation, such as Account owner, S
 
 * Status: Authoring
 * Governance: OPEN
+* The table below shows all 7 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ContactRoleType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--ContactRoleType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|AccountOwner|Account Owner|The owner of the Account|AccountOwner|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
-|ClientRepresentative|Client Representative|The client representative associated with the operation|ClientRepresentative|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
-|PartyChief|Party Chief|The party chief associated with the operation|PartyChief|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
-|ProjectManager|Project Manager|The project manager associated with the operation|ProjectManager|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
-|SalesRepresentative|Sales Representative|The sales representative associated with the operation|SalesRepresentative|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
-|SeniorObserver|Senior Observer|The senior observer associated with the operation|SeniorObserver|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
-|TechnicalSupport|Technical Support|The technical support person associated with the operation|TechnicalSupport|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
+|AccountOwner|AccountOwner|Account Owner|The owner of the Account|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
+|ClientRepresentative|ClientRepresentative|Client Representative|The client representative associated with the operation|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
+|PartyChief|PartyChief|Party Chief|The party chief associated with the operation|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
+|ProjectManager|ProjectManager|Project Manager|The project manager associated with the operation|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
+|SalesRepresentative|SalesRepresentative|Sales Representative|The sales representative associated with the operation|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
+|SeniorObserver|SeniorObserver|Senior Observer|The senior observer associated with the operation|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
+|TechnicalSupport|TechnicalSupport|Technical Support|The technical support person associated with the operation|Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c.|
 
 
  

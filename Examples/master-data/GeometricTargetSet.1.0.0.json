@@ -181,7 +181,7 @@
     "Targets": [
       {
         "Name": "Example Name",
-        "Type": "namespace:reference-data--TargetType:SomeUniqueTargetTypeID:",
+        "Type": "namespace:reference-data--TargetType:Geological:",
         "Location": {
           "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
           "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
@@ -272,7 +272,7 @@
           "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
         },
         "Geometry": {
-          "Shape": "namespace:reference-data--TargetShape:SomeUniqueTargetShapeID:",
+          "Shape": "namespace:reference-data--TargetShape:Point:",
           "Dip": 12345.6,
           "DipAzimuth": 12345.6,
           "ThicknessUp": 12345.6,

@@ -96,20 +96,21 @@ Proposed reference values: L1, L2, L3, L4, L5, L6
 
 * Status: Authoring
 * Governance: FIXED
+* The table below shows all 10 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ActivityLevel:`|Name|Description|Code|AttributionAuthority|ID|Source|
+|`id` with prefix `namespace:reference-data--ActivityLevel:`|Code|Name|Description|AttributionAuthority|ID|Source|
 |-----|-----|-----|-----|-----|-----|-----|
-|L10|L10|Spare4|L10|SLB|L10|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
-|L1|L1|Value Stream|L1|SLB|L1|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
-|L2|L2|Process|L2|SLB|L2|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
-|L3|L3|Sub-Process|L3|SLB|L3|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
-|L4|L4|Activity|L4|SLB|L4|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
-|L5|L5|Activity Pond|L5|SLB|L5|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
-|L6|L6|Task Pond|L6|SLB|L6|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
-|L7|L7|Spare1|L7|SLB|L7|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
-|L8|L8|Spare2|L8|SLB|L8|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
-|L9|L9|Spare3|L9|SLB|L9|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L10|L10|L10|Spare4|SLB|L10|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L1|L1|L1|Value Stream|SLB|L1|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L2|L2|L2|Process|SLB|L2|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L3|L3|L3|Sub-Process|SLB|L3|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L4|L4|L4|Activity|SLB|L4|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L5|L5|L5|Activity Pond|SLB|L5|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L6|L6|L6|Task Pond|SLB|L6|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L7|L7|L7|Spare1|SLB|L7|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L8|L8|L8|Spare2|SLB|L8|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
+|L9|L9|L9|Spare3|SLB|L9|Workbook Authoring/ActivityLevel.1.0.0.xlsx; commit SHA 7c243ff1.|
 
 
  

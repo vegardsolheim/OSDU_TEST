@@ -32,20 +32,11 @@
   "meta": [
     {
       "kind": "Unit",
-      "name": "rad/m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad/m\",\"baseMeasurement\":{\"ancestry\":\"A/L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad%2Fm:",
-      "propertyNames": [
-        "Dogleg",
-        "MaximumDogleg"
-      ]
-    },
-    {
-      "kind": "Unit",
       "name": "m",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
+        "ProjectSpecifications[0].ProjectSpecificationQuantity",
         "RunParameterPlans[].RunStartHoleMeasuredDepth",
         "RunParameterPlans[].RunEndHoleMeasuredDepth",
         "RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumTorqueOnBottom.Point[].ObservationMeasuredDepth",
@@ -68,6 +59,16 @@
         "MeasuredDepthRunStart",
         "MeasuredDepthRunStop",
         "HoleDiameter"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "rad/m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad/m\",\"baseMeasurement\":{\"ancestry\":\"A/L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad%2Fm:",
+      "propertyNames": [
+        "Dogleg",
+        "MaximumDogleg"
       ]
     },
     {
@@ -255,10 +256,10 @@
     "DrillingStopDateTime": "Example Drilling Stop Date-Time",
     "Dogleg": 12345.6,
     "MaximumDogleg": 12345.6,
-    "StatusBhaID": "namespace:reference-data--BhaStatus:SomeUniqueBhaStatusID:",
+    "StatusBhaID": "namespace:reference-data--BhaStatus:Final:",
     "BitRunNumber": "Example Bit Run Number",
     "StringRunNumber": 12345.6,
-    "TripReasonID": "namespace:reference-data--ReasonTripType:SomeUniqueReasonTripTypeID:",
+    "TripReasonID": "namespace:reference-data--ReasonTripType:BHA:",
     "ObjectiveBha": "Example Objective Bha",
     "RunParameterPlans": [
       {

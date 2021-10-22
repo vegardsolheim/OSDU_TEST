@@ -96,14 +96,15 @@ Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off.
 
 * Status: Authoring
 * Governance: FIXED
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PlugType:`|Name|Description|AttributionAuthority|ID|Code|Source|
+|`id` with prefix `namespace:reference-data--PlugType:`|Code|Name|Description|AttributionAuthority|ID|Source|
 |-----|-----|-----|-----|-----|-----|-----|
-|Abandonment|Abandonment|Well or wellbore abandonment|IADC|Abandonment|Abandonment|Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974.|
-|Kick-Off|Kick-Off|Sidetracking or directional drilling|IADC|Kick-Off|Kick-Off|Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974.|
-|Lost%20Circulation|Lost Circulation|Sealing off lost circulation zones|IADC|Lost%20Circulation|Lost Circulation|Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974.|
-|Well%20Control|Well Control|Controlling influx|IADC|Well%20Control|Well Control|Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974.|
+|Abandonment|Abandonment|Abandonment|Well or wellbore abandonment|IADC|Abandonment|Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974.|
+|Kick-Off|Kick-Off|Kick-Off|Sidetracking or directional drilling|IADC|Kick-Off|Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974.|
+|Lost%20Circulation|Lost Circulation|Lost Circulation|Sealing off lost circulation zones|IADC|Lost%20Circulation|Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974.|
+|Well%20Control|Well Control|Well Control|Controlling influx|IADC|Well%20Control|Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974.|
 
 
  

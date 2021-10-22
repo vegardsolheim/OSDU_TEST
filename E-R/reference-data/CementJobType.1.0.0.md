@@ -96,14 +96,15 @@ A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown
 
 * Status: Authoring
 * Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--CementJobType:`|Name|Description|AttributionAuthority|Code|Source|
+|`id` with prefix `namespace:reference-data--CementJobType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|Plug|Plug|Cement plugs placed into the casing or the open hole for purposes including, Abandoning depleted zones, Sealing off lost circulation zones, Sidetracking or directional drilling and Abandoning the entire well or wellbore.|WITSML|Plug|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3fb455c4.|
-|Primary|Primary|Cement slurry placed behind the casing. Can be performed using a range of methods, including single stage, multi-stage and inner string cementing.|WITSML|Primary|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3fb455c4.|
-|Squeeze|Squeeze|Forcing the cement slurry through perforated casing into the annulus or the formation.|WITSML|Squeeze|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3fb455c4.|
-|Unknown|Unknown|Unknown or Other type of cement job.|WITSML|Unknown|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3fb455c4.|
+|Plug|Plug|Plug|Cement plugs placed into the casing or the open hole for purposes including, Abandoning depleted zones, Sealing off lost circulation zones, Sidetracking or directional drilling and Abandoning the entire well or wellbore.|WITSML|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3fb455c4.|
+|Primary|Primary|Primary|Cement slurry placed behind the casing. Can be performed using a range of methods, including single stage, multi-stage and inner string cementing.|WITSML|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3fb455c4.|
+|Squeeze|Squeeze|Squeeze|Forcing the cement slurry through perforated casing into the annulus or the formation.|WITSML|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3fb455c4.|
+|Unknown|Unknown|Unknown|Unknown or Other type of cement job.|WITSML|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3fb455c4.|
 
 
  

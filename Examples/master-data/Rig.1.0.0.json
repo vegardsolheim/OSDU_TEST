@@ -29,7 +29,17 @@
   "ancestry": {
     "parents": []
   },
-  "meta": [],
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "FacilitySpecifications[0].FacilitySpecificationQuantity"
+      ]
+    }
+  ],
   "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
@@ -187,7 +197,7 @@
       }
     ],
     "OwnerID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "TypeRig": "namespace:reference-data--RigType:SomeUniqueRigTypeID:",
+    "TypeRig": "namespace:reference-data--RigType:Barge:",
     "ClassRig": "Example Class Rig",
     "ExtensionProperties": {}
   }

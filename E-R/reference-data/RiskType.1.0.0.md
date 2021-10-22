@@ -96,15 +96,16 @@ Proposed reference values: risk, event, near miss, best practice, lessons learne
 
 * Status: Authoring
 * Governance: FIXED
+* The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--RiskType:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--RiskType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|BP|Best Practice|For use when using the Risk object to record or summarise a Best Practice|BP|WITSML|Workbook Authoring/RiskType.1.0.0.xlsx; commit SHA 9c33a596.|
-|EVENT|Event|Use when reporting an actual event occuring on a wellbore|EVENT|WITSML|Workbook Authoring/RiskType.1.0.0.xlsx; commit SHA 9c33a596.|
-|LL|Lesson Learned|For use when using the Risk object to record or summarise a Lesson Learned|LL|WITSML|Workbook Authoring/RiskType.1.0.0.xlsx; commit SHA 9c33a596.|
-|OBS|Observation|For use when using the Risk object to record an Observation|OBS|WITSML|Workbook Authoring/RiskType.1.0.0.xlsx; commit SHA 9c33a596.|
-|RISK|Risk|Use when the Risk entry relates to the possibility the something unwanted will occur|RISK|WITSML|Workbook Authoring/RiskType.1.0.0.xlsx; commit SHA 9c33a596.|
+|BP|BP|Best Practice|For use when using the Risk object to record or summarise a Best Practice|WITSML|Workbook Authoring/RiskType.1.0.0.xlsx; commit SHA 9c33a596.|
+|EVENT|EVENT|Event|Use when reporting an actual event occuring on a wellbore|WITSML|Workbook Authoring/RiskType.1.0.0.xlsx; commit SHA 9c33a596.|
+|LL|LL|Lesson Learned|For use when using the Risk object to record or summarise a Lesson Learned|WITSML|Workbook Authoring/RiskType.1.0.0.xlsx; commit SHA 9c33a596.|
+|OBS|OBS|Observation|For use when using the Risk object to record an Observation|WITSML|Workbook Authoring/RiskType.1.0.0.xlsx; commit SHA 9c33a596.|
+|RISK|RISK|Risk|Use when the Risk entry relates to the possibility the something unwanted will occur|WITSML|Workbook Authoring/RiskType.1.0.0.xlsx; commit SHA 9c33a596.|
 
 
  

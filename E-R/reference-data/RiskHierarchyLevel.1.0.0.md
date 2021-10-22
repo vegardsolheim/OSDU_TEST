@@ -96,14 +96,15 @@ Area within organisation where risks will be most applicable, includes Well-leve
 
 * Status: Authoring
 * Governance: FIXED
+* The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--RiskHierarchyLevel:`|Name|Description|Code|AttributionAuthority|Source|
+|`id` with prefix `namespace:reference-data--RiskHierarchyLevel:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|FLD|Field|Risks with applicability at a Field level|FLD|BP|Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304.|
-|GLOB|Group/Global|Group wide or Global risks|GLOB|BP|Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304.|
-|REG|Region|Region wide risks|REG|BP|Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304.|
-|WELL|Well|Risks associated with a Well|WELL|BP|Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304.|
+|FLD|FLD|Field|Risks with applicability at a Field level|BP|Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304.|
+|GLOB|GLOB|Group/Global|Group wide or Global risks|BP|Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304.|
+|REG|REG|Region|Region wide risks|BP|Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304.|
+|WELL|WELL|Well|Risks associated with a Well|BP|Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304.|
 
 
  
