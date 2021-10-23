@@ -30,7 +30,7 @@ class LogCurvesConverter(object):
         self.ws_property = self.read_properties()
         self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
         self.wb.close()
-        self.properties_catalog = dict()
+        self.properties_catalog = {}
         self.__augment_catalog()
         self.__save_to_workbook()
 
@@ -44,11 +44,11 @@ class LogCurvesConverter(object):
                 n_key = key
                 if append_counter:
                     n_key = '{}:{}'.format(key, str(n))
-                    n = n + 1
+                    n += 1
                 in_record = c.record
-                record = dict()
+                record = {}
                 company = in_record.get(self.COMPANY_NAME)
-                parts = list()
+                parts = []
                 if self.CURVE_DESCRIPTION in in_record:
                     parts.append(in_record[self.CURVE_DESCRIPTION])
                 parts.append('Company: {} ({})'.format(company, in_record.get(self.COMPANY_CODE, '---')))
@@ -90,15 +90,15 @@ class LogCurvesConverter(object):
             'AliasNameTypeID_1': 'AliasNameTypeID_1',
             'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1',
         }
-        fixed = {
-            'Authority': 'Energistics PWLS-3',
-            'Revision': EnergisticsPropertyConverter.DATE
-        }
         root = Utility.get_authoring_root()
-        target = os.path.join(root, 'Published', 'LogCurveType.1.0.0.xlsx')
+        target = os.path.join(root, 'Authoring', 'LogCurveType.1.1.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveType']
+            fixed = {
+                'Authority': 'Energistics PWLS-3',
+                'Revision': EnergisticsPropertyConverter.DATE
+            }
             ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.properties_catalog)
             try:
                 wb.save(target)
@@ -125,13 +125,13 @@ class EnergisticsPropertyConverter(object):
                'direction', 'remarks', 'response equation', 'source']
 
     def __init__(self):
-        self.unit_quantities_not_found = dict()
+        self.unit_quantities_not_found = {}
         self.unit_quantity_look_up = UnitQuantity().unit_quantities
         self.ws_property = self.read_properties()
         self.title = self.ws_property.cell(row=1, column=1).value
         self.uom = UnitOfMeasure()
         self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
-        self.properties_catalog = dict()
+        self.properties_catalog = {}
         self.__augment_properties_catalog()
         self.__unitless_treatment()
         self.__add_aliases()
@@ -161,7 +161,7 @@ class EnergisticsPropertyConverter(object):
     def __get_ancestries(self, prp: dict) -> list:
         result = [prp.get(self.PROPERTY_NAME)]
         code = ''
-        while code != 'N/A' and code != 'property':
+        while code not in ['N/A', 'property']:
             guid = prp.get(self.PARENT_GUID)
             prp = self.properties_catalog.get(guid)
             code = prp.get(self.PROPERTY_NAME)
@@ -171,8 +171,8 @@ class EnergisticsPropertyConverter(object):
     def __add_aliases(self):
         for key, prp in self.properties_catalog.items():
             nam = prp.get('Name')
-            ana = list()
-            ata = list()
+            ana = []
+            ata = []
             doa = list()
             for k, v in prp.items():
                 if v is not None and 'Matching' in k:
@@ -252,15 +252,15 @@ class EnergisticsPropertyConverter(object):
                      'Property Description': 'Description',
                      'UnitQuantity': 'UnitQuantityID'
                      }
-        fixed = {
-            'Authority': 'Energistics PWLS-3',
-            'Revision': EnergisticsPropertyConverter.DATE
-        }
         root = Utility.get_authoring_root()
         target = os.path.join(root, 'Published', 'PropertyType.1.0.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['PropertyType']
+            fixed = {
+                'Authority': 'Energistics PWLS-3',
+                'Revision': EnergisticsPropertyConverter.DATE
+            }
             ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.properties_catalog)
             try:
                 wb.save(target)
@@ -279,8 +279,7 @@ class ReferenceDataWorkBook(object):
         #   'Revision', ParentName	ParentPropertyTypeID	UnitQuantityID 'Action', 'Comment',
         #   '(COMPANY: insert comment)', 'State']
         look_up = ReferenceDataWorkBook.__get_workbook_look_up(ws)
-        row = 2
-        for code, item in catalog.items():
+        for row, (code, item) in enumerate(catalog.items(), start=2):
             for k, v in item.items():
                 key = translate.get(k, '')
                 column = look_up.get(key)
@@ -291,7 +290,6 @@ class ReferenceDataWorkBook(object):
                 column = look_up.get(k)
                 if column is not None:
                     ws.cell(row, column, v)
-            row += 1
 
     @staticmethod
     def __handle_relationships(column_name: str, raw_value: str) -> str:
@@ -311,7 +309,7 @@ class ReferenceDataWorkBook(object):
 
     @staticmethod
     def __get_workbook_look_up(ws: Worksheet) -> dict:
-        look_up = dict()
+        look_up = {}
         for row in ws.rows:
             for cell in row:
                 if cell.value is not None:
@@ -328,7 +326,7 @@ class UnitQuantity(object):
         root = os.path.dirname(os.path.dirname(os.path.dirname(file_path)))
         path = os.path.join(root, 'Manifests', 'reference-data', 'OPEN', 'UnitQuantity.1.0.0.json')
         manifest = Utility.load_json(path)
-        self.unit_quantities = dict()
+        self.unit_quantities = {}
         for uq in manifest.get('ReferenceData'):
             uq_id = uq.get('id')
             uq_code = uq.get('data', dict()).get('Code')
@@ -344,7 +342,7 @@ class UnitOfMeasure(object):
 
     def __init__(self):
         self.energistics_uom = Utility.load_json(self.UOM)
-        self.look_up = dict()
+        self.look_up = {}
         for dim in self.energistics_uom['uomDictionary']['unitDimensionSet']['unitDimension']:
             name = dim['dimension']
             self.look_up[name] = {'name': name, 'dimension': dim['dimension']}
@@ -377,20 +375,19 @@ class Utility(object):
     @staticmethod
     def get_authoring_root() -> str:
         file_path = os.path.abspath(__file__)
-        root = os.path.dirname(os.path.dirname(os.path.dirname(file_path)))
-        return root
+        return os.path.dirname(os.path.dirname(os.path.dirname(file_path)))
 
 
 class Catalog(object):
     def __init__(self, work_sheet: Worksheet, key: str):
         self.ws = work_sheet
-        self.catalog_item_records = list()
+        self.catalog_item_records = []
         self.catalog_items = dict()
         self.freeze_row = coordinate_from_string(self.ws.freeze_panes)[1]
         self.past_header = False
-        self.look_up = dict()
+        self.look_up = {}
         for i, row in enumerate(self.ws):
-            record = dict()
+            record = {}
             for cell in row:
                 self.__process_header_or_record_cell(cell, record)
             if self.past_header:
@@ -405,8 +402,6 @@ class Catalog(object):
                 self.look_up[cell.column] = value
             else:
                 record[self.look_up[cell.column]] = cell.value
-        elif self.past_header and cell.value is not None:
-            record[self.look_up[cell.column]] = cell.value
 
     def __add_record_to_catalog(self, key, record):
         item = CatalogItem(record, key)
@@ -431,8 +426,8 @@ class MainFamiliesAndFamilies(object):
     def __init__(self, properties: EnergisticsPropertyConverter):
         self.properties_catalog = properties.properties_catalog
         self.uom_dictionary = properties.uom.energistics_uom.get('uomDictionary')
-        self.main_families = dict()
-        self.families = dict()
+        self.main_families = {}
+        self.families = {}
         raw_catalog = Utility.load_json(self.F_TO_MF)
         log_infos = raw_catalog.get('LogFiles', dict()).get('loginfo')
         if log_infos:
@@ -443,23 +438,23 @@ class MainFamiliesAndFamilies(object):
         print('Done')
 
     def __make_main_family_workbook(self):
-        translate = {'Name': 'Name',
-                     'Description': 'Description',
-                     'Code': 'Code',
-                     'Source': 'Publication',
-                     'AliasName_1': 'AliasName_1',
-                     'AliasNameTypeID_1': 'AliasNameTypeID_1',
-                     'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1'
-                     }
-        fixed = {
-            'Authority': 'OSDU, Schlumberger',
-            'Revision': '2021-03-05T12:00:00Z'
-        }
         root = Utility.get_authoring_root()
         target = os.path.join(root, 'Authoring', 'LogCurveMainFamily.1.0.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveMainFamily']
+            translate = {'Name': 'Name',
+                         'Description': 'Description',
+                         'Code': 'Code',
+                         'Source': 'Publication',
+                         'AliasName_1': 'AliasName_1',
+                         'AliasNameTypeID_1': 'AliasNameTypeID_1',
+                         'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1'
+                         }
+            fixed = {
+                'Authority': 'OSDU, Schlumberger',
+                'Revision': '2021-03-05T12:00:00Z'
+            }
             ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.main_families)
             try:
                 wb.save(target)
@@ -467,23 +462,23 @@ class MainFamiliesAndFamilies(object):
                 print(EnergisticsPropertyConverter.WARN.format(target))
 
     def __make_family_workbook(self):
-        translate = {'Name': 'Name',
-                     'Description': 'Description',
-                     'Code': 'Code',
-                     'Source': 'Publication',
-                     'AliasName_1': 'AliasName_1',
-                     'AliasNameTypeID_1': 'AliasNameTypeID_1',
-                     'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1'
-                     }
-        fixed = {
-            'Authority': 'OSDU, Schlumberger',
-            'Revision': '2021-03-05T12:00:00Z'
-        }
         root = Utility.get_authoring_root()
         target = os.path.join(root, 'Authoring', 'LogCurveFamily.1.0.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveFamily']
+            translate = {'Name': 'Name',
+                         'Description': 'Description',
+                         'Code': 'Code',
+                         'Source': 'Publication',
+                         'AliasName_1': 'AliasName_1',
+                         'AliasNameTypeID_1': 'AliasNameTypeID_1',
+                         'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1'
+                         }
+            fixed = {
+                'Authority': 'OSDU, Schlumberger',
+                'Revision': '2021-03-05T12:00:00Z'
+            }
             ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.families)
             try:
                 wb.save(target)
@@ -491,7 +486,6 @@ class MainFamiliesAndFamilies(object):
                 print(EnergisticsPropertyConverter.WARN.format(target))
 
     def __process_one_family(self, main_family_to_family: dict):
-        fmt = '{} PropertyType: {} UnitQuantity: {}; Dimension: {}; PropertyTypeID: {}'
         main_family = main_family_to_family.get('MainFamily')
         family = main_family_to_family.get('Family')
         if isinstance(main_family, str) and isinstance(family, str):
@@ -507,15 +501,13 @@ class MainFamiliesAndFamilies(object):
             pty, des, p_guid, qty, dim = self.__look_up_unit_property_and_unit_quantity(measurement, unit)
             if pty == '' and qty == '':
                 return  # give up
-            fam = dict()
-            fam['Name'] = family
-            fam['Description'] = fmt.format(des, pty, qty, dim, p_guid)
+            fmt = '{} PropertyType: {} UnitQuantity: {}; Dimension: {}; PropertyTypeID: {}'
+            fam = {'Name': family, 'Description': fmt.format(des, pty, qty, dim, p_guid)}
             if self.families.get(family) is not None:
                 print('Non-Unique family {}'.format(family))
             self.families[family] = fam
 
-    def __look_up_unit_property_and_unit_quantity(self, property_name: str, unit: str) -> \
-            Tuple[str, str, str, str, str]:
+    def __look_up_unit_property_and_unit_quantity(self, property_name: str, unit: str) -> Tuple[str, str, str, str, str]:
         dml_pty = ''
         dml_des = ''
         dml_guid = ''
@@ -525,7 +517,7 @@ class MainFamiliesAndFamilies(object):
         lc_pwu = lc_prp.replace('_', ' ')
         for prp in self.properties_catalog.values():
             pn = prp.get(EnergisticsPropertyConverter.PROPERTY_NAME)
-            if pn == property_name or pn == lc_prp or pn == lc_pwu:
+            if pn in [property_name, lc_prp, lc_pwu]:
                 pty = prp.get(EnergisticsPropertyConverter.PROPERTY_NAME)
                 des = prp.get('Property Description')
                 p_guid = prp.get(EnergisticsPropertyConverter.PROPERTY_KEY)
