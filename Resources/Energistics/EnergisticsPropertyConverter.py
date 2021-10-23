@@ -2,10 +2,23 @@ import os
 import openpyxl
 import json
 from openpyxl.worksheet.worksheet import Worksheet
+from openpyxl.workbook import Workbook
 from openpyxl.utils.cell import coordinate_from_string
 import urllib
 from typing import Tuple
 import argparse
+
+
+class Constants(object):
+    TRANSLATION = {'Name': 'Name',
+                   'Description': 'Description',
+                   'Code': 'Code',
+                   'Source': 'Publication',
+                   'AliasName_1': 'AliasName_1',
+                   'AliasNameTypeID_1': 'AliasNameTypeID_1',
+                   'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1'}
+    FIXED = {'Authority': 'OSDU, Schlumberger',
+             'Revision': '2021-03-05T12:00:00+00:00'}
 
 
 class LogCurvesConverter(object):
@@ -26,8 +39,7 @@ class LogCurvesConverter(object):
     WARN = 'Error: no permission to write {} - file opened in Excel?'
 
     def __init__(self):
-        self.wb = None
-        self.ws_property = self.read_properties()
+        self.wb, self.ws_property = self.__read_pwls_logs_properties()
         self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
         self.wb.close()
         self.properties_catalog = {}
@@ -74,12 +86,12 @@ class LogCurvesConverter(object):
                 record['DefinitionOrganisationID_1'] = '|'.join(doa)
                 self.properties_catalog[n_key] = record
 
-    def read_properties(self) -> Worksheet:
+    def __read_pwls_logs_properties(self) -> Tuple[Workbook, Worksheet]:
         print('Reading {}'.format(self.LOGS_XLSX))
         path = os.path.join(os.path.dirname(__file__), self.LOGS_XLSX)
-        self.wb = openpyxl.load_workbook(filename=path, data_only=True)
+        wb = openpyxl.load_workbook(filename=path, data_only=True)
         print('Loaded {}'.format(self.LOGS_XLSX))
-        return self.wb['Curves']
+        return wb, wb['Curves']
 
     def __save_to_workbook(self):
         translate = {
@@ -443,19 +455,7 @@ class MainFamiliesAndFamilies(object):
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveMainFamily']
-            translate = {'Name': 'Name',
-                         'Description': 'Description',
-                         'Code': 'Code',
-                         'Source': 'Publication',
-                         'AliasName_1': 'AliasName_1',
-                         'AliasNameTypeID_1': 'AliasNameTypeID_1',
-                         'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1'
-                         }
-            fixed = {
-                'Authority': 'OSDU, Schlumberger',
-                'Revision': '2021-03-05T12:00:00Z'
-            }
-            ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.main_families)
+            ReferenceDataWorkBook.populate_worksheet(ws, Constants.TRANSLATION, Constants.FIXED, self.main_families)
             try:
                 wb.save(target)
             except PermissionError:
@@ -467,19 +467,7 @@ class MainFamiliesAndFamilies(object):
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveFamily']
-            translate = {'Name': 'Name',
-                         'Description': 'Description',
-                         'Code': 'Code',
-                         'Source': 'Publication',
-                         'AliasName_1': 'AliasName_1',
-                         'AliasNameTypeID_1': 'AliasNameTypeID_1',
-                         'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1'
-                         }
-            fixed = {
-                'Authority': 'OSDU, Schlumberger',
-                'Revision': '2021-03-05T12:00:00Z'
-            }
-            ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.families)
+            ReferenceDataWorkBook.populate_worksheet(ws, Constants.TRANSLATION, Constants.FIXED, self.families)
             try:
                 wb.save(target)
             except PermissionError:
@@ -507,7 +495,8 @@ class MainFamiliesAndFamilies(object):
                 print('Non-Unique family {}'.format(family))
             self.families[family] = fam
 
-    def __look_up_unit_property_and_unit_quantity(self, property_name: str, unit: str) -> Tuple[str, str, str, str, str]:
+    def __look_up_unit_property_and_unit_quantity(self, property_name: str, unit: str) -> \
+            Tuple[str, str, str, str, str]:
         dml_pty = ''
         dml_des = ''
         dml_guid = ''
