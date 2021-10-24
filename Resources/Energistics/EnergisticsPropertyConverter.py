@@ -1,3 +1,4 @@
+import copy
 import os
 import openpyxl
 import json
@@ -555,6 +556,10 @@ class Utility(object):
         code = ':'.join(record_id[:-1].split(':')[2:])
         return urllib.parse.unquote(code)
 
+    @staticmethod
+    def id_from_code(p_type: str, pid: str) -> str:
+        return '{}:reference-data--{}:{}:'.format(EnergisticsPropertyConverter.SRN_NAMESPACE_PREFIX, p_type, pid)
+
 
 class Catalog(object):
     def __init__(self, work_sheet: Worksheet, key: str):
@@ -622,6 +627,8 @@ class MainFamiliesAndFamilies(object):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveMainFamily']
             ReferenceDataWorkBook.populate_worksheet(ws, Constants.TRANSLATION, Constants.FIXED, self.main_families)
+            if ws:
+                return  # don't touch LogCurveMainFamily
             try:
                 wb.save(target)
             except PermissionError:
@@ -629,11 +636,14 @@ class MainFamiliesAndFamilies(object):
 
     def __make_family_workbook(self):
         root = Utility.get_authoring_root()
-        target = os.path.join(root, 'Authoring', 'LogCurveFamily.1.0.0.xlsx')
+        trl = copy.deepcopy(Constants.TRANSLATION)
+        for item in ['PropertyType.Name', 'PropertyType.PropertyTypeID', 'UnitQuantityID']:
+            trl[item] = item
+        target = os.path.join(root, 'Authoring', 'LogCurveFamily.1.1.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveFamily']
-            ReferenceDataWorkBook.populate_worksheet(ws, Constants.TRANSLATION, Constants.FIXED, self.families)
+            ReferenceDataWorkBook.populate_worksheet(ws, trl, Constants.FIXED, self.families)
             try:
                 wb.save(target)
             except PermissionError:
@@ -656,7 +666,14 @@ class MainFamiliesAndFamilies(object):
             if pty == '' and qty == '':
                 return  # give up
             fmt = '{} PropertyType: {} UnitQuantity: {}; Dimension: {}; PropertyTypeID: {}'
-            fam = {'Name': family, 'Description': fmt.format(des, pty, qty, dim, p_guid)}
+            fam = {
+                'Name': family,
+                'Description': fmt.format(des, pty, qty, dim, p_guid),
+                'PropertyType.Name': pty,
+                'UnitQuantityID': qty
+            }
+            if p_guid != '':
+                fam['PropertyType.PropertyTypeID'] = Utility.id_from_code('PropertyType', p_guid)
             if self.families.get(family) is not None:
                 print('Non-Unique family {}'.format(family))
             self.families[family] = fam
