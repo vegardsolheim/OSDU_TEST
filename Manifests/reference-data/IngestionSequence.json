@@ -227,7 +227,7 @@
   {
     "kind": "reference-data--LogCurveType:1.1.0",
     "Key": "LogCurveType.1.1.0",
-    "FileName": "Missing"
+    "FileName": "Manifests/reference-data/LOCAL/LogCurveType.1.1.0.json"
   },
   {
     "kind": "reference-data--LogType:1.0.0",
