@@ -34,7 +34,7 @@
     "Source": "Example Data Source",
     "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
     "Datasets": [
-      "partition-id:dataset--File.GenericImage.TIFF:b856aa77-b4fc-4e76-b482-e056eb765b4e:",
+      "partition-id:dataset--File.Image.TIFF:b856aa77-b4fc-4e76-b482-e056eb765b4e:",
       "partition-id:dataset--File.Image.WorldFile:c4323916-d7bc-4777-9243-98654aba6d78:"
     ],
     "Artefacts": [],
