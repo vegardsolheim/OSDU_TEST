@@ -6447,38 +6447,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:SeismicGeoRefImageWorkProduct",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "SeismicGeoRefImageWorkProduct",
-        "Description": "A WorkProduct associating GeoReferencedImage instances with SeismicTraceData.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product/SeismicGeoRefImageWorkProduct.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product--SeismicGeoRefImageWorkProduct:1.0.0",
-        "GroupType": "work-product",
-        "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:type--Type:WorkProduct",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
