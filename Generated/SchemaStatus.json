@@ -204,7 +204,6 @@
   "osdu:wks:reference-data--WordFormatType:1.0.0": "DEVELOPMENT",
   "osdu:wks:type--Type:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product--GenericWorkProduct:1.0.0": "DEVELOPMENT",
-  "osdu:wks:work-product--SeismicGeoRefImageWorkProduct:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product--WorkProduct:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--Activity:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--DataQuality:1.0.0": "DEVELOPMENT",

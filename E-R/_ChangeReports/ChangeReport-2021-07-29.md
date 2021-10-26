@@ -286,7 +286,6 @@
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
-|&rarr; [`osdu:wks:work-product--SeismicGeoRefImageWorkProduct:1.0.0`](../work-product/SeismicGeoRefImageWorkProduct.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of Changed Schemas
@@ -462,7 +461,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|Changes: Differences: title added to baseline schema; <br />title added to baseline schema|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 17**
+**Number of new Schemas: 16**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -482,4 +481,3 @@
 |&rarr; [`osdu:wks:work-product-component--Image:1.0.0`](../work-product-component/Image.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](../work-product-component/PersistedCollection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../work-product-component/WellboreMarkerSet.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:work-product--SeismicGeoRefImageWorkProduct:1.0.0`](../work-product/SeismicGeoRefImageWorkProduct.1.0.0.md)|**New schema**|DEVELOPMENT|-|

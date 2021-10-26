@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# GenericImage [Status: Pending]
+# GenericImage [Status: Accepted]
 A generic image work-product-component, which associates an image dataset, typically a JPEG, PNG or TIFF file to a master-data or work-product-component item. GenericImage should not be used for geo-referenced images or core images, which have their own dedicated types.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--GenericImage:1.0.0`
 * Governance Authorities: OSDU
@@ -150,7 +150,6 @@ A generic image work-product-component, which associates an image dataset, typic
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
-| Referred to by | [SeismicGeoRefImageWorkProduct.1.0.0](../work-product/SeismicGeoRefImageWorkProduct.1.0.0.md) | Components[] | many (as array) |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

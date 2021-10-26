@@ -124,7 +124,7 @@ class "GeoReferencedImage" <<work-product-component>>
    "SeismicBinGrid" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "SeismicBinGrid" *-- "1" "AbstractBinGrid" : "allOf"
    "GeoReferencedImage" *-- "1" "AbstractBinGrid" : "BinGrid"
-   "GeoReferencedImage" *-- "1" "AbstractSeismicReferenceDatum" : "SeismicReferenceDatum"
+   "GeoReferencedImage" *-- "1" "AbstractSeismicReferenceDatum" : "VerticalReferenceDatum"
    class "master-data/AnyObject" <<master-data>>
    "GeoReferencedImage" --> "1" "master-data/AnyObject" : "AssociatedObjectID"
    class "reference-data/AnyObject" <<reference-data>>
@@ -133,6 +133,7 @@ class "GeoReferencedImage" <<work-product-component>>
    "GeoReferencedImage" --> "1" "work-product-component/AnyObject" : "AssociatedObjectID"
    class "work-product/AnyObject" <<work-product>>
    "GeoReferencedImage" --> "1" "work-product/AnyObject" : "AssociatedObjectID"
+   "GeoReferencedImage" --> "1" "UnitOfMeasure" : "VerticalLevelUOM"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

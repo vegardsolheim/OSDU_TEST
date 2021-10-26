@@ -186,7 +186,6 @@ A representation of the surface positions for each subsurface node in a set of p
 | Referred to by | [Image.1.0.0](Image.1.0.0.md) | BinGridID | one |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [Seismic3DInterpretationSet.1.0.0](../master-data/Seismic3DInterpretationSet.1.0.0.md) | SeismicBinGridID | one |
-| Referred to by | [SeismicGeoRefImageWorkProduct.1.0.0](../work-product/SeismicGeoRefImageWorkProduct.1.0.0.md) | Components[] | many (as array) |
 | Referred to by | [SeismicHorizon.1.0.0](SeismicHorizon.1.0.0.md) | BinGridID | one |
 | Referred to by | [SeismicTraceData.1.0.0](SeismicTraceData.1.0.0.md) | BinGridID | one |
 | Referred to by | [VelocityModeling.1.0.0](VelocityModeling.1.0.0.md) | BinGridID | one |

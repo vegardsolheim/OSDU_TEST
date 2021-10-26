@@ -244,7 +244,6 @@
 * [WellboreTrajectory.1.0.0](work-product-component/WellboreTrajectory.1.0.0.md)
 * [WellboreTrajectory.1.1.0](work-product-component/WellboreTrajectory.1.1.0.md)
 ## "work-product" Schemas
-* [SeismicGeoRefImageWorkProduct.1.0.0](work-product/SeismicGeoRefImageWorkProduct.1.0.0.md)
 * [WorkProduct.1.0.0](work-product/WorkProduct.1.0.0.md)
 ## Supported File Formats
 * [Table of `work-product-component` types with supported bulk file formats](work-product-component/README.md)

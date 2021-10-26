@@ -294,7 +294,6 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |Kind|Cumulative Name|Indexer Hint|Comment|
 |----|----|----|----|
 |&rarr; [osdu:wks:work-product--GenericWorkProduct:1.0.0](manifest/GenericWorkProduct.1.0.0.md)|data.LineageAssertions[]|object (default)|-|
-|&rarr; [osdu:wks:work-product--SeismicGeoRefImageWorkProduct:1.0.0](work-product/SeismicGeoRefImageWorkProduct.1.0.0.md)|data.LineageAssertions[]|object (default)|-|
 |&rarr; [osdu:wks:work-product--WorkProduct:1.0.0](work-product/WorkProduct.1.0.0.md)|data.LineageAssertions[]|object (default)|-|
 
 

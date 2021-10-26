@@ -124,10 +124,10 @@
               "title": "Bin Grid",
               "description": "The embedded bin grid definition describing the mapping from pixel coordinate system to DataCRS ('world coordinates'). BinGrid member properties are only populated if BinGridID is absent. A populated BinGridID overrides any embedded BinGrid values."
             },
-            "SeismicReferenceDatum": {
+            "VerticalReferenceDatum": {
               "$ref": "../abstract/AbstractSeismicReferenceDatum.1.0.0.json",
-              "title": "Seismic Reference Datum",
-              "description": "Seismic Reference Datum for image file."
+              "title": "Vertical Reference Datum",
+              "description": "Vertical or Seismic Reference Datum for image file. Required if VerticalLevel is populated."
             },
             "AssociatedObjectID": {
               "type": "string",
@@ -161,6 +161,24 @@
                   "EntityType": "GeoReferencedImageType"
                 }
               ]
+            },
+            "VerticalLevel": {
+              "type": "number",
+              "title": "Vertical Level",
+              "description": "The vertical position of this GeoReferencedImage. The axis direction is given by the data.VerticalReferenceDatum.VerticalCRSID. Seismic travel times are always downwards positive. Only present if a vertical stacking of images is required, usually absent.",
+              "x-osdu-frame-of-reference": "UOM_via_property:VerticalLevelUOM"
+            },
+            "VerticalLevelUOM": {
+              "type": "string",
+              "title": "Vertical Level UoM",
+              "description": "The unit of measure reference for VerticalLevel: only populated if VerticalLevel is present.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "UnitOfMeasure"
+                }
+              ]
             }
           },
           "title": "IndividualProperties"
@@ -183,7 +201,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-inheriting-from-kind": [
     {
       "name": "WorkProductComponent",
