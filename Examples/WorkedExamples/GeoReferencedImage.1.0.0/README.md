@@ -16,7 +16,46 @@ OSDU classifies references images as
 
 ## HorizontalExactMap
 
-![HorizontalExactMap.png](illustrations/HorizontalExactMap.png)
+The model relationships for a horizontal map are shown in this diagram assuming a JPEG file type:
+
+![Model](illustrations/HorizontalExactMap.png)
+
+### Digital Map Example
+
+For this example we are using a USGS chart from Pennsylvania, which is a public demo dataset available via 
+https://download.osgeo.org/geotiff/samples/usgs/. The thumbnail for the tif image looks like this:
+
+![Thumbnail](illustrations/o41078a1-thumbnail.png)
+
+The [`work-product-component--GeoReferencedImage`](work-product-component/ExactMap.json) record refers to
+1. [`dataset--File.Image.TIFF`](dataset/File.Image.TIFF-Example.json) with actual [image here](https://download.osgeo.org/geotiff/samples/usgs/o41078a1.tif), and
+2. [`dataset--File.Image.WorldFile`](dataset/File.Image.WorldFile-Example.json) referring to content as in [this file](dataset/o41078a1.lgo.txt).
+
+The world file provides the exact context to set up the BinGrid:
+```json
+{
+  "P6TransformationMethod": 1049,
+  "P6BinGridOriginI": 0,
+  "P6BinGridOriginJ": 0,
+  "P6BinGridOriginEasting": 740726.437,
+  "P6BinGridOriginNorthing": 4557390.415,
+  "P6ScaleFactorOfBinGrid": 1.0,
+  "P6BinWidthOnIaxis": 2.4384,
+  "P6BinWidthOnJaxis": 2.4384,
+  "P6MapGridBearingOfBinGridJaxis": 180.0,
+  "P6BinNodeIncrementOnIaxis": 1.0,
+  "P6BinNodeIncrementOnJaxis": 1.0
+}
+```
+
+The CoordinateReferenceSystem definition is given by `PCS = 32617 (WGS 84 / UTM zone 17N)`, with 
+[this matching reference data record](reference-data/EPSG-32617.json). The image size is 5032 pixels in horizontal and 
+6793 pixels in vertical direction. 
+
+With this the AsIngestedCoordinates can be computed and checked against the corner coordinates.  
+The outline on the world map looks like this:
+
+![Outline](illustrations/o41078a1-outline.png)
 
 ### Seismic Time Slice
 
