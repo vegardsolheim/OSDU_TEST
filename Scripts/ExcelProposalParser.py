@@ -227,6 +227,8 @@ class ExcelProposalParser(object):
 
     def __import_all_of_from_sheet(self, prp_dict, pps):
         d = {Constants.TYPE: Constants.OBJECT}
+        if prp_dict.get(Constants.TITLE):
+            d[Constants.TITLE] = prp_dict.get(Constants.TITLE)
         if Constants.ALL_OF not in prp_dict:
             prp_dict[Constants.ALL_OF] = []
         prp_dict[Constants.ALL_OF].append(d)

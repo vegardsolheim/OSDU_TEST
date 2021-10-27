@@ -131,6 +131,7 @@ class ProposalGenerator(object):
                 schema = schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA, dict())
                 if len(schema) == 0:  # try SDU
                     schema = self.generated.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA.title(), dict())
+        default_title = schema.get(Constants.TITLE)
         prp = schema.get(Constants.PROPERTIES)
         if prp is None:
             if 'oneOf' in schema:
@@ -142,8 +143,10 @@ class ProposalGenerator(object):
                 start_idx = self.__scan_properties(ws, one_of, start_idx=start_idx)
         elif not self.__is_extension(schema):
             required = schema.get(Constants.REQUIRED, list())
-            for k, p in prp.items():
+            for n, (k, p) in enumerate(prp.items()):
                 record = self.__make_property_record(k, p, required)
+                # if n == 0 and record[Pgc.REC_TIT] == '' and default_title and len(default_title) > 0:
+                #     record[Pgc.REC_TIT] = default_title  # this is to make sure the object title survives.
                 self.workbook.add_record_to_sheet(ws, record, start_idx)
                 start_idx += 1
         return start_idx
@@ -502,9 +505,14 @@ class ProposalGenerator(object):
 
     @staticmethod
     def __extract_nested_structure_info(schema: dict, name: str, group_type: str, parent_name='') -> dict:
+        # special stunt to recover the title of the first object in any allOf
+        if Constants.ALL_OF in schema and Constants.OBJECT == schema[Constants.ALL_OF][0].get(Constants.TYPE, ''):
+            candidate = schema[Constants.ALL_OF][0].get(Constants.TITLE)
+            if candidate:
+                parent_name = candidate
         return {
             Pgc.HDR_NAM: name,
-            Pgc.HDR_TIT: schema.get(Constants.TITLE, ''),
+            Pgc.HDR_TIT: schema.get(Constants.TITLE, parent_name),
             Pgc.HDR_DSC: schema.get(Constants.DESCRIPTION, ''),
             Pgc.HDR_GTY: group_type,
             Pgc.HDR_VER: '0.0.0' if parent_name == '' else parent_name,
