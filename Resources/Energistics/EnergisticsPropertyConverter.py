@@ -1341,7 +1341,8 @@ class Unit(object):
             prp['Description'] = description
         prp['Code'] = sym
         prp['ID'] = sym
-        prp['UnitQuantityID'] = energistics_unit['dimension']
+        uq_id = self.__get_unit_quantity_id(sym, energistics_unit['dimension'], catalog)
+        prp['UnitQuantityID'] = uq_id
         prp['UnitOfMeasureSymbol'] = sym
         prp['UnitDimensionCode'] = energistics_unit['dimension']
         prp['Name'] = energistics_unit['name']
@@ -1386,6 +1387,23 @@ class Unit(object):
 
     def to_dict(self):
         return self.properties
+
+    @staticmethod
+    def __get_unit_quantity_id(sym: str, dimension: str, catalog: EnergisticsUoMCatalog) -> str:
+        if dimension == 'none':
+            candidates = [
+                uq['name']
+                for uq in catalog.get_quantities()
+                if sym in uq.get('memberUnit', [])
+            ]
+            if len(candidates) == 1:
+                return candidates[0]
+            elif len(candidates) <= 0:
+                print('No UnitQuantity found for non-dimensional unit "{}"'.format(sym))
+            else:
+                print('More than one UnitQuantity found for non-dimensional unit "{}"'.format(sym))
+                return candidates[0]
+        return dimension
 
 
 if __name__ == '__main__':

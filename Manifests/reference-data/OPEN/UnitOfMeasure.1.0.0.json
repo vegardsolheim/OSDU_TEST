@@ -70389,8 +70389,8 @@
         "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"B\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
         "UnitDimensionCode": "none",
         "UnitDimensionName": "non-dimensional",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 1ed9382e."
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:logarithmic%20power%20ratio:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 037fa6b6."
       }
     },
     {
@@ -70446,8 +70446,8 @@
         "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"dAPI\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
         "UnitDimensionCode": "none",
         "UnitDimensionName": "non-dimensional",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 1ed9382e."
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gravity:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 037fa6b6."
       }
     },
     {
@@ -70508,8 +70508,8 @@
         "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"gAPI\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
         "UnitDimensionCode": "none",
         "UnitDimensionName": "non-dimensional",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 1ed9382e."
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gamma%20ray:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 037fa6b6."
       }
     },
     {
@@ -70570,8 +70570,8 @@
         "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"nAPI\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
         "UnitDimensionCode": "none",
         "UnitDimensionName": "non-dimensional",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 1ed9382e."
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20neutron:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 037fa6b6."
       }
     },
     {
@@ -70622,8 +70622,8 @@
         "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"O\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
         "UnitDimensionCode": "none",
         "UnitDimensionName": "non-dimensional",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 1ed9382e."
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:frequency%20interval:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 037fa6b6."
       }
     },
     {
@@ -70661,8 +70661,8 @@
         "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.0001,\"c\":1.0,\"d\":0.0},\"symbol\":\"dB.mW\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
         "UnitDimensionCode": "none",
         "UnitDimensionName": "non-dimensional",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA c1d72417."
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:normalized%20power:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 037fa6b6."
       }
     },
     {
@@ -70700,8 +70700,8 @@
         "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":100000.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"dB.MW\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
         "UnitDimensionCode": "none",
         "UnitDimensionName": "non-dimensional",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA c1d72417."
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:normalized%20power:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 037fa6b6."
       }
     },
     {
@@ -70746,8 +70746,8 @@
         "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.1,\"c\":1.0,\"d\":0.0},\"symbol\":\"dB.W\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
         "UnitDimensionCode": "none",
         "UnitDimensionName": "non-dimensional",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 1ed9382e."
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:normalized%20power:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 037fa6b6."
       }
     },
     {
@@ -70797,8 +70797,8 @@
         "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.1,\"c\":0.3048,\"d\":0.0},\"symbol\":\"dB/ft\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
         "UnitDimensionCode": "none",
         "UnitDimensionName": "non-dimensional",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 1ed9382e."
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:logarithmic%20power%20ratio%20per%20length:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 037fa6b6."
       }
     },
     {
@@ -70848,8 +70848,8 @@
         "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.0001,\"c\":1.0,\"d\":0.0},\"symbol\":\"dB/km\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
         "UnitDimensionCode": "none",
         "UnitDimensionName": "non-dimensional",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 1ed9382e."
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:logarithmic%20power%20ratio%20per%20length:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 037fa6b6."
       }
     },
     {
@@ -70899,8 +70899,8 @@
         "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.1,\"c\":1.0,\"d\":0.0},\"symbol\":\"dB/m\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
         "UnitDimensionCode": "none",
         "UnitDimensionName": "non-dimensional",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 1ed9382e."
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:logarithmic%20power%20ratio%20per%20length:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 037fa6b6."
       }
     },
     {
@@ -70950,8 +70950,8 @@
         "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.1,\"c\":1.0,\"d\":0.0},\"symbol\":\"dB/O\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
         "UnitDimensionCode": "none",
         "UnitDimensionName": "non-dimensional",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 1ed9382e."
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:attenuation%20per%20frequency%20interval:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 037fa6b6."
       }
     },
     {
@@ -70989,8 +70989,8 @@
         "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"B.W\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
         "UnitDimensionCode": "none",
         "UnitDimensionName": "non-dimensional",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA c1d72417."
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:normalized%20power:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 037fa6b6."
       }
     },
     {
@@ -71040,8 +71040,8 @@
         "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"B/m\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
         "UnitDimensionCode": "none",
         "UnitDimensionName": "non-dimensional",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 1ed9382e."
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:logarithmic%20power%20ratio%20per%20length:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 037fa6b6."
       }
     },
     {
@@ -71092,8 +71092,8 @@
         "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"B/O\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
         "UnitDimensionCode": "none",
         "UnitDimensionName": "non-dimensional",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 1ed9382e."
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:attenuation%20per%20frequency%20interval:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 037fa6b6."
       }
     },
     {
@@ -71143,8 +71143,8 @@
         "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"V/B\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
         "UnitDimensionCode": "none",
         "UnitDimensionName": "non-dimensional",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 1ed9382e."
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:potential%20difference%20per%20power%20drop:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 037fa6b6."
       }
     },
     {
@@ -71194,8 +71194,8 @@
         "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":10.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"V/dB\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
         "UnitDimensionCode": "none",
         "UnitDimensionName": "non-dimensional",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 1ed9382e."
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:potential%20difference%20per%20power%20drop:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 037fa6b6."
       }
     },
     {
@@ -71255,8 +71255,8 @@
         "PersistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.1,\"c\":1.0,\"d\":0.0},\"symbol\":\"dB\",\"baseMeasurement\":{\"ancestry\":\"none\",\"type\":\"UM\"},\"type\":\"UAD\"}",
         "UnitDimensionCode": "none",
         "UnitDimensionName": "non-dimensional",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 1ed9382e."
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:logarithmic%20power%20ratio:",
+        "Source": "Workbook Published/UnitOfMeasure.1.0.0.xlsx; commit SHA 037fa6b6."
       }
     }
   ]
