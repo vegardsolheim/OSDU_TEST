@@ -653,27 +653,7 @@ class EnergisticsPropertyConverter(object):
         for k, prp in self.properties_catalog.items():
             qty = prp.get(self.PRIMARY_QTY_CLASS)
             if qty is not None and qty == 'unitless':
-                parent_names = self.__get_ancestries(prp)
-                for p in parent_names:
-                    if p in self.NON_DIM:
-                        prp[self.PRIMARY_QTY_CLASS] = 'non-dimensional'
-                        self.properties_catalog[k][self.DIMENSION] = 'non-dimensional'
-                        self.properties_catalog[k][self.UNIT_QUANTITY] = 'non-dimensional'
-                        break
-                    else:
-                        prp[self.PRIMARY_QTY_CLASS] = 'dimensionless'
-                        self.properties_catalog[k][self.DIMENSION] = 'dimensionless'
-                        self.properties_catalog[k][self.UNIT_QUANTITY] = 'dimensionless'
-
-    def __get_ancestries(self, prp: dict) -> list:
-        result = [prp.get(self.PROPERTY_NAME)]
-        code = ''
-        while code not in ['N/A', 'property']:
-            guid = prp.get(self.PARENT_GUID)
-            prp = self.properties_catalog.get(guid)
-            code = prp.get(self.PROPERTY_NAME)
-            result.append(code)
-        return result
+                self.properties_catalog[k][self.PRIMARY_QTY_CLASS] = 'none'
 
     def __add_aliases(self):
         for key, prp in self.properties_catalog.items():
@@ -709,10 +689,13 @@ class EnergisticsPropertyConverter(object):
         print('Populated {} out of {} records with unit quantity information.'.format(n, all_n))
 
     def __augment_unit_quantity(self, one_property):
+        if one_property.get(self.PRIMARY_QTY_CLASS) == 'unitless':
+            one_property[self.PRIMARY_QTY_CLASS] = 'none'
         qty = self.__unit_quantity_by_name(one_property.get(self.PRIMARY_QTY_CLASS))
-        if qty is None and one_property.get(self.PRIMARY_QTY_CLASS) == 'unitless':
-            self.__fill_qty(one_property, 'unitless')
-            return
+        qtn = self.__unit_quantity_by_name(one_property.get(self.PROPERTY_NAME))
+        if isinstance(qtn, dict) and one_property.get(self.PRIMARY_QTY_CLASS) != one_property.get(self.PROPERTY_NAME):
+            qty = qtn  # the name as quantity often resolves to the correct one, but not always
+
         if qty is not None:
             self.__fill_qty(one_property, qty)
         else:
@@ -726,14 +709,14 @@ class EnergisticsPropertyConverter(object):
             one_property['UnitQuantity'] = qty
             one_property['Dimension'] = qty
         elif isinstance(qty, dict):
-            one_property['UnitQuantity'] = qty['name']
+            one_property['UnitQuantity'] = qty['quantity']
             one_property['Dimension'] = qty['dimension']
 
     def __unit_quantity_by_name(self, name: str):
         result = None
         if name is not None:
             if name == 'property':
-                result = '1'
+                result = 'none'
             else:
                 result = self.uom.look_up.get(name)
                 if result is None:
@@ -856,17 +839,20 @@ class EnergisticsUoM(object):
         self.energistics_uom = Utility.load_json(os.path.join(Constants.ENERGISTICS_ROOT, self.UOM))
         self.look_up = {}
         for dim in self.energistics_uom['uomDictionary']['unitDimensionSet']['unitDimension']:
-            name = dim['dimension']
-            self.look_up[name] = {'name': name, 'dimension': dim['dimension']}
             name = dim['name']
-            self.look_up[name] = {'name': name, 'dimension': dim['dimension']}
+            dm = dim['dimension']
+            qty = dm
+            self.look_up[name] = {'name': name, 'dimension': dm, 'quantity': dm}
+            self.look_up[dm] = {'name': name, 'dimension': dm, 'quantity': dm}
         for qty in self.energistics_uom['uomDictionary']['quantityClassSet']['quantityClass']:
             name = qty['name']
             dm = self.look_up[qty['dimension']]['dimension']
-            self.look_up[name] = {'name': name, 'dimension': dm}
+            self.look_up[name] = {'name': name, 'dimension': dm, 'quantity': name}
             if '(' in name:
                 n = name.replace('(', '').replace(')', '')
-                self.look_up[n] = {'name': name, 'dimension': dm}
+                self.look_up[n] = {'name': name, 'dimension': dm, 'quantity': name}
+            if name != name.lower():  # According to PWLS Usage guide
+                self.look_up[name.lower()] = {'name': name, 'dimension': dm, 'quantity': name}
 
 
 class Catalog(object):
@@ -895,6 +881,8 @@ class Catalog(object):
                 record[self.look_up[cell.column]] = cell.value
 
     def __add_record_to_catalog(self, key, record):
+        if record is None or len(record) == 0:
+            return  # empty, don't bother
         item = CatalogItem(record, key)
         self.catalog_item_records.append(item)
         cs = self.catalog_items.get(item.get_key(), list())
