@@ -1,0 +1,522 @@
+{
+	"unitMappingSet": {
+		"@version": "1.0",
+		"title": "Mapping from \"RP66 V1\" Appendix-F Unit Symbols to \"unit/symbol\" values in the \"Energistics Unit of \n\t\tMeasure Dictionary V1.0\" dictionary.\n\t",
+		"originator": "Energistics",
+		"description": "This document asserts a mapping from one dictionary to another. \n\t\tThe mapping is between items which appear to have the same semantics (i.e., are aliases). \n\t\tAll items in the \"from\" dictionary are listed. \n\t\tFor each \"from\" item, if no \"to\" item is listed then there does not appear to be a direct mapping. \n\t\tThis mapping is provided as an aid to migration and Energistics makes no guarantee of its accuracy. \n\t\tThis data is distributed under the Energistics License Agreement at http://www.energistics.org. \n\t\tUse of this file constitutes agreement with the Energistics License Agreement. \n\t\tCopyright (c) 2014 Energistics. \n\t\tAll rights reserved.\n\t",
+		"unitMap": [
+			{
+				"mapsFrom": "a",
+				"mapsTo": "a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "A",
+				"mapsTo": "A",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "acre",
+				"mapsTo": "acre",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "atm",
+				"mapsTo": "atm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "b",
+				"mapsTo": "b",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "bar",
+				"mapsTo": "bar",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "bbl",
+				"mapsTo": "bbl",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Btu",
+				"mapsTo": "Btu[IT]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "c",
+				"mapsTo": "rev",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "C",
+				"mapsTo": "C",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cal",
+				"mapsTo": "cal[IT]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cd",
+				"mapsTo": "cd",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cm",
+				"mapsTo": "cm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cP",
+				"mapsTo": "cP",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "d",
+				"mapsTo": "d",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "daN",
+				"mapsTo": "daN",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dAPI",
+				"mapsTo": "dAPI",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dB",
+				"mapsTo": "dB",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degC",
+				"mapsTo": "degC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degF",
+				"mapsTo": "degF",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dm",
+				"mapsTo": "dm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "fC",
+				"mapsTo": "fC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft",
+				"mapsTo": "ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "g",
+				"mapsTo": "g",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "gal",
+				"mapsTo": "gal[US]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Gal",
+				"mapsTo": "Gal",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "gAPI",
+				"mapsTo": "gAPI",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "GPa",
+				"mapsTo": "GPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "h",
+				"mapsTo": "h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Hz",
+				"mapsTo": "Hz",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "in",
+				"mapsTo": "in",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "J",
+				"mapsTo": "J",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "K",
+				"mapsTo": "K",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "keV",
+				"mapsTo": "keV",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg",
+				"mapsTo": "kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kgf",
+				"mapsTo": "kgf",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kHz",
+				"mapsTo": "kHz",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "km",
+				"mapsTo": "km",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kPa",
+				"mapsTo": "kPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kV",
+				"mapsTo": "kV",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "L",
+				"mapsTo": "L",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "lbf",
+				"mapsTo": "lbf",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "lbm",
+				"mapsTo": "lbm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m",
+				"mapsTo": "m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mA",
+				"mapsTo": "mA",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mC",
+				"mapsTo": "mC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mD",
+				"mapsTo": "mD",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "MeV",
+				"mapsTo": "MeV",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mg",
+				"mapsTo": "mg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Mg",
+				"mapsTo": "Mg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mGal",
+				"mapsTo": "mGal",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MHz",
+				"mapsTo": "MHz",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "min",
+				"mapsTo": "min",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mL",
+				"mapsTo": "mL",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mm",
+				"mapsTo": "mm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mohm",
+				"mapsTo": "mohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mol",
+				"mapsTo": "mol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MPa",
+				"mapsTo": "MPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Mpsi",
+				"mapsTo": "Mpsi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mS",
+				"mapsTo": "mS",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ms",
+				"mapsTo": "ms",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mT",
+				"mapsTo": "mT",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mV",
+				"mapsTo": "mV",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mW",
+				"mapsTo": "mW",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "N",
+				"mapsTo": "N",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nAPI",
+				"mapsTo": "nAPI",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nC",
+				"mapsTo": "nC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ns",
+				"mapsTo": "ns",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nW",
+				"mapsTo": "nW",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ohm",
+				"mapsTo": "ohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "P",
+				"mapsTo": "P",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Pa",
+				"mapsTo": "Pa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pC",
+				"mapsTo": "pC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pPa",
+				"mapsTo": "pPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ppdk",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "Assume that the old conversion is correct and convert to a supported unit with the same base."
+			},
+			{
+				"mapsFrom": "ppk",
+				"mapsTo": "ppk",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ppm",
+				"mapsTo": "ppm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "psi",
+				"mapsTo": "psi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pu",
+				"mapsTo": "%[vol]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "rad",
+				"mapsTo": "rad",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "S",
+				"mapsTo": "S",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "s",
+				"mapsTo": "s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "sr",
+				"mapsTo": "sr",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "t",
+				"mapsTo": "t",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "T",
+				"mapsTo": "T",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ton",
+				"mapsTo": "ton[US]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uA",
+				"mapsTo": "uA",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uC",
+				"mapsTo": "uC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "um",
+				"mapsTo": "um",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uohm",
+				"mapsTo": "uohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uPa",
+				"mapsTo": "uPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "upsi",
+				"mapsTo": "upsi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "us",
+				"mapsTo": "us",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uV",
+				"mapsTo": "uV",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "V",
+				"mapsTo": "V",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "W",
+				"mapsTo": "W",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Wb",
+				"mapsTo": "Wb",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "D",
+				"mapsTo": "D",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "deg",
+				"mapsTo": "dega",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "eV",
+				"mapsTo": "eV",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Oe",
+				"mapsTo": "Oe",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "cu",
+				"mapsTo": "cu",
+				"state": "identical"
+			}
+		]
+	}
+}
