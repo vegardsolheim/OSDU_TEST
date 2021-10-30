@@ -893,12 +893,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:"
           }
         ],
-        "Description": "Baker Hughes Inteq",
+        "Description": "Baker Hughes Inteq. Company code used by PWLS 3.0 Logs.",
         "Code": "BakerHughesInteq",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64800a36."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA b6bdfb9a."
       }
     },
     {
@@ -939,7 +939,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64800a36."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
       }
     },
     {
@@ -975,7 +975,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64800a36."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
       }
     },
     {
@@ -1006,12 +1006,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:"
           }
         ],
-        "Description": "Schlumberger",
+        "Description": "Schlumberger. Company code used by PWLS 3.0 Logs.",
         "Code": "Schlumberger",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA b6bdfb9a."
       }
     },
     {
@@ -1035,12 +1035,12 @@
       },
       "data": {
         "Name": "Schlumberger:LIS",
-        "Description": "Schlumberger LIS Log Information Standard (1979)",
+        "Description": "Schlumberger LIS Log Information Standard (1979). Company code used by PWLS 3.0 Logs.",
         "Code": "Schlumberger:LIS",
         "AttributionAuthority": "Schlumberger",
         "AttributionPublication": "http://w3.energistics.org/LIS/lis-79.pdf",
         "AttributionRevision": "1986",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64800a36."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA b6bdfb9a."
       }
     },
     {
@@ -1068,7 +1068,7 @@
         "Code": "ISCWSA",
         "AttributionAuthority": "ISCWSA",
         "AttributionPublication": "https://www.iscwsa.net",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64800a36."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
       }
     },
     {
@@ -1097,7 +1097,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64800a36."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
       }
     },
     {
@@ -1121,12 +1121,12 @@
       },
       "data": {
         "Name": "Pason",
-        "Description": "Pason, code used by PWLS 3.0 Logs.",
+        "Description": "Pason. Company code used by PWLS 3.0 Logs.",
         "Code": "Pason",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64800a36."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA b6bdfb9a."
       }
     },
     {
@@ -1150,12 +1150,12 @@
       },
       "data": {
         "Name": "BP",
-        "Description": "BP, code used by PWLS 3.0 Logs.",
+        "Description": "BP. Company code used by PWLS 3.0 Logs.",
         "Code": "BP",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64800a36."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA b6bdfb9a."
       }
     },
     {
@@ -1191,7 +1191,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "Energistics Unit of Measure Dictionary",
         "AttributionRevision": "V1.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64800a36."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
       }
     },
     {
@@ -1227,7 +1227,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "Energistics Unit of Measure Dictionary",
         "AttributionRevision": "V1.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64800a36."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
       }
     },
     {
@@ -1263,7 +1263,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "Energistics Unit of Measure Dictionary",
         "AttributionRevision": "V1.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64800a36."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
       }
     },
     {
@@ -1299,7 +1299,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "Energistics Unit of Measure Dictionary",
         "AttributionRevision": "V1.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64800a36."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
       }
     },
     {
@@ -1335,7 +1335,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "Energistics Unit of Measure Dictionary",
         "AttributionRevision": "V1.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64800a36."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
       }
     },
     {
@@ -1364,7 +1364,7 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://osduforum.org",
         "AttributionRevision": "R3",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64800a36."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
       }
     },
     {
@@ -1393,7 +1393,7 @@
         "AttributionAuthority": "OSDU",
         "AliasNameUniqueValueIndicator": true,
         "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:StandardIdentifier:",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 9c913e55."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -1567,7 +1567,7 @@
         "AttributionAuthority": "OSDU",
         "AliasNameUniqueValueIndicator": false,
         "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:Acronym:",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 9c913e55."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -1601,7 +1601,7 @@
         "Code": "CWLS",
         "AttributionAuthority": "CWLS",
         "AttributionPublication": "https://www.cwls.org",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA ac0571ae."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
       }
     }
   ]

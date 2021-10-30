@@ -27,7 +27,7 @@
         "AttributionAuthority": "OSDU",
         "AliasNameUniqueValueIndicator": true,
         "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:StandardIdentifier:",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 9c913e55."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
       }
     },
     {
@@ -453,7 +453,7 @@
         "AttributionAuthority": "OSDU",
         "AliasNameUniqueValueIndicator": false,
         "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:Acronym:",
-        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA 9c913e55."
+        "Source": "Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b."
       }
     }
   ]
