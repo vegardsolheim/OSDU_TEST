@@ -108,6 +108,7 @@ LIS,DB/F,decibel per foot,AttenuationPerLength,dB/ft,3.28083989501312,0,,,,,PERM
 LIS,DB/M,decibel per meter,AttenuationPerLength,dB/m,1,0,,,,,PERM,,8,,
 LIS,DBF,decibel per foot,AttenuationPerLength,dB/ft,3.28083989501312,0,,,,,PERM,,382,,
 LIS,DBM,decibel milliwatt,NormalizedPower,dB.mW,0.001,0,,,,,PERM,,8,,
+LIS,DBW,decibel watt,NormalizedPower,dB.W,1,0,,,,,PERM,OSDU augmentation the map to Energistics,9999,,
 LIS,DC/F,degree celsius per foot,TemperaturePerLength,degC/ft,3.28083989501312,0,,,,,PERM,,8,,
 LIS,DC/K,degree celsius per kilometer,TemperaturePerLength,degC/km,0.001,0,,,,,PERM,,8,,
 LIS,DC/M,degree celsius per meter,TemperaturePerLength,degC/m,1,0,,,,,PERM,,8,,

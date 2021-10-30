@@ -154,6 +154,7 @@ class UnitQuantityEssence(object):
 class LisSymbolMapBuilder(object):
     EPS = 1e-15
     STANDARD_FORM = 'Standard Form'
+    OVERRIDE_LIST = ['dB', 'dB/m', 'dB.W', 'V/dB']
     REL_PATH = ['EnergisticsMappings', 'OSDU']
     UOM_ID = ':reference-data--UnitOfMeasure:{}:'
     DIM_ID = ':reference-data--UnitQuantity:{}:'
@@ -383,6 +384,9 @@ class LisSymbolMapBuilder(object):
 
     @staticmethod
     def __compare_lis_to_energistics(lis: dict, e_uom: dict) -> bool:
+        if lis.get(LisSymbolMapBuilder.STANDARD_FORM, '') in LisSymbolMapBuilder.OVERRIDE_LIST:  # exception
+            # - the mapping is identical, but base of conversion is different
+            return True
         sc = lis.get('Scale')
         of = lis.get('Offset')
         e_sc, e_of = LisSymbolMapBuilder.__energistics_scale_offset(e_uom)
