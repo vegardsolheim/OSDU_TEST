@@ -58,7 +58,7 @@
 
 The original and smoothed/resampled curve are compared:
 
-![original_smoothed.png](Illustrations/original_and_smoothed.PNG)
+![original_smoothed.png](Illustrations/orig_and_smoothed.PNG)
 
 The smoothed curve is constrained to a misfit of 4 ms.
 
