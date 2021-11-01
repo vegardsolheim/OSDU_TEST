@@ -3582,15 +3582,16 @@
       },
       "data": {
         "Name": "Borehole Image Gamma Array",
-        "Description": "This class is defined by the API, and is used for units of gamma ray log response. PropertyType: API gamma ray UnitQuantity: API gamma ray; Dimension: none; PropertyTypeID: ",
+        "Description": "The intensity of natural gamma-ray radiation emitted from formations containing radioactive elements, such as Potassium, Thorium, and Uranium. Measured according to API specifications. PropertyType: gamma ray UnitQuantity: API gamma ray; Dimension: None; PropertyTypeID: 26c54ec7-76a0-4fae-966a-c3bae13c81e0",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
-          "Name": "API gamma ray"
+          "Name": "gamma ray",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:26c54ec7-76a0-4fae-966a-c3bae13c81e0:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gamma%20ray:",
         "Code": "Borehole Image Gamma Array",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -10404,16 +10405,16 @@
       },
       "data": {
         "Name": "Perforation Anisotropy",
-        "Description": "Measure of the variation of a property based upon the direction in which it is measured. PropertyType: anisotropy UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 9e6136ba-6c16-4b9f-9ccb-41f2a6bc5c73",
+        "Description": "Measure of the variation of a property based upon the direction in which it is measured. PropertyType: anisotropy UnitQuantity: none; Dimension: None; PropertyTypeID: 9e6136ba-6c16-4b9f-9ccb-41f2a6bc5c73",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "anisotropy",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:9e6136ba-6c16-4b9f-9ccb-41f2a6bc5c73:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Perforation Anisotropy",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -12480,15 +12481,16 @@
       },
       "data": {
         "Name": "Core Gamma Ray",
-        "Description": "This class is defined by the API, and is used for units of gamma ray log response. PropertyType: API gamma ray UnitQuantity: API gamma ray; Dimension: none; PropertyTypeID: ",
+        "Description": "The intensity of natural gamma-ray radiation emitted from formations containing radioactive elements, such as Potassium, Thorium, and Uranium. Measured according to API specifications. PropertyType: gamma ray UnitQuantity: API gamma ray; Dimension: None; PropertyTypeID: 26c54ec7-76a0-4fae-966a-c3bae13c81e0",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
-          "Name": "API gamma ray"
+          "Name": "gamma ray",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:26c54ec7-76a0-4fae-966a-c3bae13c81e0:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gamma%20ray:",
         "Code": "Core Gamma Ray",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -20049,16 +20051,16 @@
       },
       "data": {
         "Name": "Condensate Gas Ratio",
-        "Description": "The value of one item divided by the value of another item. PropertyType: ratio UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 47005cc5-bf10-4752-948b-e8a259355ce2",
+        "Description": "The value of one item divided by the value of another item. PropertyType: ratio UnitQuantity: none; Dimension: None; PropertyTypeID: 47005cc5-bf10-4752-948b-e8a259355ce2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "ratio",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:47005cc5-bf10-4752-948b-e8a259355ce2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Condensate Gas Ratio",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -20742,16 +20744,16 @@
       },
       "data": {
         "Name": "Gas Gravity",
-        "Description": "The ratio of the molecular weight of the gas to that of air PropertyType: gas gravity UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 36eb43b3-b766-408e-a0e8-2aa3610f7faf",
+        "Description": "The ratio of the molecular weight of the gas to that of air PropertyType: gas gravity UnitQuantity: none; Dimension: None; PropertyTypeID: 36eb43b3-b766-408e-a0e8-2aa3610f7faf",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "gas gravity",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:36eb43b3-b766-408e-a0e8-2aa3610f7faf:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Gas Gravity",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -20775,16 +20777,16 @@
       },
       "data": {
         "Name": "Gas Hydrogen Index",
-        "Description": "The ratio of the number of hydrogen atoms per unit volume of a material to that number in pure water at 75 degF. Neutron logging response depends mainly on hydrogen index. PropertyType: hydrogen index UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 90a5c098-526d-439e-a947-ad4e4a69b00c",
+        "Description": "The ratio of the number of hydrogen atoms per unit volume of a material to that number in pure water at 75 degF. Neutron logging response depends mainly on hydrogen index. PropertyType: hydrogen index UnitQuantity: none; Dimension: None; PropertyTypeID: 90a5c098-526d-439e-a947-ad4e4a69b00c",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "hydrogen index",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:90a5c098-526d-439e-a947-ad4e4a69b00c:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Gas Hydrogen Index",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -21105,16 +21107,16 @@
       },
       "data": {
         "Name": "Hydrogen Index",
-        "Description": "The ratio of the number of hydrogen atoms per unit volume of a material to that number in pure water at 75 degF. Neutron logging response depends mainly on hydrogen index. PropertyType: hydrogen index UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 90a5c098-526d-439e-a947-ad4e4a69b00c",
+        "Description": "The ratio of the number of hydrogen atoms per unit volume of a material to that number in pure water at 75 degF. Neutron logging response depends mainly on hydrogen index. PropertyType: hydrogen index UnitQuantity: none; Dimension: None; PropertyTypeID: 90a5c098-526d-439e-a947-ad4e4a69b00c",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "hydrogen index",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:90a5c098-526d-439e-a947-ad4e4a69b00c:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Hydrogen Index",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -21203,16 +21205,16 @@
       },
       "data": {
         "Name": "Molecular Mass",
-        "Description": "Ratio of the mass of a molecule of a substance to 1/12 of the mass of a Carbon12 atom; calculated as the sum of the atomic weights of the constituent atoms. PropertyType: molecular weight UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 412c5e26-5116-47cf-b1a4-17c71d2f3e93",
+        "Description": "Ratio of the mass of a molecule of a substance to 1/12 of the mass of a Carbon12 atom; calculated as the sum of the atomic weights of the constituent atoms. PropertyType: molecular weight UnitQuantity: molecular weight; Dimension: None; PropertyTypeID: 412c5e26-5116-47cf-b1a4-17c71d2f3e93",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "molecular weight",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:412c5e26-5116-47cf-b1a4-17c71d2f3e93:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:molecular%20weight:",
         "Code": "Molecular Mass",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -21500,16 +21502,16 @@
       },
       "data": {
         "Name": "Mud Hydrogen Index",
-        "Description": "The ratio of the number of hydrogen atoms per unit volume of a material to that number in pure water at 75 degF. Neutron logging response depends mainly on hydrogen index. PropertyType: hydrogen index UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 90a5c098-526d-439e-a947-ad4e4a69b00c",
+        "Description": "The ratio of the number of hydrogen atoms per unit volume of a material to that number in pure water at 75 degF. Neutron logging response depends mainly on hydrogen index. PropertyType: hydrogen index UnitQuantity: none; Dimension: None; PropertyTypeID: 90a5c098-526d-439e-a947-ad4e4a69b00c",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "hydrogen index",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:90a5c098-526d-439e-a947-ad4e4a69b00c:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Mud Hydrogen Index",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -21927,16 +21929,16 @@
       },
       "data": {
         "Name": "Oil Hydrogen Index",
-        "Description": "The ratio of the number of hydrogen atoms per unit volume of a material to that number in pure water at 75 degF. Neutron logging response depends mainly on hydrogen index. PropertyType: hydrogen index UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 90a5c098-526d-439e-a947-ad4e4a69b00c",
+        "Description": "The ratio of the number of hydrogen atoms per unit volume of a material to that number in pure water at 75 degF. Neutron logging response depends mainly on hydrogen index. PropertyType: hydrogen index UnitQuantity: none; Dimension: None; PropertyTypeID: 90a5c098-526d-439e-a947-ad4e4a69b00c",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "hydrogen index",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:90a5c098-526d-439e-a947-ad4e4a69b00c:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Oil Hydrogen Index",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -22420,16 +22422,16 @@
       },
       "data": {
         "Name": "Specific Gravity",
-        "Description": "The ratio of the density of a substance to the density of some other substance taken as a standard (e.g. water, hydrogen). PropertyType: specific gravity UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: a286a841-0a78-4128-93a2-a9a05d57c7ba",
+        "Description": "The ratio of the density of a substance to the density of some other substance taken as a standard (e.g. water, hydrogen). PropertyType: specific gravity UnitQuantity: none; Dimension: None; PropertyTypeID: a286a841-0a78-4128-93a2-a9a05d57c7ba",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "specific gravity",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a286a841-0a78-4128-93a2-a9a05d57c7ba:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Specific Gravity",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -22585,16 +22587,16 @@
       },
       "data": {
         "Name": "Water Hydrogen Index",
-        "Description": "The ratio of the number of hydrogen atoms per unit volume of a material to that number in pure water at 75 degF. Neutron logging response depends mainly on hydrogen index. PropertyType: hydrogen index UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 90a5c098-526d-439e-a947-ad4e4a69b00c",
+        "Description": "The ratio of the number of hydrogen atoms per unit volume of a material to that number in pure water at 75 degF. Neutron logging response depends mainly on hydrogen index. PropertyType: hydrogen index UnitQuantity: none; Dimension: None; PropertyTypeID: 90a5c098-526d-439e-a947-ad4e4a69b00c",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "hydrogen index",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:90a5c098-526d-439e-a947-ad4e4a69b00c:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Water Hydrogen Index",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -24234,15 +24236,16 @@
       },
       "data": {
         "Name": "Gamma Ray",
-        "Description": "This class is defined by the API, and is used for units of gamma ray log response. PropertyType: API gamma ray UnitQuantity: API gamma ray; Dimension: none; PropertyTypeID: ",
+        "Description": "The intensity of natural gamma-ray radiation emitted from formations containing radioactive elements, such as Potassium, Thorium, and Uranium. Measured according to API specifications. PropertyType: gamma ray UnitQuantity: API gamma ray; Dimension: None; PropertyTypeID: 26c54ec7-76a0-4fae-966a-c3bae13c81e0",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
-          "Name": "API gamma ray"
+          "Name": "gamma ray",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:26c54ec7-76a0-4fae-966a-c3bae13c81e0:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gamma%20ray:",
         "Code": "Gamma Ray",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -24266,15 +24269,16 @@
       },
       "data": {
         "Name": "Gamma Ray Clean",
-        "Description": "This class is defined by the API, and is used for units of gamma ray log response. PropertyType: API gamma ray UnitQuantity: API gamma ray; Dimension: none; PropertyTypeID: ",
+        "Description": "The intensity of natural gamma-ray radiation emitted from formations containing radioactive elements, such as Potassium, Thorium, and Uranium. Measured according to API specifications. PropertyType: gamma ray UnitQuantity: API gamma ray; Dimension: None; PropertyTypeID: 26c54ec7-76a0-4fae-966a-c3bae13c81e0",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
-          "Name": "API gamma ray"
+          "Name": "gamma ray",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:26c54ec7-76a0-4fae-966a-c3bae13c81e0:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gamma%20ray:",
         "Code": "Gamma Ray Clean",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -24298,15 +24302,16 @@
       },
       "data": {
         "Name": "Gamma Ray Cutoff",
-        "Description": "This class is defined by the API, and is used for units of gamma ray log response. PropertyType: API gamma ray UnitQuantity: API gamma ray; Dimension: none; PropertyTypeID: ",
+        "Description": "The intensity of natural gamma-ray radiation emitted from formations containing radioactive elements, such as Potassium, Thorium, and Uranium. Measured according to API specifications. PropertyType: gamma ray UnitQuantity: API gamma ray; Dimension: None; PropertyTypeID: 26c54ec7-76a0-4fae-966a-c3bae13c81e0",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
-          "Name": "API gamma ray"
+          "Name": "gamma ray",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:26c54ec7-76a0-4fae-966a-c3bae13c81e0:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gamma%20ray:",
         "Code": "Gamma Ray Cutoff",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -24363,15 +24368,16 @@
       },
       "data": {
         "Name": "Gamma Ray Minus Uranium",
-        "Description": "This class is defined by the API, and is used for units of gamma ray log response. PropertyType: API gamma ray UnitQuantity: API gamma ray; Dimension: none; PropertyTypeID: ",
+        "Description": "The intensity of natural gamma-ray radiation emitted from formations containing radioactive elements, such as Potassium, Thorium, and Uranium. Measured according to API specifications. PropertyType: gamma ray UnitQuantity: API gamma ray; Dimension: None; PropertyTypeID: 26c54ec7-76a0-4fae-966a-c3bae13c81e0",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
-          "Name": "API gamma ray"
+          "Name": "gamma ray",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:26c54ec7-76a0-4fae-966a-c3bae13c81e0:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gamma%20ray:",
         "Code": "Gamma Ray Minus Uranium",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -24395,15 +24401,16 @@
       },
       "data": {
         "Name": "Gamma Ray Normalized",
-        "Description": "This class is defined by the API, and is used for units of gamma ray log response. PropertyType: API gamma ray UnitQuantity: API gamma ray; Dimension: none; PropertyTypeID: ",
+        "Description": "The intensity of natural gamma-ray radiation emitted from formations containing radioactive elements, such as Potassium, Thorium, and Uranium. Measured according to API specifications. PropertyType: gamma ray UnitQuantity: API gamma ray; Dimension: None; PropertyTypeID: 26c54ec7-76a0-4fae-966a-c3bae13c81e0",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
-          "Name": "API gamma ray"
+          "Name": "gamma ray",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:26c54ec7-76a0-4fae-966a-c3bae13c81e0:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gamma%20ray:",
         "Code": "Gamma Ray Normalized",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -24460,15 +24467,16 @@
       },
       "data": {
         "Name": "Gamma Ray Raw",
-        "Description": "This class is defined by the API, and is used for units of gamma ray log response. PropertyType: API gamma ray UnitQuantity: API gamma ray; Dimension: none; PropertyTypeID: ",
+        "Description": "The intensity of natural gamma-ray radiation emitted from formations containing radioactive elements, such as Potassium, Thorium, and Uranium. Measured according to API specifications. PropertyType: gamma ray UnitQuantity: API gamma ray; Dimension: None; PropertyTypeID: 26c54ec7-76a0-4fae-966a-c3bae13c81e0",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
-          "Name": "API gamma ray"
+          "Name": "gamma ray",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:26c54ec7-76a0-4fae-966a-c3bae13c81e0:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gamma%20ray:",
         "Code": "Gamma Ray Raw",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -24492,15 +24500,16 @@
       },
       "data": {
         "Name": "Gamma Ray Shale",
-        "Description": "This class is defined by the API, and is used for units of gamma ray log response. PropertyType: API gamma ray UnitQuantity: API gamma ray; Dimension: none; PropertyTypeID: ",
+        "Description": "The intensity of natural gamma-ray radiation emitted from formations containing radioactive elements, such as Potassium, Thorium, and Uranium. Measured according to API specifications. PropertyType: gamma ray UnitQuantity: API gamma ray; Dimension: None; PropertyTypeID: 26c54ec7-76a0-4fae-966a-c3bae13c81e0",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
-          "Name": "API gamma ray"
+          "Name": "gamma ray",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:26c54ec7-76a0-4fae-966a-c3bae13c81e0:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gamma%20ray:",
         "Code": "Gamma Ray Shale",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -24524,15 +24533,16 @@
       },
       "data": {
         "Name": "Gamma Ray Squared",
-        "Description": "This class is defined by the API, and is used for units of gamma ray log response. PropertyType: API gamma ray UnitQuantity: API gamma ray; Dimension: none; PropertyTypeID: ",
+        "Description": "The intensity of natural gamma-ray radiation emitted from formations containing radioactive elements, such as Potassium, Thorium, and Uranium. Measured according to API specifications. PropertyType: gamma ray UnitQuantity: API gamma ray; Dimension: None; PropertyTypeID: 26c54ec7-76a0-4fae-966a-c3bae13c81e0",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
-          "Name": "API gamma ray"
+          "Name": "gamma ray",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:26c54ec7-76a0-4fae-966a-c3bae13c81e0:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gamma%20ray:",
         "Code": "Gamma Ray Squared",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -24589,15 +24599,16 @@
       },
       "data": {
         "Name": "Induced Gamma Ray",
-        "Description": "This class is defined by the API, and is used for units of gamma ray log response. PropertyType: API gamma ray UnitQuantity: API gamma ray; Dimension: none; PropertyTypeID: ",
+        "Description": "Intensity of gamma-ray radiation which has been induced, either chemically or by nuclear activation. PropertyType: induced gamma ray UnitQuantity: API gamma ray; Dimension: None; PropertyTypeID: 121fae91-5f97-4fec-82da-dc2e9cea15d4",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
-          "Name": "API gamma ray"
+          "Name": "induced gamma ray",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:121fae91-5f97-4fec-82da-dc2e9cea15d4:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gamma%20ray:",
         "Code": "Induced Gamma Ray",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -27754,16 +27765,16 @@
       },
       "data": {
         "Name": "LNRHOV",
-        "Description": "The extent or range of a property; especially, the maximum departure of a wave from its average value. PropertyType: amplitude UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 43d4382c-4414-4ff1-b68e-754ac5904ca7",
+        "Description": "The extent or range of a property; especially, the maximum departure of a wave from its average value. PropertyType: amplitude UnitQuantity: none; Dimension: None; PropertyTypeID: 43d4382c-4414-4ff1-b68e-754ac5904ca7",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "amplitude",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:43d4382c-4414-4ff1-b68e-754ac5904ca7:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "LNRHOV",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -27787,16 +27798,16 @@
       },
       "data": {
         "Name": "Runsum",
-        "Description": "The extent or range of a property; especially, the maximum departure of a wave from its average value. PropertyType: amplitude UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 43d4382c-4414-4ff1-b68e-754ac5904ca7",
+        "Description": "The extent or range of a property; especially, the maximum departure of a wave from its average value. PropertyType: amplitude UnitQuantity: none; Dimension: None; PropertyTypeID: 43d4382c-4414-4ff1-b68e-754ac5904ca7",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "amplitude",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:43d4382c-4414-4ff1-b68e-754ac5904ca7:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Runsum",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -29732,16 +29743,16 @@
       },
       "data": {
         "Name": "NMR Amplitude Distribution",
-        "Description": "Distribution of nuclear magnetic resonance amplitudes for different values of transverse relaxation time (T2); normally represented as a waveform of amplitude values indexed by T2 components. PropertyType: nmr amplitude distribution UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 4a589727-de2e-4029-962e-6a7480ffac05",
+        "Description": "Distribution of nuclear magnetic resonance amplitudes for different values of transverse relaxation time (T2); normally represented as a waveform of amplitude values indexed by T2 components. PropertyType: nmr amplitude distribution UnitQuantity: none; Dimension: None; PropertyTypeID: 4a589727-de2e-4029-962e-6a7480ffac05",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "nmr amplitude distribution",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a589727-de2e-4029-962e-6a7480ffac05:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "NMR Amplitude Distribution",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -31674,16 +31685,16 @@
       },
       "data": {
         "Name": "Permeability Ratio",
-        "Description": "The ratio of vertical to horizontal permeability in a permeable medium. PropertyType: vert hor permeability ratio UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 8167e84a-8783-4d9d-9b01-a35db463c699",
+        "Description": "The ratio of vertical to horizontal permeability in a permeable medium. PropertyType: vert hor permeability ratio UnitQuantity: none; Dimension: None; PropertyTypeID: 8167e84a-8783-4d9d-9b01-a35db463c699",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "vert hor permeability ratio",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8167e84a-8783-4d9d-9b01-a35db463c699:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Permeability Ratio",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -33979,16 +33990,16 @@
       },
       "data": {
         "Name": "NMR Free Fluids",
-        "Description": "The proportion of the bulk volume of the formation which is occupied by fluids which are free to flow; commonly abbreviated FFI, measured using nuclear magnetic resonance techniques. PropertyType: free fluid index UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: bda91aea-1cab-4eee-b7e7-076e59e6bfdd",
+        "Description": "The proportion of the bulk volume of the formation which is occupied by fluids which are free to flow; commonly abbreviated FFI, measured using nuclear magnetic resonance techniques. PropertyType: free fluid index UnitQuantity: none; Dimension: None; PropertyTypeID: bda91aea-1cab-4eee-b7e7-076e59e6bfdd",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "free fluid index",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:bda91aea-1cab-4eee-b7e7-076e59e6bfdd:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "NMR Free Fluids",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -37637,16 +37648,16 @@
       },
       "data": {
         "Name": "DTS Raw Data",
-        "Description": "A number indicating the number of occurrences of something. PropertyType: count UnitQuantity: non-dimensional; Dimension: None; PropertyTypeID: ee1efc57-1990-4c63-af90-974f186d1644",
+        "Description": "A number indicating the number of occurrences of something. PropertyType: count UnitQuantity: none; Dimension: None; PropertyTypeID: ee1efc57-1990-4c63-af90-974f186d1644",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "count",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:ee1efc57-1990-4c63-af90-974f186d1644:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:non-dimensional:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "DTS Raw Data",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -37967,16 +37978,16 @@
       },
       "data": {
         "Name": "Frequency Band Energy",
-        "Description": "The extent or range of a property; especially, the maximum departure of a wave from its average value. PropertyType: amplitude UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 43d4382c-4414-4ff1-b68e-754ac5904ca7",
+        "Description": "The extent or range of a property; especially, the maximum departure of a wave from its average value. PropertyType: amplitude UnitQuantity: none; Dimension: None; PropertyTypeID: 43d4382c-4414-4ff1-b68e-754ac5904ca7",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "amplitude",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:43d4382c-4414-4ff1-b68e-754ac5904ca7:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Frequency Band Energy",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -38231,16 +38242,16 @@
       },
       "data": {
         "Name": "Heat Capacity",
-        "Description": "The amount of heat required to raise the temperature of a unit volume of a given material by one degree. PropertyType: heat capacity UnitQuantity: specific heat capacity; Dimension: None; PropertyTypeID: cc02a94a-d1cf-40fb-8563-b88c65bb3926",
+        "Description": "The amount of heat required to raise the temperature of a unit volume of a given material by one degree. PropertyType: heat capacity UnitQuantity: heat capacity; Dimension: None; PropertyTypeID: cc02a94a-d1cf-40fb-8563-b88c65bb3926",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "heat capacity",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:cc02a94a-d1cf-40fb-8563-b88c65bb3926:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:specific%20heat%20capacity:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:heat%20capacity:",
         "Code": "Heat Capacity",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -38887,16 +38898,16 @@
       },
       "data": {
         "Name": "n Prime",
-        "Description": "A number which serves as a measure of some characteristic of a process, substance or device. PropertyType: coefficient UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 4fb32a5e-3814-4051-a140-8d62a08e0c17",
+        "Description": "A number which serves as a measure of some characteristic of a process, substance or device. PropertyType: coefficient UnitQuantity: none; Dimension: None; PropertyTypeID: 4fb32a5e-3814-4051-a140-8d62a08e0c17",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "coefficient",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4fb32a5e-3814-4051-a140-8d62a08e0c17:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "n Prime",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -39479,16 +39490,16 @@
       },
       "data": {
         "Name": "Skin Factor",
-        "Description": "The term that accounts for additional pressure drops in the immediate vicinity of a well in well performance calculations. A positive skin indicates damaged conditions, negative indicates stimulated conditions. PropertyType: skin factor UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 3bbd162b-0841-4c86-89f9-386f6f6d1e9b",
+        "Description": "The term that accounts for additional pressure drops in the immediate vicinity of a well in well performance calculations. A positive skin indicates damaged conditions, negative indicates stimulated conditions. PropertyType: skin factor UnitQuantity: none; Dimension: None; PropertyTypeID: 3bbd162b-0841-4c86-89f9-386f6f6d1e9b",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "skin factor",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3bbd162b-0841-4c86-89f9-386f6f6d1e9b:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Skin Factor",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -40793,15 +40804,16 @@
       },
       "data": {
         "Name": "Quality - Gamma Ray",
-        "Description": "This class is defined by the API, and is used for units of gamma ray log response. PropertyType: API gamma ray UnitQuantity: API gamma ray; Dimension: none; PropertyTypeID: ",
+        "Description": "The intensity of natural gamma-ray radiation emitted from formations containing radioactive elements, such as Potassium, Thorium, and Uranium. Measured according to API specifications. PropertyType: gamma ray UnitQuantity: API gamma ray; Dimension: None; PropertyTypeID: 26c54ec7-76a0-4fae-966a-c3bae13c81e0",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
-          "Name": "API gamma ray"
+          "Name": "gamma ray",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:26c54ec7-76a0-4fae-966a-c3bae13c81e0:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gamma%20ray:",
         "Code": "Quality - Gamma Ray",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -42120,16 +42132,16 @@
       },
       "data": {
         "Name": "Uncertainty - Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Uncertainty - Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -42609,15 +42621,16 @@
       },
       "data": {
         "Name": "Uncertainty - Gamma Ray",
-        "Description": "This class is defined by the API, and is used for units of gamma ray log response. PropertyType: API gamma ray UnitQuantity: API gamma ray; Dimension: none; PropertyTypeID: ",
+        "Description": "The intensity of natural gamma-ray radiation emitted from formations containing radioactive elements, such as Potassium, Thorium, and Uranium. Measured according to API specifications. PropertyType: gamma ray UnitQuantity: API gamma ray; Dimension: None; PropertyTypeID: 26c54ec7-76a0-4fae-966a-c3bae13c81e0",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
-          "Name": "API gamma ray"
+          "Name": "gamma ray",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:26c54ec7-76a0-4fae-966a-c3bae13c81e0:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gamma%20ray:",
         "Code": "Uncertainty - Gamma Ray",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -42641,16 +42654,16 @@
       },
       "data": {
         "Name": "Uncertainty - Inelastic Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Uncertainty - Inelastic Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -43034,16 +43047,16 @@
       },
       "data": {
         "Name": "Variance",
-        "Description": "A measure of the width of the probability distribution for a single random variable; the square of standard deviation. PropertyType: variance UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 69adc1a5-4f6f-4185-96c6-f9c8904049ca",
+        "Description": "A measure of the width of the probability distribution for a single random variable; the square of standard deviation. PropertyType: variance UnitQuantity: none; Dimension: None; PropertyTypeID: 69adc1a5-4f6f-4185-96c6-f9c8904049ca",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "variance",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:69adc1a5-4f6f-4185-96c6-f9c8904049ca:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Variance",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -45671,16 +45684,16 @@
       },
       "data": {
         "Name": "Aluminum Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Aluminum Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -45704,16 +45717,16 @@
       },
       "data": {
         "Name": "Arsenic Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Arsenic Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -45737,16 +45750,16 @@
       },
       "data": {
         "Name": "Background Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Background Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -45770,16 +45783,16 @@
       },
       "data": {
         "Name": "Barium Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Barium Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -45803,16 +45816,16 @@
       },
       "data": {
         "Name": "Calcium Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Calcium Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -45836,16 +45849,16 @@
       },
       "data": {
         "Name": "Cesium Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Cesium Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -45869,16 +45882,16 @@
       },
       "data": {
         "Name": "Chlorine Borehole Minus Formation Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Chlorine Borehole Minus Formation Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -45902,16 +45915,16 @@
       },
       "data": {
         "Name": "Chlorine Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Chlorine Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -45935,16 +45948,16 @@
       },
       "data": {
         "Name": "Chromium Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Chromium Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -45968,16 +45981,16 @@
       },
       "data": {
         "Name": "Chromium Nickel Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Chromium Nickel Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46001,16 +46014,16 @@
       },
       "data": {
         "Name": "Cobalt Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Cobalt Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46034,16 +46047,16 @@
       },
       "data": {
         "Name": "Copper Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Copper Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46067,16 +46080,16 @@
       },
       "data": {
         "Name": "Cumulative Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Cumulative Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46100,16 +46113,16 @@
       },
       "data": {
         "Name": "Detector Background Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Detector Background Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46133,16 +46146,16 @@
       },
       "data": {
         "Name": "Gadolinium Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Gadolinium Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46166,16 +46179,16 @@
       },
       "data": {
         "Name": "Gold Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Gold Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46199,16 +46212,16 @@
       },
       "data": {
         "Name": "Hydrogen Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Hydrogen Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46232,16 +46245,16 @@
       },
       "data": {
         "Name": "Hydrogen Formation Minus Borehole Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Hydrogen Formation Minus Borehole Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46265,16 +46278,16 @@
       },
       "data": {
         "Name": "Iridium Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Iridium Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46298,16 +46311,16 @@
       },
       "data": {
         "Name": "Iron Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Iron Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46331,16 +46344,16 @@
       },
       "data": {
         "Name": "Iron Corrected Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Iron Corrected Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46364,16 +46377,16 @@
       },
       "data": {
         "Name": "Iron Uncorrected Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Iron Uncorrected Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46397,16 +46410,16 @@
       },
       "data": {
         "Name": "Lead Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Lead Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46430,16 +46443,16 @@
       },
       "data": {
         "Name": "Magnesium Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Magnesium Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46463,16 +46476,16 @@
       },
       "data": {
         "Name": "Manganese Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Manganese Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46496,16 +46509,16 @@
       },
       "data": {
         "Name": "Mercury Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Mercury Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46529,16 +46542,16 @@
       },
       "data": {
         "Name": "Molybdenum Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Molybdenum Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46562,16 +46575,16 @@
       },
       "data": {
         "Name": "Nickel Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Nickel Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46595,16 +46608,16 @@
       },
       "data": {
         "Name": "Niobium Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Niobium Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46628,16 +46641,16 @@
       },
       "data": {
         "Name": "Nitrogen Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Nitrogen Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46661,16 +46674,16 @@
       },
       "data": {
         "Name": "Osmium Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Osmium Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46694,16 +46707,16 @@
       },
       "data": {
         "Name": "Oxygen Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Oxygen Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46727,16 +46740,16 @@
       },
       "data": {
         "Name": "Phosphorus Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Phosphorus Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46760,16 +46773,16 @@
       },
       "data": {
         "Name": "Platinum Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Platinum Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46793,16 +46806,16 @@
       },
       "data": {
         "Name": "Potassium Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Potassium Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46826,16 +46839,16 @@
       },
       "data": {
         "Name": "Rhodium Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Rhodium Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46859,16 +46872,16 @@
       },
       "data": {
         "Name": "Samarium Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Samarium Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46892,16 +46905,16 @@
       },
       "data": {
         "Name": "Silicon Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Silicon Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46925,16 +46938,16 @@
       },
       "data": {
         "Name": "Silver Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Silver Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46958,16 +46971,16 @@
       },
       "data": {
         "Name": "Sodium Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Sodium Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -46991,16 +47004,16 @@
       },
       "data": {
         "Name": "Strontium Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Strontium Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47024,16 +47037,16 @@
       },
       "data": {
         "Name": "Sulfur Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Sulfur Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47057,16 +47070,16 @@
       },
       "data": {
         "Name": "Sulfur Corrected Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Sulfur Corrected Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47090,16 +47103,16 @@
       },
       "data": {
         "Name": "Sulfur Uncorrected Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Sulfur Uncorrected Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47123,16 +47136,16 @@
       },
       "data": {
         "Name": "Titanium Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Titanium Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47156,16 +47169,16 @@
       },
       "data": {
         "Name": "Tool Background Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Tool Background Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47189,16 +47202,16 @@
       },
       "data": {
         "Name": "Vanadium Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Vanadium Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47222,16 +47235,16 @@
       },
       "data": {
         "Name": "Zinc Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Zinc Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47255,16 +47268,16 @@
       },
       "data": {
         "Name": "Aluminum Inelastic Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Aluminum Inelastic Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47320,16 +47333,16 @@
       },
       "data": {
         "Name": "Barium Inelastic Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Barium Inelastic Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47353,16 +47366,16 @@
       },
       "data": {
         "Name": "Calcium Inelastic Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Calcium Inelastic Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47386,16 +47399,16 @@
       },
       "data": {
         "Name": "Carbon Inelastic Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Carbon Inelastic Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47419,16 +47432,16 @@
       },
       "data": {
         "Name": "Chromium Nickel Inelastic Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Chromium Nickel Inelastic Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47452,16 +47465,16 @@
       },
       "data": {
         "Name": "Density Effect Capture Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Density Effect Capture Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47485,16 +47498,16 @@
       },
       "data": {
         "Name": "Detector Background Inelastic Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Detector Background Inelastic Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47518,16 +47531,16 @@
       },
       "data": {
         "Name": "Iron Inelastic Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Iron Inelastic Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47551,16 +47564,16 @@
       },
       "data": {
         "Name": "Magnesium Inelastic Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Magnesium Inelastic Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47584,16 +47597,16 @@
       },
       "data": {
         "Name": "Oxygen Inelastic Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Oxygen Inelastic Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47617,16 +47630,16 @@
       },
       "data": {
         "Name": "Phosphorus Inelastic Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Phosphorus Inelastic Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47650,16 +47663,16 @@
       },
       "data": {
         "Name": "Potassium Inelastic Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Potassium Inelastic Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47683,16 +47696,16 @@
       },
       "data": {
         "Name": "Silicon Inelastic Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Silicon Inelastic Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47716,16 +47729,16 @@
       },
       "data": {
         "Name": "Sodium Chloride Inelastic Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Sodium Chloride Inelastic Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47749,16 +47762,16 @@
       },
       "data": {
         "Name": "Sulfur Inelastic Corrected Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Sulfur Inelastic Corrected Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47782,16 +47795,16 @@
       },
       "data": {
         "Name": "Sulfur Inelastic Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Sulfur Inelastic Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47815,16 +47828,16 @@
       },
       "data": {
         "Name": "Sulfur Inelastic Uncorrected Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Sulfur Inelastic Uncorrected Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47848,16 +47861,16 @@
       },
       "data": {
         "Name": "Tool Background Difference",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Tool Background Difference",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -47881,16 +47894,16 @@
       },
       "data": {
         "Name": "Tool Background Inelastic Relative Yield",
-        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
+        "Description": "The fractional contribution of an element to the total; in induced gamma-ray spectroscopy, it is the fraction of the counts in the measured spectrum due to a given element. PropertyType: elemental yield UnitQuantity: none; Dimension: None; PropertyTypeID: 316a1076-3e8e-4289-823b-48d0387333f2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "elemental yield",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:316a1076-3e8e-4289-823b-48d0387333f2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Tool Background Inelastic Relative Yield",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -50851,16 +50864,16 @@
       },
       "data": {
         "Name": "Net To Gross",
-        "Description": "The value of one item divided by the value of another item. PropertyType: ratio UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 47005cc5-bf10-4752-948b-e8a259355ce2",
+        "Description": "The value of one item divided by the value of another item. PropertyType: ratio UnitQuantity: none; Dimension: None; PropertyTypeID: 47005cc5-bf10-4752-948b-e8a259355ce2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "ratio",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:47005cc5-bf10-4752-948b-e8a259355ce2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Net To Gross",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -58855,15 +58868,16 @@
       },
       "data": {
         "Name": "Neutron Count Rate",
-        "Description": "Derived via unit from UnitQuantity. PropertyType: API neutron UnitQuantity: API neutron; Dimension: none; PropertyTypeID: ",
+        "Description": "The Neutron calibration measurement determined using the API test pit. This quantity is associated with the natural formation hydrogen concentration. PropertyType: api neutron UnitQuantity: API neutron; Dimension: None; PropertyTypeID: 0b80063d-f281-431e-9422-ffbafeb1a81f",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
-          "Name": "API neutron"
+          "Name": "api neutron",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0b80063d-f281-431e-9422-ffbafeb1a81f:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20neutron:",
         "Code": "Neutron Count Rate",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -61744,16 +61758,16 @@
       },
       "data": {
         "Name": "Stretch",
-        "Description": "The value of one item divided by the value of another item. PropertyType: ratio UnitQuantity: dimensionless; Dimension: None; PropertyTypeID: 47005cc5-bf10-4752-948b-e8a259355ce2",
+        "Description": "The value of one item divided by the value of another item. PropertyType: ratio UnitQuantity: none; Dimension: None; PropertyTypeID: 47005cc5-bf10-4752-948b-e8a259355ce2",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "ratio",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:47005cc5-bf10-4752-948b-e8a259355ce2:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "Stretch",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
@@ -63980,16 +63994,16 @@
       },
       "data": {
         "Name": "Oil Volume Per Area",
-        "Description": "Describes the volume per area. E.g. the quantity of hydrocarbons generated in an area PropertyType: volume per area UnitQuantity: length; Dimension: None; PropertyTypeID: 7727dab1-b252-43b2-bf6f-c3fbfd9a3d43",
+        "Description": "Describes the volume per area. E.g. the quantity of hydrocarbons generated in an area PropertyType: volume per area UnitQuantity: volume per area; Dimension: None; PropertyTypeID: 7727dab1-b252-43b2-bf6f-c3fbfd9a3d43",
         "AttributionAuthority": "OSDU, Schlumberger",
         "AttributionRevision": "2021-03-05T12:00:00+00:00",
         "PropertyType": {
           "Name": "volume per area",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7727dab1-b252-43b2-bf6f-c3fbfd9a3d43:"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20area:",
         "Code": "Oil Volume Per Area",
-        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA dc44ae71."
+        "Source": "Workbook Authoring/LogCurveFamily.1.1.0.xlsx; commit SHA f7cb6461."
       }
     },
     {
