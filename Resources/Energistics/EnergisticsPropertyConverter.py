@@ -58,6 +58,15 @@ class Utility(object):
         words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text)
         return words.title()
 
+    @staticmethod
+    def get_code_from_id(record_id: str) -> str:
+        code = ':'.join(record_id[:-1].split(':')[2:])
+        return urllib.parse.unquote(code)
+
+    @staticmethod
+    def id_from_code(p_type: str, pid: str) -> str:
+        return '{}:reference-data--{}:{}:'.format(EnergisticsPropertyConverter.SRN_NAMESPACE_PREFIX, p_type, pid)
+
 
 class Constants(object):
     PARTITION = '{{NAMESPACE}}'
@@ -82,6 +91,11 @@ class Constants(object):
                      }
     SUCCESS = 'Reference value workbook {} was created successfully.'
     XLS_ERROR = 'Error: no permission to write {} - file opened in Excel?'
+    FIXED = {'Authority': 'OSDU, Schlumberger',
+             'Revision': '2021-03-05T12:00:00+00:00'}
+    DATA = 'data'
+    REFERENCE_DATA = 'ReferenceData'
+    WARN = 'Error: no permission to write {} - file opened in Excel?'
 
     @staticmethod
     def create_id(fmt: str, codes: list):
@@ -515,20 +529,6 @@ class LisSymbolMapBuilder(object):
                 print(Constants.XLS_ERROR.format(xls_path))
 
 
-class Constants(object):
-    TRANSLATION = {'Name': 'Name',
-                   'Description': 'Description',
-                   'Code': 'Code',
-                   'Source': 'Publication',
-                   'AliasName_1': 'AliasName_1',
-                   'AliasNameTypeID_1': 'AliasNameTypeID_1',
-                   'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1'}
-    FIXED = {'Authority': 'OSDU, Schlumberger',
-             'Revision': '2021-03-05T12:00:00+00:00'}
-    DATA = 'data'
-    REFERENCE_DATA = 'ReferenceData'
-
-
 class LogCurvesConverter(object):
     LOGS_XLSX = 'PWLS v3.0 Logs.xlsx'
     PROPERTY_KEY = 'UniqueKey'
@@ -554,6 +554,7 @@ class LogCurvesConverter(object):
     def __init__(self):
         self.property_type_lookup = PublishedPropertyType()
         self.company_lookup = PublishedStandardsOrganisation()
+        self.unit_quantity_look_up = UnitQuantityFromManifest().unit_quantities
         self.wb, self.ws_property = self.__read_pwls_logs_properties()
         self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
         if self.wb:
@@ -563,8 +564,8 @@ class LogCurvesConverter(object):
         self.__save_to_workbook()
 
     def __augment_catalog(self):
-        er_cnt = 0
-        wr_cnt = 0
+        pt_cnt = 0
+        uq_cnt = 0
         al_cnt = 0
         for key, curve in self.properties.catalog_items.items():
             if key is None:
@@ -594,18 +595,23 @@ class LogCurvesConverter(object):
                     parts.append('PropertyTypeName: {}'.format(pn))
                 uq = in_record.get(self.UNIT_QUANTITY)
                 if uq:
+                    uq = 'none' if uq == 'unitless' else uq.lower()  # some are capitalised
                     parts.append('UnitQuantity: {}'.format(uq))
+                    uq_id = self.unit_quantity_look_up.get(uq)
+                    if uq_id:
+                        record[self.UNIT_QUANTITY_ID] = uq_id
+                    else:
+                        uq_cnt += 1
+                        print(n_key + ' ' + '; '.join(parts))
                 if uq and pn:
-                    pt, warning = self.property_type_lookup.look_up(uq.lower(), pn.lower(), n_key)
-                    if len(warning) > 0:
-                        wr_cnt += 1
-                        parts.append(warning)
-                        if 'Error:' in warning:
-                            er_cnt += 1
+                    pt = self.property_type_lookup.look_up(uq.lower(), pn.lower(), n_key)
                     if pt:
                         pid = pt.get(PublishedPropertyType.RECORD_ID) + ':'
                         record[self.PROPERTY_TYPE_NAME] = pn
                         record[self.PROPERTY_TYPE_ID] = pid
+                    else:
+                        pt_cnt += 1
+                        print(n_key + ' ' + '; '.join(parts))
                 the_key = str(n_key).strip()
 
                 record[self.NAME] = the_key
@@ -624,7 +630,10 @@ class LogCurvesConverter(object):
                 record['AliasNameTypeID_1'] = '|'.join(ata)
                 record['DefinitionOrganisationID_1'] = '|'.join(doa)
                 self.properties_catalog[n_key] = record
-        print('Summary {} of {} have UnitQuantity/PropertyType problems, {} errors.'.format(wr_cnt, al_cnt, er_cnt))
+        print('Summary {} of {} have UnitQuantity unassigned, {} of {} have unassigned PropertyType.'.format(uq_cnt,
+                                                                                                             al_cnt,
+                                                                                                             pt_cnt,
+                                                                                                             al_cnt))
 
     def __read_pwls_logs_properties(self) -> Tuple[Workbook, Worksheet]:
         print('Reading {}'.format(self.LOGS_XLSX))
@@ -647,7 +656,7 @@ class LogCurvesConverter(object):
             'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1',
         }
         root = Utility.get_repo_root()
-        target = os.path.join(root, 'Published', 'LogCurveType.1.0.0.xlsx')
+        target = os.path.join(root, 'Authoring', 'LogCurveType.1.1.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveType']
@@ -875,6 +884,8 @@ class UnitQuantityFromManifest(object):
             uq_code = uq.get(Constants.DATA, dict()).get('Code')
             if uq_id and uq_code:
                 self.unit_quantities[uq_code] = uq_id
+                if uq_code != uq_code.lower():
+                    self.unit_quantities[uq_code.lower()] = uq_id
                 if '(' in uq_code:
                     c = uq_code.replace('(', '').replace(')', '')
                     self.unit_quantities[c] = uq_id
@@ -907,7 +918,7 @@ class EnergisticsUoM(object):
 
 class PublishedStandardsOrganisation(object):
     def __init__(self):
-        root = Utility.get_authoring_root()
+        root = Utility.get_repo_root()
         m_path = os.path.join(root, 'Manifests', 'reference-data', 'OPEN', 'StandardsOrganisation.1.0.0.json')
         manifest = Utility.load_json(m_path)
         self.c_look_up = {}
@@ -937,126 +948,38 @@ class PublishedPropertyType(object):
     RECORD_ID = 'RecordID'
     UNIT_QUANTITY = 'UnitQuantity'
     PROPERTY_TYPE = 'PropertyType'
-    WARNING = 'Warning: Curve {}: {}'
 
     def __init__(self):
-        root = Utility.get_authoring_root()
+        root = Utility.get_repo_root()
         m_path = os.path.join(root, 'Manifests', 'reference-data', 'OPEN', 'PropertyType.1.0.0.json')
         manifest = Utility.load_json(m_path)
         self.unit_quantity_property = {}
-        count = 0
         for record in manifest.get(Constants.REFERENCE_DATA, []):
             data = record.get(Constants.DATA, {})
             uq = Utility.get_code_from_id(data.get('UnitQuantityID', ''))
-            prc = data.get('Code', '')
-            if len(uq) > 0 and len(prc) > 0:
-                key = self.KEY_FMT.format(uq, prc)
-                if key in self.unit_quantity_property:
-                    parent = Utility.get_code_from_id(data.get('ParentPropertyTypeID', ''))
-                    print('Non-unique key :{} (parent: {})'.format(key, parent))
-                    count += 1
-                else:
-                    self.unit_quantity_property[key] = {
-                        self.UNIT_QUANTITY: uq,
-                        self.PROPERTY_TYPE: prc,
-                        self.RECORD_ID: record.get('id')
-                    }
+            pc = data.get('Code', '')
+            if len(uq) > 0 and len(pc) > 0:
+                content = {
+                    self.UNIT_QUANTITY: uq,
+                    self.PROPERTY_TYPE: pc,
+                    self.RECORD_ID: record.get('id')
+                }
+                for key in [uq, pc]:
+                    earlier = self.unit_quantity_property.get(key, [])
+                    earlier.append(content)
+                    self.unit_quantity_property[key] = earlier
             else:
-                print('Problematic {}|{}'.format(uq, prc))
-        print('Number of duplicates: {}'.format(count))
+                print('Problematic {}|{}'.format(uq, pc))
 
-    def look_up(self, uq: str, pn: str, curve: str) -> Tuple[Union[dict, None], str]:
-        o_key = self.KEY_FMT.format(uq, pn)
-        unit_quantity_name = uq if uq != 'unitless' else 'dimensionless'
-        property_name = uq if pn == 'none' else pn
-        key = self.KEY_FMT.format(unit_quantity_name, property_name)
-        warning = ''
-        if key not in self.unit_quantity_property:
-            if property_name == 'none':
-                n_key = self.KEY_FMT.format(unit_quantity_name, unit_quantity_name)  # try to find the base property
-                if n_key in self.unit_quantity_property:
-                    return self.unit_quantity_property[n_key], warning
-                property_name = unit_quantity_name  # try nevertheless
-            candidates = self.__scan_for_candidates(unit_quantity_name, property_name)
-            if unit_quantity_name == 'dimensionless':
-                priorities = [self.PROPERTY_TYPE, self.UNIT_QUANTITY]
-                compare_to = [property_name, unit_quantity_name]
-            else:
-                priorities = [self.UNIT_QUANTITY, self.PROPERTY_TYPE]
-                compare_to = [unit_quantity_name, property_name]
-            for i, priority in enumerate(priorities):
-                for item in candidates:
-                    if item[priority] == compare_to[i]:
-                        warn = self.__warning(priority, o_key, item)
-                        return item, warn
-            warning = 'Error: nothing found for {}|{}'.format(unit_quantity_name, property_name)
-        return self.unit_quantity_property.get(key), warning
+    def look_up(self, uq: str, pn: str, curve: str) -> Union[dict, None]:
+        candidates = self.unit_quantity_property.get(pn, [])
+        for candidate in candidates:
+            if candidate.get(self.UNIT_QUANTITY, '') == uq:
+                return candidate
+        if candidates:
+            return candidates[0]
+        return None
 
-    def __scan_for_candidates(self, uq: str, pn: str) -> list:
-        uqp_s = uq.split(' ')
-        pnp_s = pn.split(' ')
-        candidates = [
-            item
-            for item in self.unit_quantity_property.values()
-            if item.get(self.UNIT_QUANTITY) == uq
-               or item.get(self.PROPERTY_TYPE) == pn
-        ]
-        weighted_candidate = {}
-        for i, item in enumerate(candidates):
-            n = 0
-            a = 0
-            for uqp in uqp_s:
-                a += 1
-                if uqp in item.get(self.UNIT_QUANTITY):
-                    n += 1
-            for pnp in pnp_s:
-                a += 1
-                if pnp in item.get(self.PROPERTY_TYPE):
-                    n += 1
-            weight = n / a
-            key = '{:1.6f}-{:05d}'.format(weight, len(candidates) - i)
-            weighted_candidate[key] = item
-        return [
-            weighted_candidate[k]
-            for k in reversed(list(weighted_candidate.keys()))
-        ]
-
-    @staticmethod
-    def __warning(priority: str, key: str, item: dict) -> str:
-        fmt = 'Warning: No exact UnitQuantity|PropertyType match; priority: {}; defined as {} but related to {}|{}'
-        return fmt.format(priority, key,
-                          item.get(PublishedPropertyType.UNIT_QUANTITY),
-                          item.get(PublishedPropertyType.PROPERTY_TYPE))
-
-
-class Utility(object):
-    def __init__(self):
-        pass  # nothing to do here
-
-    @staticmethod
-    def load_json(path):
-        """Load a JSON file given as path"""
-        try:
-            with open(path, "r", encoding='utf-8') as text_file:
-                j_obj = json.load(text_file)
-            return j_obj
-        except json.decoder.JSONDecodeError as err:
-            print('Error loading JSON {}: {}.'.format(path, str(err)))
-            exit(-1)
-
-    @staticmethod
-    def get_authoring_root() -> str:
-        file_path = os.path.abspath(__file__)
-        return os.path.dirname(os.path.dirname(os.path.dirname(file_path)))
-
-    @staticmethod
-    def get_code_from_id(record_id: str) -> str:
-        code = ':'.join(record_id[:-1].split(':')[2:])
-        return urllib.parse.unquote(code)
-
-    @staticmethod
-    def id_from_code(p_type: str, pid: str) -> str:
-        return '{}:reference-data--{}:{}:'.format(EnergisticsPropertyConverter.SRN_NAMESPACE_PREFIX, p_type, pid)
 
 class Catalog(object):
     def __init__(self, work_sheet: Worksheet, key: str):
@@ -1125,7 +1048,7 @@ class MainFamiliesAndFamilies(object):
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveMainFamily']
-            ReferenceDataWorkBook.populate_worksheet(ws, Constants.TRANSLATION, Constants.FIXED, self.main_families)
+            ReferenceDataWorkBook.populate_worksheet(ws, Constants.STD_TRANSLATE, Constants.FIXED, self.main_families)
             if ws:
                 return  # don't touch LogCurveMainFamily
             try:
@@ -1135,9 +1058,10 @@ class MainFamiliesAndFamilies(object):
                 print(EnergisticsPropertyConverter.WARN.format(target))
 
     def __make_family_workbook(self):
-        root = Utility.get_authoring_root()
-        trl = copy.deepcopy(Constants.TRANSLATION)
-        for item in ['PropertyType.Name', 'PropertyType.PropertyTypeID', 'UnitQuantityID']:
+        root = Utility.get_repo_root()
+        trl = copy.deepcopy(Constants.STD_TRANSLATE)
+        for item in [LogCurvesConverter.PROPERTY_TYPE_NAME, LogCurvesConverter.PROPERTY_TYPE_ID,
+                     LogCurvesConverter.UNIT_QUANTITY_ID]:
             trl[item] = item
         target = os.path.join(root, 'Authoring', 'LogCurveFamily.1.1.0.xlsx')
         if os.path.exists(target):
@@ -1170,11 +1094,11 @@ class MainFamiliesAndFamilies(object):
             fam = {
                 'Name': family,
                 'Description': fmt.format(des, pty, qty, dim, p_guid),
-                'PropertyType.Name': pty,
-                'UnitQuantityID': qty
+                LogCurvesConverter.PROPERTY_TYPE_NAME: pty,
+                LogCurvesConverter.UNIT_QUANTITY_ID: qty
             }
             if p_guid != '':
-                fam['PropertyType.PropertyTypeID'] = Utility.id_from_code('PropertyType', p_guid)
+                fam[LogCurvesConverter.PROPERTY_TYPE_ID] = Utility.id_from_code('PropertyType', p_guid)
             if self.families.get(family) is not None:
                 print('Non-Unique family {}'.format(family))
             self.families[family] = fam
