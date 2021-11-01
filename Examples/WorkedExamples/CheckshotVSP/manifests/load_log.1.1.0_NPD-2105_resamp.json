@@ -24,6 +24,10 @@
       {
         "id": "surrogate-key:wpc-1",
         "kind": "osdu:wks:work-product-component--WellLog:1.1.0",
+             "tags": {
+        "Searchkey": "time-depth curve"
+        },
+
         "meta": [
           {
             "kind": "Unit",
@@ -38,7 +42,18 @@
               "Curves[].TopDepth",
               "Curves[].BaseDepth"
             ]
+          },
+           {
+            "kind": "Unit",
+            "name": "s",
+            "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"s\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}"
+,
+            "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:s:",
+            "propertyNames": [
+              "Curves[].resamp_OWT"
+            ]
           }
+
         ],
         "data": {
           "ResourceSecurityClassification": "osdu:reference-data--ResourceSecurityClassification:RESTRICTED:",
@@ -46,7 +61,7 @@
             "surrogate-key:file-1"
           ],
           "Name": "checkshot_resamp_15_0_19_SR.data.csv",
-          "Description": "Sampled and smoothed checkshots",
+          "Description": "Time Depth curve from reampled and smoothed checkshots",
           "WellboreID": "osdu:master-data--Wellbore:NPD-2105:",
           "WellLogTypeID": "osdu:reference-data--LogType:Raw:",
           "TopMeasuredDepth": 0.0,
@@ -70,12 +85,16 @@
               "CurveID": "OWT",
               "IsProcessed": true,
               "TopDepth": 0.0,
-              "BaseDepth": 2905.0,
-              "DepthUnit": "osdu:reference-data--UnitOfMeasure:m:",
-              "CurveUnit": "osdu:reference-data--UnitOfMeasure:ms:",
+              "BaseDepth": 3064.5,
+              "DepthUnit": "partition-id:reference-data--UnitOfMeasure:m:",
+              "CurveUnit": "partition-id:reference-data--UnitOfMeasure:ms:",
               "Mnemonic": "OWT",
-              "LogCurveTypeID": "osdu:reference-data--LogCurveType:OWT:"
+              "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:STIM",
+              "LogCurveMainFamilyID": "partition-id:reference-data--LogCurveMainFamily:Geophysics:",
+              "LogCurveFamilyID": "partition-id:reference-data--LogCurveFamily:SeismicOneWayTime",
+              "NumberofColumns": 1
             }
+
           ],
           "ReferenceCurveID": "TVD",
           "SamplingInterval": 20.0,
