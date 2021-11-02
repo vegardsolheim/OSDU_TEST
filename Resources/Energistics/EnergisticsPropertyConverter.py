@@ -599,14 +599,14 @@ class LogCurvesConverter(object):
                     parts.append('UnitQuantity: {}'.format(uq))
                     uq_id = self.unit_quantity_look_up.get(uq)
                     if uq_id:
-                        record[self.UNIT_QUANTITY_ID] = uq_id
+                        record[self.UNIT_QUANTITY_ID] = uq_id + ':'  # relationship
                     else:
                         uq_cnt += 1
                         print(n_key + ' ' + '; '.join(parts))
                 if uq and pn:
                     pt = self.property_type_lookup.look_up(uq.lower(), pn.lower(), n_key)
                     if pt:
-                        pid = pt.get(PublishedPropertyType.RECORD_ID) + ':'
+                        pid = pt.get(PublishedPropertyType.RECORD_ID) + ':'  # relationship
                         record[self.PROPERTY_TYPE_NAME] = pn
                         record[self.PROPERTY_TYPE_ID] = pid
                     else:
