@@ -24,15 +24,14 @@
       {
         "id": "surrogate-key:wpc-1",
         "kind": "osdu:wks:work-product-component--WellLog:1.1.0",
-         "tags": {
-        "Searchkey": "time-depth"
+        "tags": {
+          "Searchkey": "time-depth"
         },
-
         "meta": [
           {
             "kind": "Unit",
-             "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+            "name": "m",
+            "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
             "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
             "propertyNames": [
               "TopMeasuredDepth",
@@ -46,8 +45,7 @@
           {
             "kind": "Unit",
             "name": "s",
-            "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"s\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}"
-,
+            "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"s\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
             "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:s:",
             "propertyNames": [
               "Curves[].OWT"
@@ -88,10 +86,10 @@
               "DepthUnit": "partition-id:reference-data--UnitOfMeasure:m:",
               "CurveUnit": "partition-id:reference-data--UnitOfMeasure:ms:",
               "Mnemonic": "OWT",
-              "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:STIM",
+              "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:STIM:",
               "LogCurveMainFamilyID": "partition-id:reference-data--LogCurveMainFamily:Geophysics:",
-              "LogCurveFamilyID": "partition-id:reference-data--LogCurveFamily:SeismicOneWayTime",
-              "NumberofColumns": 1
+              "LogCurveFamilyID": "partition-id:reference-data--LogCurveFamily:SeismicOneWayTime:",
+              "NumberOfColumns": 1
             }
           ],
           "ReferenceCurveID": "TVD",
