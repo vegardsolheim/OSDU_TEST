@@ -25,6 +25,7 @@ class Constants(object):
     PUBLISHED = 'Published'
     MANIFESTS = 'Manifests'
     RESOURCES = 'Resources'
+    COMPARE_TO_AREA = 'CompareToArea'
     ROOT = os.path.abspath(os.path.dirname(__file__))
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'  # the schema version of the Manifest
     REFERENCE_DATA = 'ReferenceData'
@@ -1006,7 +1007,7 @@ class ManifestGenerator(object):
     @staticmethod
     def __find_manifest(search: str) -> list:
         found = []
-        path = os.path.dirname(os.path.abspath(__file__))
+        path = os.path.join(Constants.ROOT, Constants.MANIFESTS)
         search_for = os.path.basename(search)
         search_for = search_for.rsplit(ManifestGenerator.XLSX_EXTENSION, 1)[0] + Constants.JSON
         for root, dirs, files in os.walk(path):
