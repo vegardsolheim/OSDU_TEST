@@ -29,11 +29,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Volume of the hydrostatic column for which only the aqueous phase is mobile. Typically below the Pc(hydrocarbon-water)=0 free fluid surface.",
         "Code": "Aquifer",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2",
-        "Source": "Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f."
+        "Source": "Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA 111b4daf."
       }
     },
     {
@@ -64,11 +65,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Volume of the hydrostatic column for which only the gaseous phase is mobile. Typically above the Pc(gas-oil)=0 free fluid surface.",
         "Code": "GasCap",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2",
-        "Source": "Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f."
+        "Source": "Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA 111b4daf."
       }
     },
     {
@@ -99,11 +101,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Volume of the hydrostatic column for which only the oleic and aqueous phases may be mobile. Typically below the gas-oil Pc=0 free fluid surface.Pc(gas-oil)=0 free fluid surface.",
         "Code": "OilColumn",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2",
-        "Source": "Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f."
+        "Source": "Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA 111b4daf."
       }
     },
     {
@@ -134,11 +137,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Impermeable volume that provides the seal for a hydrostatic fluid column.",
         "Code": "Seal",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2",
-        "Source": "Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA b679877f."
+        "Source": "Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA 111b4daf."
       }
     }
   ]

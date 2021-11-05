@@ -243,10 +243,10 @@
       },
       "data": {
         "Name": "Non-Sealed Surface Framework",
-        "Description": "An organization of surfacic representations which all together correspond to a sealed representation of a structural model",
+        "Description": "An organization of surfacic representations which all together correspond to a non-sealed representation of a structural model (not topographically fully consistent)",
         "Code": "NonSealedSurfaceFramework",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda."
+        "Source": "Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA eb53c0f5."
       }
     },
     {
@@ -270,10 +270,10 @@
       },
       "data": {
         "Name": "Sealed Surface Framework",
-        "Description": "An organization of surfacic representations which all together correspond to a non sealed representation of a structural model",
+        "Description": "An organization of surfacic representations which all together correspond to a  sealed representation of a structural model",
         "Code": "SealedSurfaceFramework",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda."
+        "Source": "Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA eb53c0f5."
       }
     },
     {

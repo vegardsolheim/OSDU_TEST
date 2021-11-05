@@ -237,10 +237,10 @@
       },
       "data": {
         "Name": "Deposition Line",
-        "Description": "Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection.",
+        "Description": "Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection where a deposition stops",
         "Code": "DepositionLine",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee."
+        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA 85ae43d8."
       }
     },
     {
@@ -264,10 +264,10 @@
       },
       "data": {
         "Name": "Erosion Line",
-        "Description": "Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection.",
+        "Description": "Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection where an erosion stops",
         "Code": "ErosionLine",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee."
+        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA 85ae43d8."
       }
     },
     {

@@ -2975,7 +2975,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:IntervalType",
+      "id": "{{NAMESPACE}}:type--Type:IsolatedIntervalType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -2994,11 +2994,11 @@
         ]
       },
       "data": {
-        "Name": "IntervalType",
-        "Description": "A classification of IntervalType",
+        "Name": "IsolatedIntervalType",
+        "Description": "A classification of the IsolatedInterval, which can be \"OpenHole\" or \"CasedHole\".",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/IntervalType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--IntervalType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/IsolatedIntervalType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--IsolatedIntervalType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [

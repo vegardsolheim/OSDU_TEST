@@ -255,9 +255,9 @@
     "FileName": "Manifests/reference-data/LOCAL/InterpretationType.1.0.0.json"
   },
   {
-    "kind": "reference-data--IntervalType:1.0.0",
-    "Key": "IntervalType.1.0.0",
-    "FileName": "Missing"
+    "kind": "reference-data--IsolatedIntervalType:1.0.0",
+    "Key": "IsolatedIntervalType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/IsolatedIntervalType.1.0.0.json"
   },
   {
     "kind": "reference-data--KDirectionType:1.0.0",

@@ -22,8 +22,9 @@
       },
       "data": {
         "Name": "Flooding",
+        "Description": "separates overlying younger strata with deep-water facies from underlying older strata with shallow-water facies.",
         "Code": "Flooding",
-        "Source": "Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f."
+        "Source": "Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 3ee47569."
       }
     },
     {
@@ -47,8 +48,9 @@
       },
       "data": {
         "Name": "Ravinement",
+        "Description": "diachronous subaqueous erosional surface resulting from nearshore marine and shoreline erosion associated with a sea-level rise",
         "Code": "Ravinement",
-        "Source": "Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f."
+        "Source": "Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 3ee47569."
       }
     },
     {
@@ -72,8 +74,9 @@
       },
       "data": {
         "Name": "Maximum Flooding",
+        "Description": "marks the transition from a transgression to a regression",
         "Code": "MaximumFlooding",
-        "Source": "Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f."
+        "Source": "Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 3ee47569."
       }
     },
     {
@@ -97,8 +100,9 @@
       },
       "data": {
         "Name": "Transgressive",
+        "Description": "first major flooding surface following the lowstand systems tract",
         "Code": "Transgressive",
-        "Source": "Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f."
+        "Source": "Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 3ee47569."
       }
     }
   ]

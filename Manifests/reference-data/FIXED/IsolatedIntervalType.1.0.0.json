@@ -25,7 +25,7 @@
         "Description": "The interval is open to the reservoir.",
         "Code": "OpenHole",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/IsolatedIntervalType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/IsolatedIntervalType.1.0.0.xlsx; commit SHA a3c5a221."
       }
     },
     {
@@ -52,7 +52,7 @@
         "Description": "The interval is cased, i.e., behind casing and cement. Reservoir contact is established at perforations.",
         "Code": "CasedHole",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/IsolatedIntervalType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/IsolatedIntervalType.1.0.0.xlsx; commit SHA a3c5a221."
       }
     }
   ]

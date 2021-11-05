@@ -49,10 +49,10 @@
       },
       "data": {
         "Name": "Double Table Lookup",
-        "Description": "A Double lookup table, used to associated key value pairs",
+        "Description": "A Double lookup table, used to associate key value pairs",
         "Code": "DoubleTableLookup",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PropertyTableLookupType.1.0.0.xlsx; commit SHA dac613a6."
+        "Source": "Workbook Authoring/PropertyTableLookupType.1.0.0.xlsx; commit SHA f1439bd4."
       }
     }
   ]
