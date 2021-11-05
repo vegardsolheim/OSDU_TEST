@@ -14,6 +14,7 @@ from Scripts.IndexerHintsReport import IndexerHintsReport
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
 from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
+from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 
 
 class ErAnalyzer(object):
@@ -82,6 +83,7 @@ class ErAnalyzer(object):
                 dependencies = self.entity_dependencies.get(entity, None)
                 Report(entity, dependencies, workbook_reader, self.generate_review_proposal, self.suppressed_items)
         IndexerHintsReport.save(Report.ENTITY_TYPE_TO_MD)
+        VirtualPropertiesReport.save(Report.ENTITY_TYPE_TO_MD)
         Report.create_e_r_readme()
 
     @staticmethod

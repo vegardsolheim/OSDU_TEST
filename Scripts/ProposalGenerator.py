@@ -13,6 +13,7 @@ from Scripts.OsduProposalTemplate import OsduProposalTemplate
 from Scripts.ProposalConstants import ProposalConstants as Pc
 from Scripts.ProposalGeneratorConstants import ProposalGeneratorConstants as Pgc
 from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelationships
+from Scripts.VirtualProperties import VirtualProperties
 
 
 class ProposalGenerator(object):
@@ -52,10 +53,11 @@ class ProposalGenerator(object):
         self.workbook = None
         self.workbook_path = None
         self.generated = None
-        self.hdr_lookup = dict()
-        self.rec_lookup = dict()
+        self.virtual_properties = None
+        self.hdr_lookup = {}
+        self.rec_lookup = {}
         self.wb = None
-        self.sheets = dict()
+        self.sheets = {}
         self.nested_sheet_template = None
         self.sem_version = arguments.v
         self.no_override = arguments.update_no_override  # only used with __update_proposal
@@ -119,6 +121,7 @@ class ProposalGenerator(object):
         self.workbook = OsduProposalTemplate(wb_path)
         self.entity_prp = self.__extract_entity_properties()
         self.__setup_main_sheet()
+        self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         self.workbook.save()
 
     def __scan_properties(self, ws: WS, schema=None, start_idx=0):
@@ -128,6 +131,7 @@ class ProposalGenerator(object):
                 schema = schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA, dict())
                 if len(schema) == 0:  # try SDU
                     schema = self.generated.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA.title(), dict())
+        default_title = schema.get(Constants.TITLE)
         prp = schema.get(Constants.PROPERTIES)
         if prp is None:
             if 'oneOf' in schema:
@@ -139,8 +143,10 @@ class ProposalGenerator(object):
                 start_idx = self.__scan_properties(ws, one_of, start_idx=start_idx)
         elif not self.__is_extension(schema):
             required = schema.get(Constants.REQUIRED, list())
-            for k, p in prp.items():
+            for n, (k, p) in enumerate(prp.items()):
                 record = self.__make_property_record(k, p, required)
+                # if n == 0 and record[Pgc.REC_TIT] == '' and default_title and len(default_title) > 0:
+                #     record[Pgc.REC_TIT] = default_title  # this is to make sure the object title survives.
                 self.workbook.add_record_to_sheet(ws, record, start_idx)
                 start_idx += 1
         return start_idx
@@ -167,8 +173,7 @@ class ProposalGenerator(object):
         return result
 
     def __make_property_record(self, name: str, prp: dict, required: list) -> dict:
-        result = dict()
-        result[Pgc.REC_NAM] = name
+        result = {Pgc.REC_NAM: name}
         if 'oneOf' in prp:
             Logger.error_abort('Error: Proposals do not support "oneOf" JSON keywords. '
                                'Please edit JSON in Authoring manually.')
@@ -203,16 +208,16 @@ class ProposalGenerator(object):
         if relations is None:  # this is not a relationship, pattern needs to be merged with example
             pattern = prp.get(Constants.PATTERN)
             default = prp.get(Constants.DEFAULT)
-            ex = dict()
+            ex = {}
             if pattern is not None:
                 ex[Constants.PATTERN] = pattern
             if default is not None:
                 ex[Constants.DEFAULT] = default
-            if len(ex) > 0:
+            if ex:
                 if example != '':
                     ex[Constants.EXAMPLE] = example
                 example = ex
-        if isinstance(example, dict) or isinstance(example, list):
+        if isinstance(example, (dict, list)):
             example = json.dumps(example)
         return example
 
@@ -229,10 +234,7 @@ class ProposalGenerator(object):
 
     @staticmethod
     def __set_flags(name: str, required: list, prp: dict, result: dict):
-        if name in required:
-            result[Pgc.REC_IRQ] = 'Y'
-        else:
-            result[Pgc.REC_IRQ] = 'N'
+        result[Pgc.REC_IRQ] = 'Y' if name in required else 'N'
         indexing_hint = prp.get(Constants.OSDU_INDEXING_TAG)
         if indexing_hint is None:
             result[Pgc.REC_IDX] = 'Y'  # default is Yes
@@ -266,10 +268,7 @@ class ProposalGenerator(object):
 
     def __set_up_nested_sheet(self, result: dict, item: dict, sheet_name: str, prp_name: str, group_type: str,
                               array=True):
-        if array:
-            name = self.__singularise(sheet_name)
-        else:
-            name = sheet_name
+        name = self.__singularise(sheet_name) if array else sheet_name
         result[Pgc.REC_RFO] = name
         result[Pgc.REC_RGT] = group_type
         info = self.__extract_nested_structure_info(item, name, group_type, prp_name)
@@ -320,16 +319,16 @@ class ProposalGenerator(object):
     def __make_relationship(prp: dict, result: dict):
         relations = prp.get(Constants.OSDU_RELATIONSHIP)
         if relations is not None:
-            grp = list()
-            ent = list()
+            grp = []
+            ent = []
             for rel in relations:
                 if Constants.GROUP_TYPE_LABEL in rel:
                     grp.append(rel[Constants.GROUP_TYPE_LABEL])
                 if Constants.ENTITY_TYPE_LABEL in rel:
                     ent.append(rel[Constants.ENTITY_TYPE_LABEL])
-            if len(ent) == 0:  # for totally open relationships
+            if not ent:  # for totally open relationships
                 ent.append('*')
-            if len(grp) == 0:  # for totally open relationships
+            if not grp:  # for totally open relationships
                 grp.append('*')
             result[Pgc.REC_RFO] = '|'.join(ent)
             result[Pgc.REC_RGT] = '|'.join(grp)
@@ -393,12 +392,14 @@ class ProposalGenerator(object):
                 fn.replace(Constants.EXCEL_EXTENSION, '')))
         version = '.'.join(parts[-3:])  # with xlsx extension
         en = fn.replace('.' + version, '')  # strip version
-        result = dict()
-        result[Pgc.HDR_VER] = version
-        result[Pgc.HDR_NAM] = en
-        result[Pgc.HDR_TIT] = en
-        result[Pgc.HDR_DSC] = 'Enter a meaningful description for {}.'.format(en)
-        result[Pgc.HDR_GTY] = group_type
+        result = {
+            Pgc.HDR_VER: version,
+            Pgc.HDR_NAM: en,
+            Pgc.HDR_TIT: en,
+            Pgc.HDR_DSC: 'Enter a meaningful description for {}.'.format(en),
+            Pgc.HDR_GTY: group_type,
+        }
+
         if group_type == 'reference-data':
             result[Pgc.HDR_GOV] = 'Local'
             result[Pgc.HDR_AUT] = 'SomeAuthority'
@@ -408,7 +409,7 @@ class ProposalGenerator(object):
         return result
 
     def __extract_entity_properties(self) -> dict:
-        result = dict()
+        result = {}
         default_kind = 'ns:wks:<Group Type>--NoObjectName:NoVersion'
         kind = self.generated.get(Constants.X_SCHEMA_SOURCE, default_kind)
         side_car = self.generated.get(Constants.X_SIDE_CAR)
@@ -430,20 +431,44 @@ class ProposalGenerator(object):
             self.__set_master_sub_type(result, side_car)
         elif result[Pgc.HDR_GTY] == 'work-product-component':
             self.__set_wpc_sub_type(result, side_car)
+        self.__set_virtual_property_defaults(result)
         return result
+
+    def __set_virtual_property_defaults(self, result: dict):
+        vp = self.generated.get(Constants.OSDU_VIRTUAL_PROPERTIES, {})
+        if len(vp) == 0:
+            priorities = None
+            group_type = result[Pgc.HDR_GTY]
+            if group_type == Constants.MASTER_DATA_FACILITY:
+                priorities = [{Constants.PATH: 'data.FacilityName'}]
+            elif group_type == Constants.MASTER_DATA_PROJECT:
+                priorities = [{Constants.PATH: 'data.ProjectName'}]
+            if priorities:
+                vp[Constants.VIRTUAL_DEFAULT_NAME] = \
+                    Constants.create_virtual_property_structure(Constants.STRING, priorities)
+            priorities = None
+            if group_type.startswith('master-data'):
+                priorities = [{Constants.PATH: 'data.SpatialLocation'}]
+            elif group_type.startswith(Constants.WPC_GROUP_TYPE):
+                priorities = [{Constants.PATH: 'data.SpatialArea'},
+                              {Constants.PATH: 'data.SpatialPoint'}]
+            if priorities:
+                vp[Constants.VIRTUAL_DEFAULT_LOCATION] = \
+                    Constants.create_virtual_property_structure(Constants.OBJECT, priorities)
+        self.virtual_properties = VirtualProperties(vp)
 
     def __set_master_sub_type(self, result: dict, side_car: Union[list, None]):
         if side_car is not None:
-            result[Pgc.HDR_GTY] = 'master-data/SideCar'
+            result[Pgc.HDR_GTY] = Constants.MASTER_DATA_SIDE_CAR
         else:
             prp = self.generated.get(Constants.PROPERTIES,
                                      dict()).get(Constants.SYS_DATA, dict()).get(Constants.ALL_OF, dict())
             for one in prp:
                 d_ref = one.get(Constants.D_REF, '')
                 if 'AbstractProject' in d_ref:
-                    result[Pgc.HDR_GTY] = 'master-data/Project'
+                    result[Pgc.HDR_GTY] = Constants.MASTER_DATA_PROJECT
                 elif 'AbstractFacility' in d_ref:
-                    result[Pgc.HDR_GTY] = 'master-data/Facility'
+                    result[Pgc.HDR_GTY] = Constants.MASTER_DATA_FACILITY
 
     @staticmethod
     def __set_wpc_sub_type(result: dict, side_car: Union[list, None]):
@@ -453,10 +478,7 @@ class ProposalGenerator(object):
             result[Pgc.HDR_GTY] = 'work-product-component'
 
     def __get_sem_version_number(self, kind: str) -> str:
-        if self.sem_version is not None:
-            sm = self.sem_version
-        else:
-            sm = kind.split(':')[-1]
+        sm = self.sem_version if self.sem_version is not None else kind.split(':')[-1]
         parts = sm.split('.')
         if len(parts) == 3:
             for v in parts:
@@ -483,18 +505,22 @@ class ProposalGenerator(object):
 
     @staticmethod
     def __extract_nested_structure_info(schema: dict, name: str, group_type: str, parent_name='') -> dict:
-        result = dict()
-        result[Pgc.HDR_NAM] = name
-        result[Pgc.HDR_TIT] = schema.get(Constants.TITLE, '')
-        result[Pgc.HDR_DSC] = schema.get(Constants.DESCRIPTION, '')
-        result[Pgc.HDR_GTY] = group_type
-        if parent_name == '':
-            result[Pgc.HDR_VER] = '0.0.0'
-        else:
-            result[Pgc.HDR_VER] = parent_name
-        return result
+        # special stunt to recover the title of the first object in any allOf
+        if Constants.ALL_OF in schema and Constants.OBJECT == schema[Constants.ALL_OF][0].get(Constants.TYPE, ''):
+            candidate = schema[Constants.ALL_OF][0].get(Constants.TITLE)
+            if candidate:
+                parent_name = candidate
+        return {
+            Pgc.HDR_NAM: name,
+            Pgc.HDR_TIT: schema.get(Constants.TITLE, parent_name),
+            Pgc.HDR_DSC: schema.get(Constants.DESCRIPTION, ''),
+            Pgc.HDR_GTY: group_type,
+            Pgc.HDR_VER: '0.0.0' if parent_name == '' else parent_name,
+        }
 
     def __update_proposal(self, source: str):
+        if not source:
+            exit('Error: no proposal to update.')
         fn = os.path.splitext(os.path.basename(source))[0]
         self.sem_version = '.'.join(fn.split('.')[-3:])
         self.workbook_path = source.replace(Constants.EXCEL_EXTENSION, '.upd' + Constants.EXCEL_EXTENSION)
@@ -523,12 +549,8 @@ class ProposalGenerator(object):
 
     def __copy_sheet_values(self, sheet: openpyxl.workbook.workbook.Worksheet, headers: dict, properties: list,
                             override: bool):
-        start_idx = 0
-        for row in properties:
-            record = dict()
-            for col in Pc.HDR_PRP:
-                if col in headers and col in row:
-                    record[col] = row[col]
+        for start_idx, row in enumerate(properties):
+            record = {col: row[col] for col in Pc.HDR_PRP if col in headers and col in row}
             for col in Pc.HDR_REVIEW:
                 if col in headers and col in row:
                     record[col] = row[col]
@@ -538,13 +560,12 @@ class ProposalGenerator(object):
                     if isinstance(k, int):
                         self.workbook.override_cell(sheet, start_idx, k, v)
                         print('Override: {}: {}'.format(headers[k], v))
-            start_idx += 1
         self.workbook.set_auto_filters_and_add_empty_records()
 
     @staticmethod
     def __extract_header_properties_from_sheet(sheet: openpyxl.workbook.workbook.Worksheet) -> dict:
-        result = dict()
-        headers = dict()
+        result = {}
+        headers = {}
         for row in sheet.iter_rows():
             row_no = row[0].row
             if row_no == Pc.HDR_OBJ_ROW:
@@ -559,17 +580,16 @@ class ProposalGenerator(object):
                     if col is not None:
                         if col not in result:
                             result[col] = cell.value
-                        else:
-                            if result[col] != cell.value:
-                                print('Overridden value?')
+                        elif result[col] != cell.value:
+                            print('Overridden value?')
             else:
                 return result
         return result
 
     def __extract_properties_from_sheet(self, sheet: openpyxl.workbook.workbook.Worksheet) -> Tuple[dict, list, bool]:
         override = False
-        rows = list()
-        headers = dict()
+        rows = []
+        headers = {}
         for row in sheet.iter_rows():
             row_no = row[0].row
             if row_no == Pc.HDR_PRP_ROW:
@@ -579,23 +599,22 @@ class ProposalGenerator(object):
                         if cell.value not in headers:
                             headers[cell.value] = cell.column
             elif row_no > Pc.HDR_PRP_ROW:
-                result = dict()
+                result = {}
                 for cell in row:
                     col = headers.get(cell.column)
                     if col is not None and cell.value is not None:
                         if col not in result:
                             result[col] = cell.value
-                        else:
-                            if result[col] != cell.value:
-                                result[cell.column] = cell.value
-                                override = True
-                                if self.no_override:
-                                    action = 'Overrides removed'
-                                else:
-                                    action = 'Overrides kept and highlighted.'
-                                Logger.log_error_or_warning(
-                                    'Warning: final values were overridden: {} -> {}. '
-                                    'Action: {}'.format(result[col], cell.value, action))
-                if len(result) > 0:
+                        elif result[col] != cell.value:
+                            result[cell.column] = cell.value
+                            override = True
+                            if self.no_override:
+                                action = 'Overrides removed'
+                            else:
+                                action = 'Overrides kept and highlighted.'
+                            Logger.log_error_or_warning(
+                                'Warning: final values were overridden: {} -> {}. '
+                                'Action: {}'.format(result[col], cell.value, action))
+                if result:
                     rows.append(result)
         return headers, rows, override

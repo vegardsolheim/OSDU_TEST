@@ -15,6 +15,7 @@ from Scripts.ChangeReport import ChangeReport
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 from Scripts.IndexerHintsReport import IndexerHintsReport
+from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
 from Scripts.ProposalInventory import ProposalInventory
 
@@ -71,8 +72,12 @@ class Report(object):
         self.current_structure = entity
         self.kind = schema.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:None:0.0.0')
         cumulative_name = ' '
+        self.spatial_priority = self.__get_default_priority(schema, Constants.VIRTUAL_DEFAULT_LOCATION)
+        self.name_priority = self.__get_default_priority(schema, Constants.VIRTUAL_DEFAULT_NAME)
+        self.spatial_priority_actual = {}
         self.definitions = schema.get('definitions')
         self.__process_schema(schema, cumulative_name, all_properties, ' ')
+        VirtualPropertiesReport.finalize(self.kind)
         if self.__need_review_proposal():
             self.__process_schema_proposal(schema, cumulative_name, entity)
             proposal_path = self.md_path + '.csv'
@@ -83,6 +88,20 @@ class Report(object):
                     for item in value:
                         text_file.write('\t'.join(item) + '\n')
         self.__create_report(entity, schema, all_properties, path)
+
+    @staticmethod
+    def __get_default_priority(schema, what: str) -> list:
+        try:
+            array = schema.get(Constants.OSDU_VIRTUAL_PROPERTIES, {}).get(what, {}).get(
+                Constants.VIRTUAL_PRIORITY, [])
+            result = [
+                element.get(Constants.PATH)
+                for element in array
+                if Constants.PATH in element
+            ]
+        except AttributeError:
+            result = []
+        return result
 
     def __create_report(self, entity, schema, all_properties, path):
         md_path = Utility.make_md_path(path)
@@ -324,6 +343,7 @@ class Report(object):
     def __process_schema(self, schema, cumulative_name, all_properties, parent_type, parent_schema=None, required=None):
         if isinstance(schema, dict):
             self.__record_indexer_hints(cumulative_name, parent_schema)
+            self.__record_virtual_property(cumulative_name, schema)
             self.__add_object_description(schema, cumulative_name, all_properties, parent_type, parent_schema, required)
             if Constants.PROPERTIES in schema:
                 self.__process_schema_properties(all_properties, cumulative_name, parent_type, schema)
@@ -373,6 +393,22 @@ class Report(object):
                 if 'Manifest' in self.entity:
                     comments.append('Not persisted, thus not indexed')
                 IndexerHintsReport.add_indexer_hint(self.kind, cumulative_name, hint, ', '.join(comments))
+
+    def __record_virtual_property(self, cumulative_name: str, schema):
+        if isinstance(schema, dict) and Constants.ABSTRACT_SPATIAL_LOCATION in schema.get(Constants.D_REF, ''):
+            idx = len(self.spatial_priority_actual)
+            comment = 'Not in list'
+            if isinstance(self.spatial_priority, list) and cumulative_name in self.spatial_priority:
+                idx = self.spatial_priority.index(cumulative_name)
+                comment = 'Spatial priority as per schema'
+            if idx in self.spatial_priority_actual:
+                comment += ' conflict with ' + self.spatial_priority_actual[idx]
+            self.spatial_priority_actual[idx] = {'name': cumulative_name, 'comment': comment}
+            VirtualPropertiesReport.add_virtual_location(self.kind, cumulative_name,
+                                                         self.spatial_priority_actual,
+                                                         self.spatial_priority)
+        elif cumulative_name in self.name_priority:
+            VirtualPropertiesReport.add_virtual_name(self.kind, cumulative_name, self.name_priority)
 
     def __watch_deprecation(self, cumulative_name, schema):
         description = schema.get(Constants.DESCRIPTION, '')
@@ -748,7 +784,7 @@ class Report(object):
         overview_path = Constants.get_overview_readme_path()
         ref = pathlib.Path(os.path.relpath(overview_path, dir_path)).as_posix()
         lines.append(' ')
-        lines.append('[Back to Overview README]({}) --- [Back to TOC](#TOC)'.format(ref))
+        lines.append('[Back to Overview README]({}) --- {}'.format(ref, Constants.BACK_TO_TOC))
         lines.append(' ')
 
     @staticmethod
@@ -858,7 +894,8 @@ class Report(object):
         path = Constants.get_overview_readme_path()
         dir_path = os.path.dirname(path)
         e_r = os.path.basename(dir_path)
-        lines = ['### Table of Contents', ' ', '[[_TOC_]]', ' ', '# List of Documented Entities', ' ']
+        lines = [Constants.TOC_ANCHOR, '### Table of Contents', ' ', '[[_TOC_]]', ' ', '# List of Documented Entities',
+                 ' ']
         group = ''
         for file in sorted(files):
             if Report.__skip_it(file, e_r):  # Constants.PROPOSAL_TEMPLATE.split('.')[0] in file:
@@ -872,18 +909,25 @@ class Report(object):
                     lines.append('## "{}" Schemas'.format(new_group))
                     group = new_group
                 lines.append(fmt.format(entity, ref))
-        lines.append('## Supported File Formats')
+        lines.append('# Other Reports')
+        lines.append('### Supported File Formats')
         ref = pathlib.Path(os.path.relpath(SupportedFormatsReport.SUPPORTED_FORMATS_REPORT_PATH, dir_path)).as_posix()
         lines.append(fmt.format('Table of `work-product-component` types with supported bulk file formats',
                                 ref))
-        lines.append('## Indexer Hints Summary')
+        lines.append('### Indexer Hints Summary')
         ref = pathlib.Path(os.path.relpath(IndexerHintsReport.path(), dir_path)).as_posix()
-        lines.append(fmt.format('Table of schemas with arrays of objects and hints for the indexer',
+        lines.append(fmt.format('Table of schemas with arrays of objects and hints for the indexer.',
                                 ref))
-        lines.append('## Changes compared to Community Mirror Site')
+        lines.append('### Summary of Virtual Properties')
+        ref = pathlib.Path(os.path.relpath(VirtualPropertiesReport.path(), dir_path)).as_posix()
+        lines.append(fmt.format('Table of schemas and their selected default map location priority and default name.',
+                                ref))
+
+        lines.append('### Changes compared to Community Mirror Site')
         ref = pathlib.Path(os.path.relpath(ChangeReport.get_change_report_path(), dir_path)).as_posix()
         lines.append(fmt.format('Table of changes/additions of objects',
                                 ref))
+        lines.extend(['', Constants.BACK_TO_TOC])
 
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding='utf-8') as text_file:

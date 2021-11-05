@@ -1,3 +1,4 @@
+<a name="TOC"></a>
 ### Table of Contents
  
 [[_TOC_]]
@@ -235,9 +236,14 @@
 * [WellboreTrajectory.1.1.0](work-product-component/WellboreTrajectory.1.1.0.md)
 ## "work-product" Schemas
 * [WorkProduct.1.0.0](work-product/WorkProduct.1.0.0.md)
-## Supported File Formats
+# Other Reports
+### Supported File Formats
 * [Table of `work-product-component` types with supported bulk file formats](work-product-component/README.md)
-## Indexer Hints Summary
-* [Table of schemas with arrays of objects and hints for the indexer](IndexerHintsReport.md)
-## Changes compared to Community Mirror Site
+### Indexer Hints Summary
+* [Table of schemas with arrays of objects and hints for the indexer.](IndexerHintsReport.md)
+### Summary of Virtual Properties
+* [Table of schemas and their selected default map location priority and default name.](VirtualPropertiesReport.md)
+### Changes compared to Community Mirror Site
 * [Table of changes/additions of objects](ChangeReport.md)
+
+[Back to TOC](#TOC)
