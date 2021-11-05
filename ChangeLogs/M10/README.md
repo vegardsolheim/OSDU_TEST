@@ -1,5 +1,9 @@
 # M10 Changes
 
+## OSDUJsonExtensions
+
+The code `x-osdu-virtual-properties` was added to the FIXED governance reference value type.
+
 ## UnitQuantity
 
 Energistics unit quantity mappings (see [sources](../../Resources/Energistics/EnergisticsMappings/UQ-Mappings)) have
