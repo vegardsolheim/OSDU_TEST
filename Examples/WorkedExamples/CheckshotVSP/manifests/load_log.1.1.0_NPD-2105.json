@@ -41,15 +41,6 @@
               "Curves[].TopDepth",
               "Curves[].BaseDepth"
             ]
-          },
-          {
-            "kind": "Unit",
-            "name": "s",
-            "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"s\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-            "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:s:",
-            "propertyNames": [
-              "Curves[].OWT"
-            ]
           }
         ],
         "data": {
