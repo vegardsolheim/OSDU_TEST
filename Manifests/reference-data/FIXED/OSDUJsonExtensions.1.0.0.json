@@ -476,6 +476,34 @@
         "AttributionRevision": "R3 M6",
         "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1."
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OSDUJsonExtensions:x-osdu-virtual-properties",
+      "kind": "osdu:wks:reference-data--OSDUJsonExtensions:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "x-osdu-virtual-properties",
+        "Description": "A JSON structure to disambiguate 'competing' schema properties like locations and names. An example structure is shown here:   \"x-osdu-virtual-properties\":{\n    \"data.VirtualProperties.DefaultLocation\": {\n      \"type\": \"object\",\n      \"priority\": [\n         { \"path\": \"data.ProjectedBottomHoleLocation\" }, \n         { \"path\": \"data.GeographicBottomHoleLocation\" }, \n         { \"path\": \"data.SpatialLocation\" }\n    ]},\n    \"data.VirtualProperties.DefaultName\": {\n      \"type\": \"object\",\n      \"priority\": [\n         { \"path\": \"data.FacilityName\" }, \n         { \"path\": \"data.AliasNames[].AliasName\" }\n    ]}\n  }\n",
+        "Code": "x-osdu-virtual-properties",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "R3 M10 or later",
+        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 357e6ee7."
+      }
     }
   ]
 }

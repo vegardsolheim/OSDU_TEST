@@ -2,6 +2,10 @@
 
 # M10 Changes
 
+## OSDUJsonExtensions
+
+The code `x-osdu-virtual-properties` was added to the FIXED governance reference value type.
+
 ## UnitQuantity
 
 Energistics unit quantity mappings (see [sources](../../Resources/Energistics/EnergisticsMappings/UQ-Mappings)) have
@@ -121,3 +125,4 @@ Unit property, which can be used to establish relationships.
     3. If no match was found, the family record is dropped.
 
 [Back to TOC](#TOC)
+
