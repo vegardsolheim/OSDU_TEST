@@ -14,7 +14,7 @@ The PPFG Curve Family reflects the 'Detailed' Geological Physical Quantity Measu
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of PPFGCurveFamily System Properties (Version 1.0.0)
+## 1. Table of PPFGCurveFamily System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ The PPFG Curve Family reflects the 'Detailed' Geological Physical Quantity Measu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PPFGCurveFamily Data Properties (Version 1.0.0)
+## 2. Table of PPFGCurveFamily Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of PPFGCurveFamily Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ The PPFG Curve Family reflects the 'Detailed' Geological Physical Quantity Measu
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of PPFGCurveFamily Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,109 +84,110 @@ The PPFG Curve Family reflects the 'Detailed' Geological Physical Quantity Measu
 
 # Reference Values for PPFGCurveFamily.1.0.0
 
+* Status: Published
+* Governance: LOCAL
+* The table below shows all 97 values in the reference-values repository's manifest.
 
-Status: Published
 
-
-|Name|AliasName|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|-----|
-|Achievable Fracture Gradient|FG ACHIV|PPFG Curve representing the physical quantity of an analysis from the type : Achievable Fracture Gradient|AchievableFractureGradient|OSDU|
-|Breakout width, in degrees (angle)|BOAngle|PPFG Curve representing the physical quantity of an analysis from the type : Breakout width, in degrees (angle)|BreakoutWidthInDegreesAngle|OSDU|
-|Corrected Temperature|TEMP C|PPFG Curve representing the physical quantity of an analysis from the type : Corrected Temperature|CorrectedTemperature|OSDU|
-|Effective Stress Gradient|ESG|PPFG Curve representing the physical quantity of an analysis from the type : Effective Stress Gradient|EffectiveStressGradient|OSDU|
-|Effective Stress|ES|PPFG Curve representing the physical quantity of an analysis from the type : Effective Stress|EffectiveStress|OSDU|
-|Formation Temperature|FTEMP|PPFG Curve representing the physical quantity of an analysis from the type : Formation Temperature|FormationTemperature|OSDU|
-|Fracture Breakdown Gradient|FBPG|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Breakdown Gradient|FractureBreakdownGradient|OSDU|
-|Fracture Breakdown Pressure|FBP|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Breakdown Pressure|FractureBreakdownPressure|OSDU|
-|Fracture Closure Gradient|FCPG|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Closure Gradient|FractureClosureGradient|OSDU|
-|Fracture Closure Pressure|FCP|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Closure Pressure|FractureClosurePressure|OSDU|
-|Fracture Gradient|FG|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Gradient|FractureGradient|OSDU|
-|Fracture Initiation Pressure Gradient|FIPG|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Initiation Pressure Gradient|FractureInitiationPressureGradient|OSDU|
-|Fracture Initiation Pressure|FIP|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Initiation Pressure|FractureInitiationPressure|OSDU|
-|Fracture Pressure|FP|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Pressure|FracturePressure|OSDU|
-|Fracture Propagation Pressure Gradient|FPPG|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Propagation Pressure Gradient|FracturePropagationPressureGradient|OSDU|
-|Fracture Propagation Pressure|FPP|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Propagation Pressure|FracturePropagationPressure|OSDU|
-|Friction Angle (Failure Criteria)|FA|PPFG Curve representing the physical quantity of an analysis from the type : Friction Angle (Failure Criteria)|FrictionAngleFailureCriteria|OSDU|
-|Intermediate Principle Stress Gradient|IPSG|PPFG Curve representing the physical quantity of an analysis from the type : Intermediate Principle Stress Gradient|IntermediatePrincipleStressGradient|OSDU|
-|Intermediate Principle Stress|IPS|PPFG Curve representing the physical quantity of an analysis from the type : Intermediate Principle Stress|IntermediatePrincipleStress|OSDU|
-|Least Principle Stress Gradient|LPSG|PPFG Curve representing the physical quantity of an analysis from the type : Least Principle Stress Gradient|LeastPrincipleStressGradient|OSDU|
-|Least Principle Stress|LPS|PPFG Curve representing the physical quantity of an analysis from the type : Least Principle Stress|LeastPrincipleStress|OSDU|
-|MPD Back Pressure|MPD BP|PPFG Curve representing the physical quantity of an analysis from the type : MPD Back Pressure|MPDBackPressure|OSDU|
-|Margin|MRGN|PPFG Curve representing the physical quantity of an analysis from the type : Margin|Margin|OSDU|
-|Max Horizontal Stress Gradient|SHmaxG|PPFG Curve representing the physical quantity of an analysis from the type : Max Horizontal Stress Gradient|MaxHorizontalStressGradient|OSDU|
-|Max Horizontal Stress|SHmax|PPFG Curve representing the physical quantity of an analysis from the type : Max Horizontal Stress|MaxHorizontalStress|OSDU|
-|Maximum Horizontal Stress Azimuth|SHAZ|PPFG Curve representing the physical quantity of an analysis from the type : Maximum Horizontal Stress Azimuth|MaximumHorizontalStressAzimuth|OSDU|
-|Maximum Principle Stress Gradient|MPSG|PPFG Curve representing the physical quantity of an analysis from the type : Maximum Principle Stress Gradient|MaximumPrincipleStressGradient|OSDU|
-|Maximum Principle Stress|MPS|PPFG Curve representing the physical quantity of an analysis from the type : Maximum Principle Stress|MaximumPrincipleStress|OSDU|
-|Mean Effective Stress Gradient|MESG|PPFG Curve representing the physical quantity of an analysis from the type : Mean Effective Stress Gradient|MeanEffectiveStressGradient|OSDU|
-|Mean Effective Stress|MES|PPFG Curve representing the physical quantity of an analysis from the type : Mean Effective Stress|MeanEffectiveStress|OSDU|
-|Mean Stress Gradient|MSG|PPFG Curve representing the physical quantity of an analysis from the type : Mean Stress Gradient|MeanStressGradient|OSDU|
-|Mean Stress|MS|PPFG Curve representing the physical quantity of an analysis from the type : Mean Stress|MeanStress|OSDU|
-|Measured Depth|MD|PPFG Curve representing the physical quantity of an analysis from the type : Measured Depth|MeasuredDepth|OSDU|
-|Measured Formation Pressure Gradient|PPG MEAS|PPFG Curve representing the physical quantity of an analysis from the type : Measured Formation Pressure Gradient|MeasuredFormationPressureGradient|OSDU|
-|Measured Formation Pressure|PP MEAS|PPFG Curve representing the physical quantity of an analysis from the type : Measured Formation Pressure|MeasuredFormationPressure|OSDU|
-|Minimum Horizontal Stress Gradient|ShminG|PPFG Curve representing the physical quantity of an analysis from the type : Minimum Horizontal Stress Gradient|MinimumHorizontalStressGradient|OSDU|
-|Minimum Horizontal Stress|Shmin|PPFG Curve representing the physical quantity of an analysis from the type : Minimum Horizontal Stress|MinimumHorizontalStress|OSDU|
-|Modeled Fracture Gradient|FG BM|PPFG Curve representing the physical quantity of an analysis from the type : Modeled Fracture Gradient|ModeledFractureGradient|OSDU|
-|Normal Compaction Trendline - Corrected Drilling Exponent|NCT DXC|PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Corrected Drilling Exponent|NormalCompactionTrendlineCorrectedDrillingExponent|OSDU|
-|Normal Compaction Trendline - Density|NCT RHOB|PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Density|NormalCompactionTrendlineDensity|OSDU|
-|Normal Compaction Trendline - Mechanical Specific Energy|NCT MSE|PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Mechanical Specific Energy|NormalCompactionTrendlineMechanicalSpecificEnergy|OSDU|
-|Normal Compaction Trendline - Resistivity|NCT RES|PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Resistivity|NormalCompactionTrendlineResistivity|OSDU|
-|Normal Compaction Trendline - Sonic|NCT DT|PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Sonic|NormalCompactionTrendlineSonic|OSDU|
-|Normal Compaction Trendline - Total Porosity|NCT PHIT|PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Total Porosity|NormalCompactionTrendlineTotalPorosity|OSDU|
-|Normal Compaction Trendline |NCT|PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline |NormalCompactionTrendline|OSDU|
-|Normal Effective Stress Gradient|NESG|PPFG Curve representing the physical quantity of an analysis from the type : Normal Effective Stress Gradient|NormalEffectiveStressGradient|OSDU|
-|Normal Effective Stress|ESN|PPFG Curve representing the physical quantity of an analysis from the type : Normal Effective Stress|NormalEffectiveStress|OSDU|
-|Normal Hydrostatic Pressure Gradient|PNORMG|PPFG Curve representing the physical quantity of an analysis from the type : Normal Hydrostatic Pressure Gradient|NormalHydrostaticPressureGradient|OSDU|
-|Normal Hydrostatic Pressure|PNORM|PPFG Curve representing the physical quantity of an analysis from the type : Normal Hydrostatic Pressure|NormalHydrostaticPressure|OSDU|
-|Overburden Gradient|OBG|PPFG Curve representing the physical quantity of an analysis from the type : Overburden Gradient|OverburdenGradient|OSDU|
-|Overburden Pressure|OB|PPFG Curve representing the physical quantity of an analysis from the type : Overburden Pressure|OverburdenPressure|OSDU|
-|Overpressure Gradient|OPG|PPFG Curve representing the physical quantity of an analysis from the type : Overpressure Gradient|OverpressureGradient|OSDU|
-|Overpressure|OP|PPFG Curve representing the physical quantity of an analysis from the type : Overpressure|Overpressure|OSDU|
-|Pore  Pressure|PP|PPFG Curve representing the physical quantity of an analysis from the type : Pore  Pressure|PorePressure|OSDU|
-|Pore Pressure Estimated from Connection Gas |PP CG|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Connection Gas |PorePressureEstimatedFromConnectionGas|OSDU|
-|Pore Pressure Estimated from Density|PP RHOB|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Density|PorePressureEstimatedFromDensity|OSDU|
-|Pore Pressure Estimated from Drill Gas |PP DG|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Drill Gas |PorePressureEstimatedFromDrillGas|OSDU|
-|Pore Pressure Estimated from Drilling Parameter|PP DP|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Drilling Parameter|PorePressureEstimatedFromDrillingParameter|OSDU|
-|Pore Pressure Estimated from Log|PP LOG|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Log|PorePressureEstimatedFromLog|OSDU|
-|Pore Pressure Estimated from Resistivity|PP RES|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Resistivity|PorePressureEstimatedFromResistivity|OSDU|
-|Pore Pressure Estimated from Seismic Velocity |PP VSEIS|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Seismic Velocity |PorePressureEstimatedFromSeismicVelocity|OSDU|
-|Pore Pressure Estimated from Sonic|PP DT|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Sonic|PorePressureEstimatedFromSonic|OSDU|
-|Pore Pressure Estimated from Total Porosity|PP PHIT|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Total Porosity|PorePressureEstimatedFromTotalPorosity|OSDU|
-|Pore Pressure Gradient Estimated from Connection Gas|PPG CG|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Connection Gas|PorePressureGradientEstimatedFromConnectionGas|OSDU|
-|Pore Pressure Gradient Estimated from Density|PPG RHOB|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Density|PorePressureGradientEstimatedFromDensity|OSDU|
-|Pore Pressure Gradient Estimated from Drill Gas |PPG DG|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Drill Gas |PorePressureGradientEstimatedFromDrillGas|OSDU|
-|Pore Pressure Gradient Estimated from Drilling Parameter|PPG DP|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Drilling Parameter|PorePressureGradientEstimatedFromDrillingParameter|OSDU|
-|Pore Pressure Gradient Estimated from Log|PPG EST|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Log|PorePressureGradientEstimatedFromLog|OSDU|
-|Pore Pressure Gradient Estimated from Resistivity|PPG RES|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Resistivity|PorePressureGradientEstimatedFromResistivity|OSDU|
-|Pore Pressure Gradient Estimated from Seismic Velocity |PPG VSEIS|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Seismic Velocity |PorePressureGradientEstimatedFromSeismicVelocity|OSDU|
-|Pore Pressure Gradient Estimated from Sonic|PPG DT|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Sonic|PorePressureGradientEstimatedFromSonic|OSDU|
-|Pore Pressure Gradient Estimated from Total Porosity|PPG PHIT|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Total Porosity|PorePressureGradientEstimatedFromTotalPorosity|OSDU|
-|Pore Pressure Gradient from Basin Model|PPG BM|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient from Basin Model|PorePressureGradientFromBasinModel|OSDU|
-|Pore Pressure Gradient from Corrected Drilling Exponent|PPG DxC|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient from Corrected Drilling Exponent|PorePressureGradientFromCorrectedDrillingExponent|OSDU|
-|Pore Pressure Gradient from Mechanical Specific Energy|PPG MSE|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient from Mechanical Specific Energy|PorePressureGradientFromMechanicalSpecificEnergy|OSDU|
-|Pore Pressure Gradient|PPG|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient|PorePressureGradient|OSDU|
-|Pore Pressure from Basin Model|PP BM|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure from Basin Model|PorePressureFromBasinModel|OSDU|
-|Pore Pressure from Corrected Drilling Exponent|PP DXC|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure from Corrected Drilling Exponent|PorePressureFromCorrectedDrillingExponent|OSDU|
-|Pore Pressure from Mechanical Specific Energy|PP MSE|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure from Mechanical Specific Energy|PorePressureFromMechanicalSpecificEnergy|OSDU|
-|Pore-Frac Window|PFW|PPFG Curve representing the physical quantity of an analysis from the type : Pore-Frac Window|PoreFracWindow|OSDU|
-|Safe Drilling Margin|SDM|PPFG Curve representing the physical quantity of an analysis from the type : Safe Drilling Margin|SafeDrillingMargin|OSDU|
-|Sedimentation Rate|SEDRT|PPFG Curve representing the physical quantity of an analysis from the type : Sedimentation Rate|SedimentationRate|OSDU|
-|Shear Failure Pressure (Collapse Pressure)|SFP|PPFG Curve representing the physical quantity of an analysis from the type : Shear Failure Pressure (Collapse Pressure)|ShearFailurePressureCollapsePressure|OSDU|
-|Shear Failure Pressure Gradient (Collapse Pressure Gradient)|SFPG|PPFG Curve representing the physical quantity of an analysis from the type : Shear Failure Pressure Gradient (Collapse Pressure Gradient)|ShearFailurePressureGradientCollapsePressureGradient|OSDU|
-|Strengthened Fracture Gradient|FG STREN|PPFG Curve representing the physical quantity of an analysis from the type : Strengthened Fracture Gradient|StrengthenedFractureGradient|OSDU|
-|Structurally Adjusted Pore Pressure Gradient|PPG ZADJ|PPFG Curve representing the physical quantity of an analysis from the type : Structurally Adjusted Pore Pressure Gradient|StructurallyAdjustedPorePressureGradient|OSDU|
-|Structurally Adjusted Pore Pressure|PP ZADJ|PPFG Curve representing the physical quantity of an analysis from the type : Structurally Adjusted Pore Pressure|StructurallyAdjustedPorePressure|OSDU|
-|Subnormal Pressure|PSNORM|PPFG Curve representing the physical quantity of an analysis from the type : Subnormal Pressure|SubnormalPressure|OSDU|
-|Temperature Annular |TEMP A|PPFG Curve representing the physical quantity of an analysis from the type : Temperature Annular |TemperatureAnnular|OSDU|
-|Temperature BHA |TEMP BHA|PPFG Curve representing the physical quantity of an analysis from the type : Temperature BHA |TemperatureBHA|OSDU|
-|True Vertical Depth|TVD|PPFG Curve representing the physical quantity of an analysis from the type : True Vertical Depth|TrueVerticalDepth|OSDU|
-|Two Way Time|TWT|PPFG Curve representing the physical quantity of an analysis from the type : Two Way Time|TwoWayTime|OSDU|
-|Unconfined Compressive Strength    |UCS|PPFG Curve representing the physical quantity of an analysis from the type : Unconfined Compressive Strength    |UnconfinedCompressiveStrength|OSDU|
-|Vertical Effective Stress Gradient|VESG|PPFG Curve representing the physical quantity of an analysis from the type : Vertical Effective Stress Gradient|VerticalEffectiveStressGradient|OSDU|
-|Vertical Effective Stress|VES|PPFG Curve representing the physical quantity of an analysis from the type : Vertical Effective Stress|VerticalEffectiveStress|OSDU|
-|Vertical Stress Gradient|SVG|PPFG Curve representing the physical quantity of an analysis from the type : Vertical Stress Gradient|VerticalStressGradient|OSDU|
-|Vertical Stress|SV|PPFG Curve representing the physical quantity of an analysis from the type : Vertical Stress|VerticalStress|OSDU|
+|`id` with prefix `namespace:reference-data--PPFGCurveFamily:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|-----|
+|AchievableFractureGradient|AchievableFractureGradient|Achievable Fracture Gradient|FG ACHIV|PPFG Curve representing the physical quantity of an analysis from the type : Achievable Fracture Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|BreakoutWidthInDegreesAngle|BreakoutWidthInDegreesAngle|Breakout width, in degrees (angle)|BOAngle|PPFG Curve representing the physical quantity of an analysis from the type : Breakout width, in degrees (angle)|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|CorrectedTemperature|CorrectedTemperature|Corrected Temperature|TEMP C|PPFG Curve representing the physical quantity of an analysis from the type : Corrected Temperature|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|EffectiveStressGradient|EffectiveStressGradient|Effective Stress Gradient|ESG|PPFG Curve representing the physical quantity of an analysis from the type : Effective Stress Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|EffectiveStress|EffectiveStress|Effective Stress|ES|PPFG Curve representing the physical quantity of an analysis from the type : Effective Stress|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FormationTemperature|FormationTemperature|Formation Temperature|FTEMP|PPFG Curve representing the physical quantity of an analysis from the type : Formation Temperature|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FractureBreakdownGradient|FractureBreakdownGradient|Fracture Breakdown Gradient|FBPG|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Breakdown Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FractureBreakdownPressure|FractureBreakdownPressure|Fracture Breakdown Pressure|FBP|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Breakdown Pressure|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FractureClosureGradient|FractureClosureGradient|Fracture Closure Gradient|FCPG|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Closure Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FractureClosurePressure|FractureClosurePressure|Fracture Closure Pressure|FCP|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Closure Pressure|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FractureGradient|FractureGradient|Fracture Gradient|FG|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FractureInitiationPressureGradient|FractureInitiationPressureGradient|Fracture Initiation Pressure Gradient|FIPG|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Initiation Pressure Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FractureInitiationPressure|FractureInitiationPressure|Fracture Initiation Pressure|FIP|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Initiation Pressure|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FracturePressure|FracturePressure|Fracture Pressure|FP|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Pressure|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FracturePropagationPressureGradient|FracturePropagationPressureGradient|Fracture Propagation Pressure Gradient|FPPG|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Propagation Pressure Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FracturePropagationPressure|FracturePropagationPressure|Fracture Propagation Pressure|FPP|PPFG Curve representing the physical quantity of an analysis from the type : Fracture Propagation Pressure|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|FrictionAngleFailureCriteria|FrictionAngleFailureCriteria|Friction Angle (Failure Criteria)|FA|PPFG Curve representing the physical quantity of an analysis from the type : Friction Angle (Failure Criteria)|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|IntermediatePrincipleStressGradient|IntermediatePrincipleStressGradient|Intermediate Principle Stress Gradient|IPSG|PPFG Curve representing the physical quantity of an analysis from the type : Intermediate Principle Stress Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|IntermediatePrincipleStress|IntermediatePrincipleStress|Intermediate Principle Stress|IPS|PPFG Curve representing the physical quantity of an analysis from the type : Intermediate Principle Stress|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|LeastPrincipleStressGradient|LeastPrincipleStressGradient|Least Principle Stress Gradient|LPSG|PPFG Curve representing the physical quantity of an analysis from the type : Least Principle Stress Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|LeastPrincipleStress|LeastPrincipleStress|Least Principle Stress|LPS|PPFG Curve representing the physical quantity of an analysis from the type : Least Principle Stress|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|MPDBackPressure|MPDBackPressure|MPD Back Pressure|MPD BP|PPFG Curve representing the physical quantity of an analysis from the type : MPD Back Pressure|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|Margin|Margin|Margin|MRGN|PPFG Curve representing the physical quantity of an analysis from the type : Margin|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|MaxHorizontalStressGradient|MaxHorizontalStressGradient|Max Horizontal Stress Gradient|SHmaxG|PPFG Curve representing the physical quantity of an analysis from the type : Max Horizontal Stress Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|MaxHorizontalStress|MaxHorizontalStress|Max Horizontal Stress|SHmax|PPFG Curve representing the physical quantity of an analysis from the type : Max Horizontal Stress|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|MaximumHorizontalStressAzimuth|MaximumHorizontalStressAzimuth|Maximum Horizontal Stress Azimuth|SHAZ|PPFG Curve representing the physical quantity of an analysis from the type : Maximum Horizontal Stress Azimuth|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|MaximumPrincipleStressGradient|MaximumPrincipleStressGradient|Maximum Principle Stress Gradient|MPSG|PPFG Curve representing the physical quantity of an analysis from the type : Maximum Principle Stress Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|MaximumPrincipleStress|MaximumPrincipleStress|Maximum Principle Stress|MPS|PPFG Curve representing the physical quantity of an analysis from the type : Maximum Principle Stress|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|MeanEffectiveStressGradient|MeanEffectiveStressGradient|Mean Effective Stress Gradient|MESG|PPFG Curve representing the physical quantity of an analysis from the type : Mean Effective Stress Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|MeanEffectiveStress|MeanEffectiveStress|Mean Effective Stress|MES|PPFG Curve representing the physical quantity of an analysis from the type : Mean Effective Stress|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|MeanStressGradient|MeanStressGradient|Mean Stress Gradient|MSG|PPFG Curve representing the physical quantity of an analysis from the type : Mean Stress Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|MeanStress|MeanStress|Mean Stress|MS|PPFG Curve representing the physical quantity of an analysis from the type : Mean Stress|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|MeasuredDepth|MeasuredDepth|Measured Depth|MD|PPFG Curve representing the physical quantity of an analysis from the type : Measured Depth|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|MeasuredFormationPressureGradient|MeasuredFormationPressureGradient|Measured Formation Pressure Gradient|PPG MEAS|PPFG Curve representing the physical quantity of an analysis from the type : Measured Formation Pressure Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|MeasuredFormationPressure|MeasuredFormationPressure|Measured Formation Pressure|PP MEAS|PPFG Curve representing the physical quantity of an analysis from the type : Measured Formation Pressure|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|MinimumHorizontalStressGradient|MinimumHorizontalStressGradient|Minimum Horizontal Stress Gradient|ShminG|PPFG Curve representing the physical quantity of an analysis from the type : Minimum Horizontal Stress Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|MinimumHorizontalStress|MinimumHorizontalStress|Minimum Horizontal Stress|Shmin|PPFG Curve representing the physical quantity of an analysis from the type : Minimum Horizontal Stress|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|ModeledFractureGradient|ModeledFractureGradient|Modeled Fracture Gradient|FG BM|PPFG Curve representing the physical quantity of an analysis from the type : Modeled Fracture Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|NormalCompactionTrendlineCorrectedDrillingExponent|NormalCompactionTrendlineCorrectedDrillingExponent|Normal Compaction Trendline - Corrected Drilling Exponent|NCT DXC|PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Corrected Drilling Exponent|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|NormalCompactionTrendlineDensity|NormalCompactionTrendlineDensity|Normal Compaction Trendline - Density|NCT RHOB|PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Density|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|NormalCompactionTrendlineMechanicalSpecificEnergy|NormalCompactionTrendlineMechanicalSpecificEnergy|Normal Compaction Trendline - Mechanical Specific Energy|NCT MSE|PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Mechanical Specific Energy|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|NormalCompactionTrendlineResistivity|NormalCompactionTrendlineResistivity|Normal Compaction Trendline - Resistivity|NCT RES|PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Resistivity|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|NormalCompactionTrendlineSonic|NormalCompactionTrendlineSonic|Normal Compaction Trendline - Sonic|NCT DT|PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Sonic|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|NormalCompactionTrendlineTotalPorosity|NormalCompactionTrendlineTotalPorosity|Normal Compaction Trendline - Total Porosity|NCT PHIT|PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline - Total Porosity|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|NormalCompactionTrendline|NormalCompactionTrendline|Normal Compaction Trendline |NCT|PPFG Curve representing the physical quantity of an analysis from the type : Normal Compaction Trendline |OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|NormalEffectiveStressGradient|NormalEffectiveStressGradient|Normal Effective Stress Gradient|NESG|PPFG Curve representing the physical quantity of an analysis from the type : Normal Effective Stress Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|NormalEffectiveStress|NormalEffectiveStress|Normal Effective Stress|ESN|PPFG Curve representing the physical quantity of an analysis from the type : Normal Effective Stress|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|NormalHydrostaticPressureGradient|NormalHydrostaticPressureGradient|Normal Hydrostatic Pressure Gradient|PNORMG|PPFG Curve representing the physical quantity of an analysis from the type : Normal Hydrostatic Pressure Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|NormalHydrostaticPressure|NormalHydrostaticPressure|Normal Hydrostatic Pressure|PNORM|PPFG Curve representing the physical quantity of an analysis from the type : Normal Hydrostatic Pressure|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|OverburdenGradient|OverburdenGradient|Overburden Gradient|OBG|PPFG Curve representing the physical quantity of an analysis from the type : Overburden Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|OverburdenPressure|OverburdenPressure|Overburden Pressure|OB|PPFG Curve representing the physical quantity of an analysis from the type : Overburden Pressure|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|OverpressureGradient|OverpressureGradient|Overpressure Gradient|OPG|PPFG Curve representing the physical quantity of an analysis from the type : Overpressure Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|Overpressure|Overpressure|Overpressure|OP|PPFG Curve representing the physical quantity of an analysis from the type : Overpressure|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PoreFracWindow|PoreFracWindow|Pore-Frac Window|PFW|PPFG Curve representing the physical quantity of an analysis from the type : Pore-Frac Window|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureEstimatedFromConnectionGas|PorePressureEstimatedFromConnectionGas|Pore Pressure Estimated from Connection Gas |PP CG|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Connection Gas |OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureEstimatedFromDensity|PorePressureEstimatedFromDensity|Pore Pressure Estimated from Density|PP RHOB|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Density|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureEstimatedFromDrillGas|PorePressureEstimatedFromDrillGas|Pore Pressure Estimated from Drill Gas |PP DG|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Drill Gas |OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureEstimatedFromDrillingParameter|PorePressureEstimatedFromDrillingParameter|Pore Pressure Estimated from Drilling Parameter|PP DP|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Drilling Parameter|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureEstimatedFromLog|PorePressureEstimatedFromLog|Pore Pressure Estimated from Log|PP LOG|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Log|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureEstimatedFromResistivity|PorePressureEstimatedFromResistivity|Pore Pressure Estimated from Resistivity|PP RES|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Resistivity|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureEstimatedFromSeismicVelocity|PorePressureEstimatedFromSeismicVelocity|Pore Pressure Estimated from Seismic Velocity |PP VSEIS|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Seismic Velocity |OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureEstimatedFromSonic|PorePressureEstimatedFromSonic|Pore Pressure Estimated from Sonic|PP DT|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Sonic|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureEstimatedFromTotalPorosity|PorePressureEstimatedFromTotalPorosity|Pore Pressure Estimated from Total Porosity|PP PHIT|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Estimated from Total Porosity|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureFromBasinModel|PorePressureFromBasinModel|Pore Pressure from Basin Model|PP BM|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure from Basin Model|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureFromCorrectedDrillingExponent|PorePressureFromCorrectedDrillingExponent|Pore Pressure from Corrected Drilling Exponent|PP DXC|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure from Corrected Drilling Exponent|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureFromMechanicalSpecificEnergy|PorePressureFromMechanicalSpecificEnergy|Pore Pressure from Mechanical Specific Energy|PP MSE|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure from Mechanical Specific Energy|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureGradientEstimatedFromConnectionGas|PorePressureGradientEstimatedFromConnectionGas|Pore Pressure Gradient Estimated from Connection Gas|PPG CG|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Connection Gas|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureGradientEstimatedFromDensity|PorePressureGradientEstimatedFromDensity|Pore Pressure Gradient Estimated from Density|PPG RHOB|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Density|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureGradientEstimatedFromDrillGas|PorePressureGradientEstimatedFromDrillGas|Pore Pressure Gradient Estimated from Drill Gas |PPG DG|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Drill Gas |OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureGradientEstimatedFromDrillingParameter|PorePressureGradientEstimatedFromDrillingParameter|Pore Pressure Gradient Estimated from Drilling Parameter|PPG DP|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Drilling Parameter|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureGradientEstimatedFromLog|PorePressureGradientEstimatedFromLog|Pore Pressure Gradient Estimated from Log|PPG EST|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Log|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureGradientEstimatedFromResistivity|PorePressureGradientEstimatedFromResistivity|Pore Pressure Gradient Estimated from Resistivity|PPG RES|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Resistivity|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureGradientEstimatedFromSeismicVelocity|PorePressureGradientEstimatedFromSeismicVelocity|Pore Pressure Gradient Estimated from Seismic Velocity |PPG VSEIS|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Seismic Velocity |OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureGradientEstimatedFromSonic|PorePressureGradientEstimatedFromSonic|Pore Pressure Gradient Estimated from Sonic|PPG DT|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Sonic|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureGradientEstimatedFromTotalPorosity|PorePressureGradientEstimatedFromTotalPorosity|Pore Pressure Gradient Estimated from Total Porosity|PPG PHIT|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient Estimated from Total Porosity|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureGradientFromBasinModel|PorePressureGradientFromBasinModel|Pore Pressure Gradient from Basin Model|PPG BM|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient from Basin Model|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureGradientFromCorrectedDrillingExponent|PorePressureGradientFromCorrectedDrillingExponent|Pore Pressure Gradient from Corrected Drilling Exponent|PPG DxC|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient from Corrected Drilling Exponent|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureGradientFromMechanicalSpecificEnergy|PorePressureGradientFromMechanicalSpecificEnergy|Pore Pressure Gradient from Mechanical Specific Energy|PPG MSE|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient from Mechanical Specific Energy|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressureGradient|PorePressureGradient|Pore Pressure Gradient|PPG|PPFG Curve representing the physical quantity of an analysis from the type : Pore Pressure Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|PorePressure|PorePressure|Pore  Pressure|PP|PPFG Curve representing the physical quantity of an analysis from the type : Pore  Pressure|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|SafeDrillingMargin|SafeDrillingMargin|Safe Drilling Margin|SDM|PPFG Curve representing the physical quantity of an analysis from the type : Safe Drilling Margin|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|SedimentationRate|SedimentationRate|Sedimentation Rate|SEDRT|PPFG Curve representing the physical quantity of an analysis from the type : Sedimentation Rate|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|ShearFailurePressureCollapsePressure|ShearFailurePressureCollapsePressure|Shear Failure Pressure (Collapse Pressure)|SFP|PPFG Curve representing the physical quantity of an analysis from the type : Shear Failure Pressure (Collapse Pressure)|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|ShearFailurePressureGradientCollapsePressureGradient|ShearFailurePressureGradientCollapsePressureGradient|Shear Failure Pressure Gradient (Collapse Pressure Gradient)|SFPG|PPFG Curve representing the physical quantity of an analysis from the type : Shear Failure Pressure Gradient (Collapse Pressure Gradient)|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|StrengthenedFractureGradient|StrengthenedFractureGradient|Strengthened Fracture Gradient|FG STREN|PPFG Curve representing the physical quantity of an analysis from the type : Strengthened Fracture Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|StructurallyAdjustedPorePressureGradient|StructurallyAdjustedPorePressureGradient|Structurally Adjusted Pore Pressure Gradient|PPG ZADJ|PPFG Curve representing the physical quantity of an analysis from the type : Structurally Adjusted Pore Pressure Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|StructurallyAdjustedPorePressure|StructurallyAdjustedPorePressure|Structurally Adjusted Pore Pressure|PP ZADJ|PPFG Curve representing the physical quantity of an analysis from the type : Structurally Adjusted Pore Pressure|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|SubnormalPressure|SubnormalPressure|Subnormal Pressure|PSNORM|PPFG Curve representing the physical quantity of an analysis from the type : Subnormal Pressure|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|TemperatureAnnular|TemperatureAnnular|Temperature Annular |TEMP A|PPFG Curve representing the physical quantity of an analysis from the type : Temperature Annular |OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|TemperatureBHA|TemperatureBHA|Temperature BHA |TEMP BHA|PPFG Curve representing the physical quantity of an analysis from the type : Temperature BHA |OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|TrueVerticalDepth|TrueVerticalDepth|True Vertical Depth|TVD|PPFG Curve representing the physical quantity of an analysis from the type : True Vertical Depth|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|TwoWayTime|TwoWayTime|Two Way Time|TWT|PPFG Curve representing the physical quantity of an analysis from the type : Two Way Time|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|UnconfinedCompressiveStrength|UnconfinedCompressiveStrength|Unconfined Compressive Strength    |UCS|PPFG Curve representing the physical quantity of an analysis from the type : Unconfined Compressive Strength    |OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|VerticalEffectiveStressGradient|VerticalEffectiveStressGradient|Vertical Effective Stress Gradient|VESG|PPFG Curve representing the physical quantity of an analysis from the type : Vertical Effective Stress Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|VerticalEffectiveStress|VerticalEffectiveStress|Vertical Effective Stress|VES|PPFG Curve representing the physical quantity of an analysis from the type : Vertical Effective Stress|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|VerticalStressGradient|VerticalStressGradient|Vertical Stress Gradient|SVG|PPFG Curve representing the physical quantity of an analysis from the type : Vertical Stress Gradient|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|VerticalStress|VerticalStress|Vertical Stress|SV|PPFG Curve representing the physical quantity of an analysis from the type : Vertical Stress|OSDU|Workbook Published/PPFGCurveFamily.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
@@ -181,8 +198,8 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
-| Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves.CurveFamilyID | many (as array) |
+| Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveFamilyID | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

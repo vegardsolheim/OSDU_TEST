@@ -24,7 +24,7 @@ class "GenericDataset" <<manifest>>
    abstract class "AbstractLegalTags" <<abstract>>
    abstract class "AbstractLegalParentList" <<abstract>>
    class "any-group-type/AnyObject" <<any-group-type>>
-   "AbstractLegalParentList" --> "*" "any-group-type/AnyObject" : "parents"
+   "AbstractLegalParentList" --> "*" "any-group-type/AnyObject" : "parents[]"
    abstract class "AbstractMetaItem" <<abstract>>
    class "UnitOfMeasure" <<reference-data>>
    "AbstractMetaItem" --> "1" "UnitOfMeasure" : "unitOfMeasureID"
@@ -36,7 +36,7 @@ class "GenericDataset" <<manifest>>
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
    class "CoordinateTransformation" <<reference-data>>
    "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
-   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations.TransformationID"
+   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations[].TransformationID"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
@@ -47,7 +47,7 @@ class "GenericDataset" <<manifest>>
    abstract class "AbstractCommonResources" <<abstract>>
    class "OSDURegion" <<reference-data>>
    "AbstractCommonResources" --> "1" "OSDURegion" : "ResourceHomeRegionID"
-   "AbstractCommonResources" --> "*" "OSDURegion" : "ResourceHostRegionIDs"
+   "AbstractCommonResources" --> "*" "OSDURegion" : "ResourceHostRegionIDs[]"
    class "ResourceCurationStatus" <<reference-data>>
    "AbstractCommonResources" --> "1" "ResourceCurationStatus" : "ResourceCurationStatus"
    class "ResourceLifecycleStatus" <<reference-data>>
@@ -59,7 +59,7 @@ class "GenericDataset" <<manifest>>
    "GenericDataset" *-- "1" "AbstractAccessControlList" : "acl"
    "GenericDataset" *-- "1" "AbstractLegalTags" : "legal"
    "GenericDataset" *-- "1" "AbstractLegalParentList" : "ancestry"
-   "GenericDataset" *-- "*" "AbstractMetaItem" : "meta"
+   "GenericDataset" *-- "*" "AbstractMetaItem" : "meta[]"
    "GenericDataset" *-- "1" "AbstractCommonResources" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

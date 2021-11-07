@@ -8,11 +8,21 @@ A meta data item, which allows the association of named properties or property v
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractMetaItem:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractMetaItem.1.0.0.json](../../Authoring/abstract/AbstractMetaItem.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractMetaItem.1.0.0.json](../../Generated/abstract/AbstractMetaItem.1.0.0.json)
+* Link to worked examples in context &rarr; [Topic: Frame Of Reference](../../Examples/WorkedExamples/FrameOfReference/README.md)
+* Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of Frame of Reference Meta Data Item Properties (Version 1.0.0)
+## 1. Table of Frame of Reference Meta Data Item Properties (Version 1.0.0)
  
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 2. Table of Frame of Reference Meta Data Item Data Properties, Section FrameOfReferenceUOM
+
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |kind|oneOf[0]|const string|required|UOM Reference Kind|The kind of reference, 'Unit' for FrameOfReferenceUOM.|<code>Unit</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Unit|
@@ -20,15 +30,39 @@ A meta data item, which allows the association of named properties or property v
 |persistableReference|oneOf[0]|string|required|UOM Persistable Reference|The self-contained, persistable reference string uniquely identifying the Unit.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|{"abcd":{"a":0.0,"b":1200.0,"c":3937.0,"d":0.0},"symbol":"ft[US]","baseMeasurement":{"ancestry":"L","type":"UM"},"type":"UAD"}|
 |unitOfMeasureID &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|oneOf[0]|string|optional|Unit Of Measure Id|SRN to unit of measure reference.|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--UnitOfMeasure:ftUS:|
 |propertyNames[]|oneOf[0]|string|optional|UOM Property Names|The list of property names, to which this meta data item provides Unit context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like "Data.StructureA.PropertyB" to define a unique context.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["HorizontalDeflection.EastWest", "HorizontalDeflection.NorthSouth"]|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of Frame of Reference Meta Data Item Data Properties, Section FrameOfReferenceCRS
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |kind|oneOf[1]|const string|required|CRS Reference Kind|The kind of reference, constant 'CRS' for FrameOfReferenceCRS.|<code>CRS</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|CRS|
 |name|oneOf[1]|string|optional|CRS Name|The name of the CRS.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|NAD27 * OGP-Usa Conus / North Dakota South [32021,15851]|
 |persistableReference|oneOf[1]|string|required|CRS Persistable Reference|The self-contained, persistable reference string uniquely identifying the CRS.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|{"authCode":{"auth":"EPSG","code":"32615"},"type":"LBC","ver":"PE_10_3_1","name":"WGS_1984_UTM_Zone_15N","wkt":"PROJCS[\"WGS_1984_UTM_Zone_15N\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-93.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0],AUTHORITY[\"EPSG\",32615]]"}|
 |coordinateReferenceSystemID &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)|oneOf[1]|string|optional|Coordinate Reference System Id|SRN to CRS reference.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:EPSG.32615:|
 |propertyNames[]|oneOf[1]|string|optional|CRS Property Names|The list of property names, to which this meta data item provides CRS context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like "Data.StructureA.PropertyB" to define a unique context.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["KickOffPosition.X", "KickOffPosition.Y"]|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of Frame of Reference Meta Data Item Data Properties, Section FrameOfReferenceDateTime
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |kind|oneOf[2]|const string|required|DateTime Reference Kind|The kind of reference, constant 'DateTime', for FrameOfReferenceDateTime.|<code>DateTime</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|DateTime|
 |name|oneOf[2]|string|optional|DateTime Name|The name of the DateTime format and reference.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|UTC|
 |persistableReference|oneOf[2]|string|required|DateTime Persistable Reference|The self-contained, persistable reference string uniquely identifying DateTime reference.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|{"format":"yyyy-MM-ddTHH:mm:ssZ","timeZone":"UTC","type":"DTM"}|
 |propertyNames[]|oneOf[2]|string|optional|DateTime Property Names|The list of property names, to which this meta data item provides DateTime context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like "Data.StructureA.PropertyB" to define a unique context.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["Acquisition.StartTime", "Acquisition.EndTime"]|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 5. Table of Frame of Reference Meta Data Item Data Properties, Section FrameOfReferenceAzimuthReference
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |kind|oneOf[3]|const string|required|AzimuthReference Reference Kind|The kind of reference, constant 'AzimuthReference', for FrameOfReferenceAzimuthReference.|<code>AzimuthReference</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AzimuthReference|
 |name|oneOf[3]|string|optional|AzimuthReference Name|The name of the CRS or the symbol/name of the unit.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|TrueNorth|
 |persistableReference|oneOf[3]|string|required|AzimuthReference Persistable Reference|The self-contained, persistable reference string uniquely identifying AzimuthReference.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|{"code":"TrueNorth","type":"AZR"}|
@@ -41,12 +75,12 @@ A meta data item, which allows the association of named properties or property v
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [AbstractSystemProperties.1.0.0](AbstractSystemProperties.1.0.0.md) | meta | many (as array) |
-| Included by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | meta | many (as array) |
-| Included by | [GenericMasterData.1.0.0](../manifest/GenericMasterData.1.0.0.md) | meta | many (as array) |
-| Included by | [GenericReferenceData.1.0.0](../manifest/GenericReferenceData.1.0.0.md) | meta | many (as array) |
-| Included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | meta | many (as array) |
-| Included by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | meta | many (as array) |
+| Included by | [AbstractSystemProperties.1.0.0](AbstractSystemProperties.1.0.0.md) | meta[] | many (as array) |
+| Included by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | meta[] | many (as array) |
+| Included by | [GenericMasterData.1.0.0](../manifest/GenericMasterData.1.0.0.md) | meta[] | many (as array) |
+| Included by | [GenericReferenceData.1.0.0](../manifest/GenericReferenceData.1.0.0.md) | meta[] | many (as array) |
+| Included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | meta[] | many (as array) |
+| Included by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | meta[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

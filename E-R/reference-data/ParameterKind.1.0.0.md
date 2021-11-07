@@ -15,7 +15,7 @@ ParameterKind describes the value type of the parameter. Known values are intege
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ParameterKind System Properties (Version 1.0.0)
+## 1. Table of ParameterKind System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,11 +42,19 @@ ParameterKind describes the value type of the parameter. Known values are intege
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ParameterKind Data Properties (Version 1.0.0)
+## 2. Table of ParameterKind Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of ParameterKind Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -62,6 +70,23 @@ ParameterKind describes the value type of the parameter. Known values are intege
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of ParameterKind Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 5. Table of ParameterKind Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -69,18 +94,19 @@ ParameterKind describes the value type of the parameter. Known values are intege
 
 # Reference Values for ParameterKind.1.0.0
 
+* Status: Published
+* Governance: OPEN
+* The table below shows all 6 values in the reference-values repository's manifest.
 
-Status: Published
 
-
-|Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
-|-----|-----|-----|-----|-----|-----|-----|
-|Data Object|dataObject|The activity parameter is of type object-reference; DataObjectParameter is expected to carry the reference to the involved object.|DataObject|Energistics|energyml|2.1|
-|Double|double|The activity parameter is of type floating point (double); DataQuantityParameter is expected to carry the value.|Double|Energistics|energyml|2.1|
-|Integer|integer|The activity parameter is of type integer; IntegerQuantityParameter is expected to carry the value.|Integer|Energistics|energyml|2.1|
-|String|string|The activity parameter is of type string; StringParameter is expected to carry the value.|String|Energistics|energyml|2.1|
-|Sub Activity|subActivity|The activity parameter is of type object-reference; DataObjectParameter is expected to carry the reference to the sub-activity.|SubActivity|Energistics|energyml|2.1|
-|Timestamp|timestamp|The activity parameter is of type timestamp; TimeIndexParameter is expected to carry the value.|Timestamp|Energistics|energyml|2.1|
+|`id` with prefix `namespace:reference-data--ParameterKind:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|DataObject|DataObject|Data Object|dataObject|The activity parameter is of type object-reference; DataObjectParameter is expected to carry the reference to the involved object.|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|
+|Double|Double|Double|double|The activity parameter is of type floating point (double); DataQuantityParameter is expected to carry the value.|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|
+|Integer|Integer|Integer|integer|The activity parameter is of type integer; IntegerQuantityParameter is expected to carry the value.|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|
+|String|String|String|string|The activity parameter is of type string; StringParameter is expected to carry the value.|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|
+|SubActivity|SubActivity|Sub Activity|subActivity|The activity parameter is of type object-reference; DataObjectParameter is expected to carry the reference to the sub-activity.|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|
+|Timestamp|Timestamp|Timestamp|timestamp|The activity parameter is of type timestamp; TimeIndexParameter is expected to carry the value.|Energistics|energyml|2.1|Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.|
 
 
  
@@ -92,8 +118,8 @@ Status: Published
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractActivityParameter.1.0.0](../abstract/AbstractActivityParameter.1.0.0.md) | ParameterKindID | one |
-| Referred to by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | Parameters.AllowedParameterKind | many (as array) |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | Parameters[].AllowedParameterKind | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

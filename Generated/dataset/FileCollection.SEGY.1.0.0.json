@@ -111,7 +111,8 @@
               "description": "The SEG-Y standard revision the SEG-Y file set is conforming to.",
               "example": "rev 0"
             }
-          }
+          },
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -119,7 +120,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }
@@ -131,6 +133,16 @@
   ],
   "additionalProperties": false,
   "x-osdu-review-status": "Accepted",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
   "x-osdu-inheriting-from-kind": [
     {
       "name": "Dataset",

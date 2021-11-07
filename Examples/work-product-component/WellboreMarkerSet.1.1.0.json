@@ -36,7 +36,9 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
+        "VerticalMeasurement.VerticalMeasurement",
         "Markers[].MarkerMeasuredDepth",
+        "Markers[].MarkerSubSeaVerticalDepth",
         "Markers[].PositiveVerticalDelta",
         "Markers[].NegativeVerticalDelta"
       ]
@@ -287,23 +289,22 @@
       "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
       "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
       "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031018:",
+      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
       "VerticalReferenceID": "Example VerticalReferenceID",
-      "VerticalMeasurementDescription": "Example VerticalMeasurementDescription",
-      "ReferencePoint": {
-        "ReferencePointID": "namespace:master-data--ChainedReferencePoint:SomeUniqueChainedReferencePointID:",
-        "OffsetX": 12345.6,
-        "OffsetY": 12345.6,
-        "OffsetZ": 12345.6,
-        "Type": "Chained3DimensionalReference",
-        "RadiusOfUncertainty": 0.05,
-        "VerticalUncertainty": 0.1
-      }
+      "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
     },
+    "AvailableMarkerProperties": [
+      {
+        "MarkerPropertyTypeID": "partition-id:reference-data--MarkerPropertyType:MissingThickness:",
+        "MarkerPropertyUnitID": "partition-id:reference-data--UnitOfMeasure:ft:",
+        "Name": "MissingThickness"
+      }
+    ],
     "Markers": [
       {
         "MarkerName": "Example MarkerName",
         "MarkerMeasuredDepth": 12345.6,
+        "MarkerSubSeaVerticalDepth": 12345.6,
         "MarkerDate": "2020-02-13T09:13:15.55Z",
         "MarkerObservationNumber": 12345.6,
         "MarkerInterpreter": "Example MarkerInterpreter",

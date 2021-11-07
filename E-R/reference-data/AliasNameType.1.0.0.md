@@ -14,7 +14,7 @@ Used to describe the type of name aliases.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of AliasNameType System Properties (Version 1.0.0)
+## 1. Table of AliasNameType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ Used to describe the type of name aliases.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of AliasNameType Data Properties (Version 1.0.0)
+## 2. Table of AliasNameType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of AliasNameType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,8 +69,25 @@ Used to describe the type of name aliases.
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of AliasNameType Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.AliasNameUniqueValueIndicator| |boolean|optional|Alias Name Unique Value Indicator|Indicates whether the value for alias names of a given alias name type must be universally unique. 'Y' indicates that there is a requirement for unique values. 'N' indicates that there is no requirement for unique values.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AliasNameTypeClassID &rarr; [AliasNameTypeClass](AliasNameTypeClass.1.0.0.md)| |string|optional|Alias Name Type Class Id|This supports the type of AliasName (such as Standard Identifier, System Identifier, and so on). AliasNameTypeClass is intended to be used to categorize alias name types by their general purpose, with values like "Standard Identifier", "System Identifier", and "Moniker". Combined with the AliasNameType, and DefinitionOrganisation one can define a complete context for a particular identifier or name. For example, a standard identifier of type Regulatory ID, from API, is the US standards regulatory ID; a standard identifier of type company ID, from BigOil, is BigOil's Standard ID; System Identifiers would be particular to systems of record, or other systems, and Monikers, things like display names, plot labels, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameTypeClass:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameTypeClass](AliasNameTypeClass.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 5. Table of AliasNameType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -70,27 +95,28 @@ Used to describe the type of name aliases.
 
 # Reference Values for AliasNameType.1.0.0
 
+* Status: Published
+* Governance: OPEN
+* The table below shows all 15 values in the reference-values repository's manifest.
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|Action|AliasNameTypeClassID|AliasNameUniqueValueIndicator|
-|-----|-----|-----|-----|-----|-----|-----|
-|Abbreviation|A shortened form of a word or phrase.|Abbreviation|OSDU|added|{{NAMESPACE}}:reference-data--AliasNameTypeClass:Abbreviation:|False|
-|Acronym|An abbreviation formed from the initial letters of the full name and pronounced as a word.|Acronym|OSDU|added|{{NAMESPACE}}:reference-data--AliasNameTypeClass:Acronym:|False|
-|Common Name|A common name by which a person, company, or other entity is known.|CommonName|OSDU|-|-|False|
-|Industry Code|Short identifier from industry standard register|IndustryCode|OSDU|-|-|False|
-|Industry Name|Name from industry standard register. |IndustryName|OSDU|-|-|False|
-|Lease Identifier|A name usually associated with the lease or block, the leaseholder, or other entity associated with the lease.|LeaseIdentifier|OSDU|-|-|False|
-|Local Language Name|An alias name in local language.|LocalLanguageName|OSDU|-|-|False|
-|Preferred Name|Preferred name assigned by the firm. |PreferredName|OSDU|-|-|False|
-|Project Number|This is the number by which a project is known.|ProjectNumber|OSDU|-|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|True|
-|Regulatory Identifier |The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).|RegulatoryIdentifier |OSDU|-|{{NAMESPACE}}:reference-data--AliasNameTypeClass:StandardIdentifier:|True|
-|Regulatory Name|The name assigned and used by the regulatory agency that permitted the facility (e.g. well).|RegulatoryName|OSDU|-|-|False|
-|Short Name|A short name or abbreviated name.|ShortName|OSDU|-|-|False|
-|Subscription Well Name|Well name supplied by subscription organisation. |SubscriptionWellName|OSDU|-|-|False|
-|Unique Identifier|Unique company identifier tagged to an object throughout it&#x27;s lifecycle. (e.g. well, wellbore) |UniqueIdentifier|OSDU|-|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|True|
-|Wellbore Number|A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.|WellboreNumber|OSDU|-|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|True|
+|`id` with prefix `namespace:reference-data--AliasNameType:`|Code|Name|Description|AttributionAuthority|AliasNameUniqueValueIndicator|AliasNameTypeClassID|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Abbreviation|Abbreviation|Abbreviation|A shortened form of a word or phrase.|OSDU|False|{{NAMESPACE}}:reference-data--AliasNameTypeClass:Abbreviation:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|Acronym|Acronym|Acronym|An abbreviation formed from the initial letters of the full name and pronounced as a word.|OSDU|False|{{NAMESPACE}}:reference-data--AliasNameTypeClass:Acronym:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|CommonName|CommonName|Common Name|A common name by which a person, company, or other entity is known.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|IndustryCode|IndustryCode|Industry Code|Short identifier from industry standard register|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|IndustryName|IndustryName|Industry Name|Name from industry standard register. |OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|LeaseIdentifier|LeaseIdentifier|Lease Identifier|A name usually associated with the lease or block, the leaseholder, or other entity associated with the lease.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|LocalLanguageName|LocalLanguageName|Local Language Name|An alias name in local language.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|PreferredName|PreferredName|Preferred Name|Preferred name assigned by the firm. |OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|ProjectNumber|ProjectNumber|Project Number|This is the number by which a project is known.|OSDU|True|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|RegulatoryIdentifier|RegulatoryIdentifier |Regulatory Identifier |The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).|OSDU|True|{{NAMESPACE}}:reference-data--AliasNameTypeClass:StandardIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|RegulatoryName|RegulatoryName|Regulatory Name|The name assigned and used by the regulatory agency that permitted the facility (e.g. well).|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|ShortName|ShortName|Short Name|A short name or abbreviated name.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|SubscriptionWellName|SubscriptionWellName|Subscription Well Name|Well name supplied by subscription organisation. |OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|UniqueIdentifier|UniqueIdentifier|Unique Identifier|Unique company identifier tagged to an object throughout it&#x27;s lifecycle. (e.g. well, wellbore) |OSDU|True|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|WellboreNumber|WellboreNumber|Wellbore Number|A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.|OSDU|True|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
 
 
  
@@ -102,7 +128,7 @@ Status: Published
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md) | AliasNameTypeID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

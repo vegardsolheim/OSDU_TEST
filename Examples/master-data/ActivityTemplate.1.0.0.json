@@ -29,7 +29,17 @@
   "ancestry": {
     "parents": []
   },
-  "meta": [],
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "Parameters[0].DefaultValue.DataQuantityParameter"
+      ]
+    }
+  ],
   "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
@@ -145,6 +155,8 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
+    "Name": "Example Name",
+    "Description": "Example Description",
     "Parameters": [
       {
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:Integer:",
@@ -184,7 +196,7 @@
           "PropertyTypeID": "namespace:reference-data--PropertyType:ace68d4c-7400-431d-9a33-0541b8bfc4b4:",
           "Name": "dip azimuth"
         },
-        "UnitQuantityID": "namespace:reference-data--UnitQuantity:1:"
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:plane%20angle:"
       }
     ],
     "ExtensionProperties": {}

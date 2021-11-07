@@ -14,7 +14,7 @@ Used to describe the type of currencies.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of Currency System Properties (Version 1.0.0)
+## 1. Table of Currency System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ Used to describe the type of currencies.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of Currency Data Properties (Version 1.0.0)
+## 2. Table of Currency Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of Currency Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,8 +69,25 @@ Used to describe the type of currencies.
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of Currency Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.CurrencySymbolText| |string|optional|Currency Symbol Text|The symbol for the currency.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CurrencyCodeNumericNumber| |integer|optional|Currency Code Numeric Number|Standard numeric number assigned to a currency|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 5. Table of Currency Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -70,113 +95,114 @@ Used to describe the type of currencies.
 
 # Reference Values for Currency.1.0.0
 
+* Status: Published
+* Governance: OPEN
+* The table below **is truncated** and shows only 100 of total 179 values in the reference-values repository's manifest.
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|CurrencyCodeNumericNumber|CurrencySymbolText|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Afghani|Currency used in Afghanistan.|AFN|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|971|؋|
-|Algerian Dinar|Currency used in Algeria.|DZD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|12|د.ج|
-|Argentine Peso|Currency used in Argentina.|ARS|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|32|$|
-|Armenian Dram|Currency used in Armenia.|AMD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|51|դր.|
-|Aruban Florin|Currency used in Aruba.|AWG|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|533|ƒ|
-|Australian Dollar|Currency used in Australia, Christmas Island, Cocos (Keeling) Islands (the), Heard Island and McDonald Islands, Kiribati, Nauru, Norfolk Island, Tuvalu.|AUD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|36|$|
-|Azerbaijan Manat|Currency used in Azerbaijan.|AZN|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|944|m|
-|Bahamian Dollar|Currency used in Bahamas (the).|BSD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|44|$|
-|Bahraini Dinar|Currency used in Bahrain.|BHD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|48|.د.ب|
-|Barbados Dollar|Currency used in Barbados.|BBD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|52|$|
-|Belarusian Ruble|Currency used in Belarus.|BYN|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|933|Br|
-|Belize Dollar|Currency used in Belize.|BZD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|84|$|
-|Bermudian Dollar|Currency used in Bermuda.|BMD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|60|$|
-|Boliviano|Currency used in Bolivia (Plurinational State of).|BOB|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|68|Bs.|
-|Brazilian Real|Currency used in Brazil.|BRL|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|986|R$|
-|Brunei Dollar|Currency used in Brunei Darussalam.|BND|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|96|$|
-|Bulgarian Lev|Currency used in Bulgaria.|BGN|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|975|лв|
-|Burundi Franc|Currency used in Burundi.|BIF|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|108|Fr|
-|CFA Franc BCEAO|Currency used in Benin, Burkina Faso, Côte d&#x27;Ivoire, Guinea-Bissau, Mali, Niger (the), Senegal, Togo.|XOF|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|952|Fr|
-|CFA Franc BEAC|Currency used in Cameroon, Central African Republic (the), Chad, Congo (the), Equatorial Guinea, Gabon.|XAF|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|950|Fr|
-|CFP Franc|Currency used in French Polynesia, New Caledonia, Wallis and Futuna.|XPF|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|953|Fr|
-|Cabo Verde Escudo|Currency used in Cabo Verde.|CVE|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|132|Esc or $|
-|Canadian Dollar|Currency used in Canada.|CAD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|124|$|
-|Cayman Islands Dollar|Currency used in Cayman Islands (the).|KYD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|136|$|
-|Chilean Peso|Currency used in Chile.|CLP|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|152|$|
-|Colombian Peso|Currency used in Colombia.|COP|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|170|$|
-|Comorian Franc |Currency used in Comoros (the).|KMF|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|174|Fr|
-|Congolese Franc|Currency used in Congo (the Democratic Republic of the).|CDF|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|976|Fr|
-|Convertible Mark|Currency used in Bosnia and Herzegovina.|BAM|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|977|КМ|
-|Costa Rican Colon|Currency used in Costa Rica.|CRC|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|188|₡|
-|Cuban Peso|Currency used in Cuba.|CUP|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|192|$|
-|Czech Koruna|Currency used in Czechia.|CZK|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|203|Kč|
-|Dalasi|Currency used in Gambia (the).|GMD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|270|D|
-|Danish Krone|Currency used in Denmark, Faroe Islands (the), Greenland.|DKK|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|208|kr|
-|Denar|Currency used in North Macedonia.|MKD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|807|ден|
-|Djibouti Franc|Currency used in Djibouti.|DJF|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|262|Fr|
-|Dominican Peso|Currency used in Dominican Republic (the).|DOP|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|214|$|
-|East Caribbean Dollar|Currency used in Anguilla, Antigua and Barbuda, Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines.|XCD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|951|$|
-|Egyptian Pound|Currency used in Egypt.|EGP|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|818|ج.م|
-|El Salvador Colon|Currency used in El Salvador.|SVC|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|222|₡|
-|Ethiopian Birr|Currency used in Ethiopia.|ETB|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|230|Br|
-|Euro|Currency used in Åland Islands, Andorra, Austria, Belgium, Cyprus, Estonia, Finland, France, French Guiana, French Southern Territories (the), Germany, Greece, Guadeloupe, Holy See (the), Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Martinique, Mayotte, Monaco, Montenegro, Netherlands (the), Portugal, Réunion, Saint Barthélemy, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Slovakia, Slovenia, Spain.|EUR|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|978|€|
-|Falkland Islands Pound|Currency used in Falkland Islands (the) [Malvinas].|FKP|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|238|£|
-|Fiji Dollar|Currency used in Fiji.|FJD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|242|$|
-|Forint|Currency used in Hungary.|HUF|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|348|Ft|
-|Ghana Cedi|Currency used in Ghana.|GHS|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|936|₵|
-|Gibraltar Pound|Currency used in Gibraltar.|GIP|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|292|£|
-|Gourde|Currency used in Haiti.|HTG|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|332|G|
-|Guinean Franc|Currency used in Guinea.|GNF|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|324|Fr|
-|Guyana Dollar|Currency used in Guyana.|GYD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|328|$|
-|Hong Kong Dollar|Currency used in Hong Kong.|HKD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|344|$|
-|Iceland Krona|Currency used in Iceland.|ISK|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|352|kr|
-|Indian Rupee|Currency used in Bhutan, India.|INR|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|356|₹|
-|Iranian Rial|Currency used in Iran (Islamic Republic of).|IRR|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|364|﷼|
-|Iraqi Dinar|Currency used in Iraq.|IQD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|368|ع.د|
-|Jamaican Dollar|Currency used in Jamaica.|JMD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|388|$|
-|Jordanian Dinar|Currency used in Jordan.|JOD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|400|د.ا|
-|Kenyan Shilling|Currency used in Kenya.|KES|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|404|Sh|
-|Kuna|Currency used in Croatia.|HRK|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|191|kn|
-|Kuwaiti Dinar|Currency used in Kuwait.|KWD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|414|د.ك|
-|Kwanza|Currency used in Angola.|AOA|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|973|Kz|
-|Lao Kip|Currency used in .|LAK|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|418|₭|
-|Lari|Currency used in Georgia.|GEL|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|981|ლ|
-|Lebanese Pound|Currency used in Lebanon.|LBP|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|422|ل.ل|
-|Lek|Currency used in Albania.|ALL|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|8|L|
-|Lempira|Currency used in Honduras.|HNL|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|340|L|
-|Liberian Dollar|Currency used in Liberia.|LRD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|430|$|
-|Libyan Dinar|Currency used in Libya.|LYD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|434|ل.د|
-|Lilangeni|Currency used in Eswatini.|SZL|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|748|L|
-|Loti|Currency used in Lesotho.|LSL|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|426|L|
-|Malagasy Ariary|Currency used in Madagascar.|MGA|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|969|Ar|
-|Malawi Kwacha|Currency used in Malawi.|MWK|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|454|MK|
-|Malaysian Ringgit|Currency used in Malaysia.|MYR|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|458|RM|
-|Mvdol|Currency used in Bolivia (Plurinational State of).|BOV|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|984|-|
-|Nakfa|Currency used in Eritrea.|ERN|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|232|Nfk|
-|Netherlands Antillean Guilder|Currency used in Curaçao, Sint Maarten (Dutch part).|ANG|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|532|ƒ|
-|New Israeli Sheqel|Currency used in Israel.|ILS|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|376|₪|
-|New Zealand Dollar|Currency used in Cook Islands (the), New Zealand, Niue, Pitcairn, Tokelau.|NZD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|554|$|
-|Ngultrum|Currency used in Bhutan.|BTN|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|64|Nu.|
-|North Korean Won|Currency used in .|KPW|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|408|₩|
-|Norwegian Krone|Currency used in Bouvet Island, Norway, Svalbard and Jan Mayen.|NOK|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|578|kr|
-|Pataca|Currency used in Macao.|MOP|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|446|P|
-|Peso Convertible|Currency used in Cuba.|CUC|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|931|$|
-|Pound Sterling|Currency used in Guernsey, Isle of Man, Jersey, United Kingdom of Great Britain and Northern Ireland (the).|GBP|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|826|£|
-|Pula|Currency used in Botswana.|BWP|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|72|P|
-|Quetzal|Currency used in Guatemala.|GTQ|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|320|Q|
-|Rand|Currency used in Lesotho, Namibia, South Africa.|ZAR|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|710|R|
-|Riel|Currency used in Cambodia.|KHR|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|116|៛|
-|Rufiyaa|Currency used in Maldives.|MVR|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|462|.ރ|
-|Rupiah|Currency used in Indonesia.|IDR|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|360|Rp|
-|SDR (Special Drawing Right)|Currency used in .|XDR|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|960|-|
-|Som|Currency used in Kyrgyzstan.|KGS|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|417|лв|
-|Swiss Franc|Currency used in Liechtenstein, Switzerland.|CHF|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|756|Fr|
-|Taka|Currency used in Bangladesh.|BDT|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|50|৳|
-|Tenge|Currency used in Kazakhstan.|KZT|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|398|₸|
-|US Dollar|Currency used in American Samoa, Bonaire, Sint Eustatius and Saba, British Indian Ocean Territory (the), Ecuador, El Salvador, Guam, Haiti, Marshall Islands (the), Micronesia (Federated States of), Northern Mariana Islands (the), Palau, Panama, Puerto Rico, Timor-Leste, Turks and Caicos Islands (the), United States Minor Outlying Islands (the), United States of America (the), Virgin Islands (British), Virgin Islands (U.S.).|USD|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|840|$|
-|Unidad de Fomento|Currency used in Chile.|CLF|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|990|-|
-|Unidad de Valor Real|Currency used in Colombia.|COU|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|970|-|
-|Won|Currency used in Korea (the Republic of).|KRW|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|410|₩|
-|Yen|Currency used in Japan.|JPY|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|392|¥|
-|Yuan Renminbi|Currency used in China.|CNY|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|156|¥|
+|`id` with prefix `namespace:reference-data--Currency:`|Code|Name|Description|AttributionAuthority|AttributionPublication|AttributionRevision|CurrencyCodeNumericNumber|CurrencySymbolText|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|AFN|AFN|Afghani|Currency used in Afghanistan.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|971|؋|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|ALL|ALL|Lek|Currency used in Albania.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|8|L|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|AMD|AMD|Armenian Dram|Currency used in Armenia.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|51|դր.|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|ANG|ANG|Netherlands Antillean Guilder|Currency used in Curaçao, Sint Maarten (Dutch part).|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|532|ƒ|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|AOA|AOA|Kwanza|Currency used in Angola.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|973|Kz|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|ARS|ARS|Argentine Peso|Currency used in Argentina.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|32|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|AUD|AUD|Australian Dollar|Currency used in Australia, Christmas Island, Cocos (Keeling) Islands (the), Heard Island and McDonald Islands, Kiribati, Nauru, Norfolk Island, Tuvalu.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|36|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|AWG|AWG|Aruban Florin|Currency used in Aruba.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|533|ƒ|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|AZN|AZN|Azerbaijan Manat|Currency used in Azerbaijan.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|944|m|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|BAM|BAM|Convertible Mark|Currency used in Bosnia and Herzegovina.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|977|КМ|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|BBD|BBD|Barbados Dollar|Currency used in Barbados.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|52|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|BDT|BDT|Taka|Currency used in Bangladesh.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|50|৳|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|BGN|BGN|Bulgarian Lev|Currency used in Bulgaria.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|975|лв|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|BHD|BHD|Bahraini Dinar|Currency used in Bahrain.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|48|.د.ب|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|BIF|BIF|Burundi Franc|Currency used in Burundi.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|108|Fr|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|BMD|BMD|Bermudian Dollar|Currency used in Bermuda.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|60|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|BND|BND|Brunei Dollar|Currency used in Brunei Darussalam.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|96|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|BOB|BOB|Boliviano|Currency used in Bolivia (Plurinational State of).|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|68|Bs.|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|BOV|BOV|Mvdol|Currency used in Bolivia (Plurinational State of).|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|984|-|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|BRL|BRL|Brazilian Real|Currency used in Brazil.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|986|R$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|BSD|BSD|Bahamian Dollar|Currency used in Bahamas (the).|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|44|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|BTN|BTN|Ngultrum|Currency used in Bhutan.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|64|Nu.|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|BWP|BWP|Pula|Currency used in Botswana.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|72|P|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|BYN|BYN|Belarusian Ruble|Currency used in Belarus.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|933|Br|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|BZD|BZD|Belize Dollar|Currency used in Belize.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|84|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|CAD|CAD|Canadian Dollar|Currency used in Canada.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|124|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|CDF|CDF|Congolese Franc|Currency used in Congo (the Democratic Republic of the).|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|976|Fr|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|CHF|CHF|Swiss Franc|Currency used in Liechtenstein, Switzerland.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|756|Fr|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|CLF|CLF|Unidad de Fomento|Currency used in Chile.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|990|-|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|CLP|CLP|Chilean Peso|Currency used in Chile.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|152|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|CNY|CNY|Yuan Renminbi|Currency used in China.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|156|¥|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|COP|COP|Colombian Peso|Currency used in Colombia.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|170|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|COU|COU|Unidad de Valor Real|Currency used in Colombia.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|970|-|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|CRC|CRC|Costa Rican Colon|Currency used in Costa Rica.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|188|₡|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|CUC|CUC|Peso Convertible|Currency used in Cuba.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|931|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|CUP|CUP|Cuban Peso|Currency used in Cuba.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|192|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|CVE|CVE|Cabo Verde Escudo|Currency used in Cabo Verde.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|132|Esc or $|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|CZK|CZK|Czech Koruna|Currency used in Czechia.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|203|Kč|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|DJF|DJF|Djibouti Franc|Currency used in Djibouti.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|262|Fr|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|DKK|DKK|Danish Krone|Currency used in Denmark, Faroe Islands (the), Greenland.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|208|kr|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|DOP|DOP|Dominican Peso|Currency used in Dominican Republic (the).|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|214|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|DZD|DZD|Algerian Dinar|Currency used in Algeria.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|12|د.ج|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|EGP|EGP|Egyptian Pound|Currency used in Egypt.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|818|ج.م|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|ERN|ERN|Nakfa|Currency used in Eritrea.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|232|Nfk|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|ETB|ETB|Ethiopian Birr|Currency used in Ethiopia.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|230|Br|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|EUR|EUR|Euro|Currency used in Åland Islands, Andorra, Austria, Belgium, Cyprus, Estonia, Finland, France, French Guiana, French Southern Territories (the), Germany, Greece, Guadeloupe, Holy See (the), Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Martinique, Mayotte, Monaco, Montenegro, Netherlands (the), Portugal, Réunion, Saint Barthélemy, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Slovakia, Slovenia, Spain.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|978|€|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|FJD|FJD|Fiji Dollar|Currency used in Fiji.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|242|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|FKP|FKP|Falkland Islands Pound|Currency used in Falkland Islands (the) [Malvinas].|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|238|£|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|GBP|GBP|Pound Sterling|Currency used in Guernsey, Isle of Man, Jersey, United Kingdom of Great Britain and Northern Ireland (the).|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|826|£|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|GEL|GEL|Lari|Currency used in Georgia.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|981|ლ|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|GHS|GHS|Ghana Cedi|Currency used in Ghana.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|936|₵|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|GIP|GIP|Gibraltar Pound|Currency used in Gibraltar.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|292|£|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|GMD|GMD|Dalasi|Currency used in Gambia (the).|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|270|D|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|GNF|GNF|Guinean Franc|Currency used in Guinea.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|324|Fr|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|GTQ|GTQ|Quetzal|Currency used in Guatemala.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|320|Q|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|GYD|GYD|Guyana Dollar|Currency used in Guyana.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|328|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|HKD|HKD|Hong Kong Dollar|Currency used in Hong Kong.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|344|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|HNL|HNL|Lempira|Currency used in Honduras.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|340|L|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|HRK|HRK|Kuna|Currency used in Croatia.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|191|kn|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|HTG|HTG|Gourde|Currency used in Haiti.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|332|G|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|HUF|HUF|Forint|Currency used in Hungary.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|348|Ft|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|IDR|IDR|Rupiah|Currency used in Indonesia.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|360|Rp|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|ILS|ILS|New Israeli Sheqel|Currency used in Israel.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|376|₪|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|INR|INR|Indian Rupee|Currency used in Bhutan, India.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|356|₹|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|IQD|IQD|Iraqi Dinar|Currency used in Iraq.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|368|ع.د|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|IRR|IRR|Iranian Rial|Currency used in Iran (Islamic Republic of).|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|364|﷼|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|ISK|ISK|Iceland Krona|Currency used in Iceland.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|352|kr|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|JMD|JMD|Jamaican Dollar|Currency used in Jamaica.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|388|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|JOD|JOD|Jordanian Dinar|Currency used in Jordan.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|400|د.ا|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|JPY|JPY|Yen|Currency used in Japan.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|392|¥|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|KES|KES|Kenyan Shilling|Currency used in Kenya.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|404|Sh|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|KGS|KGS|Som|Currency used in Kyrgyzstan.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|417|лв|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|KHR|KHR|Riel|Currency used in Cambodia.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|116|៛|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|KMF|KMF|Comorian Franc |Currency used in Comoros (the).|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|174|Fr|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|KPW|KPW|North Korean Won|Currency used in .|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|408|₩|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|KRW|KRW|Won|Currency used in Korea (the Republic of).|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|410|₩|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|KWD|KWD|Kuwaiti Dinar|Currency used in Kuwait.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|414|د.ك|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|KYD|KYD|Cayman Islands Dollar|Currency used in Cayman Islands (the).|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|136|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|KZT|KZT|Tenge|Currency used in Kazakhstan.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|398|₸|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|LAK|LAK|Lao Kip|Currency used in .|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|418|₭|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|LBP|LBP|Lebanese Pound|Currency used in Lebanon.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|422|ل.ل|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|LRD|LRD|Liberian Dollar|Currency used in Liberia.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|430|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|LSL|LSL|Loti|Currency used in Lesotho.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|426|L|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|LYD|LYD|Libyan Dinar|Currency used in Libya.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|434|ل.د|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|MGA|MGA|Malagasy Ariary|Currency used in Madagascar.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|969|Ar|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|MKD|MKD|Denar|Currency used in North Macedonia.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|807|ден|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|MOP|MOP|Pataca|Currency used in Macao.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|446|P|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|MVR|MVR|Rufiyaa|Currency used in Maldives.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|462|.ރ|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|MWK|MWK|Malawi Kwacha|Currency used in Malawi.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|454|MK|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|MYR|MYR|Malaysian Ringgit|Currency used in Malaysia.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|458|RM|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|NOK|NOK|Norwegian Krone|Currency used in Bouvet Island, Norway, Svalbard and Jan Mayen.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|578|kr|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|NZD|NZD|New Zealand Dollar|Currency used in Cook Islands (the), New Zealand, Niue, Pitcairn, Tokelau.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|554|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|SVC|SVC|El Salvador Colon|Currency used in El Salvador.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|222|₡|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|SZL|SZL|Lilangeni|Currency used in Eswatini.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|748|L|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|USD|USD|US Dollar|Currency used in American Samoa, Bonaire, Sint Eustatius and Saba, British Indian Ocean Territory (the), Ecuador, El Salvador, Guam, Haiti, Marshall Islands (the), Micronesia (Federated States of), Northern Mariana Islands (the), Palau, Panama, Puerto Rico, Timor-Leste, Turks and Caicos Islands (the), United States Minor Outlying Islands (the), United States of America (the), Virgin Islands (British), Virgin Islands (U.S.).|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|840|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|XAF|XAF|CFA Franc BEAC|Currency used in Cameroon, Central African Republic (the), Chad, Congo (the), Equatorial Guinea, Gabon.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|950|Fr|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|XCD|XCD|East Caribbean Dollar|Currency used in Anguilla, Antigua and Barbuda, Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|951|$|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|XDR|XDR|SDR (Special Drawing Right)|Currency used in .|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|960|-|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|XOF|XOF|CFA Franc BCEAO|Currency used in Benin, Burkina Faso, Côte d&#x27;Ivoire, Guinea-Bissau, Mali, Niger (the), Senegal, Togo.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|952|Fr|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|XPF|XPF|CFP Franc|Currency used in French Polynesia, New Caledonia, Wallis and Futuna.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|953|Fr|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
+|ZAR|ZAR|Rand|Currency used in Lesotho, Namibia, South Africa.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|710|R|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|
 
 **_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
 
@@ -188,8 +214,8 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | FundsAuthorizations.CurrencyID | many (as array) |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | FundsAuthorizations[].CurrencyID | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

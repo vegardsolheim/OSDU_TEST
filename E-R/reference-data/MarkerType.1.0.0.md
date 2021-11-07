@@ -14,7 +14,7 @@ Used to describe the type of markers.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of MarkerType System Properties (Version 1.0.0)
+## 1. Table of MarkerType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ Used to describe the type of markers.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of MarkerType Data Properties (Version 1.0.0)
+## 2. Table of MarkerType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of MarkerType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ Used to describe the type of markers.
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of MarkerType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,19 +84,20 @@ Used to describe the type of markers.
 
 # Reference Values for MarkerType.1.0.0
 
+* Status: Published
+* Governance: OPEN
+* The table below shows all 7 values in the reference-values repository's manifest.
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|Bio Stratigraphy|A bio-stratigraphic marker. Bio-stratigraphy is the branch of stratigraphy which focuses on correlating and assigning relative ages of rock strata by using the fossil assemblages contained within them.|BioStratigraphy|OSDU|
-|Chrono Stratigraphy|A chrono-stratigraphic marker. Chrono-stratigraphy is the branch of stratigraphy that studies the ages of rock strata in relation to time.|ChronoStratigraphy|OSDU|
-|Fluid Stratigraphy|A fluid stratigraphic marker. Typically identifying a change of pore fluid type.|FluidStratigraphy|OSDU|
-|Litho Stratigraphy|A litho-stratigraphic marker. Litho-stratigraphy is a sub-discipline of stratigraphy, the geological science associated with the study of strata or rock layers.|LithoStratigraphy|OSDU|
-|Magneto Stratigraphy|A magneto stratigraphic marker. Magneto-stratigraphy is a geophysical correlation technique used to date sedimentary and volcanic sequences.|MagnetoStratigraphy|OSDU|
-|Seismic|A seismic marker, typically based on an interpretation of seismic reflection data.|Seismic|OSDU|
-|Sequence Stratigraphy|A sequence stratigraphic marker. Sequence stratigraphy is a branch of geology that attempts to subdivide and link sedimentary deposits into unconformity bound units on a variety of scales and explain these stratigraphic units in terms of variations in sediment supply and variations in the rate of change in accommodation space.|SequenceStratigraphy|OSDU|
+|`id` with prefix `namespace:reference-data--MarkerType:`|Code|Name|Description|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|BioStratigraphy|BioStratigraphy|Bio Stratigraphy|A bio-stratigraphic marker. Bio-stratigraphy is the branch of stratigraphy which focuses on correlating and assigning relative ages of rock strata by using the fossil assemblages contained within them.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
+|ChronoStratigraphy|ChronoStratigraphy|Chrono Stratigraphy|A chrono-stratigraphic marker. Chrono-stratigraphy is the branch of stratigraphy that studies the ages of rock strata in relation to time.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
+|FluidStratigraphy|FluidStratigraphy|Fluid Stratigraphy|A fluid stratigraphic marker. Typically identifying a change of pore fluid type.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
+|LithoStratigraphy|LithoStratigraphy|Litho Stratigraphy|A litho-stratigraphic marker. Litho-stratigraphy is a sub-discipline of stratigraphy, the geological science associated with the study of strata or rock layers.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
+|MagnetoStratigraphy|MagnetoStratigraphy|Magneto Stratigraphy|A magneto stratigraphic marker. Magneto-stratigraphy is a geophysical correlation technique used to date sedimentary and volcanic sequences.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
+|Seismic|Seismic|Seismic|A seismic marker, typically based on an interpretation of seismic reflection data.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
+|SequenceStratigraphy|SequenceStratigraphy|Sequence Stratigraphy|A sequence stratigraphic marker. Sequence stratigraphy is a branch of geology that attempts to subdivide and link sedimentary deposits into unconformity bound units on a variety of scales and explain these stratigraphic units in terms of variations in sediment supply and variations in the rate of change in accommodation space.|OSDU|Workbook Published/MarkerType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
@@ -91,9 +108,9 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
-| Referred to by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | Markers.MarkerTypeID | many (as array) |
-| Referred to by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | Markers.MarkerTypeID | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | Markers[].MarkerTypeID | many (as array) |
+| Referred to by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | Markers[].MarkerTypeID | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

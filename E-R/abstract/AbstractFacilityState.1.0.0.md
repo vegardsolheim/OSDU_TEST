@@ -26,7 +26,7 @@ The life cycle status of a facility at some point in time.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityStates | many (as array) |
+| Included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilityStates[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

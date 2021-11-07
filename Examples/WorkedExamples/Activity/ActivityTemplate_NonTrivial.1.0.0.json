@@ -28,6 +28,8 @@
   },
   "meta": [],
   "data": {
+    "Name": "Reservoir Volume Calculation",
+    "Description": "A multi-horizon work-step describing the inputs and output of a reservoir volume calculation",
     "Source": "Operator defined non-trivial example activity template",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "VersionCreationReason": "Example revision",

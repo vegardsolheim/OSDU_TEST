@@ -9,6 +9,30 @@
     "OpenVDS",
     "OpenZGY"
   ],
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.LiveTraceOutline"
+        },
+        {
+          "path": "data.SpatialArea"
+        },
+        {
+          "path": "data.SpatialPoint"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
@@ -210,7 +234,7 @@
         "ReplacementVelocity": {
           "type": "number",
           "description": "Value used to produce vertical static shifts in data",
-          "x-osdu-frame-of-reference": "UOM:velocity"
+          "x-osdu-frame-of-reference": "UOM:length per time"
         },
         "ShiftApplied": {
           "type": "number",
@@ -267,12 +291,12 @@
         "RangeAmplitudeMax": {
           "type": "number",
           "description": "The actual maximum amplitude value found in the dataset.",
-          "x-osdu-frame-of-reference": "UOM:impedance"
+          "x-osdu-frame-of-reference": "UOM:"
         },
         "RangeAmplitudeMin": {
           "type": "number",
           "description": "The actual minimum amplitude value found in the dataset.",
-          "x-osdu-frame-of-reference": "UOM:impedance"
+          "x-osdu-frame-of-reference": "UOM:"
         },
         "StackAngleRangeMax": {
           "type": "number",

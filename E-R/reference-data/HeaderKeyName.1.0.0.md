@@ -14,7 +14,7 @@ Reference data for header names of standard fields used in storage file formats,
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of HeaderKeyName System Properties (Version 1.0.0)
+## 1. Table of HeaderKeyName System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ Reference data for header names of standard fields used in storage file formats,
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of HeaderKeyName Data Properties (Version 1.0.0)
+## 2. Table of HeaderKeyName Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of HeaderKeyName Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ Reference data for header names of standard fields used in storage file formats,
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of HeaderKeyName Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,36 +84,37 @@ Reference data for header names of standard fields used in storage file formats,
 
 # Reference Values for HeaderKeyName.1.0.0
 
+* Status: Published
+* Governance: OPEN
+* The table below shows all 24 values in the reference-values repository's manifest.
 
-Status: Published
 
-
-|Name|Description|Code|
-|-----|-----|-----|
-|CMPX|X coordinate of bin center|CMPX|
-|CMPY|Y coordinate of bin center|CMPY|
-|CMP|Bin number for 2D|CMP|
-|Crossline|Crossline coordinate of bin center|Crossline|
-|Datum Elevation REC|Elevation of vertical datum at receiver, referenced to geodetic datum of CRS|DATUMELEVREC|
-|Datum Elevation SRC|Elevation of vertical datum at source, referenced to geodetic datum of CRS|DATUMELEVSRC|
-|Inline|Inline coordinate of bin center|Inline|
-|NSAMP|Number of samples|NSAMP|
-|REC-Elev|Receiver elevation|RECELEV|
-|REC-Water-Z|Receiver water depth|RECWATERZ|
-|RECX|X coordinate of receiver|RECX|
-|RECY|Y coordinate of receiver|RECY|
-|SAMPINT|Sample interval|SAMPINT|
-|SP-Scalar|Scalar for Shotpoint number|SPSCALAR|
-|SP|Shotpoint number|SP|
-|SRC-Elev|Source ground elevation|SRCELEV|
-|SRC-Water-Z|Source water depth|SRCWATERZ|
-|SRCX|X coordinate of energy source|SRCX|
-|SRCY|Y coordinate of energy source|SRCY|
-|SRCZ|Source depth|SRCZ|
-|Start Time|The time associated with the first sample, often the delay recording time.|STARTTIME|
-|Time Datum|Elevation at zero time, usually referenced to MSL.|TIMEDATUM|
-|XY-Scalar|Scalar for position coordinates|XYSCALAR|
-|Z-Scalar|Scalar for elevations|ZSCALAR|
+|`id` with prefix `namespace:reference-data--HeaderKeyName:`|Code|Name|Description|Source|
+|-----|-----|-----|-----|-----|
+|CMPX|CMPX|CMPX|X coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|CMPY|CMPY|CMPY|Y coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|CMP|CMP|CMP|Bin number for 2D|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|Crossline|Crossline|Crossline|Crossline coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|DATUMELEVREC|DATUMELEVREC|Datum Elevation REC|Elevation of vertical datum at receiver, referenced to geodetic datum of CRS|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|DATUMELEVSRC|DATUMELEVSRC|Datum Elevation SRC|Elevation of vertical datum at source, referenced to geodetic datum of CRS|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|Inline|Inline|Inline|Inline coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|NSAMP|NSAMP|NSAMP|Number of samples|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|RECELEV|RECELEV|REC-Elev|Receiver elevation|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|RECWATERZ|RECWATERZ|REC-Water-Z|Receiver water depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|RECX|RECX|RECX|X coordinate of receiver|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|RECY|RECY|RECY|Y coordinate of receiver|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SAMPINT|SAMPINT|SAMPINT|Sample interval|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SPSCALAR|SPSCALAR|SP-Scalar|Scalar for Shotpoint number|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SP|SP|SP|Shotpoint number|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SRCELEV|SRCELEV|SRC-Elev|Source ground elevation|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SRCWATERZ|SRCWATERZ|SRC-Water-Z|Source water depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SRCX|SRCX|SRCX|X coordinate of energy source|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SRCY|SRCY|SRCY|Y coordinate of energy source|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SRCZ|SRCZ|SRCZ|Source depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|STARTTIME|STARTTIME|Start Time|The time associated with the first sample, often the delay recording time.|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|TIMEDATUM|TIMEDATUM|Time Datum|Elevation at zero time, usually referenced to MSL.|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|XYSCALAR|XYSCALAR|XY-Scalar|Scalar for position coordinates|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|ZSCALAR|ZSCALAR|Z-Scalar|Scalar for elevations|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
@@ -108,8 +125,8 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping.KeyName | many (as array) |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping[].KeyName | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -17,6 +17,7 @@ class ProposalConstants(object):
     HDR_PRP = ['Name', 'Title', 'Description', 'Type', 'Format', 'Constant', 'Example', 'Referenced Object',
                'RO Version', 'RO Group Type', 'Is Required?', 'Is Derived?', 'Is Indexed?', 'State', 'Action',
                'Frame of Reference', 'Authority', 'Publication', 'Revision', 'Existing Standard']
+    HDR_REVIEW = ['Proposal', 'Operators', 'Additional Comments']
     HDR_PRP_NAM = 0
     HDR_PRP_TIT = 1
     HDR_PRP_DSC = 2
@@ -41,4 +42,5 @@ class ProposalConstants(object):
     ACTION = HDR_PRP[HDR_PRP_ACT]
     PRIMITIVES = ['object', 'string', 'number', 'integer', 'boolean', 'const']
     VALIDATION_SHEET = 'Validation'
+    VIRTUAL_PROPERTIES_SHEET = 'VirtualPropertiesSpecification'
     PROPOSAL_TEMPLATE = Constants.PROPOSAL_TEMPLATE

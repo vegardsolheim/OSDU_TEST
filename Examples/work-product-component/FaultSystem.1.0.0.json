@@ -37,7 +37,37 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "VerticalDatumOffset",
+        "Faults[0].SeismicFaultLength",
+        "Faults[0].FaultHeaveNumber",
+        "Faults[0].FaultNetSlipNumber",
+        "Faults[0].StratigraphicFaultOffset"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m/s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+      "propertyNames": [
         "ReplacementVelocity"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m2",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m2\",\"baseMeasurement\":{\"ancestry\":\"L2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m2:",
+      "propertyNames": [
+        "Faults[0].SeismicFaultSurfaceArea"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "rad",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad:",
+      "propertyNames": [
+        "Faults[0].VerticalFaultDipAngle"
       ]
     }
   ],
@@ -273,7 +303,7 @@
     ],
     "SeismicDomainTypeID": "namespace:reference-data--SeismicDomainType:Time:",
     "SeismicDomainUOM": "namespace:reference-data--UnitOfMeasure:m:",
-    "HorizontalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031018:",
+    "HorizontalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
     "BinGridID": "namespace:work-product-component--SeismicBinGrid:SeismicBinGrid-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "VerticalDatumOffset": 12345.6,
     "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",

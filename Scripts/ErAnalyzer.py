@@ -12,8 +12,9 @@ from Scripts.Report import Report
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.IndexerHintsReport import IndexerHintsReport
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
-from Scripts.ReferenceValueWorkbookReader import ReferenceValueWorkbookReader
+from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
+from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 
 
 class ErAnalyzer(object):
@@ -49,6 +50,7 @@ class ErAnalyzer(object):
         self.skip_filter = None
         self.main_entity = None
         self.group_type = None
+        self.abstract_type = False
         self.pub_proposed_priority = arguments.priority.split(',')
         if arguments.skip:
             match = arguments.skip.replace('*', '.+')
@@ -56,13 +58,11 @@ class ErAnalyzer(object):
         else:
             self.skip_filter = re.compile('.+Type')  # drop all entities with Type in the name
         self.do_all = arguments.e is None
-        if self.do_all:
-            entities = self.__all_entities()
-        else:
-            entities = arguments.e.split(',')
+        entities = self.__all_entities() if self.do_all else arguments.e.split(',')
         # round 1, make e-r puml
         for entity in entities:
             print('Working on E-R for {}'.format(entity))
+            self.abstract_type = entity.startswith('Abstract')
             self.__create_single_e_r(entity)
 
         if arguments.g:
@@ -76,20 +76,21 @@ class ErAnalyzer(object):
         Logger.report(report_spelling=False)
 
     def __create_reports(self, entities):
-        workbook_reader = ReferenceValueWorkbookReader(self.pub_proposed_priority)
+        workbook_reader = ReferenceValueManifestReader(self.pub_proposed_priority)
         for entity in entities:
             if not Constants.skip_this(entity):
                 print('Working on markdown for {}'.format(entity))
                 dependencies = self.entity_dependencies.get(entity, None)
                 Report(entity, dependencies, workbook_reader, self.generate_review_proposal, self.suppressed_items)
         IndexerHintsReport.save(Report.ENTITY_TYPE_TO_MD)
+        VirtualPropertiesReport.save(Report.ENTITY_TYPE_TO_MD)
         Report.create_e_r_readme()
 
     @staticmethod
     def __generate_plant_uml_png():
         j_path = os.path.join('_jar', 'plantuml.jar')
         command = 'java -jar "{}" -DPLANTUML_LIMIT_SIZE=8192 "{}/{}/*/*.puml"'.format(j_path, Constants.ER_FOLDER[0],
-                                                                                    Constants.DIAGRAMS_FOLDER)
+                                                                                      Constants.DIAGRAMS_FOLDER)
         print('Creating image files with command {}'.format(command))
         result = []
         process = subprocess.Popen(command,
@@ -114,16 +115,15 @@ class ErAnalyzer(object):
     def __do_expand(self, entity):
         if self.skip_filter is None:
             return entity not in ['AbstractSpatialLocation']
-        else:
-            if self.group_type == 'reference-data' and 'Abstract' in entity:
-                #  if 'Type' in self.main_entity and 'Abstract' in entity:
-                return True
-            return (entity.startswith('AbstractWPCGroupType')) or (not self.skip_filter.match(entity))
+        if self.group_type == 'reference-data' and 'Abstract' in entity:
+            #  if 'Type' in self.main_entity and 'Abstract' in entity:
+            return True
+        return (entity.startswith('AbstractWPCGroupType')) or (not self.skip_filter.match(entity))
 
     @staticmethod
     def __all_entities():
         paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)  # all .json
-        entities = list()
+        entities = []
         for path in paths:
             entity = os.path.basename(path).replace(Constants.JSON_EXTENSION, '')
             if not Constants.skip_this(entity):
@@ -186,11 +186,11 @@ class ErAnalyzer(object):
         return lines
 
     def __generalization(self, entity_version: str, entity_name: str) -> list:
-        prefix = 'Abstraction of '
-        lines = list()
+        lines = []
         class_def, class_name = self.__class_definition(entity_name, main_class=True)
         item = self.entity_dependencies.get(entity_version)
         if item is not None:
+            prefix = 'Abstraction of '
             for abstraction in item.get('inherited_from', list()):
                 name = abstraction.get('name', 'No name')
                 cd = 'abstract class "{}" <<{}>>'.format(prefix + name, name)
@@ -241,15 +241,19 @@ class ErAnalyzer(object):
             try:
                 target_entity = relationship['targetEntity']
                 group_type = relationship['targetGroup']
+                rel_type = relationship[Constants.TYPE]
                 if target_entity is None:
                     continue  # give up
-                if self.skip_filter is not None and not self.__do_expand(target_entity):
+                if (
+                    self.skip_filter is not None
+                    and not self.__do_expand(target_entity)
+                    and not self.abstract_type
+                ):
                     continue  # give up
                 name = relationship['name']
                 if relationship.get(Constants.X_SIDE_CAR, False):
                     name = '[Side-Car relationship via]\\n{}'.format(name)
                 cardinality = relationship['cardinality']
-                rel_type = relationship[Constants.TYPE]
                 class_def, class_name = self.__class_definition(target_entity, group_type=group_type)
                 relation_def = self.__relation(entity_name, class_name, name, cardinality, rel_type)
                 self.__add_to_diagram(class_def, diagram, expand, rel_type, relation_def, target_entity)
@@ -319,10 +323,7 @@ class ErAnalyzer(object):
     @staticmethod
     def __swap_dots_remove_version_no(name: str) -> str:
         parts = name.split('.')
-        if len(parts) >= 4:
-            name = ':'.join(parts[:len(parts) - 3])
-        else:
-            name = ':'.join(parts)
+        name = ':'.join(parts[:len(parts) - 3]) if len(parts) >= 4 else ':'.join(parts)
         return name
 
     @staticmethod
@@ -332,7 +333,6 @@ class ErAnalyzer(object):
         path = Utility.get_authoring_path(entity, False)
         if path is None:
             return 'error'
-        else:
-            group_type = os.path.dirname(path)
-            group_type = os.path.basename(group_type)
-            return group_type
+        group_type = os.path.dirname(path)
+        group_type = os.path.basename(group_type)
+        return group_type

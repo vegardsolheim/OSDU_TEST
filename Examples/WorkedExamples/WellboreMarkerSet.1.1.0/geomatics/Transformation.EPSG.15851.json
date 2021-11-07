@@ -1,0 +1,112 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:Transformation::EPSG::15851",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Accuracy": 5.0,
+        "Code": "15851",
+        "CodeAsNumber": 15851,
+        "CodeSpace": "EPSG",
+        "CoordTfmVersion": "OGP-Usa Conus",
+        "ID": "Transformation::EPSG::15851",
+        "Method": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 9613
+          },
+          "Name": "NADCON"
+        },
+        "Name": "NAD27 to WGS 84 (79)",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],AUTHORITY[\\\"EPSG\\\",15851]]\"}",
+        "PreferredUsage": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 11862
+          },
+          "Extent": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 2374
+            },
+            "BoundingBoxEastBoundLongitude": -65.69,
+            "BoundingBoxNorthBoundLatitude": 49.38,
+            "BoundingBoxSouthBoundLatitude": 23.81,
+            "BoundingBoxWestBoundLongitude": -129.17,
+            "Name": "USA - CONUS including EEZ"
+          },
+          "Name": "USA - CONUS including EEZ",
+          "Scope": {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 1045
+            },
+            "Name": "Transformation of coordinates at 5m level of accuracy."
+          }
+        },
+        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "SourceCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4267
+          },
+          "Name": "NAD27",
+          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4267:"
+        },
+        "TargetCRS": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 4326
+          },
+          "Name": "WGS 84",
+          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:GeodeticCRS::EPSG::4326:"
+        },
+        "Usages": [
+          {
+            "AuthorityCode": {
+              "Authority": "EPSG",
+              "Code": 11862
+            },
+            "Extent": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 2374
+              },
+              "BoundingBoxEastBoundLongitude": -65.69,
+              "BoundingBoxNorthBoundLatitude": 49.38,
+              "BoundingBoxSouthBoundLatitude": 23.81,
+              "BoundingBoxWestBoundLongitude": -129.17,
+              "Name": "USA - CONUS including EEZ"
+            },
+            "Name": "USA - CONUS including EEZ",
+            "Scope": {
+              "AuthorityCode": {
+                "Authority": "EPSG",
+                "Code": 1045
+              },
+              "Name": "Transformation of coordinates at 5m level of accuracy."
+            }
+          }
+        ],
+        "Variant": 79
+      }
+    }
+  ]
+}

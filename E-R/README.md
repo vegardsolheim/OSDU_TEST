@@ -1,3 +1,4 @@
+<a name="TOC"></a>
 ### Table of Contents
  
 [[_TOC_]]
@@ -11,7 +12,6 @@
 * [AbstractAnyCrsFeatureCollection.1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md)
 * [AbstractBinGrid.1.0.0](abstract/AbstractBinGrid.1.0.0.md)
 * [AbstractBusinessRule.1.0.0](abstract/AbstractBusinessRule.1.0.0.md)
-* [AbstractChainedReferencePoint.1.0.0](abstract/AbstractChainedReferencePoint.1.0.0.md)
 * [AbstractCommonResources.1.0.0](abstract/AbstractCommonResources.1.0.0.md)
 * [AbstractCompressionInfo.1.0.0](abstract/AbstractCompressionInfo.1.0.0.md)
 * [AbstractCoordinates.1.0.0](abstract/AbstractCoordinates.1.0.0.md)
@@ -22,7 +22,6 @@
 * [AbstractFacilitySpecification.1.0.0](abstract/AbstractFacilitySpecification.1.0.0.md)
 * [AbstractFacilityState.1.0.0](abstract/AbstractFacilityState.1.0.0.md)
 * [AbstractFacilityVerticalMeasurement.1.0.0](abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)
-* [AbstractFacilityVerticalMeasurement.1.1.0](abstract/AbstractFacilityVerticalMeasurement.1.1.0.md)
 * [AbstractFeatureCollection.1.0.0](abstract/AbstractFeatureCollection.1.0.0.md)
 * [AbstractFile.1.0.0](abstract/AbstractFile.1.0.0.md)
 * [AbstractFileCollection.1.0.0](abstract/AbstractFileCollection.1.0.0.md)
@@ -42,10 +41,10 @@
 * [AbstractProjectActivity.1.0.0](abstract/AbstractProjectActivity.1.0.0.md)
 * [AbstractPropertyType.1.0.0](abstract/AbstractPropertyType.1.0.0.md)
 * [AbstractQualityMetric.1.0.0](abstract/AbstractQualityMetric.1.0.0.md)
-* [AbstractReferencePoint.1.0.0](abstract/AbstractReferencePoint.1.0.0.md)
 * [AbstractReferencePropertyType.1.0.0](abstract/AbstractReferencePropertyType.1.0.0.md)
 * [AbstractReferenceType.1.0.0](abstract/AbstractReferenceType.1.0.0.md)
 * [AbstractSpatialLocation.1.0.0](abstract/AbstractSpatialLocation.1.0.0.md)
+* [AbstractSpatialReference.1.0.0](abstract/AbstractSpatialReference.1.0.0.md)
 * [AbstractSystemProperties.1.0.0](abstract/AbstractSystemProperties.1.0.0.md)
 * [AbstractVectorHeaderMapping.1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md)
 * [AbstractWPCActivity.1.0.0](abstract/AbstractWPCActivity.1.0.0.md)
@@ -57,8 +56,10 @@
 ## "dataset" Schemas
 * [File.CompressedVectorHeaders.1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md)
 * [File.Generic.1.0.0](dataset/File.Generic.1.0.0.md)
+* [File.GeoJSON.1.0.0](dataset/File.GeoJSON.1.0.0.md)
 * [File.WITSML.1.0.0](dataset/File.WITSML.1.0.0.md)
 * [FileCollection.Bluware.OpenVDS.1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)
+* [FileCollection.Esri.Shape.1.0.0](dataset/FileCollection.Esri.Shape.1.0.0.md)
 * [FileCollection.Generic.1.0.0](dataset/FileCollection.Generic.1.0.0.md)
 * [FileCollection.SEGY.1.0.0](dataset/FileCollection.SEGY.1.0.0.md)
 * [FileCollection.Slb.OpenZGY.1.0.0](dataset/FileCollection.Slb.OpenZGY.1.0.0.md)
@@ -74,21 +75,17 @@
 * [ActivityTemplateArc.1.0.0](master-data/ActivityTemplateArc.1.0.0.md)
 * [Agreement.1.0.0](master-data/Agreement.1.0.0.md)
 * [Basin.1.0.0](master-data/Basin.1.0.0.md)
-* [ChainedReferencePoint.1.0.0](master-data/ChainedReferencePoint.1.0.0.md)
-* [Collection.1.0.0](master-data/Collection.1.0.0.md)
 * [Field.1.0.0](master-data/Field.1.0.0.md)
 * [GeoPoliticalEntity.1.0.0](master-data/GeoPoliticalEntity.1.0.0.md)
 * [Organisation.1.0.0](master-data/Organisation.1.0.0.md)
 * [Play.1.0.0](master-data/Play.1.0.0.md)
 * [Prospect.1.0.0](master-data/Prospect.1.0.0.md)
-* [ReferencePoint.1.0.0](master-data/ReferencePoint.1.0.0.md)
 * [Seismic2DInterpretationSet.1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)
 * [Seismic3DInterpretationSet.1.0.0](master-data/Seismic3DInterpretationSet.1.0.0.md)
 * [SeismicAcquisitionSurvey.1.0.0](master-data/SeismicAcquisitionSurvey.1.0.0.md)
 * [SeismicProcessingProject.1.0.0](master-data/SeismicProcessingProject.1.0.0.md)
 * [Well.1.0.0](master-data/Well.1.0.0.md)
 * [Wellbore.1.0.0](master-data/Wellbore.1.0.0.md)
-* [Wellbore.1.1.0](master-data/Wellbore.1.1.0.md)
 ## "reference-data" Schemas
 * [ActivityType.1.0.0](reference-data/ActivityType.1.0.0.md)
 * [ActualIndicatorType.1.0.0](reference-data/ActualIndicatorType.1.0.0.md)
@@ -133,6 +130,7 @@
 * [LogCurveMainFamily.1.0.0](reference-data/LogCurveMainFamily.1.0.0.md)
 * [LogCurveType.1.0.0](reference-data/LogCurveType.1.0.0.md)
 * [LogType.1.0.0](reference-data/LogType.1.0.0.md)
+* [MarkerPropertyType.1.0.0](reference-data/MarkerPropertyType.1.0.0.md)
 * [MarkerType.1.0.0](reference-data/MarkerType.1.0.0.md)
 * [MaterialType.1.0.0](reference-data/MaterialType.1.0.0.md)
 * [OSDUJsonExtensions.1.0.0](reference-data/OSDUJsonExtensions.1.0.0.md)
@@ -200,6 +198,7 @@
 * [TubularUmbilicalServiceType.1.0.0](reference-data/TubularUmbilicalServiceType.1.0.0.md)
 * [TubularUmbilicalType.1.0.0](reference-data/TubularUmbilicalType.1.0.0.md)
 * [UnitOfMeasure.1.0.0](reference-data/UnitOfMeasure.1.0.0.md)
+* [UnitOfMeasureConfiguration.1.0.0](reference-data/UnitOfMeasureConfiguration.1.0.0.md)
 * [UnitQuantity.1.0.0](reference-data/UnitQuantity.1.0.0.md)
 * [VelocityAnalysisMethod.1.0.0](reference-data/VelocityAnalysisMethod.1.0.0.md)
 * [VelocityDirectionType.1.0.0](reference-data/VelocityDirectionType.1.0.0.md)
@@ -220,6 +219,7 @@
 * [FaultSystem.1.0.0](work-product-component/FaultSystem.1.0.0.md)
 * [NotionalSeismicLine.1.0.0](work-product-component/NotionalSeismicLine.1.0.0.md)
 * [PPFGDataset.1.0.0](work-product-component/PPFGDataset.1.0.0.md)
+* [PersistedCollection.1.0.0](work-product-component/PersistedCollection.1.0.0.md)
 * [SeismicBinGrid.1.0.0](work-product-component/SeismicBinGrid.1.0.0.md)
 * [SeismicHorizon.1.0.0](work-product-component/SeismicHorizon.1.0.0.md)
 * [SeismicLineGeometry.1.0.0](work-product-component/SeismicLineGeometry.1.0.0.md)
@@ -236,9 +236,14 @@
 * [WellboreTrajectory.1.1.0](work-product-component/WellboreTrajectory.1.1.0.md)
 ## "work-product" Schemas
 * [WorkProduct.1.0.0](work-product/WorkProduct.1.0.0.md)
-## Supported File Formats
+# Other Reports
+### Supported File Formats
 * [Table of `work-product-component` types with supported bulk file formats](work-product-component/README.md)
-## Indexer Hints Summary
-* [Table of schemas with arrays of objects and hints for the indexer](IndexerHintsReport.md)
-## Changes compared to Community Mirror Site
+### Indexer Hints Summary
+* [Table of schemas with arrays of objects and hints for the indexer.](IndexerHintsReport.md)
+### Summary of Virtual Properties
+* [Table of schemas and their selected default map location priority and default name.](VirtualPropertiesReport.md)
+### Changes compared to Community Mirror Site
 * [Table of changes/additions of objects](ChangeReport.md)
+
+[Back to TOC](#TOC)

@@ -15,7 +15,7 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of CollectionPurpose System Properties (Version 1.0.0)
+## 1. Table of CollectionPurpose System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -42,11 +42,19 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of CollectionPurpose Data Properties (Version 1.0.0)
+## 2. Table of CollectionPurpose Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of CollectionPurpose Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -62,7 +70,44 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of CollectionPurpose Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 5. Table of CollectionPurpose Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for CollectionPurpose.1.0.0
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--CollectionPurpose:`|Code|Name|Description|AttributionAuthority|Source|AttributionPublication|
+|-----|-----|-----|-----|-----|-----|-----|
+|Folder|Folder|Folder|A collection which a human being has created to arbitrarily differentiate some data especially in a UI tree view of its data.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
+|Project|Project |Project |A Project generally contains one to multiple collections. A Project is often the highest hierarchical level of collections.|OSDU|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|-|
+|Realization|Realization|Realization|A collection of members within a case representing a given parameter combination.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
+|Scenario|Scenario|Scenario|A collection containing members of scenario, which is a group of realizations, often based on multiple hypothesis. A scenario may be modelled all the way to one or multiple cases (that differ in the values drawn from the same statistical distributions of parameters). |Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
+|Study|Study|Study|A collection containing members of a same analysis context.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -71,8 +116,8 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | PurposeID | one |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | PurposeID | one |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

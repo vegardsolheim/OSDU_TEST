@@ -11,10 +11,11 @@ Used to describe the type of vertical measurements.
 * Link to &rarr; [Authoring Schema VerticalMeasurementType.1.0.0.json](../../Authoring/reference-data/VerticalMeasurementType.1.0.0.json)
 * Link to &rarr; [Generated Schema VerticalMeasurementType.1.0.0.json](../../Generated/reference-data/VerticalMeasurementType.1.0.0.json)
 * Link to &rarr; [Example Record VerticalMeasurementType.1.0.0.json](../../Examples/reference-data/VerticalMeasurementType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of VerticalMeasurementType System Properties (Version 1.0.0)
+## 1. Table of VerticalMeasurementType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +42,19 @@ Used to describe the type of vertical measurements.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of VerticalMeasurementType Data Properties (Version 1.0.0)
+## 2. Table of VerticalMeasurementType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of VerticalMeasurementType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +70,14 @@ Used to describe the type of vertical measurements.
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of VerticalMeasurementType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,45 +85,45 @@ Used to describe the type of vertical measurements.
 
 # Reference Values for VerticalMeasurementType.1.0.0
 
+* Status: Published
+* Governance: OPEN
+* The table below shows all 32 values in the reference-values repository's manifest.
 
-Status: Published
 
-
-|Name|AliasName|Description|Code|AttributionAuthority|Comment (COMPANY: insert comment)|State|
+|`id` with prefix `namespace:reference-data--VerticalMeasurementType:`|Code|Name|Description|AttributionAuthority|Source|NameAlias[].AliasName|
 |-----|-----|-----|-----|-----|-----|-----|
-|Arbitrary Point|-|Position measured from an arbitrary point |AP|OSDU|-|-|
-|Braden Head Spool|-|The function of the installed braden head on a well serving as origin for position measurements along a wellbore.|BH|SDU|-|-|
-|Casing Flange|-|Position along wellbore corresponding to well head&#x27;s casing flange.|CF|OSDU|-|-|
-|Casing Head Spool|-|The function of the installed casing head on a well serving as origin for position measurements along a wellbore.|CH|SDU|-|-|
-|Center Line Braden Head Outlet|-|Center line braden head outlet.|CB|SDU|-|-|
-|Conductor|-|The point where the wellbore meets the conductor.|CO|SDU|-|-|
-|Crown Valve|-|Also known as a swab valve. This is the uppermost valve on the vertical bore of the christmas tree above the flowing outlet, and is sometimes used as a reference point for wellbore measurements.|CV|OSDU|-|-|
-|Drill Floor|-|Position along wellbore corresponding to rig&#x27;s drill floor.|DF|OSDU|-|-|
-|Drilling Floor Mat|-|The point where the wellbore meets the drilling floor mat.|MT|SDU|-|-|
-|Ellipsoid Surface|-|Position along wellbore corresponding to geodetic vertical origin.|ES|OSDU|-|-|
-|Estimated Elevation|-|A wellbore with a depth reference point of type EST tells that there exists a common depth reference mark/point on the casing hardware of the well, to which measured depth values in the wellbore can be zero-ed.  The  height of that depth reference mark, above the regional datum,  is however not exactly known, but a good estimate is given.|EST|SDU|-|-|
-|Fluid Contact Surface|-|Position along wellbore corresponding to top of fluid in wellbore.|FCS|OSDU|-|-|
-|Ground Level|-|The earth&#x27;s surface where the drillstring enters the ground. This reference point is not appropriate for an offshore well.|GL|SDU|Duplicate|Skip|
-|Ground Level|GL, GRL|Position along wellbore corresponding to onshore surface of ground.|GR|OSDU|-|-|
-|Ground Mat|-|The function of the installed ground mat for the drilling rig serving as origin for position measurements along a wellbore.|GM|SDU|-|-|
-|Kelly Bushing|-|Position along wellbore corresponding to rig&#x27;s kelly bushing.|KB|OSDU|-|-|
-|Kick Off Point|-|KOP: Position along a wellbore where directional drilling operations begin in order to deviate the wellbore. These operations may result in a deviated portion of a single wellbore (such as vertical transitioning to lateral), or they may result in a new side-track wellbore. In the case that a side-track is created, KOP is captured on the parent wellbore, and a separate vertical measurement, Tie-In Point (TIP) is captured on the side-track Wellbore record.|KOP|OSDU|-|-|
-|Lowest Astronomical Tide|-|Position along wellbore corresponding to average low tide sea level.|LAT|OSDU|-|-|
-|Mean Sea Level|-|Position along wellbore corresponding to mean local sea level.|MSL|OSDU|-|-|
-|Mudline|-|Position along wellbore corresponding to seabed.|MLS|OSDU|-|-|
-|Pipe Top|-|The top of the wellbore pipe.|PT|SDU|-|-|
-|Plug Back Depth|-|The depth of the point the well was plugged back to when setting the casing or completing the well. [Source:PPDM]|PBD|OSDU|-|-|
-|Rig Bracing|-|Point in wellbore where the wellbore meets the rig bracing.|BR|SDU|-|-|
-|Rig Floor|-|The point where the wellbore meets the rig floor.|RF|SDU|-|-|
-|Rotary Bushing|-|The point where the wellbore meets the rig bracing.|RB|SDU|-|-|
-|Rotary Table|-|Position along wellbore corresponding to rig&#x27;s rotary table.|RT|OSDU|-|-|
-|Sea Floor|-|The point in a wellbore where the wellbore intersects the sea floor. This is sometimes used as a reference point for wellbore measurements.|SF|SDU|-|-|
-|Seismic Reference Datum|-|The elevation where seismic travel time zero is located. Usually a planar surface to which corrections are made and on which sources and receivers are assumed to lie to minimize the effects of topography and near-surface zones of low velocity.|SRD|OSDU|-|-|
-|Tie In Point|-|TIP: Position along the side-tracked wellbore where the side-tracked wellbore ties into its parent wellbore. A separate vertical measurement, Kick Off Point (KOP), is recorded on the parent wellbore.|TIP|OSDU|-|-|
-|Top Bottom Flange|-|The top point of the bottom flange.|TBF|SDU|-|-|
-|Top Cellar|-|Depth Reference point for an onshore wellbore where the top cellar surface intersects the wellbore. |TC|SDU|-|-|
-|Total Depth|-|Total Depth|TD|OSDU|-|-|
-|Tubing Head|-|Position along wellbore corresponding to well head&#x27;s tubing flange.|TH|OSDU|-|-|
+|AP|AP|Arbitrary Point|Position measured from an arbitrary point |OSDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|BH|BH|Braden Head Spool|The function of the installed braden head on a well serving as origin for position measurements along a wellbore.|SDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|BR|BR|Rig Bracing|Point in wellbore where the wellbore meets the rig bracing.|SDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|CB|CB|Center Line Braden Head Outlet|Center line braden head outlet.|SDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|CF|CF|Casing Flange|Position along wellbore corresponding to well head&#x27;s casing flange.|OSDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|CH|CH|Casing Head Spool|The function of the installed casing head on a well serving as origin for position measurements along a wellbore.|SDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|CO|CO|Conductor|The point where the wellbore meets the conductor.|SDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|CV|CV|Crown Valve|Also known as a swab valve. This is the uppermost valve on the vertical bore of the christmas tree above the flowing outlet, and is sometimes used as a reference point for wellbore measurements.|OSDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|DF|DF|Drill Floor|Position along wellbore corresponding to rig&#x27;s drill floor.|OSDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|EST|EST|Estimated Elevation|A wellbore with a depth reference point of type EST tells that there exists a common depth reference mark/point on the casing hardware of the well, to which measured depth values in the wellbore can be zero-ed.  The  height of that depth reference mark, above the regional datum,  is however not exactly known, but a good estimate is given.|SDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|ES|ES|Ellipsoid Surface|Position along wellbore corresponding to geodetic vertical origin.|OSDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|FCS|FCS|Fluid Contact Surface|Position along wellbore corresponding to top of fluid in wellbore.|OSDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|GM|GM|Ground Mat|The function of the installed ground mat for the drilling rig serving as origin for position measurements along a wellbore.|SDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|GR|GR|Ground Level|Position along wellbore corresponding to onshore surface of ground.|OSDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|GL, <br>GRL|
+|KB|KB|Kelly Bushing|Position along wellbore corresponding to rig&#x27;s kelly bushing.|OSDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|KOP|KOP|Kick Off Point|KOP: Position along a wellbore where directional drilling operations begin in order to deviate the wellbore. These operations may result in a deviated portion of a single wellbore (such as vertical transitioning to lateral), or they may result in a new side-track wellbore. In the case that a side-track is created, KOP is captured on the parent wellbore, and a separate vertical measurement, Tie-In Point (TIP) is captured on the side-track Wellbore record.|OSDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|LAT|LAT|Lowest Astronomical Tide|Position along wellbore corresponding to average low tide sea level.|OSDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|MLS|MLS|Mudline|Position along wellbore corresponding to seabed.|OSDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|MSL|MSL|Mean Sea Level|Position along wellbore corresponding to mean local sea level.|OSDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|MT|MT|Drilling Floor Mat|The point where the wellbore meets the drilling floor mat.|SDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|PBD|PBD|Plug Back Depth|The depth of the point the well was plugged back to when setting the casing or completing the well. [Source:PPDM]|OSDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|PT|PT|Pipe Top|The top of the wellbore pipe.|SDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|RB|RB|Rotary Bushing|The point where the wellbore meets the rig bracing.|SDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|RF|RF|Rig Floor|The point where the wellbore meets the rig floor.|SDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|RT|RT|Rotary Table|Position along wellbore corresponding to rig&#x27;s rotary table.|OSDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|SF|SF|Sea Floor|The point in a wellbore where the wellbore intersects the sea floor. This is sometimes used as a reference point for wellbore measurements.|SDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|SRD|SRD|Seismic Reference Datum|The elevation where seismic travel time zero is located. Usually a planar surface to which corrections are made and on which sources and receivers are assumed to lie to minimize the effects of topography and near-surface zones of low velocity.|OSDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|TBF|TBF|Top Bottom Flange|The top point of the bottom flange.|SDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|TC|TC|Top Cellar|Depth Reference point for an onshore wellbore where the top cellar surface intersects the wellbore. |SDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|TD|TD|Total Depth|Total Depth|OSDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|TH|TH|Tubing Head|Position along wellbore corresponding to well head&#x27;s tubing flange.|OSDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
+|TIP|TIP|Tie In Point|TIP: Position along the side-tracked wellbore where the side-tracked wellbore ties into its parent wellbore. A separate vertical measurement, Kick Off Point (KOP), is recorded on the parent wellbore.|OSDU|Workbook Published/VerticalMeasurementType.1.0.0.xlsx; commit SHA 754ebd08.|None|
 
 
  
@@ -118,10 +135,8 @@ Status: Published
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalMeasurementTypeID | one |
-| Referred to by | [AbstractFacilityVerticalMeasurement.1.1.0](../abstract/AbstractFacilityVerticalMeasurement.1.1.0.md) | VerticalMeasurementTypeID | one |
-| Referred to by | [AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) | VerticalMeasurementTypeID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | VerticalMeasurementTypeID | one |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | VerticalMeasurementTypeID | one |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | VerticalMeasurementTypeID | one |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | VerticalMeasurementTypeID | one |

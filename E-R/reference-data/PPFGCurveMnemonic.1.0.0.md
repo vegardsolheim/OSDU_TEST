@@ -14,7 +14,7 @@ The mnemonic of the PPFG Curve is the value as received either from Raw Provider
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of PPFGCurveMnemonic System Properties (Version 1.0.0)
+## 1. Table of PPFGCurveMnemonic System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ The mnemonic of the PPFG Curve is the value as received either from Raw Provider
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of PPFGCurveMnemonic Data Properties (Version 1.0.0)
+## 2. Table of PPFGCurveMnemonic Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of PPFGCurveMnemonic Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ The mnemonic of the PPFG Curve is the value as received either from Raw Provider
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of PPFGCurveMnemonic Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,109 +84,110 @@ The mnemonic of the PPFG Curve is the value as received either from Raw Provider
 
 # Reference Values for PPFGCurveMnemonic.1.0.0
 
+* Status: Published
+* Governance: LOCAL
+* The table below shows all 97 values in the reference-values repository's manifest.
 
-Status: Published
 
-
-|Name|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|
-|BOAngle|Breakout width, in degrees (angle)|BOAngle|OSDU|
-|ESG|Effective Stress Gradient|ESG|OSDU|
-|ESN|Normal Effective Stress|ESN|OSDU|
-|ES|Effective Stress|ES|OSDU|
-|FA|Friction Angle (Failure Criteria)|FA|OSDU|
-|FBPG|Fracture Breakdown Gradient|FBPG|OSDU|
-|FBP|Fracture Breakdown Pressure|FBP|OSDU|
-|FCPG|Fracture Closure Gradient|FCPG|OSDU|
-|FCP|Fracture Closure Pressure|FCP|OSDU|
-|FG ACHIV|Achievable Fracture Gradient|FGACHIV|OSDU|
-|FG BM|Modelled Fracture Gradient|FGBM|OSDU|
-|FG STREN|Strengthened Fracture Gradient|FGSTREN|OSDU|
-|FG|Fracture Gradient|FG|OSDU|
-|FIPG|Fracture Initiation Pressure Gradient|FIPG|OSDU|
-|FIP|Fracture Initiation Pressure|FIP|OSDU|
-|FPPG|Fracture Propagation Pressure Gradient|FPPG|OSDU|
-|FPP|Fracture Propagation Pressure|FPP|OSDU|
-|FP|Fracture Pressure|FP|OSDU|
-|FTEMP|Formation Temperature|FTEMP|OSDU|
-|IPSG|Intermediate Principle Stress Gradient|IPSG|OSDU|
-|IPS|Intermediate Principle Stress|IPS|OSDU|
-|LPSG|Least Principle Stress Gradient|LPSG|OSDU|
-|LPS|Least Principle Stress|LPS|OSDU|
-|MD|Measured Depth|MD|OSDU|
-|MESG|Mean Effective Stress Gradient|MESG|OSDU|
-|MES|Mean Effective Stress|MES|OSDU|
-|MPD BP|MPD Back Pressure|MPDBP|OSDU|
-|MPSG|Maximum Principle Stress Gradient|MPSG|OSDU|
-|MPS|Maximum Principle Stress|MPS|OSDU|
-|MRGN|Margin|MRGN|OSDU|
-|MSG|Mean Stress Gradient|MSG|OSDU|
-|MS|Mean Stress|MS|OSDU|
-|NCT DT|Normal Compaction Trendline - Sonic|NCTDT|OSDU|
-|NCT DXC|Normal Compaction Trendline - Corrected Drilling Exponent|NCTDXC|OSDU|
-|NCT MSE|Normal Compaction Trendline - Mechanical Specific Energy|NCTMSE|OSDU|
-|NCT PHIT|Normal Compaction Trendline - Total Porosity|NCTPHIT|OSDU|
-|NCT RES|Normal Compaction Trendline - Resistivity|NCTRES|OSDU|
-|NCT RHOB|Normal Compaction Trendline - Density|NCTRHOB|OSDU|
-|NCT|Normal Compaction Trendline |NCT|OSDU|
-|NESG|Normal Effective Stress Gradient|NESG|OSDU|
-|OBG|Overburden Gradient|OBG|OSDU|
-|OB|Overburden Pressure|OB|OSDU|
-|OPG|Overpressure Gradient|OPG|OSDU|
-|OP|Overpressure|OP|OSDU|
-|PFW|Pore-Frac Window|PFW|OSDU|
-|PNORMG|Normal Hydrostatic Pressure Gradient|PNORMG|OSDU|
-|PNORM|Normal Hydrostatic Pressure|PNORM|OSDU|
-|PP BM|Pore Pressure from Basin Model|PPBM|OSDU|
-|PP CG|Pore Pressure Estimated from Connection Gas |PPCG|OSDU|
-|PP DG|Pore Pressure Estimated from Drill Gas |PPDG|OSDU|
-|PP DP|Pore Pressure Estimated from Drilling Parameter|PPDP|OSDU|
-|PP DT|Pore Pressure Estimated from Sonic|PPDT|OSDU|
-|PP DXC|Pore Pressure from Corrected Drilling Exponent|PPDXC|OSDU|
-|PP LOG|Pore Pressure Estimated from Log|PPLOG|OSDU|
-|PP MEAS|Measured Formation Pressure|PPMEAS|OSDU|
-|PP MSE|Pore Pressure from Mechanical Specific Energy|PPMSE|OSDU|
-|PP PHIT|Pore Pressure Estimated from Total Porosity|PPPHIT|OSDU|
-|PP RES|Pore Pressure Estimated from Resistivity|PPRES|OSDU|
-|PP RHOB|Pore Pressure Estimated from Density|PPRHOB|OSDU|
-|PP VSEIS|Pore Pressure Estimated from Seismic Velocity |PPVSEIS|OSDU|
-|PP ZADJ|Structurally Adjusted Pore Pressure|PPZADJ|OSDU|
-|PPG BM|Pore Pressure Gradient from Basin Model|PPGBM|OSDU|
-|PPG CG|Pore Pressure Gradient Estimated from Connection Gas|PPGCG|OSDU|
-|PPG DG|Pore Pressure Gradient Estimated from Drill Gas |PPGDG|OSDU|
-|PPG DP|Pore Pressure Gradient Estimated from Drilling Parameter|PPGDP|OSDU|
-|PPG DT|Pore Pressure Gradient Estimated from Sonic|PPGDT|OSDU|
-|PPG DxC|Pore Pressure Gradient from Corrected Drilling Exponent|PPGDxC|OSDU|
-|PPG EST|Pore Pressure Gradient Estimated from Log|PPGEST|OSDU|
-|PPG MEAS|Measured Formation Pressure Gradient|PPGMEAS|OSDU|
-|PPG MSE|Pore Pressure Gradient from Mechanical Specific Energy|PPGMSE|OSDU|
-|PPG PHIT|Pore Pressure Gradient Estimated from Total Porosity|PPGPHIT|OSDU|
-|PPG RES|Pore Pressure Gradient Estimated from Resistivity|PPGRES|OSDU|
-|PPG RHOB|Pore Pressure Gradient Estimated from Density|PPGRHOB|OSDU|
-|PPG VSEIS|Pore Pressure Gradient Estimated from Seismic Velocity |PPGVSEIS|OSDU|
-|PPG ZADJ|Structurally Adjusted Pore Pressure Gradient|PPGZADJ|OSDU|
-|PPG|Pore Pressure Gradient|PPG|OSDU|
-|PP|Pore  Pressure|PP|OSDU|
-|PSNORM|Subnormal Pressure|PSNORM|OSDU|
-|SDM|Safe Drilling Margin|SDM|OSDU|
-|SEDRT|Sedimentation Rate|SEDRT|OSDU|
-|SFPG|Shear Failure Pressure Gradient (Collapse Pressure Gradient)|SFPG|OSDU|
-|SFP|Shear Failure Pressure (Collapse Pressure)|SFP|OSDU|
-|SHAZ|Maximum Horizontal Stress Azimuth|SHAZ|OSDU|
-|SHmaxG|Max Horizontal Stress Gradient|SHmaxG|OSDU|
-|SHmax|Max Horizontal Stress|SHmax|OSDU|
-|SVG|Vertical Stress Gradient|SVG|OSDU|
-|SV|Vertical Stress|SV|OSDU|
-|ShminG|Minimum Horizontal Stress Gradient|ShminG|OSDU|
-|Shmin|Minimum Horizontal Stress|Shmin|OSDU|
-|TEMP A|Temperature Annular |TEMPA|OSDU|
-|TEMP BHA|Temperature BHA |TEMPBHA|OSDU|
-|TEMP C|Corrected Temperature|TEMPC|OSDU|
-|TVD|True Vertical Depth|TVD|OSDU|
-|TWT|Two Way Time|TWT|OSDU|
-|UCS|Unconfined Compressive Strength    |UCS|OSDU|
-|VESG|Vertical Effective Stress Gradient|VESG|OSDU|
-|VES|Vertical Effective Stress|VES|OSDU|
+|`id` with prefix `namespace:reference-data--PPFGCurveMnemonic:`|Code|Name|Description|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|BOAngle|BOAngle|BOAngle|Breakout width, in degrees (angle)|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|ESG|ESG|ESG|Effective Stress Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|ESN|ESN|ESN|Normal Effective Stress|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|ES|ES|ES|Effective Stress|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|FA|FA|FA|Friction Angle (Failure Criteria)|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|FBPG|FBPG|FBPG|Fracture Breakdown Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|FBP|FBP|FBP|Fracture Breakdown Pressure|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|FCPG|FCPG|FCPG|Fracture Closure Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|FCP|FCP|FCP|Fracture Closure Pressure|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|FGACHIV|FGACHIV|FG ACHIV|Achievable Fracture Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|FGBM|FGBM|FG BM|Modelled Fracture Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|FGSTREN|FGSTREN|FG STREN|Strengthened Fracture Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|FG|FG|FG|Fracture Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|FIPG|FIPG|FIPG|Fracture Initiation Pressure Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|FIP|FIP|FIP|Fracture Initiation Pressure|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|FPPG|FPPG|FPPG|Fracture Propagation Pressure Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|FPP|FPP|FPP|Fracture Propagation Pressure|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|FP|FP|FP|Fracture Pressure|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|FTEMP|FTEMP|FTEMP|Formation Temperature|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|IPSG|IPSG|IPSG|Intermediate Principle Stress Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|IPS|IPS|IPS|Intermediate Principle Stress|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|LPSG|LPSG|LPSG|Least Principle Stress Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|LPS|LPS|LPS|Least Principle Stress|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|MD|MD|MD|Measured Depth|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|MESG|MESG|MESG|Mean Effective Stress Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|MES|MES|MES|Mean Effective Stress|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|MPDBP|MPDBP|MPD BP|MPD Back Pressure|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|MPSG|MPSG|MPSG|Maximum Principle Stress Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|MPS|MPS|MPS|Maximum Principle Stress|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|MRGN|MRGN|MRGN|Margin|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|MSG|MSG|MSG|Mean Stress Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|MS|MS|MS|Mean Stress|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|NCTDT|NCTDT|NCT DT|Normal Compaction Trendline - Sonic|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|NCTDXC|NCTDXC|NCT DXC|Normal Compaction Trendline - Corrected Drilling Exponent|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|NCTMSE|NCTMSE|NCT MSE|Normal Compaction Trendline - Mechanical Specific Energy|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|NCTPHIT|NCTPHIT|NCT PHIT|Normal Compaction Trendline - Total Porosity|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|NCTRES|NCTRES|NCT RES|Normal Compaction Trendline - Resistivity|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|NCTRHOB|NCTRHOB|NCT RHOB|Normal Compaction Trendline - Density|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|NCT|NCT|NCT|Normal Compaction Trendline |OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|NESG|NESG|NESG|Normal Effective Stress Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|OBG|OBG|OBG|Overburden Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|OB|OB|OB|Overburden Pressure|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|OPG|OPG|OPG|Overpressure Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|OP|OP|OP|Overpressure|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PFW|PFW|PFW|Pore-Frac Window|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PNORMG|PNORMG|PNORMG|Normal Hydrostatic Pressure Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PNORM|PNORM|PNORM|Normal Hydrostatic Pressure|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPBM|PPBM|PP BM|Pore Pressure from Basin Model|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPCG|PPCG|PP CG|Pore Pressure Estimated from Connection Gas |OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPDG|PPDG|PP DG|Pore Pressure Estimated from Drill Gas |OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPDP|PPDP|PP DP|Pore Pressure Estimated from Drilling Parameter|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPDT|PPDT|PP DT|Pore Pressure Estimated from Sonic|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPDXC|PPDXC|PP DXC|Pore Pressure from Corrected Drilling Exponent|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPGBM|PPGBM|PPG BM|Pore Pressure Gradient from Basin Model|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPGCG|PPGCG|PPG CG|Pore Pressure Gradient Estimated from Connection Gas|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPGDG|PPGDG|PPG DG|Pore Pressure Gradient Estimated from Drill Gas |OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPGDP|PPGDP|PPG DP|Pore Pressure Gradient Estimated from Drilling Parameter|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPGDT|PPGDT|PPG DT|Pore Pressure Gradient Estimated from Sonic|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPGDxC|PPGDxC|PPG DxC|Pore Pressure Gradient from Corrected Drilling Exponent|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPGEST|PPGEST|PPG EST|Pore Pressure Gradient Estimated from Log|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPGMEAS|PPGMEAS|PPG MEAS|Measured Formation Pressure Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPGMSE|PPGMSE|PPG MSE|Pore Pressure Gradient from Mechanical Specific Energy|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPGPHIT|PPGPHIT|PPG PHIT|Pore Pressure Gradient Estimated from Total Porosity|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPGRES|PPGRES|PPG RES|Pore Pressure Gradient Estimated from Resistivity|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPGRHOB|PPGRHOB|PPG RHOB|Pore Pressure Gradient Estimated from Density|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPGVSEIS|PPGVSEIS|PPG VSEIS|Pore Pressure Gradient Estimated from Seismic Velocity |OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPGZADJ|PPGZADJ|PPG ZADJ|Structurally Adjusted Pore Pressure Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPG|PPG|PPG|Pore Pressure Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPLOG|PPLOG|PP LOG|Pore Pressure Estimated from Log|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPMEAS|PPMEAS|PP MEAS|Measured Formation Pressure|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPMSE|PPMSE|PP MSE|Pore Pressure from Mechanical Specific Energy|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPPHIT|PPPHIT|PP PHIT|Pore Pressure Estimated from Total Porosity|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPRES|PPRES|PP RES|Pore Pressure Estimated from Resistivity|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPRHOB|PPRHOB|PP RHOB|Pore Pressure Estimated from Density|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPVSEIS|PPVSEIS|PP VSEIS|Pore Pressure Estimated from Seismic Velocity |OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PPZADJ|PPZADJ|PP ZADJ|Structurally Adjusted Pore Pressure|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PP|PP|PP|Pore  Pressure|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|PSNORM|PSNORM|PSNORM|Subnormal Pressure|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|SDM|SDM|SDM|Safe Drilling Margin|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|SEDRT|SEDRT|SEDRT|Sedimentation Rate|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|SFPG|SFPG|SFPG|Shear Failure Pressure Gradient (Collapse Pressure Gradient)|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|SFP|SFP|SFP|Shear Failure Pressure (Collapse Pressure)|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|SHAZ|SHAZ|SHAZ|Maximum Horizontal Stress Azimuth|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|SHmaxG|SHmaxG|SHmaxG|Max Horizontal Stress Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|SHmax|SHmax|SHmax|Max Horizontal Stress|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|SVG|SVG|SVG|Vertical Stress Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|SV|SV|SV|Vertical Stress|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|ShminG|ShminG|ShminG|Minimum Horizontal Stress Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|Shmin|Shmin|Shmin|Minimum Horizontal Stress|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|TEMPA|TEMPA|TEMP A|Temperature Annular |OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|TEMPBHA|TEMPBHA|TEMP BHA|Temperature BHA |OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|TEMPC|TEMPC|TEMP C|Corrected Temperature|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|TVD|TVD|TVD|True Vertical Depth|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|TWT|TWT|TWT|Two Way Time|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|UCS|UCS|UCS|Unconfined Compressive Strength    |OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|VESG|VESG|VESG|Vertical Effective Stress Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
+|VES|VES|VES|Vertical Effective Stress|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
@@ -181,8 +198,8 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
-| Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves.CurveFamilyMnemonicID | many (as array) |
+| Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveFamilyMnemonicID | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -64,11 +64,87 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
 1. **master-data `XxxID` and reference-data `ID`** <br>
    Updated title and description of the ID properties in master-data and reference-data group-types. These are 
    intended to refer to _external IDs_ in e.g., in external master data management systems.
-1. **Collection** <br>
-   1. Added support for a generic collection entity, which can refer to any master-data, reference-data, work-product and/or
+1. ~~**Collection**~~ see PersistedCollection below<br>
+   1. ~~Added support for a generic collection entity, which can refer to any master-data, reference-data, work-product and/or
       work-product-component group-type member. Collection is not to be confused with the transient 
       [DataCollection](../E-R/data-collection/DataCollection.1.0.0.md). The new entity is documented here:
-      [`osdu:wks:master-data--Collection:1.0.0`](../E-R/master-data/Collection.1.0.0.md).
-   1. The collection purpose or intent is classified by a new reference value type
+      [`osdu:wks:master-data--Collection:1.0.0`](work-product-component/PersistedCollection.1.0.0.md).~~
+   1. ~~The collection purpose or intent is classified by a new reference value type
+      [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../E-R/reference-data/CollectionPurpose.1.0.0.md).~~
+1. **UnitOfMeasureConfiguration** <br>
+   A new LOCAL reference value type holding UnitOfMeasure and numeric presentation details - mainly for applications.
+   It allows defaulting, customizations and personalization (this is driven by application logic of course) and
+   a common persistence mechanism.        See
+   [`osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0`](../E-R/reference-data/UnitOfMeasureConfiguration.1.0.0.md).
+   
+
+# Snapshot 2021-07-29
+Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-2021-07-29.md).
+
+1. **Anonymous object fragments** 
+   1. The up to now anonymous object in the data `allOf` array is programmatically named `IndividualProperties` to assist 
+      the schema version validation. Objects will be identified via their `title` to perform matching and comparison for
+      schema validation.
+   1. Also added a `title` for Well and Wellbore's VerticalMeasurementID element.<br>
+   1. Also improved: the large table describing the `data` properties in the E-R markdown are split into sections by `allOf`
+      array members.
+2. **WellboreMarkerSet** <br>
+   Similar modernization as for WellLog;1.1.0 and WellboreTrajectory:1.1.0. The content for the 'bulk' data 
+   (e.g., in the CSV file) ws worked out earlier by Chris Hough and Daniel Perna, 
+   [see here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/wikis/Principles-for-Creating-OSDU-CSV-Templates#approved-templates):
+   1. Added [`osdu:wks:reference-data--MarkerPropertyType:1.0.0`](../E-R/reference-data/MarkerPropertyType.1.0.0.md)
+      to hold the well-known marker property types - or in context of CSV files column definitions. This type is based 
+      on [`osdu:wks:AbstractReferencePropertyType:1.0.0`](../E-R/abstract/AbstractReferencePropertyType.1.0.0.md).
+   1. Created [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../E-R/work-product-component/WellboreMarkerSet.1.1.0.md)
+      to add 
+      1. `data.AvailableMarkerProperties[]` The array of MarkerProperty definitions describing the available 
+         properties for this instance of WellboreMarkerSet
+      1. `data.Markers[].MarkerSubSeaVerticalDepth` The Marker's TVD converted to a Sub-Sea Vertical depth, i.e., 
+         below Mean Sea Level. Note that TVD values above MSL are negative. This is the same as true vertical 
+         depth referenced to the vertical CRS “MSL depth”.
+3. **PersistedCollection** <br>
+   Moved `master-data--Collection` (created earlier above) to the work-product-component group-type as 
+   `osdu:wks:work-product-component--PersistedCollection:1.0.0`.
+   1. Added support for a generic collection entity, which can refer to any master-data, reference-data, work-product and/or
+      work-product-component group-type member. PersistedCollection is not to be confused with the transient 
+      [DataCollection](../E-R/data-collection/DataCollection.1.0.0.md). The new entity is documented here:
+      [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](work-product-component/PersistedCollection.1.0.0.md).
+   2. The collection purpose or intent is classified by a new reference value type
       [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../E-R/reference-data/CollectionPurpose.1.0.0.md).
-      
+4. **Generic Geometry Datasets** <br>
+   In preparation of Generic Geometry Representations, we need content descriptions, which are specific enough 
+   to let consumers understand whether they can parse the data content or not.
+   1. [`osdu:wks:dataset--File.GeoJSON:1.0.0`](./dataset/File.GeoJSON.1.0.0.md) for WGS 84 vector geometries.
+   2. [`osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0`](./dataset/FileCollection.Esri.Shape.1.0.0.md) for 
+      shapefiles. Shapefiles can refer to any coordinate reference system (CRS) but not necessarily to a complete 
+      spatial reference allowing the geometry to be placed on the world map. The full CRS specification is provided 
+      in the dataset via the schema fragment 
+      [`osdu:wks:AbstractSpatialReference:1.0.0`](./abstract/AbstractSpatialReference.1.0.0.md)
+   3. Reference values for EncodingFormatType and SchemaFormatType are delivered in parallel.
+   4. For further details and examples, please refer to the [WorkedExamples](../Examples/WorkedExamples/GenericGeometries/README.md)
+5. **Governance Change** for `EncodingFormatType`, `SchemaFormatType` `AliasNameTypeClass` <br>
+   New reference values have been added to support generic geometries and images.
+   1. [`osdu:wks:reference-data--EncodingFormatType:1.0.0`](./reference-data/EncodingFormatType.1.0.0.md) changed from LOCAL to OPEN. 
+   2. [`osdu:wks:reference-data--SchemaFormatType:1.0.0`](./reference-data/SchemaFormatType.1.0.0.md) changed from LOCAL to OPEN.
+   3. [`osdu:wks:reference-data--AliasNameTypeClass:1.0.0`](./reference-data/AliasNameTypeClass.1.0.0.md) changed from LOCAL to OPEN 
+      to match the governance model for the related types being merged into `ANT_ANTC_OT_SO.json` manifest (reference values).
+6. **AbstractFacility** and **FacilityType**
+   1. Add a description to `AbstractFacility` clarifying the term facility in OSDU.
+   2. Update the description for `FacilityType` accordingly.
+7. **WellLog:1.1.0 Corrections**<br>
+   Based on issue 
+   [#255](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/issues/255) 
+   "Well Log Curve depths and units in WellLog_1.1.0", some 
+   deprecated properties (`data.Curves[].TopDepth`, `data.Curves[].BaseDepth`,
+   `data.Curves[].DepthUnit`) have been revived. The names stay unchanged to 
+   avoid disruptions for consumers. The description have been updated to note that
+   the values may refer to other references than only depth.
+8. **ActivityTemplate**, **ActivityTemplateArc**
+   1. Added `data.Name` and `data.Description` to 
+      [`osdu:wks:master-data--ActivityTemplate:1.0.0`](./master-data/ActivityTemplate.1.0.0.md), 
+      which was an oversight during the definition phase. It is expected that this type is not 
+      in widespread use; therefore the minor version is not incremented.
+   2. Added `data.Description` to 
+      [`osdu:wks:master-data--ActivityTemplateArc:1.0.0`](./master-data/ActivityTemplateArc.1.0.0.md).
+      It is expected that this type is not in widespread use; therefore the minor version 
+      is not incremented.

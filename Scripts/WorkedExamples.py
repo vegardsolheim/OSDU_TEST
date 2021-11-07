@@ -1,9 +1,11 @@
 import os
+import re
 import pathlib
 from typing import Union
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
+from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 
 
 class WorkedExamples(object):
@@ -15,17 +17,25 @@ class WorkedExamples(object):
     READMES = 'readmes'
     INVENTORY = None
     INVENTORY_PATH = os.path.join(*Constants.WORKED_EXAMPLES_FOLDER, INVENTORY_JSON)
+    INLINE_LINK_RE = re.compile(r'\[([^\]]+)\]\(([^)]+)\)')
+    ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
 
     def __init__(self):
-        self.kinds = dict()
-        self.mds = list()
+        self.kinds = {}
+        self.mds = []
+
         self.__get_all_mds()
         self.__get_all_json()
+        self.__sort_readme_references()
         Utility.save_json(self.kinds, self.INVENTORY_PATH, sort_keys=True)
 
     def __get_all_mds(self):
         files = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT, self.README)  # all README
         self.mds = files
+        for file in files:
+            kinds = self.__get_readme_referenced_kinds(file)
+            for kind in kinds:
+                self.__add_to_readme_to_dictionary(kind, file)
 
     def __get_all_json(self):
         files = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT)  # all .json
@@ -34,9 +44,11 @@ class WorkedExamples(object):
             if isinstance(js, dict):
                 kind = js.get(Constants.SYS_KIND)
                 self.__add_to_kind_dictionary(kind, file)
+                if kind and kind.startswith('osdu:wks:Manifest'):
+                    self.__scan_manifest_for_kinds(js, file)
 
     def __add_to_kind_dictionary(self, kind: Union[str, None], file: str):
-        if kind is not None:
+        if kind is not None and kind not in ['Unit', 'CRS', 'DateTime', 'AzimuthReference']:
             if kind not in self.kinds:
                 self.kinds[kind] = {self.RECORDS: [], self.READMES: []}
             md = self.__find_md_for_file(file)
@@ -44,25 +56,45 @@ class WorkedExamples(object):
             if md is not None and md not in self.kinds[kind][self.READMES]:
                 self.kinds[kind][self.READMES].append(md)
 
+    def __scan_manifest_for_kinds(self, manifest, file: str):
+        if isinstance(manifest, dict):
+            for k, v in manifest.items():
+                if k == Constants.SYS_KIND and isinstance(v, str):
+                    self.__add_to_kind_dictionary(v, file)
+                else:
+                    self.__scan_manifest_for_kinds(v, file)
+        elif isinstance(manifest, list):
+            for item in manifest:
+                self.__scan_manifest_for_kinds(item, file)
+
+    def __add_to_readme_to_dictionary(self, kind: Union[str, None], md: str):
+        if kind is not None:
+            if kind not in self.kinds:
+                self.kinds[kind] = {self.RECORDS: [], self.READMES: []}
+            if md is not None and md not in self.kinds[kind][self.READMES]:
+                self.kinds[kind][self.READMES].append(md)
+
     def __find_md_for_file(self, file: str) -> Union[str, None]:
-        result = None
         path = os.path.dirname(file)
         while path is not None:
             md = os.path.join(path, self.README)
             if md in self.mds:
                 return md
             path = os.path.dirname(path)
-        return result
+        return None
 
     def get_jsons_to_validate(self) -> list:
-        result = list()
+        result = []
         for k, v in self.kinds.items():
             result.extend(v[self.RECORDS])
         return result
 
     @staticmethod
-    def get_worked_examples(kind: str, ref_path: str) -> list:
-        result = list()
+    def get_worked_examples(in_kind: str, ref_path: str) -> list:
+        kind = in_kind
+        if in_kind == Constants.SYSTEM_PROPERTIES_KIND:
+            kind = 'osdu:wks:AbstractSystemProperties:1.0.0'
+        result = []
         if WorkedExamples.INVENTORY is None:
             if not os.path.isfile(WorkedExamples.INVENTORY_PATH):
                 WorkedExamples()
@@ -79,9 +111,42 @@ class WorkedExamples(object):
     @staticmethod
     def __get_readme_title(md_path: str) -> str:
         if os.path.isfile(md_path):
-            with open(md_path) as f:
+            with open(md_path, encoding=Constants.UTF8) as f:
                 content = f.readlines()
             for line in content:
                 if line.startswith('#'):
                     return line[1:].strip()
         return ''
+
+    @staticmethod
+    def __get_readme_referenced_kinds(md_path: str) -> list:
+        result = []
+        if os.path.isfile(md_path):
+            with open(md_path) as f:
+                content = f.read()
+            links = dict(WorkedExamples.INLINE_LINK_RE.findall(content))
+            for key, value in links.items():
+                if Constants.ER_FOLDER[0] in value:
+                    kind = WorkedExamples.__kind_from_rel_path(value)
+                    if kind not in result:
+                        result.append(kind)
+        return result
+
+    @staticmethod
+    def __kind_from_rel_path(rel_path: str) -> str:
+        without_line = rel_path.split('#')[0]
+        parts = without_line.split('/')
+        group = parts[-2]
+        entity = parts[-1][:-3]  # strip .md
+        versions = entity.split('.')
+        entity = '.'.join(versions[:-3])
+        sem_ver = '.'.join(versions[-3:])
+        k_part = [Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS]
+        if group not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
+            entity = '{}{}{}'.format(group, Constants.SEPARATOR_UNESCAPED, entity)
+        k_part.extend([entity, sem_ver])
+        return ':'.join(k_part)
+
+    def __sort_readme_references(self):
+        for value in self.kinds.values():
+            value[self.READMES] = sorted(value.get(self.READMES, []))

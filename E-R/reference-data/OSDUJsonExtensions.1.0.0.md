@@ -14,7 +14,7 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of OSDUJsonExtensions System Properties (Version 1.0.0)
+## 1. Table of OSDUJsonExtensions System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of OSDUJsonExtensions Data Properties (Version 1.0.0)
+## 2. Table of OSDUJsonExtensions Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of OSDUJsonExtensions Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of OSDUJsonExtensions Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,29 +84,31 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
 
 # Reference Values for OSDUJsonExtensions.1.0.0
 
+* Status: Published
+* Governance: FIXED
+* The table below shows all 18 values in the reference-values repository's manifest.
 
-Status: Published
 
-
-|Name|TerminationDateTime|InactiveIndicator|Description|Code|AttributionAuthority|AttributionRevision|
-|-----|-----|-----|-----|-----|-----|-----|
-|x-osdu-attribution-authority|-|-|This custom JSON tag indicates that a property is derived from a standard and declares the authority for the standard.|x-osdu-attribution-authority|OSDU|R3|
-|x-osdu-attribution-publication|-|-|This custom JSON tag indicates that a property is derived from a standard and declares the refers to the standard publication.|x-osdu-attribution-publication|OSDU|R3|
-|x-osdu-attribution-revision|-|-|This custom JSON tag indicates that a property is derived from a standard and refers to the standard revision.|x-osdu-attribution-revision|OSDU|R3|
-|x-osdu-existing-standard|-|-|This custom JSON tag declares the property as derived from an existing standard. More details are provided via the x-osdu-attribution tags.|x-osdu-existing-standard|OSDU|R3|
-|x-osdu-frame-of-reference|-|-|This custom JSON tag indicates that a property is subject to frame of reference conversions. The values contain instructions to consumers about what context the property has. The primary consumer is the normalizer available e.g. via the Storage service. Scope: Property.|x-osdu-frame-of-reference|-|-|
-|x-osdu-governance-authorities|-|-|This JSON tag lists the governance authorities for the schema or reference values. Scope Schema.|x-osdu-governance-authorities|OSDU|R3|
-|x-osdu-governance-model|-|-|This custom JSON tag indicates the schema governance model for reference value schemas. Values are FIXED (like an enumeration with OSDU standard contents), OPEN (OSDU standard contents, which however be extended by customers), LOCAL (OSDU examples; contents expected to be defined by the customer). Scope: Reference value type schema. |x-osdu-governance-model|OSDU|R3|
-|x-osdu-indexing|-|-|Indexing hints how to handle arrays of objects with properties: absent tag: &#x27;{&quot;type&quot;:&quot;object&quot;}&#x27;; &#x27;{&quot;type&quot;:&quot;nested&quot;}&#x27; (see https://www.elastic.co/guide/en/elasticsearch/reference/master/nested.html#nested); &#x27;{&quot;type&quot;:&quot;flattened&quot;}&#x27; (see https://www.elastic.co/guide/en/elasticsearch/reference/master/flattened.html#flattened).|x-osdu-indexing|OSDU|R3 M6|
-|x-osdu-inheriting-from-kind|-|-|This custom JSON tag declares single inheritance from a logical parent schema. It is expected, that all properties of the declared kind are present in the derived kind. Values are expected to be an array of kind strings. Scope: Schema.|x-osdu-inheriting-from-kind|OSDU|R3|
-|x-osdu-is-derived|-|-|This custom JSON tag indicates that this property is not required to be persisted, i.e. it can be derived e.g. from related records. The primary consumer is the indexer, which can offer a flattened view of properties from different records or computed values. Scope: Property.|x-osdu-is-derived|-|-|
-|x-osdu-license|-|-|This custom JSON tag holds the license statement for the JSON schema as published by OSDU. Scope: Schema.|x-osdu-license|-|-|
-|x-osdu-natural-key|-|-|This JSON tag indicates that a property can be treated as a natural key, i.e. records with the same value are treated as the same domain object. Scope: Property.|x-osdu-natural-key|OSDU|R3|
-|x-osdu-relationship|-|-|This custom JSON tag declares the expected target entity types by an array of optional GroupType and EntityType names. The values must be conforming to the parallel regex pattern property for the relationship. Scope: Property.|x-osdu-relationship|OSDU|R3|
-|x-osdu-review-status|-|-|This custom JSON tag indicates the schema review status during development time. Scope: Schema.|x-osdu-review-status|OSDU|R3|
-|x-osdu-schema-source|-|-|This custom JSON tag identifies the original OSDU kind as defined by OSDU Data Definitions. The value is a string carrying the kind described by the schema. Scope: Schema.|x-osdu-schema-source|OSDU|R3|
-|x-osdu-skip-indexing|2021-04-19|True|DEPRECATED: Replaced by x-osdu-indexing. This custom JSON tag indicates that a property can be skipped by the indexer. Scope: Property.|x-osdu-skip-indexing|OSDU|R3|
-|x-osdu-supported-file-formats|-|-|This custom JSON tag identifies supported/intended file formats for associated datasets.|x-osdu-supported-file-formats|OSDU|R3|
+|`id` with prefix `namespace:reference-data--OSDUJsonExtensions:`|Code|Name|Description|Source|NameAlias[].TerminationDateTime|InactiveIndicator|AttributionAuthority|AttributionRevision|AttributionPublication|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|x-osdu-attribution-authority|x-osdu-attribution-authority|x-osdu-attribution-authority|This custom JSON tag indicates that a property is derived from a standard and declares the authority for the standard.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|OSDU|R3|-|
+|x-osdu-attribution-publication|x-osdu-attribution-publication|x-osdu-attribution-publication|This custom JSON tag indicates that a property is derived from a standard and declares the refers to the standard publication.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|OSDU|R3|-|
+|x-osdu-attribution-revision|x-osdu-attribution-revision|x-osdu-attribution-revision|This custom JSON tag indicates that a property is derived from a standard and refers to the standard revision.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|OSDU|R3|-|
+|x-osdu-existing-standard|x-osdu-existing-standard|x-osdu-existing-standard|This custom JSON tag declares the property as derived from an existing standard. More details are provided via the x-osdu-attribution tags.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|OSDU|R3|-|
+|x-osdu-frame-of-reference|x-osdu-frame-of-reference|x-osdu-frame-of-reference|This custom JSON tag indicates that a property is subject to frame of reference conversions. The values contain instructions to consumers about what context the property has. The primary consumer is the normalizer available e.g. via the Storage service. Scope: Property.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|-|-|-|
+|x-osdu-governance-authorities|x-osdu-governance-authorities|x-osdu-governance-authorities|This JSON tag lists the governance authorities for the schema or reference values. Scope Schema.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|OSDU|R3|-|
+|x-osdu-governance-model|x-osdu-governance-model|x-osdu-governance-model|This custom JSON tag indicates the schema governance model for reference value schemas. Values are FIXED (like an enumeration with OSDU standard contents), OPEN (OSDU standard contents, which however be extended by customers), LOCAL (OSDU examples; contents expected to be defined by the customer). Scope: Reference value type schema. |Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|OSDU|R3|-|
+|x-osdu-indexing|x-osdu-indexing|x-osdu-indexing|Indexing hints how to handle arrays of objects with properties: absent tag: &#x27;{&quot;type&quot;:&quot;object&quot;}&#x27;; &#x27;{&quot;type&quot;:&quot;nested&quot;}&#x27; (see https://www.elastic.co/guide/en/elasticsearch/reference/master/nested.html#nested); &#x27;{&quot;type&quot;:&quot;flattened&quot;}&#x27; (see https://www.elastic.co/guide/en/elasticsearch/reference/master/flattened.html#flattened).|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|OSDU|R3 M6|-|
+|x-osdu-inheriting-from-kind|x-osdu-inheriting-from-kind|x-osdu-inheriting-from-kind|This custom JSON tag declares single inheritance from a logical parent schema. It is expected, that all properties of the declared kind are present in the derived kind. Values are expected to be an array of kind strings. Scope: Schema.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|OSDU|R3|-|
+|x-osdu-is-derived|x-osdu-is-derived|x-osdu-is-derived|This custom JSON tag indicates that this property is not required to be persisted, i.e. it can be derived e.g. from related records. The primary consumer is the indexer, which can offer a flattened view of properties from different records or computed values. Scope: Property.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|-|-|-|
+|x-osdu-license|x-osdu-license|x-osdu-license|This custom JSON tag holds the license statement for the JSON schema as published by OSDU. Scope: Schema.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|-|-|-|
+|x-osdu-natural-key|x-osdu-natural-key|x-osdu-natural-key|This JSON tag indicates that a property can be treated as a natural key, i.e. records with the same value are treated as the same domain object. Scope: Property.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|OSDU|R3|-|
+|x-osdu-relationship|x-osdu-relationship|x-osdu-relationship|This custom JSON tag declares the expected target entity types by an array of optional GroupType and EntityType names. The values must be conforming to the parallel regex pattern property for the relationship. Scope: Property.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|OSDU|R3|-|
+|x-osdu-review-status|x-osdu-review-status|x-osdu-review-status|This custom JSON tag indicates the schema review status during development time. Scope: Schema.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|OSDU|R3|-|
+|x-osdu-schema-source|x-osdu-schema-source|x-osdu-schema-source|This custom JSON tag identifies the original OSDU kind as defined by OSDU Data Definitions. The value is a string carrying the kind described by the schema. Scope: Schema.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|OSDU|R3|-|
+|x-osdu-skip-indexing|x-osdu-skip-indexing|x-osdu-skip-indexing|DEPRECATED: Replaced by x-osdu-indexing. This custom JSON tag indicates that a property can be skipped by the indexer. Scope: Property.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 5b3f32b3.|2021-04-19T00:00:00Z|True|OSDU|R3|-|
+|x-osdu-supported-file-formats|x-osdu-supported-file-formats|x-osdu-supported-file-formats|This custom JSON tag identifies supported/intended file formats for associated datasets.|Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 730b91f1.|None|-|OSDU|R3|-|
+|x-osdu-virtual-properties|x-osdu-virtual-properties|x-osdu-virtual-properties|A JSON structure to disambiguate &#x27;competing&#x27; schema properties like locations and names. An example structure is shown here:   &quot;x-osdu-virtual-properties&quot;:{     &quot;data.VirtualProperties.DefaultLocation&quot;: {       &quot;type&quot;: &quot;object&quot;,       &quot;priority&quot;: [          { &quot;path&quot;: &quot;data.ProjectedBottomHoleLocation&quot; },           { &quot;path&quot;: &quot;data.GeographicBottomHoleLocation&quot; },           { &quot;path&quot;: &quot;data.SpatialLocation&quot; }     ]},     &quot;data.VirtualProperties.DefaultName&quot;: {       &quot;type&quot;: &quot;object&quot;,       &quot;priority&quot;: [          { &quot;path&quot;: &quot;data.FacilityName&quot; },           { &quot;path&quot;: &quot;data.AliasNames[].AliasName&quot; }     ]}   } |Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 357e6ee7.|None|-|OSDU|-|R3 M10 or later|
 
 
  
@@ -101,7 +119,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

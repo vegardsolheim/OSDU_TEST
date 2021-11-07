@@ -6,14 +6,53 @@ from Scripts.Utility import Utility
 
 
 class EntityTypeToMarkdown(object):
+    GT = 'gt'
+    EQ = 'eq'
+    LT = 'lt'
+
     def __init__(self):
         self.entity_md = dict()
         for md_file in Utility.find_files(Constants.ER_FOLDER, Constants.SCHEMA_ROOT, '*.md'):
             name = os.path.basename(md_file).split('.')[0]
             entity_version = os.path.basename(os.path.splitext(md_file)[0])
             self.entity_md[entity_version] = md_file
-            if self.entity_md.get(name, md_file) >= md_file:
+            if self.__is_md_version_higher_or_equal(md_file, self.entity_md.get(name, md_file)):
                 self.entity_md[name] = md_file
+
+    @staticmethod
+    def __is_md_version_higher_or_equal(this_version: str, reference_version: str):
+        t_parts = this_version.split('.')
+        r_parts = reference_version.split('.')
+        if len(t_parts) > 4 and len(r_parts) > 4:
+            pvs = t_parts[-4:-1]
+            rvs = r_parts[-4:-1]
+            return EntityTypeToMarkdown.__compare_vs(pvs, rvs)
+        else:
+            return True
+
+    @staticmethod
+    def __compare_vs(t_parts: list, r_parts: list) -> bool:
+        for i, t in enumerate(t_parts):
+            r = r_parts[i]
+            c = EntityTypeToMarkdown.__compare(t, r)
+            if c == EntityTypeToMarkdown.GT:
+                return True
+            elif c==EntityTypeToMarkdown.LT:
+                return False
+        return True
+
+    @staticmethod
+    def __compare(s1: str, s2: str) -> str:
+        try:
+            i1 = int(s1)
+            i2 = int(s2)
+            if i1 > i2:
+                return EntityTypeToMarkdown.GT
+            elif i1 < i2:
+                return EntityTypeToMarkdown.LT
+        except ValueError:
+            pass
+        return EntityTypeToMarkdown.EQ
 
     def find_markdown_for_entity(self, entity: str) -> Union[str, None]:
         return self.entity_md.get(entity)

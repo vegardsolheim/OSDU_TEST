@@ -21,11 +21,20 @@ package "AbstractVectorHeaderMapping.1.0.0 Entity" <<rectangle>>
 abstract class "AbstractVectorHeaderMapping" <<abstract>>
    note top of "AbstractVectorHeaderMapping" : Class evaluated\nin this E-R diagram
    class "HeaderKeyName" <<reference-data>>
-   "AbstractVectorHeaderMapping" --> "*" "HeaderKeyName" : "VectorHeaderMapping.KeyName"
+   "AbstractVectorHeaderMapping" --> "*" "HeaderKeyName" : "VectorHeaderMapping[].KeyName"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "HeaderKeyName" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractAliasNames" <<abstract>>
+   "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias[]"
+   class "WordFormatType" <<reference-data>>
+   "AbstractVectorHeaderMapping" --> "*" "WordFormatType" : "VectorHeaderMapping[].WordFormat"
+   "WordFormatType" *-- "1" "AbstractReferenceType" : "allOf"
    class "UnitOfMeasure" <<reference-data>>
-   "AbstractVectorHeaderMapping" --> "*" "UnitOfMeasure" : "VectorHeaderMapping.UoM"
+   "AbstractVectorHeaderMapping" --> "*" "UnitOfMeasure" : "VectorHeaderMapping[].UoM"
+   "UnitOfMeasure" *-- "1" "AbstractReferenceType" : "allOf"
    class "UnitQuantity" <<reference-data>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   "UnitQuantity" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

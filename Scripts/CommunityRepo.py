@@ -1,5 +1,5 @@
 import os
-from git import Repo, IndexFile, Remote
+from git import Repo, IndexFile, Remote, GitCommandError
 
 from Scripts.LocalRepo import LocalRepo
 
@@ -15,7 +15,10 @@ class CommunityRepo(object):
             self.master.checkout(force=True)
             self.remote = Remote(self.community_repo, 'origin')
             print('Pull from community schema repo')
-            self.remote.pull()
+            try:
+                self.remote.pull()
+            except GitCommandError as err:
+                print(str(err))
             self.commit = self.master.object
             for item in self.remote.urls:
                 self.url = LocalRepo.remove_credentials(item)

@@ -26,7 +26,7 @@ class IndexerHintsReport(object):
             comment = '-'
         record = IndexerHintsReport.__FMT.format('|'.join([kind, ck, ih, comment]))
         if kind not in IndexerHintsReport.HINTS:
-            IndexerHintsReport.HINTS[kind] = list()
+            IndexerHintsReport.HINTS[kind] = []
         IndexerHintsReport.HINTS[kind].append(record)
 
     @staticmethod
@@ -34,7 +34,7 @@ class IndexerHintsReport(object):
         if kind in IndexerHintsReport.HINTS:
             for item in IndexerHintsReport.HINTS[kind]:
                 parts = item.split('|')
-                if parts[2].startswith(cumulative):
+                if parts[2] == cumulative:
                     return parts[3]
         return ''
 
@@ -45,7 +45,7 @@ class IndexerHintsReport(object):
 
     @staticmethod
     def report(et_to_md: EntityTypeToMarkdown) -> list:
-        lines = ['### Table of Contents', ' ', '[[_TOC_]]', ' ',
+        lines = [Constants.TOC_ANCHOR, '### Table of Contents', ' ', '[[_TOC_]]', ' ',
                  '# About Indexer Hints ', ' ',
                  'OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) indexer. The hints '
                  'refer to Elastic terminology. Further documentation is available via the following links:',
@@ -64,16 +64,14 @@ class IndexerHintsReport(object):
             md = et_to_md.find_markdown_for_entity(et)
             if Constants.SEPARATOR_UNESCAPED in k:
                 gt = gt_it.split(Constants.SEPARATOR_UNESCAPED)[0]
+            elif 'Abstract' in k:
+                gt = 'abstract'
+            elif gt_it == 'Manifest':
+                gt = gt_it
             else:
-                if 'Abstract' in k:
-                    gt = 'abstract'
-                elif gt_it == 'Manifest':
-                    gt = gt_it
-                else:
-                    gt = 'unknown group-type'
+                gt = 'unknown group-type'
             if gt != last_gt:
-                lines.append('\n')
-                lines.append('## {}'.format(gt))
+                lines.extend(['', Constants.BACK_TO_TOC, '', '## {}'.format(gt)])
                 last_gt = gt
                 lines.extend(IndexerHintsReport.__header())
             if md is not None:
@@ -84,6 +82,7 @@ class IndexerHintsReport(object):
                     lines.append(r)
             else:
                 Logger.log_error_or_warning('Warning: md-file for {} does not yet exist. Re-run.'.format(k))
+        lines.extend(['', Constants.BACK_TO_TOC])
         return lines
 
     @staticmethod

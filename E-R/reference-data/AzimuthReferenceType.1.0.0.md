@@ -14,7 +14,7 @@ Used to describe the type of azimuth reference, e.g. 'True North', 'Grid North',
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of AzimuthReferenceType System Properties (Version 1.0.0)
+## 1. Table of AzimuthReferenceType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ Used to describe the type of azimuth reference, e.g. 'True North', 'Grid North',
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of AzimuthReferenceType Data Properties (Version 1.0.0)
+## 2. Table of AzimuthReferenceType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of AzimuthReferenceType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ Used to describe the type of azimuth reference, e.g. 'True North', 'Grid North',
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of AzimuthReferenceType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,15 +84,19 @@ Used to describe the type of azimuth reference, e.g. 'True North', 'Grid North',
 
 # Reference Values for AzimuthReferenceType.1.0.0
 
+* Status: Published
+* Governance: OPEN
+* The table below shows all 6 values in the reference-values repository's manifest.
 
-Status: Published
 
-
-|Name|AliasName|AliasNameTypeID|Description|Code|
-|-----|-----|-----|-----|-----|
-|Grid North|Map North, GN|CommonName, Abbreviation|Grid north (GN) is a navigational term referring to the direction northwards along the grid lines of a map projection.|GridNorth|
-|Magnetic North|MagN, MagNorth|Abbreviation, Abbreviation|Magnetic North depends on location and time. North is aligned with the direction in which the compass needle points.|MagneticNorth|
-|True North|Geographic North, TN|CommonName, Abbreviation|True North (also called geodetic north) is the direction along Earth&#x27;s surface towards the geographic North Pole or True North Pole.|TrueNorth|
+|`id` with prefix `namespace:reference-data--AzimuthReferenceType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|AstronomicNorth|AstronomicNorth|Astronomic North|astronomic north|{{NAMESPACE}}:reference-data--AliasNameType:CommonName:|An estimate of true north derived from astronomic observations. This differs from true north slightly because astronomic instruments rely on gravity to define &quot;up&quot; (the vertical) while the earth&#x27;s gravity field is seldom perfectly vertical. A &quot;Laplace correction&quot; is applied to the astronomic north to get geodetic north. Astronomic north is seldom used in oil &amp; gas operations.|Energistics|EML2.3 class documentation|2.3|Workbook Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA ff228e3a.|
+|CompassNorth|CompassNorth|CompassNorth|compass north|{{NAMESPACE}}:reference-data--AliasNameType:CommonName:|A raw reading of the north-seeking end of a needle or other magnetic component of a compass. This differs from magnetic north because of the influence of iron and other magnetic materials which disturb the Earth&#x27;s magnetic field close to the compass instrument. There may be a correction applied to compass north to realize a magnetic north reading. This kind of north is encountered in older oil &amp; gas data.|Energistics|EML2.3 class documentation|2.3|Workbook Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA ff228e3a.|
+|GridNorth|GridNorth|Grid North|Map North, <br>GN|{{NAMESPACE}}:reference-data--AliasNameType:CommonName:, <br>{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:|The direction of the north lines on a map projection. In most projections there is only one north line which points to true geodetic north, the central meridian in a UTM projection, for example. At any point on a grid there can be a &quot;convergence angle&quot; defined which relates the grid north to true geodetic north. Grid north is not measured in the field; it must be calculated.|Energistics|EML2.3 class documentation|2.3|Workbook Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA ff228e3a.|
+|MagneticNorth|MagneticNorth|Magnetic North|MagN, <br>MagNorth|{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:, <br>{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:|The direction of the Earth&#x27;s magnetic north pole. A &quot;declination&quot; correction is applied to calculate true north from magnetic north. Since the Earth&#x27;s magnetic north pole is constantly in motion, the date and time an observation is made are critically important to be able to find the correct declination value to be used.|Energistics|EML2.3 class documentation|2.3|Workbook Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA ff228e3a.|
+|PlantNorth|PlantNorth|Plant North|plant north|{{NAMESPACE}}:reference-data--AliasNameType:CommonName:|A direction in a local engineering coordinate reference system which is normally oriented more or less north. This is used in industrial facilities (like gas plants or offshore platforms) and for smaller areas like drilling pads. Distances and directions in this local system are easier to handle without need for a professional land surveyor because the need for accuracy is less and the distances involved are limited. In this case a surveyor might determine the location of a corner of the facility and the angle between true north and the apparent north of the facility.|Energistics|EML2.3 class documentation|2.3|Workbook Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA ff228e3a.|
+|TrueNorth|TrueNorth|True North|true north, <br>Geographic North, <br>TN|{{NAMESPACE}}:reference-data--AliasNameType:CommonName:, <br>{{NAMESPACE}}:reference-data--AliasNameType:CommonName:, <br>{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:|True North is the common name of what is formally called geodetic north. This is along the rotational axis of the earth, and cannot be easily measured in the field. The rigorous definition of geodetic north is &quot;the positive direction of that line parallel to the Earth&#x27;s axis of rotation and perpendicularly to the left of an observer facing in the direction of the Earth&#x27;s rotation.&quot; True north is normally computed from an imperfect measurement of north.|Energistics|EML2.3 class documentation|2.3|Workbook Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA ff228e3a.|
 
 
  
@@ -87,7 +107,7 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
 | Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | AzimuthReferenceType | one |
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | AzimuthReferenceType | one |
  

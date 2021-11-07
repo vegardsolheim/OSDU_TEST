@@ -14,7 +14,7 @@ A representation of some or all of an original product adapted to a purpose.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ArtefactRole System Properties (Version 1.0.0)
+## 1. Table of ArtefactRole System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ A representation of some or all of an original product adapted to a purpose.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ArtefactRole Data Properties (Version 1.0.0)
+## 2. Table of ArtefactRole Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of ArtefactRole Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ A representation of some or all of an original product adapted to a purpose.
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of ArtefactRole Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,28 +84,29 @@ A representation of some or all of an original product adapted to a purpose.
 
 # Reference Values for ArtefactRole.1.0.0
 
+* Status: Published
+* Governance: LOCAL
+* The table below shows all 16 values in the reference-values repository's manifest.
 
-Status: Published
 
-
-|Name|AliasName|Description|Code|AttributionAuthority|
-|-----|-----|-----|-----|-----|
-|Adapted Content|-|Original content modified for a new purpose.|AdaptedContent|PPDM Members|
-|Alternate Format|-|A full representation of the orginal content|AlternateFormat|OSDU Data Definitions subcommittee|
-|Content Metadata|-|Information about the content, e.g. format, date, storage location.|ContentMetadata|PPDM Members|
-|Content Overview|Thumbnail|Used for preview of a map, core photograph, satellite image, etc.|ContentOverview|OSDU Data Definitions subcommittee|
-|Content Summary|-|Original content reduced to its essentials.|ContentSummary|PPDM Members|
-|Converted Content|-|A different presentation of the original content, e.g. OVDS or OpenZGY for SEG Y data|ConvertedContent|OSDU Data Definitions subcommittee|
-|Digitized Content|-|Original analog record converted to a digital record, e.g. well log|DigitizedContent|OSDU Data Definitions subcommittee|
-|Embedded Caption|-|A description added to a document to explain some content, e.g. chart or photograph.|EmbeddedCaption|OSDU Data Definitions subcommittee|
-|Embedded Image|-|Image from another source placed in a document|EmbeddedImage|OSDU Data Definitions subcommittee|
-|Embedded Text|-|Text content from another source placed in a document|EmbeddedText|OSDU Data Definitions subcommittee|
-|Extracted Content|-|A portion of the original content, e.g. trace header from a large SEG Y file|ExtractedContent|PPDM Members|
-|Full Index|-|Index created for or extracted from a document|FullIndex|OSDU Data Definitions subcommittee|
-|Projected Image|-|Original image displayed in a different projection.|ProjectedImage|OSDU Data Definitions subcommittee|
-|Projected Map|-|Original map content displayed in a different projection.|ProjectedMap|OSDU Data Definitions subcommittee|
-|Scaled Image|-|Original image displayed at a different scale.|ScaledImage|OSDU Data Definitions subcommittee|
-|Scaled Map|-|Original map content displayed at a different scale.|ScaledMap|OSDU Data Definitions subcommittee|
+|`id` with prefix `namespace:reference-data--ArtefactRole:`|Code|Name|Description|AttributionAuthority|Source|NameAlias[].AliasName|
+|-----|-----|-----|-----|-----|-----|-----|
+|AdaptedContent|AdaptedContent|Adapted Content|Original content modified for a new purpose.|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|AlternateFormat|AlternateFormat|Alternate Format|A full representation of the orginal content|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ContentMetadata|ContentMetadata|Content Metadata|Information about the content, e.g. format, date, storage location.|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ContentOverview|ContentOverview|Content Overview|Used for preview of a map, core photograph, satellite image, etc.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|Thumbnail|
+|ContentSummary|ContentSummary|Content Summary|Original content reduced to its essentials.|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ConvertedContent|ConvertedContent|Converted Content|A different presentation of the original content, e.g. OVDS or OpenZGY for SEG Y data|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|DigitizedContent|DigitizedContent|Digitized Content|Original analog record converted to a digital record, e.g. well log|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|EmbeddedCaption|EmbeddedCaption|Embedded Caption|A description added to a document to explain some content, e.g. chart or photograph.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|EmbeddedImage|EmbeddedImage|Embedded Image|Image from another source placed in a document|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|EmbeddedText|EmbeddedText|Embedded Text|Text content from another source placed in a document|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ExtractedContent|ExtractedContent|Extracted Content|A portion of the original content, e.g. trace header from a large SEG Y file|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|FullIndex|FullIndex|Full Index|Index created for or extracted from a document|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ProjectedImage|ProjectedImage|Projected Image|Original image displayed in a different projection.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ProjectedMap|ProjectedMap|Projected Map|Original map content displayed in a different projection.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ScaledImage|ScaledImage|Scaled Image|Original image displayed at a different scale.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ScaledMap|ScaledMap|Scaled Map|Original map content displayed at a different scale.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
 
 
  
@@ -100,9 +117,9 @@ Status: Published
 
 |Usage Kind|Target Entity|Target Property|Cardinality|
 |-----|-----|-----|-----|
-| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts.RoleID | many (as array) |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
-| Referred to by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | Artefacts.RoleID | many (as array) |
+| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].RoleID | many (as array) |
+| Referred to by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | Artefacts[].RoleID | many (as array) |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

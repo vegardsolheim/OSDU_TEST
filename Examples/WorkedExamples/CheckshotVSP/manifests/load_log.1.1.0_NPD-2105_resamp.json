@@ -1,0 +1,136 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "Data": {
+    "WorkProduct": {
+      "kind": "osdu:wks:work-product--WorkProduct:1.0.0",
+      "data": {
+        "ResourceSecurityClassification": "osdu:reference-data--ResourceSecurityClassification:RESTRICTED:",
+        "Components": [
+          "surrogate-key:wpc-1"
+        ],
+        "Name": "checkshot_resamp_15_0_19_SR.csv",
+        "Description": "Resampled and smoothed checkshots"
+      },
+      "acl": {
+        "owners": [],
+        "viewers": []
+      },
+      "legal": {
+        "legaltags": [],
+        "otherRelevantDataCountries": []
+      }
+    },
+    "WorkProductComponents": [
+      {
+        "id": "surrogate-key:wpc-1",
+        "kind": "osdu:wks:work-product-component--WellLog:1.1.0",
+        "tags": {
+          "Searchkey": "time-depth curve"
+        },
+        "meta": [
+          {
+            "kind": "Unit",
+            "name": "m",
+            "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+            "unitOfMeasureID": "osdu:reference-data--UnitOfMeasure:m:",
+            "propertyNames": [
+              "TopMeasuredDepth",
+              "BottomMeasuredDepth",
+              "SamplingStart",
+              "SamplingStop",
+              "Curves[].TopDepth",
+              "Curves[].BaseDepth"
+            ]
+          }
+        ],
+        "data": {
+          "ResourceSecurityClassification": "osdu:reference-data--ResourceSecurityClassification:RESTRICTED:",
+          "Datasets": [
+            "surrogate-key:file-1"
+          ],
+          "Name": "checkshot_resamp_15_0_19_SR.data.csv",
+          "Description": "Time Depth curve from resampled and smoothed checkshots",
+          "WellboreID": "osdu:master-data--Wellbore:NPD-2105:",
+          "WellLogTypeID": "osdu:reference-data--LogType:Raw:",
+          "TopMeasuredDepth": 0.0,
+          "BottomMeasuredDepth": 2905.0,
+          "LogSource": "Statoil",
+          "Curves": [
+            {
+              "CurveID": "TVD",
+              "IsProcessed": true,
+              "TopDepth": 0.0,
+              "BaseDepth": 2905.0,
+              "DepthUnit": "osdu:reference-data--UnitOfMeasure:m:",
+              "CurveUnit": "osdu:reference-data--UnitOfMeasure:m:",
+              "Mnemonic": "TVD",
+              "LogCurveTypeID": "osdu:reference-data--LogCurveType:TVD:",
+              "LogCurveMainFamilyID": "osdu:reference-data--LogCurveMainFamily:Depth:",
+              "LogCurveFamilyID": "osdu:reference-data--LogCurveFamily:TVD:",
+              "NumberOfColumns": 1
+            },
+            {
+              "CurveID": "OWT",
+              "IsProcessed": true,
+              "TopDepth": 0.0,
+              "BaseDepth": 3064.5,
+              "DepthUnit": "partition-id:reference-data--UnitOfMeasure:m:",
+              "CurveUnit": "partition-id:reference-data--UnitOfMeasure:ms:",
+              "Mnemonic": "OWT",
+              "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:STIM:",
+              "LogCurveMainFamilyID": "partition-id:reference-data--LogCurveMainFamily:Geophysics:",
+              "LogCurveFamilyID": "partition-id:reference-data--LogCurveFamily:SeismicOneWayTime:",
+              "NumberOfColumns": 1
+            }
+          ],
+          "ReferenceCurveID": "TVD",
+          "SamplingInterval": 20.0,
+          "SamplingStart": 0.0,
+          "SamplingStop": 2905.0,
+          "SamplingDomainTypeID": "osdu:reference-data--WellLogSamplingDomainType:TVD:",
+          "CompanyID": "osdu:master-data--Organisation:Statoil:",
+          "SeismicReferenceElevation": {
+            "VerticalMeasurement": 0.0,
+            "VerticalMeasurementTypeID": "osdu:reference-data--VerticalMeasurementType:SRD:",
+            "VerticalMeasurementPathID": "osdu:reference-data--VerticalMeasurementPath:ELEV:",
+            "VerticalMeasurementUnitOfMeasureID": "osdu:reference-data--UnitOfMeasure:m:",
+            "VerticalCRSID": "osdu:reference-data--CoordinateReferenceSystem:EPSG::5715:",
+            "VerticalMeasurementDescription": "\"mean sea level\""
+          },
+          "IsRegular": true
+        },
+        "acl": {
+          "owners": [],
+          "viewers": []
+        },
+        "legal": {
+          "legaltags": [],
+          "otherRelevantDataCountries": []
+        }
+      }
+    ],
+    "Datasets": [
+      {
+        "id": "surrogate-key:file-1",
+        "kind": "osdu:wks:dataset--File.Generic:1.0.0",
+        "data": {
+          "EncodingFormatTypeID": "osdu:reference-data--EncodingFormatType:ASCII:",
+          "DatasetProperties": {
+            "FileSourceInfo": {
+              "FileSource": "s3://osdu-seismic-test-data/volve/checkshots/checkshot_resamp_15_0_19_SR.data.csv",
+              "PreloadFilePath": "s3://osdu-seismic-test-data/volve/checkshots/checkshot_resamp_15_0_19_SR.data.csv"
+            }
+          }
+        },
+        "acl": {
+          "owners": [],
+          "viewers": []
+        },
+        "legal": {
+          "legaltags": [],
+          "otherRelevantDataCountries": []
+        }
+      }
+    ]
+  }
+}

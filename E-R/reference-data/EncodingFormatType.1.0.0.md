@@ -7,14 +7,14 @@
 Used to describe the type of encoding formats.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--EncodingFormatType:1.0.0`
 * Governance Authorities: None
-* Reference value type, governance model: LOCAL
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema EncodingFormatType.1.0.0.json](../../Authoring/reference-data/EncodingFormatType.1.0.0.json)
 * Link to &rarr; [Generated Schema EncodingFormatType.1.0.0.json](../../Generated/reference-data/EncodingFormatType.1.0.0.json)
 * Link to &rarr; [Example Record EncodingFormatType.1.0.0.json](../../Examples/reference-data/EncodingFormatType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of EncodingFormatType System Properties (Version 1.0.0)
+## 1. Table of EncodingFormatType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,11 +41,19 @@ Used to describe the type of encoding formats.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of EncodingFormatType Data Properties (Version 1.0.0)
+## 2. Table of EncodingFormatType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of EncodingFormatType Data Properties, Section AbstractReferenceType
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
 |_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -61,6 +69,14 @@ Used to describe the type of encoding formats.
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of EncodingFormatType Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -68,16 +84,23 @@ Used to describe the type of encoding formats.
 
 # Reference Values for EncodingFormatType.1.0.0
 
+* Status: Published
+* Governance: OPEN
+* The table below shows all 10 values in the reference-values repository's manifest.
 
-Status: Published
 
-
-|Name|AliasName|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|
-|-----|-----|-----|-----|-----|-----|-----|
-|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|XLSX|Excel or OpenOffice spreadsheets.|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|IANA|https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|MURATA Makoto, 2011-03-16|
-|text/csv|CSV|Text with comma-separated values.|text/csv|IANA|https://tools.ietf.org/html/rfc4180|RFC 4180, October 2005|
-|text/markdown|MD|Text as markdown.|text/markdown|-|https://tools.ietf.org/html/rfc7763|RFC 7763, March 2016|
-|text/xml|XML|Text as Extensible Markup Language (XML).|text/xml|-|https://tools.ietf.org/html/rfc7303|RFC 7303, July 2014|
+|`id` with prefix `namespace:reference-data--EncodingFormatType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|application%2Fgeo%2Bjson|application/geo+json|application/geo+json|GeoJSON|GeoJSON is an open standard format designed for representing simple geographical features, along with their non-spatial attributes. It is based on the JSON format.|geojson.org|https://datatracker.ietf.org/doc/html/rfc7946|RFC 7946, August 2016 (with errata)|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA b218521c.|
+|application%2Fpdf|application/pdf|application/pdf|pdf, <br>PDF|Media type for portable document format (PDF).|IANA|https://www.rfc-editor.org/rfc/rfc8118.html|RFC 8118, March 2017|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA e8de6951.|
+|application%2Fvnd.openxmlformats-officedocument.spreadsheetml.sheet|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|XLSX|Excel or OpenOffice spreadsheets.|IANA|https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|MURATA Makoto, 2011-03-16|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
+|image%2Fjpeg|image/jpeg|image/jpeg|jpg, <br>JPG, <br>jpeg, <br>JPEG, <br>jif, <br>JIF|Media type (previously mime type) for JPEG images.|IANA|https://www.rfc-editor.org/rfc/rfc2046.html|RFC 2046, November 1996|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796.|
+|image%2Fpng|image/png|image/png|png, <br>PNG|Media type for portable network graphic images.|W3C|https://www.w3.org/TR/PNG/#A-Media-type|PNG Specification W3C, Recommendation 10 November 2003|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796.|
+|image%2Ftiff|image/tiff|image/tiff|tif, <br>tiff, <br>TIF, <br>TIFF|Media type for TIFF (Tag Image File Format) Revision 6.0 is defined in detail by  Adobe.  The documentation can be obtained from Adobe at http://partners.adobe.com/asn/developer/PDFS/TN/TIFF6.pdf.|IANA|https://www.rfc-editor.org/rfc/rfc3302.html|RFC 3302, September 2002|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796.|
+|text%2Fcsv|text/csv|text/csv|CSV|Text with comma-separated values.|IANA|https://tools.ietf.org/html/rfc4180|RFC 4180, October 2005|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
+|text%2Fmarkdown|text/markdown|text/markdown|MD|Text as markdown.|-|https://tools.ietf.org/html/rfc7763|RFC 7763, March 2016|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
+|text%2Fxml|text/xml|text/xml|XML|Text as Extensible Markup Language (XML).|-|https://tools.ietf.org/html/rfc7303|RFC 7303, July 2014|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
+|x-gis%2Fx-shapefile|x-gis/x-shapefile|x-gis/x-shapefile|shapefile|The media type for Esri shapefiles, a vector data format for geographic information systems.|Esri|https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf|ESRI Shapefile Technical Description, July 1998|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA b218521c.|
 
 
  
@@ -90,8 +113,8 @@ Status: Published
 |-----|-----|-----|-----|
 | Referred to by | [AbstractDataset.1.0.0](../abstract/AbstractDataset.1.0.0.md) | EncodingFormatTypeID | one |
 | Referred to by | [AbstractFileSourceInfo.1.0.0](../abstract/AbstractFileSourceInfo.1.0.0.md) | EncodingFormatTypeID | one |
-| Referred to by | [Collection.1.0.0](../master-data/Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | EncodingFormatTypeID | one |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
