@@ -123,6 +123,7 @@
                 "allOf": [
                   {
                     "type": "object",
+                    "title": "Vertical Measurement ID",
                     "properties": {
                       "VerticalMeasurementID": {
                         "type": "string",
@@ -133,7 +134,8 @@
                   {
                     "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.1.0.json"
                   }
-                ]
+                ],
+                "title": "Vertical Measurement ID"
               }
             },
             "DrillingReasons": {
@@ -210,7 +212,8 @@
               "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json",
               "description": "The bottom hole location of the wellbore denoted by a specified geographic horizontal coordinate reference system (Horizontal CRS), such as WGS84, NAD27, or ED50. If both GeographicBottomHoleLocation and ProjectedBottomHoleLocation properties are populated on this wellbore, they must identify the same point, just in different CRSs."
             }
-          }
+          },
+          "title": "IndividualProperties"
         },
         {
           "type": "object",
@@ -218,7 +221,8 @@
             "ExtensionProperties": {
               "type": "object"
             }
-          }
+          },
+          "title": "ExtensionProperties"
         }
       ]
     }
@@ -230,5 +234,29 @@
   ],
   "additionalProperties": false,
   "x-osdu-review-status": "Pending",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.ProjectedBottomHoleLocation"
+        },
+        {
+          "path": "data.GeographicBottomHoleLocation"
+        },
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
   "x-osdu-inheriting-from-kind": []
 }

@@ -11,10 +11,11 @@ A vertical (optionally horizontal) offset to a reference point, which itself can
 * Link to &rarr; [Authoring Schema ChainedReferencePoint.1.0.0.json](../../Authoring/master-data/ChainedReferencePoint.1.0.0.json)
 * Link to &rarr; [Generated Schema ChainedReferencePoint.1.0.0.json](../../Generated/master-data/ChainedReferencePoint.1.0.0.json)
 * Link to &rarr; [Example Record ChainedReferencePoint.1.0.0.json](../../Examples/master-data/ChainedReferencePoint.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Standalone Reference Points](../../Examples/WorkedExamples/ReferencePoint/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ChainedReferencePoint System Properties (Version 1.0.0)
+## 1. Table of ChainedReferencePoint System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,18 +42,43 @@ A vertical (optionally horizontal) offset to a reference point, which itself can
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ChainedReferencePoint Data Properties (Version 1.0.0)
+## 2. Table of ChainedReferencePoint Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of ChainedReferencePoint Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name| |string|optional|Name|The name of the reference point|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|SW Template Corner|
 |data.Description| |string|optional|Description|A description or remarks about this reference point.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.Point_|_[AbstractChainedReferencePoint.1.0.0](../abstract/AbstractChainedReferencePoint.1.0.0.md)_|_object_|_optional_|_AbstractChainedReferencePoint_|_The reference point consisting of a reference to another ReferencePoint/ChainedReferencePoint and an offset. Fragment Description: Offset to a reference point._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of ChainedReferencePoint Data Properties, Section ChainedVerticalReference
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.Point.ReferencePointID|[AbstractChainedReferencePoint.1.0.0](../abstract/AbstractChainedReferencePoint.1.0.0.md) oneOf[0]|string|optional|Reference Point ID|The relationship to the chained reference point.|<code>^[\w\-\.]+:(master-data\-\-ReferencePoint&#124;master-data\-\-ChainedReferencePoint):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Point.OffsetHeight|[AbstractChainedReferencePoint.1.0.0](../abstract/AbstractChainedReferencePoint.1.0.0.md) oneOf[0]|number|optional|Offset Height|The vertical offset as hight above the ReferencePoint given by ReferencePointID, positive upwards.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Point.Type|[AbstractChainedReferencePoint.1.0.0](../abstract/AbstractChainedReferencePoint.1.0.0.md) oneOf[0]|enum string|optional|Type|The fixed type of chained reference, ChainedVerticalReference.|<code>ChainedVerticalReference</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|ChainedVerticalReference|
 |data.Point.VerticalUncertainty|[AbstractChainedReferencePoint.1.0.0](../abstract/AbstractChainedReferencePoint.1.0.0.md) oneOf[0]|number|optional|Vertical Uncertainty|The positional uncertainty in the vertical direction.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|0.3|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 5. Table of ChainedReferencePoint Data Properties, Section Chained3DimensionalReference
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.Point.ReferencePointID|[AbstractChainedReferencePoint.1.0.0](../abstract/AbstractChainedReferencePoint.1.0.0.md) oneOf[1]|string|optional|Reference Point ID|The relationship to the chained reference point.|<code>^[\w\-\.]+:(master-data\-\-ReferencePoint&#124;master-data\-\-ChainedReferencePoint):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Point.OffsetX|[AbstractChainedReferencePoint.1.0.0](../abstract/AbstractChainedReferencePoint.1.0.0.md) oneOf[1]|number|optional|Offset X|The X offset to the ReferencePoint data.ReferencePoint.AsIngestedCoordinates.features[0].geometry[0]. The unit and CRS context are given by data.ReferencePoint.AsIngestedCoordinates.CoordinateReferenceSystemID.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Point.OffsetY|[AbstractChainedReferencePoint.1.0.0](../abstract/AbstractChainedReferencePoint.1.0.0.md) oneOf[1]|number|optional|Offset Y|The Y offset to the ReferencePoint data.ReferencePoint.AsIngestedCoordinates.features[0].geometry[1]. The unit and CRS context are given by data.ReferencePoint.AsIngestedCoordinates.CoordinateReferenceSystemID.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -60,6 +86,14 @@ A vertical (optionally horizontal) offset to a reference point, which itself can
 |data.Point.Type|[AbstractChainedReferencePoint.1.0.0](../abstract/AbstractChainedReferencePoint.1.0.0.md) oneOf[1]|enum string|optional|Type|The fixed type of chained reference, Chained3DimensionalReference.|<code>Chained3DimensionalReference</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Chained3DimensionalReference|
 |data.Point.RadiusOfUncertainty|[AbstractChainedReferencePoint.1.0.0](../abstract/AbstractChainedReferencePoint.1.0.0.md) oneOf[1]|number|optional|Radius of Uncertainty|The initial, horizontal positional uncertainty. In 3D this is combined with the VerticalUncertainty. The property is a length - also in case the reference point's CRS is a geographic or geodetic CRS.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|0.05|
 |data.Point.VerticalUncertainty|[AbstractChainedReferencePoint.1.0.0](../abstract/AbstractChainedReferencePoint.1.0.0.md) oneOf[1]|number|optional|Vertical Uncertainty|The positional uncertainty in the vertical direction.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|0.1|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 6. Table of ChainedReferencePoint Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -71,8 +105,8 @@ A vertical (optionally horizontal) offset to a reference point, which itself can
 |-----|-----|-----|-----|
 | Referred to by | [AbstractChainedReferencePoint.1.0.0](../abstract/AbstractChainedReferencePoint.1.0.0.md) | ReferencePointID | one |
 | Referred to by | [AbstractChainedReferencePoint.1.0.0](../abstract/AbstractChainedReferencePoint.1.0.0.md) | ReferencePointID | one |
-| Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

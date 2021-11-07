@@ -30,6 +30,7 @@
             "allOf": [
               {
                 "type": "object",
+                "title": "Vertical Measurement ID",
                 "properties": {
                   "VerticalMeasurementID": {
                     "type": "string",
@@ -40,7 +41,8 @@
               {
                 "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.1.0.json"
               }
-            ]
+            ],
+            "title": "Vertical Measurement ID"
           }
         },
         "DrillingReasons": {

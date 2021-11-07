@@ -1076,8 +1076,7 @@ class OsduSchemaComposer(object):
         ref_value_types = [
             fn
             for fn, dep in self.entity_dependencies.items()
-            if dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE
-               and self.__is_reference_data_type(dep)
+            if dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE and self.__is_reference_data_type(dep)
         ]
         ref_value_types = sorted(ref_value_types)  # deterministic start sequence
         n_done = []

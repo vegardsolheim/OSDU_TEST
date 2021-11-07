@@ -223,6 +223,43 @@
       }
     ]
   },
+  "AbstractChainedReferencePoint.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractChainedReferencePoint",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractChainedReferencePoint:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "ReferencePointID",
+        "targetEntity": "ReferencePoint",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReferencePointID",
+        "targetEntity": "ChainedReferencePoint",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReferencePointID",
+        "targetEntity": "ReferencePoint",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReferencePointID",
+        "targetEntity": "ChainedReferencePoint",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractCommonResources.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractCommonResources",
@@ -525,6 +562,66 @@
         "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
         "type": "relation"
+      }
+    ]
+  },
+  "AbstractFacilityVerticalMeasurement.1.1.0": {
+    "dependencies": [
+      "AbstractChainedReferencePoint.1.0.0"
+    ],
+    "entity_name": "AbstractFacilityVerticalMeasurement",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractFacilityVerticalMeasurement:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurementTypeID",
+        "targetEntity": "VerticalMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurementPathID",
+        "targetEntity": "VerticalMeasurementPath",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurementSourceID",
+        "targetEntity": "VerticalMeasurementSource",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreTVDTrajectoryID",
+        "targetEntity": "WellboreTrajectory",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurementUnitOfMeasureID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReferencePoint",
+        "targetEntity": "AbstractChainedReferencePoint.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -985,6 +1082,66 @@
     "inherited_from": [],
     "kind": "osdu:wks:AbstractQualityMetric:1.0.0",
     "relations": []
+  },
+  "AbstractReferencePoint.1.0.0": {
+    "dependencies": [
+      "AbstractSpatialLocation.1.0.0"
+    ],
+    "entity_name": "AbstractReferencePoint",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractReferencePoint:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "VerticalCoordinateReferenceSystemID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurementTypeID",
+        "targetEntity": "VerticalMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurementPathID",
+        "targetEntity": "VerticalMeasurementPath",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurementSourceID",
+        "targetEntity": "VerticalMeasurementSource",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreTVDTrajectoryID",
+        "targetEntity": "WellboreTrajectory",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurementUnitOfMeasureID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReferencePoint",
+        "targetEntity": "AbstractSpatialLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
   },
   "AbstractReferencePropertyType.1.0.0": {
     "dependencies": [
@@ -1832,6 +1989,24 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "ChainedReferencePoint.1.0.0": {
+    "dependencies": [
+      "AbstractChainedReferencePoint.1.0.0"
+    ],
+    "entity_name": "ChainedReferencePoint",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--ChainedReferencePoint:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "Point",
+        "targetEntity": "AbstractChainedReferencePoint.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -4790,6 +4965,24 @@
       }
     ]
   },
+  "ReferencePoint.1.0.0": {
+    "dependencies": [
+      "AbstractReferencePoint.1.0.0"
+    ],
+    "entity_name": "ReferencePoint",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--ReferencePoint:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferencePoint.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "ResourceCurationStatus.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -7186,6 +7379,105 @@
         "cardinality": "1",
         "name": "VerticalMeasurements[].allOf",
         "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "DrillingReasons[]",
+        "targetEntity": "AbstractWellboreDrillingReason.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "KickOffWellbore",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TrajectoryTypeID",
+        "targetEntity": "WellboreTrajectoryType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DefinitiveTrajectoryID",
+        "targetEntity": "WellboreTrajectory",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TargetFormation",
+        "targetEntity": "GeologicalFormation",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PrimaryMaterialID",
+        "targetEntity": "MaterialType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ProjectedBottomHoleLocation",
+        "targetEntity": "AbstractSpatialLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "GeographicBottomHoleLocation",
+        "targetEntity": "AbstractSpatialLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "Wellbore.1.1.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractFacility.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.1.0",
+      "AbstractWellboreDrillingReason.1.0.0",
+      "AbstractSpatialLocation.1.0.0"
+    ],
+    "entity_name": "Wellbore",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Wellbore:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFacility.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurements[].allOf",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },

@@ -11,10 +11,11 @@ A reference point in 1D (vertical) or 2D or 3D.
 * Link to &rarr; [Authoring Schema ReferencePoint.1.0.0.json](../../Authoring/master-data/ReferencePoint.1.0.0.json)
 * Link to &rarr; [Generated Schema ReferencePoint.1.0.0.json](../../Generated/master-data/ReferencePoint.1.0.0.json)
 * Link to &rarr; [Example Record ReferencePoint.1.0.0.json](../../Examples/master-data/ReferencePoint.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Standalone Reference Points](../../Examples/WorkedExamples/ReferencePoint/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of ReferencePoint System Properties (Version 1.0.0)
+## 1. Table of ReferencePoint System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -41,12 +42,28 @@ A reference point in 1D (vertical) or 2D or 3D.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## Table of ReferencePoint Data Properties (Version 1.0.0)
+## 2. Table of ReferencePoint Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_OSDU Common Resources_|_Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 3. Table of ReferencePoint Data Properties, Section AbstractReferencePoint
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md)_|_object_|_optional_|_AbstractReferencePoint_|_AbstractReferencePoint is an abstraction allowing one of the schema fragments for 2D and 3D reference point or a vertical reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 4. Table of ReferencePoint Data Properties, Section VerticalReference
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.Type|[AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) oneOf[0]|enum string|optional|Type|The fixed type of reference point, ReferencePoint3D.|<code>VerticalReference</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|VerticalReference|
 |data.Height|[AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) oneOf[0]|number|optional|Height|The height above the reference surface defined by the VerticalCRS, positive upwards.|(No pattern)|(No format)|UOM_via_property:VerticalMeasurementUnitOfMeasureID|(No indexing hint)|(Not derived)|(No natural key)|0.0|
 |data.VerticalCoordinateReferenceSystemID &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)|[AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) oneOf[0]|string|optional|Vertical Coordinate Reference System ID|The relationship to the vertical CRS defining the reference surface.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:VerticalCRS.EPSG.5714:|
@@ -55,9 +72,17 @@ A reference point in 1D (vertical) or 2D or 3D.
 |data.VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.0.md)|[AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) oneOf[0]|string|optional|Vertical Measurement Type ID|Specifies the type of vertical measurement (TD, Plugback, Kickoff, Drill Floor, Rotary Table...).|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurementPathID &rarr; [VerticalMeasurementPath](../reference-data/VerticalMeasurementPath.1.0.0.md)|[AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) oneOf[0]|string|optional|Vertical Measurement Path ID|Specifies Measured Depth, True Vertical Depth, or Elevation.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementPath:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementPath](../reference-data/VerticalMeasurementPath.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurementSourceID &rarr; [VerticalMeasurementSource](../reference-data/VerticalMeasurementSource.1.0.0.md)|[AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) oneOf[0]|string|optional|Vertical Measurement Source ID|Specifies Driller vs Logger.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementSource:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementSource](../reference-data/VerticalMeasurementSource.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellboreTVDTrajectoryID &rarr; [WellboreTrajectory](../work-product-component/WellboreTrajectory.1.0.0.md)|[AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) oneOf[0]|string|optional|Wellbore TVD Trajectory ID|Only applicable for vertical references in the context of a Wellbore. Specifies what directional survey or wellpath was used to calculate the TVD.|<code>^[\w\-\.]+:work-product-component\-\-WellboreTrajectory:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreTrajectory](../work-product-component/WellboreTrajectory.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellboreTVDTrajectoryID &rarr; [WellboreTrajectory](../work-product-component/WellboreTrajectory.1.1.0.md)|[AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) oneOf[0]|string|optional|Wellbore TVD Trajectory ID|Only applicable for vertical references in the context of a Wellbore. Specifies what directional survey or wellpath was used to calculate the TVD.|<code>^[\w\-\.]+:work-product-component\-\-WellboreTrajectory:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreTrajectory](../work-product-component/WellboreTrajectory.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurementUnitOfMeasureID &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|[AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) oneOf[0]|string|optional|Vertical Measurement UnitOfMeasure ID|The unit of measure for the vertical measurement. If a unit of measure and a vertical CRS are provided, the unit of measure provided is taken over the unit of measure from the CRS.|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalUncertainty|[AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) oneOf[0]|number|optional|Vertical Uncertainty|The positional uncertainty in the vertical direction.|(No pattern)|(No format)|UOM_via_property:VerticalMeasurementUnitOfMeasureID|(No indexing hint)|(Not derived)|(No natural key)|0.3|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 5. Table of ReferencePoint Data Properties, Section ReferencePoint3D
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.Type|[AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) oneOf[1]|enum string|optional|Type|The fixed type of reference point, ReferencePoint3D.|<code>ReferencePoint3D</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|ReferencePoint3D|
 |_data.ReferencePoint_|_[AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) oneOf[1] [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md)_|_object_|_optional_|_AbstractSpatialLocation_|_The 3-dimensional reference point in original coordinates (AsIngestedCoordinates in 3D) and normalized coordinates (Wgs84Coordinates as GeoJSON in 3D). The GeoJSON/GeoJSON-like structures are expected to contain one and only one AnyCrsFeature/Feature with a geometry type AnyCrsPoint/Point. Fragment Description: A geographic object which can be described by a set of points._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.ReferencePoint.SpatialLocationCoordinatesDate|[AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) oneOf[1] [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md)|string|optional|Spatial Location Coordinates Date|Date when coordinates were measured or retrieved.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -75,8 +100,25 @@ A reference point in 1D (vertical) or 2D or 3D.
 |data.TerminationDateTime|[AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) oneOf[1]|string|optional|Termination Date Time|The date and time at which a vertical measurement instance is no longer in effect.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RadiusOfUncertainty|[AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) oneOf[1]|number|optional|Radius of Uncertainty|The initial, horizontal positional uncertainty. In 3D this is combined with the VerticalUncertainty. The property is a length - also in case the reference point's CRS is a geographic or geodetic CRS.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|0.05|
 |data.VerticalUncertainty|[AbstractReferencePoint.1.0.0](../abstract/AbstractReferencePoint.1.0.0.md) oneOf[1]|number|optional|Vertical Uncertainty|The positional uncertainty in the vertical direction.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|0.1|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 6. Table of ReferencePoint Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name| |string|optional|Name|The name of the reference point|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|SW Template Corner|
 |data.Description| |string|optional|Description|A description or remarks about this reference point.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 7. Table of ReferencePoint Data Properties, Section ExtensionProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -88,8 +130,8 @@ A reference point in 1D (vertical) or 2D or 3D.
 |-----|-----|-----|-----|
 | Referred to by | [AbstractChainedReferencePoint.1.0.0](../abstract/AbstractChainedReferencePoint.1.0.0.md) | ReferencePointID | one |
 | Referred to by | [AbstractChainedReferencePoint.1.0.0](../abstract/AbstractChainedReferencePoint.1.0.0.md) | ReferencePointID | one |
-| Referred to by | [Collection.1.0.0](Collection.1.0.0.md) | MemberIDs | many (as array) |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

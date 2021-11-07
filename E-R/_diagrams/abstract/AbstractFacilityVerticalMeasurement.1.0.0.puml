@@ -205,16 +205,17 @@ abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Well" --> "1" "WellInterestType" : "InterestTypeID"
    "WellInterestType" *-- "1" "AbstractReferenceType" : "allOf"
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
-   abstract class "AbstractWellboreDrillingReason" <<abstract>>
-   "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
-   class "DrillingReasonType" <<reference-data>>
-   "AbstractWellboreDrillingReason" --> "1" "DrillingReasonType" : "DrillingReasonTypeID"
-   "DrillingReasonType" *-- "1" "AbstractReferenceType" : "allOf"
-   "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
-   class "WellboreTrajectoryType" <<reference-data>>
-   "Wellbore" --> "1" "WellboreTrajectoryType" : "TrajectoryTypeID"
-   "WellboreTrajectoryType" *-- "1" "AbstractReferenceType" : "allOf"
-   "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
+   abstract class "AbstractChainedReferencePoint" <<abstract>>
+   "AbstractFacilityVerticalMeasurement" *-- "1" "AbstractChainedReferencePoint" : "ReferencePoint"
+   class "ReferencePoint" <<master-data>>
+   "AbstractChainedReferencePoint" --> "1" "ReferencePoint" : "ReferencePointID"
+   abstract class "AbstractReferencePoint" <<abstract>>
+   "ReferencePoint" *-- "1" "AbstractReferencePoint" : "allOf"
+   "AbstractReferencePoint" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
+   "AbstractReferencePoint" --> "1" "VerticalMeasurementType" : "VerticalMeasurementTypeID"
+   "AbstractReferencePoint" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
+   "AbstractReferencePoint" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
+   "AbstractReferencePoint" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
    class "AzimuthReferenceType" <<reference-data>>
    "WellboreTrajectory" --> "1" "AzimuthReferenceType" : "AzimuthReferenceType"
    "AzimuthReferenceType" *-- "1" "AbstractReferenceType" : "allOf"
@@ -234,6 +235,21 @@ abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "TrajectoryStationPropertyType" *-- "1" "AbstractReferencePropertyType" : "allOf"
    "WellboreTrajectory" --> "*" "UnitOfMeasure" : "AvailableTrajectoryStationProperties[].StationPropertyUnitID"
    "WellboreTrajectory" --> "1" "Organisation" : "CompanyID"
+   "AbstractReferencePoint" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
+   "AbstractReferencePoint" *-- "1" "AbstractSpatialLocation" : "ReferencePoint"
+   class "ChainedReferencePoint" <<master-data>>
+   "AbstractChainedReferencePoint" --> "1" "ChainedReferencePoint" : "ReferencePointID"
+   "ChainedReferencePoint" *-- "1" "AbstractChainedReferencePoint" : "Point"
+   abstract class "AbstractWellboreDrillingReason" <<abstract>>
+   "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
+   class "DrillingReasonType" <<reference-data>>
+   "AbstractWellboreDrillingReason" --> "1" "DrillingReasonType" : "DrillingReasonTypeID"
+   "DrillingReasonType" *-- "1" "AbstractReferenceType" : "allOf"
+   "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
+   class "WellboreTrajectoryType" <<reference-data>>
+   "Wellbore" --> "1" "WellboreTrajectoryType" : "TrajectoryTypeID"
+   "WellboreTrajectoryType" *-- "1" "AbstractReferenceType" : "allOf"
+   "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
    class "GeologicalFormation" <<reference-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "GeologicalFormation" *-- "1" "AbstractReferenceType" : "allOf"
