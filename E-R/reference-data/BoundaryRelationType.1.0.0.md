@@ -99,10 +99,10 @@ Describes the boundary relation of a body with surrounding stratigraphic units: 
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--BoundaryRelationType:`|Code|Name|Source|
-|-----|-----|-----|-----|
-|Conformable|Conformable|Conformable|Workbook Authoring/BoundaryRelationType.1.0.0.xlsx; commit SHA da34e22f.|
-|Unconformable|Unconformable|Unconformable|Workbook Authoring/BoundaryRelationType.1.0.0.xlsx; commit SHA da34e22f.|
+|`id` with prefix `namespace:reference-data--BoundaryRelationType:`|Code|Name|Description|Source|
+|-----|-----|-----|-----|-----|
+|Conformable|Conformable|Conformable|Unbroken deposition, no break or hiatus . The surface strata resulting is called a conformity.|Workbook Authoring/BoundaryRelationType.1.0.0.xlsx; commit SHA 1e074638.|
+|Unconformable|Unconformable|Unconformable|period of erosion/non-deposition. The surface stratum resulting is called an unconformity|Workbook Authoring/BoundaryRelationType.1.0.0.xlsx; commit SHA 1e074638.|
 
 
  

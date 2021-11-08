@@ -96,15 +96,20 @@ Describes the horizon sequence stratigraphic information (flooding, ravinement, 
 
 * Status: Authoring
 * Governance: OPEN
-* The table below shows all 4 values in the reference-values repository's manifest.
+* The table below shows all 9 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SequenceStratigraphySurfaceType:`|Code|Name|Source|
-|-----|-----|-----|-----|
-|Flooding|Flooding|Flooding|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f.|
-|MaximumFlooding|MaximumFlooding|Maximum Flooding|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f.|
-|Ravinement|Ravinement|Ravinement|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f.|
-|Transgressive|Transgressive|Transgressive|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA da34e22f.|
+|`id` with prefix `namespace:reference-data--SequenceStratigraphySurfaceType:`|Code|Name|Description|Source|
+|-----|-----|-----|-----|-----|
+|Abandonment|Abandonment|Abandonment|a subaqueous deep water surface representing a significant change in stacking patterns similar to a maximum flood surface, but not particularly influenced by sea level changes or shoreline position. We typically find abandonment surfaces in deep water where major avulsions updip redirect the deposition elsewhere because of a change in gradient, failures on the slope, mass transport deposits, or gravity driven compensational stacking.|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 2c7ca80f.|
+|Correlative%20Conformity|Correlative Conformity|Correlative Conformity|depositional surface that correlates to a subaerial unconformity|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 2c7ca80f.|
+|Flooding|Flooding|Flooding|separates overlying younger strata with deep-water facies from underlying older strata with shallow-water facies.|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 3ee47569.|
+|Maximum%20Regressive|Maximum Regressive|Maximum Regressive|marks the transition from a transgression to a regression representing the maximum landward position of the shoreline or max transgression|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 2c7ca80f.|
+|MaximumFlooding|MaximumFlooding|Maximum Flooding|marks the transition from a transgression to a regression|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 3ee47569.|
+|Ravinement|Ravinement|Ravinement|diachronous subaqueous erosional surface resulting from nearshore marine and shoreline erosion associated with a sea-level rise|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 3ee47569.|
+|Regressive|Regressive |Regressive |Subaqueous surface of marine erosion formed during a relative sea-level fall|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 2c7ca80f.|
+|Sequence%20Boundary|Sequence Boundary|Sequence Boundary|erosional surface that separates cycles of deposition|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 2c7ca80f.|
+|Transgressive|Transgressive|Transgressive|first major flooding surface following the lowstand systems tract|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 3ee47569.|
 
 
  

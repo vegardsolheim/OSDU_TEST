@@ -101,9 +101,9 @@ The type of the vertical domain of models, interpretations and representations.
 
 |`id` with prefix `namespace:reference-data--DomainType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|
 |-----|-----|-----|-----|-----|-----|-----|
-|Depth|Depth|Depth|Indicated that the interpretation contains representations in depth domain - the CRS will define whether data is defined in elevation or depth|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/DomainType.1.0.0.xlsx; commit SHA 952a6869.|
-|Mixed|Mixed|Mixed|Indicates that the interpretation can contain representations in both time and depth|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/DomainType.1.0.0.xlsx; commit SHA 952a6869.|
-|Time|Time|Time|Indicated that the interpretation contains representations in time domain|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/DomainType.1.0.0.xlsx; commit SHA 952a6869.|
+|Depth|Depth|Depth|Indicates that the interpretation contains representations in depth domain - the CRS will define whether data is defined in elevation or depth|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/DomainType.1.0.0.xlsx; commit SHA aed3f50c.|
+|Mixed|Mixed|Mixed|Indicates that the interpretation contains representations in both time and depth domains|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/DomainType.1.0.0.xlsx; commit SHA aed3f50c.|
+|Time|Time|Time|Indicates that the interpretation contains representations in time domain|Energistics|From RESQML 2.2 Data Exchange format|Workbook Authoring/DomainType.1.0.0.xlsx; commit SHA aed3f50c.|
 
 
  

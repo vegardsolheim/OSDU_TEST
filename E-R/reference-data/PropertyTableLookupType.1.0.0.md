@@ -101,7 +101,7 @@ Description missing!
 
 |`id` with prefix `namespace:reference-data--PropertyTableLookupType:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|DoubleTableLookup|DoubleTableLookup|Double Table Lookup|A Double lookup table, used to associated key value pairs|OSDU|Workbook Authoring/PropertyTableLookupType.1.0.0.xlsx; commit SHA dac613a6.|
+|DoubleTableLookup|DoubleTableLookup|Double Table Lookup|A Double lookup table, used to associate key value pairs|OSDU|Workbook Authoring/PropertyTableLookupType.1.0.0.xlsx; commit SHA f1439bd4.|
 |StringTableLookup|StringTableLookup|String Table Lookup|A String to Integer Lookup table, used to associate a integer to a string value, commonly used in Facies property description.|OSDU|Workbook Authoring/PropertyTableLookupType.1.0.0.xlsx; commit SHA dac613a6.|
 
 

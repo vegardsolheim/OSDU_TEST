@@ -102,8 +102,8 @@ A specification of the role, which the representation in context plays. For exam
 |`id` with prefix `namespace:reference-data--RepresentationRole:`|Code|Name|Description|AttributionAuthority|Source|Comment|
 |-----|-----|-----|-----|-----|-----|-----|
 |Contact|Contact|Contact|Used to represent non-sealed contact interpretation parts defined by a horizon/fault intersection.|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
-|DepositionLine|DepositionLine|Deposition Line|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection.|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
-|ErosionLine|ErosionLine|Erosion Line|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection.|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|DepositionLine|DepositionLine|Deposition Line|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection where a deposition stops|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA 85ae43d8.|-|
+|ErosionLine|ErosionLine|Erosion Line|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection where an erosion stops|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA 85ae43d8.|-|
 |FaultCenterLine|FaultCenterLine|Fault Center Line|Represents fault lineaments on horizons.|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
 |FaultSticks|FaultSticks|Fault Sticks|Used to represent a set of fault polylines, typically picked on vertical sections, ideally oriented perpendicular to the fault. |-|Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
 |InnerRing|InnerRing|Inner Ring|Closed polyline that delineates a hole in a surface|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
