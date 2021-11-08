@@ -62,7 +62,7 @@ The original and smoothed/resampled curve are compared:
 
 The smoothed curve is constrained to a misfit of 4 ms.
 
-# Checkshot Manifests
+# Time-Depth curve  Manifests
 
 - The original manifest contains the checkshot times in curve "OWT" (one-way time). The IsRegular flag is false.
   - [load_log.1.1.0_NPD-2105.json](manifests/load_log.1.1.0_NPD-2105.json) .
