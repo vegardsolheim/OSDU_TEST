@@ -37,7 +37,9 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "FacilitySpecifications[0].FacilitySpecificationQuantity",
-        "VerticalMeasurements[0].VerticalMeasurement"
+        "VerticalMeasurements[0].VerticalMeasurement",
+        "VerticalMeasurements[].ReferencePoint.RadiusOfUncertainty",
+        "VerticalMeasurements[].ReferencePoint.VerticalUncertainty"
       ]
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "id": "namespace:master-data--ChainedReferencePoint:Chained3DimensionalReference-c67445ce-a6cf-5158-b932-58a7ad5598ae",
+  "id": "partition-id:master-data--ChainedReferencePoint:Chained3DimensionalReference-c67445ce-a6cf-5158-b932-58a7ad5598ae",
   "kind": "osdu:wks:master-data--ChainedReferencePoint:1.0.0",
   "version": 1562066009929332,
   "acl": {
@@ -34,7 +34,7 @@
     "Name": "SW Template Corner",
     "Description": "Example Description",
     "Point": {
-      "ReferencePointID": "namespace:master-data--ReferencePoint:ReferencePoint3D-873aaec1-37bf-58cc-b298-955ddadcc961:",
+      "ReferencePointID": "partition-id:master-data--ReferencePoint:ReferencePoint3D-873aaec1-37bf-58cc-b298-955ddadcc961:",
       "OffsetX": 100,
       "OffsetY": 100,
       "OffsetZ": 1903,

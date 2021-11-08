@@ -1,6 +1,6 @@
 {
-  "id": "namespace:master-data--ChainedReferencePoint:Vertical-12212300-13e0-415d-8a6f-a4472f1ff70d",
-  "kind": "osdu:wks:master-data--ChainedReferencePoint:1.0.0",
+  "id": "partition-id:master-data--ReferencePoint:VerticalReference-873aaec1-37bf-58cc-b298-955ddadcc961",
+  "kind": "osdu:wks:master-data--ReferencePoint:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -34,20 +34,18 @@
       "kind": "Unit",
       "name": "ft",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.3048,\"c\":1.0,\"d\":0.0},\"symbol\":\"ft\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ft:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
       "propertyNames": [
-        "Point.OffsetHeight"
+        "Height"
       ]
     }
   ],
   "data": {
-    "Name": "Pad 123",
-    "Description": "An example for a chained vertical reference, vertical offset 1903 ft (positive as elevation).",
-    "Point": {
-      "ReferencePointID": "namespace:master-data--ReferencePoint:VerticalReference-873aaec1-37bf-58cc-b298-955ddadcc961:",
-      "OffsetHeight": 5,
-      "Type": "ChainedVerticalReference"
-    },
+    "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5773:",
+    "Height": 1902.88,
+    "Type": "VerticalReference",
+    "Name": "Site reference point ground level, North-Dakota, USA",
+    "Description": "A vertical reference plane for site reference point at 1902.88 ft above mean sea level.",
     "ExtensionProperties": {}
   }
 }

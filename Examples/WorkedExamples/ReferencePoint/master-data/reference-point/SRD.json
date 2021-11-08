@@ -1,5 +1,5 @@
 {
-  "id": "namespace:master-data--ReferencePoint:VerticalReference-873aaec1-37bf-58cc-b298-955ddadcc961",
+  "id": "partition-id:master-data--ReferencePoint:SRD-476f7052-552d-4800-a440-44d08dfd8db4",
   "kind": "osdu:wks:master-data--ReferencePoint:1.0.0",
   "version": 1562066009929332,
   "acl": {
@@ -32,20 +32,31 @@
   "meta": [
     {
       "kind": "Unit",
-      "name": "ft",
+      "name": "m",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.3048,\"c\":1.0,\"d\":0.0},\"symbol\":\"ft\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ft:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
       "propertyNames": [
         "Height"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m/s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.3048,\"c\":1.0,\"d\":0.0},\"symbol\":\"ft/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft%2Fs:",
+      "propertyNames": [
+        "SeismicReplacementVelocity"
       ]
     }
   ],
   "data": {
-    "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS.EPSG.5773:",
-    "Height": 1902.88,
+    "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
+    "Height": 2000.0,
     "Type": "VerticalReference",
-    "Name": "Site reference point ground level, North-Dakota, USA",
-    "Description": "A vertical reference plane for site reference point at 1902.88 ft above mean sea level.",
+    "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:SRD:",
+    "SeismicReplacementVelocity": 4856.0,
+    "Name": "Regional Seismic Reference Datum",
+    "Description": "A seismic reference datum 2000 ft above mean sea level.",
     "ExtensionProperties": {}
   }
 }
