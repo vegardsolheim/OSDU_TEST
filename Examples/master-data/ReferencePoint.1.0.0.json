@@ -134,6 +134,7 @@
     "TerminationDateTime": "Example Termination Date Time",
     "RadiusOfUncertainty": 0.05,
     "VerticalUncertainty": 0.1,
+    "SeismicReplacementVelocity": 1480.0,
     "Name": "SW Template Corner",
     "Description": "Example Description",
     "ExtensionProperties": {}

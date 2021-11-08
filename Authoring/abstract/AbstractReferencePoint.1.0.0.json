@@ -82,6 +82,13 @@
           "description": "The positional uncertainty in the vertical direction.",
           "example": 0.3,
           "x-osdu-frame-of-reference": "UOM_via_property:VerticalMeasurementUnitOfMeasureID"
+        },
+        "SeismicReplacementVelocity": {
+          "type": "number",
+          "title": "Seismic Replacement Velocity",
+          "description": "The replacement velocity value used to produce vertical static shifts in seismic data.",
+          "example": 1480,
+          "x-osdu-frame-of-reference": "UOM:length per time"
         }
       }
     },
@@ -100,7 +107,7 @@
         "ReferencePoint": {
           "$ref": "../abstract/AbstractSpatialLocation.1.0.0.json",
           "title": "3D Reference Point",
-          "description": "The 3-dimensional reference point in original coordinates (AsIngestedCoordinates in 3D) and normalized coordinates (Wgs84Coordinates as GeoJSON in 3D). The GeoJSON/GeoJSON-like structures are expected to contain one and only one AnyCrsFeature/Feature with a geometry type AnyCrsPoint/Point."
+          "description": "The 3-dimensional reference point in original coordinates (AsIngestedCoordinates in 3D) and normalized coordinates (Wgs84Coordinates as GeoJSON in 3D). The GeoJSON/GeoJSON-like structures are expected to contain one and only one AnyCrsFeature/Feature with a geometry type AnyCrsPoint/Point. The Height above the ReferencePoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID is given by the third coordinate value in the AnyCrsPoint feature."
         },
         "EffectiveDateTime": {
           "type": "string",
@@ -129,6 +136,13 @@
           "description": "The positional uncertainty in the vertical direction.",
           "example": 0.1,
           "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "SeismicReplacementVelocity": {
+          "type": "number",
+          "title": "Seismic Replacement Velocity",
+          "description": "The replacement velocity value used to produce vertical static shifts in seismic data.",
+          "example": 1480,
+          "x-osdu-frame-of-reference": "UOM:length per time"
         }
       }
     }
