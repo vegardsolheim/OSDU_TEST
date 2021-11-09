@@ -166,7 +166,7 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
       definition refers to where the default name property is to be derived from.
 2. **VirtualProperties Support**<br>
    1. The script to create new proposal workbooks or proposal workbooks from existing schemas has been modified
-      to populate a new fixed sheet 'VirtualProperties'.
+      to populate a new fixed sheet 'VirtualPropertiesSpecification'.
    2. The script to parse schema proposals to JSON schema definitions has been updated to create the  data block 
       under the `x-osdu-virtual-properties` tag.
    3. An overview report about the VirtualProperties has been provided in 
