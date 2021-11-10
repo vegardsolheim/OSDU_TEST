@@ -23,7 +23,7 @@ class SupportedFormatsReport(object):
     def create_report(self):
         for item in self.generated:
             schema = Utility.load_json(item)
-            elements = list()
+            elements = []
             kind = schema.get(Constants.X_SCHEMA_SOURCE, '')
             kind_link = self.__link_to_md(kind, item)
             elements.append(kind_link)
@@ -39,8 +39,7 @@ class SupportedFormatsReport(object):
     def __link_to_md(self, kind: str, path: str) -> str:
         lnk = Utility.make_md_path(path)
         ref = pathlib.Path(os.path.relpath(lnk, self.report_dir)).as_posix()
-        result = '&rarr; [{}]({})'.format(kind, ref)
-        return result
+        return '&rarr; [{}]({})'.format(kind, ref)
 
     def __link_to_overview_md(self):
         self.overview = Constants.get_overview_readme_path()

@@ -100,6 +100,7 @@ class ProposalGenerator(object):
                             Constants.DESCRIPTION: 'A description of OneProperty.',
                             Constants.EXAMPLE: 'ExampleValue'}}}}}
         self.__setup_main_sheet()
+        self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         os.makedirs(os.path.dirname(self.workbook_path), exist_ok=True)
         self.workbook.save()
 
@@ -131,7 +132,6 @@ class ProposalGenerator(object):
                 schema = schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA, dict())
                 if len(schema) == 0:  # try SDU
                     schema = self.generated.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA.title(), dict())
-        default_title = schema.get(Constants.TITLE)
         prp = schema.get(Constants.PROPERTIES)
         if prp is None:
             if 'oneOf' in schema:
@@ -145,8 +145,6 @@ class ProposalGenerator(object):
             required = schema.get(Constants.REQUIRED, list())
             for n, (k, p) in enumerate(prp.items()):
                 record = self.__make_property_record(k, p, required)
-                # if n == 0 and record[Pgc.REC_TIT] == '' and default_title and len(default_title) > 0:
-                #     record[Pgc.REC_TIT] = default_title  # this is to make sure the object title survives.
                 self.workbook.add_record_to_sheet(ws, record, start_idx)
                 start_idx += 1
         return start_idx
@@ -406,6 +404,8 @@ class ProposalGenerator(object):
         else:
             result[Pgc.HDR_GOV] = ''
             result[Pgc.HDR_AUT] = ''
+        self.generated = {}
+        self.__set_virtual_property_defaults(result)
         return result
 
     def __extract_entity_properties(self) -> dict:
@@ -443,6 +443,8 @@ class ProposalGenerator(object):
                 priorities = [{Constants.PATH: 'data.FacilityName'}]
             elif group_type == Constants.MASTER_DATA_PROJECT:
                 priorities = [{Constants.PATH: 'data.ProjectName'}]
+            else:
+                priorities = [{Constants.PATH: 'data.Name'}]  # default
             if priorities:
                 vp[Constants.VIRTUAL_DEFAULT_NAME] = \
                     Constants.create_virtual_property_structure(Constants.STRING, priorities)
