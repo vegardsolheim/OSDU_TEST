@@ -24,6 +24,9 @@
       {
         "id": "surrogate-key:wpc-1",
         "kind": "osdu:wks:work-product-component--WellLog:1.1.0",
+        "tags": {
+          "Searchkey": "time-depth"
+        },
         "meta": [
           {
             "kind": "Unit",
@@ -74,7 +77,10 @@
               "DepthUnit": "partition-id:reference-data--UnitOfMeasure:m:",
               "CurveUnit": "partition-id:reference-data--UnitOfMeasure:ms:",
               "Mnemonic": "OWT",
-              "LogCurveTypeID": "partition-id:reference-data--LogCurveType:OWT:"
+              "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:STIM:",
+              "LogCurveMainFamilyID": "partition-id:reference-data--LogCurveMainFamily:Geophysics:",
+              "LogCurveFamilyID": "partition-id:reference-data--LogCurveFamily:SeismicOneWayTime:",
+              "NumberOfColumns": 1
             }
           ],
           "ReferenceCurveID": "TVD",

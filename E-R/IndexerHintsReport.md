@@ -1,3 +1,4 @@
+<a name="TOC"></a>
 ### Table of Contents
  
 [[_TOC_]]
@@ -12,6 +13,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 # Indexer Hints per Kind
  
 
+[Back to TOC](#TOC)
 
 ## abstract
 |Kind|Cumulative Name|Indexer Hint|Comment|
@@ -50,6 +52,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractWorkProductComponent:1.0.0](abstract/AbstractWorkProductComponent.1.0.0.md)|GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:AbstractWorkProductComponent:1.0.0](abstract/AbstractWorkProductComponent.1.0.0.md)|LineageAssertions[]|flattened|-|
 
+[Back to TOC](#TOC)
 
 ## Manifest
 |Kind|Cumulative Name|Indexer Hint|Comment|
@@ -61,6 +64,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:Manifest:1.0.0](manifest/Manifest.1.0.0.md)|Data.WorkProductComponents[].data.Artefacts[]|flattened|Not persisted, thus not indexed|
 |&rarr; [osdu:wks:Manifest:1.0.0](manifest/Manifest.1.0.0.md)|Data.Datasets[]|object (default)|Not persisted, thus not indexed|
 
+[Back to TOC](#TOC)
 
 ## dataset
 |Kind|Cumulative Name|Indexer Hint|Comment|
@@ -73,6 +77,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.0.0](dataset/FileCollection.SEGY.1.0.0.md)|data.VectorHeaderMapping[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0](dataset/FileCollection.Slb.OpenZGY.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 
+[Back to TOC](#TOC)
 
 ## master-data
 |Kind|Cumulative Name|Indexer Hint|Comment|
@@ -298,6 +303,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--WellboreArchitecture:1.0.0](master-data/WellboreArchitecture.1.0.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellboreArchitecture:1.0.0](master-data/WellboreArchitecture.1.0.0.md)|data.InstalledTubulars[]|object (default)|-|
 
+[Back to TOC](#TOC)
 
 ## reference-data
 |Kind|Cumulative Name|Indexer Hint|Comment|
@@ -462,6 +468,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--WellboreTrajectoryType:1.0.0](reference-data/WellboreTrajectoryType.1.0.0.md)|data.NameAlias[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--WordFormatType:1.0.0](reference-data/WordFormatType.1.0.0.md)|data.NameAlias[]|flattened|-|
 
+[Back to TOC](#TOC)
 
 ## work-product
 |Kind|Cumulative Name|Indexer Hint|Comment|
@@ -469,6 +476,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product--GenericWorkProduct:1.0.0](manifest/GenericWorkProduct.1.0.0.md)|data.LineageAssertions[]|object (default)|-|
 |&rarr; [osdu:wks:work-product--WorkProduct:1.0.0](work-product/WorkProduct.1.0.0.md)|data.LineageAssertions[]|object (default)|-|
 
+[Back to TOC](#TOC)
 
 ## work-product-component
 |Kind|Cumulative Name|Indexer Hint|Comment|
@@ -557,3 +565,5 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.1.0](work-product-component/WellboreTrajectory.1.1.0.md)|data.GeoContexts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.1.0](work-product-component/WellboreTrajectory.1.1.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.1.0](work-product-component/WellboreTrajectory.1.1.0.md)|data.AvailableTrajectoryStationProperties[]|flattened|-|
+
+[Back to TOC](#TOC)
