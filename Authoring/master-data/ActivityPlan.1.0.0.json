@@ -251,6 +251,11 @@
               "ActivityID"
             ]
           }
+        },
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "Name of Activity Plan"
         }
       },
       "required": [

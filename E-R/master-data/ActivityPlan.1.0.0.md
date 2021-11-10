@@ -179,6 +179,7 @@ Information about a series of planned activities.
 |data.WellPlanningActivities[].PlannedDuration| |string|optional|Planned Duration|Overall duration as planned for the activity|(No pattern)|date-time|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningActivities[].RiskIDs[] &rarr; [Risk](Risk.1.0.0.md)| |string|optional|Risk IDs|A reference to the object that holds the information about the risks that apply to the activity|<code>^[\w\-\.]+:master-data\-\-Risk:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Risk](Risk.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningActivities[].IsOptional| |boolean|optional|Is Optional|Flag used to indicates this particular activity is optional in the plan.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Name| |string|optional|Name|Name of Activity Plan|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

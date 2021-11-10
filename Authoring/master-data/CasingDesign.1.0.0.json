@@ -44,6 +44,11 @@
           "title": "Trajectory ID",
           "description": "A reference to the trajectory used to define this casing design",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellboreTrajectory:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "Name of Casing Design"
         }
       },
       "required": [
