@@ -384,6 +384,11 @@
                   "EntityType": "Organisation"
                 }
               ]
+            },
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "Name of Fluids Program"
             }
           },
           "required": [

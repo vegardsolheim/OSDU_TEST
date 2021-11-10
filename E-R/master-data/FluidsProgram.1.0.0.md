@@ -128,6 +128,7 @@ Description of the fluids program design
 |data.FluidIntervals[].FluidsSystem.BarrelFormulation.BarrelFormulationQuantityUnitOfMeasure &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)| |string|optional|Barrel Formulation Quantity Unit|The quantity unit of measure of the Barrel Formulation|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|UOM_via_property:BarrelFormulationQuantityUnitOfMeasure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FluidIntervals[].FluidsSystem.PolymerType| |string|optional|Polymer Type|Type of polymers present in mud system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FluidsSupplierID &rarr; [Organisation](Organisation.1.0.0.md)| |string|optional|Fluids Supplier ID|Identifier of the fluids supplier company|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Name| |string|optional|Name|Name of Fluids Program|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -207,6 +207,7 @@
       }
     ],
     "FluidsSupplierID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+    "Name": "Example Name",
     "ExtensionProperties": {}
   }
 }
