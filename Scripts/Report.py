@@ -226,10 +226,12 @@ class Report(object):
 
     @staticmethod
     def __system_or_not_system_properties(schema: dict) -> str:
-        result = ""
-        if schema.get(Constants.PROPERTIES, {}).get(Constants.SYS_ID) is not None:
-            result = ' System'
-        return result
+        return (
+            ' System'
+            if schema.get(Constants.PROPERTIES, {}).get(Constants.SYS_ID)
+            is not None
+            else ""
+        )
 
     def __reference_object_from_pattern(self, schema: dict, name: str):
         ref_obj = 'n/a'
@@ -496,9 +498,7 @@ class Report(object):
     def __add_property_info(self, all_properties, cumulative_name, parent_schema, parent_type, required, schema,
                             is_italic=False):
         info = self.__compose_info(cumulative_name, parent_type, schema, parent_schema, required)
-        fmt = '{}'
-        if is_italic:
-            fmt = '_{}_'
+        fmt = '_{}_' if is_italic else '{}'
         if self.is_deprecated:
             fmt = '~~' + fmt + '~~'
         if fmt != '{}':
@@ -614,13 +614,15 @@ class Report(object):
         title = cumulative_name.split('.')[-1].replace('[]', '')
         is_required = self.__is_required(required, title)
         title = Report.__camel_case_split(title)
-        info = {Report.COLUMNS[Report.CUM_NAME]: cumulative_name,
-                Report.COLUMNS[Report.PARENT_TYPE]: parent_type,
-                Report.COLUMNS[Report.TITLE]: title}
-        if is_required:
-            info[Report.COLUMNS[Report.REQUIRED]] = 'required'
-        else:
-            info[Report.COLUMNS[Report.REQUIRED]] = 'optional'
+        info = {
+            Report.COLUMNS[Report.CUM_NAME]: cumulative_name,
+            Report.COLUMNS[Report.PARENT_TYPE]: parent_type,
+            Report.COLUMNS[Report.TITLE]: title,
+            Report.COLUMNS[Report.REQUIRED]: 'required'
+            if is_required
+            else 'optional',
+        }
+
         self.__set_indexing_info(info, cumulative_name)
         for i in range(2, len(Report.COLUMNS)):
             pp = Report.COLUMNS[i]
