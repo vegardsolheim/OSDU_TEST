@@ -251,6 +251,11 @@
                   }
                 }
               }
+            },
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "Name of Rig Utilization"
             }
           },
           "title": "IndividualProperties"

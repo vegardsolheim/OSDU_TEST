@@ -565,6 +565,11 @@
                   "TotalVolumeTestSystem"
                 ]
               }
+            },
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "Name of Well Barrier Element Test"
             }
           },
           "required": [

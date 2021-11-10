@@ -200,6 +200,11 @@
                   "EntityType": "PPFGDataset"
                 }
               ]
+            },
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "Name of Well Planning wellbore"
             }
           },
           "title": "IndividualProperties"

@@ -36,29 +36,30 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--BHARun:1.0.0](master-data/BHARun.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Basin:1.0.0](master-data/Basin.1.0.0.md) |  data.SpatialLocation | data.BasinName | |
 |&rarr; [osdu:wks:master-data--CasingDesign:1.0.0](master-data/CasingDesign.1.0.0.md) |  data.SpatialLocation | data.Name | |
-|&rarr; [osdu:wks:master-data--EvaluationPlan:1.0.0](master-data/EvaluationPlan.1.0.0.md) |  data.SpatialLocation | No name found | |
+|&rarr; [osdu:wks:master-data--EvaluationPlan:1.0.0](master-data/EvaluationPlan.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Field:1.0.0](master-data/Field.1.0.0.md) |  data.SpatialLocation | data.FieldName | |
 |&rarr; [osdu:wks:master-data--FluidsProgram:1.0.0](master-data/FluidsProgram.1.0.0.md) |  data.SpatialLocation | No name found | |
 |&rarr; [osdu:wks:master-data--GeoPoliticalEntity:1.0.0](master-data/GeoPoliticalEntity.1.0.0.md) |  data.SpatialLocation | data.GeoPoliticalEntityName | |
-|&rarr; [osdu:wks:master-data--GeometricTargetSet:1.0.0](master-data/GeometricTargetSet.1.0.0.md) | 1: data.SpatialLocation<br>2: data.Targets[].Location<br>3: data.Targets[].Geometry.GeometrySections[].Location | No name found | Spatial priority as per schema<br>Not in list<br>Not in list|
+|&rarr; [osdu:wks:master-data--GeometricTargetSet:1.0.0](master-data/GeometricTargetSet.1.0.0.md) | 1: data.SpatialLocation<br>2: data.Targets[].Location<br>3: data.Targets[].Geometry.GeometrySections[].Location | data.Name | Spatial priority as per schema<br>Not in list<br>Not in list|
 |&rarr; [osdu:wks:master-data--HoleSection:1.0.0](master-data/HoleSection.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Organisation:1.0.0](master-data/Organisation.1.0.0.md) |  data.SpatialLocation | data.OrganisationName | |
 |&rarr; [osdu:wks:master-data--PlannedCementJob:1.0.0](master-data/PlannedCementJob.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Play:1.0.0](master-data/Play.1.0.0.md) |  data.SpatialLocation | data.PlayName | |
 |&rarr; [osdu:wks:master-data--Prospect:1.0.0](master-data/Prospect.1.0.0.md) |  data.SpatialLocation | data.ProspectName | |
-|&rarr; [osdu:wks:master-data--Rig:1.0.0](master-data/Rig.1.0.0.md) |  data.SpatialLocation | No name found | |
-|&rarr; [osdu:wks:master-data--RigUtilization:1.0.0](master-data/RigUtilization.1.0.0.md) |  data.SpatialLocation | No name found | |
+|&rarr; [osdu:wks:master-data--Rig:1.0.0](master-data/Rig.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--RigUtilization:1.0.0](master-data/RigUtilization.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Risk:1.0.0](master-data/Risk.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0](master-data/Seismic3DInterpretationSet.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0](master-data/SeismicAcquisitionSurvey.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.0.0](master-data/SeismicProcessingProject.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
-|&rarr; [osdu:wks:master-data--SurveyProgram:1.0.0](master-data/SurveyProgram.1.0.0.md) |  data.SpatialLocation | No name found | |
+|&rarr; [osdu:wks:master-data--SurveyProgram:1.0.0](master-data/SurveyProgram.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Well:1.0.0](master-data/Well.1.0.0.md) |  data.SpatialLocation | data.FacilityName | |
-|&rarr; [osdu:wks:master-data--WellActivityProgram:1.0.0](master-data/WellActivityProgram.1.0.0.md) |  data.SpatialLocation | No name found | |
-|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.0.0](master-data/WellBarrierElementTest.1.0.0.md) |  data.SpatialLocation | No name found | |
+|&rarr; [osdu:wks:master-data--WellActivityProgram:1.0.0](master-data/WellActivityProgram.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.0.0](master-data/WellBarrierElementTest.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--WellPlanningWellbore:1.0.0](master-data/WellPlanningWellbore.1.0.0.md) |  No location | data.Name | |
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md) | 1: data.ProjectedBottomHoleLocation<br>2: data.GeographicBottomHoleLocation<br>3: data.SpatialLocation | data.FacilityName | Spatial priority as per schema|
-|&rarr; [osdu:wks:master-data--WellboreArchitecture:1.0.0](master-data/WellboreArchitecture.1.0.0.md) |  data.SpatialLocation | No name found | |
+|&rarr; [osdu:wks:master-data--WellboreArchitecture:1.0.0](master-data/WellboreArchitecture.1.0.0.md) |  data.SpatialLocation | data.Name | |
 
 [Back to TOC](#TOC)
 

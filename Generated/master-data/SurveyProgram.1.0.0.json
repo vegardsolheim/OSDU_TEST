@@ -212,6 +212,11 @@
                   "SurveySectionExistenceKind"
                 ]
               }
+            },
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "Name of Survey Program"
             }
           },
           "required": [

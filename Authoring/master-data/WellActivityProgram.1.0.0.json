@@ -153,6 +153,11 @@
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "evergreen",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellActivityProgramType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "Name of Well Activity Program"
         }
       },
       "required": [

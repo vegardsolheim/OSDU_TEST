@@ -71,6 +71,11 @@
               "TubularAssemblyID"
             ]
           }
+        },
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "Name of Wellbore Architecture"
         }
       },
       "required": [

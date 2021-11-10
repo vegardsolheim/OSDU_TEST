@@ -166,6 +166,7 @@ The utilization of a rig during the drilling phase of a section
 |data.MudPumps[].WorkingPower| |number|optional|Working Power|Maximum power authorized by the drilling contractor|(No pattern)|(No format)|UOM:power|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.MudPumps[].MaxPumpPressure| |number|optional|Maximum Pump Pressure|Maximum required/delivered pressure from/by the pump|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.MudPumps[].MaxPumpFlowrate| |number|optional|Maximum Pump Flowrate|Maximum required/delivered flowrate from/by the pump|(No pattern)|(No format)|UOM:volume per time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Name| |string|optional|Name|Name of Rig Utilization|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

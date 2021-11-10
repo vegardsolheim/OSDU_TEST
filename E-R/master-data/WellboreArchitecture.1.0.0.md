@@ -107,6 +107,7 @@ Describes the physical structures for a borehole
 |data.InstalledTubulars[].MeasuredDepthErrorTop| |number|optional|Measured Depth Tubular Top Error|The error associated with the measured depth at the top of the tubular|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InstalledTubulars[].MeasuredDepthErrorBase| |number|optional|Measured Depth Tubular Base Error|The  error associated with the measured depth at the base of the tubular|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InstalledTubulars[].TubularAssemblyID &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.0.0.md)| |string|required|Tubular Assembly Identifier|Identifier of the tubular assembly actually installed or to be installed|<code>^[\w\-\.]+:work-product-component\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Name| |string|optional|Name|Name of Wellbore Architecture|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

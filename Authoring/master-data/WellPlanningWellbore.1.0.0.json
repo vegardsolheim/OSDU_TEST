@@ -62,6 +62,11 @@
       "title": "PPFG Dataset ID",
       "description": "A reference to the PPFGDataset that holds the information about the pore pressure associated with the definitive drilling program",
       "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PPFGDataset:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    },
+    "Name": {
+      "type": "string",
+      "title": "Name",
+      "description": "Name of Well Planning wellbore"
     }
   },
   "x-osdu-side-car-type-to": [

@@ -390,6 +390,7 @@
         "ParentTargetName": "Example Parent Target Name"
       }
     ],
+    "Name": "Example Name",
     "ExtensionProperties": {}
   }
 }

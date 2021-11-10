@@ -314,6 +314,7 @@
         "TestIntervalLength": 12345.6
       }
     ],
+    "Name": "Example Name",
     "ExtensionProperties": {}
   }
 }

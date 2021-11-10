@@ -140,6 +140,11 @@
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen"
+            },
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "Name of Rig"
             }
           },
           "title": "IndividualProperties"

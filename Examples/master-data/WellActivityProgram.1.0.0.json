@@ -254,6 +254,7 @@
       }
     ],
     "TypeID": "namespace:reference-data--WellActivityProgramType:Primary:",
+    "Name": "Example Name",
     "ExtensionProperties": {}
   }
 }

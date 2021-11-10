@@ -184,6 +184,7 @@ A planned evaluation on a drilling operation
 |data.ReservoirEvaluations[].DepthPerforationBase| |number|optional|Depth Perforation Base|Perforation Base Depth for the DST to run through|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirEvaluations[].TestTimeDuration| |number|optional|Test Time Duration|Planned test duration|(No pattern)|(No format)|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirEvaluations[].TestIntervalLength| |number|optional|Test Interval Length|Planned test length|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Name| |string|optional|Name|Name of Evaluation Plan|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

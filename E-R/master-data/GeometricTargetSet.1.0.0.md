@@ -152,6 +152,7 @@ Targets (in the geometrical point of view) for a drilling plan
 |data.Targets[].TargetConfidence| |number|optional|Target Confidence|Confidence factor for target|(No pattern)|(No format)|UoM:percent|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Targets[].ObjectiveType| |string|optional|Objective|The target could be Primary or Secondary|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Targets[].ParentTargetName| |string|optional|Parent Target Name|Name of the parent target in this set, this one has been defined from (this represents a pointer to the parent target. This may represents a relationship between a driller and geological target).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Name| |string|optional|Name|Name of Geometric Target Set|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

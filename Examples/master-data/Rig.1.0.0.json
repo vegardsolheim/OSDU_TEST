@@ -199,6 +199,7 @@
     "OwnerID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "TypeRig": "namespace:reference-data--RigType:Barge:",
     "ClassRig": "Example Class Rig",
+    "Name": "Example Name",
     "ExtensionProperties": {}
   }
 }

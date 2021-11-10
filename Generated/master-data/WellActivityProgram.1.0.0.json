@@ -318,6 +318,11 @@
                   "EntityType": "WellActivityProgramType"
                 }
               ]
+            },
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "Name of Well Activity Program"
             }
           },
           "required": [
