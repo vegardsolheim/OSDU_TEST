@@ -60,12 +60,12 @@ class ProposalGenerator(object):
         self.sheets = {}
         self.nested_sheet_template = None
         self.sem_version = arguments.v
+        self.update = arguments.update or arguments.update_no_override
         self.no_override = arguments.update_no_override  # only used with __update_proposal
 
         if isinstance(arguments.e, str):
-            if arguments.update:
-                source = Utility.get_proposal_path(arguments.e, False)
-                self.__update_proposal(source)
+            if self.update:
+                self.__update_proposal(arguments.e)
                 return  # done
             else:
                 source = Utility.get_generated_path(arguments.e, False)
@@ -520,14 +520,19 @@ class ProposalGenerator(object):
             Pgc.HDR_VER: '0.0.0' if parent_name == '' else parent_name,
         }
 
-    def __update_proposal(self, source: str):
-        if not source:
+    def __update_proposal(self, entity_name: str):
+        if not entity_name:
             exit('Error: no proposal to update.')
-        fn = os.path.splitext(os.path.basename(source))[0]
+        proposal_source = Utility.get_proposal_path(entity_name, False)
+        schema_source = Utility.get_generated_path(entity_name, False)
+        self.generated = Utility.load_json(schema_source)
+        vp = self.generated.get(Constants.OSDU_VIRTUAL_PROPERTIES, {})
+        self.virtual_properties = VirtualProperties(vp)
+        fn = os.path.splitext(os.path.basename(proposal_source))[0]
         self.sem_version = '.'.join(fn.split('.')[-3:])
-        self.workbook_path = source.replace(Constants.EXCEL_EXTENSION, '.upd' + Constants.EXCEL_EXTENSION)
+        self.workbook_path = proposal_source.replace(Constants.EXCEL_EXTENSION, '.upd' + Constants.EXCEL_EXTENSION)
         self.workbook = OsduProposalTemplate(self.workbook_path)
-        self.__read_workbook(source)
+        self.__read_workbook(proposal_source)
         os.makedirs(os.path.dirname(self.workbook_path), exist_ok=True)
         self.workbook.save()
         print(self.UPDATE_MESSAGE.format(fn, self.workbook_path))
@@ -538,6 +543,8 @@ class ProposalGenerator(object):
         for sheet in sheets:
             if sheet != Pc.VALIDATION_SHEET:
                 self.__update_sheet(wb[sheet], sheet)
+        if Pc.VIRTUAL_PROPERTIES_SHEET not in sheets:
+            self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         wb.close()
 
     def __update_sheet(self, sheet: openpyxl.workbook.workbook.Worksheet, sheet_name: str):
