@@ -66,6 +66,7 @@ Information about a single well. A well is a unique surface location from which 
 |data.IssueDateTime| |number|optional|Issue Date-Time|Date and time license was issued|(No pattern)|(No format)|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BlockID &rarr; [GeoPoliticalEntity](GeoPoliticalEntity.1.0.0.md)| |string|optional|Block ID|Identifier of the Geopolitical Entity that describes the Block associated to the Licence|<code>^[\w\-\.]+:master-data\-\-GeoPoliticalEntity:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeoPoliticalEntity](GeoPoliticalEntity.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperatorPercentInterest| |number|optional|Operator Percent Interest|Interest for Operator, Commonly in percent|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Name| |string|optional|Name|Name of Well Planning well. Derived from the record identified by WellID.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|{"RelationshipPropertyName": "WellID", "TargetPropertyName": "FacilityName"}|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

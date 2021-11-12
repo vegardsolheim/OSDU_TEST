@@ -48,6 +48,7 @@
     "IssueDateTime": 12345.6,
     "BlockID": "namespace:master-data--GeoPoliticalEntity:SomeUniqueGeoPoliticalEntityID:",
     "OperatorPercentInterest": 12345.6,
+    "Name": "Example Name",
     "ExtensionProperties": {}
   }
 }

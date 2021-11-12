@@ -204,7 +204,11 @@
             "Name": {
               "type": "string",
               "title": "Name",
-              "description": "Name of Well Planning wellbore"
+              "description": "Name of Well Planning wellbore. Derived from the record identified by WellboreID.",
+              "x-osdu-is-derived": {
+                "RelationshipPropertyName": "WellboreID",
+                "TargetPropertyName": "FacilityName"
+              }
             }
           },
           "title": "IndividualProperties"

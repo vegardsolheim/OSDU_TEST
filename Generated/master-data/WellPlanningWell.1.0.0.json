@@ -153,6 +153,15 @@
               "type": "number",
               "title": "Operator Percent Interest",
               "description": "Interest for Operator, Commonly in percent"
+            },
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "Name of Well Planning well. Derived from the record identified by WellID.",
+              "x-osdu-is-derived": {
+                "RelationshipPropertyName": "WellID",
+                "TargetPropertyName": "FacilityName"
+              }
             }
           },
           "title": "IndividualProperties"
