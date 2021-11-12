@@ -237,6 +237,7 @@ class "PlannedCementJob" <<master-data>>
    class "PPFGCurveProbability" <<reference-data>>
    "PPFGDataset" --> "*" "PPFGCurveProbability" : "Curves[].CurveProbabilityID"
    "PPFGDataset" --> "*" "UnitOfMeasure" : "Curves[].CurveUOM"
+   "WellPlanningWellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    class "LithoStratigraphy" <<reference-data>>
    "PlannedLithology" --> "*" "LithoStratigraphy" : "GeologyIntervals[].LithostratigraphicIDs[]"
    class "ChronoStratigraphy" <<reference-data>>

@@ -237,6 +237,7 @@ class "PlannedLithology" <<work-product-component>>
    class "PPFGCurveProbability" <<reference-data>>
    "PPFGDataset" --> "*" "PPFGCurveProbability" : "Curves[].CurveProbabilityID"
    "PPFGDataset" --> "*" "UnitOfMeasure" : "Curves[].CurveUOM"
+   "WellPlanningWellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

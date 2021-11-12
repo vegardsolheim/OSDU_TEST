@@ -9239,7 +9239,9 @@
     ]
   },
   "WellPlanningWellbore.1.0.0": {
-    "dependencies": [],
+    "dependencies": [
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
     "entity_name": "WellPlanningWellbore",
     "group": "master-data",
     "inherited_from": [],
@@ -9301,6 +9303,13 @@
         "targetEntity": "PPFGDataset",
         "targetGroup": "work-product-component",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ],
     "x-osdu-side-car-type-to": [

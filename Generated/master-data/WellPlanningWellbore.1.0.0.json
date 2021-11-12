@@ -209,6 +209,11 @@
                 "RelationshipPropertyName": "WellboreID",
                 "TargetPropertyName": "FacilityName"
               }
+            },
+            "VerticalMeasurement": {
+              "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+              "title": "Vertical Measurement",
+              "description": "The zero depth point (ZDP) definition for the all measured depths related to this WellPlanningWellbore."
             }
           },
           "title": "IndividualProperties"

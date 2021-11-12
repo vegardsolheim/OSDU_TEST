@@ -356,6 +356,7 @@ class "WellActivityProgram" <<master-data>>
    "PPFGDataset" --> "*" "PPFGCurveMnemonic" : "Curves[].CurveFamilyMnemonicID"
    "PPFGDataset" --> "*" "PPFGCurveProbability" : "Curves[].CurveProbabilityID"
    "PPFGDataset" --> "*" "UnitOfMeasure" : "Curves[].CurveUOM"
+   "WellPlanningWellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    class "PlannedCementJob" <<master-data>>
    "WellActivityProgram" --> "*" "PlannedCementJob" : "Phases[].PlannedCementJobIDs[]"
    "PlannedCementJob" *-- "1" "AbstractMaster" : "allOf"
