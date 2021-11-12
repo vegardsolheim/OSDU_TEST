@@ -1,31 +1,42 @@
 import os
 import pathlib
+import copy
 from typing import Tuple
 
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
+from Scripts.VirtualProperties import VirtualProperties
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 
 
 class VirtualPropertiesReport(object):
     __FMT = '|{}|'
-    ACTUAL = 'actual'
-    SCHEMA = 'schema'
+    ACTUAL_LOC = 'actual.defaultLocations'
+    ACTUAL_NAM = 'actual.defaultNames'
+    SCHEMA_LOC = 'schema.defaultLocations'
+    SCHEMA_NAM = 'schema.defaultNames'
     NAME = 'name'
     COMMENT = 'comment'
+    NO_NAM = 'No name found'
+    NO_LOC = 'No location defined in schema'
     SPC_PRIORITY = dict()
 
     def __init__(self):
         pass  # all static
 
     @staticmethod
-    def add_virtual_location(kind: str, ck: str, actual_priority: dict, priority: list):
+    def __empty():
+        return copy.deepcopy({VirtualPropertiesReport.ACTUAL_LOC: {},
+                              VirtualPropertiesReport.SCHEMA_LOC: [],
+                              VirtualPropertiesReport.ACTUAL_NAM: [],
+                              VirtualPropertiesReport.SCHEMA_NAM: []})
+
+    @staticmethod
+    def add_virtual_location(kind: str, ck: str, actual_priority: dict):
         if ck.endswith('meta[]'):
             return
         vps = VirtualPropertiesReport.SPC_PRIORITY.get(kind, {})
-        vps[VirtualPropertiesReport.ACTUAL] = actual_priority
-        vps[VirtualPropertiesReport.SCHEMA] = priority
-
+        vps[VirtualPropertiesReport.ACTUAL_LOC] = actual_priority
         VirtualPropertiesReport.SPC_PRIORITY[kind] = vps
 
     @staticmethod
@@ -33,7 +44,7 @@ class VirtualPropertiesReport(object):
         if ck.endswith('meta[]'):
             return
         vps = VirtualPropertiesReport.SPC_PRIORITY.get(kind, {})
-        vps[VirtualPropertiesReport.NAME] = name_priority
+        vps[VirtualPropertiesReport.ACTUAL_NAM] = name_priority
         VirtualPropertiesReport.SPC_PRIORITY[kind] = vps
 
     @staticmethod
@@ -42,6 +53,14 @@ class VirtualPropertiesReport(object):
         h_nam = '`{}`<br>({})'.format(Constants.VIRTUAL_DEFAULT_NAME, 'Priority List')
         return [VirtualPropertiesReport.__FMT.format('|'.join(['Kind', h_loc, h_nam, 'Comment'])),
                 VirtualPropertiesReport.__FMT.format('|'.join(['----', '----', '----', '----']))]
+
+    @staticmethod
+    def __generic_kind(kind: str, group_type: str)->str:
+        parts = kind.split(':')
+        et = parts[2].split(Constants.SEPARATOR_UNESCAPED)
+        et[-1] = Constants.get_generic_entity_name_for_group_type(group_type)
+        parts[2] = Constants.SEPARATOR_UNESCAPED.join(et)
+        return ':'.join(parts)
 
     @staticmethod
     def report(et_to_md: EntityTypeToMarkdown) -> list:
@@ -66,10 +85,11 @@ class VirtualPropertiesReport(object):
                 gt = gt_it.lower()
             else:
                 gt = 'unknown group-type'
-            pr, pc, nm = VirtualPropertiesReport.__get_priority_order_and_comments(k)
-            if gt == Constants.TYPE or gt in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES or \
-                    (not pr and not pc and not nm):
+            generic = VirtualPropertiesReport.__generic_kind(k, gt)
+            if gt in ['unknown group-type', Constants.TYPE, *Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES] or \
+                    k == generic:
                 continue  # skip this
+            pr, pc, nm = VirtualPropertiesReport.__get_priority_order_and_comments(k)
             if gt != last_gt:
                 lines.extend(['', Constants.BACK_TO_TOC, '', '## {}'.format(gt)])
                 last_gt = gt
@@ -91,27 +111,37 @@ class VirtualPropertiesReport(object):
 
     @staticmethod
     def __get_priority_order_and_comments(k: str) -> Tuple[list, list, list]:
-        pr = []
-        pc = []
-        c_prefix = ''
-        if VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.SCHEMA, []) == 0:
-            c_prefix = 'No spatial property; '
-        elif len(VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.ACTUAL, [])) < \
-                len(VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.SCHEMA, [])):
-            c_prefix = 'Incorrect spatial priority definition; '
-        for idx in sorted(VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.ACTUAL, {}).keys()):
-            item = VirtualPropertiesReport.SPC_PRIORITY[k][VirtualPropertiesReport.ACTUAL][idx]
-            pr.append('{}: {}'.format(idx + 1, item.get(VirtualPropertiesReport.NAME, 'error')))
-            pc.append(c_prefix + item.get(VirtualPropertiesReport.COMMENT, 'error'))
-        nm = VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.NAME, [])
-        if len(pc) == 1:
-            pr[0] = pr[0][2:]
-            pc = []  # if there is only one choice, no comment
-        elif VirtualPropertiesReport.__all_equal_in_list(pc):
-            pc = [pc[0]] if pc else []
-        if c_prefix not in ['', 'No spatial property; ']:
-            Logger.log_error_or_warning('Error {} for kind {}'.format(c_prefix[:-2], k))
-        return pr, pc, nm
+        sep = '; '
+        loc_pr = []
+        loc_cc = []
+        lc_prefix = ''
+        if len(VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.SCHEMA_LOC, [])) == 0:
+            lc_prefix = VirtualPropertiesReport.NO_LOC + sep
+        elif len(VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.ACTUAL_LOC, [])) < \
+                len(VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.SCHEMA_LOC, [])):
+            lc_prefix = 'Incorrect spatial priority definition' + sep
+        for idx in sorted(VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.ACTUAL_LOC, {}).keys()):
+            item = VirtualPropertiesReport.SPC_PRIORITY[k][VirtualPropertiesReport.ACTUAL_LOC][idx]
+            loc_pr.append('{}: {}'.format(idx + 1, item.get(VirtualPropertiesReport.NAME, 'error')))
+            pca = item.get(VirtualPropertiesReport.COMMENT, 'error')
+            if pca == VirtualPropertiesReport.NO_LOC and lc_prefix.startswith(VirtualPropertiesReport.NO_LOC):
+                loc_cc.append(pca)
+            else:
+                loc_cc.append(lc_prefix + pca)
+        nm_ac = VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.ACTUAL_NAM, [])
+        nm_sc = VirtualPropertiesReport.SPC_PRIORITY[k].get(VirtualPropertiesReport.SCHEMA_NAM, [])
+        if len(nm_ac) != len(nm_sc):
+            nm_cc = ['Inconsistent name definitions'] if nm_ac else [VirtualPropertiesReport.NO_NAM]
+        else:
+            nm_cc = [] if len(nm_ac) == 1 and nm_ac[0] == nm_sc[0] else ['Incoherent names']
+        if len(loc_cc) == 1:
+            loc_pr[0] = loc_pr[0][2:]
+            loc_cc = [] if loc_cc[0] != VirtualPropertiesReport.NO_LOC else loc_cc
+        elif VirtualPropertiesReport.__all_equal_in_list(loc_cc):
+            loc_cc = [loc_cc[0]] if loc_cc else []
+        if lc_prefix not in ['', VirtualPropertiesReport.NO_LOC + sep]:
+            Logger.log_error_or_warning('Error {} for kind {}'.format(lc_prefix, k))
+        return loc_pr, [*loc_cc, *nm_cc], nm_ac
 
     @staticmethod
     def __all_equal_in_list(lst):
@@ -128,16 +158,27 @@ class VirtualPropertiesReport(object):
         with open(path, "w", encoding='utf-8') as text_file:
             text_file.writelines('\n'.join(VirtualPropertiesReport.report(e_to_md)))
 
-    @classmethod
-    def finalize(cls, kind: str):
+    @staticmethod
+    def finalize(kind: str):
         if kind not in VirtualPropertiesReport.SPC_PRIORITY:
-            VirtualPropertiesReport.SPC_PRIORITY[kind] = {VirtualPropertiesReport.ACTUAL: {},
-                                                          VirtualPropertiesReport.SCHEMA: [],
-                                                          VirtualPropertiesReport.NAME: []}
+            VirtualPropertiesReport.SPC_PRIORITY[kind] = VirtualPropertiesReport.__empty()
         else:
             vpr = VirtualPropertiesReport.SPC_PRIORITY[kind]
-            if len(vpr.get(VirtualPropertiesReport.NAME, [])) == 0:
-                vpr[VirtualPropertiesReport.NAME] = ['No name found']
-            if len(vpr.get(VirtualPropertiesReport.ACTUAL, [])) == 0:
-                VirtualPropertiesReport.SPC_PRIORITY[kind][VirtualPropertiesReport.ACTUAL] = {
-                    0: {VirtualPropertiesReport.NAME: 'No location', VirtualPropertiesReport.COMMENT: '-'}}
+            if len(vpr.get(VirtualPropertiesReport.SCHEMA_NAM, [])) == 0:
+                vpr[VirtualPropertiesReport.SCHEMA_NAM] = [VirtualPropertiesReport.NO_NAM]
+            if len(vpr.get(VirtualPropertiesReport.ACTUAL_LOC, [])) == 0:
+                VirtualPropertiesReport.SPC_PRIORITY[kind][VirtualPropertiesReport.ACTUAL_LOC] = {
+                    0: {VirtualPropertiesReport.NAME: '-',
+                        VirtualPropertiesReport.COMMENT: VirtualPropertiesReport.NO_LOC}}
+
+    @staticmethod
+    def add_virtual_from_schema(kind: str, schema):
+        if isinstance(schema, dict) and kind not in VirtualPropertiesReport.SPC_PRIORITY:
+            VirtualPropertiesReport.SPC_PRIORITY[kind] = VirtualPropertiesReport.__empty()
+            VirtualPropertiesReport.SPC_PRIORITY[kind][
+                VirtualPropertiesReport.SCHEMA_LOC] = \
+                VirtualProperties.get_default_priority_from_schema(schema, Constants.VIRTUAL_DEFAULT_LOCATION)
+            VirtualPropertiesReport.SPC_PRIORITY[kind][
+                VirtualPropertiesReport.SCHEMA_NAM] = \
+                VirtualProperties.get_default_priority_from_schema(schema, Constants.VIRTUAL_DEFAULT_NAME)
+            vp = VirtualProperties(schema.get(Constants.OSDU_VIRTUAL_PROPERTIES, {}))

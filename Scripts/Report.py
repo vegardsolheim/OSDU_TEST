@@ -15,6 +15,7 @@ from Scripts.ChangeReport import ChangeReport
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 from Scripts.IndexerHintsReport import IndexerHintsReport
+from Scripts.VirtualProperties import VirtualProperties
 from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
 from Scripts.ProposalInventory import ProposalInventory
@@ -72,8 +73,8 @@ class Report(object):
         self.current_structure = entity
         self.kind = schema.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:None:0.0.0')
         cumulative_name = ' '
-        self.spatial_priority = self.__get_default_priority(schema, Constants.VIRTUAL_DEFAULT_LOCATION)
-        self.name_priority = self.__get_default_priority(schema, Constants.VIRTUAL_DEFAULT_NAME)
+        self.spatial_priority = VirtualProperties.get_default_priority_from_schema(schema, Constants.VIRTUAL_DEFAULT_LOCATION)
+        self.name_priority = VirtualProperties.get_default_priority_from_schema(schema, Constants.VIRTUAL_DEFAULT_NAME)
         self.spatial_priority_actual = {}
         self.definitions = schema.get('definitions')
         self.__process_schema(schema, cumulative_name, all_properties, ' ')
@@ -88,20 +89,6 @@ class Report(object):
                     for item in value:
                         text_file.write('\t'.join(item) + '\n')
         self.__create_report(entity, schema, all_properties, path)
-
-    @staticmethod
-    def __get_default_priority(schema, what: str) -> list:
-        try:
-            array = schema.get(Constants.OSDU_VIRTUAL_PROPERTIES, {}).get(what, {}).get(
-                Constants.VIRTUAL_PRIORITY, [])
-            result = [
-                element.get(Constants.PATH)
-                for element in array
-                if Constants.PATH in element
-            ]
-        except AttributeError:
-            result = []
-        return result
 
     def __create_report(self, entity, schema, all_properties, path):
         md_path = Utility.make_md_path(path)
@@ -397,6 +384,8 @@ class Report(object):
                 IndexerHintsReport.add_indexer_hint(self.kind, cumulative_name, hint, ', '.join(comments))
 
     def __record_virtual_property(self, cumulative_name: str, schema):
+        if cumulative_name == ' ':
+            VirtualPropertiesReport.add_virtual_from_schema(self.kind, schema)
         if isinstance(schema, dict) and Constants.ABSTRACT_SPATIAL_LOCATION in schema.get(Constants.D_REF, ''):
             idx = len(self.spatial_priority_actual)
             comment = 'Not in list'
@@ -405,10 +394,10 @@ class Report(object):
                 comment = 'Spatial priority as per schema'
             if idx in self.spatial_priority_actual:
                 comment += ' conflict with ' + self.spatial_priority_actual[idx]
-            self.spatial_priority_actual[idx] = {'name': cumulative_name, 'comment': comment}
+            self.spatial_priority_actual[idx] = {VirtualPropertiesReport.NAME: cumulative_name,
+                                                 VirtualPropertiesReport.COMMENT: comment}
             VirtualPropertiesReport.add_virtual_location(self.kind, cumulative_name,
-                                                         self.spatial_priority_actual,
-                                                         self.spatial_priority)
+                                                         self.spatial_priority_actual)
         elif cumulative_name in self.name_priority:
             VirtualPropertiesReport.add_virtual_name(self.kind, cumulative_name, self.name_priority)
 
