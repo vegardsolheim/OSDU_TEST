@@ -3814,14 +3814,14 @@
       },
       {
         "cardinality": "*",
-        "name": "FluidIntervals[].FluidsSystem.BarrelFormulation.BarrelFormulationConcentrationUnitOfMeasure",
+        "name": "FluidIntervals[].FluidsSystem.BarrelFormulation[].ConcentrationUnitOfMeasure",
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "FluidIntervals[].FluidsSystem.BarrelFormulation.BarrelFormulationQuantityUnitOfMeasure",
+        "name": "FluidIntervals[].FluidsSystem.BarrelFormulation[].ProductUnitOfMeasure",
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"

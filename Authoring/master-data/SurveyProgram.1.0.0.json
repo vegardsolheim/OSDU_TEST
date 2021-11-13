@@ -48,13 +48,13 @@
               "StartMeasuredDepth": {
                 "type": "number",
                 "title": "Start MD",
-                "description": "Hole measured depth at which the survey run will begin/began.",
+                "description": "Hole measured depth at which the survey run will begin/began. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length"
               },
               "EndMeasuredDepth": {
                 "type": "number",
                 "title": "End MD",
-                "description": "Hole measured depth at which the survey run will end/ended.",
+                "description": "Hole measured depth at which the survey run will end/ended. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length"
               },
               "SurveyCompanyID": {

@@ -185,8 +185,8 @@ class "FluidsProgram" <<master-data>>
    "FluidsProgram" --> "*" "FluidPropertyFacetName" : "FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].Name"
    "FluidsProgram" --> "*" "UnitOfMeasure" : "FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].FluidPropertyUnit"
    "FluidsProgram" --> "*" "UnitQuantity" : "FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].MeasuredPropertyID"
-   "FluidsProgram" --> "*" "UnitOfMeasure" : "FluidIntervals[].FluidsSystem.BarrelFormulation.BarrelFormulationConcentrationUnitOfMeasure"
-   "FluidsProgram" --> "*" "UnitOfMeasure" : "FluidIntervals[].FluidsSystem.BarrelFormulation.BarrelFormulationQuantityUnitOfMeasure"
+   "FluidsProgram" --> "*" "UnitOfMeasure" : "FluidIntervals[].FluidsSystem.BarrelFormulation[].ConcentrationUnitOfMeasure"
+   "FluidsProgram" --> "*" "UnitOfMeasure" : "FluidIntervals[].FluidsSystem.BarrelFormulation[].ProductUnitOfMeasure"
    "FluidsProgram" --> "1" "Organisation" : "FluidsSupplierID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

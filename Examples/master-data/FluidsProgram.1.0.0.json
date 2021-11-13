@@ -39,7 +39,8 @@
         "FluidIntervals[].IntervalTopMeasuredDepth",
         "FluidIntervals[].IntervalBaseMeasuredDepth",
         "FluidIntervals[0].FluidsSystem.FluidProperties[0].FluidFacets[0].FluidPropertyFacetNameID",
-        "FluidIntervals[0].FluidsSystem.BarrelFormulation.BarrelFormulationConcentrationValue"
+        "FluidIntervals[0].FluidsSystem.BarrelFormulation[0].ConcentrationValue",
+        "FluidIntervals[0].FluidsSystem.BarrelFormulation[0].Quantity"
       ]
     },
     {
@@ -195,13 +196,20 @@
               ]
             }
           ],
-          "BarrelFormulation": {
-            "BarrelFormulationProductName": "Bentonite, Caustic Soda, Soda Ash",
-            "BarrelFormulationConcentrationValue": 12345.6,
-            "BarrelFormulationConcentrationUnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:",
-            "BarrelFormulationQuantityValue": 12345.6,
-            "BarrelFormulationQuantityUnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
-          },
+          "BarrelFormulation": [
+            {
+              "ProductName_x000D_": "Bentonite, Caustic Soda, Soda Ash",
+              "ConcentrationValue": 12345.6,
+              "ConcentrationUnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:",
+              "Quantity": 12345.6,
+              "ProductUnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:",
+              "ProductUnitSize": "Example Product Unit Size",
+              "ProductCode": "Example Product Code",
+              "ProductFunction": "Example Product Function",
+              "ProductPackage": "Example Product Package",
+              "ProductSg": 12345.6
+            }
+          ],
           "PolymerType": "Example Polymer Type"
         }
       }

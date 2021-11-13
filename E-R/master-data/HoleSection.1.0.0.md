@@ -103,8 +103,8 @@ A section of a wellbore of a constant diameter
 |data.Name| |string|required|Name|Human recognizable context for the section.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Size| |number|required|Size|The nominal diameter of the section.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Comment| |string|optional|Comment|A comment or description associated with the section|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.MeasuredDepthTop| |number|required|Measured Depth Start|The Measured depth at the top of the hole section|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.MeasuredDepthBase| |number|required|Measured Depth End|The Measured depth at the base of the hole section|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.MeasuredDepthTop| |number|required|Measured Depth Start|The Measured depth at the top of the hole section. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.MeasuredDepthBase| |number|required|Measured Depth End|The Measured depth at the base of the hole section. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

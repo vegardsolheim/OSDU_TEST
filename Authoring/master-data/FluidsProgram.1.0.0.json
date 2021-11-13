@@ -35,13 +35,13 @@
               "IntervalTopMeasuredDepth": {
                 "type": "number",
                 "title": "Interval Top Measured Depth",
-                "description": "The top measured depth of the interval in which the fluid will be used (in many cases, this Measured Depth will be the same than the one provided by WellboreArchitecture.HoleSection content)",
+                "description": "The top measured depth of the interval in which the fluid will be used (in many cases, this Measured Depth will be the same than the one provided by WellboreArchitecture.HoleSection content). Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length"
               },
               "IntervalBaseMeasuredDepth": {
                 "type": "number",
                 "title": "Interval Base Measured Depth",
-                "description": "The bottom measured depth of the interval in which the fluid will be used (in many cases, this Measured Depth will be the same than the one provided by WellboreArchitecture.HoleSection content)",
+                "description": "The bottom measured depth of the interval in which the fluid will be used (in many cases, this Measured Depth will be the same than the one provided by WellboreArchitecture.HoleSection content). Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length"
               },
               "HoleSectionID": {
@@ -115,7 +115,7 @@
                         "FluidFacets": {
                           "type": "array",
                           "title": "Fluid Facets",
-                          "description": "Array of Fluids facet that describes each individual programmed property of the fluids.",
+                          "description": "Array of Fluids facet that describes each individual programmed property of the fluids._x000D_",
                           "items": {
                             "type": "object",
                             "title": "Fluid Facet",
@@ -162,44 +162,74 @@
                     }
                   },
                   "BarrelFormulation": {
-                    "type": "object",
+                    "type": "array",
                     "title": "Barrel Formulation",
                     "description": "Description of the formulation to be used for the drilling activity",
-                    "properties": {
-                      "BarrelFormulationProductName": {
-                        "type": "string",
-                        "title": "Barrel Formulation Name",
-                        "description": "Name of the formulation",
-                        "example": "Bentonite, Caustic Soda, Soda Ash"
+                    "items": {
+                      "type": "object",
+                      "title": "Barrel Formulation",
+                      "description": "Description of the formulation of the barrel that will be part of the drilling mud",
+                      "properties": {
+                        "ProductName_x000D_": {
+                          "type": "string",
+                          "title": "Product Name",
+                          "description": "Name of the Product",
+                          "example": "Bentonite, Caustic Soda, Soda Ash"
+                        },
+                        "ConcentrationValue": {
+                          "type": "number",
+                          "title": "Concentration Value",
+                          "description": "The actual value of the planned product concentration",
+                          "x-osdu-frame-of-reference": "UOM_via_property:ConcentrationUnitOfMeasure"
+                        },
+                        "ConcentrationUnitOfMeasure": {
+                          "type": "string",
+                          "title": "Concentration Value Unit of Measure",
+                          "description": "The unit of measure of the planned product concentration",
+                          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                        },
+                        "Quantity": {
+                          "type": "number",
+                          "title": "Quantity",
+                          "description": "The actual number of units of the component. The unit size of the component. For example if you wanted to use 15 x 25 lb bags then the Unit would be lbs, the UnitSize would be 25 and the Product Package would be \"Bag\" and the Quantity would be 15",
+                          "x-osdu-frame-of-reference": "UOM_via_property:ProductUnitOfMeasure"
+                        },
+                        "ProductUnitOfMeasure": {
+                          "type": "string",
+                          "title": "Product Unit Of Measure",
+                          "description": "The unit size of the component. For example if this product came in 25 lb bags then the Unit would be lbs, the UnitSize would be 25 and the Product Package would be \"Bag\"",
+                          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                        },
+                        "ProductUnitSize": {
+                          "type": "string",
+                          "title": "Product Unit Size",
+                          "description": "The unit size of the component. For example if this product came in 25 lb bags then the Unit would be lbs, the UnitSize would be 25 and the Product Package would be \"Bag\""
+                        },
+                        "ProductCode": {
+                          "type": "string",
+                          "title": "Product Code",
+                          "description": "The code associated with the product"
+                        },
+                        "ProductFunction": {
+                          "type": "string",
+                          "title": "Product Function",
+                          "description": "The function that the component plays in the formulation. For example Base Oil, Fresh Water, Chemical Additive"
+                        },
+                        "ProductPackage": {
+                          "type": "string",
+                          "title": "Product Package",
+                          "description": "The packaging that the component comes in. For example Sacks, Bags. For Liquids this is usually N/A"
+                        },
+                        "ProductSg": {
+                          "type": "number",
+                          "title": "Product Specific Gravity",
+                          "description": "The specific gravity value of the component."
+                        }
                       },
-                      "BarrelFormulationConcentrationValue": {
-                        "type": "number",
-                        "title": "Barrel Formulation Value",
-                        "description": "The actual value of the Barrel Formulation concentration",
-                        "x-osdu-frame-of-reference": "UOM_via_property:BarrelFormulationConcentrationUnitOfMeasure"
-                      },
-                      "BarrelFormulationConcentrationUnitOfMeasure": {
-                        "type": "string",
-                        "title": "Barrel Formulation Concentration Unit",
-                        "description": "The concentration unit of the Barrel Formulation",
-                        "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-                      },
-                      "BarrelFormulationQuantityValue": {
-                        "type": "number",
-                        "title": "Barrel Formulation Quantity",
-                        "description": "The actual value of the Barrel Formulation quantity"
-                      },
-                      "BarrelFormulationQuantityUnitOfMeasure": {
-                        "type": "string",
-                        "title": "Barrel Formulation Quantity Unit",
-                        "description": "The quantity unit of measure of the Barrel Formulation",
-                        "x-osdu-frame-of-reference": "UOM_via_property:BarrelFormulationQuantityUnitOfMeasure",
-                        "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-                      }
-                    },
-                    "required": [
-                      "BarrelFormulationProductName"
-                    ]
+                      "required": [
+                        "ProductName_x000D_"
+                      ]
+                    }
                   },
                   "PolymerType": {
                     "type": "string",

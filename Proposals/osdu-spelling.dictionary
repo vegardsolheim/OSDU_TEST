@@ -152,6 +152,7 @@ kirchhoff
 l
 lb
 lbc
+lbs
 legaltags
 lithologic
 lithological
@@ -254,6 +255,7 @@ seismic3d
 seismicdomaintype
 semver
 serialized
+sg
 shapefile
 shotpoint
 shp

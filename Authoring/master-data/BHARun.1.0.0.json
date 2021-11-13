@@ -154,7 +154,7 @@
               "RunStartHoleMeasuredDepth": {
                 "type": "number",
                 "title": "Run-Start Hole Measured-Depth",
-                "description": "The start measured depth of the hole section at the start of the run",
+                "description": "The start measured depth of the hole section at the start of the run. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -163,7 +163,7 @@
               "RunEndHoleMeasuredDepth": {
                 "type": "number",
                 "title": "Run-End Hole Measured-Depth",
-                "description": "The end measured depth of the hole section at the end of the run",
+                "description": "The end measured depth of the hole section at the end of the run. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -2185,13 +2185,13 @@
         "MeasuredDepthRunStart": {
           "type": "number",
           "title": "Measured Depth Run Start",
-          "description": "Measured depth at run start.",
+          "description": "Measured depth at run start. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "MeasuredDepthRunStop": {
           "type": "number",
           "title": "Measured Depth Run Stop",
-          "description": "Measured depth at run stop.",
+          "description": "Measured depth at run stop. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "HoleDiameter": {

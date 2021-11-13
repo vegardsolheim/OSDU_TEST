@@ -159,8 +159,8 @@ Possible risk potentially encountered during the run of a drilling program or a 
 |data.NetProbability| |number|optional|Net Probability|Assumes PREVENTION AND MITIGATION barriers are in place to manage the risk event|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NetRiskScore| |number|optional|Net Score|Assumes PREVENTION AND MITIGATION barriers are in place to manage the risk event  which is the combination of :  Net Severity * Net Probability|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RelatedRiskSetID &rarr; [PersistedCollection](../work-product-component/PersistedCollection.1.0.0.md)| |string|optional|Related RiskSet ID|Identifier of the Related Risks collection|<code>^[\w\-\.]+:work-product-component\-\-PersistedCollection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PersistedCollection](../work-product-component/PersistedCollection.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.RiskStartDepth| |number|required|Risk Start Depth|start depth of the risk interval|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.RiskEndDepth| |number|required|Risk End Depth|end depth of the risk interval|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.RiskStartDepth| |number|required|Risk Start Depth|start depth of the risk interval. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.RiskEndDepth| |number|required|Risk End Depth|end depth of the risk interval. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

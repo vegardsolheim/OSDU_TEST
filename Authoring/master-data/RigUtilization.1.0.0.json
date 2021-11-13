@@ -30,13 +30,13 @@
         "StartHoleDepth": {
           "type": "number",
           "title": "Start Hole Depth",
-          "description": "Measured depth of the wellbore when operations performed with this rig started.",
+          "description": "Measured depth of the wellbore when operations performed with this rig started. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "EndHoleDepth": {
           "type": "number",
           "title": "End Hole Depth",
-          "description": "Measured depth of the wellbore when operations performed with this rig ended.",
+          "description": "Measured depth of the wellbore when operations performed with this rig ended. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "StartDateActivity": {

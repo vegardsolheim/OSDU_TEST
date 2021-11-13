@@ -81,43 +81,43 @@
         "EstimatedPluggedTopMeasuredDepth": {
           "type": "number",
           "title": "Estimated Plugged Top Measured Depth",
-          "description": "If Plug, estimated measured depth of top of plug.",
+          "description": "If Plug, estimated measured depth of top of plug. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "EstimatedPluggedBaseMeasuredDepth": {
           "type": "number",
           "title": "Estimated Plugged Base Measured Depth",
-          "description": "If Plug,  estimated measured depth of bottom of plug.",
+          "description": "If Plug,  estimated measured depth of bottom of plug. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "EstimatedHoleMeasuredDepth": {
           "type": "number",
           "title": "Estimated Hole Measured Depth",
-          "description": "Estimated measured depth at bottom of hole.",
+          "description": "Estimated measured depth at bottom of hole. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "EstimatedPreviousShoeMeasuredDepth": {
           "type": "number",
           "title": "Estimated Previous Shoe Measured Depth",
-          "description": "Estimated measured depth of previous shoe.",
+          "description": "Estimated measured depth of previous shoe. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "EstimatedPreviousShoeTrueVerticalDepth": {
           "type": "number",
           "title": "Estimated Previous Shoe True Vertical Depth",
-          "description": "Estimated True Vertical Depth of previous shoe.",
+          "description": "Estimated True Vertical Depth of previous shoe. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "EstimatedStringSetMeasuredDepth": {
           "type": "number",
           "title": "Estimated String Set Measured Depth",
-          "description": "Estimated measured depth of cement string shoe.",
+          "description": "Estimated measured depth of cement string shoe. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "EstimatedStringSetTrueVerticalDepth": {
           "type": "number",
           "title": "Estimated String Set True Vertical Depth",
-          "description": "Estimated True vertical depth of cement string shoe.",
+          "description": "Estimated True vertical depth of cement string shoe. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "CementStages": {
@@ -142,13 +142,13 @@
               "IntervalTopMeasuredDepth": {
                 "type": "number",
                 "title": "Interval Top Measured Depth",
-                "description": "Measured depth at top of interval.",
+                "description": "Measured depth at top of interval. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length"
               },
               "CementBaseMeasuredDepth": {
                 "type": "number",
                 "title": "Cement Base Measured Depth",
-                "description": "Measured depth of base of cement.",
+                "description": "Measured depth of base of cement. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length"
               },
               "Excess Volume": {
@@ -526,19 +526,19 @@
               "StringMeasuredDepth": {
                 "type": "number",
                 "title": "String Measured Depth",
-                "description": "Measured depth of string (multi-stage cement job).",
+                "description": "Measured depth of string (multi-stage cement job). Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length"
               },
               "ToolMeasuredDepth": {
                 "type": "number",
                 "title": "Tool Measured Depth",
-                "description": "Measured depth of tool (multi-stage cement job.",
+                "description": "Measured depth of tool (multi-stage cement job. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length"
               },
               "CoilTubingMeasuredDepth": {
                 "type": "number",
                 "title": "Coil Tubing Measured Depth",
-                "description": "Measured depth of CoilTubing (multi-stage cement job.",
+                "description": "Measured depth of CoilTubing (multi-stage cement job. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length"
               },
               "InsideCasingVolume": {
@@ -633,7 +633,7 @@
         "SqueezeMeasuredDepth": {
           "type": "number",
           "title": "Squeeze Measured Depth",
-          "description": "Measured depth of squeeze.",
+          "description": "Measured depth of squeeze. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "IsCoilTubing": {
@@ -656,7 +656,7 @@
         "EstimatedCementTopMeasuredDepth": {
           "type": "number",
           "title": "Estimated Cement Top Measured Depth",
-          "description": "The estimated Measured depth of the Top of Cement",
+          "description": "The estimated Measured depth of the Top of Cement. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "CementToolTubularComponentID": {

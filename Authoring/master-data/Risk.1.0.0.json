@@ -291,13 +291,13 @@
         "RiskStartDepth": {
           "type": "number",
           "title": "Risk Start Depth",
-          "description": "start depth of the risk interval",
+          "description": "start depth of the risk interval. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "RiskEndDepth": {
           "type": "number",
           "title": "Risk End Depth",
-          "description": "end depth of the risk interval",
+          "description": "end depth of the risk interval. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
           "x-osdu-frame-of-reference": "UOM:length"
         }
       },

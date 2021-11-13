@@ -58,7 +58,7 @@
               "MeasuredDepthCasingShoe": {
                 "type": "number",
                 "title": "Measured Depth Casing Shoe",
-                "description": "The measured depth of the Casing Shoe during this evaluation",
+                "description": "The measured depth of the Casing Shoe during this evaluation. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -67,7 +67,7 @@
               "TrueVerticalDepthCasingShoe": {
                 "type": "number",
                 "title": "True Vertical Depth Casing Shoe",
-                "description": "The true vertical depth of the Casing Shoe during this evaluation",
+                "description": "The true vertical depth of the Casing Shoe during this evaluation. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -112,7 +112,7 @@
               "DrilledIntervalBeforeTest": {
                 "type": "number",
                 "title": "Drilled Interval Before Test",
-                "description": "The depth of the interval drilled before the integrity test.",
+                "description": "The depth of the interval drilled before the integrity test. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -185,7 +185,7 @@
               "MeasuredDepthTop": {
                 "type": "number",
                 "title": "Measured Depth Top",
-                "description": "The start depth of the interval to which the coring activity refers",
+                "description": "The start depth of the interval to which the coring activity refers. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -220,7 +220,7 @@
               "MeasuredDepthBase": {
                 "type": "number",
                 "title": "Measured Depth Base",
-                "description": "The base depth of the interval to which the coring activity refers",
+                "description": "The base depth of the interval to which the coring activity refers. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -252,7 +252,7 @@
               "MinimumDepthTestStart": {
                 "type": "number",
                 "title": "Minimum Depth Test Start",
-                "description": "The minimum start depth for the drillstem test",
+                "description": "The minimum start depth for the drillstem test. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -261,7 +261,7 @@
               "MaximumDepthTestStart": {
                 "type": "number",
                 "title": "Maximum Depth Test Start",
-                "description": "The maximum start depth for the drillstem test",
+                "description": "The maximum start depth for the drillstem test. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -299,7 +299,7 @@
               "DepthPerforationTop": {
                 "type": "number",
                 "title": "Depth Perforation Top",
-                "description": "Perforation Top Depth for the DST to run through",
+                "description": "Perforation Top Depth for the DST to run through. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length"
               },
               "HoleSectionID": {
@@ -311,7 +311,7 @@
               "DepthPerforationBase": {
                 "type": "number",
                 "title": "Depth Perforation Base",
-                "description": "Perforation Base Depth for the DST to run through",
+                "description": "Perforation Base Depth for the DST to run through. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
                 "x-osdu-frame-of-reference": "UOM:length"
               },
               "TestTimeDuration": {
