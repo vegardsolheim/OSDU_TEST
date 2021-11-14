@@ -77,7 +77,7 @@
               "BaseDepth": 3064.5,
               "DepthUnit": "partition-id:reference-data--UnitOfMeasure:m:",
               "CurveUnit": "partition-id:reference-data--UnitOfMeasure:ms:",
-              "Mnemonic": "OWT",
+              "Mnemonic": "OneWay",
               "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:SeismicTimeSmoothed:",
               "LogCurveMainFamilyID": "partition-id:reference-data--LogCurveMainFamily:TimeDepth:",
               "LogCurveFamilyID": "partition-id:reference-data--LogCurveFamily:OneWayTime:",
