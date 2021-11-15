@@ -89,8 +89,10 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--LinerType:1.0.0](reference-data/LinerType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--LogCurveBusinessValue:1.0.0](reference-data/LogCurveBusinessValue.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--LogCurveFamily:1.0.0](reference-data/LogCurveFamily.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--LogCurveFamily:1.1.0](reference-data/LogCurveFamily.1.1.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--LogCurveMainFamily:1.0.0](reference-data/LogCurveMainFamily.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--LogCurveType:1.0.0](reference-data/LogCurveType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--LogCurveType:1.1.0](reference-data/LogCurveType.1.1.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--LogType:1.0.0](reference-data/LogType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--MarkerPropertyType:1.0.0](reference-data/MarkerPropertyType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--MarkerType:1.0.0](reference-data/MarkerType.1.0.0.md) |  - | data.Name | No location defined in schema|
