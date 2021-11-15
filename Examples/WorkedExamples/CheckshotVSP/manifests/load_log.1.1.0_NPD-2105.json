@@ -25,7 +25,8 @@
         "id": "surrogate-key:wpc-1",
         "kind": "osdu:wks:work-product-component--WellLog:1.1.0",
         "tags": {
-          "Searchkey": "time-depth"
+          "Searchkey": "time-depth",
+          "TimeDepthSource": "checkshot"
         },
         "meta": [
           {
@@ -70,16 +71,16 @@
               "NumberOfColumns": 1
             },
             {
-              "CurveID": "OWT",
+              "CurveID": "OneWay",
               "IsProcessed": true,
               "TopDepth": 0.0,
               "BaseDepth": 3064.5,
               "DepthUnit": "partition-id:reference-data--UnitOfMeasure:m:",
               "CurveUnit": "partition-id:reference-data--UnitOfMeasure:ms:",
-              "Mnemonic": "OWT",
-              "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:STIM:",
-              "LogCurveMainFamilyID": "partition-id:reference-data--LogCurveMainFamily:Geophysics:",
-              "LogCurveFamilyID": "partition-id:reference-data--LogCurveFamily:SeismicOneWayTime:",
+              "Mnemonic": "OneWay",
+              "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:OneWay:",
+              "LogCurveMainFamilyID": "partition-id:reference-data--LogCurveMainFamily:TimeDepth:",
+              "LogCurveFamilyID": "partition-id:reference-data--LogCurveFamily:CheckshotOneWayTime:",
               "NumberOfColumns": 1
             }
           ],
