@@ -17,6 +17,7 @@ from Scripts.ExcelProposalParser import ExcelProposalParser
 from Scripts.OsduSpellChecker import OsduSpellChecker
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelationships
+from Scripts.VirtualProperties import VirtualProperties
 
 
 class OsduSchemaComposer(object):
@@ -90,6 +91,7 @@ class OsduSchemaComposer(object):
                 self.__test_derived_properties()
                 self.__check_spelling()
                 self.__decorate_relationships(self.schema)
+                self.__set_virtual_properties_default(self.schema)
                 os.makedirs(os.path.dirname(target), exist_ok=True)
                 inherited = self.schema.get(Constants.X_INHERITING_FROM, list())
                 inherited.extend(self.inherited_from)
@@ -919,6 +921,14 @@ class OsduSchemaComposer(object):
         elif isinstance(schema, list):
             for fragment in schema:
                 self.__decorate_relationships(fragment)
+
+    @staticmethod
+    def __set_virtual_properties_default(schema: dict):
+        vp = schema.get(Constants.OSDU_VIRTUAL_PROPERTIES)
+        if not vp:
+            vp = VirtualProperties.default_virtual_properties(schema)
+            if vp:
+                schema[Constants.OSDU_VIRTUAL_PROPERTIES] = vp
 
     @staticmethod
     def __is_relationship_candidate(key, value):
