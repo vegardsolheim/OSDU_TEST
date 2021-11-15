@@ -38,7 +38,7 @@
       "propertyNames": [
         "FluidIntervals[].IntervalTopMeasuredDepth",
         "FluidIntervals[].IntervalBaseMeasuredDepth",
-        "FluidIntervals[0].FluidsSystem.FluidProperties[0].FluidFacets[0].FluidPropertyFacetNameID",
+        "FluidIntervals[0].FluidsSystem.FluidProperties[0].FluidFacets[0].FluidPropertyValue",
         "FluidIntervals[0].FluidsSystem.BarrelFormulation[0].ConcentrationValue",
         "FluidIntervals[0].FluidsSystem.BarrelFormulation[0].Quantity"
       ]
@@ -188,8 +188,8 @@
               "FluidPropertyNameID": "namespace:reference-data--FluidPropertyName:MW:",
               "FluidFacets": [
                 {
-                  "Name": "namespace:reference-data--FluidPropertyFacetName:Measured:",
-                  "FluidPropertyFacetNameID": 12345.6,
+                  "FluidPropertyFacetNameID": "namespace:reference-data--FluidPropertyFacetName:Measured:",
+                  "FluidPropertyValue": 12345.6,
                   "FluidPropertyUnit": "namespace:reference-data--UnitOfMeasure:m:",
                   "MeasuredPropertyID": "namespace:reference-data--UnitQuantity:API%20neutron:"
                 }
@@ -198,7 +198,7 @@
           ],
           "BarrelFormulation": [
             {
-              "ProductName_x000D_": "Bentonite, Caustic Soda, Soda Ash",
+              "ProductName": "Bentonite, Caustic Soda, Soda Ash",
               "ConcentrationValue": 12345.6,
               "ConcentrationUnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:",
               "Quantity": 12345.6,

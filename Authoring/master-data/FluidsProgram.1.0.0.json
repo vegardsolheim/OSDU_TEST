@@ -115,22 +115,22 @@
                         "FluidFacets": {
                           "type": "array",
                           "title": "Fluid Facets",
-                          "description": "Array of Fluids facet that describes each individual programmed property of the fluids._x000D_",
+                          "description": "Array of Fluids facet that describes each individual programmed property of the fluids.",
                           "items": {
                             "type": "object",
                             "title": "Fluid Facet",
                             "description": "A description of an individual facet composing a fluid",
                             "properties": {
-                              "Name": {
-                                "type": "string",
-                                "title": "Title",
-                                "description": "Description",
-                                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidPropertyFacetName:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-                              },
                               "FluidPropertyFacetNameID": {
-                                "type": "number",
+                                "type": "string",
                                 "title": "Fluid Property Type Facet Name ID",
                                 "description": "Identifier to the list of potential types of Fluid Property Facet (e.g. Measured, Range (Min), Range (Max)",
+                                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidPropertyFacetName:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                              },
+                              "FluidPropertyValue": {
+                                "type": "number",
+                                "title": "Fluid Property Value",
+                                "description": "The actual value of the property",
                                 "x-osdu-frame-of-reference": "UOM_via_property:FluidPropertyUnit"
                               },
                               "FluidPropertyUnit": {
@@ -147,8 +147,8 @@
                               }
                             },
                             "required": [
-                              "Name",
                               "FluidPropertyFacetNameID",
+                              "FluidPropertyValue",
                               "FluidPropertyUnit",
                               "MeasuredPropertyID"
                             ]
@@ -170,7 +170,7 @@
                       "title": "Barrel Formulation",
                       "description": "Description of the formulation of the barrel that will be part of the drilling mud",
                       "properties": {
-                        "ProductName_x000D_": {
+                        "ProductName": {
                           "type": "string",
                           "title": "Product Name",
                           "description": "Name of the Product",
@@ -227,7 +227,7 @@
                         }
                       },
                       "required": [
-                        "ProductName_x000D_"
+                        "ProductName"
                       ]
                     }
                   },

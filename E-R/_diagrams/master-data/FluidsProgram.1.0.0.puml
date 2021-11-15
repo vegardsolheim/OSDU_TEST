@@ -182,7 +182,7 @@ class "FluidsProgram" <<master-data>>
    class "FluidPropertyName" <<reference-data>>
    "FluidsProgram" --> "*" "FluidPropertyName" : "FluidIntervals[].FluidsSystem.FluidProperties[].FluidPropertyNameID"
    class "FluidPropertyFacetName" <<reference-data>>
-   "FluidsProgram" --> "*" "FluidPropertyFacetName" : "FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].Name"
+   "FluidsProgram" --> "*" "FluidPropertyFacetName" : "FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].FluidPropertyFacetNameID"
    "FluidsProgram" --> "*" "UnitOfMeasure" : "FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].FluidPropertyUnit"
    "FluidsProgram" --> "*" "UnitQuantity" : "FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].MeasuredPropertyID"
    "FluidsProgram" --> "*" "UnitOfMeasure" : "FluidIntervals[].FluidsSystem.BarrelFormulation[].ConcentrationUnitOfMeasure"

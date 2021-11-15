@@ -3793,7 +3793,7 @@
       },
       {
         "cardinality": "*",
-        "name": "FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].Name",
+        "name": "FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].FluidPropertyFacetNameID",
         "targetEntity": "FluidPropertyFacetName",
         "targetGroup": "reference-data",
         "type": "relation"
