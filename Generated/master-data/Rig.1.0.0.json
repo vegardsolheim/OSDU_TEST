@@ -140,11 +140,6 @@
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen"
-            },
-            "Name": {
-              "type": "string",
-              "title": "Name",
-              "description": "Name of Rig"
             }
           },
           "title": "IndividualProperties"
@@ -167,7 +162,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Accepted",
+  "x-osdu-review-status": "Pending",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",
@@ -181,7 +176,7 @@
       "type": "string",
       "priority": [
         {
-          "path": "data.Name"
+          "path": "data.FacilityName"
         }
       ]
     }

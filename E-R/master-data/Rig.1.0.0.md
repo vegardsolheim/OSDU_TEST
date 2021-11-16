@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# Rig [Status: Accepted]
+# Rig [Status: Pending]
 Definition of a drilling rig.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Rig:1.0.0`
 * Governance Authorities: OSDU
@@ -146,7 +146,6 @@ Definition of a drilling rig.
 |data.OwnerID &rarr; [Organisation](Organisation.1.0.0.md)| |string|optional|Owner ID|The identifier of the company that owns the rig.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TypeRig &rarr; [RigType](../reference-data/RigType.1.0.0.md)| |string|optional|Type Rig|The type of rig (e.g., semi-submersible, jack-up, etc.)|<code>^[\w\-\.]+:reference-data\-\-RigType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RigType](../reference-data/RigType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ClassRig| |string|optional|Class Rig|Classification of the rig.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.Name| |string|optional|Name|Name of Rig|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
