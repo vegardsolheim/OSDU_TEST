@@ -171,3 +171,15 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
       under the `x-osdu-virtual-properties` tag.
    3. An overview report about the VirtualProperties has been provided in 
       [VirtualPropertiesReport.md](VirtualPropertiesReport.md).
+3. **LogCurveType** and **LogCurveFamily** augmented with explicit relationships; the associated OSDU reference value 
+   manifests for LogCurveType and LogCurveFamily are updated with the new relationships.<br> 
+   1. `LogCurveType:1.1.0` records now relate to other reference-data types, such as:
+      1. &rarr; [`PropertyType`](reference-data/PropertyType.1.0.0.md), via 
+         [AbstractPropertyType](abstract/AbstractPropertyType.1.0.0.md) `data.PropertyType.PropertyTypeID` and `data.PropertyType.Name`
+      2. &rarr; [`UnitQuantity`](reference-data/UnitQuantity.1.0.0.md), via `data.UnitQuantityID`
+      3. &rarr; [`StandardsOrganisation`](reference-data/StandardsOrganisation.1.0.0.md) via `data.AcquisitionCompanyID`
+   2. `LogCurveFamily:1.1.0`
+      1. &rarr; [`PropertyType`](reference-data/PropertyType.1.0.0.md), via 
+         [AbstractPropertyType](abstract/AbstractPropertyType.1.0.0.md) `data.PropertyType.PropertyTypeID` and `data.PropertyType.Name`
+      2. &rarr; [`UnitQuantity`](reference-data/UnitQuantity.1.0.0.md), via `data.UnitQuantityID`
+
