@@ -177,7 +177,7 @@ class ReferenceValueTypeDependencies(object):
                             Constants.DEPENDENCIES + Constants.JSON)
         self.__dependencies = Constants.load_json(path)
         self.__merged_manifests = self.__dependencies.get('MergedManifests', {})
-        self.__ingestion_sequence = self.__dependencies.get('IngestionSequence', [])
+        self.__ingestion_sequence = self.__dependencies.get(Constants.INGESTION, [])
         self.__manifests_to_be_ordered = self.__dependencies.get(Constants.TO_ORDER, [])
         self.merged_manifests = {}
         for value in self.__merged_manifests.values():
@@ -1111,9 +1111,10 @@ class ManifestGenerator(object):
         look_up = {}
         for i, key in enumerate(self.dependencies.ingestion_sequence()):
             kind = self.scanner.json_manifests.file_name_to_kind(key)
-            fn = self.scanner.json_manifests.all.get(key, 'Missing')
-            result.append({Constants.SYS_KIND: kind, 'Key': key, 'FileName': fn})
-            look_up[key] = i
+            fn = self.scanner.json_manifests.all.get(key)
+            if fn:
+                result.append({Constants.SYS_KIND: kind, 'Key': key, 'FileName': fn})
+                look_up[key] = i
         Constants.save_json(self.ingestion_seq_path, result)
         return look_up
 
