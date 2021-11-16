@@ -207,7 +207,7 @@
   {
     "kind": "reference-data--LogCurveFamily:1.0.0",
     "Key": "LogCurveFamily.1.0.0",
-    "FileName": "Manifests/reference-data/LOCAL/LogCurveFamily.1.0.0.json"
+    "FileName": "Missing"
   },
   {
     "kind": "reference-data--LogCurveFamily:1.1.0",
@@ -222,7 +222,7 @@
   {
     "kind": "reference-data--LogCurveType:1.0.0",
     "Key": "LogCurveType.1.0.0",
-    "FileName": "Manifests/reference-data/LOCAL/LogCurveType.1.0.0.json"
+    "FileName": "Missing"
   },
   {
     "kind": "reference-data--LogCurveType:1.1.0",
