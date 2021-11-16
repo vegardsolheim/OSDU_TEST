@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# SurveyProgram [Status: Accepted]
+# SurveyProgram [Status: Pending]
 Describes the non-contextual content of an OSDU Survey Program object.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--SurveyProgram:1.0.0`
 * Governance Authorities: OSDU
@@ -162,7 +162,6 @@ Describes the non-contextual content of an OSDU Survey Program object.
 |data.SurveySections[].FrequencyMx| |number|optional|Frequency Maximum|Maximum allowable depth frequency for survey stations for this survey run.|(No pattern)|(No format)|UOM:frequency|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SurveySections[].SurveySectionExistenceKind| |string|required|Survey Section Existence Kind|The item state for the data object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Actual; Model ; Plan ; Unknown|
 |data.SurveySections[].Comments| |string|optional|Comments|Comments and remarks.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.Name| |string|optional|Name|Name of Survey Program|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

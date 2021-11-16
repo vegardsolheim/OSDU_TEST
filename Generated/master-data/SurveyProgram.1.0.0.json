@@ -212,11 +212,6 @@
                   "SurveySectionExistenceKind"
                 ]
               }
-            },
-            "Name": {
-              "type": "string",
-              "title": "Name",
-              "description": "Name of Survey Program"
             }
           },
           "required": [
@@ -243,7 +238,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Accepted",
+  "x-osdu-review-status": "Pending",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",
@@ -257,7 +252,7 @@
       "type": "string",
       "priority": [
         {
-          "path": "data.Name"
+          "path": "data.ProjectName"
         }
       ]
     }
