@@ -8,6 +8,7 @@ Work Product Component describing an individual instance of a wellbore trajector
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--WellboreTrajectory:1.0.0`
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `P7/17`, `P7/2000`, `LAS2`, `LAS3`, `csv`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.1.0`](/Users/admin/Public/PyCharm/osdu-schema/E-R/work-product-component/WellboreTrajectory.1.1.0.md)
 * Link to &rarr; [Authoring Schema WellboreTrajectory.1.0.0.json](../../Authoring/work-product-component/WellboreTrajectory.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreTrajectory.1.0.0.json](../../Generated/work-product-component/WellboreTrajectory.1.0.0.json)
 * Link to &rarr; [Example Record WellboreTrajectory.1.0.0.json](../../Examples/work-product-component/WellboreTrajectory.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

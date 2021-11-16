@@ -1,6 +1,6 @@
 import os
 import copy
-from typing import Tuple
+from typing import Tuple, Union
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
@@ -39,6 +39,13 @@ class ReferenceValueRepoScanner(object):
             state = os.path.basename( os.path.dirname(book_path))
             governance = os.path.basename( os.path.dirname(manifest_path))
         return state, governance
+
+    def find_latest_manifest_version(self, entity: str) -> Union[str, None]:
+        start_with = '.'.join(entity.split('.')[:-2])
+        for key in self.manifests.keys():
+            if key.startswith(start_with):
+                return key
+        return None
 
     @staticmethod
     def __load_type_catalog() -> dict:

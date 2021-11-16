@@ -7000,7 +7000,8 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "WellLog.1.1.0"
   },
   "WellLog.1.1.0": {
     "dependencies": [
@@ -7123,7 +7124,8 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "WellLog.1.1.0"
   },
   "WellLogSamplingDomainType.1.0.0": {
     "dependencies": [
@@ -7305,7 +7307,8 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "WellboreMarkerSet.1.1.0"
   },
   "WellboreMarkerSet.1.1.0": {
     "dependencies": [
@@ -7379,7 +7382,8 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "WellboreMarkerSet.1.1.0"
   },
   "WellboreTrajectory.1.0.0": {
     "dependencies": [
@@ -7460,7 +7464,8 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "WellboreTrajectory.1.1.0"
   },
   "WellboreTrajectory.1.1.0": {
     "dependencies": [
@@ -7569,7 +7574,8 @@
         "targetGroup": "master-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "WellboreTrajectory.1.1.0"
   },
   "WellboreTrajectoryType.1.0.0": {
     "dependencies": [
