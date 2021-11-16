@@ -3527,7 +3527,8 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "LogCurveFamily.1.1.0"
   },
   "LogCurveFamily.1.1.0": {
     "dependencies": [
@@ -3565,7 +3566,8 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "LogCurveFamily.1.1.0"
   },
   "LogCurveMainFamily.1.0.0": {
     "dependencies": [
@@ -3611,7 +3613,8 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "LogCurveType.1.1.0"
   },
   "LogCurveType.1.1.0": {
     "dependencies": [
@@ -3656,7 +3659,8 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "LogCurveType.1.1.0"
   },
   "LogType.1.0.0": {
     "dependencies": [
