@@ -781,7 +781,7 @@ class Report(object):
     @staticmethod
     def __links_to_json_schemas(kind: str, entity: str, path: str, md_path: str, lines: list):
         superseded = EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SUPERSEDED_BY)
-        if superseded and superseded in EntityDependencies.ENTITY_DEPENDENCIES:
+        if superseded and superseded != entity and superseded in EntityDependencies.ENTITY_DEPENDENCIES:
             s_md = md_path.replace(entity, superseded)
             s_kd = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND, 'Error')
             lines.append(
