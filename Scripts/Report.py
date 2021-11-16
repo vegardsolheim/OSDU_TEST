@@ -780,6 +780,12 @@ class Report(object):
 
     @staticmethod
     def __links_to_json_schemas(kind: str, entity: str, path: str, md_path: str, lines: list):
+        superseded = EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SUPERSEDED_BY)
+        if superseded and superseded in EntityDependencies.ENTITY_DEPENDENCIES:
+            s_md = md_path.replace(entity, superseded)
+            s_kd = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND, 'Error')
+            lines.append(
+                '* **Superseded by** &rarr; [`{}`]({})'.format(s_kd,  s_md))
         authoring = Report.__get_authoring_schema(path, md_path)
         generated = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
         example_p = Report.__get_example_record_path(path, md_path)

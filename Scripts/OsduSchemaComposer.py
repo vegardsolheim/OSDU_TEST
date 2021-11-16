@@ -6,6 +6,7 @@ import uuid
 import pathlib
 import datetime
 import argparse
+import functools
 from typing import Union, Any
 
 from Scripts.Constants import Constants
@@ -18,6 +19,7 @@ from Scripts.OsduSpellChecker import OsduSpellChecker
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelationships
 from Scripts.VirtualProperties import VirtualProperties
+from Scripts.SemanticVersionComparison import SemanticVersionComparison
 
 
 class OsduSchemaComposer(object):
@@ -320,7 +322,31 @@ class OsduSchemaComposer(object):
             self.entity_dependencies = Utility.load_json(path)  # load all
             for key, value in dependencies.items():
                 self.entity_dependencies[key] = value  # merge freshly processed
+        self.__mark_superseded_types()
         Utility.save_json(self.entity_dependencies, path, sort_keys=True)  # save
+
+    def __mark_superseded_types(self):
+        names = {}
+        for entity in self.entity_dependencies.keys():
+            name = Constants.entity_name_from_entity_version(entity)
+            item = names.get(name, [])
+            item.append(entity)
+            names[name] = item
+        for name, entities in names.items():
+            if len(entities) <= 1:
+                names[name] = []
+            else:
+                incremental_versions = sorted(entities,
+                                              key=functools.cmp_to_key(SemanticVersionComparison.compare))
+                incremental_versions = list(reversed(incremental_versions))
+                names[name] = incremental_versions
+
+        for entity, item in self.entity_dependencies.items():
+            name = Constants.entity_name_from_entity_version(entity)
+            versions = names.get(name, [])
+            if versions:
+                latest = versions[0]
+                item[Constants.SUPERSEDED_BY] = latest
 
     @staticmethod
     def __get_group_from_entity(entity: str):
