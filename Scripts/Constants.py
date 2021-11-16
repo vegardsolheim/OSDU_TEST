@@ -84,6 +84,7 @@ class Constants(object):
     ANY_GROUP = 'any-group-type'
     EMPTY_OBJECT = {'type': 'object'}
     DEPENDENCIES = 'DependenciesAndRelationships.json'
+    SUPERSEDED_BY = 'superseded_by'
     TYPE_MANIFESTS = '{}.Manifests.json'
     REFERENCE_VALUES_FOLDER = ['Generated', 'reference-values']
     DICTIONARY_EXT = '.dictionary'
@@ -429,8 +430,5 @@ class Constants(object):
 
     @staticmethod
     def entity_name_from_entity_version(entity_version: str) -> str:
-        result = entity_version
         parts = entity_version.split('.')
-        if len(parts) > 3:
-            result = '.'.join(parts[:-3])
-        return result
+        return '.'.join(parts[:-3]) if len(parts) > 3 else entity_version
