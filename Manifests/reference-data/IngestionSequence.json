@@ -200,11 +200,6 @@
     "FileName": "Manifests/reference-data/LOCAL/LogCurveBusinessValue.1.0.0.json"
   },
   {
-    "kind": "reference-data--LogCurveFamily:1.0.0",
-    "Key": "LogCurveFamily.1.0.0",
-    "FileName": "Missing"
-  },
-  {
     "kind": "reference-data--LogCurveFamily:1.1.0",
     "Key": "LogCurveFamily.1.1.0",
     "FileName": "Manifests/reference-data/LOCAL/LogCurveFamily.1.1.0.json"
@@ -213,11 +208,6 @@
     "kind": "reference-data--LogCurveMainFamily:1.0.0",
     "Key": "LogCurveMainFamily.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/LogCurveMainFamily.1.0.0.json"
-  },
-  {
-    "kind": "reference-data--LogCurveType:1.0.0",
-    "Key": "LogCurveType.1.0.0",
-    "FileName": "Missing"
   },
   {
     "kind": "reference-data--LogCurveType:1.1.0",
