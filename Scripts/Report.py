@@ -19,6 +19,7 @@ from Scripts.VirtualProperties import VirtualProperties
 from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
 from Scripts.ProposalInventory import ProposalInventory
+from Scripts.MigrationGuideInventory import MigrationGuideInventory
 
 
 class Report(object):
@@ -780,12 +781,8 @@ class Report(object):
 
     @staticmethod
     def __links_to_json_schemas(kind: str, entity: str, path: str, md_path: str, lines: list):
-        superseded = EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SUPERSEDED_BY)
-        if superseded and superseded != entity and superseded in EntityDependencies.ENTITY_DEPENDENCIES:
-            s_md = md_path.replace(entity, superseded)
-            s_kd = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND, 'Error')
-            lines.append(
-                '* **Superseded by** &rarr; [`{}`]({})'.format(s_kd,  s_md))
+        Report.__add_superseded_note(entity, md_path, lines)
+        Report.__add_migration_note(kind, md_path, lines)
         authoring = Report.__get_authoring_schema(path, md_path)
         generated = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
         example_p = Report.__get_example_record_path(path, md_path)
@@ -799,6 +796,24 @@ class Report(object):
                                                                                            example_p))
         wex = WorkedExamples.get_worked_examples(kind, md_path)
         lines.extend(wex)
+
+    @staticmethod
+    def __add_migration_note(kind, md_path, lines):
+        what, migration_guide = MigrationGuideInventory.get_migration_guide(kind, md_path)
+        if what and migration_guide:
+            rel_g_md = pathlib.Path(os.path.relpath(migration_guide, os.path.dirname(md_path))).as_posix()
+            lines.append(
+                '* **Migration Guide** {} [`{}`]({})'.format(what, kind, rel_g_md))
+
+    @staticmethod
+    def __add_superseded_note(entity, md_path, lines):
+        superseded = EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SUPERSEDED_BY)
+        if superseded and superseded != entity and superseded in EntityDependencies.ENTITY_DEPENDENCIES:
+            s_md = md_path.replace(entity, superseded)
+            rel_s_md = pathlib.Path(os.path.relpath(s_md, os.path.dirname(md_path))).as_posix()
+            s_kd = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND, 'Error')
+            lines.append(
+                '* **Superseded by** &rarr; [`{}`]({})'.format(s_kd, rel_s_md))
 
     def __find_relations_by_cumulative(self, cumulative):
         dependencies = []

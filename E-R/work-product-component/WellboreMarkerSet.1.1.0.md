@@ -8,6 +8,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `RESQML`, `csv`
+* **Migration Guide** to schema kind [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../../Guides/MigrationGuides/M09/WellboreMarkerSet.1.0.0.md)
 * Link to &rarr; [Proposal workbook WellboreMarkerSet.1.1.0.xlsx](../../Proposals/work-product-component/WellboreMarkerSet.1.1.0.xlsx)
 * Link to &rarr; [Authoring Schema WellboreMarkerSet.1.1.0.json](../../Authoring/work-product-component/WellboreMarkerSet.1.1.0.json)
 * Link to &rarr; [Generated Schema WellboreMarkerSet.1.1.0.json](../../Generated/work-product-component/WellboreMarkerSet.1.1.0.json)
