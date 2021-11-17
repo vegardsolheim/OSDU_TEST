@@ -386,6 +386,7 @@ class "WellActivityProgram" <<master-data>>
    "EvaluationPlan" *-- "1" "AbstractMaster" : "allOf"
    "EvaluationPlan" *-- "1" "AbstractProject" : "allOf"
    "EvaluationPlan" --> "*" "HoleSection" : "ReservoirEvaluations[].HoleSectionID"
+   "EvaluationPlan" --> "1" "Wellbore" : "WellboreID"
    "WellActivityProgram" --> "*" "WellboreArchitecture" : "Phases[].WellboreArchitectureID"
    class "WellBarrierElementTest" <<master-data>>
    "WellActivityProgram" --> "*" "WellBarrierElementTest" : "Phases[].WellBarrierElementTestID"

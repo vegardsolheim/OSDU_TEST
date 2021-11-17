@@ -2991,6 +2991,13 @@
         "targetEntity": "HoleSection",
         "targetGroup": "master-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ]
   },
