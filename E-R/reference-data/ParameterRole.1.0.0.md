@@ -119,10 +119,10 @@ Reference value type describing how an activity  parameter was used by an activi
 
 # ParameterRole.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [AbstractActivityParameter.1.0.0](../abstract/AbstractActivityParameter.1.0.0.md) | ParameterRoleID | one |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractActivityParameter.1.0.0](../abstract/AbstractActivityParameter.1.0.0.md) | ParameterRoleID | one |  |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

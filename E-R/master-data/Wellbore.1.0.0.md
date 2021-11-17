@@ -216,21 +216,21 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 
 # Wellbore.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
-| Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | WellboreID | one |
-| Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | OffsetWellboreIDs[] | many (as array) |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
-| Referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | ParentWellboreID | one |
-| Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | ParentWellboreID | one |
-| Referred to by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | ParentWellboreID | one |
-| Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | WellboreID | one |
-| Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | WellboreID | one |
-| Referred to by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | WellboreID | one |
-| Referred to by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | WellboreID | one |
-| Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | WellboreID | one |
-| Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | WellboreID | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | OffsetWellboreIDs[] | many (as array) |  |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | ParentWellboreID | one |  |
+| Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | ParentWellboreID | one |  |
+| Referred to by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | ParentWellboreID | one |  |
+| Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | WellboreID | one |  |
+| Referred to by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | WellboreID | one |  |
+| Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | WellboreID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
