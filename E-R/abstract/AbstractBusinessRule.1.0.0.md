@@ -27,9 +27,9 @@ The business rule is a collection of one or more data rule sets with their run s
 
 # AbstractBusinessRule.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | BusinessRules | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | BusinessRules | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
