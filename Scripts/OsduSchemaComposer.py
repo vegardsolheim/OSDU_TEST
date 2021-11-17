@@ -408,7 +408,7 @@ class OsduSchemaComposer(object):
                 element[Constants.ENTITY_TYPE_LABEL] = side_car_type
             self.side_car_targets = [element]
 
-    def __process(self, raw, my_dependencies, my_relations, root='root', array=False):
+    def __process(self, raw, my_dependencies, my_relations, root='root', array=False, is_deprecated=False):
         cardinality = '1'
         if array:
             cardinality = Constants.CARDINALITY_MANY
@@ -416,7 +416,7 @@ class OsduSchemaComposer(object):
                 root += '[]'
         if isinstance(raw, dict):
             if Constants.D_REF in raw:
-                self.__process_d_ref(cardinality, my_dependencies, my_relations, raw, root)
+                self.__process_d_ref(cardinality, my_dependencies, my_relations, raw, root, is_deprecated)
             elif self.__is_relationship_pattern(raw) and root != Constants.SYS_ID:
                 # This reports relationships without ID or IDs
                 # if not (root.endswith('ID') or root.endswith('IDs')):
@@ -424,10 +424,11 @@ class OsduSchemaComposer(object):
                 #         'Warning: Non OSDU standard, property should end with ID: {}'.format(root))
                 self.__process_pattern(cardinality, my_relations, raw, root)
             else:
-                self.__process_items_and_properties(array, my_dependencies, my_relations, raw, root)
+                self.__process_items_and_properties(array, my_dependencies, my_relations, raw, root, is_deprecated)
         elif isinstance(raw, list):
             for item in raw:
-                self.__process(item, my_dependencies, my_relations, root, array=array and root == 'oneOf')
+                self.__process(item, my_dependencies, my_relations, root, array=array and root == 'oneOf',
+                               is_deprecated=is_deprecated)
 
     @staticmethod
     def __is_relationship_pattern(raw):
@@ -438,17 +439,18 @@ class OsduSchemaComposer(object):
                 is_relationship = True
         return is_relationship
 
-    def __process_items_and_properties(self, array, my_dependencies, my_relations, raw, root):
+    def __process_items_and_properties(self, array, my_dependencies, my_relations, raw, root, is_deprecated=False):
+        is_deprecated = is_deprecated or raw.get(Constants.DESCRIPTION, '').startswith(Constants.DEPRECATED)
         for key, value in raw.items():
             if array and key in [Constants.ITEMS,
-                                 Constants.PROPERTIES]:  # not interesting sub-structure (JSON schema artefact)
+                                 Constants.PROPERTIES]:  # not interested in sub-structure (JSON schema artefact)
                 k = root
             elif array and key == 'oneOf' or not array:
                 k = key
             else:
                 k = '{}.{}'.format(root, key)  # keep the context
             self.__process(value, my_dependencies, my_relations, k,
-                           array or self.__is_array(value) or key == Constants.ITEMS)
+                           array or self.__is_array(value) or key == Constants.ITEMS, is_deprecated)
 
     def __process_pattern(self, cardinality, my_relations, raw, root):
         typ = raw.get(Constants.TYPE)
@@ -480,7 +482,7 @@ class OsduSchemaComposer(object):
                         sc.get(Constants.ENTITY_TYPE_LABEL, '') == entity:
                     r[Constants.X_SIDE_CAR] = True
 
-    def __process_d_ref(self, cardinality, my_dependencies, my_relations, raw, root):
+    def __process_d_ref(self, cardinality, my_dependencies, my_relations, raw, root, is_deprecated=False):
         value = raw[Constants.D_REF]
         if not value.startswith('#/definitions/'):  # ignore internal references
             parts = value.split('/')
@@ -491,9 +493,11 @@ class OsduSchemaComposer(object):
                     my_dependencies.append(entity)
                     self.__update_inherited_from(entity)
                 name = root
-                my_relations.append(
-                    {'name': name, 'targetGroup': group, 'targetEntity': entity, Constants.TYPE: 'composition',
-                     'cardinality': cardinality})
+                relation = {'name': name, 'targetGroup': group, 'targetEntity': entity, Constants.TYPE: 'composition',
+                            'cardinality': cardinality}
+                if is_deprecated:
+                    relation['isDeprecated'] = True
+                my_relations.append(relation)
             else:
                 Logger.error_abort('Error: incorrect schema inclusion reference format: {}.'.format(value))
 

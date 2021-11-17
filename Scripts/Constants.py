@@ -124,6 +124,7 @@ class Constants(object):
     DUMMY_DATA_BLOCK = {TYPE: OBJECT,
                         DESCRIPTION: "The data block containing the kind-specific payload. The actual schema "
                                      "is defined by the 'kind', resolvable via the Schema Service."}
+    DEPRECATED = 'DEPRECATED'
     # Manifest constants
     LEGAL_TAGS = ['{{LEGAL_TAG}}']
     OTHER_RELEVANT_COUNTRIES = [
