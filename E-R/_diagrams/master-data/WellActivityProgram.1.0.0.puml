@@ -194,12 +194,8 @@ class "WellActivityProgram" <<master-data>>
    class "CollectionPurpose" <<reference-data>>
    "PersistedCollection" --> "1" "CollectionPurpose" : "PurposeID"
    "PersistedCollection" --> "1" "PersistedCollection" : "ParentCollectionID"
-   class "ActivityPlan" <<master-data>>
-   "WellActivityProgram" --> "*" "ActivityPlan" : "Phases[].WellActivityPlanID"
-   "ActivityPlan" *-- "1" "AbstractMaster" : "allOf"
-   "ActivityPlan" *-- "1" "AbstractProject" : "allOf"
    class "Wellbore" <<master-data>>
-   "ActivityPlan" --> "1" "Wellbore" : "WellboreID"
+   "Risk" --> "1" "Wellbore" : "WellboreID"
    "Wellbore" *-- "1" "AbstractMaster" : "allOf"
    "Wellbore" *-- "1" "AbstractFacility" : "allOf"
    class "Well" <<master-data>>
@@ -235,6 +231,11 @@ class "WellActivityProgram" <<master-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   class "ActivityPlan" <<master-data>>
+   "WellActivityProgram" --> "*" "ActivityPlan" : "Phases[].WellActivityPlanID"
+   "ActivityPlan" *-- "1" "AbstractMaster" : "allOf"
+   "ActivityPlan" *-- "1" "AbstractProject" : "allOf"
+   "ActivityPlan" --> "1" "Wellbore" : "WellboreID"
    class "ActivityCode" <<reference-data>>
    "ActivityPlan" --> "*" "ActivityCode" : "WellPlanningActivities[].ActivityCodeID"
    class "PPFGCurveProbability" <<reference-data>>

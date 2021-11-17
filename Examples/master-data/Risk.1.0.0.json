@@ -234,6 +234,7 @@
     "NetProbability": 12345.6,
     "NetRiskScore": 12345.6,
     "RelatedRiskSetID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "RiskStartDepth": 12345.6,
     "RiskEndDepth": 12345.6,
     "ExtensionProperties": {}

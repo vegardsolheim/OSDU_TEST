@@ -303,6 +303,7 @@ class "WellBarrierElementTest" <<master-data>>
    class "CollectionPurpose" <<reference-data>>
    "PersistedCollection" --> "1" "CollectionPurpose" : "PurposeID"
    "PersistedCollection" --> "1" "PersistedCollection" : "ParentCollectionID"
+   "Risk" --> "1" "Wellbore" : "WellboreID"
    class "ActivityPlan" <<master-data>>
    "WellActivityProgram" --> "*" "ActivityPlan" : "Phases[].WellActivityPlanID"
    "ActivityPlan" *-- "1" "AbstractMaster" : "allOf"

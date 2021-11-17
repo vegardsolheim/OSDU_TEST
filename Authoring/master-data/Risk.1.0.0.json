@@ -288,22 +288,27 @@
           "description": "Identifier of the Related Risks collection",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PersistedCollection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore ID",
+          "description": "Identifier of the planned Wellbore",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
         "RiskStartDepth": {
           "type": "number",
           "title": "Risk Start Depth",
-          "description": "start depth of the risk interval. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
+          "description": "start depth of the risk interval. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement) via WellboreID. If this is populated, then WellboreID is required.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "RiskEndDepth": {
           "type": "number",
           "title": "Risk End Depth",
-          "description": "end depth of the risk interval. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)",
+          "description": "end depth of the risk interval. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement) via WellboreID. If this is populated, then WellboreID is required.",
           "x-osdu-frame-of-reference": "UOM:length"
         }
       },
       "required": [
-        "RiskStartDepth",
-        "RiskEndDepth"
+        "WellboreID"
       ]
     }
   ]
