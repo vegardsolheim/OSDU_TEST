@@ -1,8 +1,11 @@
 # Migration Guides
+
 This section presents schema migration guides per OSDU milestone release.
+
 * [Milestone 7](M07/README.md)
 * [Milestone 9](M09/README.md)
 * [Milestone 10](M10/README.md)
 
 # Links
-* [Back to Table of Contents](../README.md)
+
+* [Back to Guides](../README.md)
