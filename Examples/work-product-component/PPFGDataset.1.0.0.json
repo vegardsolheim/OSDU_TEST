@@ -254,10 +254,10 @@
     ],
     "SubmitterName": "Example SubmitterName",
     "BusinessActivities": [
-      "Example Business Activity"
+      "Example BusinessActivities"
     ],
     "AuthorIDs": [
-      "Example Author ID"
+      "Example AuthorIDs"
     ],
     "LineageAssertions": [
       {
