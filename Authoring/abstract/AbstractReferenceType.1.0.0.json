@@ -5,16 +5,6 @@
   "title": "AbstractReferenceType",
   "description": "Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types",
   "type": "object",
-  "x-osdu-virtual-properties": {
-    "data.VirtualProperties.DefaultName": {
-      "type": "string",
-      "priority": [
-        {
-          "path": "data.Name"
-        }
-      ]
-    }
-  },
   "properties": {
     "Name": {
       "type": "string",
