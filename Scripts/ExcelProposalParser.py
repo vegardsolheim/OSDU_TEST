@@ -439,6 +439,7 @@ class ProposalRecord(object):
     def __init__(self, prp: dict, inclusion_validator, spell: OsduSpellChecker, context: str):
         self.spell = spell
         self.default = None
+        self.natural_key = None
         self.inclusion_validator = inclusion_validator
         self.prp = prp
         self.title = self.__set_string(ProposalConstants.HDR_PRP_TIT)
@@ -462,6 +463,7 @@ class ProposalRecord(object):
         self.referenced_obj_version = self.__set_version_number(ProposalConstants.HDR_PRP_ROV)
         self.referenced_obj_group_type = self.__set_string(ProposalConstants.HDR_PRP_GRP)
         self.constant = self.__set_string(ProposalConstants.HDR_PRP_CON)
+        self.__decode_constant()
         self.is_derived = self.__set_string(ProposalConstants.HDR_PRP_DRV)
         self.format = self.__set_string(ProposalConstants.HDR_PRP_FMT)
         self.indexer_hint = self.__set_string(ProposalConstants.HDR_PRP_IDX, Constants.INDEXER_DEFAULT_HINT)
@@ -493,8 +495,16 @@ class ProposalRecord(object):
                         self.example = js
             except json.JSONDecodeError:
                 pass
-            except Exception:
-                pass
+
+    def __decode_constant(self):
+        if self.constant is not None and isinstance(self.constant, str):
+            try:
+                js = json.loads(self.constant)
+                if isinstance(js, dict):
+                    self.natural_key = js.get(Constants.X_NATURAL_KEY)
+                    self.constant = js.get(Constants.CONST)
+            except json.JSONDecodeError:
+                pass  # it was not a json, leave it
 
     def __check_spelling(self):
         errors = self.spell.check_text(self.name)
@@ -632,6 +642,8 @@ class ProposalRecord(object):
                 pass
         if self.frame_of_reference:
             prp_dict[Constants.OSDU_FOR_TAG] = self.frame_of_reference
+        if self.natural_key is not None:
+            prp_dict[Constants.X_NATURAL_KEY] = self.natural_key
         if self.attribution_authority:
             prp_dict[Constants.OSDU_ATTRIBUTION_AUTHORITY] = self.attribution_authority
         if self.attribution_publication:
