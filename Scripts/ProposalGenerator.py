@@ -122,7 +122,8 @@ class ProposalGenerator(object):
         self.workbook = OsduProposalTemplate(wb_path)
         self.entity_prp = self.__extract_entity_properties()
         self.__setup_main_sheet()
-        self.workbook.add_virtual_properties_sheet(self.virtual_properties)
+        if self.folder != Constants.ABSTRACT:
+            self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         self.workbook.save()
 
     def __scan_properties(self, ws: WS, schema=None, start_idx=0):
@@ -185,9 +186,8 @@ class ProposalGenerator(object):
             result[Pgc.REC_ACT] = 'No change'  # this is default
             self.__set_flags(name, required, prp, result)
             self.__set_attribution_and_standard(prp, result)
-            if Constants.CONST in prp:
-                self.__make_constant(prp, result)
-            else:
+            is_const = self.__make_constant(prp, result)
+            if not is_const:
                 t = ''
                 if Constants.D_REF in prp or Constants.ALL_OF in prp:
                     t = Constants.OBJECT  # default for $ref is object
@@ -356,8 +356,10 @@ class ProposalGenerator(object):
         result[Pgc.REC_ROV] = '1.0.0'
 
     @staticmethod
-    def __make_constant(prp: dict, result: dict):
-        constant = prp[Constants.CONST]
+    def __make_constant(prp: dict, result: dict) -> bool:
+        constant = prp.get(Constants.CONST)
+        is_const = constant is not None
+        natural_key = prp.get(Constants.X_NATURAL_KEY)
         if isinstance(constant, str):
             t = 'string'
         elif isinstance(constant, int):
@@ -366,9 +368,16 @@ class ProposalGenerator(object):
             t = 'number'
         else:
             t = ''
-        result[Pgc.REC_TYP] = t
-        result[Pgc.REC_DSC] = prp.get(Constants.DESCRIPTION, '')
-        result[Pgc.REC_CON] = constant
+        if is_const:
+            result[Pgc.REC_TYP] = t
+            result[Pgc.REC_DSC] = prp.get(Constants.DESCRIPTION, '')
+            if natural_key is not None:
+                result[Pgc.REC_CON] = json.dumps({Constants.CONST: constant, Constants.X_NATURAL_KEY: natural_key})
+            else:
+                result[Pgc.REC_CON] = constant
+        elif natural_key is not None:
+            result[Pgc.REC_CON] = json.dumps({Constants.X_NATURAL_KEY: natural_key})
+        return is_const
 
     def __create_workbook_path_and_check(self, source: str) -> str:
         source = self.__adjust_sem_version_number_in_path(source)

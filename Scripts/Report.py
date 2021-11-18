@@ -74,7 +74,8 @@ class Report(object):
         self.current_structure = entity
         self.kind = schema.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:None:0.0.0')
         cumulative_name = ' '
-        self.spatial_priority = VirtualProperties.get_default_priority_from_schema(schema, Constants.VIRTUAL_DEFAULT_LOCATION)
+        self.spatial_priority = VirtualProperties.get_default_priority_from_schema(schema,
+                                                                                   Constants.VIRTUAL_DEFAULT_LOCATION)
         self.name_priority = VirtualProperties.get_default_priority_from_schema(schema, Constants.VIRTUAL_DEFAULT_NAME)
         self.spatial_priority_actual = {}
         self.definitions = schema.get('definitions')
@@ -217,7 +218,7 @@ class Report(object):
         return (
             ' System'
             if schema.get(Constants.PROPERTIES, {}).get(Constants.SYS_ID)
-            is not None
+               is not None
             else ""
         )
 
@@ -304,6 +305,8 @@ class Report(object):
         target_group = dependency.get('targetGroup', '')
         cardinality = dependency.get('cardinality', '')
         name = dependency.get('name', '')
+        is_deprecated = dependency.get('isDeprecated', False)
+        notes = ['Deprecated'] if is_deprecated else []
         how = None
         if entity_version == target:
             how = 'Included by'
@@ -312,16 +315,19 @@ class Report(object):
                 how = 'Side-Car extension'
             else:
                 how = 'Referred to by'
+                if target == Constants.ANY_OBJECT:
+                    notes.append('Untyped relationship')
         md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(other_entity)
         if how is not None and md_file is not None:
             rel_path = pathlib.Path(Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix()
             what = 'many (as array)' if cardinality == '*' else 'one'
-            lines.append('| {} | [{}]({}) | {} | {} |'.format(how, other_entity, rel_path, name, what))
+            lines.append('| {} | [{}]({}) | {} | {} | {} |'.format(how, other_entity, rel_path, name, what,
+                                                                   '; '.join(notes)))
 
     def __usage_table_header(self, lines: list):
         self.__back_to_overview(lines)
         lines.append('\n# {} Usage\n'.format(self.entity))
-        headers = ['Usage Kind', 'Target Entity', 'Target Property', 'Cardinality']
+        headers = ['Usage Kind', 'Target Entity', 'Target Property', 'Cardinality', 'Note']
         Report.__add_table_header(lines, headers)
 
     def __should_be_suppressed(self, candidate: str) -> bool:
@@ -404,7 +410,7 @@ class Report(object):
 
     def __watch_deprecation(self, cumulative_name, schema):
         description = schema.get(Constants.DESCRIPTION, '')
-        if 'DEPRECATED' in description or 'DEPRECATED' in '; '.join(self.description_in_context):
+        if Constants.DEPRECATED in description or Constants.DEPRECATED in '; '.join(self.description_in_context):
             self.is_deprecated = cumulative_name
             self.is_deprecated_prefix = cumulative_name
         self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix)

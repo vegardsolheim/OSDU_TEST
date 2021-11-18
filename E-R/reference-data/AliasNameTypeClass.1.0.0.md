@@ -104,10 +104,10 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 
 # AliasNameTypeClass.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [AliasNameType.1.0.0](AliasNameType.1.0.0.md) | AliasNameTypeClassID | one |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AliasNameType.1.0.0](AliasNameType.1.0.0.md) | AliasNameTypeClassID | one |  |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
