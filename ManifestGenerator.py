@@ -25,6 +25,7 @@ class Constants(object):
     PUBLISHED = 'Published'
     MANIFESTS = 'Manifests'
     RESOURCES = 'Resources'
+    COMPARE_TO_AREA = 'CompareToArea'
     ROOT = os.path.abspath(os.path.dirname(__file__))
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'  # the schema version of the Manifest
     REFERENCE_DATA = 'ReferenceData'
@@ -176,7 +177,7 @@ class ReferenceValueTypeDependencies(object):
                             Constants.DEPENDENCIES + Constants.JSON)
         self.__dependencies = Constants.load_json(path)
         self.__merged_manifests = self.__dependencies.get('MergedManifests', {})
-        self.__ingestion_sequence = self.__dependencies.get('IngestionSequence', [])
+        self.__ingestion_sequence = self.__dependencies.get(Constants.INGESTION, [])
         self.__manifests_to_be_ordered = self.__dependencies.get(Constants.TO_ORDER, [])
         self.merged_manifests = {}
         for value in self.__merged_manifests.values():
@@ -636,6 +637,8 @@ class ManifestGenerator(object):
                             default=None)
         parser.add_argument('-no_manifests', help='Do not generate manifests, just update the README.md',
                             action='store_true', default=False)
+        parser.add_argument('-no_integrity_tests', help='Do not run the referential integrity tests',
+                            action='store_true', default=False)
         arguments = parser.parse_args()
         self.to_process = arguments.r
         if arguments.r is not None and isinstance(arguments.r, str):
@@ -655,7 +658,8 @@ class ManifestGenerator(object):
         self.ingestion_seq_path = os.path.join(Constants.ROOT, Constants.MANIFESTS, Constants.REF_DATA,
                                                Constants.INGESTION + Constants.JSON)
         self.sequence_look_up = self.__create_ingestion_sequence()
-        IntegrityTest(self.ingestion_seq_path)
+        if not arguments.no_integrity_tests:
+            IntegrityTest(self.ingestion_seq_path)
         self.report()
         if self.scanner.untracked_or_uncommitted:
             warn = 'Warning: one or more reference value workbooks contain uncommitted changes.\n' \
@@ -999,7 +1003,7 @@ class ManifestGenerator(object):
     @staticmethod
     def __find_manifest(search: str) -> list:
         found = []
-        path = os.path.dirname(os.path.abspath(__file__))
+        path = os.path.join(Constants.ROOT, Constants.MANIFESTS)
         search_for = os.path.basename(search)
         search_for = search_for.rsplit(ManifestGenerator.XLSX_EXTENSION, 1)[0] + Constants.JSON
         for root, dirs, files in os.walk(path):
@@ -1100,9 +1104,10 @@ class ManifestGenerator(object):
         look_up = {}
         for i, key in enumerate(self.dependencies.ingestion_sequence()):
             kind = self.scanner.json_manifests.file_name_to_kind(key)
-            fn = self.scanner.json_manifests.all.get(key, 'Missing')
-            result.append({Constants.SYS_KIND: kind, 'Key': key, 'FileName': fn})
-            look_up[key] = i
+            fn = self.scanner.json_manifests.all.get(key)
+            if fn:
+                result.append({Constants.SYS_KIND: kind, 'Key': key, 'FileName': fn})
+                look_up[key] = i
         Constants.save_json(self.ingestion_seq_path, result)
         return look_up
 

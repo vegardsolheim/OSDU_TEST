@@ -85,11 +85,6 @@
     "FileName": "Manifests/reference-data/OPEN/UnitOfMeasure.1.0.0.json"
   },
   {
-    "kind": "reference-data--UnitOfMeasureConfiguration:1.0.0",
-    "Key": "UnitOfMeasureConfiguration.1.0.0",
-    "FileName": "Missing"
-  },
-  {
     "kind": "CRS_CT",
     "Key": "CRS_CT",
     "FileName": "Manifests/reference-data/LOCAL/CRS_CT.json"

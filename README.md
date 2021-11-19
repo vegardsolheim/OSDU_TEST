@@ -82,11 +82,13 @@ Given Authoring and Published workbooks, create reference value load
 manifests.
 
 optional arguments:
-  -h, --help     show this help message and exit
-  -r R           The reference value type name to parse the workbook(s) and
-                 generate the manifest(s) for (comma-separated filenames
-                 without extension); no argument: generate all manifests.
-  -no_manifests  Do not generate manifests, just update the README.md
+  -h, --help           show this help message and exit
+  -r R                 The reference value type name to parse the workbook(s)
+                       and generate the manifest(s) for (comma-separated
+                       filenames without extension); no argument: generate all
+                       manifests.
+  -no_manifests        Do not generate manifests, just update the README.md
+  -no_integrity_tests  Do not run the referential integrity tests
 ```
 
 Typically, the `ManifestGenerator` is executed at least twice in the editing process:
