@@ -3,9 +3,10 @@
 
 [[_TOC_]]
 
-# AbstractProject [Status: Pending]
+# AbstractProject [Status: Accepted]
 A Project is a business activity that consumes financial and human resources and produces (digital) work products.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractProject:1.0.0`
+* **Migration Guide** to schema kind [`osdu:wks:AbstractProject:1.0.0`](../../Guides/MigrationGuides/M10/AbstractProject.1.0.0.md)
 * Link to &rarr; [Proposal workbook AbstractProject.1.0.0.xlsx](../../Proposals/abstract/AbstractProject.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractProject.1.0.0.json](../../Authoring/abstract/AbstractProject.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractProject.1.0.0.json](../../Generated/abstract/AbstractProject.1.0.0.json)

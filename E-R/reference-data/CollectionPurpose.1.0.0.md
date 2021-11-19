@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# CollectionPurpose [Status: Pending]
+# CollectionPurpose [Status: Accepted]
 A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CollectionPurpose:1.0.0`
 * Governance Authorities: OSDU
