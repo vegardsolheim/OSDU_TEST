@@ -211,11 +211,11 @@ Geological description for the type of lithology
 
 # LithologyType.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
-| Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | GeologyIntervals[].LithologyTypeID | many (as array) |
-| Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | GeologyIntervals[].LithologyTypeIDs[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | GeologyIntervals[].LithologyTypeID | many (as array) |  |
+| Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | GeologyIntervals[].LithologyTypeIDs[] | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

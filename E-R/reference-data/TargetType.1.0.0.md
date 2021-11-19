@@ -114,10 +114,10 @@ Target Category such as geological target or driller target
 
 # TargetType.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [GeometricTargetSet.1.0.0](../master-data/GeometricTargetSet.1.0.0.md) | Targets[].Type | many (as array) |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [GeometricTargetSet.1.0.0](../master-data/GeometricTargetSet.1.0.0.md) | Targets[].Type | many (as array) |  |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

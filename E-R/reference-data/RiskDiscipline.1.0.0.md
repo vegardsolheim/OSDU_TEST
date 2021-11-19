@@ -121,10 +121,10 @@ Organisational unit accountable for maintaining appropriate focus on a risk and 
 
 # RiskDiscipline.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
-| Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RiskDisciplineID | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RiskDisciplineID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

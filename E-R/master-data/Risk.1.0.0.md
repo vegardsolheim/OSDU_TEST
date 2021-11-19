@@ -177,13 +177,13 @@ Possible risk potentially encountered during the run of a drilling program or a 
 
 # Risk.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [ActivityPlan.1.0.0](ActivityPlan.1.0.0.md) | WellPlanningActivities[].RiskIDs[] | many (as array) |
-| Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
-| Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | RiskIDs[] | many (as array) |
-| Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].RiskIDs[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [ActivityPlan.1.0.0](ActivityPlan.1.0.0.md) | WellPlanningActivities[].RiskIDs[] | many (as array) |  |
+| Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | RiskIDs[] | many (as array) |  |
+| Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].RiskIDs[] | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
