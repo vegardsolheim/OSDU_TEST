@@ -171,3 +171,13 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
       under the `x-osdu-virtual-properties` tag.
    3. An overview report about the VirtualProperties has been provided in 
       [VirtualPropertiesReport.md](VirtualPropertiesReport.md).
+3. **Indexing Hint Changes**<br>
+   The following schema fragments were changed such that queries into arrays of objects frequently used return more 
+   scoped responses. This causes a massive re-indexing of existing records since virtually all storable osdu kinds 
+   include the following fragments - see more details in the following Migration Guides:
+   1. [`osdu:wks:AbstractFacility:1.0.0`](../Guides/MigrationGuides/M10/AbstractFacility.1.0.0.md)
+   2. [`osdu:wks:AbstractMaster:1.0.0`](../Guides/MigrationGuides/M10/AbstractMaster.1.0.0.md)
+   3. [`osdu:wks:AbstractProject:1.0.0`](../Guides/MigrationGuides/M10/AbstractProject.1.0.0.md)
+   4. [`osdu:wks:AbstractReferenceType:1.0.0`](../Guides/MigrationGuides/M10/AbstractReferenceType.1.0.0.md)
+   5. [`osdu:wks:AbstractWorkProductComponent:1.0.0`](../Guides/MigrationGuides/M10/AbstractWorkProductComponent.1.0.0.md)
+
