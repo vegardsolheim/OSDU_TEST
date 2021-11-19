@@ -19,6 +19,7 @@ from Scripts.VirtualProperties import VirtualProperties
 from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
 from Scripts.ProposalInventory import ProposalInventory
+from Scripts.MigrationGuideInventory import MigrationGuideInventory
 
 
 class Report(object):
@@ -73,7 +74,8 @@ class Report(object):
         self.current_structure = entity
         self.kind = schema.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:None:0.0.0')
         cumulative_name = ' '
-        self.spatial_priority = VirtualProperties.get_default_priority_from_schema(schema, Constants.VIRTUAL_DEFAULT_LOCATION)
+        self.spatial_priority = VirtualProperties.get_default_priority_from_schema(schema,
+                                                                                   Constants.VIRTUAL_DEFAULT_LOCATION)
         self.name_priority = VirtualProperties.get_default_priority_from_schema(schema, Constants.VIRTUAL_DEFAULT_NAME)
         self.spatial_priority_actual = {}
         self.definitions = schema.get('definitions')
@@ -216,7 +218,7 @@ class Report(object):
         return (
             ' System'
             if schema.get(Constants.PROPERTIES, {}).get(Constants.SYS_ID)
-            is not None
+               is not None
             else ""
         )
 
@@ -303,6 +305,8 @@ class Report(object):
         target_group = dependency.get('targetGroup', '')
         cardinality = dependency.get('cardinality', '')
         name = dependency.get('name', '')
+        is_deprecated = dependency.get('isDeprecated', False)
+        notes = ['Deprecated'] if is_deprecated else []
         how = None
         if entity_version == target:
             how = 'Included by'
@@ -311,16 +315,19 @@ class Report(object):
                 how = 'Side-Car extension'
             else:
                 how = 'Referred to by'
+                if target == Constants.ANY_OBJECT:
+                    notes.append('Untyped relationship')
         md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(other_entity)
         if how is not None and md_file is not None:
             rel_path = pathlib.Path(Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix()
             what = 'many (as array)' if cardinality == '*' else 'one'
-            lines.append('| {} | [{}]({}) | {} | {} |'.format(how, other_entity, rel_path, name, what))
+            lines.append('| {} | [{}]({}) | {} | {} | {} |'.format(how, other_entity, rel_path, name, what,
+                                                                   '; '.join(notes)))
 
     def __usage_table_header(self, lines: list):
         self.__back_to_overview(lines)
         lines.append('\n# {} Usage\n'.format(self.entity))
-        headers = ['Usage Kind', 'Target Entity', 'Target Property', 'Cardinality']
+        headers = ['Usage Kind', 'Target Entity', 'Target Property', 'Cardinality', 'Note']
         Report.__add_table_header(lines, headers)
 
     def __should_be_suppressed(self, candidate: str) -> bool:
@@ -403,7 +410,7 @@ class Report(object):
 
     def __watch_deprecation(self, cumulative_name, schema):
         description = schema.get(Constants.DESCRIPTION, '')
-        if 'DEPRECATED' in description or 'DEPRECATED' in '; '.join(self.description_in_context):
+        if Constants.DEPRECATED in description or Constants.DEPRECATED in '; '.join(self.description_in_context):
             self.is_deprecated = cumulative_name
             self.is_deprecated_prefix = cumulative_name
         self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix)
@@ -780,6 +787,8 @@ class Report(object):
 
     @staticmethod
     def __links_to_json_schemas(kind: str, entity: str, path: str, md_path: str, lines: list):
+        Report.__add_superseded_note(entity, md_path, lines)
+        Report.__add_migration_note(kind, md_path, lines)
         authoring = Report.__get_authoring_schema(path, md_path)
         generated = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
         example_p = Report.__get_example_record_path(path, md_path)
@@ -793,6 +802,24 @@ class Report(object):
                                                                                            example_p))
         wex = WorkedExamples.get_worked_examples(kind, md_path)
         lines.extend(wex)
+
+    @staticmethod
+    def __add_migration_note(kind, md_path, lines):
+        what, migration_guide = MigrationGuideInventory.get_migration_guide(kind, md_path)
+        if what and migration_guide:
+            rel_g_md = pathlib.Path(os.path.relpath(migration_guide, os.path.dirname(md_path))).as_posix()
+            lines.append(
+                '* **Migration Guide** {} [`{}`]({})'.format(what, kind, rel_g_md))
+
+    @staticmethod
+    def __add_superseded_note(entity, md_path, lines):
+        superseded = EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SUPERSEDED_BY)
+        if superseded and superseded != entity and superseded in EntityDependencies.ENTITY_DEPENDENCIES:
+            s_md = md_path.replace(entity, superseded)
+            rel_s_md = pathlib.Path(os.path.relpath(s_md, os.path.dirname(md_path))).as_posix()
+            s_kd = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND, 'Error')
+            lines.append(
+                '* **Superseded by** &rarr; [`{}`]({})'.format(s_kd, rel_s_md))
 
     def __find_relations_by_cumulative(self, cumulative):
         dependencies = []
