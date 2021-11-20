@@ -4949,7 +4949,8 @@
         "targetGroup": "work-product-component",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "Seismic2DInterpretationSet.1.1.0"
   },
   "Seismic2DInterpretationSet.1.1.0": {
     "dependencies": [
@@ -4999,7 +5000,8 @@
         "targetGroup": "work-product-component",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "Seismic2DInterpretationSet.1.1.0"
   },
   "Seismic3DInterpretationSet.1.0.0": {
     "dependencies": [
@@ -5037,7 +5039,8 @@
         "targetGroup": "work-product-component",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "Seismic3DInterpretationSet.1.1.0"
   },
   "Seismic3DInterpretationSet.1.1.0": {
     "dependencies": [
@@ -5087,7 +5090,8 @@
         "targetGroup": "work-product-component",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "Seismic3DInterpretationSet.1.1.0"
   },
   "SeismicAcquisitionSurvey.1.0.0": {
     "dependencies": [
@@ -5139,7 +5143,8 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "SeismicAcquisitionSurvey.1.1.0"
   },
   "SeismicAcquisitionSurvey.1.1.0": {
     "dependencies": [
@@ -5224,7 +5229,8 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "SeismicAcquisitionSurvey.1.1.0"
   },
   "SeismicAcquisitionType.1.0.0": {
     "dependencies": [
@@ -5780,7 +5786,8 @@
         "targetGroup": "master-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "SeismicProcessingProject.1.1.0"
   },
   "SeismicProcessingProject.1.1.0": {
     "dependencies": [
@@ -5830,7 +5837,8 @@
         "targetGroup": "master-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "SeismicProcessingProject.1.1.0"
   },
   "SeismicProcessingStageType.1.0.0": {
     "dependencies": [
@@ -6078,7 +6086,8 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "SeismicTraceData.1.1.0"
   },
   "SeismicTraceData.1.1.0": {
     "dependencies": [
@@ -6271,7 +6280,8 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "SeismicTraceData.1.1.0"
   },
   "SeismicTraceDataDimensionalityType.1.0.0": {
     "dependencies": [

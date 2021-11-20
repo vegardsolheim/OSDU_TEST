@@ -7,6 +7,7 @@
 A seismic 2D interpretation set is a collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation.  It does not comprise all of the datasets with a common processing geometry, nor all of the lines/datasets from a processing project, nor all of the lines/datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include 2D lines and datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity.  Interpretation objects (horizons) are hung from an interpretation project to give context and to derive spatial location based on the processing geometry of the associated 2D lines. Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0`
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0`](Seismic2DInterpretationSet.1.1.0.md)
 * Link to &rarr; [Authoring Schema Seismic2DInterpretationSet.1.0.0.json](../../Authoring/master-data/Seismic2DInterpretationSet.1.0.0.json)
 * Link to &rarr; [Generated Schema Seismic2DInterpretationSet.1.0.0.json](../../Generated/master-data/Seismic2DInterpretationSet.1.0.0.json)
 * Link to &rarr; [Example Record Seismic2DInterpretationSet.1.0.0.json](../../Examples/master-data/Seismic2DInterpretationSet.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -163,14 +164,14 @@ A seismic 2D interpretation set is a collection of logical processed lines and a
 
 # Seismic2DInterpretationSet.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
-| Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | Seismic2DInterpretationSetID | one |
-| Referred to by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | Preferred2DInterpretationSetID | one |
-| Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | Preferred2DInterpretationSetID | one |
-| Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | Preferred2DInterpretationSetID | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | Seismic2DInterpretationSetID | one |  |
+| Referred to by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | Preferred2DInterpretationSetID | one |  |
+| Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | Preferred2DInterpretationSetID | one |  |
+| Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | Preferred2DInterpretationSetID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
