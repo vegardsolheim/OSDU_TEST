@@ -330,7 +330,7 @@
       },
       "data": {
         "Name": "Casing Collapse",
-        "RiskCategoryID": "Casing",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Casing:",
         "Description": "Use to categorize a risk as related to casing collapse",
         "Code": "CasingCollapse",
         "AttributionAuthority": "WITSML",
@@ -358,7 +358,7 @@
       },
       "data": {
         "Name": "Casing Rotation Or Reciprocation Required",
-        "RiskCategoryID": "Casing",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Casing:",
         "Description": "Use to categorize a risk as related to casing rotation or reciprocation required.",
         "Code": "CasingRotationOrReciprocationRequired",
         "AttributionAuthority": "WITSML",
@@ -386,7 +386,7 @@
       },
       "data": {
         "Name": "Casing Surge Losses",
-        "RiskCategoryID": "Casing",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Casing:",
         "Description": "Use to categorize a risk as related to casing surge losses",
         "Code": "CasingSurgeLosses",
         "AttributionAuthority": "WITSML",
@@ -526,7 +526,7 @@
       },
       "data": {
         "Name": "Downhole Tool",
-        "RiskCategoryID": "Mechanical",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Mechanical:",
         "Description": "Use to categorize a risk as related to downhole tool",
         "Code": "DownholeTool",
         "AttributionAuthority": "WITSML",
@@ -778,7 +778,7 @@
       },
       "data": {
         "Name": "Excessive Casing Wear Or Cuttings",
-        "RiskCategoryID": "Casing",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Casing:",
         "Description": "Use to categorize a risk as related to excessive casing wear or cuttings",
         "Code": "ExcessiveCasingWearOrCuttings",
         "AttributionAuthority": "WITSML",
@@ -806,7 +806,7 @@
       },
       "data": {
         "Name": "Excessive Circulation",
-        "RiskCategoryID": "Hydraulics",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Hydraulics:",
         "Description": "Use to categorize a risk as related to excessive circulation",
         "Code": "ExcessiveCirculation",
         "AttributionAuthority": "WITSML",
@@ -1198,7 +1198,7 @@
       },
       "data": {
         "Name": "Good Hole Cleaning At High Rop",
-        "RiskCategoryID": "Hydraulics",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Hydraulics:",
         "Description": "Use to categorize a risk as related to good hole cleaning at high ROP",
         "Code": "GoodHoleCleaningAtHighRop",
         "AttributionAuthority": "WITSML",
@@ -1226,7 +1226,7 @@
       },
       "data": {
         "Name": "Gumbo Problems",
-        "RiskCategoryID": "Hydraulics",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Hydraulics:",
         "Description": "Use to categorize a risk as related to gumbo problems",
         "Code": "GumboProblems",
         "AttributionAuthority": "WITSML",
@@ -1254,7 +1254,7 @@
       },
       "data": {
         "Name": "High Ecd - Rheology Related",
-        "RiskCategoryID": "Hydraulics",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Hydraulics:",
         "Description": "Use to categorize a risk as related to high ECD rheology related",
         "Code": "HighEcd-RheologyRelated",
         "AttributionAuthority": "WITSML",
@@ -1282,7 +1282,7 @@
       },
       "data": {
         "Name": "High Mud Weight",
-        "RiskCategoryID": "Hydraulics",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Hydraulics:",
         "Description": "Use to categorize a risk as related to high mud weight",
         "Code": "HighMudWeight",
         "AttributionAuthority": "WITSML",
@@ -1702,7 +1702,7 @@
       },
       "data": {
         "Name": "Mud Stability Problems",
-        "RiskCategoryID": "Hydraulics",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Hydraulics:",
         "Description": "Use to categorize a risk as related to mud stability problems",
         "Code": "MudStabilityProblems",
         "AttributionAuthority": "WITSML",
@@ -1730,7 +1730,7 @@
       },
       "data": {
         "Name": "Mud Weight Change",
-        "RiskCategoryID": "Hydraulics",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Hydraulics:",
         "Description": "Use to categorize a risk as related to mud weight change",
         "Code": "MudWeightChange",
         "AttributionAuthority": "WITSML",
@@ -1926,7 +1926,7 @@
       },
       "data": {
         "Name": "Poor Hole Cleaning",
-        "RiskCategoryID": "Hydraulics",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Hydraulics:",
         "Description": "Use to categorize a risk as related to the occurrence of poor hole cleaning",
         "Code": "PoorHoleCleaning",
         "AttributionAuthority": "WITSML",
@@ -2178,7 +2178,7 @@
       },
       "data": {
         "Name": "Shoe Failures",
-        "RiskCategoryID": "Mechanical",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Mechanical:",
         "Description": "Use to categorize a risk as related to shoe failures",
         "Code": "ShoeFailures",
         "AttributionAuthority": "WITSML",
@@ -2234,7 +2234,7 @@
       },
       "data": {
         "Name": "Sloughing Or Packoffs",
-        "RiskCategoryID": "Hydraulics",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Hydraulics:",
         "Description": "Use to categorize a risk as related to sloughing or packoffs",
         "Code": "SloughingOrPackoffs",
         "AttributionAuthority": "WITSML",
@@ -2318,7 +2318,7 @@
       },
       "data": {
         "Name": "Stick And Slip",
-        "RiskCategoryID": "Mechanical",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Mechanical:",
         "Description": "Use to categorize a risk as related to stick and slip",
         "Code": "StickAndSlip",
         "AttributionAuthority": "WITSML",
@@ -2374,7 +2374,7 @@
       },
       "data": {
         "Name": "Stuck Casing Or Completion",
-        "RiskCategoryID": "Mechanical",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Mechanical:",
         "Description": "Use to categorize a risk as related to stuck casing or completion",
         "Code": "StuckCasingOrCompletion",
         "AttributionAuthority": "WITSML",
@@ -2402,7 +2402,7 @@
       },
       "data": {
         "Name": "Stuck Pipe",
-        "RiskCategoryID": "Mechanical",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Mechanical:",
         "Description": "Use to categorize a risk as related to stuck pipe",
         "Code": "StuckPipe",
         "AttributionAuthority": "WITSML",
@@ -2654,7 +2654,7 @@
       },
       "data": {
         "Name": "Twist Off",
-        "RiskCategoryID": "Mechanical",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Mechanical:",
         "Description": "Use to categorize a risk as related to twist off",
         "Code": "TwistOff",
         "AttributionAuthority": "WITSML",
@@ -2682,7 +2682,7 @@
       },
       "data": {
         "Name": "Uneven Wear Of Bha",
-        "RiskCategoryID": "Mechanical",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Mechanical:",
         "Description": "Use to categorize a risk as related to uneven wear of BHA",
         "Code": "UnevenWearOfBha",
         "AttributionAuthority": "WITSML",
@@ -2710,7 +2710,7 @@
       },
       "data": {
         "Name": "Uneven Wear Of Drillstring",
-        "RiskCategoryID": "Mechanical",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Mechanical:",
         "Description": "Use to categorize a risk as related to uneven wear of drillstring",
         "Code": "UnevenWearOfDrillstring",
         "AttributionAuthority": "WITSML",
@@ -2766,7 +2766,7 @@
       },
       "data": {
         "Name": "Vibration - Axial",
-        "RiskCategoryID": "Mechanical",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Mechanical:",
         "Description": "Use to categorize a risk as related to vibration - axial",
         "Code": "Vibration-Axial",
         "AttributionAuthority": "WITSML",
@@ -2794,7 +2794,7 @@
       },
       "data": {
         "Name": "Vibration - Torsional",
-        "RiskCategoryID": "Mechanical",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Mechanical:",
         "Description": "Use to categorize a risk as related to vibration - torsional",
         "Code": "Vibration-Torsional",
         "AttributionAuthority": "WITSML",
@@ -2822,7 +2822,7 @@
       },
       "data": {
         "Name": "Vibration - Transverse",
-        "RiskCategoryID": "Mechanical",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Mechanical:",
         "Description": "Use to categorize a risk as related to vibration - transverse",
         "Code": "Vibration-Transverse",
         "AttributionAuthority": "WITSML",
@@ -2850,7 +2850,7 @@
       },
       "data": {
         "Name": "Vibration Unknown Or Rough Drilling",
-        "RiskCategoryID": "Mechanical",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Mechanical:",
         "Description": "Use to categorize a risk as related to vibration unknown or rough drilling",
         "Code": "VibrationUnknownOrRoughDrilling",
         "AttributionAuthority": "WITSML",
@@ -3074,7 +3074,7 @@
       },
       "data": {
         "Name": "Wireline Stuck In Hole",
-        "RiskCategoryID": "Mechanical",
+        "RiskCategoryID": "{{NAMESPACE}}:reference-data--RiskCategory:Mechanical:",
         "Description": "Use to categorize a risk as related to wireline stuck in hole",
         "Code": "WirelineStuckInHole",
         "AttributionAuthority": "WITSML",

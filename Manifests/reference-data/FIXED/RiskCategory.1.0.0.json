@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskCategory:Hyd",
+      "id": "{{NAMESPACE}}:reference-data--RiskCategory:Hydraulics",
       "kind": "osdu:wks:reference-data--RiskCategory:1.0.0",
       "acl": {
         "owners": [
@@ -22,14 +22,20 @@
       },
       "data": {
         "Name": "Hydraulics",
+        "NameAlias": [
+          {
+            "AliasName": "Hyd",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
         "Description": "Use to categorize a risk as related to Hydraulics with examples being poor hole cleaning, drilling fluid stability \u2026",
-        "Code": "Hyd",
+        "Code": "Hydraulics",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c055fc9."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 0e7a20c3."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskCategory:Mech",
+      "id": "{{NAMESPACE}}:reference-data--RiskCategory:Mechanical",
       "kind": "osdu:wks:reference-data--RiskCategory:1.0.0",
       "acl": {
         "owners": [
@@ -49,10 +55,16 @@
       },
       "data": {
         "Name": "Mechanical",
+        "NameAlias": [
+          {
+            "AliasName": "Mech",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
         "Description": "Use to categorize a risk as related to Mechanical with examples being stuck pipe, drillstring fatigue, drilling dynamics \u2026",
-        "Code": "Mech",
+        "Code": "Mechanical",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 0e7a20c3."
       }
     },
     {
@@ -218,7 +230,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--RiskCategory:Csg",
+      "id": "{{NAMESPACE}}:reference-data--RiskCategory:Casing",
       "kind": "osdu:wks:reference-data--RiskCategory:1.0.0",
       "acl": {
         "owners": [
@@ -238,10 +250,16 @@
       },
       "data": {
         "Name": "Casing",
+        "NameAlias": [
+          {
+            "AliasName": "Csg",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
         "Description": "Use to categorize a risk as related to Casing with examples being casing collapse, casing wear ..",
-        "Code": "Csg",
+        "Code": "Casing",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 4c34fb7b."
+        "Source": "Workbook Authoring/RiskCategory.1.0.0.xlsx; commit SHA 0e7a20c3."
       }
     },
     {

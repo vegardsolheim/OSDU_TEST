@@ -427,6 +427,7 @@ ampcb
 ampe
 ampf
 ampgate
+amphibolite
 ampl
 amplitudes
 ampmax
@@ -490,6 +491,7 @@ anlcrsrc
 annulus
 anor
 anorthite
+anorthositic
 anot
 anov
 anp
@@ -504,6 +506,7 @@ antifoam
 antillean
 antu
 aoa
+aob
 aoc
 aocb
 aoco
@@ -528,6 +531,7 @@ apdc
 apedfm
 apedm
 apedx
+apel
 apelfm
 apelm
 apelx
@@ -546,6 +550,7 @@ apidensity
 apin
 apl
 aplc
+aplite
 aplu
 aplw
 applicability
@@ -602,6 +607,7 @@ arbsmp
 archean
 arctan
 ardr
+arenite
 aresacqtm
 arev
 argentime
@@ -609,6 +615,7 @@ argillaceous
 arhf
 ariary
 arip
+arkose
 arllall
 arllallm
 arllallx
@@ -1009,6 +1016,7 @@ barthélemy
 bartonian
 barycenter
 barytine
+basanite
 baselap
 baseplate
 baserho
@@ -1252,6 +1260,7 @@ blockucomp
 blpr
 blrt
 blsh
+blueschist
 bm
 bmaf
 bmav
@@ -1269,6 +1278,7 @@ bmkt
 bmm
 bmno
 bmodd
+bmr
 bmsf
 bmua
 bn
@@ -1288,6 +1298,7 @@ bomford
 bonaire
 bonb
 bondix
+boninite
 boof
 boolean
 boph
@@ -1298,6 +1309,7 @@ botdep
 botswana
 bottomhole
 bottvd
+boundstone
 bourdet
 bouvet
 bp
@@ -1380,6 +1392,7 @@ bsim
 bsiz
 bsl
 bsm
+bsn
 bss
 bstat
 bstb
@@ -1511,6 +1524,7 @@ capla
 caplacanada
 capwell
 carbonates
+carbonatite
 cardinality
 carnian
 casedholewhipstockrunotheractivities
@@ -2730,6 +2744,7 @@ côte
 d
 dabsp
 dac
+dacite
 dadca
 dadepth
 daf
@@ -3157,6 +3172,7 @@ diagenetic
 diagnstic
 diam
 diametral
+diamictite
 diapir
 diastem
 diau
@@ -3178,6 +3194,7 @@ diin
 dimater
 dimensionless
 diof
+dioritoid
 diou
 dioxyde
 dipcolor
@@ -3189,8 +3206,8 @@ dipq
 dipr
 dipshape
 diptype
-disambiguate
 dirlwd
+disambiguate
 disconformity
 disconnectkillchokelines
 discretisation
@@ -3304,6 +3321,7 @@ dogx
 dohd
 dohm
 dolerite
+doleritic
 doli
 dolomitic
 dolomitization
@@ -3780,6 +3798,7 @@ dydt
 dylv
 dyn
 dyrv
+dys
 dywf
 dyyw
 dz
@@ -3867,6 +3886,7 @@ ecid
 ecip
 ecl
 ecla
+eclogite
 eclp
 eclpc
 ecma
@@ -4142,6 +4162,7 @@ epulse
 epwa
 eqlz
 eqmw
+eqn
 equalising
 equilibration
 equivalentmeasurement
@@ -4305,6 +4326,7 @@ evh
 evlv
 evnt
 evr
+evt
 ewb
 ewdr
 ewf
@@ -4563,6 +4585,7 @@ fedo
 feedpipe
 fef
 fegf
+feldspathic
 feml
 femtoampere
 femtocalorie
@@ -4596,6 +4619,7 @@ ferd
 ferr
 ferranti
 ferrq
+fes
 feti
 fetr
 feul
@@ -4834,6 +4858,7 @@ fmpa
 fmpb
 fmpc
 fmpd
+fmr
 fmrpm
 fms
 fmt
@@ -4859,6 +4884,11 @@ foff
 fofok
 fofst
 fohm
+foid
+foidite
+foiditoid
+foidolite
+foliated
 fomento
 footcandle
 footwall
@@ -4874,6 +4904,7 @@ formpres
 formprqual
 formprsrc
 fortunian
+fos
 fossiliferous
 fourrier
 fowr
@@ -4968,6 +4999,8 @@ fq
 fr
 frac
 frad
+fragmental
+framestone
 frasnian
 fratioml
 fratioul
@@ -5178,6 +5211,9 @@ fzls
 fzpv
 fzss
 g
+gabbro
+gabbroic
+gabbroid
 gabon
 gacc
 gacl
@@ -5285,6 +5321,7 @@ gfbm
 gfc
 gffd
 gfhm
+gfi
 gfnd
 gg
 ggauss
@@ -5345,6 +5382,7 @@ glauconite
 glit
 glse
 glst
+glt
 gm
 gma
 gmch
@@ -5428,7 +5466,10 @@ gral
 gralfm
 gralm
 gralx
+granodiorite
+granofels
 grantor
+granulite
 granulometric
 granulometry
 graq
@@ -5497,6 +5538,7 @@ grha
 grhc
 grho
 grhv
+gri
 grimaldi
 griq
 grix
@@ -5946,6 +5988,7 @@ hnpo
 hnpu
 hnrh
 hntdt
+hof
 holeopeningrunotheractivities
 holeopentodepthpullingoutofhole
 holeopentodepthrunninginhole
@@ -5958,6 +6001,7 @@ hord
 hori
 horiz
 horner
+hornfels
 horr
 hosana
 hp
@@ -6309,8 +6353,10 @@ igfl
 iggt
 ighs
 igls
+igm
 igmt
 igne
+igr
 igrf
 igrh
 igrs
@@ -6378,6 +6424,7 @@ imaxx
 imb
 imbc
 imbricate
+imd
 imea
 imeb
 imfm
@@ -6385,6 +6432,7 @@ imfx
 img
 imhr
 imhy
+iml
 imla
 imll
 imlm
@@ -6750,6 +6798,7 @@ jst
 jtps
 jv
 k
+kalsilitic
 kams
 kaol
 kaolinite
@@ -6865,6 +6914,8 @@ kmlm
 kmmd
 kmn
 kmol
+kmr
+kms
 kmy
 kn
 kncr
@@ -6875,6 +6926,7 @@ knv
 knvo
 kohm
 koil
+komatiitic
 kop
 koruna
 kp
@@ -6970,6 +7022,7 @@ larmor
 latchontowhipstock
 laterolog
 lati
+latitic
 latm
 latr
 latrm
@@ -7092,6 +7145,7 @@ lfr
 lfrex
 lfrp
 lfrs
+lfs
 lfst
 lft
 lftex
@@ -7188,6 +7242,7 @@ lm
 lmag
 lmod
 lmp
+lms
 lmtp
 lmvl
 ln
@@ -7390,6 +7445,7 @@ lwin
 lwr
 lwrp
 lwrpresvolt
+lws
 lwto
 lx
 lxom
@@ -7613,6 +7669,7 @@ megasiemens
 megavolt
 megaweber
 megohm
+melilitic
 melke
 mems
 meno
@@ -7742,6 +7799,7 @@ midpoints
 midshore
 mif
 mife
+migmatite
 milimetre
 milliampere
 millicoulomb
@@ -7937,6 +7995,7 @@ monpole
 montenegro
 montmorillonite
 montserrat
+monzogabbro
 moog
 mopf
 moscovian
@@ -8269,6 +8328,7 @@ mxw
 mxwl
 mxz
 mxzd
+mylonitic
 myr
 mzn
 mzp
@@ -8906,6 +8966,8 @@ onv
 onver
 onvo
 ooilitic
+ooph
+ooz
 opb
 opendownholeisolationvalve
 openholesidetrackrunotheractivities
@@ -8915,6 +8977,7 @@ openxmlformats
 opg
 opgi
 opgo
+ophiolite
 opmi
 opmo
 opn
@@ -9234,6 +9297,7 @@ pefs
 pefsa
 pefz
 pege
+pegmatite
 peim
 peiq
 pelc
@@ -9277,6 +9341,7 @@ performtwostagecementjob
 performwelltest
 perfs
 perh
+peridotite
 perimetral
 permability
 permeabilities
@@ -9357,10 +9422,12 @@ pgw
 ph
 phab
 phac
+phaneritic
 phanerozoic
 phasings
 phasor
 phc
+phd
 phdi
 phds
 phex
@@ -9392,21 +9459,27 @@ phnd
 phnh
 phnl
 phnr
+phonolite
+phonolitoid
 phop
 phor
 photoactive
 php
+phr
 phs
 phsf
 phss
 phst
+pht
 phtl
 phtm
 phtt
 phun
 phur
 phwa
+phy
 phyd
+phyllite
 piacenzian
 picerr
 pici
@@ -10151,7 +10224,9 @@ pxsd
 pxte
 pxx
 pyg
+pyr
 pyri
+pyroxenite
 pyw
 pzcdl
 pzcls
@@ -10624,6 +10699,7 @@ quar
 quarrtzdyne
 quartile
 quartzdyne
+quartzite
 quc
 qud
 quetzal
@@ -10631,6 +10707,7 @@ quicklook
 quiescent
 qul
 qura
+qut
 quu
 qv
 qvcl
@@ -11231,6 +11308,7 @@ rhte
 rhu
 rhuddanian
 rhx
+rhy
 rhyacian
 ricf
 ricl
@@ -12052,6 +12130,7 @@ sappco
 sappflcor
 sappres
 saprddv
+sapropel
 saprpres
 sapsmdpres
 sapsmpres
@@ -12213,6 +12292,7 @@ sdm
 sdmax
 sdmean
 sdmin
+sdo
 sdou
 sdpb
 sdph
@@ -12268,6 +12348,7 @@ senst
 seq
 seqno
 sernum
+serpentinite
 serpukhovian
 serravallian
 sesk
@@ -12607,6 +12688,7 @@ siir
 silestone
 sili
 silicious
+siltstone
 silu
 silv
 sincl
@@ -12620,6 +12702,7 @@ siv
 siw
 siwa
 sk
+skarn
 ske
 skewness
 skidorwalkinrig
@@ -12651,6 +12734,7 @@ slir
 slk
 sll
 slm
+sln
 sloani
 slos
 slovakia
@@ -12879,6 +12963,7 @@ sphw
 spif
 spika
 spikiness
+spilite
 spim
 spir
 spj
@@ -13440,6 +13525,8 @@ sxrt
 sxsf
 sxur
 sxwi
+sye
+syenitoid
 sylv
 sylvinite
 sylvite
@@ -13600,6 +13687,9 @@ tenst
 tensupper
 tenw
 tenws
+tep
+tephrite
+tephritoid
 teqi
 teraampere
 terabecquerel
@@ -13713,6 +13803,7 @@ thmt
 thmx
 thno
 thoc
+tholeiitic
 thomsen
 thomsens
 thomson
@@ -13872,6 +13963,7 @@ tofs
 tohm
 toj
 tokelau
+tonalite
 tonf
 tonian
 toolb
@@ -13966,6 +14058,9 @@ tqst
 tqwv
 tr
 traa
+trachyte
+trachytic
+trachytoid
 trads
 tradw
 traj
@@ -14045,6 +14140,7 @@ trpf
 trpm
 trqp
 trqpf
+trr
 trra
 trs
 trsp
@@ -14172,7 +14268,9 @@ tubext
 tubulars
 tuc
 tucc
+tuf
 tuffaciousness
+tuffite
 tugrik
 tul
 tulc
@@ -14413,6 +14511,7 @@ ulsq
 ulsw
 ult
 ultr
+ultrabasic
 umho
 umol
 umsd
@@ -14652,6 +14751,7 @@ vco
 vcoa
 vcol
 vcov
+vcr
 vcs
 vcsp
 vctrl
@@ -14929,6 +15029,9 @@ vxsf
 vxwa
 vz
 w
+wac
+wacke
+wackestone
 wagm
 wagn
 waitingoncementtodevelopstrength
