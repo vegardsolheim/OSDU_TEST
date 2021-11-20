@@ -37,6 +37,7 @@ aantc
 aanwc
 aanwcv
 aapg
+aapi
 aas
 aasbh
 aasgm
@@ -381,6 +382,7 @@ alhix
 alhiy
 alkalinity
 alkhalifah
+alperovitch
 alph
 alphacode
 alpi
@@ -562,6 +564,7 @@ apresa
 apress
 aprs
 apsc
+apsi
 apsw
 aptian
 apuw
@@ -754,6 +757,7 @@ atk
 atmd
 atmfrqd
 atmfxd
+atmh
 atmli
 atmlo
 atmmi
@@ -998,6 +1002,7 @@ bakcground
 bakken
 bandpass
 barbuda
+barh
 barite
 barremian
 barthélemy
@@ -1021,9 +1026,12 @@ bba
 bbb
 bbc
 bbd
+bbdf
 bbl
+bblm
 bblp
 bbp
+bbpm
 bbpp
 bbsexp
 bbsfac
@@ -1081,13 +1089,16 @@ bde
 bdep
 bdet
 bdf
+bdfp
 bdim
 bdin
 bdis
+bdkp
 bdm
 bdn
 bdnp
 bdph
+bdps
 bdqc
 bdr
 bds
@@ -1159,6 +1170,7 @@ bhdcb
 bhdcbm
 bhdgt
 bhdgtm
+bhff
 bhgf
 bhgfw
 bhgfy
@@ -1222,6 +1234,7 @@ bkgd
 bkgnd
 bkgrd
 bkl
+bkpa
 bkrg
 bks
 bkx
@@ -1300,6 +1313,7 @@ bphl
 bphr
 bphu
 bpic
+bpm
 bpmw
 bpnt
 bpos
@@ -1309,6 +1323,7 @@ bprcorr
 bpre
 bpress
 bprg
+bpsi
 bpud
 bpv
 bpvpos
@@ -1367,6 +1382,7 @@ bsl
 bsm
 bss
 bstat
+bstb
 bstm
 bstr
 bsua
@@ -1375,6 +1391,7 @@ bsw
 bswu
 bt
 btep
+btft
 bti
 btim
 btime
@@ -1825,6 +1842,7 @@ cfav
 cfb
 cfbdb
 cfc
+cfcf
 cfcfdb
 cfcol
 cfd
@@ -1849,6 +1867,7 @@ cfnm
 cfoc
 cfod
 cfp
+cfpr
 cfrac
 cfrf
 cfrq
@@ -2119,6 +2138,7 @@ cmrp
 cmrpt
 cms
 cmsf
+cmss
 cmsx
 cmt
 cmtc
@@ -2720,6 +2740,7 @@ dalt
 danian
 danpar
 danpax
+dapi
 dapingian
 darriwilian
 darussalam
@@ -2765,6 +2786,7 @@ dbe
 dbec
 dbedf
 dbef
+dbf
 dbft
 dbftl
 dbftu
@@ -2824,6 +2846,7 @@ dcdt
 dce
 dcf
 dcfa
+dchm
 dcho
 dcid
 dcim
@@ -2843,6 +2866,9 @@ dcnstmeth
 dcnt
 dcol
 dcp
+dcph
+dcpm
+dcps
 dcqf
 dcra
 dcsa
@@ -2904,6 +2930,9 @@ deadtime
 deba
 debias
 debonding
+decafoot
+decameter
+decanewton
 decc
 decca
 decd
@@ -2933,12 +2962,14 @@ decivolt
 deciwatt
 deciweber
 decl
+decn
 decoloring
 decomissioned
 decomissioning
 deconvolution
 deconvolve
 deconvolved
+decp
 decrement
 decs
 decsb
@@ -2956,7 +2987,10 @@ deftc
 defvolper
 dega
 degasser
+degc
+degf
 deghosted
+degk
 dekametre
 dekanewton
 delamination
@@ -3065,7 +3099,9 @@ dfmx
 dfn
 dfo
 dfpc
+dfph
 dfpm
+dfps
 dfr
 dfrb
 dfrm
@@ -3082,9 +3118,11 @@ dfx
 dg
 dgauss
 dgd
+dgdm
 dgdt
 dgfbm
 dgfhm
+dgfm
 dgk
 dgl
 dglg
@@ -3151,6 +3189,7 @@ dipq
 dipr
 dipshape
 diptype
+disambiguate
 dirlwd
 disconformity
 disconnectkillchokelines
@@ -4385,7 +4424,9 @@ fback
 fbackc
 fbad
 fbaf
+fbar
 fbb
+fbbl
 fbc
 fbcbcf
 fbcbffde
@@ -4441,6 +4482,7 @@ fcid
 fciu
 fcl
 fclk
+fcm
 fcn
 fcnb
 fcnd
@@ -4503,6 +4545,7 @@ fdmt
 fdn
 fdnt
 fdpd
+fdpi
 fds
 fdsn
 fdsp
@@ -4625,6 +4668,7 @@ fgsa
 fgstren
 fgtc
 fgtm
+fh
 fha
 fhb
 fhch
@@ -4676,6 +4720,9 @@ fixedpoint
 fixedpointgain
 fjd
 fk
+fkg
+fkgf
+fkm
 fkp
 fl
 flapa
@@ -4683,7 +4730,10 @@ flapb
 flapc
 flapd
 flasked
+flb
+flbf
 flbi
+flbm
 flbs
 flc
 flch
@@ -4774,6 +4824,7 @@ fmfc
 fmfd
 fmgt
 fmi
+fmin
 fmis
 fmix
 fmmn
@@ -4860,6 +4911,7 @@ fpgn
 fpgr
 fpgu
 fph
+fphr
 fphx
 fphxml
 fphxul
@@ -4890,6 +4942,7 @@ fpov
 fpp
 fppa
 fppg
+fppm
 fppt
 fpr
 fpra
@@ -4903,6 +4956,7 @@ fps
 fpsa
 fpsanot
 fpsc
+fpsi
 fpsp
 fpsu
 fpsw
@@ -4968,6 +5022,7 @@ fsen
 fsfl
 fsfluo
 fsg
+fsgc
 fsgf
 fsgn
 fsh
@@ -5149,6 +5204,8 @@ gasr
 gasrho
 gatc
 gatm
+gaug
+gaus
 gb
 gbad
 gbfd
@@ -5242,6 +5299,7 @@ ghbm
 ghc
 ghchm
 ghd
+ghf
 ghh
 ghhf
 ghhm
@@ -5279,6 +5337,7 @@ gincl
 gip
 givetian
 gj
+gkgl
 gl
 glaso
 glau
@@ -5343,6 +5402,7 @@ gpir
 gpit
 gpitf
 gpls
+gpm
 gpop
 gpot
 gpp
@@ -5808,6 +5868,7 @@ hitt
 hitvm
 hj
 hjls
+hk
 hkd
 hkl
 hkla
@@ -5862,6 +5923,7 @@ hmr
 hmrpm
 hmrs
 hms
+hmst
 hmtrcnt
 hmtrcur
 hmtrdc
@@ -5927,6 +5989,7 @@ hpres
 hpresvolt
 hps
 hpsanot
+hpsi
 hpstnmtrcur
 hpstnmtrspd
 hpstnpos
@@ -6148,6 +6211,7 @@ iaxa
 iaxx
 iaxy
 iaxz
+ibar
 ibca
 ibcf
 ibct
@@ -6168,6 +6232,7 @@ icaq
 icd
 icec
 icesuf
+icf
 icfasumlist
 ichl
 icid
@@ -6584,6 +6649,7 @@ itti
 ittt
 iuc
 iupac
+iups
 iuqa
 iuqb
 iuqc
@@ -6677,6 +6743,7 @@ jrco
 jrpa
 jrpb
 js
+jsmc
 json
 jsr
 jst
@@ -6694,6 +6761,7 @@ karhunen
 kasimovian
 katian
 kb
+kbfd
 kbfv
 kbits
 kc
@@ -6703,6 +6771,7 @@ kcd
 kcr
 kctn
 kd
+kdan
 kdmr
 kdrf
 kdry
@@ -6713,18 +6782,25 @@ kerogen
 keyseat
 kf
 kfac
+kfdf
+kfdp
 kfe
+kflb
 kfra
 kfsi
 kg
+kgam
 kgas
 kgauss
 kgd
 kgf
+kgfm
 kgs
 kh
+khmc
 khr
 khyd
+khz
 kiax
 kibibyte
 kibyte
@@ -6733,18 +6809,22 @@ kife
 kigd
 killowatt
 kiloampere
+kilocalorie
 kilocandela
 kilocoulomb
 kilodyne
 kiloelectronvolt
 kiloeuclid
 kilofarad
+kilogamma
 kilogauss
 kilogray
 kilohenry
 kilohm
 kilojoule
 kilolux
+kilomho
+kilomole
 kilonewton
 kiloohm
 kilopascal
@@ -6763,18 +6843,29 @@ kiribati
 kisi
 kiti
 kitts
+kkgf
+kkgi
+kkgm
 kkkk
 kl
+klb
 klbf
+klbi
 klbm
+klbs
 kleinberg
 klinkenberg
 klx
 km
+kmdn
 kmf
 kmg
+kmhb
+kmlm
+kmmd
 kmn
 kmol
+kmy
 kn
 kncr
 knml
@@ -6786,11 +6877,18 @@ kohm
 koil
 kop
 koruna
+kp
+kpa
+kpaa
+kpag
+kpah
+kpam
 kppm
 kppos
 kppres
 kprm
 kpsi
+kpsm
 kpw
 kr
 krad
@@ -6826,6 +6924,7 @@ kup
 kurtosis
 kuwaiti
 kv
+kw
 kwacha
 kwanza
 kwd
@@ -6899,9 +6998,11 @@ lb
 lback
 lbackc
 lbc
+lbcf
 lbf
 lbft
 lbksum
+lblb
 lbm
 lbmol
 lbor
@@ -6909,6 +7010,7 @@ lbora
 lborm
 lbors
 lbp
+lbpm
 lbs
 lc
 lcal
@@ -6997,6 +7099,7 @@ lftp
 lftr
 lfts
 lfv
+lfy
 lg
 lgain
 lgaok
@@ -7047,6 +7150,7 @@ livedensity
 livr
 liyr
 lk
+lkgl
 lkmx
 lkr
 ll
@@ -7163,6 +7267,7 @@ lpe
 lpff
 lphi
 lplt
+lpm
 lpmhv
 lpmn
 lpmx
@@ -7263,6 +7368,7 @@ ltempli
 lthk
 ltin
 ltlp
+lton
 ltov
 ltrpm
 lts
@@ -7294,6 +7400,7 @@ maarten
 maastrichtian
 madepth
 maer
+maf
 magb
 magc
 magd
@@ -7338,6 +7445,7 @@ malvinas
 manat
 mandrel
 mantissa
+mapa
 mapflo
 mappable
 markdown
@@ -7438,6 +7546,7 @@ mctc
 mcul
 md
 mdap
+mdba
 mdc
 mdcc
 mdck
@@ -7449,19 +7558,25 @@ mdec
 mdeind
 mden
 mdep
+mdf
+mdfc
 mdft
 mdi
 mdia
 mdif
 mdinds
 mdip
+mdkp
 mdl
 mdlcust
 mdly
 mdm
+mdmc
 mdo
 mdoa
 mdp
+mdpa
+mdps
 mdqr
 mdr
 mdsb
@@ -7493,6 +7608,7 @@ meganewton
 megapascal
 megapoise
 megaradian
+megarayl
 megasiemens
 megavolt
 megaweber
@@ -7500,6 +7616,7 @@ megohm
 melke
 mems
 meno
+meq
 mercator
 merriam
 mesg
@@ -7515,6 +7632,7 @@ methr
 metical
 metrication
 mf
+mfaf
 mfcd
 mfct
 mfd
@@ -7558,6 +7676,7 @@ mgd
 mgem
 mgf
 mgff
+mgl
 mgmk
 mgn
 mgopt
@@ -7568,16 +7687,20 @@ mgtc
 mgw
 mgwalk
 mh
+mhba
 mhc
 mhf
 mhff
 mho
+mhom
+mhpa
 mhs
 mhskew
 mhsp
 mht
 mhvs
 mhyd
+mhz
 miax
 mibyte
 micritic
@@ -7597,14 +7720,17 @@ microjoule
 microlaterolog
 microlog
 micrometre
+micromho
 micronesia
 micronewton
 microohm
 micropascal
 micropoise
+micropound
 microradian
 microresistivity
 microsiemens
+microstrain
 microvolt
 microwatt
 microweber
@@ -7621,14 +7747,18 @@ milliampere
 millicoulomb
 millidarcy
 millielectronvolt
+milliequivalent
 millieuclid
 millifarad
+milligal
 milligalileo
 milligauss
 milligray
 millihenry
 millihertz
 millijoule
+millimho
+millimole
 millinewton
 millingrunotheractivities
 milliohm
@@ -7679,12 +7809,16 @@ mittmp
 mj
 mjet
 mk
+mkc
 mkd
+mkg
+mkpa
 ml
 mlb
 mlcw
 mle
 mlh
+mlhz
 mliw
 mll
 mlln
@@ -7720,7 +7854,10 @@ mmdcnt
 mmdd
 mmddyyyy
 mmg
+mmhc
+mmho
 mmk
+mmll
 mmm
 mmn
 mmof
@@ -7740,6 +7877,7 @@ mncr
 mncs
 mndp
 mneu
+mnew
 mnfr
 mngr
 mnhb
@@ -7784,6 +7922,7 @@ mol
 molarity
 moldova
 moldovan
+molm
 molodensky
 monazite
 monel
@@ -7809,6 +7948,8 @@ mouting
 moveout
 mozambique
 mp
+mpa
+mpah
 mpc
 mpd
 mpdbp
@@ -7823,6 +7964,7 @@ mphed
 mphi
 mphs
 mphsa
+mpkg
 mpl
 mpms
 mpoi
@@ -7841,9 +7983,11 @@ mpt
 mptt
 mpwf
 mpws
+mq
 mr
 mrad
 mrat
+mray
 mrba
 mrbb
 mrco
@@ -7929,8 +8073,11 @@ msgr
 msgt
 msh
 msi
+msie
 msiz
+mskp
 msl
+msm
 msmp
 msni
 msp
@@ -7980,6 +8127,7 @@ mtn
 mtnm
 mto
 mtof
+mton
 mtout
 mtov
 mtpermcx
@@ -8157,6 +8305,7 @@ nanotesla
 nanovolt
 nanowatt
 nanoweber
+napi
 nasir
 natn
 natrojarosite
@@ -8565,6 +8714,7 @@ ntdep
 ntdt
 ntemp
 nten
+ntes
 ntfm
 nth
 nthm
@@ -8601,6 +8751,7 @@ nvw
 nvx
 nvy
 nvz
+nw
 nwco
 nwf
 nwin
@@ -8689,6 +8840,8 @@ ogp
 ohdi
 ohf
 ohmic
+ohmm
+ohms
 ohpg
 ohsr
 oia
@@ -8800,6 +8953,7 @@ ortogonal
 osc
 osdd
 osdu
+osduforum
 osdv
 osf
 osgb
@@ -8995,6 +9149,7 @@ pchmat
 pchmaw
 pchmr
 pchmt
+pcig
 pcko
 pclg
 pclog
@@ -9557,6 +9712,7 @@ powrs
 pp
 ppa
 ppad
+ppas
 ppb
 ppbm
 ppc
@@ -9564,6 +9720,7 @@ ppcg
 ppct
 ppdg
 ppdi
+ppdk
 ppdm
 ppdp
 ppdt
@@ -9756,6 +9913,7 @@ protectexistingwellsandflowlines
 proterozoic
 prototyped
 prou
+prpa
 prs
 prsa
 prsetpnt
@@ -9797,10 +9955,13 @@ pshi
 psia
 psif
 psig
+psih
 psii
+psim
 psiz
 psk
 pskerr
+pskf
 psl
 pslg
 psli
@@ -11175,6 +11336,7 @@ rixs
 riyal
 rkg
 rkh
+rkpa
 rkppos
 rkw
 rl
@@ -11475,6 +11637,7 @@ rprsetpnt
 rprx
 rps
 rpsd
+rpsi
 rpstnpos
 rpt
 rpthm
@@ -11519,6 +11682,7 @@ rsd
 rsfb
 rsfc
 rsfl
+rsfm
 rsftem
 rsftpd
 rsfv
@@ -11535,7 +11699,9 @@ rsin
 rsk
 rslpres
 rsmi
+rsmm
 rsmn
+rsms
 rsn
 rsnba
 rsnbb
@@ -11982,6 +12148,8 @@ sccr
 scd
 scdc
 scdd
+scf
+scfm
 sch
 schain
 schemas
@@ -11992,6 +12160,7 @@ schoenberg
 schv
 scl
 scm
+scmm
 scmt
 scn
 scnt
@@ -12300,6 +12469,7 @@ sgprescor
 sgpresrate
 sgpt
 sgr
+sgrc
 sgrd
 sgrddv
 sgrp
@@ -12317,6 +12487,7 @@ sgtempcor
 sgtm
 sgtn
 sgty
+sgu
 sgv
 sgx
 sgxc
@@ -12686,6 +12857,7 @@ spef
 spekk
 spep
 sper
+sperry
 spextrpres
 spf
 spfd
@@ -14083,6 +14255,7 @@ txyst
 txywv
 tymw
 typelog
+typr
 tysg
 tysp
 tyxgn
@@ -14105,6 +14278,7 @@ uaef
 uaen
 uaf
 uah
+uai
 uamn
 uamx
 uapi
@@ -14121,6 +14295,7 @@ uax
 uay
 uaz
 ubar
+ubcf
 ubd
 ubho
 ubrb
@@ -14218,6 +14393,7 @@ uhsnr
 uhstat
 uhtt
 uhyd
+uhz
 uiax
 uint
 uio
@@ -14237,6 +14413,7 @@ ulsq
 ulsw
 ult
 ultr
+umho
 umol
 umsd
 umt
@@ -14345,6 +14522,7 @@ upsi
 upsx
 upthrown
 upuf
+uq
 urac
 urad
 uran
@@ -14352,6 +14530,7 @@ urau
 urco
 urd
 urfs
+urpa
 uruguayo
 urw
 urzm
@@ -14377,6 +14556,7 @@ usn
 usoi
 usq
 ustmp
+ustr
 ustt
 uswt
 utc
@@ -14886,6 +15066,7 @@ wfvf
 wfvg
 wfvn
 wfx
+wg
 wgat
 wgd
 wgdt
