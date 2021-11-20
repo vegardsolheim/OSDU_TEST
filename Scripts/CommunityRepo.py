@@ -26,7 +26,7 @@ class CommunityRepo(object):
             self.ok = True
 
     def report(self) -> list:
-        lines = list()
+        lines = []
         if self.ok:
             upd = '_To be updated manually when publishing to the community repository._'
             fmt = '|{}|{}|{}|'

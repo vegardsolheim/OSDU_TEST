@@ -308,7 +308,7 @@ class ExampleGenerator(object):
     def __is_deprecated(schema_fragment) -> bool:
         if isinstance(schema_fragment, dict):
             description = schema_fragment.get(Constants.DESCRIPTION)
-            if description is not None and description.startswith('DEPRECATED'):
+            if description is not None and description.startswith(Constants.DEPRECATED):
                 return True
         return False
 
@@ -356,9 +356,10 @@ class ExampleGenerator(object):
                                                               and Constants.D_REF in schema_fragment[Constants.ITEMS])
             val = self.__get_typed_example(is_d_ref, schema_fragment, val)
             if val is not None:
+                self.__handle_meta_candidates(key, schema_fragment.get(Constants.OSDU_FOR_TAG))
                 v_type = self.__get_value_type_format(schema_fragment)
                 self.__merge_example(example, key, val, v_type)
-                done = True  # do not pollute with further dump defaults
+                done = True  # do not pollute with further dumb defaults
         else:
             val = None
         return done, val
