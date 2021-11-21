@@ -98,7 +98,21 @@
         },
         {
           "type": "object",
-          "properties": {},
+          "properties": {
+            "ActivityLevelID": {
+              "type": "string",
+              "title": "Activity Level ID",
+              "description": "The relationship to the ActivityLevel record describing the ActivityCode's position in the hierarchy.",
+              "example": "namespace:reference-data--ActivityLevel:L4:",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ActivityLevel:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "ActivityLevel"
+                }
+              ]
+            }
+          },
           "title": "IndividualProperties"
         },
         {

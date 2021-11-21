@@ -57,6 +57,7 @@
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
+    "ActivityLevelID": "namespace:reference-data--ActivityLevel:L4:",
     "ExtensionProperties": {}
   }
 }
