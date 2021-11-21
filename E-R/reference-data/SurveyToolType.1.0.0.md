@@ -4,9 +4,9 @@
 [[_TOC_]]
 
 # SurveyToolType [Status: Accepted]
-Standardized Type of tool used
+Standardized Type of survey tool used. The content is generally derived from the ISCWSA Set of Generic Tool Codes.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SurveyToolType:1.0.0`
-* Governance Authorities: osdu
+* Governance Authorities: ISCWSA
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook SurveyToolType.1.0.0.xlsx](../../Proposals/reference-data/SurveyToolType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema SurveyToolType.1.0.0.json](../../Authoring/reference-data/SurveyToolType.1.0.0.json)
