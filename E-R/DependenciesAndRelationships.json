@@ -1412,6 +1412,13 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ActivityLevelID",
+        "targetEntity": "ActivityLevel",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },

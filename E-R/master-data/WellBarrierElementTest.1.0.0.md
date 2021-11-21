@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# WellBarrierElementTest [Status: Pending]
+# WellBarrierElementTest [Status: Accepted]
 Describes a complete sequence to test for the Well Integrity
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellBarrierElementTest:1.0.0`
 * Governance Authorities: OSDU

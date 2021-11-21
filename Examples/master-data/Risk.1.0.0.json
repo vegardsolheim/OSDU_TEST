@@ -190,7 +190,7 @@
     "InitialRiskScore": 12345.6,
     "ResidualRiskScore": 12345.6,
     "RiskHierarchyLevelID": "namespace:reference-data--RiskHierarchyLevel:GLOB:",
-    "RiskCategoryID": "namespace:reference-data--RiskCategory:Hyd:",
+    "RiskCategoryID": "namespace:reference-data--RiskCategory:Hydraulics:",
     "RiskSubCategoryID": "namespace:reference-data--RiskSubCategory:AbnormalTendencyChanges:",
     "RiskDisciplineID": "namespace:reference-data--RiskDiscipline:FLUID:",
     "Mitigations": [

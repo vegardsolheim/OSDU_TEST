@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# Rig [Status: Pending]
+# Rig [Status: Accepted]
 Definition of a drilling rig.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Rig:1.0.0`
 * Governance Authorities: OSDU

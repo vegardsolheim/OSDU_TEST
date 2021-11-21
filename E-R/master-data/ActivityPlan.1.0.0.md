@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# ActivityPlan [Status: Pending]
+# ActivityPlan [Status: Accepted]
 Information about a series of planned activities.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ActivityPlan:1.0.0`
 * Governance Authorities: OSDU
@@ -152,10 +152,10 @@ Information about a series of planned activities.
 |data.WellPlanningActivities[].Name| |string|optional|Name|A name given to this activity|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningActivities[].ActivityID| |string|required|Activity ID|Identifier of the activity|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.WellPlanningActivities[].DepthRange_| |_object_|_optional_|_Depth Range_|_The depth range over which the the activity takes place_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.WellPlanningActivities[].DepthRange.HoleDepthStart| |number|optional|Hole Depth Start|The depth of the hole at the start of the activity. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement) via WellboreID.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellPlanningActivities[].DepthRange.HoleDepthEnd| |number|optional|Hole Depth End|The depth of the hole at the end of the activity. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement) via WellboreID.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellPlanningActivities[].DepthRange.ActivityDepthStart| |number|optional|Activity Depth Start|The start depth of the activity. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement) via WellboreID.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellPlanningActivities[].DepthRange.ActivityDepthEnd| |number|optional|Activity Depth End|The end depth of the activity. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement) via WellboreID.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellPlanningActivities[].DepthRange.HoleDepthStart| |number|optional|Hole Depth Start|The depth of the hole at the start of the activity. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellPlanningActivities[].DepthRange.HoleDepthEnd| |number|optional|Hole Depth End|The depth of the hole at the end of the activity. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellPlanningActivities[].DepthRange.ActivityDepthStart| |number|optional|Activity Depth Start|The start depth of the activity. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellPlanningActivities[].DepthRange.ActivityDepthEnd| |number|optional|Activity Depth End|The end depth of the activity. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement)|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningActivities[].ParentID| |string|optional|Parent ID|The parent activity to this activity|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningActivities[].ActivityCodeID &rarr; [ActivityCode](../reference-data/ActivityCode.1.0.0.md)| |string|optional|Activity Code|The activity code of the activity|<code>^[\w\-\.]+:reference-data\-\-ActivityCode:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ActivityCode](../reference-data/ActivityCode.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningActivities[].PredecessorsID| |string|optional|Predecessors ID|The preceding activity in the plan|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -179,6 +179,7 @@ Information about a series of planned activities.
 |data.WellPlanningActivities[].PlannedDuration| |string|optional|Planned Duration|Overall duration as planned for the activity|(No pattern)|date-time|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningActivities[].RiskIDs[] &rarr; [Risk](Risk.1.0.0.md)| |string|optional|Risk IDs|A reference to the object that holds the information about the risks that apply to the activity|<code>^[\w\-\.]+:master-data\-\-Risk:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Risk](Risk.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningActivities[].IsOptional| |boolean|optional|Is Optional|Flag used to indicates this particular activity is optional in the plan.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Name| |string|optional|Name|Name of Activity Plan|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

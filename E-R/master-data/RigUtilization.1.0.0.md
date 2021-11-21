@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# RigUtilization [Status: Pending]
+# RigUtilization [Status: Accepted]
 The utilization of a rig during the drilling phase of a section
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--RigUtilization:1.0.0`
 * Governance Authorities: OSDU

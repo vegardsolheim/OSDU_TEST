@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# EvaluationPlan [Status: Pending]
+# EvaluationPlan [Status: Accepted]
 A planned evaluation on a drilling operation
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--EvaluationPlan:1.0.0`
 * Governance Authorities: OSDU

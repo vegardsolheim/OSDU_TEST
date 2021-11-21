@@ -187,11 +187,12 @@ class "ActivityPlan" <<master-data>>
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
    class "ActivityCode" <<reference-data>>
    "ActivityPlan" --> "*" "ActivityCode" : "WellPlanningActivities[].ActivityCodeID"
+   class "ActivityLevel" <<reference-data>>
+   "ActivityCode" --> "1" "ActivityLevel" : "ActivityLevelID"
    class "PPFGCurveProbability" <<reference-data>>
    "ActivityPlan" --> "*" "PPFGCurveProbability" : "WellPlanningActivities[].ProductiveTimeStatistics[].ProbabilityTypeID"
    "ActivityPlan" --> "*" "PPFGCurveProbability" : "WellPlanningActivities[].NonProductiveTimeStatistics[].ProbabilityTypeID"
    "ActivityPlan" --> "*" "PPFGCurveProbability" : "WellPlanningActivities[].RateOfPenetrationStatistics[].ProbabilityTypeID"
-   class "ActivityLevel" <<reference-data>>
    "ActivityPlan" --> "*" "ActivityLevel" : "WellPlanningActivities[].ActivityLevel"
    class "Risk" <<master-data>>
    "ActivityPlan" --> "*" "Risk" : "WellPlanningActivities[].RiskIDs[]"

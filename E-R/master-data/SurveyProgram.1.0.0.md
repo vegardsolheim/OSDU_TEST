@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# SurveyProgram [Status: Pending]
+# SurveyProgram [Status: Accepted]
 Describes the non-contextual content of an OSDU Survey Program object.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--SurveyProgram:1.0.0`
 * Governance Authorities: OSDU

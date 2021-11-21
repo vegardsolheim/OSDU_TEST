@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# WellActivityProgram [Status: Pending]
+# WellActivityProgram [Status: Accepted]
 A complete description of an Activity Program for a unique or a set of Well(s) and/or Wellbore(s)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellActivityProgram:1.0.0`
 * Governance Authorities: OSDU
