@@ -7,8 +7,8 @@ There are some interdependencies between different reference value types, which 
  
 Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)
 -----|-----|-----|-----|-----|-----|-----|-----|-----
-ActivityCode:1.0.0|FIXED|Authoring|7394|`ac265cb5`|Committed|&rarr; [ActivityCode.1.0.0.xlsx](../Authoring/ActivityCode.1.0.0.xlsx)|&rarr; [ActivityCode.1.0.0.json](reference-data/FIXED/ActivityCode.1.0.0.json) [1]|<tt>2021&#8209;07&#8209;12&nbsp;13:56:18</tt>
-ActivityLevel:1.0.0|FIXED|Authoring|10|`7c243ff1`|Committed|&rarr; [ActivityLevel.1.0.0.xlsx](../Authoring/ActivityLevel.1.0.0.xlsx)|&rarr; [ActivityLevel.1.0.0.json](reference-data/FIXED/ActivityLevel.1.0.0.json) [2]|<tt>2021&#8209;07&#8209;12&nbsp;13:56:43</tt>
+ActivityCode:1.0.0|FIXED|Authoring|7394|`No SHA yet`|Uncommitted changes|&rarr; [ActivityCode.1.0.0.xlsx](../Authoring/ActivityCode.1.0.0.xlsx)|&rarr; [ActivityCode.1.0.0.json](reference-data/FIXED/ActivityCode.1.0.0.json) [2]|<tt>2021&#8209;07&#8209;12&nbsp;13:56:18</tt>
+ActivityLevel:1.0.0|FIXED|Authoring|10|`7c243ff1`|Committed|&rarr; [ActivityLevel.1.0.0.xlsx](../Authoring/ActivityLevel.1.0.0.xlsx)|&rarr; [ActivityLevel.1.0.0.json](reference-data/FIXED/ActivityLevel.1.0.0.json) [1]|<tt>2021&#8209;07&#8209;12&nbsp;13:56:43</tt>
 ActivityType:1.0.0|LOCAL|Published|2|`c1d72417`|Committed|&rarr; [ActivityType.1.0.0.xlsx](../Published/ActivityType.1.0.0.xlsx)|&rarr; [ActivityType.1.0.0.json](reference-data/LOCAL/ActivityType.1.0.0.json) [3]|<tt>2021&#8209;03&#8209;16&nbsp;11:23:02</tt>
 ActualIndicatorType:1.0.0|LOCAL|Published|3|`c1d72417`|Committed|&rarr; [ActualIndicatorType.1.0.0.xlsx](../Published/ActualIndicatorType.1.0.0.xlsx)|&rarr; [ActualIndicatorType.1.0.0.json](reference-data/LOCAL/ActualIndicatorType.1.0.0.json) [4]|<tt>2021&#8209;03&#8209;16&nbsp;11:23:02</tt>
 AdditiveType:1.0.0|FIXED|Authoring|48|`ef043ee9`|Committed|&rarr; [AdditiveType.1.0.0.xlsx](../Authoring/AdditiveType.1.0.0.xlsx)|&rarr; [AdditiveType.1.0.0.json](reference-data/FIXED/AdditiveType.1.0.0.json) [5]|<tt>2021&#8209;07&#8209;12&nbsp;13:57:02</tt>

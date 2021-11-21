@@ -5,14 +5,14 @@
     "FileName": "Manifests/reference-data/OPEN/ANT_ANTC_OT_SO.json"
   },
   {
-    "kind": "reference-data--ActivityCode:1.0.0",
-    "Key": "ActivityCode.1.0.0",
-    "FileName": "Manifests/reference-data/FIXED/ActivityCode.1.0.0.json"
-  },
-  {
     "kind": "reference-data--ActivityLevel:1.0.0",
     "Key": "ActivityLevel.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/ActivityLevel.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--ActivityCode:1.0.0",
+    "Key": "ActivityCode.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/ActivityCode.1.0.0.json"
   },
   {
     "kind": "reference-data--ActivityType:1.0.0",
