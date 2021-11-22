@@ -1,3 +1,4 @@
+[[_TOC_]]
 <a name="TOC"></a>
 
 # M10 Changes
@@ -86,6 +87,17 @@ relationships were only described in `data.Description`.
 In total, only one record `Schlumberger:DOC` lacks relationships to UnitQuantity and PropertyType because the quantity
 is not (yet) supported and would require an augmentation of the UnitQuantity.1.0.0 manifest - which is not planned.
 
+### Additional Values LogCurveType
+
+Additional values have been added to support checkshots and time-depth curves represented as 
+`work-product-component--WellLog`:
+
+Name | Description | Code
+---|---|---
+Schlumberger:OneWayTime | One Way Time from checkshot | Schlumberger:OneWayTime
+Schlumberger:TwoWayTime | Two Way Time from checkshot | Schlumberger:TwoWayTime
+Schlumberger:SeismicTimeSmoothed | Smoothed seismic time curve.| Schlumberger:SeismicTimeSmoothed
+
 [Back to TOC](#TOC)
 
 ## LogCurveFamily:1.1.0
@@ -123,6 +135,29 @@ Unit property, which can be used to establish relationships.
        the unit was associated. The `data.PropertyType.PropertyTypeID` stays empty, `data.PropertyType.Name` carries the
        original property name as in the source.
     3. If no match was found, the family record is dropped.
+
+### Additional Values LogCurveFamily
+
+Additional values have been added to support checkshots and time-depth curves represented as 
+`work-product-component--WellLog`:
+
+Name | Description | Code
+---|---|---
+Checkshot One-way Time | The checkshot one-way time LogCurveFamily. |	CheckshotOneWayTime
+Checkshot Two-way Time | The checkshot two-way time LogCurveFamily. |	CheckshotTwoWayTime
+One-way Time | General one-way time LogCurveFamily to be used for time-depth relationships. | OneWayTime
+Two-way Time | General two-way time LogCurveFamily to be used for time-depth relationships. | TwoWayTime
+
+## LogCurveMainFamily.1.0.0
+
+### Additional Values LogCurveMainFamily
+
+Additional values have been added to support checkshots and time-depth curves represented as 
+`work-product-component--WellLog`:
+
+Name | Description | Code
+---|---|---
+TimeDepth | This Main Family contains CheckshotOneWayTime, CheckshotTwoWayTime, OneWayTime, and TwoWayTime. | TimeDepth
 
 [Back to TOC](#TOC)
 
