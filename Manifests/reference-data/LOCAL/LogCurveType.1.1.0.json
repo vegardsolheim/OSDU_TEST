@@ -1815260,7 +1815260,7 @@
           "Name": "one way time",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8c8262c9-79fb-43e2-9b94-9098236ccb9e:"
         },
-        "Source": "Workbook Published/LogCurveType.1.1.0.xlsx; commit SHA 4be4abe9.",
+        "Source": "Workbook Published/LogCurveType.1.1.0.xlsx; commit SHA a4743f15.",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:"
       }
     },
@@ -1815295,6 +1815295,47 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8c8262c9-79fb-43e2-9b94-9098236ccb9e:"
         },
         "Source": "Workbook Published/LogCurveType.1.1.0.xlsx; commit SHA 4be4abe9.",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LogCurveType:Schlumberger:TwoWayTime",
+      "kind": "osdu:wks:reference-data--LogCurveType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Schlumberger:TwoWayTime",
+        "NameAlias": [
+          {
+            "AliasName": "TWT",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger:"
+          }
+        ],
+        "Description": "Two Way Time from checkshot",
+        "Code": "Schlumberger:TwoWayTime",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "2021-11-21T12:00:00Z",
+        "AcquisitionCompanyID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger:",
+        "PropertyType": {
+          "Name": "two way time",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4e6ed722-eb26-4175-b743-c15b80e92b46:"
+        },
+        "Source": "Workbook Published/LogCurveType.1.1.0.xlsx; commit SHA a4743f15.",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:"
       }
     }

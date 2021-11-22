@@ -95,6 +95,7 @@ Additional values have been added to support checkshots and time-depth curves re
 Name | Description | Code
 ---|---|---
 Schlumberger:OneWayTime | One Way Time from checkshot | Schlumberger:OneWayTime
+Schlumberger:TwoWayTime | Two Way Time from checkshot | Schlumberger:TwoWayTime
 Schlumberger:SeismicTimeSmoothed | Smoothed seismic time curve.| Schlumberger:SeismicTimeSmoothed
 
 [Back to TOC](#TOC)
@@ -143,7 +144,9 @@ Additional values have been added to support checkshots and time-depth curves re
 Name | Description | Code
 ---|---|---
 Checkshot One-way Time | The checkshot one-way time LogCurveFamily. |	CheckshotOneWayTime
+Checkshot Two-way Time | The checkshot two-way time LogCurveFamily. |	CheckshotTwoWayTime
 One-way Time | General one-way time LogCurveFamily to be used for time-depth relationships. | OneWayTime
+Two-way Time | General two-way time LogCurveFamily to be used for time-depth relationships. | TwoWayTime
 
 ## LogCurveMainFamily.1.0.0
 

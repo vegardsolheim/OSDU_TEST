@@ -72314,6 +72314,72 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:",
         "Source": "Workbook Published/LogCurveFamily.1.1.0.xlsx; commit SHA 4be4abe9."
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LogCurveFamily:CheckshotTwoWayTime",
+      "kind": "osdu:wks:reference-data--LogCurveFamily:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Checkshot Two-way Time",
+        "Description": "The checkshot two-way time LogCurveFamily.",
+        "Code": "CheckshotTwoWayTime",
+        "AttributionAuthority": "OSDU, Schlumberger",
+        "AttributionRevision": "2021-11-21T12:00:00Z",
+        "PropertyType": {
+          "Name": "two way time",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4e6ed722-eb26-4175-b743-c15b80e92b46:"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:",
+        "Source": "Workbook Published/LogCurveFamily.1.1.0.xlsx; commit SHA 9155458c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LogCurveFamily:TwoWayTime",
+      "kind": "osdu:wks:reference-data--LogCurveFamily:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Two-way Time",
+        "Description": "General two-way time LogCurveFamily to be used for time-depth relationships. ",
+        "Code": "TwoWayTime",
+        "AttributionAuthority": "OSDU, Schlumberger",
+        "AttributionRevision": "2021-11-21T12:00:00Z",
+        "PropertyType": {
+          "Name": "two way time",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4e6ed722-eb26-4175-b743-c15b80e92b46:"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:",
+        "Source": "Workbook Published/LogCurveFamily.1.1.0.xlsx; commit SHA 9155458c."
+      }
     }
   ]
 }
