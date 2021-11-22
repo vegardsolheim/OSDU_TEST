@@ -2435,6 +2435,13 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "ParentIDs[]",
+        "targetEntity": "ChronoStratigraphy",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
