@@ -564,7 +564,8 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "AbstractFacilityVerticalMeasurement.1.1.0"
   },
   "AbstractFacilityVerticalMeasurement.1.1.0": {
     "dependencies": [
@@ -624,7 +625,8 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "AbstractFacilityVerticalMeasurement.1.1.0"
   },
   "AbstractFeatureCollection.1.0.0": {
     "dependencies": [],
@@ -7448,7 +7450,8 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "Wellbore.1.1.0"
   },
   "Wellbore.1.1.0": {
     "dependencies": [
@@ -7547,7 +7550,8 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "Wellbore.1.1.0"
   },
   "WellboreMarkerSet.1.0.0": {
     "dependencies": [

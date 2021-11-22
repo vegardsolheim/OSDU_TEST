@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 281-usage-annotation</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 200-reference-point</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2021-11-09 07:39:13+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [SLB]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|c55a92531aa596783265e790114c01cf3b2c096a|_To be updated manually when publishing to the community repository._|
@@ -22,6 +22,7 @@
 |&rarr; [`osdu:wks:AbstractAnyCrsFeatureCollection:1.0.0`](../abstract/AbstractAnyCrsFeatureCollection.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractBinGrid:1.0.0`](../abstract/AbstractBinGrid.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractBusinessRule:1.0.0`](../abstract/AbstractBusinessRule.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractChainedReferencePoint:1.0.0`](../abstract/AbstractChainedReferencePoint.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractCommonResources:1.0.0`](../abstract/AbstractCommonResources.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractCompressionInfo:1.0.0`](../abstract/AbstractCompressionInfo.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractCoordinates:1.0.0`](../abstract/AbstractCoordinates.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -32,6 +33,7 @@
 |&rarr; [`osdu:wks:AbstractFacilitySpecification:1.0.0`](../abstract/AbstractFacilitySpecification.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFacilityState:1.0.0`](../abstract/AbstractFacilityState.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFacilityVerticalMeasurement:1.0.0`](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractFacilityVerticalMeasurement:1.1.0`](../abstract/AbstractFacilityVerticalMeasurement.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractFeatureCollection:1.0.0`](../abstract/AbstractFeatureCollection.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFile:1.0.0`](../abstract/AbstractFile.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFileCollection:1.0.0`](../abstract/AbstractFileCollection.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -51,6 +53,7 @@
 |&rarr; [`osdu:wks:AbstractProjectActivity:1.0.0`](../abstract/AbstractProjectActivity.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractPropertyType:1.0.0`](../abstract/AbstractPropertyType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractQualityMetric:1.0.0`](../abstract/AbstractQualityMetric.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractReferencePoint:1.0.0`](../abstract/AbstractReferencePoint.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractReferencePropertyType:1.0.0`](../abstract/AbstractReferencePropertyType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractReferenceType:1.0.0`](../abstract/AbstractReferenceType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractSpatialLocation:1.0.0`](../abstract/AbstractSpatialLocation.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -100,17 +103,20 @@
 |&rarr; [`osdu:wks:master-data--ActivityTemplateArc:1.0.0`](../master-data/ActivityTemplateArc.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Agreement:1.0.0`](../master-data/Agreement.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Basin:1.0.0`](../master-data/Basin.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--ChainedReferencePoint:1.0.0`](../master-data/ChainedReferencePoint.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Field:1.0.0`](../master-data/Field.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`](../master-data/GeoPoliticalEntity.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Organisation:1.0.0`](../master-data/Organisation.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Play:1.0.0`](../master-data/Play.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Prospect:1.0.0`](../master-data/Prospect.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--ReferencePoint:1.0.0`](../master-data/ReferencePoint.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0`](../master-data/Seismic2DInterpretationSet.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0`](../master-data/Seismic3DInterpretationSet.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0`](../master-data/SeismicAcquisitionSurvey.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--SeismicProcessingProject:1.0.0`](../master-data/SeismicProcessingProject.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Well:1.0.0`](../master-data/Well.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Wellbore:1.0.0`](../master-data/Wellbore.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--Wellbore:1.1.0`](../master-data/Wellbore.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 
 # `reference-data` Schemas
 
@@ -458,3 +464,15 @@
 |&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.0.0`](../work-product-component/WellboreTrajectory.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.1.0`](../work-product-component/WellboreTrajectory.1.1.0.md)|Changes:  in `x-osdu` extensions tags; Conformal with semantic versioning|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
+ 
+# Summary of New Schemas
+**Number of new Schemas: 6**
+ 
+|Kind|Status|Status Local|Status Community|
+|----|----|----|----|
+|&rarr; [`osdu:wks:AbstractChainedReferencePoint:1.0.0`](../abstract/AbstractChainedReferencePoint.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractFacilityVerticalMeasurement:1.1.0`](../abstract/AbstractFacilityVerticalMeasurement.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractReferencePoint:1.0.0`](../abstract/AbstractReferencePoint.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--ChainedReferencePoint:1.0.0`](../master-data/ChainedReferencePoint.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--ReferencePoint:1.0.0`](../master-data/ReferencePoint.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--Wellbore:1.1.0`](../master-data/Wellbore.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|

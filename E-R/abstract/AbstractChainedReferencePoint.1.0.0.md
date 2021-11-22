@@ -49,10 +49,10 @@ Offset to a reference point.
 
 # AbstractChainedReferencePoint.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [AbstractFacilityVerticalMeasurement.1.1.0](AbstractFacilityVerticalMeasurement.1.1.0.md) | ReferencePoint | one |
-| Included by | [ChainedReferencePoint.1.0.0](../master-data/ChainedReferencePoint.1.0.0.md) | Point | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [AbstractFacilityVerticalMeasurement.1.1.0](AbstractFacilityVerticalMeasurement.1.1.0.md) | ReferencePoint | one |  |
+| Included by | [ChainedReferencePoint.1.0.0](../master-data/ChainedReferencePoint.1.0.0.md) | Point | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

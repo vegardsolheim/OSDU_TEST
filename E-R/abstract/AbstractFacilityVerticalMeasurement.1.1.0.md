@@ -61,9 +61,9 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 
 # AbstractFacilityVerticalMeasurement.1.1.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | VerticalMeasurements[].allOf | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | VerticalMeasurements[].allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

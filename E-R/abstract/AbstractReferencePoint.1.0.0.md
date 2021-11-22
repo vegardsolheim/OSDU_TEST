@@ -68,9 +68,9 @@ AbstractReferencePoint is an abstraction allowing one of the schema fragments fo
 
 # AbstractReferencePoint.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [ReferencePoint.1.0.0](../master-data/ReferencePoint.1.0.0.md) | allOf | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [ReferencePoint.1.0.0](../master-data/ReferencePoint.1.0.0.md) | allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
