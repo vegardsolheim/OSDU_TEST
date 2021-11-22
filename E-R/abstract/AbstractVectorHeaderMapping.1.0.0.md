@@ -30,10 +30,10 @@ Array of objects which define the meaning and format of a tabular structure used
 
 # AbstractVectorHeaderMapping.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [File.CompressedVectorHeaders.1.0.0](../dataset/File.CompressedVectorHeaders.1.0.0.md) | allOf | one |
-| Included by | [FileCollection.SEGY.1.0.0](../dataset/FileCollection.SEGY.1.0.0.md) | allOf | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [File.CompressedVectorHeaders.1.0.0](../dataset/File.CompressedVectorHeaders.1.0.0.md) | allOf | one |  |
+| Included by | [FileCollection.SEGY.1.0.0](../dataset/FileCollection.SEGY.1.0.0.md) | allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

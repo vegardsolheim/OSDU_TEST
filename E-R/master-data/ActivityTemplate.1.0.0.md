@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # ActivityTemplate [Status: Accepted]
-Description of one type of activity.
+Description of one type of activity, e.g., a work-step in a workflow.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ActivityTemplate:1.0.0`
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook ActivityTemplate.1.0.0.xlsx](../../Proposals/master-data/ActivityTemplate.1.0.0.xlsx)
@@ -12,7 +12,6 @@ Description of one type of activity.
 * Link to &rarr; [Generated Schema ActivityTemplate.1.0.0.json](../../Generated/master-data/ActivityTemplate.1.0.0.json)
 * Link to &rarr; [Example Record ActivityTemplate.1.0.0.json](../../Examples/master-data/ActivityTemplate.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Worked Examples, Activity](../../Examples/WorkedExamples/Activity/README.md)
-* Link to worked examples in context &rarr; [Topic: WorkProduct versus ActivityTemplate/Activity](../../Examples/WorkedExamples/GeoReferencedImage.1.0.0/work-product/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -100,7 +99,9 @@ Description of one type of activity.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|_data.Parameters[]_| |_object_|_required_|_Parameter Template_|_Description of one parameter that participate in one type of activity. Fragment Description: Description of one parameter that participates in one type of activity. [Without inheritance, combined specializations.]_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.Name| |string|optional|Name|The descriptive name of this activity template or work-step in a workflow.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Description| |string|optional|Description|A detailed textual description of this activity template or workflow.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|_data.Parameters[]_| |_object_|_required_|_Parameter Template_|_The parameters that participate in this type of activity. Fragment Description: Description of one parameter that participates in one type of activity. [Without inheritance, combined specializations.]_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Parameters[].AllowedParameterKind &rarr; [ParameterKind](../reference-data/ParameterKind.1.0.0.md)| |string|optional|Allowed Parameter Kind|If no allowed kind is given, then all kind of data types are allowed.|<code>^[\w\-\.]+:reference-data\-\-ParameterKind:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ParameterKind](../reference-data/ParameterKind.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Parameters[].IsInput| |boolean|required|Is Input|Indicates if the parameter is an input of the activity. If the parameter is a data object and is also an output of the activity, it is strongly advised to use two parameters : one for input and one for output. The reason is to be able to give two different versions strings for the input and output data object which has got obviously the same UUID.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Parameters[].KeyConstraints[]| |string|optional|Key Constraints|Allows to indicate that, in the same activity, this parameter template must be associated to another parameter template identified by its title. The associated parameter value constrains this parameter.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -145,18 +146,16 @@ Description of one type of activity.
 
 # ActivityTemplate.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [AbstractProjectActivity.1.0.0](../abstract/AbstractProjectActivity.1.0.0.md) | ActivityTemplateID | one |
-| Referred to by | [AbstractWPCActivity.1.0.0](../abstract/AbstractWPCActivity.1.0.0.md) | ActivityTemplateID | one |
-| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | OutputInputArcs[].ProducingActivityTemplateID | many (as array) |
-| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | OutputInputArcs[].ConsumingActivityTemplateID | many (as array) |
-| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | ActivityArcs[].PrecedingActivityTemplateID | many (as array) |
-| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | ActivityArcs[].SucceedingActivityTemplateID | many (as array) |
-| Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one |
-| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one |
-| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractProjectActivity.1.0.0](../abstract/AbstractProjectActivity.1.0.0.md) | ActivityTemplateID | one |  |
+| Referred to by | [AbstractWPCActivity.1.0.0](../abstract/AbstractWPCActivity.1.0.0.md) | ActivityTemplateID | one |  |
+| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | OutputInputArcs[].ProducingActivityTemplateID | many (as array) |  |
+| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | OutputInputArcs[].ConsumingActivityTemplateID | many (as array) |  |
+| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | ActivityArcs[].PrecedingActivityTemplateID | many (as array) |  |
+| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | ActivityArcs[].SucceedingActivityTemplateID | many (as array) |  |
+| Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -28,6 +28,8 @@
   },
   "meta": [],
   "data": {
+    "Name": "Simple Reservoir Volume Calculation.",
+    "Description": "A simple work-step describing the inputs and output of a volume calculation",
     "Source": "Operator defined example activity template",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "VersionCreationReason": "Example revision",

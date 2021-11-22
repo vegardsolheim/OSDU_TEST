@@ -1,6 +1,6 @@
 import os
 import copy
-from typing import Tuple
+from typing import Tuple, Union
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
@@ -9,14 +9,12 @@ from Scripts.Logger import Logger
 
 class ReferenceValueRepoScanner(object):
     def __init__(self, priority_list: list):
-        self.books = dict()
-        self.manifests = dict()
-        self.type_catalog = dict()
+        self.books = {}
+        self.manifests = {}
+        self.type_catalog = {}
         if Constants.REFERENCE_VALUES_REPO is not None:
             self.type_catalog = self.__load_type_catalog()
-            folders = list()
-            for item in priority_list:
-                folders.append([item.strip()])
+            folders = [[item.strip()] for item in priority_list]
             for folder in reversed(folders):
                 files = Utility.find_files(folder, Constants.REFERENCE_VALUES_REPO,
                                            search_expression='*' + Constants.EXCEL_EXTENSION)
@@ -42,16 +40,23 @@ class ReferenceValueRepoScanner(object):
             governance = os.path.basename( os.path.dirname(manifest_path))
         return state, governance
 
+    def find_latest_manifest_version(self, entity: str) -> Union[str, None]:
+        start_with = '.'.join(entity.split('.')[:-2])
+        for key in self.manifests.keys():
+            if key.startswith(start_with):
+                return key
+        return None
+
     @staticmethod
     def __load_type_catalog() -> dict:
         folders = copy.deepcopy(Constants.MANIFESTS_FOLDER)
         folders.append(Constants.TYPE)
         search = Constants.TYPE_MANIFESTS.format('Type*')
         result = Utility.find_files(Constants.MANIFESTS_FOLDER, Constants.REFERENCE_VALUES_REPO, search)
-        catalog = dict()
+        catalog = {}
         if len(result) > 0:
             path = list(reversed(result))[0]
-            catalog = dict()
+            catalog = {}
             raw_catalog = Utility.load_json(path)
             for item in raw_catalog.get(Constants.MANIFEST_REF_DATA):
                 data = item.get(Constants.SYS_DATA, dict())

@@ -39,7 +39,7 @@ class MainExampleGenerator(object):
         parser.add_argument('-q', action='store_true', help='Quick, skip reference-value validation (default false)',
                             default=False)
         arguments = parser.parse_args()
-        self.fragments = dict()
+        self.fragments = {}
         if arguments.v is None and arguments.e is None:
             we = WorkedExamples()
             for file in we.get_jsons_to_validate():
@@ -118,11 +118,7 @@ class MainExampleGenerator(object):
             Logger.log_error_or_warning('Error: invalid record path.')
             exit(-1)
         record = Utility.load_json(arguments.v)
-        if isinstance(record, list):
-            records = record
-        else:
-            records = [record]
-        return records
+        return record if isinstance(record, list) else [record]
 
     @staticmethod
     def __validate_one(path, record):
@@ -180,22 +176,21 @@ class MainExampleGenerator(object):
         paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, entity + '.*')
         if len(paths) > 0:
             return paths[0]
-        else:
-            group = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
-            entity = Constants.get_generic_entity_name_for_group_type(group) + '*.*'
-            paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, entity)
-            if len(paths) > 0:
-                return paths[0]
-            Logger.log_error_or_warning('Warning: kind {} did not resolve into an OSDU canonical kind.'.format(kind))
+        group = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+        entity = Constants.get_generic_entity_name_for_group_type(group) + '*.*'
+        paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, entity)
+        if len(paths) > 0:
+            return paths[0]
+        Logger.log_error_or_warning('Warning: kind {} did not resolve into an OSDU canonical kind.'.format(kind))
         return None
 
     @staticmethod
     def __extract_entity_name(arguments, kind):
-        if arguments.e is not None:
-            entity = arguments.e.split('.')[0]
-        else:
-            entity = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
-        return entity
+        return (
+            arguments.e.split('.')[0]
+            if arguments.e is not None
+            else kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+        )
 
     def __validate_reference_manifests(self, entity, schema, arguments: argparse.Namespace):
         if arguments.q:
@@ -285,7 +280,7 @@ class MainExampleGenerator(object):
     @staticmethod
     def __all_entities():
         paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)  # all .json
-        entities = list()
+        entities = []
         for path in paths:
             schema = Utility.load_json(path)
             if isinstance(schema, dict):
@@ -300,12 +295,10 @@ class MainExampleGenerator(object):
     @staticmethod
     def __selected_entities(csv: str) -> list:
         es = csv.split(',')
-        result = list()
+        result = []
         for entity in es:
             paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, entity + '.*')
-            if len(paths) > 0:
-                result.extend(paths)
-            else:
+            if len(paths) <= 0:
                 paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, entity + '*')
-                result.extend(paths)
+            result.extend(paths)
         return result

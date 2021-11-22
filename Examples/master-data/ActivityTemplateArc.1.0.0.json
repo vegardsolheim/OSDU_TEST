@@ -146,6 +146,7 @@
     },
     "VersionCreationReason": "Example VersionCreationReason",
     "Name": "Example Name",
+    "Description": "Example Description",
     "OutputInputArcs": [
       {
         "ProducingActivityTemplateID": "namespace:master-data--ActivityTemplate:SomeUniqueActivityTemplateID:",

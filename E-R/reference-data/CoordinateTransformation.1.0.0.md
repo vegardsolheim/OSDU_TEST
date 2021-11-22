@@ -12,6 +12,7 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 * Link to &rarr; [Generated Schema CoordinateTransformation.1.0.0.json](../../Generated/reference-data/CoordinateTransformation.1.0.0.json)
 * Link to &rarr; [Example Record CoordinateTransformation.1.0.0.json](../../Examples/reference-data/CoordinateTransformation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellboreMarkerSet:1.1.0`](../../Examples/WorkedExamples/WellboreMarkerSet.1.1.0/README.md)
 * Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -191,12 +192,10 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 
 # CoordinateTransformation.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | TransformationID | one |
-| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one |
-| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | TransformationID | one |  |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -73,14 +73,14 @@ A meta data item, which allows the association of named properties or property v
 
 # AbstractMetaItem.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [AbstractSystemProperties.1.0.0](AbstractSystemProperties.1.0.0.md) | meta[] | many (as array) |
-| Included by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | meta[] | many (as array) |
-| Included by | [GenericMasterData.1.0.0](../manifest/GenericMasterData.1.0.0.md) | meta[] | many (as array) |
-| Included by | [GenericReferenceData.1.0.0](../manifest/GenericReferenceData.1.0.0.md) | meta[] | many (as array) |
-| Included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | meta[] | many (as array) |
-| Included by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | meta[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [AbstractSystemProperties.1.0.0](AbstractSystemProperties.1.0.0.md) | meta[] | many (as array) |  |
+| Included by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | meta[] | many (as array) |  |
+| Included by | [GenericMasterData.1.0.0](../manifest/GenericMasterData.1.0.0.md) | meta[] | many (as array) |  |
+| Included by | [GenericReferenceData.1.0.0](../manifest/GenericReferenceData.1.0.0.md) | meta[] | many (as array) |  |
+| Included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | meta[] | many (as array) |  |
+| Included by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | meta[] | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

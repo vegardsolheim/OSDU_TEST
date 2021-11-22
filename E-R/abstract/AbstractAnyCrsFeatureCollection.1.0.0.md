@@ -189,9 +189,9 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 
 # AbstractAnyCrsFeatureCollection.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [AbstractSpatialLocation.1.0.0](AbstractSpatialLocation.1.0.0.md) | AsIngestedCoordinates | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [AbstractSpatialLocation.1.0.0](AbstractSpatialLocation.1.0.0.md) | AsIngestedCoordinates | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

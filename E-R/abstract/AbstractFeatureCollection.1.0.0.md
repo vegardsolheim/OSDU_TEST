@@ -184,9 +184,9 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 
 # AbstractFeatureCollection.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [AbstractSpatialLocation.1.0.0](AbstractSpatialLocation.1.0.0.md) | Wgs84Coordinates | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [AbstractSpatialLocation.1.0.0](AbstractSpatialLocation.1.0.0.md) | Wgs84Coordinates | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

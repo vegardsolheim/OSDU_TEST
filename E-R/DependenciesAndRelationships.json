@@ -378,6 +378,7 @@
       },
       {
         "cardinality": "*",
+        "isDeprecated": true,
         "name": "FacilityNameAliases[]",
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
@@ -846,6 +847,7 @@
     "relations": [
       {
         "cardinality": "*",
+        "isDeprecated": true,
         "name": "ProjectNames[]",
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
@@ -1770,6 +1772,7 @@
       },
       {
         "cardinality": "*",
+        "isDeprecated": true,
         "name": "BasinNameAliases[]",
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
@@ -2628,6 +2631,7 @@
       },
       {
         "cardinality": "*",
+        "isDeprecated": true,
         "name": "FieldNameAliases[]",
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
@@ -3564,6 +3568,7 @@
       },
       {
         "cardinality": "*",
+        "isDeprecated": true,
         "name": "GeoPoliticalEntityNameAliases[]",
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
@@ -4342,6 +4347,7 @@
       },
       {
         "cardinality": "*",
+        "isDeprecated": true,
         "name": "OrganisationNameAliases[]",
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
@@ -4905,6 +4911,7 @@
       },
       {
         "cardinality": "*",
+        "isDeprecated": true,
         "name": "PlayNameAliases[]",
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
@@ -5113,6 +5120,7 @@
       },
       {
         "cardinality": "*",
+        "isDeprecated": true,
         "name": "ProspectNameAliases[]",
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
@@ -7452,7 +7460,8 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "WellLog.1.1.0"
   },
   "WellLog.1.1.0": {
     "dependencies": [
@@ -7575,7 +7584,8 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "WellLog.1.1.0"
   },
   "WellLogSamplingDomainType.1.0.0": {
     "dependencies": [
@@ -7757,7 +7767,8 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "WellboreMarkerSet.1.1.0"
   },
   "WellboreMarkerSet.1.1.0": {
     "dependencies": [
@@ -7831,7 +7842,8 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "WellboreMarkerSet.1.1.0"
   },
   "WellboreTrajectory.1.0.0": {
     "dependencies": [
@@ -7912,7 +7924,8 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "WellboreTrajectory.1.1.0"
   },
   "WellboreTrajectory.1.1.0": {
     "dependencies": [
@@ -8021,7 +8034,8 @@
         "targetGroup": "master-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "WellboreTrajectory.1.1.0"
   },
   "WellboreTrajectoryType.1.0.0": {
     "dependencies": [

@@ -28,12 +28,12 @@ The activity can be related to a TemplateActivity:
 
 TemplateActivity is a master-data item and can be referred to by many activity runs, 
 see [ActivityTemplateID](Activity_Simple.1.0.0.json#L47). The expected inputs and 
-outputs are declared in the [Parameters array](ActivityTemplate_Simple.1.0.0.json#34):
-* [Horizon Above Contact](ActivityTemplate_Simple.1.0.0.json#L39) as a relationship to 
-  an [object of type](ActivityTemplate_Simple.1.0.0.json#L41) `DataObjectContentType` 
+outputs are declared in the [Parameters array](ActivityTemplate_Simple.1.0.0.json#36):
+* [Horizon Above Contact](ActivityTemplate_Simple.1.0.0.json#L41) as a relationship to 
+  an [object of type](ActivityTemplate_Simple.1.0.0.json#L43) `DataObjectContentType` 
   as `work-product-component--SeismicHorizon`.
-* [Contact Depth](ActivityTemplate_Simple.1.0.0.json#L50) as a number of type double.
-* [Volume above Contact](ActivityTemplate_Simple.1.0.0.json#L59)
+* [Contact Depth](ActivityTemplate_Simple.1.0.0.json#L52) as a number of type double.
+* [Volume above Contact](ActivityTemplate_Simple.1.0.0.json#L61)
 
 # Non-trivial Example
 
@@ -47,10 +47,10 @@ volume can be computed against multiple contacts.
 
 The `ActivityTemplate` for this non-trivial activity has four parameters types declared,
 all of them as arrays with unlimited number of elements, minimum 1 though:
-1. ["Horizon Above Contact"](ActivityTemplate_NonTrivial.1.0.0.json#L39) input SeismicHorizon
-1. ["Contact Depth"](ActivityTemplate_NonTrivial.1.0.0.json#L50) - input double value
-1. ["Fluid Volume above Contact"](ActivityTemplate_NonTrivial.1.0.0.json#L59) - output double value
-1. ["Fluid Statistics"](ActivityTemplate_NonTrivial.1.0.0.json#L68) - output FluidStatistics 
+1. ["Horizon Above Contact"](ActivityTemplate_NonTrivial.1.0.0.json#L37) input SeismicHorizon
+1. ["Contact Depth"](ActivityTemplate_NonTrivial.1.0.0.json#L48) - input double value
+1. ["Fluid Volume above Contact"](ActivityTemplate_NonTrivial.1.0.0.json#L57) - output double value
+1. ["Fluid Statistics"](ActivityTemplate_NonTrivial.1.0.0.json#L64) - output FluidStatistics 
    (assumed work-product-component)
    
 ### Activity Record

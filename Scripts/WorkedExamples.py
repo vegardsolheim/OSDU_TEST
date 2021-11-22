@@ -44,15 +44,28 @@ class WorkedExamples(object):
             if isinstance(js, dict):
                 kind = js.get(Constants.SYS_KIND)
                 self.__add_to_kind_dictionary(kind, file)
+                if kind and kind.startswith('osdu:wks:Manifest'):
+                    self.__scan_manifest_for_kinds(js, file)
 
     def __add_to_kind_dictionary(self, kind: Union[str, None], file: str):
-        if kind is not None:
+        if kind is not None and kind not in ['Unit', 'CRS', 'DateTime', 'AzimuthReference']:
             if kind not in self.kinds:
                 self.kinds[kind] = {self.RECORDS: [], self.READMES: []}
             md = self.__find_md_for_file(file)
             self.kinds[kind][self.RECORDS].append(file)
             if md is not None and md not in self.kinds[kind][self.READMES]:
                 self.kinds[kind][self.READMES].append(md)
+
+    def __scan_manifest_for_kinds(self, manifest, file: str):
+        if isinstance(manifest, dict):
+            for k, v in manifest.items():
+                if k == Constants.SYS_KIND and isinstance(v, str):
+                    self.__add_to_kind_dictionary(v, file)
+                else:
+                    self.__scan_manifest_for_kinds(v, file)
+        elif isinstance(manifest, list):
+            for item in manifest:
+                self.__scan_manifest_for_kinds(item, file)
 
     def __add_to_readme_to_dictionary(self, kind: Union[str, None], md: str):
         if kind is not None:
@@ -137,5 +150,3 @@ class WorkedExamples(object):
     def __sort_readme_references(self):
         for value in self.kinds.values():
             value[self.READMES] = sorted(value.get(self.READMES, []))
-
-
