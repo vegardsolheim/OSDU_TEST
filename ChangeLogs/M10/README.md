@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # M10 Changes
 
 ## OSDUJsonExtensions
@@ -39,6 +41,10 @@ associated with ratios, which - by name - would better be associated to UnitQuan
 decided to stay true to the [Energistics PWLS definitions](../../Resources/Energistics/PWLS%20v3.0%20Properties.xlsx)
 _Primary QuantityClass_, which assigns those properties indeed to a non-dimensional quantity.
 
+## StandardsOrganisation
+
+Added a value for ICS for "International Commission on Stratigraphy" https://stratigraphy.org.
+
 ## Well Planning Domain
 
 M10 integrates the reference data support for well planning schemas. The following reference data types are added:
@@ -50,7 +56,7 @@ M10 integrates the reference data support for well planning schemas. The followi
 | `osdu:wks:reference-data--AdditiveType:1.0.0` | Items added to cement slurry or cement spacers, washes and fluids | FIXED | 48 | [AdditiveType.1.0.0.xlsx](../../Authoring/AdditiveType.1.0.0.xlsx) | [AdditiveType.1.0.0.json](../../Manifests/reference-data/FIXED/AdditiveType.1.0.0.json) |
 | `osdu:wks:reference-data--BhaStatus:1.0.0` | The status of the Bottom Hole Assembly. Proposed reference values: final, progress, plan, unknown | OPEN | 2 | [BhaStatus.1.0.0.xlsx](../../Authoring/BhaStatus.1.0.0.xlsx) | [BhaStatus.1.0.0.json](../../Manifests/reference-data/OPEN/BhaStatus.1.0.0.json) |
 | `osdu:wks:reference-data--CementJobType:1.0.0` | A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown | OPEN | 4 | [CementJobType.1.0.0.xlsx](../../Authoring/CementJobType.1.0.0.xlsx) | [CementJobType.1.0.0.json](../../Manifests/reference-data/OPEN/CementJobType.1.0.0.json) |
-| `osdu:wks:reference-data--ChronoStratigraphy:1.0.0` | Chronostratigraphic classification | OPEN | 180 | [ChronoStratigraphy.1.0.0.xlsx](../../Authoring/ChronoStratigraphy.1.0.0.xlsx) | [ChronoStratigraphy.1.0.0.json](../../Manifests/reference-data/OPEN/ChronoStratigraphy.1.0.0.json) |
+| `osdu:wks:reference-data--ChronoStratigraphy:1.0.0` | Chronostratigraphic classification | OPEN | 180 | [ChronoStratigraphy.1.0.0.xlsx](../../Authoring/xChronoStratigraphy.1.0.0.xlsx) | [ChronoStratigraphy.1.0.0.json](../../Manifests/reference-data/OPEN/ChronoStratigraphy.1.0.0.json) |
 | `osdu:wks:reference-data--ContactRoleType:1.0.0` | Role of the contact within the associated organisation, such as Account owner, Sales Representative, Technical Support, Project Manager, Party Chief, Client Representative, Senior Observer. | OPEN | 7 | [ContactRoleType.1.0.0.xlsx](../../Authoring/ContactRoleType.1.0.0.xlsx) | [ContactRoleType.1.0.0.json](../../Manifests/reference-data/OPEN/ContactRoleType.1.0.0.json) |
 | `osdu:wks:reference-data--FluidPropertyFacetName:1.0.0` | Reference list of facet names, includes items such as such as  Minimum, Maximum  and Average | OPEN | 5 | [FluidPropertyFacetName.1.0.0.xlsx](../../Authoring/FluidPropertyFacetName.1.0.0.xlsx) | [FluidPropertyFacetName.1.0.0.json](../../Manifests/reference-data/OPEN/FluidPropertyFacetName.1.0.0.json) |
 | `osdu:wks:reference-data--FluidPropertyName:1.0.0` | Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio | OPEN | 21 | [FluidPropertyName.1.0.0.xlsx](../../Authoring/FluidPropertyName.1.0.0.xlsx) | [FluidPropertyName.1.0.0.json](../../Manifests/reference-data/OPEN/FluidPropertyName.1.0.0.json) |
