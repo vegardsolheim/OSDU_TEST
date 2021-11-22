@@ -206,6 +206,7 @@
   ],
   "ManifestsToBeInternallyOrdered": [
     "ANT_ANTC_OT_SO",
+    "ChronoStratigraphy.1.0.0",
     "PropertyType.1.0.0",
     "UnitOfMeasureConfiguration.1.0.0",
     "CRS_CT",
