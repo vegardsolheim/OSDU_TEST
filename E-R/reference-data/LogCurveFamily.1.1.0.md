@@ -101,7 +101,7 @@ LogCurveFamily is the detailed Geological Physical Quantity Measured - such as n
 
 * Status: Published
 * Governance: LOCAL
-* The table below **is truncated** and shows only 100 of total 2194 values in the reference-values repository's manifest.
+* The table below **is truncated** and shows only 100 of total 2198 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--LogCurveFamily:`|Code|Name|Description|AttributionAuthority|AttributionRevision|PropertyType.Name|PropertyType.PropertyTypeID|UnitQuantityID|Source|

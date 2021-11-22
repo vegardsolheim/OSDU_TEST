@@ -89,7 +89,7 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 * **Note:** The example records refer to a newer schema version LogCurveType.1.1.0.
 * Status: Published
 * Governance: LOCAL
-* The table below **is truncated** and shows only 100 of total 42917 values in the reference-values repository's manifest.
+* The table below **is truncated** and shows only 100 of total 42920 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--LogCurveType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|AttributionAuthority|AttributionRevision|AcquisitionCompanyID|PropertyType.Name|PropertyType.PropertyTypeID|UnitQuantityID|Source|
