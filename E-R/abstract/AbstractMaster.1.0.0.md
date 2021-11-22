@@ -56,24 +56,23 @@ Properties shared with all master-data schema instances.
 
 # AbstractMaster.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | allOf | one |
-| Included by | [ActivityTemplateArc.1.0.0](../master-data/ActivityTemplateArc.1.0.0.md) | allOf | one |
-| Included by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | allOf | one |
-| Included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | allOf | one |
-| Included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | allOf | one |
-| Included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | allOf | one |
-| Included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | allOf | one |
-| Included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | allOf | one |
-| Included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | allOf | one |
-| Included by | [Seismic2DInterpretationSet.1.0.0](../master-data/Seismic2DInterpretationSet.1.0.0.md) | allOf | one |
-| Included by | [Seismic3DInterpretationSet.1.0.0](../master-data/Seismic3DInterpretationSet.1.0.0.md) | allOf | one |
-| Included by | [SeismicAcquisitionSurvey.1.0.0](../master-data/SeismicAcquisitionSurvey.1.0.0.md) | allOf | one |
-| Included by | [SeismicProcessingProject.1.0.0](../master-data/SeismicProcessingProject.1.0.0.md) | allOf | one |
-| Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | allOf | one |
-| Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | allOf | one |
-| Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | allOf | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | allOf | one |  |
+| Included by | [ActivityTemplateArc.1.0.0](../master-data/ActivityTemplateArc.1.0.0.md) | allOf | one |  |
+| Included by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | allOf | one |  |
+| Included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | allOf | one |  |
+| Included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | allOf | one |  |
+| Included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | allOf | one |  |
+| Included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | allOf | one |  |
+| Included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | allOf | one |  |
+| Included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | allOf | one |  |
+| Included by | [Seismic2DInterpretationSet.1.0.0](../master-data/Seismic2DInterpretationSet.1.0.0.md) | allOf | one |  |
+| Included by | [Seismic3DInterpretationSet.1.0.0](../master-data/Seismic3DInterpretationSet.1.0.0.md) | allOf | one |  |
+| Included by | [SeismicAcquisitionSurvey.1.0.0](../master-data/SeismicAcquisitionSurvey.1.0.0.md) | allOf | one |  |
+| Included by | [SeismicProcessingProject.1.0.0](../master-data/SeismicProcessingProject.1.0.0.md) | allOf | one |  |
+| Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | allOf | one |  |
+| Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

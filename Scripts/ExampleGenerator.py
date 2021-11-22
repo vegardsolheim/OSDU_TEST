@@ -308,7 +308,7 @@ class ExampleGenerator(object):
     def __is_deprecated(schema_fragment) -> bool:
         if isinstance(schema_fragment, dict):
             description = schema_fragment.get(Constants.DESCRIPTION)
-            if description is not None and description.startswith('DEPRECATED'):
+            if description is not None and description.startswith(Constants.DEPRECATED):
                 return True
         return False
 

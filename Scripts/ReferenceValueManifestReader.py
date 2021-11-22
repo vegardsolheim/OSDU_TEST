@@ -17,18 +17,22 @@ class ReferenceValueManifestReader(object):
         self.scanner = ReferenceValueRepoScanner(published_proposed_priority)
         self.entity = ''
         self.entity_name = ''
+        self.original_entity = ''
         self.headers = []
         self.table = []
         self.state = ''
         self.governance = ''
         self.manifest_records = []
 
-    def read_manifest(self, entity: str):
+    def read_manifest(self, original_entity: str):
         self.table.clear()
         self.headers.clear()
-        if entity in self.scanner.manifests:
+        entity = original_entity if original_entity in self.scanner.manifests else \
+            self.scanner.find_latest_manifest_version(original_entity)
+        if entity:
             self.truncated = False
             self.entity = entity
+            self.original_entity = original_entity
             file_path = self.scanner.manifests[entity]
             self.state, self.governance = self.scanner.get_state__and_governance_for_entity(entity)
             self.manifest_records = []
@@ -103,6 +107,8 @@ class ReferenceValueManifestReader(object):
         if self.is_ok():
             last = '\n'
             lines.append('\n# Reference Values for {}\n'.format(self.entity))
+            if self.original_entity != self.entity:
+                lines.append('* **Note:** The example records refer to a newer schema version {}.'.format(self.entity))
             lines.append('* Status: {}'.format(self.state))
             lines.append('* Governance: {}'.format(self.governance))
             if self.manifest_records:
@@ -119,10 +125,10 @@ class ReferenceValueManifestReader(object):
                 for key in self.headers:
                     value = item.get(key)
                     if (
-                        '[]' in key
-                        and isinstance(value, list)
-                        or '[]' not in key
-                        and isinstance(value, list)
+                            '[]' in key
+                            and isinstance(value, list)
+                            or '[]' not in key
+                            and isinstance(value, list)
                     ):
                         value = ', <br>'.join(value)
                     elif '[]' in key:

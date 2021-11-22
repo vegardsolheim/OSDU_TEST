@@ -39,6 +39,20 @@ class VirtualProperties(object):
     def get_virtual_property_as_json(self):
         return self.virtual_properties
 
+    @staticmethod
+    def get_default_priority_from_schema(schema, what: str) -> list:
+        try:
+            array = schema.get(Constants.OSDU_VIRTUAL_PROPERTIES, {}).get(what, {}).get(
+                Constants.VIRTUAL_PRIORITY, [])
+            result = [
+                element.get(Constants.PATH)
+                for element in array
+                if Constants.PATH in element
+            ]
+        except AttributeError:
+            result = []
+        return result
+
     def __extract_flattened_header_names(self):
         headers = ['Virtual Property Name']
         for key, value in self.virtual_properties.items():

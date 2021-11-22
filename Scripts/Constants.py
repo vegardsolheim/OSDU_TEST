@@ -43,6 +43,7 @@ class Constants(object):
     MANIFESTS_FOLDER = ['Manifests']
     EXAMPLES_FOLDER = ['Examples']
     WORKED_EXAMPLES_FOLDER = ['Examples', 'WorkedExamples']
+    MIGRATION_FOLDER = ['Guides', 'MigrationGuides']
     REFERENCE_VALUES_REPO = os.getenv('REFERENCE_VALUES_REPO')
     PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
     ER_FOLDER = ['E-R']
@@ -84,6 +85,7 @@ class Constants(object):
     ANY_GROUP = 'any-group-type'
     EMPTY_OBJECT = {'type': 'object'}
     DEPENDENCIES = 'DependenciesAndRelationships.json'
+    SUPERSEDED_BY = 'superseded_by'
     TYPE_MANIFESTS = '{}.Manifests.json'
     REFERENCE_VALUES_FOLDER = ['Generated', 'reference-values']
     DICTIONARY_EXT = '.dictionary'
@@ -122,6 +124,7 @@ class Constants(object):
     DUMMY_DATA_BLOCK = {TYPE: OBJECT,
                         DESCRIPTION: "The data block containing the kind-specific payload. The actual schema "
                                      "is defined by the 'kind', resolvable via the Schema Service."}
+    DEPRECATED = 'DEPRECATED'
     # Manifest constants
     LEGAL_TAGS = ['{{LEGAL_TAG}}']
     OTHER_RELEVANT_COUNTRIES = [
@@ -429,8 +432,5 @@ class Constants(object):
 
     @staticmethod
     def entity_name_from_entity_version(entity_version: str) -> str:
-        result = entity_version
         parts = entity_version.split('.')
-        if len(parts) > 3:
-            result = '.'.join(parts[:-3])
-        return result
+        return '.'.join(parts[:-3]) if len(parts) > 3 else entity_version

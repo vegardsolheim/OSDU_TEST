@@ -10,10 +10,10 @@ class LocalRepo(object):
                 self.remote_url = self.remove_credentials(url)
 
     def find_files_to_update(self, extension: str) -> list:
-        result = list()
-        for item in self.repo.untracked_files:  # new files
-            if item.endswith(extension):
-                result.append(item)
+        result = [
+            item for item in self.repo.untracked_files if item.endswith(extension)
+        ]
+
         for item in self.repo.index.diff(None):  # inplace changes, normal edits
             if item.b_path.endswith(extension):
                 result.append(item.b_path)

@@ -29,9 +29,9 @@ A property, characteristic, or attribute about a facility that is not described 
 
 # AbstractFacilitySpecification.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilitySpecifications[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [AbstractFacility.1.0.0](AbstractFacility.1.0.0.md) | FacilitySpecifications[] | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

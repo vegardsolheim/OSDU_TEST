@@ -60,12 +60,12 @@ class ProposalGenerator(object):
         self.sheets = {}
         self.nested_sheet_template = None
         self.sem_version = arguments.v
+        self.update = arguments.update or arguments.update_no_override
         self.no_override = arguments.update_no_override  # only used with __update_proposal
 
         if isinstance(arguments.e, str):
-            if arguments.update:
-                source = Utility.get_proposal_path(arguments.e, False)
-                self.__update_proposal(source)
+            if self.update:
+                self.__update_proposal(arguments.e)
                 return  # done
             else:
                 source = Utility.get_generated_path(arguments.e, False)
@@ -100,6 +100,7 @@ class ProposalGenerator(object):
                             Constants.DESCRIPTION: 'A description of OneProperty.',
                             Constants.EXAMPLE: 'ExampleValue'}}}}}
         self.__setup_main_sheet()
+        self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         os.makedirs(os.path.dirname(self.workbook_path), exist_ok=True)
         self.workbook.save()
 
@@ -121,7 +122,8 @@ class ProposalGenerator(object):
         self.workbook = OsduProposalTemplate(wb_path)
         self.entity_prp = self.__extract_entity_properties()
         self.__setup_main_sheet()
-        self.workbook.add_virtual_properties_sheet(self.virtual_properties)
+        if self.folder != Constants.ABSTRACT:
+            self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         self.workbook.save()
 
     def __scan_properties(self, ws: WS, schema=None, start_idx=0):
@@ -131,7 +133,6 @@ class ProposalGenerator(object):
                 schema = schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA, dict())
                 if len(schema) == 0:  # try SDU
                     schema = self.generated.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA.title(), dict())
-        default_title = schema.get(Constants.TITLE)
         prp = schema.get(Constants.PROPERTIES)
         if prp is None:
             if Constants.ONE_OF in schema:
@@ -145,8 +146,6 @@ class ProposalGenerator(object):
             required = schema.get(Constants.REQUIRED, list())
             for n, (k, p) in enumerate(prp.items()):
                 record = self.__make_property_record(k, p, required)
-                # if n == 0 and record[Pgc.REC_TIT] == '' and default_title and len(default_title) > 0:
-                #     record[Pgc.REC_TIT] = default_title  # this is to make sure the object title survives.
                 self.workbook.add_record_to_sheet(ws, record, start_idx)
                 start_idx += 1
         return start_idx
@@ -197,9 +196,8 @@ class ProposalGenerator(object):
             result[Pgc.REC_ACT] = 'No change'  # this is default
             self.__set_flags(name, required, prp, result)
             self.__set_attribution_and_standard(prp, result)
-            if Constants.CONST in prp:
-                self.__make_constant(prp, result)
-            else:
+            is_const = self.__make_constant(prp, result)
+            if not is_const:
                 t = ''
                 if Constants.D_REF in prp or Constants.ALL_OF in prp:
                     t = Constants.OBJECT  # default for $ref is object
@@ -368,8 +366,10 @@ class ProposalGenerator(object):
         result[Pgc.REC_ROV] = '1.0.0'
 
     @staticmethod
-    def __make_constant(prp: dict, result: dict):
-        constant = prp[Constants.CONST]
+    def __make_constant(prp: dict, result: dict) -> bool:
+        constant = prp.get(Constants.CONST)
+        is_const = constant is not None
+        natural_key = prp.get(Constants.X_NATURAL_KEY)
         if isinstance(constant, str):
             t = 'string'
         elif isinstance(constant, int):
@@ -378,9 +378,16 @@ class ProposalGenerator(object):
             t = 'number'
         else:
             t = ''
-        result[Pgc.REC_TYP] = t
-        result[Pgc.REC_DSC] = prp.get(Constants.DESCRIPTION, '')
-        result[Pgc.REC_CON] = constant
+        if is_const:
+            result[Pgc.REC_TYP] = t
+            result[Pgc.REC_DSC] = prp.get(Constants.DESCRIPTION, '')
+            if natural_key is not None:
+                result[Pgc.REC_CON] = json.dumps({Constants.CONST: constant, Constants.X_NATURAL_KEY: natural_key})
+            else:
+                result[Pgc.REC_CON] = constant
+        elif natural_key is not None:
+            result[Pgc.REC_CON] = json.dumps({Constants.X_NATURAL_KEY: natural_key})
+        return is_const
 
     def __create_workbook_path_and_check(self, source: str) -> str:
         source = self.__adjust_sem_version_number_in_path(source)
@@ -416,6 +423,8 @@ class ProposalGenerator(object):
         else:
             result[Pgc.HDR_GOV] = ''
             result[Pgc.HDR_AUT] = ''
+        self.generated = {}
+        self.__set_virtual_property_defaults(result)
         return result
 
     def __extract_entity_properties(self) -> dict:
@@ -453,6 +462,8 @@ class ProposalGenerator(object):
                 priorities = [{Constants.PATH: 'data.FacilityName'}]
             elif group_type == Constants.MASTER_DATA_PROJECT:
                 priorities = [{Constants.PATH: 'data.ProjectName'}]
+            else:
+                priorities = [{Constants.PATH: 'data.Name'}]  # default
             if priorities:
                 vp[Constants.VIRTUAL_DEFAULT_NAME] = \
                     Constants.create_virtual_property_structure(Constants.STRING, priorities)
@@ -528,14 +539,19 @@ class ProposalGenerator(object):
             Pgc.HDR_VER: '0.0.0' if parent_name == '' else parent_name,
         }
 
-    def __update_proposal(self, source: str):
-        if not source:
+    def __update_proposal(self, entity_name: str):
+        if not entity_name:
             exit('Error: no proposal to update.')
-        fn = os.path.splitext(os.path.basename(source))[0]
+        proposal_source = Utility.get_proposal_path(entity_name, False)
+        schema_source = Utility.get_generated_path(entity_name, False)
+        self.generated = Utility.load_json(schema_source)
+        vp = self.generated.get(Constants.OSDU_VIRTUAL_PROPERTIES, {})
+        self.virtual_properties = VirtualProperties(vp)
+        fn = os.path.splitext(os.path.basename(proposal_source))[0]
         self.sem_version = '.'.join(fn.split('.')[-3:])
-        self.workbook_path = source.replace(Constants.EXCEL_EXTENSION, '.upd' + Constants.EXCEL_EXTENSION)
+        self.workbook_path = proposal_source.replace(Constants.EXCEL_EXTENSION, '.upd' + Constants.EXCEL_EXTENSION)
         self.workbook = OsduProposalTemplate(self.workbook_path)
-        self.__read_workbook(source)
+        self.__read_workbook(proposal_source)
         os.makedirs(os.path.dirname(self.workbook_path), exist_ok=True)
         self.workbook.save()
         print(self.UPDATE_MESSAGE.format(fn, self.workbook_path))
@@ -546,6 +562,8 @@ class ProposalGenerator(object):
         for sheet in sheets:
             if sheet != Pc.VALIDATION_SHEET:
                 self.__update_sheet(wb[sheet], sheet)
+        if Pc.VIRTUAL_PROPERTIES_SHEET not in sheets:
+            self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         wb.close()
 
     def __update_sheet(self, sheet: openpyxl.workbook.workbook.Worksheet, sheet_name: str):
