@@ -6898,7 +6898,7 @@
 				},
 				{
 					"symbol": "deltaC.m2.h/kcal[th]",
-					"name": "delta Celsius square metre hour per thousand calory",
+					"name": "delta Celsius square metre hour per thousand calorie",
 					"dimension": "DT3/M",
 					"isSI": false,
 					"category": "derived",
