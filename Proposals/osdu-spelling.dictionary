@@ -39,6 +39,7 @@ cementer
 checkshot
 checkshots
 checksum
+chron
 chronostratigraphic
 cmp
 cmpx
@@ -104,6 +105,7 @@ finalization
 flowrate
 freetext
 g
+geochronologic
 geochronological
 geoco
 geodetic
@@ -126,6 +128,7 @@ hti
 https
 iana
 iaxis
+ics
 incompliant
 increment
 infos
@@ -243,6 +246,7 @@ riserless
 rms
 rop
 rpm
+rrggbb
 rs
 rulebase
 ruleset
