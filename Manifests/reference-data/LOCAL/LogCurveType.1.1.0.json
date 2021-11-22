@@ -1815222,6 +1815222,81 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20potential%20difference:",
         "Source": "Workbook Authoring/LogCurveType.1.1.0.xlsx; commit SHA 2c0c0cd2."
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LogCurveType:Schlumberger:OneWayTime",
+      "kind": "osdu:wks:reference-data--LogCurveType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Schlumberger:OneWayTime",
+        "NameAlias": [
+          {
+            "AliasName": "OWT",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger:"
+          }
+        ],
+        "Description": "One Way Time from checkshot",
+        "Code": "Schlumberger:OneWayTime",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "2021-11-21T12:00:00Z",
+        "AcquisitionCompanyID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger:",
+        "PropertyType": {
+          "Name": "one way time",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8c8262c9-79fb-43e2-9b94-9098236ccb9e:"
+        },
+        "Source": "Workbook Published/LogCurveType.1.1.0.xlsx; commit SHA 4be4abe9.",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LogCurveType:Schlumberger:SeismicTimeSmoothed",
+      "kind": "osdu:wks:reference-data--LogCurveType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Schlumberger:SeismicTimeSmoothed",
+        "Description": "Smoothed seismic time curve.",
+        "Code": "Schlumberger:SeismicTimeSmoothed",
+        "AttributionAuthority": "OSDU",
+        "AttributionRevision": "2021-11-21T12:00:00Z",
+        "AcquisitionCompanyID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger:",
+        "PropertyType": {
+          "Name": "one way time",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8c8262c9-79fb-43e2-9b94-9098236ccb9e:"
+        },
+        "Source": "Workbook Published/LogCurveType.1.1.0.xlsx; commit SHA 4be4abe9.",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:"
+      }
     }
   ]
 }
