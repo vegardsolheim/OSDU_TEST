@@ -12,6 +12,10 @@ ones under the group-type `dataset`.
 4. [`osdu:wks:AbstractReferenceType:1.0.0`](AbstractReferenceType.1.0.0.md)
 5. [`osdu:wks:AbstractWorkProductComponent:1.0.0`](AbstractWorkProductComponent.1.0.0.md)
 
+## LogCurveType:1.0.0, LogCurveFamily:1.0.0
+* LogCurveFamily:1.0.0 to [osdu:wks:reference-data--LogCurveFamily:1.1.0](LogCurveFamily.1.0.0.md)
+* LogCurveType:1.0.0 to [osdu:wks:reference-data--LogCurveType:1.1.0](LogCurveType.1.0.0.md)
+
 # Links
 
 * [Back to Migration Guides](../README.md)
