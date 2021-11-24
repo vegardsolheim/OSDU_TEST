@@ -69,6 +69,8 @@
     "BinGridDefinitionMethodType.1.0.0",
     "CalculationMethodType.1.0.0",
     "CementJobType.1.0.0",
+    "StratigraphicRoleType.1.0.0",
+    "StratigraphicColumnRankUnitType.1.0.0",
     "ChronoStratigraphy.1.0.0",
     "CollectionPurpose.1.0.0",
     "CompressionMethodType.1.0.0",

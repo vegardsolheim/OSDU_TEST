@@ -2210,7 +2210,7 @@
       },
       "data": {
         "Name": "ChronoStratigraphy",
-        "Description": "Chronostratigraphic classification",
+        "Description": "The reference value type for Chronostratigraphic classification. The purpose of chronostratigraphic classification is to organize systematically the rocks forming the Earth's crust into named units (chronostratigraphic units) that represent intervals of geologic time (geochronologic units) to serve as references in narratives about Earth history including the evolution of life. Records of this kind represent chronostratigraphic units, i.e., bodies of rocks that include all rocks representative of a specific interval of geologic time, and only this time span. Chronostratigraphic units are bounded by isochronous horizons which mark specific moments of geological time. The rank (via data.ChronostratigraphicHierarchy) and relative magnitude of the units in the chronostratigraphic hierarchy are a function of the durations they represent.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ChronoStratigraphy.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
@@ -3580,14 +3580,14 @@
       },
       "data": {
         "Name": "LogCurveFamily",
-        "Description": "LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity",
+        "Description": "LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LogCurveFamily.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--LogCurveFamily:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LogCurveFamily.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--LogCurveFamily:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "None"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -3654,14 +3654,14 @@
       },
       "data": {
         "Name": "LogCurveType",
-        "Description": "LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list",
+        "Description": "LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LogCurveType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--LogCurveType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LogCurveType.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--LogCurveType:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "None"
+          "Energistics"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -6142,6 +6142,80 @@
           "data.Name"
         ],
         "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:StratigraphicColumnRankUnitType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "StratigraphicColumnRankUnitType",
+        "Description": "The reference value type defining a column position in a stratigraphic chart, which is ordered by rank (increasing from left to right).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/StratigraphicColumnRankUnitType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:StratigraphicRoleType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "StratigraphicRoleType",
+        "Description": "The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic, etc.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/StratigraphicRoleType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--StratigraphicRoleType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
       }
     },
     {
