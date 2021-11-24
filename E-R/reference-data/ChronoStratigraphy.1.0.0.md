@@ -12,7 +12,7 @@ The reference value type for Chronostratigraphic classification. The purpose of 
 * Link to &rarr; [Authoring Schema ChronoStratigraphy.1.0.0.json](../../Authoring/reference-data/ChronoStratigraphy.1.0.0.json)
 * Link to &rarr; [Generated Schema ChronoStratigraphy.1.0.0.json](../../Generated/reference-data/ChronoStratigraphy.1.0.0.json)
 * Link to &rarr; [Example Record ChronoStratigraphy.1.0.0.json](../../Examples/reference-data/ChronoStratigraphy.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: ChronoStratigraphy and Other Stratigraphies](../../Examples/WorkedExamples/ChronoStratigraphy/README.md)
+* Link to worked examples in context &rarr; [Topic: ChronoStratigraphy](../../Examples/WorkedExamples/ChronoStratigraphy/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

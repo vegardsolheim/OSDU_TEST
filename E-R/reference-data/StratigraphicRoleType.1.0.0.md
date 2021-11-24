@@ -12,7 +12,7 @@ The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic,
 * Link to &rarr; [Authoring Schema StratigraphicRoleType.1.0.0.json](../../Authoring/reference-data/StratigraphicRoleType.1.0.0.json)
 * Link to &rarr; [Generated Schema StratigraphicRoleType.1.0.0.json](../../Generated/reference-data/StratigraphicRoleType.1.0.0.json)
 * Link to &rarr; [Example Record StratigraphicRoleType.1.0.0.json](../../Examples/reference-data/StratigraphicRoleType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: ChronoStratigraphy and Other Stratigraphies](../../Examples/WorkedExamples/ChronoStratigraphy/README.md)
+* Link to worked examples in context &rarr; [Topic: ChronoStratigraphy](../../Examples/WorkedExamples/ChronoStratigraphy/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
