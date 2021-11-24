@@ -1223,11 +1223,14 @@ bidimensional
 bif
 bimodal
 binset
+biochronozone
+biostratigraphic
 biostratigraphy
 biot
 bioturbation
 biotx
 bioty
+biozone
 birr
 biso
 bisp
@@ -1949,6 +1952,7 @@ chcu
 chdp
 checkshot
 checksum
+chemostratigraphic
 chert
 chf
 chichimeq
@@ -1971,8 +1975,10 @@ chr
 chra
 chrex
 chromiumnickel
+chron
 chronostratigraphic
 chronostratigraphy
+chronozone
 chrp
 chrs
 chsc
@@ -4125,6 +4131,7 @@ eocf
 eohd
 eohm
 eonbs
+eonothem
 eop
 eopf
 eosd
@@ -4185,6 +4192,8 @@ eqn
 equalising
 equilibration
 equivalentmeasurement
+erathem
+erathems
 erav
 erb
 erba
@@ -5331,6 +5340,7 @@ gdv
 gelasian
 gelation
 genv
+geobiology
 geochronologic
 geochronological
 geodesy
@@ -7502,6 +7512,8 @@ magb
 magc
 magd
 magnetization
+magnetostratigraphic
+magnetozones
 magq
 magr
 magtemp
@@ -12374,6 +12386,7 @@ sedrt
 sedt
 segam
 segm
+seismicstratigraphic
 seismogram
 seismostratigraphic
 selandian
@@ -13430,6 +13443,7 @@ subchf
 subclass
 subcycle
 subdatum
+subdivides
 subducting
 subframe
 subframes
@@ -13449,6 +13463,7 @@ sumrecsrc
 supercompress
 supercompressibility
 superflow
+supergroups
 supertype
 supv
 surelock
@@ -14564,6 +14579,7 @@ umud
 umv
 umvl
 unaveraged
+unbedded
 unbinned
 uncal
 uncalibrated
@@ -14608,6 +14624,7 @@ unitization
 unitizing
 unitless
 unlatching
+unlayered
 unmw
 unnorm
 unpa

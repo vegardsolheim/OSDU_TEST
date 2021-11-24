@@ -37,6 +37,7 @@ class IcsChart(object):
         return result
 
     def __create_chart(self):
+        ranks = []
         for mid, member in self.members.items():
             interval = self.intervals.get(mid)
             if interval:
@@ -52,32 +53,45 @@ class IcsChart(object):
                 if flat_n_beautiful != name:
                     name = flat_n_beautiful
                 hierarchy = self.__fix_hierarchy(member['type'])
+                if hierarchy not in ranks:
+                    ranks.append(hierarchy)
                 fill = member['fill']
                 description = 'The {} {} [{}-{}]'.format(name, member['type'].title(), begin, end)
                 relationship = ':reference-data--ChronoStratigraphy:{}:'
                 parents = [Constants.SRN_NAMESPACE_PREFIX + relationship.format(self.__make_flattened_name(p)) for p in
                            member['broad']]
                 children = [self.__make_flattened_name(p) for p in member['narrow']]
-
                 self.chart[key] = {
                     'Name': name,
-                    'Description': description,
                     'AliasName_1': code,
-                    'GeochronologicHierarchy': hierarchy,
-                    'ParentIDs[]': json.dumps(parents, separators=(',', ':')),
-                    'ChildCodes[]': json.dumps(children, separators=(',', ':')),
-                    'Code': flattened_name,
-                    'AgeBegin': begin,
-                    'AgeEnd': end,
-                    'Colour': fill,
-                    'ID': '',
                     'AliasNameTypeID_1': 'UniqueIdentifier',
                     'DefinitionOrganisationID_1': 'ICS',
-                    'EffectiveDateTime_1': '', 'TerminationDateTime_1': '',
+                    'EffectiveDateTime_1': '',
+                    'TerminationDateTime_1': '',
+                    'ID': '',
                     'InactiveIndicator': '',
+                    'Description': description,
+                    'Code': flattened_name,
                     'Authority': 'ICS https://stratigraphy.org',
                     'Publication': 'https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets',
-                    'Revision': '', 'Action': ''
+                    'Revision': '',
+                    'AgeBegin': begin,
+                    'AgeEnd': end,
+                    'ChildCodes[]': json.dumps(children, separators=(',', ':')),
+                    'Colour': fill,
+                    'ExistenceKind': '',
+                    'StratigraphicColumnRankUnitTypeID': hierarchy,
+                    'ParentIDs[]': json.dumps(parents, separators=(',', ':')),
+                    'ResourceCurationStatus': '',
+                    'ResourceHomeRegionID': '',
+                    'ResourceHostRegionIDs[]': '',
+                    'ResourceLifecycleStatus': '',
+                    'ResourceSecurityClassification': '',
+                    'Source': '',
+                    'Action': '',
+                    'Comment': '',
+                    '(COMPANY: insert comment)': '',
+                    'State': ''
                 }
 
     def __make_flattened_name(self, mid: str) -> str:
@@ -100,13 +114,18 @@ class IcsChart(object):
 
     @staticmethod
     def __fix_hierarchy(h: str) -> str:
-        if 'eon' in h:
-            return 'eon'
-        elif 'sub-epoch' in h:
-            return 'sub-epoch'
-        elif 'sub-age' in h:
-            return 'sub-age'
-        return h
+        translate = {
+            'eon': 'Eonothem',
+            'super-eon': 'Eonothem',
+            'era': 'Erathem',
+            'period': 'System',
+            'epoch': 'Series',
+            'sub-epoch': 'Series',
+            'epoch sub-epoch': 'Series',
+            'age': 'Stage',
+            'chron': 'Chronozone'
+        }
+        return 'Chronostratigraphic.{}'.format(translate.get(h, h))
 
     @staticmethod
     def __camel_case_split(text):
