@@ -1,8 +1,10 @@
+import copy
 import os
 import openpyxl
 import json
 from operator import attrgetter
 from openpyxl.worksheet.worksheet import Worksheet
+from openpyxl.workbook import Workbook
 from openpyxl.utils.cell import coordinate_from_string
 import urllib
 import math
@@ -56,6 +58,15 @@ class Utility(object):
         words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text)
         return words.title()
 
+    @staticmethod
+    def get_code_from_id(record_id: str) -> str:
+        code = ':'.join(record_id[:-1].split(':')[2:])
+        return urllib.parse.unquote(code)
+
+    @staticmethod
+    def id_from_code(p_type: str, pid: str) -> str:
+        return '{}:reference-data--{}:{}:'.format(EnergisticsPropertyConverter.SRN_NAMESPACE_PREFIX, p_type, pid)
+
 
 class Constants(object):
     PARTITION = '{{NAMESPACE}}'
@@ -80,6 +91,11 @@ class Constants(object):
                      }
     SUCCESS = 'Reference value workbook {} was created successfully.'
     XLS_ERROR = 'Error: no permission to write {} - file opened in Excel?'
+    FIXED = {'Authority': 'OSDU, Schlumberger',
+             'Revision': '2021-03-05T12:00:00+00:00'}
+    DATA = 'data'
+    REFERENCE_DATA = 'ReferenceData'
+    WARN = 'Error: no permission to write {} - file opened in Excel?'
 
     @staticmethod
     def create_id(fmt: str, codes: list):
@@ -526,13 +542,20 @@ class LogCurvesConverter(object):
     LIS_CODE = 'LIS Curve Mnemonic'
     NAME = 'Name'
     CODE = 'Code'
+    UNIT_QUANTITY_ID = 'UnitQuantityID'
+    COMPANY_ID = 'AcquisitionCompanyID'
+    PROPERTY_TYPE_NAME = 'PropertyType.Name'
+    PROPERTY_TYPE_ID = 'PropertyType.PropertyTypeID'
+    ACQUISITION_COMPANY_ID = 'AcquisitionCompanyID'
     SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
     DATE = '2021-02-25T12:00:00Z'
     WARN = Constants.XLS_ERROR
 
     def __init__(self):
-        self.wb = None
-        self.ws_property = self.read_properties()
+        self.property_type_lookup = PublishedPropertyType()
+        self.company_lookup = PublishedStandardsOrganisation()
+        self.unit_quantity_look_up = UnitQuantityFromManifest().unit_quantities
+        self.wb, self.ws_property = self.__read_pwls_logs_properties()
         self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
         if self.wb:
             self.wb.close()
@@ -541,12 +564,16 @@ class LogCurvesConverter(object):
         self.__save_to_workbook()
 
     def __augment_catalog(self):
+        pt_cnt = 0
+        uq_cnt = 0
+        al_cnt = 0
         for key, curve in self.properties.catalog_items.items():
             if key is None:
                 continue
             n = 1
             append_counter = len(curve) > 1
             for c in curve:
+                al_cnt += 1
                 n_key = key
                 if append_counter:
                     n_key = '{}:{}'.format(key, str(n))
@@ -557,12 +584,36 @@ class LogCurvesConverter(object):
                 parts = []
                 if self.CURVE_DESCRIPTION in in_record:
                     parts.append(in_record[self.CURVE_DESCRIPTION])
-                parts.append('Company: {} ({})'.format(company, in_record.get(self.COMPANY_CODE, '---')))
-                if self.PROPERTY_NAME in in_record:
-                    parts.append('PropertyTypeName: {}'.format(in_record[self.PROPERTY_NAME]))
-                if self.UNIT_QUANTITY in in_record:
-                    parts.append('UnitQuantity: {}'.format(in_record[self.UNIT_QUANTITY]))
+                cc = in_record.get(self.COMPANY_CODE)
+                if cc:
+                    cc_id = self.company_lookup.look_up([cc, company])
+                    if cc_id:
+                        record[self.ACQUISITION_COMPANY_ID] = cc_id + ':'
+                    parts.append('Company: {} ({})'.format(company, cc))
+                pn = in_record.get(self.PROPERTY_NAME)
+                if pn:
+                    parts.append('PropertyTypeName: {}'.format(pn))
+                uq = in_record.get(self.UNIT_QUANTITY)
+                if uq:
+                    uq = 'none' if uq == 'unitless' else uq.lower()  # some are capitalised
+                    parts.append('UnitQuantity: {}'.format(uq))
+                    uq_id = self.unit_quantity_look_up.get(uq)
+                    if uq_id:
+                        record[self.UNIT_QUANTITY_ID] = uq_id + ':'  # relationship
+                    else:
+                        uq_cnt += 1
+                        print(n_key + ' ' + '; '.join(parts))
+                if uq and pn:
+                    pt = self.property_type_lookup.look_up(uq.lower(), pn.lower(), n_key)
+                    if pt:
+                        pid = pt.get(PublishedPropertyType.RECORD_ID) + ':'  # relationship
+                        record[self.PROPERTY_TYPE_NAME] = pn
+                        record[self.PROPERTY_TYPE_ID] = pid
+                    else:
+                        pt_cnt += 1
+                        print(n_key + ' ' + '; '.join(parts))
                 the_key = str(n_key).strip()
+
                 record[self.NAME] = the_key
                 record[self.CODE] = the_key
                 record[self.DESCRIPTION] = '; '.join(parts)
@@ -579,25 +630,33 @@ class LogCurvesConverter(object):
                 record['AliasNameTypeID_1'] = '|'.join(ata)
                 record['DefinitionOrganisationID_1'] = '|'.join(doa)
                 self.properties_catalog[n_key] = record
+        print('Summary {} of {} have UnitQuantity unassigned, {} of {} have unassigned PropertyType.'.format(uq_cnt,
+                                                                                                             al_cnt,
+                                                                                                             pt_cnt,
+                                                                                                             al_cnt))
 
-    def read_properties(self) -> Worksheet:
+    def __read_pwls_logs_properties(self) -> Tuple[Workbook, Worksheet]:
         print('Reading {}'.format(self.LOGS_XLSX))
         path = os.path.join(os.path.dirname(__file__), self.LOGS_XLSX)
-        self.wb = openpyxl.load_workbook(filename=path, data_only=True)
+        wb = openpyxl.load_workbook(filename=path, data_only=True)
         print('Loaded {}'.format(self.LOGS_XLSX))
-        return self.wb['Curves']
+        return wb, wb['Curves']
 
     def __save_to_workbook(self):
         translate = {
             self.NAME: 'Name',
             self.CODE: self.CODE,
             self.DESCRIPTION: self.DESCRIPTION,
+            self.PROPERTY_TYPE_NAME: self.PROPERTY_TYPE_NAME,
+            self.PROPERTY_TYPE_ID: self.PROPERTY_TYPE_ID,
+            self.UNIT_QUANTITY_ID: self.UNIT_QUANTITY_ID,
+            self.ACQUISITION_COMPANY_ID: self.ACQUISITION_COMPANY_ID,
             'AliasName_1': 'AliasName_1',
             'AliasNameTypeID_1': 'AliasNameTypeID_1',
             'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1',
         }
         root = Utility.get_repo_root()
-        target = os.path.join(root, 'Published', 'LogCurveType.1.0.0.xlsx')
+        target = os.path.join(root, 'Authoring', 'LogCurveType.1.1.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveType']
@@ -822,9 +881,11 @@ class UnitQuantityFromManifest(object):
         self.unit_quantities = {}
         for uq in manifest.get('ReferenceData'):
             uq_id = uq.get('id')
-            uq_code = uq.get('data', dict()).get('Code')
+            uq_code = uq.get(Constants.DATA, dict()).get('Code')
             if uq_id and uq_code:
                 self.unit_quantities[uq_code] = uq_id
+                if uq_code != uq_code.lower():
+                    self.unit_quantities[uq_code.lower()] = uq_id
                 if '(' in uq_code:
                     c = uq_code.replace('(', '').replace(')', '')
                     self.unit_quantities[c] = uq_id
@@ -853,6 +914,71 @@ class EnergisticsUoM(object):
                 self.look_up[n] = {'name': name, 'dimension': dm, 'quantity': name}
             if name != name.lower():  # According to PWLS Usage guide
                 self.look_up[name.lower()] = {'name': name, 'dimension': dm, 'quantity': name}
+
+
+class PublishedStandardsOrganisation(object):
+    def __init__(self):
+        root = Utility.get_repo_root()
+        m_path = os.path.join(root, 'Manifests', 'reference-data', 'OPEN', 'StandardsOrganisation.1.0.0.json')
+        manifest = Utility.load_json(m_path)
+        self.c_look_up = {}
+        for record in manifest.get(Constants.REFERENCE_DATA, []):
+            rid = record.get('id')
+            data = record.get(Constants.DATA, {})
+            for p in ['Name', 'Code']:
+                if p in data:
+                    self.c_look_up[data[p]] = rid
+            for alias in data.get('NameAlias', []):
+                a_n = alias.get('AliasName')
+                if a_n:
+                    self.c_look_up[a_n] = rid
+                    if isinstance(a_n, str) and a_n.isnumeric():
+                        a_n = int(a_n)
+                    self.c_look_up[a_n] = rid
+
+    def look_up(self, keys: list) -> Union[str, None]:
+        for key in keys:
+            if key in self.c_look_up:
+                return self.c_look_up[key]
+        return None
+
+
+class PublishedPropertyType(object):
+    KEY_FMT = '{}|{}'
+    RECORD_ID = 'RecordID'
+    UNIT_QUANTITY = 'UnitQuantity'
+    PROPERTY_TYPE = 'PropertyType'
+
+    def __init__(self):
+        root = Utility.get_repo_root()
+        m_path = os.path.join(root, 'Manifests', 'reference-data', 'OPEN', 'PropertyType.1.0.0.json')
+        manifest = Utility.load_json(m_path)
+        self.unit_quantity_property = {}
+        for record in manifest.get(Constants.REFERENCE_DATA, []):
+            data = record.get(Constants.DATA, {})
+            uq = Utility.get_code_from_id(data.get('UnitQuantityID', ''))
+            pc = data.get('Code', '')
+            if len(uq) > 0 and len(pc) > 0:
+                content = {
+                    self.UNIT_QUANTITY: uq,
+                    self.PROPERTY_TYPE: pc,
+                    self.RECORD_ID: record.get('id')
+                }
+                for key in [uq, pc]:
+                    earlier = self.unit_quantity_property.get(key, [])
+                    earlier.append(content)
+                    self.unit_quantity_property[key] = earlier
+            else:
+                print('Problematic {}|{}'.format(uq, pc))
+
+    def look_up(self, uq: str, pn: str, curve: str) -> Union[dict, None]:
+        candidates = self.unit_quantity_property.get(pn, [])
+        for candidate in candidates:
+            if candidate.get(self.UNIT_QUANTITY, '') == uq:
+                return candidate
+        if candidates:
+            return candidates[0]
+        return None
 
 
 class Catalog(object):
@@ -918,16 +1044,13 @@ class MainFamiliesAndFamilies(object):
 
     def __make_main_family_workbook(self):
         root = Utility.get_repo_root()
-        target = os.path.join(root, 'Published', 'LogCurveMainFamily.1.0.0.xlsx')
+        target = os.path.join(root, 'Authoring', 'LogCurveMainFamily.1.0.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveMainFamily']
-            translate = Constants.STD_TRANSLATE
-            fixed = {
-                'Authority': 'OSDU, Schlumberger',
-                'Revision': '2021-03-05T12:00:00Z'
-            }
-            ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.main_families)
+            ReferenceDataWorkBook.populate_worksheet(ws, Constants.STD_TRANSLATE, Constants.FIXED, self.main_families)
+            if ws:
+                return  # don't touch LogCurveMainFamily
             try:
                 wb.save(target)
                 print(Constants.SUCCESS.format(target))
@@ -936,16 +1059,15 @@ class MainFamiliesAndFamilies(object):
 
     def __make_family_workbook(self):
         root = Utility.get_repo_root()
-        target = os.path.join(root, 'Published', 'LogCurveFamily.1.0.0.xlsx')
+        trl = copy.deepcopy(Constants.STD_TRANSLATE)
+        for item in [LogCurvesConverter.PROPERTY_TYPE_NAME, LogCurvesConverter.PROPERTY_TYPE_ID,
+                     LogCurvesConverter.UNIT_QUANTITY_ID]:
+            trl[item] = item
+        target = os.path.join(root, 'Authoring', 'LogCurveFamily.1.1.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveFamily']
-            translate = Constants.STD_TRANSLATE
-            fixed = {
-                'Authority': 'OSDU, Schlumberger',
-                'Revision': '2021-03-05T12:00:00Z'
-            }
-            ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.families)
+            ReferenceDataWorkBook.populate_worksheet(ws, trl, Constants.FIXED, self.families)
             try:
                 wb.save(target)
                 print(Constants.SUCCESS.format(target))
@@ -969,7 +1091,14 @@ class MainFamiliesAndFamilies(object):
             if pty == '' and qty == '':
                 return  # give up
             fmt = '{} PropertyType: {} UnitQuantity: {}; Dimension: {}; PropertyTypeID: {}'
-            fam = {'Name': family, 'Description': fmt.format(des, pty, qty, dim, p_guid)}
+            fam = {
+                'Name': family,
+                'Description': fmt.format(des, pty, qty, dim, p_guid),
+                LogCurvesConverter.PROPERTY_TYPE_NAME: pty,
+                LogCurvesConverter.UNIT_QUANTITY_ID: qty
+            }
+            if p_guid != '':
+                fam[LogCurvesConverter.PROPERTY_TYPE_ID] = Utility.id_from_code('PropertyType', p_guid)
             if self.families.get(family) is not None:
                 print('Non-Unique family {}'.format(family))
             self.families[family] = fam
