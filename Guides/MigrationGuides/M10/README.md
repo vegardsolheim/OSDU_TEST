@@ -1,5 +1,21 @@
 # Milestone 10 Migration
 
+## Indexing Hint Changes:
+
+5 schema fragments, which contain arrays of objects that have previously indexed as `flattened` have been changed
+to `nested` for betters scoped search responses. Practically this requires indexing all `osdu:wks:*:*` kinds, except the
+ones under the group-type `dataset`.
+
+1. [`osdu:wks:AbstractFacility:1.0.0`](AbstractFacility.1.0.0.md)
+2. [`osdu:wks:AbstractMaster:1.0.0`](AbstractMaster.1.0.0.md)
+3. [`osdu:wks:AbstractProject:1.0.0`](AbstractProject.1.0.0.md)
+4. [`osdu:wks:AbstractReferenceType:1.0.0`](AbstractReferenceType.1.0.0.md)
+5. [`osdu:wks:AbstractWorkProductComponent:1.0.0`](AbstractWorkProductComponent.1.0.0.md)
+
+## LogCurveType:1.0.0, LogCurveFamily:1.0.0
+* LogCurveFamily:1.0.0 to [osdu:wks:reference-data--LogCurveFamily:1.1.0](LogCurveFamily.1.0.0.md)
+* LogCurveType:1.0.0 to [osdu:wks:reference-data--LogCurveType:1.1.0](LogCurveType.1.0.0.md)
+
 # Links
 
 * [Back to Migration Guides](../README.md)
