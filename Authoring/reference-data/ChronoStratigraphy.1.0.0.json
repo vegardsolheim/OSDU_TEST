@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
     "osdu"
@@ -7,7 +7,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/ChronoStratigraphy.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ChronoStratigraphy",
-  "description": "Chronostratigraphic classification",
+  "description": "The reference value type for Chronostratigraphic classification. The purpose of chronostratigraphic classification is to organize systematically the rocks forming the Earth's crust into named units (chronostratigraphic units) that represent intervals of geologic time (geochronologic units) to serve as references in narratives about Earth history including the evolution of life. Records of this kind represent chronostratigraphic units, i.e., bodies of rocks that include all rocks representative of a specific interval of geologic time, and only this time span. Chronostratigraphic units are bounded by isochronous horizons which mark specific moments of geological time. The rank (via data.ChronostratigraphicHierarchy) and relative magnitude of the units in the chronostratigraphic hierarchy are a function of the durations they represent.",
   "type": "object",
   "allOf": [
     {
@@ -16,22 +16,14 @@
     {
       "type": "object",
       "properties": {
-        "GeochronologicHierarchy": {
+        "StratigraphicColumnRankUnitTypeID": {
           "type": "string",
-          "title": "Geochronologic Hierarchy",
-          "description": "The level in the geochronologic hierarchy as defined in https://stratigraphy.org/guide/chron Chapter 9.C.",
-          "enum": [
-            "eon",
-            "era",
-            "period",
-            "epoch",
-            "sub-epoch",
-            "age",
-            "sub-age"
-          ],
+          "title": "Stratigraphic Column Rank Unit Type ID",
+          "description": "The level in the chronostratigraphic hierarchy as defined in https://stratigraphy.org/guide/chron Chapter 9.C expressed via a relationship to the StratigraphicColumnRankUnitType.",
           "x-osdu-attribution-authority": "https://stratigraphy.org",
           "x-osdu-attribution-publication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/blob/master/src/assets/timeline_data.json",
-          "x-osdu-attribution-revision": 2020
+          "x-osdu-attribution-revision": 2020,
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-StratigraphicColumnRankUnitType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "AgeBegin": {
           "type": "number",
@@ -81,10 +73,7 @@
             "type": "string"
           }
         }
-      },
-      "required": [
-        "GeochronologicHierarchy"
-      ]
+      }
     }
   ]
 }

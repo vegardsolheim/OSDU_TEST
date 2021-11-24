@@ -231,6 +231,8 @@
 * [SpatialGeometryType.1.0.0](reference-data/SpatialGeometryType.1.0.0.md)
 * [SpatialParameterType.1.0.0](reference-data/SpatialParameterType.1.0.0.md)
 * [StandardsOrganisation.1.0.0](reference-data/StandardsOrganisation.1.0.0.md)
+* [StratigraphicColumnRankUnitType.1.0.0](reference-data/StratigraphicColumnRankUnitType.1.0.0.md)
+* [StratigraphicRoleType.1.0.0](reference-data/StratigraphicRoleType.1.0.0.md)
 * [StringClass.1.0.0](reference-data/StringClass.1.0.0.md)
 * [SurveyToolType.1.0.0](reference-data/SurveyToolType.1.0.0.md)
 * [TargetShape.1.0.0](reference-data/TargetShape.1.0.0.md)

@@ -217,6 +217,8 @@
   "osdu:wks:reference-data--SpatialGeometryType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--SpatialParameterType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--StandardsOrganisation:1.0.0": "DEVELOPMENT",
+  "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0": "DEVELOPMENT",
+  "osdu:wks:reference-data--StratigraphicRoleType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--StringClass:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--SurveyToolType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--TargetShape:1.0.0": "DEVELOPMENT",
