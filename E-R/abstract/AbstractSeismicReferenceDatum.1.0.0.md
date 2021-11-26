@@ -31,8 +31,7 @@ Schema fragment describing the seismic reference datum, specifically the level, 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | VerticalReferenceDatum | one |  |
-| Included by | [Image.1.0.0](../work-product-component/Image.1.0.0.md) | SeismicReferenceDatum | one |  |
+| Included by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | EmbeddedReferenceLevel | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

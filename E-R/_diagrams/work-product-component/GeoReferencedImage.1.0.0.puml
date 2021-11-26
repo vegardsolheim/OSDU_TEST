@@ -124,7 +124,67 @@ class "GeoReferencedImage" <<work-product-component>>
    "SeismicBinGrid" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "SeismicBinGrid" *-- "1" "AbstractBinGrid" : "allOf"
    "GeoReferencedImage" *-- "1" "AbstractBinGrid" : "BinGrid"
-   "GeoReferencedImage" *-- "1" "AbstractSeismicReferenceDatum" : "VerticalReferenceDatum"
+   "GeoReferencedImage" *-- "1" "AbstractSeismicReferenceDatum" : "EmbeddedReferenceLevel"
+   class "ReferenceLevel" <<master-data>>
+   "GeoReferencedImage" --> "1" "ReferenceLevel" : "SharedReferenceLevelID"
+   "ReferenceLevel" *-- "1" "AbstractMaster" : "allOf"
+   "ReferenceLevel" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
+   class "VerticalMeasurementPath" <<reference-data>>
+   "ReferenceLevel" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
+   class "VerticalMeasurementSource" <<reference-data>>
+   "ReferenceLevel" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
+   class "WellboreTrajectory" <<work-product-component>>
+   "ReferenceLevel" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+   "WellboreTrajectory" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
+   class "Wellbore" <<master-data>>
+   "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
+   "Wellbore" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractFacility" <<abstract>>
+   "Wellbore" *-- "1" "AbstractFacility" : "allOf"
+   abstract class "AbstractFacilityOperator" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperators[]"
+   "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
+   "AbstractFacility" --> "1" "Organisation" : "InitialOperatorID"
+   "AbstractFacility" --> "1" "Organisation" : "CurrentOperatorID"
+   "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
+   class "OperatingEnvironment" <<reference-data>>
+   "AbstractFacility" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
+   "AbstractFacility" *-- "*" "AbstractAliasNames" : "FacilityNameAliases[]"
+   abstract class "AbstractFacilityState" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityStates[]"
+   abstract class "AbstractFacilityEvent" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvents[]"
+   abstract class "AbstractFacilitySpecification" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications[]"
+   "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
+   class "Well" <<master-data>>
+   "Wellbore" --> "1" "Well" : "WellID"
+   "Well" *-- "1" "AbstractMaster" : "allOf"
+   "Well" *-- "1" "AbstractFacility" : "allOf"
+   "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
+   abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
+   "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
+   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
+   "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   "WellboreTrajectory" --> "*" "UnitOfMeasure" : "AvailableTrajectoryStationProperties[].StationPropertyUnitID"
+   "WellboreTrajectory" --> "1" "Organisation" : "CompanyID"
+   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
+   abstract class "AbstractWellboreDrillingReason" <<abstract>>
+   "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
+   "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
+   "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
+   class "GeologicalFormation" <<reference-data>>
+   "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
+   "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
+   "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
    class "master-data/AnyObject" <<master-data>>
    "GeoReferencedImage" --> "1" "master-data/AnyObject" : "AssociatedObjectID"
    class "reference-data/AnyObject" <<reference-data>>
@@ -133,7 +193,6 @@ class "GeoReferencedImage" <<work-product-component>>
    "GeoReferencedImage" --> "1" "work-product-component/AnyObject" : "AssociatedObjectID"
    class "work-product/AnyObject" <<work-product>>
    "GeoReferencedImage" --> "1" "work-product/AnyObject" : "AssociatedObjectID"
-   "GeoReferencedImage" --> "1" "UnitOfMeasure" : "VerticalLevelUOM"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

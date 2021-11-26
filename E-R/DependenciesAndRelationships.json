@@ -3653,10 +3653,17 @@
       },
       {
         "cardinality": "1",
-        "name": "VerticalReferenceDatum",
+        "name": "EmbeddedReferenceLevel",
         "targetEntity": "AbstractSeismicReferenceDatum.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SharedReferenceLevelID",
+        "targetEntity": "ReferenceLevel",
+        "targetGroup": "master-data",
+        "type": "relation"
       },
       {
         "cardinality": "1",
@@ -3690,13 +3697,6 @@
         "cardinality": "1",
         "name": "ImageTypeID",
         "targetEntity": "GeoReferencedImageType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "VerticalLevelUOM",
-        "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
       }
@@ -3766,60 +3766,6 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "Image.1.0.0": {
-    "dependencies": [
-      "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0",
-      "AbstractBinGrid.1.0.0",
-      "AbstractSeismicReferenceDatum.1.0.0"
-    ],
-    "entity_name": "Image",
-    "group": "work-product-component",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
-        "name": "WorkProductComponent"
-      }
-    ],
-    "kind": "osdu:wks:work-product-component--Image:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractWPCGroupType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractWorkProductComponent.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "BinGridID",
-        "targetEntity": "SeismicBinGrid",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "BinGrid",
-        "targetEntity": "AbstractBinGrid.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "SeismicReferenceDatum",
-        "targetEntity": "AbstractSeismicReferenceDatum.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -5332,6 +5278,77 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "ReferenceLevel.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0"
+    ],
+    "entity_name": "ReferenceLevel",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--ReferenceLevel:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalCoordinateReferenceSystemID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurementTypeID",
+        "targetEntity": "VerticalMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurementPathID",
+        "targetEntity": "VerticalMeasurementPath",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurementSourceID",
+        "targetEntity": "VerticalMeasurementSource",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreTVDTrajectoryID",
+        "targetEntity": "WellboreTrajectory",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ]
+  },
+  "ReferencePoint.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0"
+    ],
+    "entity_name": "ReferencePoint",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--ReferencePoint:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
