@@ -31,15 +31,7 @@
   },
   "meta": [],
   "data": {
-    "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AWSEastUSA:",
-    "ResourceHostRegionIDs": [
-      "partition-id:reference-data--OSDURegion:AWSEastUSA:"
-    ],
-    "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
-    "Source": "Example Data Source",
-    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Prototype:",
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
     "Name": "NPD-LithoChartNorthSea",
     "Description": "As originally delivered by ACME.com.",
     "TotalSize": "13245217273",

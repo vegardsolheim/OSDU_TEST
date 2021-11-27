@@ -1,5 +1,5 @@
 {
-  "id": "partition-id:work-product-component--GeoReferencedImage:d1ab7738-7535-56ca-b726-2f95e0e2e522",
+  "id": "partition-id:work-product-component--GeoReferencedImage:5b29bf34-0d54-49fb-873e-cf42fbb91d40",
   "kind": "osdu:wks:work-product-component--GeoReferencedImage:1.0.0",
   "version": 1562066009929332,
   "acl": {
@@ -32,45 +32,23 @@
   "meta": [
     {
       "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "name": "ms",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"ms\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "SeismicReferenceDatum.SeismicDatumOffset"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "m/s",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m%2Fs:",
-      "propertyNames": [
-        "SeismicReferenceDatum.SeismicReplacementVelocity"
+        "VerticalLevel"
       ]
     }
   ],
   "data": {
-    "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AWSEastUSA:",
-    "ResourceHostRegionIDs": [
-      "partition-id:reference-data--OSDURegion:AWSEastUSA:"
-    ],
-    "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
-    "Source": "Example Data Source",
-    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Prototype:",
     "Datasets": [
       "dataset--File.GenericImage.JPEG:22dca0b5-943d-52cb-9312-8e6c6fb9b25d:"
     ],
     "Artefacts": [],
-    "IsExtendedLoad": true,
+    "IsExtendedLoad": false,
     "IsDiscoverable": true,
-    "Name": "Example Name",
-    "Description": "Example Description",
-    "CreationDateTime": "2020-02-13T09:13:15.55Z",
-    "Tags": [
-      "Example Tags"
-    ],
+    "Name": "Seismic Slice",
+    "Tags": [],
     "SpatialArea": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
       "QuantitativeAccuracyBandID": "partition-id:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
@@ -163,16 +141,9 @@
     },
     "GeoContexts": [
       {
-        "BasinID": "partition-id:master-data--Basin:SomeUniqueBasinID:",
-        "GeoTypeID": "partition-id:reference-data--BasinType:ArcWrenchOceanContinent:"
+        "FieldID": "partition-id:master-data--Field:Volve:",
+        "GeoTypeID": "Field"
       }
-    ],
-    "SubmitterName": "Example SubmitterName",
-    "BusinessActivities": [
-      "Example Business Activity"
-    ],
-    "AuthorIDs": [
-      "Example Author ID"
     ],
     "LineageAssertions": [
       {
@@ -180,17 +151,11 @@
         "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "SourceBinGridID": "Example Source BinGridID",
-    "BinGridID": "partition-id:work-product-component--SeismicBinGrid:ExampleSeismicBinGrid-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "SeismicReferenceDatum": {
-      "SeismicDatumName": "MSL",
-      "SeismicDatumDescription": "Mean Sea Level height 0",
-      "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
-      "SeismicDatumOffset": 0,
-      "SeismicReplacementVelocity": 1480.0
-    },
-    "AssociatedObjectID": "partition-id:work-product--AnyWorkProduct:AnyWorkProduct-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "BinGridID": "partition-id:work-product-component--SeismicBinGrid:911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "SharedReferenceLevelID": "partition-id:master-data--ReferenceLevel:SRD-at-MSL:",
+    "AssociatedObjectID": "partition-id:work-product-component--SeismicTraceData:1f855537-dea8-5b2a-a6d6-63fc9a0bbac1:",
     "ImageTypeID": "partition-id:reference-data--GeoReferencedImageType:HorizontalMap:",
+    "VerticalLevel": 2000,
     "ExtensionProperties": {}
   }
 }
