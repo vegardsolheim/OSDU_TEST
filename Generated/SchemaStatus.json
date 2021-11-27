@@ -74,7 +74,6 @@
   "osdu:wks:master-data--Play:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--Prospect:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--ReferenceLevel:1.0.0": "DEVELOPMENT",
-  "osdu:wks:master-data--ReferencePoint:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0": "DEVELOPMENT",

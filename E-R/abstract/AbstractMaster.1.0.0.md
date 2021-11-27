@@ -69,7 +69,6 @@ Properties shared with all master-data schema instances.
 | Included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | allOf | one |  |
 | Included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | allOf | one |  |
 | Included by | [ReferenceLevel.1.0.0](../master-data/ReferenceLevel.1.0.0.md) | allOf | one |  |
-| Included by | [ReferencePoint.1.0.0](../master-data/ReferencePoint.1.0.0.md) | allOf | one |  |
 | Included by | [Seismic2DInterpretationSet.1.0.0](../master-data/Seismic2DInterpretationSet.1.0.0.md) | allOf | one |  |
 | Included by | [Seismic3DInterpretationSet.1.0.0](../master-data/Seismic3DInterpretationSet.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicAcquisitionSurvey.1.0.0](../master-data/SeismicAcquisitionSurvey.1.0.0.md) | allOf | one |  |

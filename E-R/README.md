@@ -87,7 +87,6 @@
 * [Play.1.0.0](master-data/Play.1.0.0.md)
 * [Prospect.1.0.0](master-data/Prospect.1.0.0.md)
 * [ReferenceLevel.1.0.0](master-data/ReferenceLevel.1.0.0.md)
-* [ReferencePoint.1.0.0](master-data/ReferencePoint.1.0.0.md)
 * [Seismic2DInterpretationSet.1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)
 * [Seismic3DInterpretationSet.1.0.0](master-data/Seismic3DInterpretationSet.1.0.0.md)
 * [SeismicAcquisitionSurvey.1.0.0](master-data/SeismicAcquisitionSurvey.1.0.0.md)
