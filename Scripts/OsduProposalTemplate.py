@@ -250,7 +250,7 @@ class OsduProposalTemplate(object):
     def __set_up_sheet(self, entity_prp, ws: WS, sheet_name: str):
         self.sheets[sheet_name] = {self.SHEET: ws,
                                    self.RECORDS: list(),
-                                   self.LAST_ROW: self.ADDITIONAL_EMPTY_ROWS}
+                                   self.LAST_ROW: self.start_row}
         for key, item in self.headers.items():
             c_no = item['no']
             ws.write(0, c_no, item[self.T_HDR_NAM], item[self.T_HDR_FMT])
