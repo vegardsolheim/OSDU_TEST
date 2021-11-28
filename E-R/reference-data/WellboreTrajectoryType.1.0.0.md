@@ -96,15 +96,14 @@ The general path of a wellbore from surface to target or total depth in the vert
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 4 values in the reference-values repository's manifest.
+* The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellboreTrajectoryType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Directional|Directional|Directional|Deviated|{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:|{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:|A wellbore path that is drilled into the earth and is guided, purposeful, or deliberately steered with greater than 5 degrees deviation.|PPDM|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 5f9f7f4e.|
-|Horizontal|Horizontal|Horizontal|None|None|None|A wellbore path that is drilled into the earth and is guided, purposeful, and deliberately steered at a constant angle or varying angle in the target formation with an angle greater than 80 degrees from vertical. [PPDM]|PPDM|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34.|
-|Slant|Slant|Slant hole|Slant|{{NAMESPACE}}:reference-data--AliasNameType:ShortName:|{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:|A special type of directional wellbore path, where the surface conductor is placed at a significant inclination from vertical.|PPDM|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 5f9f7f4e.|
-|Vertical|Vertical|Vertical|None|None|None|A wellbore that does not exceed an inclination of 5 degrees from vertical at any point along the path.|PPDM|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 5f9f7f4e.|
+|`id` with prefix `namespace:reference-data--WellboreTrajectoryType:`|Code|Name|Description|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|Directional|Directional|Directional|A wellbore path that is drilled into the earth and is guided, purposeful, and deliberately steered with greater than 5 degrees deviation is a Directional wellbore. A wellbore path may deviate 5 or more degrees, for example, because of the dip of a drilled formation. If the intention or actual final result was to drill a directional well, this facet value should be used. [PPDM]|PPDM|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34.|
+|Horizontal|Horizontal|Horizontal|A wellbore path that is drilled into the earth and is guided, purposeful, and deliberately steered at a constant angle or varying angle in the target formation with an angle greater than 80 degrees from vertical. [PPDM]|PPDM|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34.|
+|Vertical|Vertical|Vertical|	 A wellbore path drilled into the earth with the intent to remain at 0 degrees and does not intentionally exceed an inclination of 5 degrees from vertical at any measured survey point in the wellbore.  Although a Vertical Wellbore may have some natural drift, the target is beneath the well origin and the top and bottom hole are intended to have the same location. A wellbore path may deviate more than 5 degrees, for example, because of the dip of a drilled formation. The intended trajectory of a wellbore may not be part of its permanent record, so the final trajectory should be used in classifying the wellbore.  A Vertical wellbore is often the first or main wellbore in a wellset. [PPDM]|PPDM|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  

@@ -44,6 +44,8 @@ class Utility(object):
     @staticmethod
     def load_json(path):
         """Load a JSON file given as path"""
+        if path is None:
+            Logger.error_abort('Error loading JSON - source schema does not exist')
         try:
             with open(path, "r", encoding=Constants.UTF8) as text_file:
                 j_obj = json.load(text_file)
