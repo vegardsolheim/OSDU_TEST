@@ -7312,14 +7312,14 @@
       },
       "data": {
         "Name": "WellboreTrajectoryType",
-        "Description": "Used to describe the type of wellbore trajectories.",
+        "Description": "The general path of a wellbore from surface to target or total depth in the vertical plane.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellboreTrajectoryType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
