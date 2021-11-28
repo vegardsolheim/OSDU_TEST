@@ -247,7 +247,7 @@
 |&rarr; [`osdu:wks:reference-data--VerticalMeasurementType:1.0.0`](../reference-data/VerticalMeasurementType.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WellInterestType:1.0.0`](../reference-data/WellInterestType.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../reference-data/WellLogSamplingDomainType.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../reference-data/WellboreTrajectoryType.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../reference-data/WellboreTrajectoryType.1.0.0.md)|Changes: Differences: Different values for description; <br />Different array length; current schema 4, baseline 3; <br />ExtensionProperties removed from current schema; <br />Different values for title; <br />Different values for index 0: current "PPDM" versus baseline "OSDU"|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WordFormatType:1.0.0`](../reference-data/WordFormatType.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 
 # `type` Schemas
@@ -450,7 +450,7 @@
 |&rarr; [`osdu:wks:reference-data--VerticalMeasurementType:1.0.0`](../reference-data/VerticalMeasurementType.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WellInterestType:1.0.0`](../reference-data/WellInterestType.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../reference-data/WellLogSamplingDomainType.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../reference-data/WellboreTrajectoryType.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../reference-data/WellboreTrajectoryType.1.0.0.md)|Changes: Differences: Different values for description; <br />Different array length; current schema 4, baseline 3; <br />ExtensionProperties removed from current schema; <br />Different values for title; <br />Different values for index 0: current "PPDM" versus baseline "OSDU"|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WordFormatType:1.0.0`](../reference-data/WordFormatType.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:type--Type:1.0.0`](../type/Type.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--Activity:1.0.0`](../work-product-component/Activity.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|

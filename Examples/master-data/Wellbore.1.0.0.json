@@ -223,7 +223,7 @@
       }
     ],
     "KickOffWellbore": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "TrajectoryTypeID": "namespace:reference-data--WellboreTrajectoryType:Directional:",
+    "TrajectoryTypeID": "namespace:reference-data--WellboreTrajectoryType:Vertical:",
     "DefinitiveTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "TargetFormation": "namespace:reference-data--GeologicalFormation:Bakken:",
     "PrimaryMaterialID": "namespace:reference-data--MaterialType:Steel:",
