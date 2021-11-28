@@ -3,11 +3,12 @@
 
 [[_TOC_]]
 
-# WellboreTrajectoryType 
-Used to describe the type of wellbore trajectories.
+# WellboreTrajectoryType [Status: Accepted]
+The general path of a wellbore from surface to target or total depth in the vertical plane.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`
-* Governance Authorities: OSDU
+* Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* Link to &rarr; [Proposal workbook WellboreTrajectoryType.1.0.0.xlsx](../../Proposals/reference-data/WellboreTrajectoryType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema WellboreTrajectoryType.1.0.0.json](../../Authoring/reference-data/WellboreTrajectoryType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreTrajectoryType.1.0.0.json](../../Generated/reference-data/WellboreTrajectoryType.1.0.0.json)
 * Link to &rarr; [Example Record WellboreTrajectoryType.1.0.0.json](../../Examples/reference-data/WellboreTrajectoryType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -73,7 +74,16 @@ Used to describe the type of wellbore trajectories.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of WellboreTrajectoryType Data Properties, Section ExtensionProperties
+## 4. Table of WellboreTrajectoryType Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 5. Table of WellboreTrajectoryType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
