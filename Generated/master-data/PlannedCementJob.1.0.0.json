@@ -684,14 +684,13 @@
                   "WtMud": {
                     "type": "number",
                     "title": "Wt Mud",
-                    "description": "Mud density. (WEIGHT ???)",
+                    "description": "Mud density.",
                     "x-osdu-frame-of-reference": "UOM:mass per volume"
                   },
                   "ViscoFunnelMud": {
-                    "type": "string",
+                    "type": "number",
                     "title": "Viscosity Funnel Mud",
                     "description": "Funnel viscosity in seconds (in hole at start of job).",
-                    "format": "date-time",
                     "x-osdu-frame-of-reference": "UOM:time"
                   },
                   "PlasticViscoMud": {
