@@ -173,6 +173,7 @@ class "WellLog" <<work-product-component>>
    "WellLog" --> "*" "LogCurveMainFamily" : "Curves[].LogCurveMainFamilyID"
    class "LogCurveFamily" <<reference-data>>
    "WellLog" --> "*" "LogCurveFamily" : "Curves[].LogCurveFamilyID"
+   "LogCurveFamily" --> "1" "UnitQuantity" : "UnitQuantityID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>
