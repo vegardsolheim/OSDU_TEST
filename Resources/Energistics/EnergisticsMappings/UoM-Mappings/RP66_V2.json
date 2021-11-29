@@ -1,0 +1,1066 @@
+{
+	"unitMappingSet": {
+		"@version": "1.0",
+		"title": "Mapping from \"RP66 V2\" Part-5 Unit Symbols to \"unit/symbol\" values in the \"Energistics Unit of \n\t\tMeasure Dictionary V1.0\" dictionary.\n\t",
+		"originator": "Energistics",
+		"description": "This document asserts a mapping from one dictionary to another. \n\t\tThe mapping is between items which appear to have the same semantics (i.e., are aliases). \n\t\tAll items in the \"from\" dictionary are listed. \n\t\tFor each \"from\" item, if no \"to\" item is listed then there does not appear to be a direct mapping. \n\t\tThis mapping is provided as an aid to migration and Energistics makes no guarantee of its accuracy. \n\t\tThis data is distributed under the Energistics License Agreement at http://www.energistics.org. \n\t\tUse of this file constitutes agreement with the Energistics License Agreement. \n\t\tCopyright (c) 2014 Energistics. \n\t\tAll rights reserved.\n\t",
+		"unitMap": [
+			{
+				"mapsFrom": "a",
+				"mapsTo": "a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "Ma",
+				"mapsTo": "Ma[t]",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "kcal",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "Assume that the old conversion is correct and convert to a supported unit with the same base."
+			},
+			{
+				"mapsFrom": "Grad",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "Assume that the old conversion is correct and convert to a supported unit with the same base."
+			},
+			{
+				"mapsFrom": "%",
+				"mapsTo": "%",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "A",
+				"mapsTo": "A",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "acre",
+				"mapsTo": "acre",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ag",
+				"mapsTo": "ag",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "aJ",
+				"mapsTo": "aJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "atm",
+				"mapsTo": "atm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "B",
+				"mapsTo": "B",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "b",
+				"mapsTo": "b",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "bar",
+				"mapsTo": "bar",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "bbl",
+				"mapsTo": "bbl",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Bq",
+				"mapsTo": "Bq",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Btu",
+				"mapsTo": "Btu[IT]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "c",
+				"mapsTo": "rev",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "C",
+				"mapsTo": "C",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cal",
+				"mapsTo": "cal[IT]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cd",
+				"mapsTo": "cd",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Ci",
+				"mapsTo": "Ci",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cm",
+				"mapsTo": "cm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cP",
+				"mapsTo": "cP",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "d",
+				"mapsTo": "d",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "daN",
+				"mapsTo": "daN",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dAPI",
+				"mapsTo": "dAPI",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dB",
+				"mapsTo": "dB",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degC",
+				"mapsTo": "degC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degF",
+				"mapsTo": "degF",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degR",
+				"mapsTo": "degR",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dm",
+				"mapsTo": "dm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ehp",
+				"mapsTo": "hp[elec]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "EJ",
+				"mapsTo": "EJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "F",
+				"mapsTo": "F",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "fC",
+				"mapsTo": "fC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "fm",
+				"mapsTo": "fm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft",
+				"mapsTo": "ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ftUS",
+				"mapsTo": "ft[US]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "g",
+				"mapsTo": "g",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Gal",
+				"mapsTo": "Gal",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "galUK",
+				"mapsTo": "gal[UK]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "galUS",
+				"mapsTo": "gal[US]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "gAPI",
+				"mapsTo": "gAPI",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "GBq",
+				"mapsTo": "GBq",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "GeV",
+				"mapsTo": "GeV",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "gf",
+				"mapsTo": "gf",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "GHz",
+				"mapsTo": "GHz",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "GJ",
+				"mapsTo": "GJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Gohm",
+				"mapsTo": "Gohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "GPa",
+				"mapsTo": "GPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "GS",
+				"mapsTo": "GS",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "GW",
+				"mapsTo": "GW",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Gy",
+				"mapsTo": "Gy",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "H",
+				"mapsTo": "H",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "h",
+				"mapsTo": "h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ha",
+				"mapsTo": "ha",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "hbar",
+				"mapsTo": "hbar",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "hhp",
+				"mapsTo": "hp[hyd]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "hL",
+				"mapsTo": "hL",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "hp",
+				"mapsTo": "hp",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Hz",
+				"mapsTo": "Hz",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "in",
+				"mapsTo": "in",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "inUS",
+				"mapsTo": "in[US]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "J",
+				"mapsTo": "J",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "K",
+				"mapsTo": "K",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kA",
+				"mapsTo": "kA",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kC",
+				"mapsTo": "kC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kcd",
+				"mapsTo": "kcd",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "keV",
+				"mapsTo": "keV",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg",
+				"mapsTo": "kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kgf",
+				"mapsTo": "kgf",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kHz",
+				"mapsTo": "kHz",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kJ",
+				"mapsTo": "kJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "klx",
+				"mapsTo": "klx",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "km",
+				"mapsTo": "km",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kmol",
+				"mapsTo": "kmol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kN",
+				"mapsTo": "kN",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kohm",
+				"mapsTo": "kohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kPa",
+				"mapsTo": "kPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "krad",
+				"mapsTo": "krad",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kS",
+				"mapsTo": "kS",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kV",
+				"mapsTo": "kV",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kW",
+				"mapsTo": "kW",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "L",
+				"mapsTo": "L",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "lbf",
+				"mapsTo": "lbf",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "lbm",
+				"mapsTo": "lbm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "lm",
+				"mapsTo": "lm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "lx",
+				"mapsTo": "lx",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m",
+				"mapsTo": "m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MA",
+				"mapsTo": "MA",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mA",
+				"mapsTo": "mA",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mbar",
+				"mapsTo": "mbar",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MBq",
+				"mapsTo": "MBq",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mC",
+				"mapsTo": "mC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mCi",
+				"mapsTo": "mCi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mD",
+				"mapsTo": "mD",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "MeV",
+				"mapsTo": "MeV",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mg",
+				"mapsTo": "mg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Mg",
+				"mapsTo": "Mg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mGal",
+				"mapsTo": "mGal",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mGy",
+				"mapsTo": "mGy",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mH",
+				"mapsTo": "mH",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mHz",
+				"mapsTo": "mHz",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MHz",
+				"mapsTo": "MHz",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mi",
+				"mapsTo": "mi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "min",
+				"mapsTo": "min",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mina",
+				"mapsTo": "mina",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "miUS",
+				"mapsTo": "mi[US]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mJ",
+				"mapsTo": "mJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MJ",
+				"mapsTo": "MJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mL",
+				"mapsTo": "mL",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Mm",
+				"mapsTo": "Mm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mm",
+				"mapsTo": "mm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mmol",
+				"mapsTo": "mmol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mN",
+				"mapsTo": "mN",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MN",
+				"mapsTo": "MN",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Mohm",
+				"mapsTo": "Mohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mohm",
+				"mapsTo": "mohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mol",
+				"mapsTo": "mol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mPa",
+				"mapsTo": "mPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MPa",
+				"mapsTo": "MPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Mpsi",
+				"mapsTo": "Mpsi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mrad",
+				"mapsTo": "mrad",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Mrad",
+				"mapsTo": "Mrad",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mS",
+				"mapsTo": "mS",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ms",
+				"mapsTo": "ms",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mSv",
+				"mapsTo": "mSv",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mT",
+				"mapsTo": "mT",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MV",
+				"mapsTo": "MV",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mV",
+				"mapsTo": "mV",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MW",
+				"mapsTo": "MW",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mW",
+				"mapsTo": "mW",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mWb",
+				"mapsTo": "mWb",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "N",
+				"mapsTo": "N",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nA",
+				"mapsTo": "nA",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nAPI",
+				"mapsTo": "nAPI",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nC",
+				"mapsTo": "nC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nCi",
+				"mapsTo": "nCi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nH",
+				"mapsTo": "nH",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nJ",
+				"mapsTo": "nJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nm",
+				"mapsTo": "nm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nohm",
+				"mapsTo": "nohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ns",
+				"mapsTo": "ns",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nT",
+				"mapsTo": "nT",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nW",
+				"mapsTo": "nW",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ohm",
+				"mapsTo": "ohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ozf",
+				"mapsTo": "ozf",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ozm",
+				"mapsTo": "ozm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "P",
+				"mapsTo": "P",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pA",
+				"mapsTo": "pA",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Pa",
+				"mapsTo": "Pa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pC",
+				"mapsTo": "pC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pCi",
+				"mapsTo": "pCi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pF",
+				"mapsTo": "pF",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pm",
+				"mapsTo": "pm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pPa",
+				"mapsTo": "pPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ppdk",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "Assume that the old conversion is correct and convert to a supported unit with the same base."
+			},
+			{
+				"mapsFrom": "ppk",
+				"mapsTo": "ppk",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ppm",
+				"mapsTo": "ppm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pS",
+				"mapsTo": "pS",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ps",
+				"mapsTo": "ps",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "psi",
+				"mapsTo": "psi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pu",
+				"mapsTo": "%[vol]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "rad",
+				"mapsTo": "rad",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "S",
+				"mapsTo": "S",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "s",
+				"mapsTo": "s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "seca",
+				"mapsTo": "seca",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "sr",
+				"mapsTo": "sr",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Sv",
+				"mapsTo": "Sv",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "t",
+				"mapsTo": "t",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "T",
+				"mapsTo": "T",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "TBq",
+				"mapsTo": "TBq",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "TeV",
+				"mapsTo": "TeV",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "TJ",
+				"mapsTo": "TJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Tohm",
+				"mapsTo": "Tohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "tonUK",
+				"mapsTo": "ton[UK]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "tonUS",
+				"mapsTo": "ton[US]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "TW",
+				"mapsTo": "TW",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uA",
+				"mapsTo": "uA",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ubar",
+				"mapsTo": "ubar",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uC",
+				"mapsTo": "uC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uCi",
+				"mapsTo": "uCi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uF",
+				"mapsTo": "uF",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ug",
+				"mapsTo": "ug",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uH",
+				"mapsTo": "uH",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uHz",
+				"mapsTo": "uHz",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uJ",
+				"mapsTo": "uJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "um",
+				"mapsTo": "um",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "umol",
+				"mapsTo": "umol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uN",
+				"mapsTo": "uN",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uohm",
+				"mapsTo": "uohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uPa",
+				"mapsTo": "uPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "upsi",
+				"mapsTo": "upsi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "urad",
+				"mapsTo": "urad",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uS",
+				"mapsTo": "uS",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "us",
+				"mapsTo": "us",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uT",
+				"mapsTo": "uT",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uV",
+				"mapsTo": "uV",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uW",
+				"mapsTo": "uW",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uWb",
+				"mapsTo": "uWb",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "V",
+				"mapsTo": "V",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "W",
+				"mapsTo": "W",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Wb",
+				"mapsTo": "Wb",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "D",
+				"mapsTo": "D",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "dega",
+				"mapsTo": "dega",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "eV",
+				"mapsTo": "eV",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ftCla",
+				"mapsTo": "ft[Cla]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Oe",
+				"mapsTo": "Oe",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "cu",
+				"mapsTo": "cu",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ftAM",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "Assume that the old conversion is correct and convert to a supported unit with the same base."
+			}
+		]
+	}
+}

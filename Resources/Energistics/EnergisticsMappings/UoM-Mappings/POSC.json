@@ -1,0 +1,6572 @@
+{
+	"unitMappingSet": {
+		"@version": "1.0",
+		"title": "Mapping from \"UnitOfMeasure/CatalogSymbol\" values in the \"POSC Unit Dictionary V2.2\" dictionary to \n\t\t\"unit/symbol\" values in the \"Energistics Unit of Measure Dictionary V1.0\" dictionary.\n\t",
+		"originator": "Energistics",
+		"description": "This document asserts a mapping from one dictionary to another. \n\t\tThe mapping is between items which appear to have the same semantics (i.e., are aliases). \n\t\tAll items in the \"from\" dictionary are listed. \n\t\tFor each \"from\" item, if no \"to\" item is listed then there does not appear to be a direct mapping. \n\t\tThis mapping is provided as an aid to migration and Energistics makes no guarantee of its accuracy. \n\t\tThe POSC Unit of Measure Dictionary V2.2 was originally derived from the POSC Epicentre Data Model \n\t\twhose unit of measure data was based on the 1984 \"The SPE Metric System of Units and SPE METRIC \n\t\tSTANDARD\". \n\t\tThis data is distributed under the Energistics License Agreement at http://www.energistics.org. \n\t\tUse of this file constitutes agreement with the Energistics License Agreement. \n\t\tCopyright (c) 2014 Energistics. \n\t\tAll rights reserved.\n\t",
+		"unitMap": [
+			{
+				"mapsFrom": "%",
+				"mapsTo": "%",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "(N/m)4/kg.m3",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "The parachor class was eliminated because the units depend on the formula being used."
+			},
+			{
+				"mapsFrom": "(dyne/cm)4/gcm3",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "The parachor class was eliminated because the units depend on the formula being used."
+			},
+			{
+				"mapsFrom": "1/H",
+				"mapsTo": "1/H",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/K",
+				"mapsTo": "1/deltaK",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/L",
+				"mapsTo": "1/L",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/N",
+				"mapsTo": "1/N",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/Pa",
+				"mapsTo": "1/Pa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/V",
+				"mapsTo": "1/V",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/a",
+				"mapsTo": "1/a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "1/angstrom",
+				"mapsTo": "1/angstrom",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/bar",
+				"mapsTo": "1/bar",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "1/bbl",
+				"mapsTo": "1/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "1/cm",
+				"mapsTo": "1/cm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/d",
+				"mapsTo": "1/d",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/degC",
+				"mapsTo": "1/deltaC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/degF",
+				"mapsTo": "1/deltaF",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/degR",
+				"mapsTo": "1/deltaR",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/ft",
+				"mapsTo": "1/ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/ft2",
+				"mapsTo": "1/ft2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/ft3",
+				"mapsTo": "1/ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "1/g",
+				"mapsTo": "1/g",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/galUK",
+				"mapsTo": "1/gal[UK]",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "1/galUS",
+				"mapsTo": "1/gal[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "1/h",
+				"mapsTo": "1/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/in",
+				"mapsTo": "1/in",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/kPa",
+				"mapsTo": "1/kPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/kg",
+				"mapsTo": "1/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/km2",
+				"mapsTo": "1/km2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/lbf",
+				"mapsTo": "1/lbf",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "1/lbm",
+				"mapsTo": "1/lbm",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "1/m",
+				"mapsTo": "1/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/m2",
+				"mapsTo": "1/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/m3",
+				"mapsTo": "1/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/mi",
+				"mapsTo": "1/mi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/mi2",
+				"mapsTo": "1/mi2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "1/min",
+				"mapsTo": "1/min",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/mm",
+				"mapsTo": "1/mm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/nm",
+				"mapsTo": "1/nm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/pPa",
+				"mapsTo": "1/pPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/psi",
+				"mapsTo": "1/psi",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "1/s",
+				"mapsTo": "1/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/uV",
+				"mapsTo": "1/uV",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/upsi",
+				"mapsTo": "1/upsi",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "1/wk",
+				"mapsTo": "1/wk",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1/yd",
+				"mapsTo": "1/yd",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1000ft3",
+				"mapsTo": "1000 ft3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1000ft3/bbl",
+				"mapsTo": "1000 ft3/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "1000ft3/d",
+				"mapsTo": "1000 ft3/d",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "1000ft3/d.ft",
+				"mapsTo": "1000 ft3/(d.ft)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1000ft3/psi.d",
+				"mapsTo": "1000 ft3/(psi.d)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "1000m3/d",
+				"mapsTo": "1000 m3/d",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1000m3/d.m",
+				"mapsTo": "1000 m3/(d.m)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1000m3/h",
+				"mapsTo": "1000 m3/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1000m3/h.m",
+				"mapsTo": "1000 m3/(h.m)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "1000m4/d",
+				"mapsTo": "1000 m4/d",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "100ka",
+				"mapsTo": "100 ka[t]",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "10Mg/m3",
+				"mapsTo": "10 Mg/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "A",
+				"mapsTo": "A",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "A.h",
+				"mapsTo": "A.h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "A.m2",
+				"mapsTo": "A.m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "A/cm2",
+				"mapsTo": "A/cm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "A/ft2",
+				"mapsTo": "A/ft2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "A/m",
+				"mapsTo": "A/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "A/m2",
+				"mapsTo": "A/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "A/mm",
+				"mapsTo": "A/mm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "A/mm2",
+				"mapsTo": "A/mm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "B",
+				"mapsTo": "B",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "B/O",
+				"mapsTo": "B/O",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "B/m",
+				"mapsTo": "B/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Bd",
+				"mapsTo": "bit/s",
+				"state": "conditional",
+				"note": "The old POSC deprecated definition was bits per second."
+			},
+			{
+				"mapsFrom": "Bq",
+				"mapsTo": "Bq",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Bq/kg",
+				"mapsTo": "Bq/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Btu",
+				"mapsTo": "Btu[IT]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu(million)/hr",
+				"mapsTo": "1E6 Btu[IT]/h",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu.in/hr.ft2.F",
+				"mapsTo": "Btu[IT].in/(h.ft2.deltaF)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/bbl",
+				"mapsTo": "Btu[IT]/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/bhp.hr",
+				"mapsTo": "Btu[IT]/(hp.h)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/ft3",
+				"mapsTo": "Btu[IT]/ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/galUK",
+				"mapsTo": "Btu[IT]/gal[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/galUS",
+				"mapsTo": "Btu[IT]/gal[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/hr",
+				"mapsTo": "Btu[IT]/h",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/hr.ft.degF",
+				"mapsTo": "Btu[IT]/(h.ft.deltaF)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/hr.ft2",
+				"mapsTo": "Btu[IT]/(h.ft2)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/hr.ft2.degF",
+				"mapsTo": "Btu[IT]/(h.ft2.deltaF)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/hr.ft2.degR",
+				"mapsTo": "Btu[IT]/(h.ft2.deltaR)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/hr.ft3",
+				"mapsTo": "Btu[IT]/(h.ft3)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/hr.ft3.degF",
+				"mapsTo": "Btu[IT]/(h.ft3.deltaF)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/hr.m2.degC",
+				"mapsTo": "Btu[IT]/(h.m2.deltaC)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/lbm",
+				"mapsTo": "Btu[IT]/lbm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Btu/lbm.degF",
+				"mapsTo": "Btu[IT]/(lbm.deltaF)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Btu/lbm.degR",
+				"mapsTo": "Btu[IT]/(lbm.deltaR)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Btu/lbmole",
+				"mapsTo": "Btu[IT]/lbmol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Btu/lbmole.F",
+				"mapsTo": "Btu[IT]/(lbmol.deltaF)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Btu/min",
+				"mapsTo": "Btu[IT]/min",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/mol(lbm)",
+				"mapsTo": "Btu[IT]/lbmol",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "Btu/mol(lbm).F",
+				"mapsTo": "Btu[IT]/(lbmol.deltaF)",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "Btu/s",
+				"mapsTo": "Btu[IT]/s",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/s.ft2",
+				"mapsTo": "Btu[IT]/(s.ft2)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/s.ft2.degF",
+				"mapsTo": "Btu[IT]/(s.ft2.deltaF)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/s.ft3",
+				"mapsTo": "Btu[IT]/(s.ft3)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Btu/s.ft3.degF",
+				"mapsTo": "Btu[IT]/(s.ft3.deltaF)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "C",
+				"mapsTo": "C",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "C.m",
+				"mapsTo": "C.m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "C/cm2",
+				"mapsTo": "C/cm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "C/cm3",
+				"mapsTo": "C/cm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "C/g",
+				"mapsTo": "C/g",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "C/kg",
+				"mapsTo": "C/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "C/m2",
+				"mapsTo": "C/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "C/m3",
+				"mapsTo": "C/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "C/mm2",
+				"mapsTo": "C/mm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "C/mm3",
+				"mapsTo": "C/mm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "CV",
+				"mapsTo": "hp[metric]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "CV.h",
+				"mapsTo": "hp[metric].h",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Chu",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "Assume that the old conversion is correct and convert to a supported unit with the same base."
+			},
+			{
+				"mapsFrom": "Ci",
+				"mapsTo": "Ci",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "D",
+				"mapsTo": "D",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "D.ft",
+				"mapsTo": "D.ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "D.m",
+				"mapsTo": "D.m",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "EJ",
+				"mapsTo": "EJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "EJ/a",
+				"mapsTo": "EJ/a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "Euc",
+				"mapsTo": "Euc",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "F",
+				"mapsTo": "F",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "F/m",
+				"mapsTo": "F/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "GBq",
+				"mapsTo": "GBq",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "GHz",
+				"mapsTo": "GHz",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "GJ",
+				"mapsTo": "GJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "GPa",
+				"mapsTo": "GPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "GPa/cm",
+				"mapsTo": "GPa/cm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "GPa2",
+				"mapsTo": "GPa2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "GS",
+				"mapsTo": "GS",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "GW",
+				"mapsTo": "GW",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "GW.h",
+				"mapsTo": "GW.h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Ga",
+				"mapsTo": "Ga[t]",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "Gal",
+				"mapsTo": "Gal",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "GeV",
+				"mapsTo": "GeV",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Gohm",
+				"mapsTo": "Gohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Grad",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "Assume that the old conversion is correct and convert to a supported unit with the same base."
+			},
+			{
+				"mapsFrom": "Gsm3",
+				"mapsTo": "km3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "Gy",
+				"mapsTo": "Gy",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "H",
+				"mapsTo": "H",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "H/m",
+				"mapsTo": "H/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Hz",
+				"mapsTo": "Hz",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "J",
+				"mapsTo": "J",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "J/K",
+				"mapsTo": "J/deltaK",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "J/cm2",
+				"mapsTo": "J/cm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "J/dm3",
+				"mapsTo": "J/dm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "J/g",
+				"mapsTo": "J/g",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "J/g.K",
+				"mapsTo": "J/(g.deltaK)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "J/kg",
+				"mapsTo": "J/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "J/kg.K",
+				"mapsTo": "J/(kg.deltaK)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "J/m",
+				"mapsTo": "J/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "J/m2",
+				"mapsTo": "J/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "J/m3",
+				"mapsTo": "J/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "J/mol",
+				"mapsTo": "J/mol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "J/mol.K",
+				"mapsTo": "J/(mol.deltaK)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "J/s.m2.degC",
+				"mapsTo": "J/(s.m2.deltaC)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "K",
+				"mapsTo": "K",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "K.m2/W",
+				"mapsTo": "deltaK.m2/W",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "K.m2/kW",
+				"mapsTo": "deltaK.m2/kW",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "K/W",
+				"mapsTo": "deltaK/W",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "K/m",
+				"mapsTo": "deltaK/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "K/s",
+				"mapsTo": "deltaK/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "L",
+				"mapsTo": "L",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "L/100kg",
+				"mapsTo": "0.01 L/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "L/100km",
+				"mapsTo": "0.01 L/km",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "L/10bbl",
+				"mapsTo": "0.1 L/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "L/bar.min",
+				"mapsTo": "L/(bar.min)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "L/h",
+				"mapsTo": "L/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "L/kg",
+				"mapsTo": "L/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "L/km(100)",
+				"mapsTo": "0.01 L/km",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "L/kmol",
+				"mapsTo": "L/kmol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "L/m",
+				"mapsTo": "L/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "L/m3",
+				"mapsTo": "L/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "L/min",
+				"mapsTo": "L/min",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "L/mol",
+				"mapsTo": "L/mol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "L/mol(g)",
+				"mapsTo": "L/mol",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "L/mol(kg)",
+				"mapsTo": "L/kmol",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "L/s",
+				"mapsTo": "L/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "L/s2",
+				"mapsTo": "L/s2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "L/t",
+				"mapsTo": "L/t",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "L/tonUK",
+				"mapsTo": "L/ton[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "M(ft3)",
+				"mapsTo": "1E6 ft3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "M(ft3)/acre.ft",
+				"mapsTo": "1E6 ft3/(acre.ft)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "M(ft3)/d",
+				"mapsTo": "1E6 ft3/d",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "M(m3)",
+				"mapsTo": "1E6 m3",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "M(m3)/d",
+				"mapsTo": "1E6 m3/d",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MA",
+				"mapsTo": "MA",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MBq",
+				"mapsTo": "MBq",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MBtu/hr",
+				"mapsTo": "1E6 Btu[IT]/h",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "MHz",
+				"mapsTo": "MHz",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "MJ",
+				"mapsTo": "MJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MJ/a",
+				"mapsTo": "MJ/a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "MJ/kg",
+				"mapsTo": "MJ/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MJ/kmol",
+				"mapsTo": "MJ/kmol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MJ/m",
+				"mapsTo": "MJ/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MJ/m3",
+				"mapsTo": "MJ/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MJ/mol(kg)",
+				"mapsTo": "MJ/kmol",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "MMbbl",
+				"mapsTo": "1E6 bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "MMbbl/acre.ft",
+				"mapsTo": "1E6 bbl/(acre.ft)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "MMcf",
+				"mapsTo": "1E6 ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "MMscf(60F)",
+				"mapsTo": "1E6 ft3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "MMscf(60F)/d",
+				"mapsTo": "1E6 ft3/d",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "MMscf60/stb60",
+				"mapsTo": "1E6 ft3/bbl",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "MMscm(15C)",
+				"mapsTo": "1E6 m3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "MMscm(15C)/d",
+				"mapsTo": "1E6 m3/d",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "MMstb(60F)",
+				"mapsTo": "1E6 bbl",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "MMstb(60F)/d",
+				"mapsTo": "1E6 bbl/d",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "MMstb/acre",
+				"mapsTo": "1E6 bbl/acre",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "MMstb/acre.ft",
+				"mapsTo": "1E6 bbl/(acre.ft)",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "MN",
+				"mapsTo": "MN",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MPa",
+				"mapsTo": "MPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MPa.s/m",
+				"mapsTo": "MPa.s/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MPa/h",
+				"mapsTo": "MPa/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MPa/m",
+				"mapsTo": "MPa/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MV",
+				"mapsTo": "MV",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MW",
+				"mapsTo": "MW",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MW.h",
+				"mapsTo": "MW.h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MW.h/kg",
+				"mapsTo": "MW.h/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MW.h/m3",
+				"mapsTo": "MW.h/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MY",
+				"mapsTo": "Ma[t]",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "Ma",
+				"mapsTo": "Ma[t]",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "Mbbl",
+				"mapsTo": "1000 bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Mbbl.ft/d",
+				"mapsTo": "1000 bbl.ft/d",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Mbbl/d",
+				"mapsTo": "1000 bbl/d",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Mbyte",
+				"mapsTo": "Mibyte",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Mcf",
+				"mapsTo": "1000 ft3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "MeV",
+				"mapsTo": "MeV",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Mflops",
+				"mapsTo": "1/us",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Mg",
+				"mapsTo": "Mg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Mg/a",
+				"mapsTo": "Mg/a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "Mg/d",
+				"mapsTo": "Mg/d",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Mg/h",
+				"mapsTo": "Mg/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Mg/in",
+				"mapsTo": "Mg/in",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Mg/m2",
+				"mapsTo": "Mg/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Mg/m3",
+				"mapsTo": "Mg/m3",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "Mgf",
+				"mapsTo": "Mgf",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "Mlbm/yr",
+				"mapsTo": "1E6 lbm/a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "Mm",
+				"mapsTo": "Mm",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "Mohm",
+				"mapsTo": "Mohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Mpsi",
+				"mapsTo": "Mpsi",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Mrad",
+				"mapsTo": "Mrad",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Mscf(60F)",
+				"mapsTo": "1000 ft3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "Mscf(60F)/d",
+				"mapsTo": "1000 ft3/d",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "Mscf60/stb60",
+				"mapsTo": "1000 ft3/bbl",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "Mscm(15C)/d",
+				"mapsTo": "1000 m3/d",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "Msm3",
+				"mapsTo": "1E6 m3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "Mstb(60F)",
+				"mapsTo": "1000 bbl",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "Mstb(60F)/d",
+				"mapsTo": "1000 bbl/d",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "N",
+				"mapsTo": "N",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "N.m",
+				"mapsTo": "N.m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "N.m/m",
+				"mapsTo": "N.m/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "N.m2",
+				"mapsTo": "N.m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "N.s/m2",
+				"mapsTo": "N.s/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "N/30m",
+				"mapsTo": "1/30 N/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "N/m",
+				"mapsTo": "N/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "N/m2",
+				"mapsTo": "N/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "N/m3",
+				"mapsTo": "N/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "N/mm2",
+				"mapsTo": "N/mm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "N4/kg.m7",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "The parachor class was eliminated because the units depend on the formula being used."
+			},
+			{
+				"mapsFrom": "O",
+				"mapsTo": "O",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Oe",
+				"mapsTo": "Oe",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "P",
+				"mapsTo": "P",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Pa",
+				"mapsTo": "Pa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Pa(g)",
+				"mapsTo": "Pa",
+				"state": "conditional",
+				"note": "See mapping discussion about conditions of measurement. \n\t\t\tThe old conversion factors converted from gauge to absolute assuming 1 atmosphere of ambient \n\t\t\tpressure (i.e., it added one atmosphere of pressure).\n\t\t"
+			},
+			{
+				"mapsFrom": "Pa.s",
+				"mapsTo": "Pa.s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Pa.s/m3",
+				"mapsTo": "Pa.s/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Pa.s/m6",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "The concept of \"nonDarcy flow coefficient\" could not be validated."
+			},
+			{
+				"mapsFrom": "Pa.s2/m3",
+				"mapsTo": "Pa.s2/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Pa/h",
+				"mapsTo": "Pa/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Pa/m",
+				"mapsTo": "Pa/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Pa/m3",
+				"mapsTo": "Pa/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Pa/s",
+				"mapsTo": "Pa/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Pa2",
+				"mapsTo": "Pa2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "S",
+				"mapsTo": "S",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "S/m",
+				"mapsTo": "S/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Sv",
+				"mapsTo": "Sv",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Sv/h",
+				"mapsTo": "Sv/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Sv/s",
+				"mapsTo": "Sv/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "T",
+				"mapsTo": "T",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "TBq",
+				"mapsTo": "TBq",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "TJ",
+				"mapsTo": "TJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "TJ/a",
+				"mapsTo": "TJ/a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "TW",
+				"mapsTo": "TW",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "TW.h",
+				"mapsTo": "TW.h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "TeV",
+				"mapsTo": "TeV",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "Tohm",
+				"mapsTo": "Tohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "V",
+				"mapsTo": "V",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "V/B",
+				"mapsTo": "V/B",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "V/dB",
+				"mapsTo": "V/dB",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "V/m",
+				"mapsTo": "V/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "W",
+				"mapsTo": "W",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "W/K",
+				"mapsTo": "W/deltaK",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "W/W",
+				"mapsTo": "W/W",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "W/cm2",
+				"mapsTo": "W/cm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "W/kW",
+				"mapsTo": "W/kW",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "W/m.K",
+				"mapsTo": "W/(m.deltaK)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "W/m2",
+				"mapsTo": "W/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "W/m2.K",
+				"mapsTo": "W/(m2.deltaK)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "W/m2.sr",
+				"mapsTo": "W/(m2.sr)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "W/m3",
+				"mapsTo": "W/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "W/m3.K",
+				"mapsTo": "W/(m3.deltaK)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "W/mm2",
+				"mapsTo": "W/mm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "W/sr",
+				"mapsTo": "W/sr",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Wb",
+				"mapsTo": "Wb",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Wb.m",
+				"mapsTo": "Wb.m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Wb/m",
+				"mapsTo": "Wb/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "Wb/mm",
+				"mapsTo": "Wb/mm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "a",
+				"mapsTo": "a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "aJ",
+				"mapsTo": "aJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "acre",
+				"mapsTo": "acre",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "acre.ft",
+				"mapsTo": "acre.ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "acre.ft/MMstb",
+				"mapsTo": "1E-6 acre.ft/bbl",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "ag",
+				"mapsTo": "ag",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "angstrom",
+				"mapsTo": "angstrom",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "at",
+				"mapsTo": "at",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "atm",
+				"mapsTo": "atm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "atm/ft",
+				"mapsTo": "atm/ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "atm/h",
+				"mapsTo": "atm/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "atm/hm",
+				"mapsTo": "atm/hm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "atm/m",
+				"mapsTo": "atm/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "b",
+				"mapsTo": "b",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "b/cm3",
+				"mapsTo": "b/cm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "b/elec",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "Assume that the old conversion is correct and convert to a supported unit with the same base."
+			},
+			{
+				"mapsFrom": "bar",
+				"mapsTo": "bar",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "bar/h",
+				"mapsTo": "bar/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "bar/km",
+				"mapsTo": "bar/km",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "bar/m",
+				"mapsTo": "bar/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "bar2",
+				"mapsTo": "bar2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "bar2/cP",
+				"mapsTo": "bar2/cP",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "bbl",
+				"mapsTo": "bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/100bbl",
+				"mapsTo": "0.01 bbl/bbl",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "bbl/M(ft3)",
+				"mapsTo": "1E-6 bbl/ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/MMscf(60F)",
+				"mapsTo": "1E-6 bbl/ft3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "bbl/acre",
+				"mapsTo": "bbl/acre",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/acre.ft",
+				"mapsTo": "bbl/(acre.ft)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/bbl",
+				"mapsTo": "bbl/bbl",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "bbl/cP.d.psi",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "The concept of \"specific productivity index\" could not be validated."
+			},
+			{
+				"mapsFrom": "bbl/d",
+				"mapsTo": "bbl/d",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/d.acre.ft",
+				"mapsTo": "bbl/(d.acre.ft)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/d.ft",
+				"mapsTo": "bbl/(d.ft)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/d.ft.psi",
+				"mapsTo": "bbl/(ft.psi.d)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/d.psi",
+				"mapsTo": "bbl/(psi.d)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/d2",
+				"mapsTo": "bbl/d2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/ft",
+				"mapsTo": "bbl/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/ft3",
+				"mapsTo": "bbl/ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/hr",
+				"mapsTo": "bbl/h",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/hr2",
+				"mapsTo": "bbl/h2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/in",
+				"mapsTo": "bbl/in",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/k(ft3)",
+				"mapsTo": "0.001 bbl/ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/kPa.d",
+				"mapsTo": "bbl/(kPa.d)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/mi",
+				"mapsTo": "bbl/mi",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/min",
+				"mapsTo": "bbl/min",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/psi.d",
+				"mapsTo": "bbl/(psi.d)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bbl/stb(60F)",
+				"mapsTo": "bbl/bbl",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "bbl/tonUK",
+				"mapsTo": "bbl/ton[UK]",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "bbl/tonUS",
+				"mapsTo": "bbl/ton[US]",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "bcf",
+				"mapsTo": "1E9 ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "bit",
+				"mapsTo": "bit",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "bps",
+				"mapsTo": "bit/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "byte",
+				"mapsTo": "byte",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "c",
+				"mapsTo": "rev",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "c/s",
+				"mapsTo": "rev/s",
+				"state": "conditional",
+				"note": "The underlying definition is for an angular velocity but the general concept of cycle per second \n\t\t\tcould also be interpreted as a frequency which would map to Hertz.\n\t\t"
+			},
+			{
+				"mapsFrom": "cEuc",
+				"mapsTo": "cEuc",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cP",
+				"mapsTo": "cP",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cSt",
+				"mapsTo": "cSt",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cal",
+				"mapsTo": "cal[th]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cal/cm3",
+				"mapsTo": "cal[th]/cm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cal/g",
+				"mapsTo": "cal[th]/g",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cal/g.K",
+				"mapsTo": "cal[th]/(g.deltaK)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cal/h.cm.degC",
+				"mapsTo": "cal[th]/(h.cm.deltaC)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "cal/h.cm2",
+				"mapsTo": "cal[th]/(h.cm2)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "cal/h.cm2.degC",
+				"mapsTo": "cal[th]/(h.cm2.deltaC)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "cal/h.cm3",
+				"mapsTo": "cal[th]/(h.cm3)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "cal/kg",
+				"mapsTo": "cal[th]/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cal/lbm",
+				"mapsTo": "cal[th]/lbm",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "cal/mL",
+				"mapsTo": "cal[th]/mL",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cal/mm3",
+				"mapsTo": "cal[th]/mm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cal/mol(g).degC",
+				"mapsTo": "cal[th]/(mol.deltaC)",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "cal/mol.degC",
+				"mapsTo": "cal[th]/(mol.deltaC)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cal/s.cm.degC",
+				"mapsTo": "cal[th]/(s.cm.deltaC)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cal/s.cm2.degC",
+				"mapsTo": "cal[th]/(s.cm2.deltaC)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cal/s.cm3",
+				"mapsTo": "cal[th]/(s.cm3)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ccgr",
+				"mapsTo": "ccgr",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "cd",
+				"mapsTo": "cd",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cd/m2",
+				"mapsTo": "cd/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cgr",
+				"mapsTo": "cgr",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ch",
+				"mapsTo": "hp[metric]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ch.h",
+				"mapsTo": "hp[metric].h",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "chBnA",
+				"mapsTo": "chain[BnA]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "chBnB",
+				"mapsTo": "chain[BnB]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "chCla",
+				"mapsTo": "chain[Cla]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "chSe",
+				"mapsTo": "chain[Se]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "chUS",
+				"mapsTo": "chain[US]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cm",
+				"mapsTo": "cm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cm/a",
+				"mapsTo": "cm/a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "cm/s",
+				"mapsTo": "cm/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cm/s2",
+				"mapsTo": "cm/s2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cm2",
+				"mapsTo": "cm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cm2/g",
+				"mapsTo": "cm2/g",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cm2/s",
+				"mapsTo": "cm2/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cm3",
+				"mapsTo": "cm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cm3/30min",
+				"mapsTo": "1/30 cm3/min",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cm3/cm3",
+				"mapsTo": "cm3/cm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cm3/g",
+				"mapsTo": "cm3/g",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cm3/h",
+				"mapsTo": "cm3/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cm3/m3",
+				"mapsTo": "cm3/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cm3/min",
+				"mapsTo": "cm3/min",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cm3/s",
+				"mapsTo": "cm3/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cm4",
+				"mapsTo": "cm4",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cmH2O(4degC)",
+				"mapsTo": "cmH2O[4degC]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cs",
+				"mapsTo": "cs",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ct",
+				"mapsTo": "ct",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cu",
+				"mapsTo": "cu",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cu ft",
+				"mapsTo": "ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "cu in",
+				"mapsTo": "in3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "cu yd",
+				"mapsTo": "yd3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "cubem",
+				"mapsTo": "mi3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "curie",
+				"mapsTo": "Ci",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "cwtUK",
+				"mapsTo": "cwt[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "cwtUS",
+				"mapsTo": "cwt[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "d",
+				"mapsTo": "d",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "d/bbl",
+				"mapsTo": "d/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "d/ft3",
+				"mapsTo": "d/ft3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "d/k(ft3)",
+				"mapsTo": "0.001 d/ft3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "d/m3",
+				"mapsTo": "d/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dAPI",
+				"mapsTo": "dAPI",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "dB",
+				"mapsTo": "dB",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dB/O",
+				"mapsTo": "dB/O",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dB/ft",
+				"mapsTo": "dB/ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dB/km",
+				"mapsTo": "dB/km",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dB/m",
+				"mapsTo": "dB/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dN.m",
+				"mapsTo": "dN.m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "daN",
+				"mapsTo": "daN",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "daN.m",
+				"mapsTo": "daN.m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ddegC",
+				"mapsTo": "deltaC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ddegF",
+				"mapsTo": "deltaF",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ddegK",
+				"mapsTo": "deltaK",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ddegR",
+				"mapsTo": "deltaR",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degC",
+				"mapsTo": "degC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degC.m2.h/kcal",
+				"mapsTo": "deltaC.m2.h/kcal[th]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "degC/100m",
+				"mapsTo": "deltaC/hm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degC/ft",
+				"mapsTo": "deltaC/ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degC/h",
+				"mapsTo": "deltaC/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degC/km",
+				"mapsTo": "deltaC/km",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degC/m",
+				"mapsTo": "deltaC/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degC/min",
+				"mapsTo": "deltaC/min",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degC/s",
+				"mapsTo": "deltaC/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degF",
+				"mapsTo": "degF",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degF.ft2.h/Btu",
+				"mapsTo": "deltaF.ft2.h/Btu[IT]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "degF/100ft",
+				"mapsTo": "0.01 deltaF/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "degF/ft",
+				"mapsTo": "deltaF/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "degF/ft(100)",
+				"mapsTo": "0.01 deltaF/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "degF/h",
+				"mapsTo": "deltaF/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degF/m",
+				"mapsTo": "deltaF/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degF/min",
+				"mapsTo": "deltaF/min",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degF/s",
+				"mapsTo": "deltaF/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "degR",
+				"mapsTo": "degR",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dega",
+				"mapsTo": "dega",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "dega/100ft",
+				"mapsTo": "0.01 dega/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "dega/30ft",
+				"mapsTo": "1/30 dega/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "dega/30m",
+				"mapsTo": "1/30 dega/m",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "dega/ft",
+				"mapsTo": "dega/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "dega/ft(100)",
+				"mapsTo": "0.01 dega/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "dega/h",
+				"mapsTo": "dega/h",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "dega/m",
+				"mapsTo": "dega/m",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "dega/m(30)",
+				"mapsTo": "1/30 dega/m",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "dega/min",
+				"mapsTo": "dega/min",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "dega/s",
+				"mapsTo": "dega/s",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "dm",
+				"mapsTo": "dm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dm/s",
+				"mapsTo": "dm/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dm3",
+				"mapsTo": "dm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dm3/100km",
+				"mapsTo": "0.01 dm3/km",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dm3/MJ",
+				"mapsTo": "dm3/MJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dm3/kW.h",
+				"mapsTo": "dm3/(kW.h)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "dm3/kg",
+				"mapsTo": "dm3/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dm3/km(100)",
+				"mapsTo": "0.01 dm3/km",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dm3/kmol",
+				"mapsTo": "dm3/kmol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dm3/m",
+				"mapsTo": "dm3/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dm3/m3",
+				"mapsTo": "dm3/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dm3/mol(kg)",
+				"mapsTo": "dm3/kmol",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "dm3/s",
+				"mapsTo": "dm3/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dm3/s2",
+				"mapsTo": "dm3/s2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dm3/t",
+				"mapsTo": "dm3/t",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dyne",
+				"mapsTo": "dyne",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dyne.cm2",
+				"mapsTo": "dyne.cm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dyne.s/cm2",
+				"mapsTo": "dyne.s/cm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dyne/cm",
+				"mapsTo": "dyne/cm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "dyne/cm2",
+				"mapsTo": "dyne/cm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "eV",
+				"mapsTo": "eV",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ehp",
+				"mapsTo": "hp[elec]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "eq",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "The concept of an equivalent could not be validated."
+			},
+			{
+				"mapsFrom": "eq/L",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "The concept of an equivalent could not be validated."
+			},
+			{
+				"mapsFrom": "eq/kg",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "The concept of an equivalent could not be validated."
+			},
+			{
+				"mapsFrom": "eq/m3",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "The concept of an equivalent could not be validated."
+			},
+			{
+				"mapsFrom": "erg",
+				"mapsTo": "erg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "erg/a",
+				"mapsTo": "erg/a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "erg/cm2",
+				"mapsTo": "erg/cm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "erg/cm3",
+				"mapsTo": "erg/cm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "erg/g",
+				"mapsTo": "erg/g",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "erg/kg",
+				"mapsTo": "erg/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "erg/m3",
+				"mapsTo": "erg/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "fC",
+				"mapsTo": "fC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "fathom",
+				"mapsTo": "fathom",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "fl ozUK",
+				"mapsTo": "floz[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "fl ozUS",
+				"mapsTo": "floz[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "flops",
+				"mapsTo": "1/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "flozUK",
+				"mapsTo": "floz[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "flozUS",
+				"mapsTo": "floz[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "fm",
+				"mapsTo": "fm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "footcandle",
+				"mapsTo": "footcandle",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "footcandle.s",
+				"mapsTo": "footcandle.s",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft",
+				"mapsTo": "ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft.lbf",
+				"mapsTo": "lbf.ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft.lbf/bbl",
+				"mapsTo": "lbf.ft/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft.lbf/galUS",
+				"mapsTo": "lbf.ft/gal[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft.lbf/lbm",
+				"mapsTo": "lbf.ft/lbm",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft.lbf/min",
+				"mapsTo": "lbf.ft/min",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft.lbf/s",
+				"mapsTo": "lbf.ft/s",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft.lbm",
+				"mapsTo": "lbm.ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft/100ft",
+				"mapsTo": "0.01 ft/ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft/bbl",
+				"mapsTo": "ft/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft/d",
+				"mapsTo": "ft/d",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft/degF",
+				"mapsTo": "ft/deltaF",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft/ft",
+				"mapsTo": "ft/ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft/ft3",
+				"mapsTo": "ft/ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft/galUS",
+				"mapsTo": "ft/gal[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft/h",
+				"mapsTo": "ft/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft/in",
+				"mapsTo": "ft/in",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft/m",
+				"mapsTo": "ft/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft/mi",
+				"mapsTo": "ft/mi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft/min",
+				"mapsTo": "ft/min",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft/ms",
+				"mapsTo": "ft/ms",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft/s",
+				"mapsTo": "ft/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft/s2",
+				"mapsTo": "ft/s2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft/us",
+				"mapsTo": "ft/us",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft2",
+				"mapsTo": "ft2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft2/h",
+				"mapsTo": "ft2/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft2/in3",
+				"mapsTo": "ft2/in3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft2/s",
+				"mapsTo": "ft2/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft3",
+				"mapsTo": "ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft3(std,60F)",
+				"mapsTo": "ft3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "ft3/bbl",
+				"mapsTo": "ft3/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft3/d",
+				"mapsTo": "ft3/d",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft3/d.ft.psi",
+				"mapsTo": "ft3/(ft.psi.d)",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "ft3/d2",
+				"mapsTo": "ft3/d2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft3/ft",
+				"mapsTo": "ft3/ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft3/ft3",
+				"mapsTo": "ft3/ft3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft3/h",
+				"mapsTo": "ft3/h",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft3/h2",
+				"mapsTo": "ft3/h2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft3/kg",
+				"mapsTo": "ft3/kg",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft3/lbm",
+				"mapsTo": "ft3/lbm",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft3/lbmole",
+				"mapsTo": "ft3/lbmol",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft3/min",
+				"mapsTo": "ft3/min",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft3/min.ft2",
+				"mapsTo": "ft3/(min.ft2)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft3/min2",
+				"mapsTo": "ft3/min2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft3/mol(lbm)",
+				"mapsTo": "ft3/lbmol",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "ft3/s",
+				"mapsTo": "ft3/s",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft3/s.ft2",
+				"mapsTo": "ft3/(s.ft2)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ft3/s2",
+				"mapsTo": "ft3/s2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft3/sack94",
+				"mapsTo": "ft3/sack[94lbm]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ft3/scf(60F)",
+				"mapsTo": "ft3/ft3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "ftBnA",
+				"mapsTo": "ft[BnA]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ftBnB",
+				"mapsTo": "ft[BnB]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ftBr(65)",
+				"mapsTo": "ft[Br65]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ftCla",
+				"mapsTo": "ft[Cla]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ftGC",
+				"mapsTo": "ft[GC]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ftInd",
+				"mapsTo": "ft[Ind]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ftInd(37)",
+				"mapsTo": "ft[Ind37]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ftInd(62)",
+				"mapsTo": "ft[Ind62]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ftInd(75)",
+				"mapsTo": "ft[Ind75]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ftMA",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "Assume that the old conversion is correct and convert to a supported unit with the same base."
+			},
+			{
+				"mapsFrom": "ftSe",
+				"mapsTo": "ft[Se]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ftUS",
+				"mapsTo": "ft[US]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "g",
+				"mapsTo": "g",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "g.ft/cm3.s",
+				"mapsTo": "g.ft/(cm3.s)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "g/L",
+				"mapsTo": "g/L",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "g/cm3",
+				"mapsTo": "g/cm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "g/cm4",
+				"mapsTo": "g/cm4",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "g/dm3",
+				"mapsTo": "g/dm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "g/galUK",
+				"mapsTo": "g/gal[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "g/galUS",
+				"mapsTo": "g/gal[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "g/kg",
+				"mapsTo": "g/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "g/m3",
+				"mapsTo": "g/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "g/s",
+				"mapsTo": "g/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "gAPI",
+				"mapsTo": "gAPI",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "gal/sack",
+				"mapsTo": "gal[US]/sack[94lbm]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUK",
+				"mapsTo": "gal[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUK/Mbbl",
+				"mapsTo": "0.001 gal[UK]/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUK/d",
+				"mapsTo": "gal[UK]/d",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "galUK/ft3",
+				"mapsTo": "gal[UK]/ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUK/hr",
+				"mapsTo": "gal[UK]/h",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "galUK/hr.ft",
+				"mapsTo": "gal[UK]/(h.ft)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUK/hr.ft2",
+				"mapsTo": "gal[UK]/(h.ft2)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUK/hr.in",
+				"mapsTo": "gal[UK]/(h.in)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUK/hr.in2",
+				"mapsTo": "gal[UK]/(h.in2)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUK/hr2",
+				"mapsTo": "gal[UK]/h2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUK/kgalUK",
+				"mapsTo": "0.001 gal[UK]/gal[UK]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "galUK/lbm",
+				"mapsTo": "gal[UK]/lbm",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUK/mi",
+				"mapsTo": "gal[UK]/mi",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUK/min",
+				"mapsTo": "gal[UK]/min",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "galUK/min.ft",
+				"mapsTo": "gal[UK]/(min.ft)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUK/min.ft2",
+				"mapsTo": "gal[UK]/(min.ft2)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUK/min2",
+				"mapsTo": "gal[UK]/min2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS",
+				"mapsTo": "gal[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/10bbl",
+				"mapsTo": "0.1 gal[US]/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/Mbbl",
+				"mapsTo": "0.001 gal[US]/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/Mscf(60F)",
+				"mapsTo": "0.001 gal[US]/ft3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "galUS/bbl",
+				"mapsTo": "gal[US]/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/d",
+				"mapsTo": "gal[US]/d",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/ft",
+				"mapsTo": "gal[US]/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/ft3",
+				"mapsTo": "gal[US]/ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/hr",
+				"mapsTo": "gal[US]/h",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/hr.ft",
+				"mapsTo": "gal[US]/(h.ft)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/hr.ft2",
+				"mapsTo": "gal[US]/(h.ft2)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/hr.in",
+				"mapsTo": "gal[US]/(h.in)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/hr.in2",
+				"mapsTo": "gal[US]/(h.in2)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/hr2",
+				"mapsTo": "gal[US]/h2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/kgalUS",
+				"mapsTo": "0.001 gal[US]/gal[US]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "galUS/lbm",
+				"mapsTo": "gal[US]/lbm",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/mi",
+				"mapsTo": "gal[US]/mi",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/min",
+				"mapsTo": "gal[US]/min",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/min.ft",
+				"mapsTo": "gal[US]/(min.ft)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/min.ft2",
+				"mapsTo": "gal[US]/(min.ft2)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/min2",
+				"mapsTo": "gal[US]/min2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/sack94",
+				"mapsTo": "gal[US]/sack[94lbm]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/tonUK",
+				"mapsTo": "gal[US]/ton[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "galUS/tonUS",
+				"mapsTo": "gal[US]/ton[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "gamma",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "Assume that the old conversion is correct and convert to a supported unit with the same base."
+			},
+			{
+				"mapsFrom": "gauss",
+				"mapsTo": "gauss",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "gf",
+				"mapsTo": "gf",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "gn",
+				"mapsTo": "gn",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "gon",
+				"mapsTo": "gon",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "gr",
+				"mapsTo": "gon",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "grain",
+				"mapsTo": "grain",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "grain/100ft3",
+				"mapsTo": "0.01 grain/ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "grain/ft3",
+				"mapsTo": "grain/ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "grain/ft3(100)",
+				"mapsTo": "0.01 grain/ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "grain/galUS",
+				"mapsTo": "grain/gal[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "gu",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "Choose the most appropriate definition of either 1/50th per cent or 1/100th percent and convert to a \n\t\t\tsupported \"volume per volume\" unit.\n\t\t"
+			},
+			{
+				"mapsFrom": "h",
+				"mapsTo": "h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "h/ft3",
+				"mapsTo": "h/ft3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "h/kft",
+				"mapsTo": "0.001 h/ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "h/km",
+				"mapsTo": "h/km",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "h/m3",
+				"mapsTo": "h/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "hL",
+				"mapsTo": "hL",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ha",
+				"mapsTo": "ha",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ha.m",
+				"mapsTo": "ha.m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "hbar",
+				"mapsTo": "hbar",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "hhp",
+				"mapsTo": "hp[hyd]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "hhp/in2",
+				"mapsTo": "hp[hyd]/in2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "hp",
+				"mapsTo": "hp",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "hp.hr",
+				"mapsTo": "hp.h",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "hp.hr/bbl",
+				"mapsTo": "hp.h/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "hp.hr/lbm",
+				"mapsTo": "hp.h/lbm",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "hp/ft3",
+				"mapsTo": "hp/ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "hp/in2",
+				"mapsTo": "hp/in2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "hs",
+				"mapsTo": "hs",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "in",
+				"mapsTo": "in",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "in/10",
+				"mapsTo": "0.1 in",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "in/16",
+				"mapsTo": "1/16 in",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "in/32",
+				"mapsTo": "1/32 in",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "in/64",
+				"mapsTo": "1/64 in",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "in/a",
+				"mapsTo": "in/a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "in/in.degF",
+				"mapsTo": "in/(in.deltaF)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "in/min",
+				"mapsTo": "in/min",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "in/s",
+				"mapsTo": "in/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "in2",
+				"mapsTo": "in2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "in2/ft2",
+				"mapsTo": "in2/ft2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "in2/in2",
+				"mapsTo": "in2/in2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "in2/s",
+				"mapsTo": "in2/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "in3",
+				"mapsTo": "in3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "in3/ft",
+				"mapsTo": "in3/ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "in4",
+				"mapsTo": "in4",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "inH2O(39.2F)",
+				"mapsTo": "inH2O[39degF]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "inH2O(60F)",
+				"mapsTo": "inH2O[60degF]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "inHg(32F)",
+				"mapsTo": "inHg[32degF]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "inHg(60F)",
+				"mapsTo": "inHg[60degF]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "inUS",
+				"mapsTo": "in[US]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kA",
+				"mapsTo": "kA",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kC",
+				"mapsTo": "kC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kEuc/s",
+				"mapsTo": "1/ms",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kHz",
+				"mapsTo": "kHz",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "kJ",
+				"mapsTo": "kJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kJ.m/h.m2.K",
+				"mapsTo": "kJ.m/(h.m2.deltaK)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kJ/dm3",
+				"mapsTo": "kJ/dm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kJ/h.m2.K",
+				"mapsTo": "kJ/(h.m2.deltaK)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kJ/kg",
+				"mapsTo": "kJ/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kJ/kg.K",
+				"mapsTo": "kJ/(kg.deltaK)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kJ/kmol",
+				"mapsTo": "kJ/kmol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kJ/kmol.K",
+				"mapsTo": "kJ/(kmol.deltaK)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kJ/m3",
+				"mapsTo": "kJ/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kJ/mol(kg)",
+				"mapsTo": "kJ/kmol",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "kJ/mol(kg).K",
+				"mapsTo": "kJ/(kmol.deltaK)",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "kN",
+				"mapsTo": "kN",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kN.m",
+				"mapsTo": "kN.m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kN.m2",
+				"mapsTo": "kN.m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kN/m",
+				"mapsTo": "kN/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kN/m2",
+				"mapsTo": "kN/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kPa",
+				"mapsTo": "kPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kPa.s/m",
+				"mapsTo": "kPa.s/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kPa/100m",
+				"mapsTo": "kPa/hm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kPa/h",
+				"mapsTo": "kPa/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kPa/m",
+				"mapsTo": "kPa/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kPa/min",
+				"mapsTo": "kPa/min",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kPa2",
+				"mapsTo": "kPa2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kPa2/cP",
+				"mapsTo": "kPa2/cP",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kPa2/kcP",
+				"mapsTo": "0.001 kPa2/cP",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kS",
+				"mapsTo": "kS",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kV",
+				"mapsTo": "kV",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kW",
+				"mapsTo": "kW",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kW.h",
+				"mapsTo": "kW.h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kW.h/dm3",
+				"mapsTo": "kW.h/dm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kW.h/kg",
+				"mapsTo": "kW.h/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kW.h/kg.degC",
+				"mapsTo": "kW.h/(kg.deltaC)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kW.h/m3",
+				"mapsTo": "kW.h/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kW/cm2",
+				"mapsTo": "kW/cm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kW/m2",
+				"mapsTo": "kW/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kW/m2.K",
+				"mapsTo": "kW/(m2.deltaK)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kW/m3",
+				"mapsTo": "kW/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kW/m3.K",
+				"mapsTo": "kW/(m3.deltaK)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kbbl/d",
+				"mapsTo": "1000 bbl/d",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "kbyte",
+				"mapsTo": "Kibyte",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kcal",
+				"mapsTo": "kcal[th]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kcal.m/cm2",
+				"mapsTo": "kcal[th].m/cm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kcal/cm3",
+				"mapsTo": "kcal[th]/cm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kcal/g",
+				"mapsTo": "kcal[th]/g",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kcal/h",
+				"mapsTo": "kcal[th]/h",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "kcal/h.m.degC",
+				"mapsTo": "kcal[th]/(h.m.deltaC)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "kcal/h.m2.degC",
+				"mapsTo": "kcal[th]/(h.m2.deltaC)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "kcal/kg",
+				"mapsTo": "kcal[th]/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kcal/kg.degC",
+				"mapsTo": "kcal[th]/(kg.deltaC)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kcal/m3",
+				"mapsTo": "kcal[th]/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kcal/mol",
+				"mapsTo": "kcal[th]/mol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kcal/mol(g)",
+				"mapsTo": "kcal[th]/mol",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "kcd",
+				"mapsTo": "kcd",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kdyne",
+				"mapsTo": "kdyne",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "keV",
+				"mapsTo": "keV",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "kft.lbf",
+				"mapsTo": "1000 lbf.ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "kft/h",
+				"mapsTo": "1000 ft/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kft/s",
+				"mapsTo": "1000 ft/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg",
+				"mapsTo": "kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg.m",
+				"mapsTo": "kg.m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg.m/cm2",
+				"mapsTo": "kg.m/cm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg.m/s",
+				"mapsTo": "kg.m/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg.m2",
+				"mapsTo": "kg.m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg/J",
+				"mapsTo": "kg/J",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg/L",
+				"mapsTo": "kg/L",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg/MJ",
+				"mapsTo": "kg/MJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg/d",
+				"mapsTo": "kg/d",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg/dm3",
+				"mapsTo": "kg/dm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg/dm4",
+				"mapsTo": "kg/dm4",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg/h",
+				"mapsTo": "kg/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg/kW.h",
+				"mapsTo": "kg/(kW.h)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg/kg",
+				"mapsTo": "kg/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg/m",
+				"mapsTo": "kg/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg/m.s",
+				"mapsTo": "kg/(m.s)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg/m2",
+				"mapsTo": "kg/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg/m2.s",
+				"mapsTo": "kg/(m2.s)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg/m3",
+				"mapsTo": "kg/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg/m4",
+				"mapsTo": "kg/m4",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg/min",
+				"mapsTo": "kg/min",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg/s",
+				"mapsTo": "kg/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kg/sack94",
+				"mapsTo": "kg/sack[94lbm]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "kgf",
+				"mapsTo": "kgf",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kgf.m",
+				"mapsTo": "kgf.m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kgf.m/cm2",
+				"mapsTo": "kgf.m/cm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kgf.m/m",
+				"mapsTo": "kgf.m/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kgf.m2",
+				"mapsTo": "kgf.m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kgf.s/m2",
+				"mapsTo": "kgf.s/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kgf/cm",
+				"mapsTo": "kgf/cm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kgf/cm2",
+				"mapsTo": "kgf/cm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kgf/kgf",
+				"mapsTo": "kgf/kgf",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kgf/mm2",
+				"mapsTo": "kgf/mm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "klbf",
+				"mapsTo": "klbf",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "klbm",
+				"mapsTo": "klbm",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "klbm/in",
+				"mapsTo": "klbm/in",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "klx",
+				"mapsTo": "klx",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "km",
+				"mapsTo": "km",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "km/L",
+				"mapsTo": "km/L",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "km/cm",
+				"mapsTo": "km/cm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "km/dm3",
+				"mapsTo": "km/dm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "km/h",
+				"mapsTo": "km/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "km/s",
+				"mapsTo": "km/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "km2",
+				"mapsTo": "km2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "km3",
+				"mapsTo": "km3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kmol",
+				"mapsTo": "kmol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kmol/h",
+				"mapsTo": "kmol/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kmol/m3",
+				"mapsTo": "kmol/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kmol/s",
+				"mapsTo": "kmol/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "knot",
+				"mapsTo": "knot",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kohm",
+				"mapsTo": "kohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kohm.m",
+				"mapsTo": "kohm.m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "kpsi",
+				"mapsTo": "kpsi",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "kpsi2",
+				"mapsTo": "kpsi2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "krad",
+				"mapsTo": "krad",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ksm3",
+				"mapsTo": "1000 m3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "ksm3/d",
+				"mapsTo": "1000 m3/d",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "ksm3/sm3",
+				"mapsTo": "1000 m3/m3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "lbf",
+				"mapsTo": "lbf",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf.ft",
+				"mapsTo": "lbf.ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf.ft/bbl",
+				"mapsTo": "lbf.ft/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf.ft/in",
+				"mapsTo": "lbf.ft/in",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf.ft/in2",
+				"mapsTo": "lbf.ft/in2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf.ft/lbm",
+				"mapsTo": "lbf.ft/lbm",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf.in",
+				"mapsTo": "lbf.in",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf.in/in",
+				"mapsTo": "lbf.in/in",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf.in2",
+				"mapsTo": "lbf.in2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf.s/ft2",
+				"mapsTo": "lbf.s/ft2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf.s/in2",
+				"mapsTo": "lbf.s/in2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf/100ft",
+				"mapsTo": "0.01 lbf/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf/100ft2",
+				"mapsTo": "0.01 lbf/ft2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf/30m",
+				"mapsTo": "1/30 lbf/m",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf/ft",
+				"mapsTo": "lbf/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf/ft2",
+				"mapsTo": "lbf/ft2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf/ft2(100)",
+				"mapsTo": "0.01 lbf/ft2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf/ft3",
+				"mapsTo": "lbf/ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf/galUS",
+				"mapsTo": "lbf/gal[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf/in",
+				"mapsTo": "lbf/in",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf/in2",
+				"mapsTo": "psi",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbf/lbf",
+				"mapsTo": "lbf/lbf",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "lbm",
+				"mapsTo": "lbm",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm(million)/yr",
+				"mapsTo": "1E6 lbm/a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "lbm.ft/s",
+				"mapsTo": "lbm.ft/s",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm.ft2",
+				"mapsTo": "lbm.ft2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm.ft2/s2",
+				"mapsTo": "lbm.ft2/s2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/1000galUK",
+				"mapsTo": "0.001 lbm/gal[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/1000galUS",
+				"mapsTo": "0.001 lbm/gal[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/100ft2",
+				"mapsTo": "0.01 lbm/ft2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/10bbl",
+				"mapsTo": "0.1 lbm/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/Mbbl",
+				"mapsTo": "0.001 lbm/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/bbl",
+				"mapsTo": "lbm/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/d",
+				"mapsTo": "lbm/d",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/ft",
+				"mapsTo": "lbm/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/ft.h",
+				"mapsTo": "lbm/(ft.h)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/ft.s",
+				"mapsTo": "lbm/(ft.s)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/ft2",
+				"mapsTo": "lbm/ft2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/ft3",
+				"mapsTo": "lbm/ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/ft4",
+				"mapsTo": "lbm/ft4",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/galUK",
+				"mapsTo": "lbm/gal[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/galUK(1000)",
+				"mapsTo": "0.001 lbm/gal[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/galUK.ft",
+				"mapsTo": "lbm/(gal[UK].ft)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/galUS",
+				"mapsTo": "lbm/gal[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/galUS(1000)",
+				"mapsTo": "0.001 lbm/gal[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/galUS.ft",
+				"mapsTo": "lbm/(gal[US].ft)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/h",
+				"mapsTo": "lbm/h",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/h.ft",
+				"mapsTo": "lbm/(ft.h)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/h.ft2",
+				"mapsTo": "lbm/(ft2.h)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/hp.h",
+				"mapsTo": "lbm/(hp.h)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/in3",
+				"mapsTo": "lbm/in3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/min",
+				"mapsTo": "lbm/min",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/s",
+				"mapsTo": "lbm/s",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/s.ft",
+				"mapsTo": "lbm/(ft.s)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbm/s.ft2",
+				"mapsTo": "lbm/(ft2.s)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbmole",
+				"mapsTo": "lbmol",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbmole/ft3",
+				"mapsTo": "lbmol/ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbmole/galUK",
+				"mapsTo": "lbmol/gal[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbmole/galUS",
+				"mapsTo": "lbmol/gal[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbmole/h",
+				"mapsTo": "lbmol/h",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbmole/h.ft2",
+				"mapsTo": "lbmol/(h.ft2)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbmole/s",
+				"mapsTo": "lbmol/s",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lbmole/s.ft2",
+				"mapsTo": "lbmol/(s.ft2)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lkBnA",
+				"mapsTo": "link[BnA]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "lkBnB",
+				"mapsTo": "link[BnB]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "lkCla",
+				"mapsTo": "link[Cla]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "lkSe",
+				"mapsTo": "link[Se]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "lkUS",
+				"mapsTo": "link[US]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "lm",
+				"mapsTo": "lm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "lm.s",
+				"mapsTo": "lm.s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "lm/W",
+				"mapsTo": "lm/W",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "lm/m2",
+				"mapsTo": "lm/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "lx",
+				"mapsTo": "lx",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "lx.s",
+				"mapsTo": "lx.s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m",
+				"mapsTo": "m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m/30m",
+				"mapsTo": "1/30 m/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m/K",
+				"mapsTo": "m/deltaK",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m/cm",
+				"mapsTo": "m/cm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m/d",
+				"mapsTo": "m/d",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m/h",
+				"mapsTo": "m/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m/km",
+				"mapsTo": "m/km",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m/m",
+				"mapsTo": "m/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m/m.K",
+				"mapsTo": "m/(m.deltaK)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m/m3",
+				"mapsTo": "m/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m/min",
+				"mapsTo": "m/min",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m/ms",
+				"mapsTo": "m/ms",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m/s",
+				"mapsTo": "m/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m/s2",
+				"mapsTo": "m/s2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m2",
+				"mapsTo": "m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m2/Pa.s",
+				"mapsTo": "m2/(Pa.s)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m2/cm3",
+				"mapsTo": "m2/cm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m2/d.kPa",
+				"mapsTo": "m2/(kPa.d)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m2/g",
+				"mapsTo": "m2/g",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m2/h",
+				"mapsTo": "m2/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m2/kg",
+				"mapsTo": "m2/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m2/m2",
+				"mapsTo": "m2/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m2/m3",
+				"mapsTo": "m2/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m2/mol",
+				"mapsTo": "m2/mol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m2/s",
+				"mapsTo": "m2/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3",
+				"mapsTo": "m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3(std,0C)",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "Utilizes a volume at standard conditions. \n\t\t\tSee mapping discussion about conditions of measurement. \n\t\t\tAssume that the old conversion is correct and convert to a supported unit with the same base.\n\t\t"
+			},
+			{
+				"mapsFrom": "m3(std,15C)",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "Utilizes a volume at standard conditions. \n\t\t\tSee mapping discussion about conditions of measurement. \n\t\t\tAssume that the old conversion is correct and convert to a supported unit with the same base.\n\t\t"
+			},
+			{
+				"mapsFrom": "m3/J",
+				"mapsTo": "m3/J",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/Pa.s",
+				"mapsTo": "m3/(Pa.s)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/Pa/s",
+				"mapsTo": "m3/(Pa.s)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/Pa2.s2",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "The concept of \"specific productivity index\" could not be validated."
+			},
+			{
+				"mapsFrom": "m3/bar.d",
+				"mapsTo": "m3/(bar.d)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/bar.h",
+				"mapsTo": "m3/(bar.h)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/bar.min",
+				"mapsTo": "m3/(bar.min)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/cP.Pa.s",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "The concept of \"specific productivity index\" could not be validated."
+			},
+			{
+				"mapsFrom": "m3/cP.d.kPa",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "The concept of \"specific productivity index\" could not be validated."
+			},
+			{
+				"mapsFrom": "m3/d",
+				"mapsTo": "m3/d",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/d.kPa",
+				"mapsTo": "m3/(kPa.d)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/d.m",
+				"mapsTo": "m3/(d.m)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/d2",
+				"mapsTo": "m3/d2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/g",
+				"mapsTo": "m3/g",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/h",
+				"mapsTo": "m3/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/h.m",
+				"mapsTo": "m3/(h.m)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/ha.m",
+				"mapsTo": "m3/(ha.m)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/kPa.d",
+				"mapsTo": "m3/(kPa.d)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/kPa.h",
+				"mapsTo": "m3/(kPa.h)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/kW.h",
+				"mapsTo": "m3/(kW.h)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/kg",
+				"mapsTo": "m3/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/km",
+				"mapsTo": "m3/km",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/kmol",
+				"mapsTo": "m3/kmol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/m",
+				"mapsTo": "m3/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/m2",
+				"mapsTo": "m3/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/m3",
+				"mapsTo": "m3/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/min",
+				"mapsTo": "m3/min",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/mol",
+				"mapsTo": "m3/mol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/mol(kg)",
+				"mapsTo": "m3/kmol",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "m3/psi.d",
+				"mapsTo": "m3/(psi.d)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "m3/s",
+				"mapsTo": "m3/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/s.ft",
+				"mapsTo": "m3/(s.ft)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/s.m",
+				"mapsTo": "m3/(s.m)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/s.m2",
+				"mapsTo": "m3/(s.m2)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/s2",
+				"mapsTo": "m3/s2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/scm(0C)",
+				"mapsTo": "m3/m3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "m3/scm(15C)",
+				"mapsTo": "m3/m3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "m3/t",
+				"mapsTo": "m3/t",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m3/tonUK",
+				"mapsTo": "m3/ton[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "m3/tonUS",
+				"mapsTo": "m3/ton[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "m4",
+				"mapsTo": "m4",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "m4/s",
+				"mapsTo": "m4/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mA",
+				"mapsTo": "mA",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mA/cm2",
+				"mapsTo": "mA/cm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mA/ft2",
+				"mapsTo": "mA/ft2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mC",
+				"mapsTo": "mC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mC/m2",
+				"mapsTo": "mC/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mCi",
+				"mapsTo": "mCi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mD",
+				"mapsTo": "mD",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "mD.ft",
+				"mapsTo": "mD.ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "mD.ft2/lbf.s",
+				"mapsTo": "mD.ft2/(lbf.s)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "mD.in2/lbf.s",
+				"mapsTo": "mD.in2/(lbf.s)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "mD.m",
+				"mapsTo": "mD.m",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "mD/Pa.s",
+				"mapsTo": "mD/(Pa.s)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "mD/cP",
+				"mapsTo": "mD/cP",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "mEuc",
+				"mapsTo": "mEuc",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mGal",
+				"mapsTo": "mGal",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mGer",
+				"mapsTo": "m[Ger]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "mGy",
+				"mapsTo": "mGy",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mH",
+				"mapsTo": "mH",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mHz",
+				"mapsTo": "mHz",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "mJ",
+				"mapsTo": "mJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mJ/cm2",
+				"mapsTo": "mJ/cm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mJ/m2",
+				"mapsTo": "mJ/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mK/m",
+				"mapsTo": "deltaK/km",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mL",
+				"mapsTo": "mL",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mL/galUK",
+				"mapsTo": "mL/gal[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "mL/galUS",
+				"mapsTo": "mL/gal[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "mL/mL",
+				"mapsTo": "mL/mL",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mN",
+				"mapsTo": "mN",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mN.m2",
+				"mapsTo": "mN.m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mN/km",
+				"mapsTo": "mN/km",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mN/m",
+				"mapsTo": "mN/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mPa",
+				"mapsTo": "mPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mPa.s",
+				"mapsTo": "mPa.s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mS",
+				"mapsTo": "mS",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mS/m",
+				"mapsTo": "mS/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mSv",
+				"mapsTo": "mSv",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mSv/h",
+				"mapsTo": "mSv/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mT",
+				"mapsTo": "mT",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mV",
+				"mapsTo": "mV",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mV/ft",
+				"mapsTo": "mV/ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mV/m",
+				"mapsTo": "mV/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mW",
+				"mapsTo": "mW",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mW/m2",
+				"mapsTo": "mW/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mWb",
+				"mapsTo": "mWb",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mbar",
+				"mapsTo": "mbar",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mcurie",
+				"mapsTo": "mCi",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "meq",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "The concept of an equivalent could not be validated."
+			},
+			{
+				"mapsFrom": "meq/100g",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "The concept of an equivalent could not be validated."
+			},
+			{
+				"mapsFrom": "meq/cm3",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "The concept of an equivalent could not be validated."
+			},
+			{
+				"mapsFrom": "meq/g",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "The concept of an equivalent could not be validated."
+			},
+			{
+				"mapsFrom": "mg",
+				"mapsTo": "mg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mg/J",
+				"mapsTo": "mg/J",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mg/L",
+				"mapsTo": "mg/L",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mg/dm3",
+				"mapsTo": "mg/dm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mg/galUS",
+				"mapsTo": "mg/gal[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "mg/kg",
+				"mapsTo": "mg/kg",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mg/m3",
+				"mapsTo": "mg/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mgauss",
+				"mapsTo": "mgauss",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mgn",
+				"mapsTo": "mgn",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mho",
+				"mapsTo": "S",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mho/m",
+				"mapsTo": "S/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mi",
+				"mapsTo": "mi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mi/galUK",
+				"mapsTo": "mi/gal[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "mi/galUS",
+				"mapsTo": "mi/gal[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "mi/h",
+				"mapsTo": "mi/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mi/in",
+				"mapsTo": "mi/in",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mi2",
+				"mapsTo": "mi2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "mi3",
+				"mapsTo": "mi3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "miUS",
+				"mapsTo": "mi[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "miUS2",
+				"mapsTo": "mi[US]2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "mil",
+				"mapsTo": "mil",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mil/yr",
+				"mapsTo": "mil/a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "mila",
+				"mapsTo": "mila",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "min",
+				"mapsTo": "min",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "min/ft",
+				"mapsTo": "min/ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "min/m",
+				"mapsTo": "min/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mina",
+				"mapsTo": "mina",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "mm",
+				"mapsTo": "mm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mm/a",
+				"mapsTo": "mm/a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "mm/mm.K",
+				"mapsTo": "mm/(mm.deltaK)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mm/s",
+				"mapsTo": "mm/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mm2",
+				"mapsTo": "mm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mm2/mm2",
+				"mapsTo": "mm2/mm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mm2/s",
+				"mapsTo": "mm2/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mm3",
+				"mapsTo": "mm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mm3/J",
+				"mapsTo": "mm3/J",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mmHg(0C)",
+				"mapsTo": "mmHg[0degC]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "mmho/m",
+				"mapsTo": "mS/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mmol",
+				"mapsTo": "mmol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mohm",
+				"mapsTo": "mohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mol",
+				"mapsTo": "mol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mol(g)",
+				"mapsTo": "mol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mol(kg)",
+				"mapsTo": "kmol",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "mol(kg)/h",
+				"mapsTo": "kmol/h",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "mol(kg)/m3",
+				"mapsTo": "kmol/m3",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "mol(kg)/s",
+				"mapsTo": "kmol/s",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "mol(lbm)",
+				"mapsTo": "lbmol",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "mol(lbm)/ft3",
+				"mapsTo": "lbmol/ft3",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "mol(lbm)/galUK",
+				"mapsTo": "lbmol/gal[UK]",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "mol(lbm)/galUS",
+				"mapsTo": "lbmol/gal[US]",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "mol(lbm)/h",
+				"mapsTo": "lbmol/h",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "mol(lbm)/h.ft2",
+				"mapsTo": "lbmol/(h.ft2)",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "mol(lbm)/s",
+				"mapsTo": "lbmol/s",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "mol(lbm)/s.ft2",
+				"mapsTo": "lbmol/(s.ft2)",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "mol/m2",
+				"mapsTo": "mol/m2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mol/m2.s",
+				"mapsTo": "mol/(s.m2)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mol/m3",
+				"mapsTo": "mol/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mol/s",
+				"mapsTo": "mol/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mrad",
+				"mapsTo": "mrad",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mrem",
+				"mapsTo": "mrem",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mrem/h",
+				"mapsTo": "mrem/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ms",
+				"mapsTo": "ms",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ms/2",
+				"mapsTo": "1/2 ms",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ms/cm",
+				"mapsTo": "ms/cm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ms/ft",
+				"mapsTo": "ms/ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ms/in",
+				"mapsTo": "ms/in",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ms/m",
+				"mapsTo": "ms/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ms/s",
+				"mapsTo": "ms/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "mseca",
+				"mapsTo": "0.001 seca",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "nA",
+				"mapsTo": "nA",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nAPI",
+				"mapsTo": "nAPI",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nC",
+				"mapsTo": "nC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nCi",
+				"mapsTo": "nCi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nEuc",
+				"mapsTo": "nEuc",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nH",
+				"mapsTo": "nH",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nJ",
+				"mapsTo": "nJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nT",
+				"mapsTo": "nT",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nW",
+				"mapsTo": "nW",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nautmi",
+				"mapsTo": "mi[naut]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ncurie",
+				"mapsTo": "nCi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nm",
+				"mapsTo": "nm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nm/s",
+				"mapsTo": "nm/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "nohm",
+				"mapsTo": "nohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ns",
+				"mapsTo": "ns",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ns/ft",
+				"mapsTo": "ns/ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ns/m",
+				"mapsTo": "ns/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ohm",
+				"mapsTo": "ohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ohm.cm",
+				"mapsTo": "ohm.cm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ohm.m",
+				"mapsTo": "ohm.m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ohm/m",
+				"mapsTo": "ohm/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "oz(av)",
+				"mapsTo": "ozm",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "oz(troy)",
+				"mapsTo": "ozm[troy]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ozf",
+				"mapsTo": "ozf",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ozm",
+				"mapsTo": "ozm",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "pA",
+				"mapsTo": "pA",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pC",
+				"mapsTo": "pC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pCi",
+				"mapsTo": "pCi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pCi/g",
+				"mapsTo": "pCi/g",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pF",
+				"mapsTo": "pF",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pH",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "Unitlesss concepts are not supported."
+			},
+			{
+				"mapsFrom": "pPa",
+				"mapsTo": "pPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pS",
+				"mapsTo": "pS",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pcurie",
+				"mapsTo": "pCi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pdl",
+				"mapsTo": "pdl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "pdl.cm2",
+				"mapsTo": "pdl.cm2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "pdl.ft",
+				"mapsTo": "pdl.ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "pdl/cm",
+				"mapsTo": "pdl/cm",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "permil",
+				"mapsTo": "ppk",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "pm",
+				"mapsTo": "pm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ppdk",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "Assume that the old conversion is correct and convert to a supported unit with the same base."
+			},
+			{
+				"mapsFrom": "ppk",
+				"mapsTo": "ppk",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ppm",
+				"mapsTo": "ppm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ppm/degC",
+				"mapsTo": "ppm[vol]/deltaC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ppm/degF",
+				"mapsTo": "ppm[vol]/deltaF",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ps",
+				"mapsTo": "ps",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "psf",
+				"mapsTo": "lbf/ft2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "psi",
+				"mapsTo": "psi",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "psi.d/bbl",
+				"mapsTo": "psi.d/bbl",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "psi.s",
+				"mapsTo": "psi.s",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "psi/100ft",
+				"mapsTo": "0.01 psi/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "psi/ft",
+				"mapsTo": "psi/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "psi/ft(100)",
+				"mapsTo": "0.01 psi/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "psi/h",
+				"mapsTo": "psi/h",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "psi/kft",
+				"mapsTo": "0.001 psi/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "psi/m",
+				"mapsTo": "psi/m",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "psi/min",
+				"mapsTo": "psi/min",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "psi2",
+				"mapsTo": "psi2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "psi2.d/cP.ft3",
+				"mapsTo": "psi2.d/(cP.ft3)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "psi2.d/cp.ft3",
+				"mapsTo": "psi2.d/(cP.ft3)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "psi2.d2/cP.ft6",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "The concept of \"nonDarcy flow coefficient\" could not be validated."
+			},
+			{
+				"mapsFrom": "psi2.d2/cp.ft6",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "The concept of \"nonDarcy flow coefficient\" could not be validated."
+			},
+			{
+				"mapsFrom": "psi2/cP",
+				"mapsTo": "psi2/cP",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "psia",
+				"mapsTo": "psi",
+				"state": "conditional",
+				"note": "See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "psig",
+				"mapsTo": "psi",
+				"state": "conditional",
+				"note": "See mapping discussion about conditions of measurement. \n\t\t\tThe old conversion factors converted from gauge to absolute assuming 1 atmosphere of ambient \n\t\t\tpressure (i.e., it added one atmosphere of pressure).\n\t\t"
+			},
+			{
+				"mapsFrom": "ptUK",
+				"mapsTo": "pt[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ptUK/Mbbl",
+				"mapsTo": "0.001 pt[UK]/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ptUK/hp.hr",
+				"mapsTo": "pt[UK]/(hp.h)",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ptUS",
+				"mapsTo": "pt[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ptUS/10bbl",
+				"mapsTo": "0.1 pt[US]/bbl",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "qtUK",
+				"mapsTo": "qt[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "qtUS",
+				"mapsTo": "qt[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "quad",
+				"mapsTo": "quad",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "quad/yr",
+				"mapsTo": "quad/a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "rad",
+				"mapsTo": "rad",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "rad/ft",
+				"mapsTo": "rad/ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "rad/ft3",
+				"mapsTo": "rad/ft3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "rad/m",
+				"mapsTo": "rad/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "rad/m3",
+				"mapsTo": "rad/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "rad/s",
+				"mapsTo": "rad/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "rad/s2",
+				"mapsTo": "rad/s2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "rd",
+				"mapsTo": "rd",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "rem",
+				"mapsTo": "rem",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "rem/h",
+				"mapsTo": "rem/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "rev/min",
+				"mapsTo": "rpm",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "rev/s",
+				"mapsTo": "rev/s",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "rpm",
+				"mapsTo": "rpm",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "rpm/s",
+				"mapsTo": "rpm/s",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "s",
+				"mapsTo": "s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "s/L",
+				"mapsTo": "s/L",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "s/cm",
+				"mapsTo": "s/cm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "s/ft",
+				"mapsTo": "s/ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "s/ft3",
+				"mapsTo": "s/ft3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "s/in",
+				"mapsTo": "s/in",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "s/m",
+				"mapsTo": "s/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "s/m3",
+				"mapsTo": "s/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "s/qtUK",
+				"mapsTo": "s/qt[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "s/qtUS",
+				"mapsTo": "s/qt[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "sack94",
+				"mapsTo": "sack[94lbm]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "scf(60F)",
+				"mapsTo": "ft3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "scf(60F)/bbl",
+				"mapsTo": "ft3/bbl",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "scf(60F)/d",
+				"mapsTo": "ft3/d",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "scf(60F)/ft2",
+				"mapsTo": "ft3/ft2",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "scf(60F)/ft3",
+				"mapsTo": "ft3/ft3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "scm(0C)",
+				"mapsTo": "m3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "scm(0C)/m2",
+				"mapsTo": "m3/m2",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "scm(0C)/m3",
+				"mapsTo": "m3/m3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "scm(15C)",
+				"mapsTo": "m3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "scm(15C)/d",
+				"mapsTo": "m3/d",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "scm(15C)/m2",
+				"mapsTo": "m3/m2",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "scm(15C)/m3",
+				"mapsTo": "m3/m3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "scm(15C)/s",
+				"mapsTo": "m3/s",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "scm15/stb60",
+				"mapsTo": "m3/bbl",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "seca",
+				"mapsTo": "seca",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "sigma",
+				"mapsTo": "cu",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "sm3/ksm3",
+				"mapsTo": "dm3/m3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "sm3/sm3",
+				"mapsTo": "m3/m3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "sq ft",
+				"mapsTo": "ft2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "sq in",
+				"mapsTo": "in2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "sq mi",
+				"mapsTo": "mi2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "sq yd",
+				"mapsTo": "yd2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "sr",
+				"mapsTo": "sr",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "stb(60F)",
+				"mapsTo": "bbl",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "stb(60F)/acre",
+				"mapsTo": "bbl/acre",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "stb(60F)/bbl",
+				"mapsTo": "bbl/bbl",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "stb(60F)/d",
+				"mapsTo": "bbl/d",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "stb60/MMscf60",
+				"mapsTo": "1E-6 bbl/ft3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "stb60/MMscm15",
+				"mapsTo": "1E-6 bbl/m3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "stb60/Mscf60",
+				"mapsTo": "0.001 bbl/ft3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "stb60/Mscm15",
+				"mapsTo": "0.001 bbl/m3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "stb60/scm15",
+				"mapsTo": "bbl/m3",
+				"state": "conditional",
+				"note": "Utilizes a volume at standard conditions. See mapping discussion about conditions of measurement."
+			},
+			{
+				"mapsFrom": "t",
+				"mapsTo": "t",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "t/a",
+				"mapsTo": "t/a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "t/d",
+				"mapsTo": "t/d",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "t/h",
+				"mapsTo": "t/h",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "t/min",
+				"mapsTo": "t/min",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "talbot",
+				"mapsTo": "lm.s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "tcf",
+				"mapsTo": "1E12 ft3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "therm",
+				"mapsTo": "therm[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "therm/ft3",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "Assume that the old conversion is correct and convert to a supported unit with the same base."
+			},
+			{
+				"mapsFrom": "therm/galUK",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "Assume that the old conversion is correct and convert to a supported unit with the same base."
+			},
+			{
+				"mapsFrom": "therm/lbm",
+				"mapsTo": "",
+				"state": "conversion",
+				"note": "Assume that the old conversion is correct and convert to a supported unit with the same base."
+			},
+			{
+				"mapsFrom": "ton of refrig",
+				"mapsTo": "tonRefrig",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonUK",
+				"mapsTo": "ton[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonUK/a",
+				"mapsTo": "ton[UK]/a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "tonUK/d",
+				"mapsTo": "ton[UK]/d",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonUK/h",
+				"mapsTo": "ton[UK]/h",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonUK/min",
+				"mapsTo": "ton[UK]/min",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonUS",
+				"mapsTo": "ton[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonUS/a",
+				"mapsTo": "ton[US]/a",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			},
+			{
+				"mapsFrom": "tonUS/d",
+				"mapsTo": "ton[US]/d",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonUS/ft2",
+				"mapsTo": "ton[US]/ft2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonUS/h",
+				"mapsTo": "ton[US]/h",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonUS/min",
+				"mapsTo": "ton[US]/min",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonfUK",
+				"mapsTo": "tonf[UK]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonfUK.ft2",
+				"mapsTo": "tonf[UK].ft2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonfUK/ft",
+				"mapsTo": "tonf[UK]/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonfUK/ft2",
+				"mapsTo": "tonf[UK]/ft2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonfUS",
+				"mapsTo": "tonf[US]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonfUS.ft",
+				"mapsTo": "tonf[US].ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonfUS.ft2",
+				"mapsTo": "tonf[US].ft2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonfUS.mi",
+				"mapsTo": "tonf[US].mi",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonfUS.mi/bbl",
+				"mapsTo": "tonf[US].mi/bbl",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonfUS.mi/ft",
+				"mapsTo": "tonf[US].mi/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonfUS/ft",
+				"mapsTo": "tonf[US]/ft",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonfUS/ft2",
+				"mapsTo": "tonf[US]/ft2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "tonfUS/in2",
+				"mapsTo": "tonf[US]/in2",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "torr",
+				"mapsTo": "torr",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "uA",
+				"mapsTo": "uA",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uA/cm2",
+				"mapsTo": "uA/cm2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uA/in2",
+				"mapsTo": "uA/in2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uC",
+				"mapsTo": "uC",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uCi",
+				"mapsTo": "uCi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uEuc",
+				"mapsTo": "uEuc",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uF",
+				"mapsTo": "uF",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uF/m",
+				"mapsTo": "uF/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uH",
+				"mapsTo": "uH",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uH/m",
+				"mapsTo": "uH/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uHz",
+				"mapsTo": "uHz",
+				"state": "corrected"
+			},
+			{
+				"mapsFrom": "uJ",
+				"mapsTo": "uJ",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uN",
+				"mapsTo": "uN",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uPa",
+				"mapsTo": "uPa",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uS",
+				"mapsTo": "uS",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uT",
+				"mapsTo": "uT",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uV",
+				"mapsTo": "uV",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uV/ft",
+				"mapsTo": "uV/ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uV/m",
+				"mapsTo": "uV/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uW",
+				"mapsTo": "uW",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uW/m3",
+				"mapsTo": "uW/m3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uWb",
+				"mapsTo": "uWb",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ubar",
+				"mapsTo": "ubar",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ucal/s.cm2",
+				"mapsTo": "ucal[th]/(s.cm2)",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ucurie",
+				"mapsTo": "uCi",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ug",
+				"mapsTo": "ug",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ug/cm3",
+				"mapsTo": "ug/cm3",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "um",
+				"mapsTo": "um",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "um/s",
+				"mapsTo": "um/s",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "um2",
+				"mapsTo": "um2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "um2.m",
+				"mapsTo": "um2.m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "umHg(0C)",
+				"mapsTo": "umHg[0degC]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "umol",
+				"mapsTo": "umol",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "unitless",
+				"mapsTo": "",
+				"state": "unsupported",
+				"note": "Unitlesss concepts are not supported."
+			},
+			{
+				"mapsFrom": "uohm",
+				"mapsTo": "uohm",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uohm/ft",
+				"mapsTo": "uohm/ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "uohm/m",
+				"mapsTo": "uohm/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "upsi",
+				"mapsTo": "upsi",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "urad",
+				"mapsTo": "urad",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "us",
+				"mapsTo": "us",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "us/ft",
+				"mapsTo": "us/ft",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "us/m",
+				"mapsTo": "us/m",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "volpercent",
+				"mapsTo": "%[vol]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "volppm",
+				"mapsTo": "ppm[vol]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "wk",
+				"mapsTo": "wk",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "wtpercent",
+				"mapsTo": "%[mass]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "wtppm",
+				"mapsTo": "ppm[mass]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "yd",
+				"mapsTo": "yd",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "yd2",
+				"mapsTo": "yd2",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "yd3",
+				"mapsTo": "yd3",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ydBnA",
+				"mapsTo": "yd[BnA]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ydBnB",
+				"mapsTo": "yd[BnB]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ydCla",
+				"mapsTo": "yd[Cla]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ydIm",
+				"mapsTo": "yd[Cla]",
+				"state": "precision"
+			},
+			{
+				"mapsFrom": "ydInd",
+				"mapsTo": "yd[Ind]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ydInd(37)",
+				"mapsTo": "yd[Ind37]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ydInd(62)",
+				"mapsTo": "yd[Ind62]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ydInd(75)",
+				"mapsTo": "yd[Ind75]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "ydSe",
+				"mapsTo": "yd[Se]",
+				"state": "identical"
+			},
+			{
+				"mapsFrom": "yr(100k)",
+				"mapsTo": "100 ka[t]",
+				"state": "conditional",
+				"note": "Contains year as a component. See mapping discussion for year."
+			}
+		]
+	}
+}
