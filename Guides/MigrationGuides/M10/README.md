@@ -13,8 +13,18 @@ ones under the group-type `dataset`.
 5. [`osdu:wks:AbstractWorkProductComponent:1.0.0`](AbstractWorkProductComponent.1.0.0.md)
 
 ## LogCurveType:1.0.0, LogCurveFamily:1.0.0
+
 * LogCurveFamily:1.0.0 to [osdu:wks:reference-data--LogCurveFamily:1.1.0](LogCurveFamily.1.0.0.md)
 * LogCurveType:1.0.0 to [osdu:wks:reference-data--LogCurveType:1.1.0](LogCurveType.1.0.0.md)
+
+## Seismic Pre-Stack Support
+
+1. Seismic2DInterpretationSet:1.0.0 [`osdu:wks:master-data--Seismic2InterpretationSet:1.1.0`](Seismic2DInterpretationSet.1.0.0.md)
+2. Seismic3DInterpretationSet:1.0.0 [`osdu:wks:master-data--Seismic3InterpretationSet:1.1.0`](Seismic3DInterpretationSet.1.0.0.md)
+3. SeismicAcquisitionSurvey:1.0.0 [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0`](SeismicAcquisitionSurvey.1.0.0.md)
+4. SeismicProcessingProject:1.0.0 [`osdu:wks:master-data--SeismicProcessingProject:1.1.0`](SeismicProcessingProject.1.0.0.md)
+5. SeismicTraceData:1.0.0 [`osdu:wks:work-product-component--SeismicTraceData:1.1.0`](SeismicTraceData.1.0.0.md)
+
 
 # Links
 
