@@ -690,7 +690,7 @@
                   "ViscoFunnelMud": {
                     "type": "number",
                     "title": "Viscosity Funnel Mud",
-                    "description": "Funnel viscosity in seconds (in hole at start of job).",
+                    "description": "Marsh funnel viscosity measured in a conical-shaped funnel, fitted with a small-bore tube on the bottom end through which mud flows under a gravity head. It is a time measurement, i.e., the time it takes for a given volume of fluid to flow through the funnel.",
                     "x-osdu-frame-of-reference": "UOM:time"
                   },
                   "PlasticViscoMud": {
