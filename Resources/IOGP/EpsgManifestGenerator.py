@@ -165,6 +165,10 @@ class GeoRepository(object):
                    'vertical': CoordinateReferenceSystem.CRSType.VERTICAL_CRS}
 
     @staticmethod
+    def set_url(url: str):
+        GeoRepository.GEO_REPOSITORY_URL = url + '{}/{}'
+
+    @staticmethod
     def create_path(geo_repository_type: str, code: str) -> str:
         return os.path.join(
             GeoRepository.LOCAL_CACHE, geo_repository_type, '{}.json'.format(code)
@@ -198,6 +202,8 @@ class GeoRepository(object):
                 response = requests.request("GET", url, headers=GeoRepository.HEADERS)
                 if response.status_code in range(200, 300):
                     return GeoRepository.__extract_one_item(path, response)
+                else:
+                    Logger.error_abort('Error on request {}: {}.'.format(url, str(response.text)))
             except requests.exceptions.RequestException as err:
                 Logger.error_abort('Error on request {}: {}.'.format(url, str(err)))
             except json.decoder.JSONDecodeError as err:
@@ -299,7 +305,8 @@ class EpsgManifestGenerator(object):
     def __init__(self):
         parser = argparse.ArgumentParser(
             description="Given a an EPSG code or codes, create a late-bound CRS (only -crs defined) or "
-                        "a transformation (only -trf defined) or an early-bound CRS, binding -trf to -crs.")
+                        "a transformation (only -trf defined) or an early-bound CRS, binding -trf to -crs."
+                        "The GeoRepository url is defaulted to https://apps.epsg.org/api/v1/")
         parser.add_argument('-crs', type=str,
                             help='The EPSG code of the CRS',
                             default=None)
@@ -307,11 +314,14 @@ class EpsgManifestGenerator(object):
                             default=None)
         parser.add_argument('-code_space', help='The Code space for non-EPSG data',
                             default='OSDU')
+        parser.add_argument('-url', help='The url to the GeoRepository API (including a trailing "/").',
+                            default='https://apps.epsg.org/api/v1/')
         parser.add_argument('-workbook', help='Transfer definitions to the workbook, default False.',
                             action='store_true', default=False)
         arguments = parser.parse_args()
         self.esri = EsriWkt.EsriWkt()
         self.units = UnitOfMeasures()
+        GeoRepository.set_url(arguments.url)
         self.non_std_code_space = arguments.code_space
         self.crs_catalog = self.__load_crs_manifest()
         self.trf_catalog = self.__load_trf_manifest()
