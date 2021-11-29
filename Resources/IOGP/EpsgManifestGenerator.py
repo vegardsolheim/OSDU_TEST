@@ -83,8 +83,9 @@ class WorkbookReaderWriter(object):
 
     def __init__(self, file_path: str):
         self.path = file_path
+        self.next_row = 1
         self.wb = None
-        self.look_up = dict()
+        self.look_up = {}
         self.ws = None
         self.headers = None
         self.header_set = None
@@ -96,11 +97,11 @@ class WorkbookReaderWriter(object):
     def read_by_file_path(self):
         if os.path.isfile(self.xls_path):
             self.wb = openpyxl.load_workbook(filename=self.xls_path, data_only=True)
-            self.headers = list()
+            self.headers = []
             self.header_set = set()
-            self.table = list()
+            self.table = []
             self.next_row = 1
-            look_up = dict()
+            look_up = {}
             self.ws = self.wb.active
             for i, row in enumerate(self.wb.active):
                 if i == 0:
@@ -165,18 +166,21 @@ class GeoRepository(object):
 
     @staticmethod
     def create_path(geo_repository_type: str, code: str) -> str:
-        path = os.path.join(GeoRepository.LOCAL_CACHE, geo_repository_type, '{}.json'.format(code))
-        return path
+        return os.path.join(
+            GeoRepository.LOCAL_CACHE, geo_repository_type, '{}.json'.format(code)
+        )
 
     @staticmethod
     def create_url(geo_repository_type: str, code: str) -> str:
-        if geo_repository_type in GeoRepository.GENERIC:
-            url = GeoRepository.GEO_REPOSITORY_URL.format(geo_repository_type,
-                                                          '?keywords={}&page=0&pageSize=1'
-                                                          '&includeDeprecated=true&includeWorld=true'.format(code))
-        else:
-            url = GeoRepository.GEO_REPOSITORY_URL.format(geo_repository_type, code)
-        return url
+        return (
+            GeoRepository.GEO_REPOSITORY_URL.format(
+                geo_repository_type,
+                '?keywords={}&page=0&pageSize=1'
+                '&includeDeprecated=true&includeWorld=true'.format(code),
+            )
+            if geo_repository_type in GeoRepository.GENERIC
+            else GeoRepository.GEO_REPOSITORY_URL.format(geo_repository_type, code)
+        )
 
     @staticmethod
     def get_item(geo_repository_type: str, code: str) -> dict:
@@ -203,13 +207,14 @@ class GeoRepository(object):
     def __extract_one_item(path: str, response: requests.Response):
         j_obj = json.loads(response.text)
         if len(j_obj) > 0:
-            if 'Results' in j_obj:
-                if len(j_obj['Results']) > 0:
-                    GeoRepository.__save_json(path, j_obj)
-                else:
-                    j_obj = dict()
-            else:
+            if (
+                'Results' in j_obj
+                and len(j_obj['Results']) > 0
+                or 'Results' not in j_obj
+            ):
                 GeoRepository.__save_json(path, j_obj)
+            else:
+                j_obj = {}
         return j_obj
 
     @staticmethod
@@ -226,18 +231,15 @@ class GeoRepository(object):
             t = results[0].get('Type', None)
             if t in GeoRepository.TYPE_LOOKUP:
                 t = GeoRepository.TYPE_LOOKUP[t]
-                specific = GeoRepository.get_item(t, code)
-                return specific
+                return GeoRepository.get_item(t, code)
         return dict()
 
     @staticmethod
     def get_trf(code: str) -> dict:
         trf_item = GeoRepository.get_item(GeoRepository.TRF, code)
-        if trf_item is not None and len(trf_item) > 0:
-            return trf_item
-        else:
+        if trf_item is None or len(trf_item) <= 0:
             trf_item = GeoRepository.get_item(GeoRepository.C_TRF, code)
-            return trf_item
+        return trf_item
 
     @staticmethod
     def get_unit_for_cs_axis(cs_code: int) -> Tuple[Union[str, None], Union[str, None]]:
@@ -262,18 +264,15 @@ class GeoRepository(object):
         u = axis.get('Unit', dict()).get('Code')
         if u is not None:
             unit = GeoRepository.get_item('Unit', u)
-            priority = dict()
+            priority = {}
             aliases = unit.get('Alias', list())
             for alias in aliases:
                 naming_system = alias.get('NamingSystem', dict()).get('Code', -1)
                 if naming_system in [7302, 7306]:
                     priority[naming_system] = alias.get('Alias')
                 symbol = alias.get('Alias')
-            if len(priority) > 0:
-                if 7306 in priority:
-                    symbol = priority[7306]
-                else:
-                    symbol = priority[7302]
+            if priority:
+                symbol = priority.get(7306, priority[7302])
         return symbol
 
 
@@ -343,8 +342,8 @@ class EpsgManifestGenerator(object):
                 crs = item.get('data')
                 if isinstance(crs, CoordinateReferenceSystem.CoordinateReferenceSystem):
                     crs = CoordinateReferenceSystem.coordinate_reference_system_to_dict(crs)
-                context = list()
-                record = dict()
+                context = []
+                record = {}
                 self.__fill_one_record(context, crs, record)
                 wrw.add_record(record)
             wrw.save_wb()
@@ -357,8 +356,8 @@ class EpsgManifestGenerator(object):
                 trf = item.get('data')
                 if isinstance(trf, CoordinateTransformation.CoordinateTransformation):
                     trf = CoordinateTransformation.coordinate_transformation_to_dict(trf)
-                context = list()
-                record = dict()
+                context = []
+                record = {}
                 self.__fill_one_record(context, trf, record)
                 wrw.add_record(record)
             wrw.save_wb()
@@ -384,25 +383,21 @@ class EpsgManifestGenerator(object):
     def __set_record_value(record: dict, key: str, value):
         if '[]' in key:  # this is an array, add values
             prv = record.get(key)
-            if prv is None:
-                to_append = list()
-            else:
-                to_append = json.loads(prv)
+            to_append = list() if prv is None else json.loads(prv)
             to_append.append(value)
             record[key] = json.dumps(to_append)
         else:
             record[key] = value
 
     def __get_catalog_item_name(self, cat_id: str) -> str:
-        result = 'error'
         record = self.__catalog_look_up(cat_id)
         if record:
             return record.name
-        return result
+        return 'error'
 
     @staticmethod
     def __load_crs_manifest() -> dict:
-        result = dict()
+        result = {}
         path = os.path.join(*EpsgManifestGenerator.CRS_MANIFEST)
         if os.path.isfile(path):
             with open(path, "r", encoding=GeoRepository.UTF8) as text_file:
@@ -418,7 +413,7 @@ class EpsgManifestGenerator(object):
 
     @staticmethod
     def __load_trf_manifest() -> dict:
-        result = dict()
+        result = {}
         path = os.path.join(*EpsgManifestGenerator.TRF_MANIFEST)
         if os.path.isfile(path):
             with open(path, "r", encoding=GeoRepository.UTF8) as text_file:
@@ -433,7 +428,7 @@ class EpsgManifestGenerator(object):
         return result
 
     def __save_crs_manifest(self):
-        crs_list = list()
+        crs_list = []
         keys = sorted(self.crs_catalog.keys())
         for key in keys:
             record = self.crs_catalog[key]
@@ -444,7 +439,7 @@ class EpsgManifestGenerator(object):
         self.__clean_and_save_manifest(crs_list, path)
 
     def __save_trf_manifest(self):
-        trf_list = list()
+        trf_list = []
         keys = sorted(self.trf_catalog.keys())
         for key in keys:
             record = self.trf_catalog[str(key)]
@@ -483,14 +478,13 @@ class EpsgManifestGenerator(object):
     @staticmethod
     def __create_manifest_record(kind: str, identity: str, data: CoordinateReferenceSystem) -> dict:
         et = kind.split(':')[2].split('.')[-1]
-        manifest = {
+        return {
             'id': '{}:{}:{}'.format(Constants.SRN_NAMESPACE_PREFIX, et, identity),
             'kind': kind,
             'acl': Constants.ACL,
             'legal': Constants.LEGAL,
             'data': data
         }
-        return manifest
 
     def __create_bound_crs(self):
         crs, crs_id = self.__look_up_crs(self.crs)
@@ -516,8 +510,7 @@ class EpsgManifestGenerator(object):
         if data.preferred_usage:
             data.usages = self.__preferred_usage_to_usages(data.preferred_usage)
         self.crs_catalog[data.id] = record
-        item_id = record.get('id')
-        return item_id
+        return record.get('id')
 
     def __create_eb_name(self,
                          crs: CoordinateReferenceSystem.CoordinateReferenceSystem,
@@ -526,11 +519,12 @@ class EpsgManifestGenerator(object):
         if crs.coordinate_reference_system_type.value == 'ProjectedCRS':
             geo_name = crs.base_crs.name
             op_name = crs.projection.name
-            name = '{} * {} / {} [{},{}]'.format(geo_name, trf_version, op_name, self.crs, self.trf)
+            return '{} * {} / {} [{},{}]'.format(
+                geo_name, trf_version, op_name, self.crs, self.trf
+            )
         else:
             geo_name = crs.name
-            name = '{} * {} [{},{}]'.format(geo_name, trf_version, self.crs, self.trf)
-        return name
+            return '{} * {} [{},{}]'.format(geo_name, trf_version, self.crs, self.trf)
 
     @staticmethod
     def __preferred_usage_to_usages(pu: CoordinateReferenceSystem.PreferredUsage) -> \
@@ -649,7 +643,7 @@ class EpsgManifestGenerator(object):
     def __extract_concatenated_transformations(self, cts: Union[dict, None]) -> Union[list, None]:
         result = None
         if cts is not None:
-            result = list()
+            result = []
             for ct in cts:
                 code = ct.get('Code')
                 if code is not None:
@@ -785,14 +779,18 @@ class EpsgManifestGenerator(object):
                             CoordinateTransformation.ConcatenatedTransformation]):
         if isinstance(target_object, CoordinateReferenceSystem.CoordinateReferenceSystem):
             family = CoordinateReferenceSystem
-        elif isinstance(target_object, CoordinateTransformation.CoordinateTransformation):
-            family = CoordinateTransformation
-        elif isinstance(target_object, CoordinateTransformation.ConcatenatedTransformation):
+        elif isinstance(
+            target_object,
+            (
+                CoordinateTransformation.CoordinateTransformation,
+                CoordinateTransformation.ConcatenatedTransformation,
+            ),
+        ):
             family = CoordinateTransformation
         else:
             return
         preferred = None
-        usages = list()
+        usages = []
         for u in trf.get('Usage', list()):
             usage = family.Usage()
             usage.name = u.get(EpsgManifestGenerator.NAME)
@@ -808,7 +806,7 @@ class EpsgManifestGenerator(object):
             if preferred is None:
                 preferred = usage
             usages.append(usage)
-        if len(usages) > 0:
+        if usages:
             target_object.usages = usages
             target_object.preferred_usage = family.PreferredUsage.from_dict(preferred.to_dict())
 
@@ -885,7 +883,7 @@ class EpsgManifestGenerator(object):
                           trf: Union[CoordinateTransformation.CoordinateTransformation]) -> Union[str, None]:
         pr = None
         if trf.coordinate_transformation_type == 'ConcatenatedTransformation':
-            cts = list()
+            cts = []
             for st in trf.concatenated_transformations:
                 record = self.__catalog_look_up(st.transformation_id)
                 if record.persistable_reference:
@@ -988,7 +986,7 @@ class UnitOfMeasures(object):
             with open(path, "r", encoding=GeoRepository.UTF8) as text_file:
                 j_obj = json.load(text_file)
             items = j_obj.get('ReferenceData', list())
-            result = dict()
+            result = {}
             for item in items:
                 key = item.get('data', dict()).get('Code')
                 if key is not None:
