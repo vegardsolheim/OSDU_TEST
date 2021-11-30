@@ -193,7 +193,7 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
       2. &rarr; [`UnitQuantity`](reference-data/UnitQuantity.1.0.0.md), via `data.UnitQuantityID`
 5. **New Schemas for Well Planning DDMS**
    1. `abstract`
-      1. [`osdu:wks:AbstractContact:1.0.0`](../abstract/AbstractContact.1.0.0.md)
+      1. [`osdu:wks:AbstractContact:1.0.0`](./abstract/AbstractContact.1.0.0.md)
    2. `master-data`
       1. [`osdu:wks:master-data--ActivityPlan:1.0.0`](../master-data/ActivityPlan.1.0.0.md)
       2. [`osdu:wks:master-data--BHARun:1.0.0`](../master-data/BHARun.1.0.0.md)
