@@ -195,7 +195,7 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
    1. `abstract`
       1. [`osdu:wks:AbstractContact:1.0.0`](./abstract/AbstractContact.1.0.0.md)
    2. `master-data`
-      1. [`osdu:wks:master-data--ActivityPlan:1.0.0`](../master-data/ActivityPlan.1.0.0.md)
+      1. [`osdu:wks:master-data--ActivityPlan:1.0.0`](./master-data/ActivityPlan.1.0.0.md)
       2. [`osdu:wks:master-data--BHARun:1.0.0`](../master-data/BHARun.1.0.0.md)
       3. [`osdu:wks:master-data--CasingDesign:1.0.0`](../master-data/CasingDesign.1.0.0.md)
       4. [`osdu:wks:master-data--EvaluationPlan:1.0.0`](../master-data/EvaluationPlan.1.0.0.md)
