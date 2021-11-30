@@ -32,6 +32,14 @@ Once the planning of the project is completed in the drill planning system the o
 
 Once transferred to OSDU it is stored as a series of objects as described below.
 
+## Depths in the Well Planning DDMS
+
+All depths in OSDU need to be expressed relative to a Zero Depth Point (ZDP). All depths stored in the Well Planning DDMS are
+recorded with respect to the Vertical Reference associated with the WellPlanningWellbore with the type of "Planned ZDP".
+For example there are 2 depths in a HoleSection (MeasuredDepthTop and MeasuredDepthBase). To identify the ZDP value
+associated with these depths you need to navigate to the side-car WellPlanningWellbore via Wellbore to find the VerticalMeasurement
+with a type of "Planned ZDP'.
+
 ## WellActivityProgram
 
 The main class to hold the information on the DDP is WellActivityProgram. This object holds a link to the Rig that is
@@ -81,11 +89,6 @@ found here (**Insert URL**)
 This object contains all the geometric targets that the planned well trajectory is designed to pass through. In the
 worked example 3 targets that have been identified for this plan are in the GeometricTargetSet and the worked example
 can be found [here](./master-data/GeometricTargetSet.json)
-
-## HoleSection
-
-HoleSection is a constant diameter section of the wellbore. In this example there are 3 HoleSections. A worked example
-of a HoleSection can be found [here](./master-data/HoleSection1.json)
 
 ## Rig
 
