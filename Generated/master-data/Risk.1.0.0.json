@@ -456,13 +456,13 @@
             "RiskStartDepth": {
               "type": "number",
               "title": "Risk Start Depth",
-              "description": "start depth of the risk interval. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement) via WellboreID. If this is populated, then WellboreID is required.",
+              "description": "start depth of the risk interval. Depth relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP'). If this is populated, then WellboreID is required.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "RiskEndDepth": {
               "type": "number",
               "title": "Risk End Depth",
-              "description": "end depth of the risk interval. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement) via WellboreID. If this is populated, then WellboreID is required.",
+              "description": "end depth of the risk interval. Depth relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP'). If this is populated, then WellboreID is required.",
               "x-osdu-frame-of-reference": "UOM:length"
             }
           },
