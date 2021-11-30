@@ -52,7 +52,7 @@ lists all the activities in this phase and the order in which they should be per
 ## HoleSection
 
 HoleSection is a constant diameter section of the wellbore. In the worked example there are 3 HoleSections one of which
-can be seen [here](../master-data/HoleSection1.json)
+can be seen [here](./master-data/HoleSection1.json)
 
 ## BHARun
 
@@ -63,7 +63,7 @@ drilling parameters you plan to use during the run. If you have multiple plans, 
 RunParameterPlans within a single BHARun. The RunParameterPlan is further split into Operational, TorqueOnBottom, RPM,
 ROP, WOB and FlowratePump parameters. Each of which is stored using a mechanism that allows each parameter to be
 annotated as to if it was calculated or specified along with the unit of measure specified for the parameter. In the
-worked example there are 4 BHA runs planned, one of which can be seen [here](../master-data/BHARun1.json). Inside this
+worked example there are 4 BHA runs planned, one of which can be seen [here](./master-data/BHARun1.json). Inside this
 JSON file you can see exactly how the planned parameters are defined.
 
 ## Fluids Program
@@ -80,17 +80,17 @@ found here (**Insert URL**)
 
 This object contains all the geometric targets that the planned well trajectory is designed to pass through. In the
 worked example 3 targets that have been identified for this plan are in the GeometricTargetSet and the worked example
-can be found [here](../master-data/GeometricTargetSet.json)
+can be found [here](./master-data/GeometricTargetSet.json)
 
 ## HoleSection
 
 HoleSection is a constant diameter section of the wellbore. In this example there are 3 HoleSections. A worked example
-of a HoleSection can be found [here](../master-data/HoleSection1.json)
+of a HoleSection can be found [here](./master-data/HoleSection1.json)
 
 ## Rig
 
 The Rig object holds the information on the rig that performed the operation on the Well. In this example all the work
-has been performed by one rig and the rig object can be found [here](../master-data/Rig.json)
+has been performed by one rig and the rig object can be found [here](./master-data/Rig.json)
 
 ## Risk
 
@@ -103,12 +103,12 @@ mitigation of that risk along with the severity and probability of that risk occ
 The SurveyProgram object contains the SurveySections for this job. In this example there are 3 survey sections which
 correspond to the 3 hole sections that form the objective of this drilling program. The information for these survey
 sections, Start and End depths, Survey Company, Tool Type etc. can be seen at this example can be
-found [here](../master-data/SurveyProgram.json)
+found [here](./master-data/SurveyProgram.json)
 
 ## WellboreArchitecture
 
 This is a high-level object that ties the planned HoleSections and InstalledTubulars installed in a wellbore in a single
-place. The example WellboreArchitecture file can be found [here](../master-data/WellboreArchitecture.json)
+place. The example WellboreArchitecture file can be found [here](./master-data/WellboreArchitecture.json)
 
 ## WellboreMarkerSet
 
