@@ -1,5 +1,3 @@
-# Well Planning
-
 * [master-data](./master-data)
     * [BHARun1](./master-data/BHARun1.json) using
       schema [`osdu:wks:master-data--BHARun:1.0.0`](../../../E-R/master-data/BHARun.1.0.0.md)
