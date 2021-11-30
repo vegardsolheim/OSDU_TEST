@@ -11,6 +11,7 @@ A section of a wellbore of a constant diameter
 * Link to &rarr; [Authoring Schema HoleSection.1.0.0.json](../../Authoring/master-data/HoleSection.1.0.0.json)
 * Link to &rarr; [Generated Schema HoleSection.1.0.0.json](../../Generated/master-data/HoleSection.1.0.0.json)
 * Link to &rarr; [Example Record HoleSection.1.0.0.json](../../Examples/master-data/HoleSection.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Well Planning](../../Examples/WorkedExamples/WellPlanning/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -102,8 +103,8 @@ A section of a wellbore of a constant diameter
 |data.Name| |string|required|Name|Human recognizable context for the section.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Size| |number|required|Size|The nominal diameter of the section.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Comment| |string|optional|Comment|A comment or description associated with the section|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.MeasuredDepthTop| |number|required|Measured Depth Start|The Measured depth at the top of the hole section. Depth relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.MeasuredDepthBase| |number|required|Measured Depth End|The Measured depth at the base of the hole section. Depth relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.MeasuredDepthTop| |number|required|Measured Depth Start|The Measured depth at the top of the hole section. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.MeasuredDepthBase| |number|required|Measured Depth End|The Measured depth at the base of the hole section. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

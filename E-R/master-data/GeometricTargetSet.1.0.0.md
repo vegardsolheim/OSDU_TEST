@@ -11,6 +11,7 @@ Targets (in the geometrical point of view) for a drilling plan
 * Link to &rarr; [Authoring Schema GeometricTargetSet.1.0.0.json](../../Authoring/master-data/GeometricTargetSet.1.0.0.json)
 * Link to &rarr; [Generated Schema GeometricTargetSet.1.0.0.json](../../Generated/master-data/GeometricTargetSet.1.0.0.json)
 * Link to &rarr; [Example Record GeometricTargetSet.1.0.0.json](../../Examples/master-data/GeometricTargetSet.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Well Planning](../../Examples/WorkedExamples/WellPlanning/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
