@@ -46,7 +46,7 @@ consolidated into 1 phase which has 4 BHARuns planned.
 ## ActivityPlan
 
 This class contains details on all the activities that are planned to accomplish the objective along with the order in
-which they are planned to be accomplished. In the worked example the [ActivityPlan](../master-data/ActivityPlan.json)
+which they are planned to be accomplished. In the worked example the [ActivityPlan](./master-data/ActivityPlan.json)
 lists all the activities in this phase and the order in which they should be performed.
 
 ## HoleSection
