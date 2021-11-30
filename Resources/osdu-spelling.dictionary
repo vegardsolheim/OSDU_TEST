@@ -11,6 +11,7 @@ aacftc
 aacnc
 aacra
 aad
+aae
 aaed
 aaenp
 aaenph
@@ -70,6 +71,7 @@ abdcux
 abdcx
 abdi
 abea
+abf
 abfb
 abfd
 abfr
@@ -113,6 +115,7 @@ acdspn
 acef
 acf
 acfa
+acfba
 acfc
 acgr
 achiv
@@ -1034,7 +1037,9 @@ bba
 bbb
 bbc
 bbd
+bbdd
 bbdf
+bbe
 bbl
 bblm
 bblp
@@ -1134,6 +1139,7 @@ bfaz
 bfc
 bfcb
 bfdbec
+bfdcb
 bfdd
 bfe
 bfec
@@ -1217,11 +1223,14 @@ bidimensional
 bif
 bimodal
 binset
+biochronozone
+biostratigraphic
 biostratigraphy
 biot
 bioturbation
 biotx
 bioty
+biozone
 birr
 biso
 bisp
@@ -1291,6 +1300,7 @@ bnph
 bnpu
 bns
 bodp
+bof
 bolivarian
 boliviano
 bolívar
@@ -1605,6 +1615,7 @@ ccb
 ccbp
 ccbpo
 ccbu
+cccc
 ccce
 cccl
 ccd
@@ -1856,6 +1867,7 @@ cfav
 cfb
 cfbdb
 cfc
+cfcc
 cfcf
 cfcfdb
 cfcol
@@ -1940,6 +1952,7 @@ chcu
 chdp
 checkshot
 checksum
+chemostratigraphic
 chert
 chf
 chichimeq
@@ -1962,7 +1975,10 @@ chr
 chra
 chrex
 chromiumnickel
+chron
+chronostratigraphic
 chronostratigraphy
+chronozone
 chrp
 chrs
 chsc
@@ -2522,6 +2538,7 @@ csic
 csid
 csidr
 csig
+csiro
 csit
 csiz
 csl
@@ -2843,6 +2860,7 @@ dcat
 dcav
 dcb
 dcba
+dcbb
 dcbdt
 dcbl
 dcblsa
@@ -3840,6 +3858,7 @@ ebcade
 ebcdic
 ebd
 ebe
+ebec
 ebf
 ebhk
 ebor
@@ -3853,6 +3872,7 @@ eca
 ecab
 ecal
 ecb
+ecbe
 ecc
 ecceext
 eccen
@@ -3872,6 +3892,7 @@ ecdu
 ecen
 ecenter
 ecf
+ecfc
 ecfd
 ecft
 ecgr
@@ -3915,6 +3936,7 @@ edccl
 edcn
 edcp
 edct
+ede
 edef
 ediacaran
 edim
@@ -3936,6 +3958,7 @@ eebc
 eebs
 eec
 eecd
+eece
 eedad
 eeed
 eemd
@@ -3960,6 +3983,7 @@ efda
 efdbb
 efds
 efe
+effc
 effprbrad
 efitmode
 efittim
@@ -4097,6 +4121,7 @@ entp
 enum
 env
 envd
+enviro
 envo
 envu
 eoarchean
@@ -4106,6 +4131,7 @@ eocf
 eohd
 eohm
 eonbs
+eonothem
 eop
 eopf
 eosd
@@ -4166,6 +4192,8 @@ eqn
 equalising
 equilibration
 equivalentmeasurement
+erathem
+erathems
 erav
 erb
 erba
@@ -4574,6 +4602,7 @@ fdsp
 fdss
 fdsu
 fdt
+feafcb
 feav
 febc
 fec
@@ -4626,20 +4655,37 @@ feul
 feum
 fev
 ff
+ffa
+ffaa
 ffac
 ffactor
 ffad
+ffb
 ffbafeb
+ffbb
+ffbc
+ffbd
 ffbi
+ffc
+ffcac
+ffcd
 ffco
 ffd
+ffdb
+ffdbae
 ffdc
 ffdccf
 ffdi
 ffe
+ffeb
 ffech
+ffee
+ffeeb
+ffef
+ffefc
 ffep
 ffeq
+fff
 ffi
 fflag
 fflcomgradid
@@ -5294,6 +5340,7 @@ gdv
 gelasian
 gelation
 genv
+geobiology
 geochronologic
 geochronological
 geodesy
@@ -5372,6 +5419,7 @@ gigavolt
 gigaweber
 gincl
 gip
+github
 givetian
 gj
 gkgl
@@ -5526,6 +5574,7 @@ grdg
 grdh
 grdn
 grdsurf
+greenlandian
 grenadines
 grep
 grext
@@ -6484,6 +6533,7 @@ inelastic
 inesuf
 infd
 inflatecasingpacker
+informatics
 infpres
 infr
 infs
@@ -6696,6 +6746,7 @@ itr
 itti
 ittt
 iuc
+iugs
 iupac
 iups
 iuqa
@@ -7461,6 +7512,8 @@ magb
 magc
 magd
 magnetization
+magnetostratigraphic
+magnetozones
 magq
 magr
 magtemp
@@ -7668,6 +7721,7 @@ megarayl
 megasiemens
 megavolt
 megaweber
+meghalayan
 megohm
 melilitic
 melke
@@ -7758,6 +7812,7 @@ mht
 mhvs
 mhyd
 mhz
+miaolingian
 miax
 mibyte
 micritic
@@ -8656,6 +8711,7 @@ norian
 normalised
 normalizer
 norpentane
+northgrippian
 northing
 novates
 novation
@@ -12330,6 +12386,7 @@ sedrt
 sedt
 segam
 segm
+seismicstratigraphic
 seismogram
 seismostratigraphic
 selandian
@@ -13386,6 +13443,7 @@ subchf
 subclass
 subcycle
 subdatum
+subdivides
 subducting
 subframe
 subframes
@@ -13405,6 +13463,7 @@ sumrecsrc
 supercompress
 supercompressibility
 superflow
+supergroups
 supertype
 supv
 surelock
@@ -14520,6 +14579,7 @@ umud
 umv
 umvl
 unaveraged
+unbedded
 unbinned
 uncal
 uncalibrated
@@ -14564,6 +14624,7 @@ unitization
 unitizing
 unitless
 unlatching
+unlayered
 unmw
 unnorm
 unpa
@@ -15337,6 +15398,7 @@ wtvc
 wtvf
 wtvs
 wuchiapingian
+wuliuan
 wut
 wv
 wvcb

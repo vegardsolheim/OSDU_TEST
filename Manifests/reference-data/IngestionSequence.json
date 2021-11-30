@@ -80,6 +80,16 @@
     "FileName": "Manifests/reference-data/OPEN/CementJobType.1.0.0.json"
   },
   {
+    "kind": "reference-data--StratigraphicRoleType:1.0.0",
+    "Key": "StratigraphicRoleType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/StratigraphicRoleType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--StratigraphicColumnRankUnitType:1.0.0",
+    "Key": "StratigraphicColumnRankUnitType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/StratigraphicColumnRankUnitType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--ChronoStratigraphy:1.0.0",
     "Key": "ChronoStratigraphy.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/ChronoStratigraphy.1.0.0.json"
@@ -275,9 +285,9 @@
     "FileName": "Manifests/reference-data/LOCAL/LogCurveBusinessValue.1.0.0.json"
   },
   {
-    "kind": "reference-data--LogCurveFamily:1.0.0",
-    "Key": "LogCurveFamily.1.0.0",
-    "FileName": "Manifests/reference-data/LOCAL/LogCurveFamily.1.0.0.json"
+    "kind": "reference-data--LogCurveFamily:1.1.0",
+    "Key": "LogCurveFamily.1.1.0",
+    "FileName": "Manifests/reference-data/LOCAL/LogCurveFamily.1.1.0.json"
   },
   {
     "kind": "reference-data--LogCurveMainFamily:1.0.0",
@@ -285,9 +295,9 @@
     "FileName": "Manifests/reference-data/LOCAL/LogCurveMainFamily.1.0.0.json"
   },
   {
-    "kind": "reference-data--LogCurveType:1.0.0",
-    "Key": "LogCurveType.1.0.0",
-    "FileName": "Manifests/reference-data/LOCAL/LogCurveType.1.0.0.json"
+    "kind": "reference-data--LogCurveType:1.1.0",
+    "Key": "LogCurveType.1.1.0",
+    "FileName": "Manifests/reference-data/LOCAL/LogCurveType.1.1.0.json"
   },
   {
     "kind": "reference-data--LogType:1.0.0",

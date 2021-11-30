@@ -1,3 +1,6 @@
+[[_TOC_]]
+<a name="TOC"></a>
+
 # M10 Changes
 
 ## OSDUJsonExtensions
@@ -20,6 +23,8 @@ Energistics unit of measure mappings (see [sources](../../Resources/Energistics/
 been added as `NameAlias` extensions. The overview is reported
 in [the report](UnitOfMeasure-Differences.md#namealias-changes).
 
+[Back to TOC](#TOC)
+
 ## PropertyType
 
 Changes of matching strategy:
@@ -39,6 +44,128 @@ associated with ratios, which - by name - would better be associated to UnitQuan
 decided to stay true to the [Energistics PWLS definitions](../../Resources/Energistics/PWLS%20v3.0%20Properties.xlsx)
 _Primary QuantityClass_, which assigns those properties indeed to a non-dimensional quantity.
 
+[Back to TOC](#TOC)
+
+## LogCurveType:1.1.0
+
+The schema `osdu:wks:reference-data--LogCurveType:1.0.0` was created
+before [PWLS 3 Logs](../../Resources/Energistics/PWLS%20v3.0%20Logs.xlsx) was published. It lacks explicit relationships
+to UnitQuantity, PropertyType and StandardsOrganisation for the `data.AcquisitionCompanyID`. Previously, these
+relationships were only described in `data.Description`.
+
+### LogCurveType:1.1.0 New Properties
+
+| LogCurveType:1.1.0 Property Name | Target Type |
+|---|---|
+|data.PropertyType.PropertyTypeID | `osdu:wks:reference-data--PropertyType:1.0.0`|
+|data.PropertyType.Name|The name of the PropertyType, de-normalized, derived from the record referenced in PropertyTypeID.|
+|data.UnitQuantityID | `osdu:wks:reference-data--UnitQuantity:1.0.0`| 
+|data.AcquisitionCompanyID | `osdu:wks:reference-data--StandardsOrganisation:1.0.0` |
+
+[Back to TOC](#TOC)
+
+### LogCurveType:1.1.0 Population Strategy
+
+1. UnitQuantity Relationship - from PWLS 3 Logs, 'Curves' sheet, column 'Curve Unit Quantity Class':
+    1. If the value is `'unitless'`, replace it by `'none'` - a UnitQuantity `'unitless'` is not declared.
+    2. Look-up the value in the UnitQuantity manifest by matching the lower-case version of the UnitQuantity data.Code,
+       also removing any brackets '(' or ')' from the UnitQuantity `data.Code`.
+    3. If no match is found, leave the `data.UnitQuantityID` empty.
+2. PropertyType Relationship - from PWLS 3 Logs, 'Curves' sheet, column 'PWLS v3 Property':
+    1. Scan the PropertyType `data.Name` for matching names and create a list of candidates.
+    2. if no candidates were found, leave the PropertyType relationship empty.
+    3. Scan the list of candidates from (1.) and find the first entry with matching UnitQuantity (compared
+       case-insensitive and '(' or ')' removed).
+    4. If no UnitQuantity match was found in the candidates, return the first candidate.
+    5. For the related PropertyType,
+        1. populate the `data.PropertyType.PropertyTypeID` with the `id`;
+        2. populate the `data.PropertyType.Name` with the PropertyType `data.Name` value.
+3. StandardsOrganisation Relationship (AcquisitionCompanyID) - from PWLS 3 Logs, 'Curves' sheet, column 'Company Code'
+   looked up in the StandardsOrganisation manifest. All company codes referenced by PWLS 3 Logs are added/present in the
+   StandardsOrganisation.1.0.0 manifest.
+
+In total, only one record `Schlumberger:DOC` lacks relationships to UnitQuantity and PropertyType because the quantity
+is not (yet) supported and would require an augmentation of the UnitQuantity.1.0.0 manifest - which is not planned.
+
+### Additional Values LogCurveType
+
+Additional values have been added to support checkshots and time-depth curves represented as 
+`work-product-component--WellLog`:
+
+Name | Description | Code
+---|---|---
+Schlumberger:OneWayTime | One Way Time from checkshot | Schlumberger:OneWayTime
+Schlumberger:TwoWayTime | Two Way Time from checkshot | Schlumberger:TwoWayTime
+Schlumberger:SeismicTimeSmoothed | Smoothed seismic time curve.| Schlumberger:SeismicTimeSmoothed
+
+[Back to TOC](#TOC)
+
+## LogCurveFamily:1.1.0
+
+The schema for LogCurveFamily:1.1.0 was created without UnitQuantity relationship. Similar to LogCurveType, the
+LogCurveFamily is augmented with relationships. Previously the relationships were only indicated in `data.Description`.
+
+### LogCurveFamily:1.1.0 New Properties
+
+| LogCurveFamily:1.1.0 Property Name | Target Type |
+|---|---|
+|data.PropertyType.PropertyTypeID | `osdu:wks:reference-data--PropertyType:1.0.0`|
+|data.PropertyType.Name|The name of the PropertyType, de-normalized, derived from the record referenced in PropertyTypeID.|
+|data.UnitQuantityID | `osdu:wks:reference-data--UnitQuantity:1.0.0`| 
+
+[Back to TOC](#TOC)
+
+### LogCurveFamily:1.1.0 Population Strategy
+
+The [original resources](../../Resources/Energistics/family_to_main_family_catalog.json) contain a Measurement and a
+Unit property, which can be used to establish relationships.
+
+1. Taking the Measurement, scan the for matching PropertyType `data.Name` values by
+    1. direct matches
+    2. lower case matches
+    3. matching the names by replacing the `_` with spaces.<br>
+       If a match is found, the `data.PropertyType.PropertyTypeID` is populated with the GUID and
+       the `data.PropertyType.Name` with the actual PWLS 3 property name. The UnitQuantity is derived from the
+       PropertyType.
+2. Using the Unit,
+    1. scan the UnitQuantity's `data.MemberUnits[]`, if the unit is found, select the UnitQuantity, to which the unit
+       was associated as a member. The `data.PropertyType.PropertyTypeID` stays empty, `data.PropertyType.Name` carries
+       the original property name as in the source.
+    2. scan the units for matching unit symbol, id a unit is found. select the UnitQuantity (=the dimension), to which
+       the unit was associated. The `data.PropertyType.PropertyTypeID` stays empty, `data.PropertyType.Name` carries the
+       original property name as in the source.
+    3. If no match was found, the family record is dropped.
+
+### Additional Values LogCurveFamily
+
+Additional values have been added to support checkshots and time-depth curves represented as 
+`work-product-component--WellLog`:
+
+Name | Description | Code
+---|---|---
+Checkshot One-way Time | The checkshot one-way time LogCurveFamily. |	CheckshotOneWayTime
+Checkshot Two-way Time | The checkshot two-way time LogCurveFamily. |	CheckshotTwoWayTime
+One-way Time | General one-way time LogCurveFamily to be used for time-depth relationships. | OneWayTime
+Two-way Time | General two-way time LogCurveFamily to be used for time-depth relationships. | TwoWayTime
+
+## LogCurveMainFamily.1.0.0
+
+### Additional Values LogCurveMainFamily
+
+Additional values have been added to support checkshots and time-depth curves represented as 
+`work-product-component--WellLog`:
+
+Name | Description | Code
+---|---|---
+TimeDepth | This Main Family contains CheckshotOneWayTime, CheckshotTwoWayTime, OneWayTime, and TwoWayTime. | TimeDepth
+
+[Back to TOC](#TOC)
+
+
+## StandardsOrganisation
+
+Added a value for ICS for "International Commission on Stratigraphy" https://stratigraphy.org.
+
 ## Well Planning Domain
 
 M10 integrates the reference data support for well planning schemas. The following reference data types are added:
@@ -50,7 +177,7 @@ M10 integrates the reference data support for well planning schemas. The followi
 | `osdu:wks:reference-data--AdditiveType:1.0.0` | Items added to cement slurry or cement spacers, washes and fluids | FIXED | 48 | [AdditiveType.1.0.0.xlsx](../../Authoring/AdditiveType.1.0.0.xlsx) | [AdditiveType.1.0.0.json](../../Manifests/reference-data/FIXED/AdditiveType.1.0.0.json) |
 | `osdu:wks:reference-data--BhaStatus:1.0.0` | The status of the Bottom Hole Assembly. Proposed reference values: final, progress, plan, unknown | OPEN | 2 | [BhaStatus.1.0.0.xlsx](../../Authoring/BhaStatus.1.0.0.xlsx) | [BhaStatus.1.0.0.json](../../Manifests/reference-data/OPEN/BhaStatus.1.0.0.json) |
 | `osdu:wks:reference-data--CementJobType:1.0.0` | A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown | OPEN | 4 | [CementJobType.1.0.0.xlsx](../../Authoring/CementJobType.1.0.0.xlsx) | [CementJobType.1.0.0.json](../../Manifests/reference-data/OPEN/CementJobType.1.0.0.json) |
-| `osdu:wks:reference-data--ChronoStratigraphy:1.0.0` | Chronostratigraphic classification | OPEN | 180 | [ChronoStratigraphy.1.0.0.xlsx](../../Authoring/ChronoStratigraphy.1.0.0.xlsx) | [ChronoStratigraphy.1.0.0.json](../../Manifests/reference-data/OPEN/ChronoStratigraphy.1.0.0.json) |
+| `osdu:wks:reference-data--ChronoStratigraphy:1.0.0` | The reference value type for Chronostratigraphic classification. The purpose of chronostratigraphic classification is to organize systematically the rocks forming the Earth's crust into named units (chronostratigraphic units) that represent intervals of geologic time (geochronologic units) to serve as references in narratives about Earth history including the evolution of life. Records of this kind represent chronostratigraphic units, i.e., bodies of rocks that include all rocks representative of a specific interval of geologic time, and only this time span. Chronostratigraphic units are bounded by isochronous horizons which mark specific moments of geological time. The rank (via data.ChronostratigraphicHierarchy) and relative magnitude of the units in the chronostratigraphic hierarchy are a function of the durations they represent. | OPEN | 179 | [ChronoStratigraphy.1.0.0.xlsx](../../Authoring/ChronoStratigraphy.1.0.0.xlsx) | [ChronoStratigraphy.1.0.0.json](../../Manifests/reference-data/OPEN/ChronoStratigraphy.1.0.0.json) |
 | `osdu:wks:reference-data--ContactRoleType:1.0.0` | Role of the contact within the associated organisation, such as Account owner, Sales Representative, Technical Support, Project Manager, Party Chief, Client Representative, Senior Observer. | OPEN | 7 | [ContactRoleType.1.0.0.xlsx](../../Authoring/ContactRoleType.1.0.0.xlsx) | [ContactRoleType.1.0.0.json](../../Manifests/reference-data/OPEN/ContactRoleType.1.0.0.json) |
 | `osdu:wks:reference-data--FluidPropertyFacetName:1.0.0` | Reference list of facet names, includes items such as such as  Minimum, Maximum  and Average | OPEN | 5 | [FluidPropertyFacetName.1.0.0.xlsx](../../Authoring/FluidPropertyFacetName.1.0.0.xlsx) | [FluidPropertyFacetName.1.0.0.json](../../Manifests/reference-data/OPEN/FluidPropertyFacetName.1.0.0.json) |
 | `osdu:wks:reference-data--FluidPropertyName:1.0.0` | Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio | OPEN | 21 | [FluidPropertyName.1.0.0.xlsx](../../Authoring/FluidPropertyName.1.0.0.xlsx) | [FluidPropertyName.1.0.0.json](../../Manifests/reference-data/OPEN/FluidPropertyName.1.0.0.json) |
@@ -71,6 +198,8 @@ M10 integrates the reference data support for well planning schemas. The followi
 | `osdu:wks:reference-data--RiskResponseStatus:1.0.0` | Describes the status of the action such as In progress, done, cancelled… | OPEN | 6 | [RiskResponseStatus.1.0.0.xlsx](../../Authoring/RiskResponseStatus.1.0.0.xlsx) | [RiskResponseStatus.1.0.0.json](../../Manifests/reference-data/OPEN/RiskResponseStatus.1.0.0.json) |
 | `osdu:wks:reference-data--RiskSubCategory:1.0.0` | The reference values for risk sub-categories following the WITSML standard. | FIXED | 111 | [RiskSubCategory.1.0.0.xlsx](../../Authoring/RiskSubCategory.1.0.0.xlsx) | [RiskSubCategory.1.0.0.json](../../Manifests/reference-data/FIXED/RiskSubCategory.1.0.0.json) |
 | `osdu:wks:reference-data--RiskType:1.0.0` | Proposed reference values: risk, event, near miss, best practice, lessons learned, other, unknown | FIXED | 5 | [RiskType.1.0.0.xlsx](../../Authoring/RiskType.1.0.0.xlsx) | [RiskType.1.0.0.json](../../Manifests/reference-data/FIXED/RiskType.1.0.0.json) |
+| `osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0` | The reference value type defining a column position in a stratigraphic chart, which is ordered by rank (increasing from left to right). | OPEN | 15 | [StratigraphicColumnRankUnitType.1.0.0.xlsx](../../Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx) | [StratigraphicColumnRankUnitType.1.0.0.json](../../Manifests/reference-data/OPEN/StratigraphicColumnRankUnitType.1.0.0.json) |
+| `osdu:wks:reference-data--StratigraphicRoleType:1.0.0` | The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic, etc. | FIXED | 6 | [StratigraphicRoleType.1.0.0.xlsx](../../Authoring/StratigraphicRoleType.1.0.0.xlsx) | [StratigraphicRoleType.1.0.0.json](../../Manifests/reference-data/FIXED/StratigraphicRoleType.1.0.0.json) |
 | `osdu:wks:reference-data--SurveyToolType:1.0.0` | Standardized Type of survey tool used. The content is generally derived from the ISCWSA Set of Generic Tool Codes. | OPEN | 101 | [SurveyToolType.1.0.0.xlsx](../../Authoring/SurveyToolType.1.0.0.xlsx) | [SurveyToolType.1.0.0.json](../../Manifests/reference-data/OPEN/SurveyToolType.1.0.0.json) |
 | `osdu:wks:reference-data--TargetShape:1.0.0` | Target shape such as point, rectangular etc. | OPEN | 5 | [TargetShape.1.0.0.xlsx](../../Authoring/TargetShape.1.0.0.xlsx) | [TargetShape.1.0.0.json](../../Manifests/reference-data/OPEN/TargetShape.1.0.0.json) |
 | `osdu:wks:reference-data--TargetType:1.0.0` | Target Category such as geological target or driller target | OPEN | 5 | [TargetType.1.0.0.xlsx](../../Authoring/TargetType.1.0.0.xlsx) | [TargetType.1.0.0.json](../../Manifests/reference-data/OPEN/TargetType.1.0.0.json) |
