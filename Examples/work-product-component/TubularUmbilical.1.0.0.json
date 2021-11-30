@@ -254,10 +254,10 @@
     ],
     "SubmitterName": "Example SubmitterName",
     "BusinessActivities": [
-      "Example Business Activity"
+      "Example BusinessActivities"
     ],
     "AuthorIDs": [
-      "Example Author ID"
+      "Example AuthorIDs"
     ],
     "LineageAssertions": [
       {
@@ -271,7 +271,7 @@
     "WellheadOutletKeyID": "Example WellHead Outlet Identifier",
     "UmbilicalTypeID": "namespace:reference-data--TubularUmbilicalType:TopToBottom:",
     "Cut": true,
-    "CutDate": "Example Cut Date",
+    "CutDate": "2020-02-13T09:13:15.55Z",
     "CutMD": 12345.6,
     "ServiceTypeID": "namespace:reference-data--TubularUmbilicalServiceType:E1:",
     "ExtensionProperties": {}

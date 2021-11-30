@@ -57,6 +57,16 @@
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
+    "StratigraphicColumnRankUnitTypeID": "namespace:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Eonothem:",
+    "AgeBegin": 12345.6,
+    "AgeEnd": 12345.6,
+    "Colour": "#A1D4E2",
+    "ParentIDs": [
+      "namespace:reference-data--ChronoStratigraphy:Phanerozoic:"
+    ],
+    "ChildCodes": [
+      "Example ChildCodes"
+    ],
     "ExtensionProperties": {}
   }
 }

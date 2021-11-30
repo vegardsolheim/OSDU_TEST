@@ -78,7 +78,7 @@
               "DepthUnit": "partition-id:reference-data--UnitOfMeasure:m:",
               "CurveUnit": "partition-id:reference-data--UnitOfMeasure:ms:",
               "Mnemonic": "OneWay",
-              "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:OneWay:",
+              "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:OneWayTime:",
               "LogCurveMainFamilyID": "partition-id:reference-data--LogCurveMainFamily:TimeDepth:",
               "LogCurveFamilyID": "partition-id:reference-data--LogCurveFamily:CheckshotOneWayTime:",
               "NumberOfColumns": 1

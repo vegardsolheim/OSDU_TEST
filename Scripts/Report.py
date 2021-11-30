@@ -379,7 +379,10 @@ class Report(object):
     def __record_indexer_hints(self, cumulative_name: str, parent_schema):
         if isinstance(parent_schema, dict) and parent_schema.get(Constants.TYPE, '') == Constants.ARRAY:
             items = parent_schema.get(Constants.ITEMS, {})
-            if items.get(Constants.TYPE, '') == Constants.OBJECT or items.get(Constants.D_REF) is not None:
+            if items.get(Constants.TYPE, '') == Constants.OBJECT or \
+                    items.get(Constants.ALL_OF) is not None or \
+                    items.get(Constants.ONE_OF) is not None or \
+                    items.get(Constants.D_REF) is not None:
                 hint = parent_schema.get(Constants.OSDU_INDEXING_TAG)
                 comments = []
                 if self.is_deprecated:

@@ -147,25 +147,25 @@
                       "HoleDepthStart": {
                         "type": "number",
                         "title": "Hole Depth Start",
-                        "description": "The depth of the hole at the start of the activity. Depth relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                        "description": "The depth of the hole at the start of the activity. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                         "x-osdu-frame-of-reference": "UOM:length"
                       },
                       "HoleDepthEnd": {
                         "type": "number",
                         "title": "Hole Depth End",
-                        "description": "The depth of the hole at the end of the activity. Depth relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                        "description": "The depth of the hole at the end of the activity. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                         "x-osdu-frame-of-reference": "UOM:length"
                       },
                       "ActivityDepthStart": {
                         "type": "number",
                         "title": "Activity Depth Start",
-                        "description": "The start depth of the activity. Depth relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                        "description": "The start depth of the activity. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                         "x-osdu-frame-of-reference": "UOM:length"
                       },
                       "ActivityDepthEnd": {
                         "type": "number",
                         "title": "Activity Depth End",
-                        "description": "The end depth of the activity. Depth relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                        "description": "The end depth of the activity. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                         "x-osdu-frame-of-reference": "UOM:length"
                       }
                     }

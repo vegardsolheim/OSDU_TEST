@@ -154,7 +154,7 @@
               "RunStartHoleMeasuredDepth": {
                 "type": "number",
                 "title": "Run-Start Hole Measured-Depth",
-                "description": "The start measured depth of the hole section at the start of the run. Depth relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                "description": "The start measured depth of the hole section at the start of the run. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -163,7 +163,7 @@
               "RunEndHoleMeasuredDepth": {
                 "type": "number",
                 "title": "Run-End Hole Measured-Depth",
-                "description": "The end measured depth of the hole section at the end of the run. Depth relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                "description": "The end measured depth of the hole section at the end of the run. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -217,7 +217,7 @@
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
                                   "title": "MD",
-                                  "description": "The measured depth at which the measurement was observed. Depth is relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                                  "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -330,7 +330,7 @@
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
                                   "title": "MD",
-                                  "description": "The measured depth at which the measurement was observed. Depth is relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                                  "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -457,7 +457,7 @@
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
                                   "title": "MD",
-                                  "description": "The measured depth at which the measurement was observed. Depth is relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                                  "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -570,7 +570,7 @@
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
                                   "title": "MD",
-                                  "description": "The measured depth at which the measurement was observed. Depth is relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                                  "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -683,7 +683,7 @@
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
                                   "title": "MD",
-                                  "description": "The measured depth at which the measurement was observed. Depth is relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                                  "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -793,7 +793,7 @@
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
                                   "title": "MD",
-                                  "description": "The measured depth at which the measurement was observed. Depth is relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                                  "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -903,7 +903,7 @@
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
                                   "title": "MD",
-                                  "description": "The measured depth at which the measurement was observed. Depth is relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                                  "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1013,7 +1013,7 @@
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
                                   "title": "MD",
-                                  "description": "The measured depth at which the measurement was observed. Depth is relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                                  "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1136,7 +1136,7 @@
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
                                   "title": "MD",
-                                  "description": "The measured depth at which the measurement was observed. Depth is relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                                  "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1249,7 +1249,7 @@
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
                                   "title": "MD",
-                                  "description": "The measured depth at which the measurement was observed. Depth is relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                                  "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1362,7 +1362,7 @@
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
                                   "title": "MD",
-                                  "description": "The measured depth at which the measurement was observed. Depth is relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                                  "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1489,7 +1489,7 @@
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
                                   "title": "MD",
-                                  "description": "The measured depth at which the measurement was observed. Depth is relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                                  "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1602,7 +1602,7 @@
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
                                   "title": "MD",
-                                  "description": "The measured depth at which the measurement was observed. Depth is relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                                  "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1715,7 +1715,7 @@
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
                                   "title": "MD",
-                                  "description": "The measured depth at which the measurement was observed. Depth is relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                                  "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1842,7 +1842,7 @@
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
                                   "title": "MD",
-                                  "description": "The measured depth at which the measurement was observed. Depth is relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                                  "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1955,7 +1955,7 @@
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
                                   "title": "MD",
-                                  "description": "The measured depth at which the measurement was observed. Depth is relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                                  "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -2068,7 +2068,7 @@
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
                                   "title": "MD",
-                                  "description": "The measured depth at which the measurement was observed. Depth is relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+                                  "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -2185,13 +2185,13 @@
         "MeasuredDepthRunStart": {
           "type": "number",
           "title": "Measured Depth Run Start",
-          "description": "Measured depth at run start. Depth relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+          "description": "Measured depth at run start. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "MeasuredDepthRunStop": {
           "type": "number",
           "title": "Measured Depth Run Stop",
-          "description": "Measured depth at run stop. Depth relative to planned wellbore ZDP (Wellbore via WellboreID, data.VerticalMeasurements[].VerticalMeasurementID = 'Planned ZDP').",
+          "description": "Measured depth at run stop. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "HoleDiameter": {
