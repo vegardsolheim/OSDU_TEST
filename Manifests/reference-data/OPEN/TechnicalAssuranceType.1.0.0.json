@@ -1,0 +1,135 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Authorized",
+      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Authorized",
+        "Description": "This data item is authorized for general consumption.",
+        "Code": "Authorized",
+        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Checked",
+      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Checked",
+        "Description": "This data item is checked.",
+        "Code": "Checked",
+        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Preferred",
+      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Preferred",
+        "Description": "This data item is declared as preferred in the scope of the parent.",
+        "Code": "Preferred",
+        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Superseded",
+      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Superseded",
+        "Description": "This data item is no longer preferred or authorised for general usage.",
+        "Code": "Superseded",
+        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Unqualified",
+      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unqualified",
+        "Description": "This data item is not qualified for general usage.",
+        "Code": "Unqualified",
+        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d."
+      }
+    }
+  ]
+}
