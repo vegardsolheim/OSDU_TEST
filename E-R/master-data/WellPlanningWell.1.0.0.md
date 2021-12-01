@@ -13,7 +13,7 @@ Information about a single well. A well is a unique surface location from which 
 * Link to &rarr; [Authoring Schema WellPlanningWell.1.0.0.json](../../Authoring/master-data/WellPlanningWell.1.0.0.json)
 * Link to &rarr; [Generated Schema WellPlanningWell.1.0.0.json](../../Generated/master-data/WellPlanningWell.1.0.0.json)
 * Link to &rarr; [Example Record WellPlanningWell.1.0.0.json](../../Examples/master-data/WellPlanningWell.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Well Planning](../../Examples/WorkedExamples/WellPlanning/README.md)
+* Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
