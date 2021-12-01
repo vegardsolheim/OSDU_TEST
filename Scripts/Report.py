@@ -15,8 +15,11 @@ from Scripts.ChangeReport import ChangeReport
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 from Scripts.IndexerHintsReport import IndexerHintsReport
+from Scripts.VirtualProperties import VirtualProperties
+from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
 from Scripts.ProposalInventory import ProposalInventory
+from Scripts.MigrationGuideInventory import MigrationGuideInventory
 
 
 class Report(object):
@@ -71,8 +74,13 @@ class Report(object):
         self.current_structure = entity
         self.kind = schema.get(Constants.X_SCHEMA_SOURCE, 'ns:wks:None:0.0.0')
         cumulative_name = ' '
+        self.spatial_priority = VirtualProperties.get_default_priority_from_schema(schema,
+                                                                                   Constants.VIRTUAL_DEFAULT_LOCATION)
+        self.name_priority = VirtualProperties.get_default_priority_from_schema(schema, Constants.VIRTUAL_DEFAULT_NAME)
+        self.spatial_priority_actual = {}
         self.definitions = schema.get('definitions')
         self.__process_schema(schema, cumulative_name, all_properties, ' ')
+        VirtualPropertiesReport.finalize(self.kind)
         if self.__need_review_proposal():
             self.__process_schema_proposal(schema, cumulative_name, entity)
             proposal_path = self.md_path + '.csv'
@@ -207,10 +215,12 @@ class Report(object):
 
     @staticmethod
     def __system_or_not_system_properties(schema: dict) -> str:
-        result = ""
-        if schema.get(Constants.PROPERTIES, {}).get(Constants.SYS_ID) is not None:
-            result = ' System'
-        return result
+        return (
+            ' System'
+            if schema.get(Constants.PROPERTIES, {}).get(Constants.SYS_ID)
+               is not None
+            else ""
+        )
 
     def __reference_object_from_pattern(self, schema: dict, name: str):
         ref_obj = 'n/a'
@@ -295,6 +305,8 @@ class Report(object):
         target_group = dependency.get('targetGroup', '')
         cardinality = dependency.get('cardinality', '')
         name = dependency.get('name', '')
+        is_deprecated = dependency.get('isDeprecated', False)
+        notes = ['Deprecated'] if is_deprecated else []
         how = None
         if entity_version == target:
             how = 'Included by'
@@ -303,16 +315,19 @@ class Report(object):
                 how = 'Side-Car extension'
             else:
                 how = 'Referred to by'
+                if target == Constants.ANY_OBJECT:
+                    notes.append('Untyped relationship')
         md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(other_entity)
         if how is not None and md_file is not None:
             rel_path = pathlib.Path(Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix()
             what = 'many (as array)' if cardinality == '*' else 'one'
-            lines.append('| {} | [{}]({}) | {} | {} |'.format(how, other_entity, rel_path, name, what))
+            lines.append('| {} | [{}]({}) | {} | {} | {} |'.format(how, other_entity, rel_path, name, what,
+                                                                   '; '.join(notes)))
 
     def __usage_table_header(self, lines: list):
         self.__back_to_overview(lines)
         lines.append('\n# {} Usage\n'.format(self.entity))
-        headers = ['Usage Kind', 'Target Entity', 'Target Property', 'Cardinality']
+        headers = ['Usage Kind', 'Target Entity', 'Target Property', 'Cardinality', 'Note']
         Report.__add_table_header(lines, headers)
 
     def __should_be_suppressed(self, candidate: str) -> bool:
@@ -324,6 +339,7 @@ class Report(object):
     def __process_schema(self, schema, cumulative_name, all_properties, parent_type, parent_schema=None, required=None):
         if isinstance(schema, dict):
             self.__record_indexer_hints(cumulative_name, parent_schema)
+            self.__record_virtual_property(cumulative_name, schema)
             self.__add_object_description(schema, cumulative_name, all_properties, parent_type, parent_schema, required)
             if Constants.PROPERTIES in schema:
                 self.__process_schema_properties(all_properties, cumulative_name, parent_type, schema)
@@ -363,7 +379,10 @@ class Report(object):
     def __record_indexer_hints(self, cumulative_name: str, parent_schema):
         if isinstance(parent_schema, dict) and parent_schema.get(Constants.TYPE, '') == Constants.ARRAY:
             items = parent_schema.get(Constants.ITEMS, {})
-            if items.get(Constants.TYPE, '') == Constants.OBJECT or items.get(Constants.D_REF) is not None:
+            if items.get(Constants.TYPE, '') == Constants.OBJECT or \
+                    items.get(Constants.ALL_OF) is not None or \
+                    items.get(Constants.ONE_OF) is not None or \
+                    items.get(Constants.D_REF) is not None:
                 hint = parent_schema.get(Constants.OSDU_INDEXING_TAG)
                 comments = []
                 if self.is_deprecated:
@@ -374,9 +393,27 @@ class Report(object):
                     comments.append('Not persisted, thus not indexed')
                 IndexerHintsReport.add_indexer_hint(self.kind, cumulative_name, hint, ', '.join(comments))
 
+    def __record_virtual_property(self, cumulative_name: str, schema):
+        if cumulative_name == ' ':
+            VirtualPropertiesReport.add_virtual_from_schema(self.kind, schema)
+        if isinstance(schema, dict) and Constants.ABSTRACT_SPATIAL_LOCATION in schema.get(Constants.D_REF, ''):
+            idx = len(self.spatial_priority_actual)
+            comment = 'Not in list'
+            if isinstance(self.spatial_priority, list) and cumulative_name in self.spatial_priority:
+                idx = self.spatial_priority.index(cumulative_name)
+                comment = 'Spatial priority as per schema'
+            if idx in self.spatial_priority_actual:
+                comment += ' conflict with ' + self.spatial_priority_actual[idx]
+            self.spatial_priority_actual[idx] = {VirtualPropertiesReport.NAME: cumulative_name,
+                                                 VirtualPropertiesReport.COMMENT: comment}
+            VirtualPropertiesReport.add_virtual_location(self.kind, cumulative_name,
+                                                         self.spatial_priority_actual)
+        elif cumulative_name in self.name_priority:
+            VirtualPropertiesReport.add_virtual_name(self.kind, cumulative_name, self.name_priority)
+
     def __watch_deprecation(self, cumulative_name, schema):
         description = schema.get(Constants.DESCRIPTION, '')
-        if 'DEPRECATED' in description or 'DEPRECATED' in '; '.join(self.description_in_context):
+        if Constants.DEPRECATED in description or Constants.DEPRECATED in '; '.join(self.description_in_context):
             self.is_deprecated = cumulative_name
             self.is_deprecated_prefix = cumulative_name
         self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix)
@@ -460,9 +497,7 @@ class Report(object):
     def __add_property_info(self, all_properties, cumulative_name, parent_schema, parent_type, required, schema,
                             is_italic=False):
         info = self.__compose_info(cumulative_name, parent_type, schema, parent_schema, required)
-        fmt = '{}'
-        if is_italic:
-            fmt = '_{}_'
+        fmt = '_{}_' if is_italic else '{}'
         if self.is_deprecated:
             fmt = '~~' + fmt + '~~'
         if fmt != '{}':
@@ -578,13 +613,15 @@ class Report(object):
         title = cumulative_name.split('.')[-1].replace('[]', '')
         is_required = self.__is_required(required, title)
         title = Report.__camel_case_split(title)
-        info = {Report.COLUMNS[Report.CUM_NAME]: cumulative_name,
-                Report.COLUMNS[Report.PARENT_TYPE]: parent_type,
-                Report.COLUMNS[Report.TITLE]: title}
-        if is_required:
-            info[Report.COLUMNS[Report.REQUIRED]] = 'required'
-        else:
-            info[Report.COLUMNS[Report.REQUIRED]] = 'optional'
+        info = {
+            Report.COLUMNS[Report.CUM_NAME]: cumulative_name,
+            Report.COLUMNS[Report.PARENT_TYPE]: parent_type,
+            Report.COLUMNS[Report.TITLE]: title,
+            Report.COLUMNS[Report.REQUIRED]: 'required'
+            if is_required
+            else 'optional',
+        }
+
         self.__set_indexing_info(info, cumulative_name)
         for i in range(2, len(Report.COLUMNS)):
             pp = Report.COLUMNS[i]
@@ -748,11 +785,13 @@ class Report(object):
         overview_path = Constants.get_overview_readme_path()
         ref = pathlib.Path(os.path.relpath(overview_path, dir_path)).as_posix()
         lines.append(' ')
-        lines.append('[Back to Overview README]({}) --- [Back to TOC](#TOC)'.format(ref))
+        lines.append('[Back to Overview README]({}) --- {}'.format(ref, Constants.BACK_TO_TOC))
         lines.append(' ')
 
     @staticmethod
     def __links_to_json_schemas(kind: str, entity: str, path: str, md_path: str, lines: list):
+        Report.__add_superseded_note(entity, md_path, lines)
+        Report.__add_migration_note(kind, md_path, lines)
         authoring = Report.__get_authoring_schema(path, md_path)
         generated = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
         example_p = Report.__get_example_record_path(path, md_path)
@@ -766,6 +805,24 @@ class Report(object):
                                                                                            example_p))
         wex = WorkedExamples.get_worked_examples(kind, md_path)
         lines.extend(wex)
+
+    @staticmethod
+    def __add_migration_note(kind, md_path, lines):
+        what, migration_guide = MigrationGuideInventory.get_migration_guide(kind, md_path)
+        if what and migration_guide:
+            rel_g_md = pathlib.Path(os.path.relpath(migration_guide, os.path.dirname(md_path))).as_posix()
+            lines.append(
+                '* **Migration Guide** {} [`{}`]({})'.format(what, kind, rel_g_md))
+
+    @staticmethod
+    def __add_superseded_note(entity, md_path, lines):
+        superseded = EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SUPERSEDED_BY)
+        if superseded and superseded != entity and superseded in EntityDependencies.ENTITY_DEPENDENCIES:
+            s_md = md_path.replace(entity, superseded)
+            rel_s_md = pathlib.Path(os.path.relpath(s_md, os.path.dirname(md_path))).as_posix()
+            s_kd = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND, 'Error')
+            lines.append(
+                '* **Superseded by** &rarr; [`{}`]({})'.format(s_kd, rel_s_md))
 
     def __find_relations_by_cumulative(self, cumulative):
         dependencies = []
@@ -858,7 +915,8 @@ class Report(object):
         path = Constants.get_overview_readme_path()
         dir_path = os.path.dirname(path)
         e_r = os.path.basename(dir_path)
-        lines = ['### Table of Contents', ' ', '[[_TOC_]]', ' ', '# List of Documented Entities', ' ']
+        lines = [Constants.TOC_ANCHOR, '### Table of Contents', ' ', '[[_TOC_]]', ' ', '# List of Documented Entities',
+                 ' ']
         group = ''
         for file in sorted(files):
             if Report.__skip_it(file, e_r):  # Constants.PROPOSAL_TEMPLATE.split('.')[0] in file:
@@ -872,18 +930,25 @@ class Report(object):
                     lines.append('## "{}" Schemas'.format(new_group))
                     group = new_group
                 lines.append(fmt.format(entity, ref))
-        lines.append('## Supported File Formats')
+        lines.append('# Other Reports')
+        lines.append('### Supported File Formats')
         ref = pathlib.Path(os.path.relpath(SupportedFormatsReport.SUPPORTED_FORMATS_REPORT_PATH, dir_path)).as_posix()
         lines.append(fmt.format('Table of `work-product-component` types with supported bulk file formats',
                                 ref))
-        lines.append('## Indexer Hints Summary')
+        lines.append('### Indexer Hints Summary')
         ref = pathlib.Path(os.path.relpath(IndexerHintsReport.path(), dir_path)).as_posix()
-        lines.append(fmt.format('Table of schemas with arrays of objects and hints for the indexer',
+        lines.append(fmt.format('Table of schemas with arrays of objects and hints for the indexer.',
                                 ref))
-        lines.append('## Changes compared to Community Mirror Site')
+        lines.append('### Summary of Virtual Properties')
+        ref = pathlib.Path(os.path.relpath(VirtualPropertiesReport.path(), dir_path)).as_posix()
+        lines.append(fmt.format('Table of schemas and their selected default map location priority and default name.',
+                                ref))
+
+        lines.append('### Changes compared to Community Mirror Site')
         ref = pathlib.Path(os.path.relpath(ChangeReport.get_change_report_path(), dir_path)).as_posix()
         lines.append(fmt.format('Table of changes/additions of objects',
                                 ref))
+        lines.extend(['', Constants.BACK_TO_TOC])
 
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding='utf-8') as text_file:

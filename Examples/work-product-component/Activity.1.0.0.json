@@ -254,10 +254,10 @@
     ],
     "SubmitterName": "Example SubmitterName",
     "BusinessActivities": [
-      "Example Business Activity"
+      "Example BusinessActivities"
     ],
     "AuthorIDs": [
-      "Example Author ID"
+      "Example AuthorIDs"
     ],
     "LineageAssertions": [
       {
@@ -276,7 +276,7 @@
         "Keys": [
           {
             "ObjectParameterKey": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
-            "TimeIndexParameterKey": "Example Time Index Parameter Key",
+            "TimeIndexParameterKey": "2020-02-13",
             "ParameterKey": "Example Internal Parameter Key"
           }
         ],
@@ -284,7 +284,7 @@
         "DataQuantityParameter": 12345.6,
         "IntegerQuantityParameter": 2,
         "StringParameter": "Example String Parameter",
-        "TimeIndexParameter": "Example Time Index Parameter",
+        "TimeIndexParameter": "2020-02-13T09:13:15.55Z",
         "ParameterKindID": "namespace:reference-data--ParameterKind:Integer:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
         "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m:"

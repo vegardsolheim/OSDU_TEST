@@ -14,6 +14,7 @@
       "type": "string",
       "title": "Lithology Type ID",
       "description": "The relationship to a LithologyType, corresponding to Energistics GeologicUnitComposition.",
+      "format": "uri-reference",
       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LithologyType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
     "IsIntrusive": {
@@ -25,6 +26,7 @@
       "type": "string",
       "title": "Geologic Unit Shape Type ID",
       "description": "The relationship to a GeologicUnitShapeType like sheet, dyke, dome, mushroom, channel and more.",
+      "format": "uri-reference",
       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GeologicUnitShapeType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     }
   }

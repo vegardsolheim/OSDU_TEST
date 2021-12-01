@@ -1,3 +1,4 @@
+<a name="TOC"></a>
 ### Table of Contents
  
 [[_TOC_]]
@@ -117,6 +118,7 @@
 * [BoundaryRelationType.1.0.0](reference-data/BoundaryRelationType.1.0.0.md)
 * [CalculationMethodType.1.0.0](reference-data/CalculationMethodType.1.0.0.md)
 * [CellShapeType.1.0.0](reference-data/CellShapeType.1.0.0.md)
+* [ChronoStratigraphy.1.0.0](reference-data/ChronoStratigraphy.1.0.0.md)
 * [CollectionPurpose.1.0.0](reference-data/CollectionPurpose.1.0.0.md)
 * [ColumnBasedTableType.1.0.0](reference-data/ColumnBasedTableType.1.0.0.md)
 * [ColumnShapeType.1.0.0](reference-data/ColumnShapeType.1.0.0.md)
@@ -161,8 +163,10 @@
 * [LithologyType.1.0.0](reference-data/LithologyType.1.0.0.md)
 * [LogCurveBusinessValue.1.0.0](reference-data/LogCurveBusinessValue.1.0.0.md)
 * [LogCurveFamily.1.0.0](reference-data/LogCurveFamily.1.0.0.md)
+* [LogCurveFamily.1.1.0](reference-data/LogCurveFamily.1.1.0.md)
 * [LogCurveMainFamily.1.0.0](reference-data/LogCurveMainFamily.1.0.0.md)
 * [LogCurveType.1.0.0](reference-data/LogCurveType.1.0.0.md)
+* [LogCurveType.1.1.0](reference-data/LogCurveType.1.1.0.md)
 * [LogType.1.0.0](reference-data/LogType.1.0.0.md)
 * [MarkerPropertyType.1.0.0](reference-data/MarkerPropertyType.1.0.0.md)
 * [MarkerType.1.0.0](reference-data/MarkerType.1.0.0.md)
@@ -224,6 +228,8 @@
 * [SpatialGeometryType.1.0.0](reference-data/SpatialGeometryType.1.0.0.md)
 * [SpatialParameterType.1.0.0](reference-data/SpatialParameterType.1.0.0.md)
 * [StandardsOrganisation.1.0.0](reference-data/StandardsOrganisation.1.0.0.md)
+* [StratigraphicColumnRankUnitType.1.0.0](reference-data/StratigraphicColumnRankUnitType.1.0.0.md)
+* [StratigraphicRoleType.1.0.0](reference-data/StratigraphicRoleType.1.0.0.md)
 * [StratigraphicUnitType.1.0.0](reference-data/StratigraphicUnitType.1.0.0.md)
 * [StringClass.1.0.0](reference-data/StringClass.1.0.0.md)
 * [SurveyToolType.1.0.0](reference-data/SurveyToolType.1.0.0.md)
@@ -303,9 +309,14 @@
 * [WellboreTrajectory.1.1.0](work-product-component/WellboreTrajectory.1.1.0.md)
 ## "work-product" Schemas
 * [WorkProduct.1.0.0](work-product/WorkProduct.1.0.0.md)
-## Supported File Formats
+# Other Reports
+### Supported File Formats
 * [Table of `work-product-component` types with supported bulk file formats](work-product-component/README.md)
-## Indexer Hints Summary
-* [Table of schemas with arrays of objects and hints for the indexer](IndexerHintsReport.md)
-## Changes compared to Community Mirror Site
+### Indexer Hints Summary
+* [Table of schemas with arrays of objects and hints for the indexer.](IndexerHintsReport.md)
+### Summary of Virtual Properties
+* [Table of schemas and their selected default map location priority and default name.](VirtualPropertiesReport.md)
+### Changes compared to Community Mirror Site
 * [Table of changes/additions of objects](ChangeReport.md)
+
+[Back to TOC](#TOC)

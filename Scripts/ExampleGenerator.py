@@ -216,7 +216,6 @@ class ExampleGenerator(object):
             simple = {'Object': 'Object Value'}
         else:  # string
             simple = self.__auto_generate_simple_string_property(key, s_fragment)
-
         return simple
 
     def __auto_generate_simple_string_property(self, key, s_fragment):
@@ -226,11 +225,11 @@ class ExampleGenerator(object):
             return self.__reference_from_pattern(pattern, relationship_hints)
         elif Constants.ENUM in s_fragment:
             return s_fragment[Constants.ENUM][0]
-        elif Constants.TITLE in s_fragment:
-            return 'Example ' + s_fragment[Constants.TITLE]
         elif Constants.FORMAT in s_fragment:
             fmt = s_fragment[Constants.FORMAT]
             return '2020-02-13T09:13:15.55Z' if fmt == 'date-time' else '2020-02-13'
+        elif Constants.TITLE in s_fragment:
+            return 'Example ' + s_fragment[Constants.TITLE]
         else:
             kps = key.split('.')
             k = kps[len(kps) - 1].replace('[]', '')
@@ -308,7 +307,7 @@ class ExampleGenerator(object):
     def __is_deprecated(schema_fragment) -> bool:
         if isinstance(schema_fragment, dict):
             description = schema_fragment.get(Constants.DESCRIPTION)
-            if description is not None and description.startswith('DEPRECATED'):
+            if description is not None and description.startswith(Constants.DEPRECATED):
                 return True
         return False
 
@@ -356,9 +355,10 @@ class ExampleGenerator(object):
                                                               and Constants.D_REF in schema_fragment[Constants.ITEMS])
             val = self.__get_typed_example(is_d_ref, schema_fragment, val)
             if val is not None:
+                self.__handle_meta_candidates(key, schema_fragment.get(Constants.OSDU_FOR_TAG))
                 v_type = self.__get_value_type_format(schema_fragment)
                 self.__merge_example(example, key, val, v_type)
-                done = True  # do not pollute with further dump defaults
+                done = True  # do not pollute with further dumb defaults
         else:
             val = None
         return done, val

@@ -6,6 +6,7 @@
 # AbstractReferencePropertyType [Status: Accepted]
 The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractReferencePropertyType:1.0.0`
+* **Superseded by** &rarr; [`osdu:wks:AbstractReferencePropertyType:1.1.0`](AbstractReferencePropertyType.1.1.0.md)
 * Link to &rarr; [Proposal workbook AbstractReferencePropertyType.1.0.0.xlsx](../../Proposals/abstract/AbstractReferencePropertyType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractReferencePropertyType.1.0.0.json](../../Authoring/abstract/AbstractReferencePropertyType.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractReferencePropertyType.1.0.0.json](../../Generated/abstract/AbstractReferencePropertyType.1.0.0.json)
@@ -32,14 +33,14 @@ The purpose of this schema is best understood in the context of a columnar datas
 
 # AbstractReferencePropertyType.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | KeyColumns[] | many (as array) |
-| Included by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | Columns[] | many (as array) |
-| Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | KeyColumns[] | many (as array) |
-| Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | Columns[] | many (as array) |
-| Included by | [MarkerPropertyType.1.0.0](../reference-data/MarkerPropertyType.1.0.0.md) | allOf | one |
-| Included by | [TrajectoryStationPropertyType.1.0.0](../reference-data/TrajectoryStationPropertyType.1.0.0.md) | allOf | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | KeyColumns[] | many (as array) |  |
+| Included by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | Columns[] | many (as array) |  |
+| Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | KeyColumns[] | many (as array) |  |
+| Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | Columns[] | many (as array) |  |
+| Included by | [MarkerPropertyType.1.0.0](../reference-data/MarkerPropertyType.1.0.0.md) | allOf | one |  |
+| Included by | [TrajectoryStationPropertyType.1.0.0](../reference-data/TrajectoryStationPropertyType.1.0.0.md) | allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

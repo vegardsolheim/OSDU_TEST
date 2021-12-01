@@ -454,6 +454,7 @@
       },
       {
         "cardinality": "*",
+        "isDeprecated": true,
         "name": "FacilityNameAliases[]",
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
@@ -1067,6 +1068,7 @@
     "relations": [
       {
         "cardinality": "*",
+        "isDeprecated": true,
         "name": "ProjectNames[]",
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
@@ -1238,7 +1240,8 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "AbstractReferencePropertyType.1.1.0"
   },
   "AbstractReferencePropertyType.1.1.0": {
     "dependencies": [
@@ -1271,7 +1274,8 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "AbstractReferencePropertyType.1.1.0"
   },
   "AbstractReferenceType.1.0.0": {
     "dependencies": [
@@ -2154,6 +2158,7 @@
       },
       {
         "cardinality": "*",
+        "isDeprecated": true,
         "name": "BasinNameAliases[]",
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
@@ -2305,6 +2310,43 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "ChronoStratigraphy.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ChronoStratigraphy",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicColumnRankUnitTypeID",
+        "targetEntity": "StratigraphicColumnRankUnitType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ParentIDs[]",
+        "targetEntity": "ChronoStratigraphy",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
@@ -3446,6 +3488,7 @@
       },
       {
         "cardinality": "*",
+        "isDeprecated": true,
         "name": "FieldNameAliases[]",
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
@@ -4341,6 +4384,7 @@
       },
       {
         "cardinality": "*",
+        "isDeprecated": true,
         "name": "GeoPoliticalEntityNameAliases[]",
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
@@ -5356,7 +5400,47 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "LogCurveFamily.1.1.0"
+  },
+  "LogCurveFamily.1.1.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0",
+      "AbstractPropertyType.1.0.0"
+    ],
+    "entity_name": "LogCurveFamily",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--LogCurveFamily:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "PropertyType",
+        "targetEntity": "AbstractPropertyType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "UnitQuantityID",
+        "targetEntity": "UnitQuantity",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "LogCurveFamily.1.1.0"
   },
   "LogCurveMainFamily.1.0.0": {
     "dependencies": [
@@ -5402,7 +5486,54 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "LogCurveType.1.1.0"
+  },
+  "LogCurveType.1.1.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0",
+      "AbstractPropertyType.1.0.0"
+    ],
+    "entity_name": "LogCurveType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--LogCurveType:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "PropertyType",
+        "targetEntity": "AbstractPropertyType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "UnitQuantityID",
+        "targetEntity": "UnitQuantity",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AcquisitionCompanyID",
+        "targetEntity": "StandardsOrganisation",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "LogCurveType.1.1.0"
   },
   "LogType.1.0.0": {
     "dependencies": [
@@ -5737,6 +5868,7 @@
       },
       {
         "cardinality": "*",
+        "isDeprecated": true,
         "name": "OrganisationNameAliases[]",
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
@@ -6323,6 +6455,7 @@
       },
       {
         "cardinality": "*",
+        "isDeprecated": true,
         "name": "PlayNameAliases[]",
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
@@ -6554,6 +6687,7 @@
       },
       {
         "cardinality": "*",
+        "isDeprecated": true,
         "name": "ProspectNameAliases[]",
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
@@ -8020,6 +8154,59 @@
       }
     ],
     "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "StratigraphicColumnRankUnitType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "StratigraphicColumnRankUnitType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicRoleTypeID",
+        "targetEntity": "StratigraphicRoleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "StratigraphicRoleType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "StratigraphicRoleType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--StratigraphicRoleType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -9670,7 +9857,8 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "WellLog.1.1.0"
   },
   "WellLog.1.1.0": {
     "dependencies": [
@@ -9793,7 +9981,8 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "WellLog.1.1.0"
   },
   "WellLogSamplingDomainType.1.0.0": {
     "dependencies": [
@@ -9975,7 +10164,8 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "WellboreMarkerSet.1.1.0"
   },
   "WellboreMarkerSet.1.1.0": {
     "dependencies": [
@@ -10049,7 +10239,8 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "WellboreMarkerSet.1.1.0"
   },
   "WellboreOpeningInterval.1.0.0": {
     "dependencies": [
@@ -10185,7 +10376,8 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "WellboreTrajectory.1.1.0"
   },
   "WellboreTrajectory.1.1.0": {
     "dependencies": [
@@ -10294,7 +10486,8 @@
         "targetGroup": "master-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "WellboreTrajectory.1.1.0"
   },
   "WellboreTrajectoryType.1.0.0": {
     "dependencies": [

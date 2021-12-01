@@ -24,11 +24,11 @@ An array element of Well Master components associated with other parts of the We
 
 # AbstractAssociatedWellComponent.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | AssociatedWellComponents[] | many (as array) |
-| Included by | [StratigraphicWellboreIntervalSet.1.0.0](../work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md) | StratigraphicIntervals[].AssociatedWellComponents[] | many (as array) |
-| Included by | [WellboreOpeningInterval.1.0.0](../master-data/WellboreOpeningInterval.1.0.0.md) | AssociatedWellComponents[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | AssociatedWellComponents[] | many (as array) |  |
+| Included by | [StratigraphicWellboreIntervalSet.1.0.0](../work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md) | StratigraphicIntervals[].AssociatedWellComponents[] | many (as array) |  |
+| Included by | [WellboreOpeningInterval.1.0.0](../master-data/WellboreOpeningInterval.1.0.0.md) | AssociatedWellComponents[] | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

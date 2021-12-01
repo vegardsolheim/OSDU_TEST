@@ -32,6 +32,16 @@
   "meta": [
     {
       "kind": "Unit",
+      "name": "Euc",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
+      "propertyNames": [
+        "OlderPossibleAge",
+        "YoungerPossibleAge"
+      ]
+    },
+    {
+      "kind": "Unit",
       "name": "m",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
@@ -255,10 +265,10 @@
     ],
     "SubmitterName": "Example SubmitterName",
     "BusinessActivities": [
-      "Example Business Activity"
+      "Example BusinessActivities"
     ],
     "AuthorIDs": [
-      "Example Author ID"
+      "Example AuthorIDs"
     ],
     "LineageAssertions": [
       {
