@@ -65,6 +65,21 @@
     "FileName": "Manifests/reference-data/FIXED/CellShapeType.1.0.0.json"
   },
   {
+    "kind": "reference-data--StratigraphicRoleType:1.0.0",
+    "Key": "StratigraphicRoleType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/StratigraphicRoleType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--StratigraphicColumnRankUnitType:1.0.0",
+    "Key": "StratigraphicColumnRankUnitType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/StratigraphicColumnRankUnitType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--ChronoStratigraphy:1.0.0",
+    "Key": "ChronoStratigraphy.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/ChronoStratigraphy.1.0.0.json"
+  },
+  {
     "kind": "reference-data--CollectionPurpose:1.0.0",
     "Key": "CollectionPurpose.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/CollectionPurpose.1.0.0.json"

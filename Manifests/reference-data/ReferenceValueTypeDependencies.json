@@ -66,6 +66,9 @@
     "BoundaryRelationType.1.0.0",
     "CalculationMethodType.1.0.0",
     "CellShapeType.1.0.0",
+    "StratigraphicRoleType.1.0.0",
+    "StratigraphicColumnRankUnitType.1.0.0",
+    "ChronoStratigraphy.1.0.0",
     "CollectionPurpose.1.0.0",
     "FacetRole.1.0.0",
     "FacetType.1.0.0",
@@ -201,6 +204,7 @@
   ],
   "ManifestsToBeInternallyOrdered": [
     "ANT_ANTC_OT_SO",
+    "ChronoStratigraphy.1.0.0",
     "PropertyType.1.0.0",
     "UnitOfMeasureConfiguration.1.0.0",
     "CRS_CT",
