@@ -1,3 +1,4 @@
+<a name="TOC"></a>
 ### Table of Contents
  
 [[_TOC_]]
@@ -161,8 +162,10 @@
 * [LithologyType.1.0.0](reference-data/LithologyType.1.0.0.md)
 * [LogCurveBusinessValue.1.0.0](reference-data/LogCurveBusinessValue.1.0.0.md)
 * [LogCurveFamily.1.0.0](reference-data/LogCurveFamily.1.0.0.md)
+* [LogCurveFamily.1.1.0](reference-data/LogCurveFamily.1.1.0.md)
 * [LogCurveMainFamily.1.0.0](reference-data/LogCurveMainFamily.1.0.0.md)
 * [LogCurveType.1.0.0](reference-data/LogCurveType.1.0.0.md)
+* [LogCurveType.1.1.0](reference-data/LogCurveType.1.1.0.md)
 * [LogType.1.0.0](reference-data/LogType.1.0.0.md)
 * [MarkerPropertyType.1.0.0](reference-data/MarkerPropertyType.1.0.0.md)
 * [MarkerType.1.0.0](reference-data/MarkerType.1.0.0.md)
@@ -303,9 +306,14 @@
 * [WellboreTrajectory.1.1.0](work-product-component/WellboreTrajectory.1.1.0.md)
 ## "work-product" Schemas
 * [WorkProduct.1.0.0](work-product/WorkProduct.1.0.0.md)
-## Supported File Formats
+# Other Reports
+### Supported File Formats
 * [Table of `work-product-component` types with supported bulk file formats](work-product-component/README.md)
-## Indexer Hints Summary
-* [Table of schemas with arrays of objects and hints for the indexer](IndexerHintsReport.md)
-## Changes compared to Community Mirror Site
+### Indexer Hints Summary
+* [Table of schemas with arrays of objects and hints for the indexer.](IndexerHintsReport.md)
+### Summary of Virtual Properties
+* [Table of schemas and their selected default map location priority and default name.](VirtualPropertiesReport.md)
+### Changes compared to Community Mirror Site
 * [Table of changes/additions of objects](ChangeReport.md)
+
+[Back to TOC](#TOC)

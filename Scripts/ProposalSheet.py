@@ -4,6 +4,7 @@ from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.ProposalConstants import ProposalConstants
 from Scripts.Logger import Logger
+from Scripts.VirtualProperties import VirtualProperties
 
 
 class ProposalSheet(object):
@@ -23,9 +24,9 @@ class ProposalSheet(object):
         self.entity_type = ''
         self.group_type = group_type
         self.headers_obj = dict()
-        self.header_obj_values = dict()
-        self.headers_prp = dict()
-        self.properties = list()
+        self.header_obj_values = {}
+        self.headers_prp = {}
+        self.properties = []
         self.__read_sheet_header_and_properties()
 
     def __read_sheet_header_and_properties(self):
@@ -72,11 +73,11 @@ class ProposalSheet(object):
         for row in self.sheet.iter_rows():
             row_no = row[0].row
             if row_no > ProposalConstants.HDR_PRP_ROW:
-                prp = dict()
+                prp = {}
                 for name, column in self.headers_prp.items():
                     value = self.__get_cell_value_cleaned(column, row_no)
                     self.__check_and_set_value(name, prp, value)
-                if len(prp) > 0 and ProposalConstants.HDR_PRP[0] in prp:
+                if prp and ProposalConstants.HDR_PRP[0] in prp:
                     self.__assert_ro_group_type_set(prp)
                     if self.__add_this_property(prp):
                         self.properties.append(prp)
@@ -91,16 +92,15 @@ class ProposalSheet(object):
 
     def __get_cell_value_cleaned(self, column, row_no):
         cell = self.sheet.cell(row_no, column)
-        value = cell.value
         # This only works for entire cell font settings: if cell.font.strike:
         #     value = 'strike: {}'.format(value)  # nobody reacts on this either
-        return value
+        return cell.value
 
     @staticmethod
     def __check_and_set_value(name, prp, value):
         if isinstance(value, str) and len(value) > 0:
-            prp[name] = value.strip()
-        elif isinstance(value, int) or isinstance(value, float):
+            prp[name] = value.strip().replace('_x000D_','\n')
+        elif isinstance(value, (int, float)):
             prp[name] = value
 
     @staticmethod
@@ -109,7 +109,7 @@ class ProposalSheet(object):
             prp[ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_GRP]] = 'n/a'
 
     def __assert_headers(self):
-        message = list()
+        message = []
         group_type = self.header_obj_values.get(ProposalConstants.HDR_OBJ[ProposalConstants.HDR_GROUP_TYPE], 'None')
         if group_type != Constants.NESTED and not self.__all_required_headers_present():
             message.append(
@@ -117,7 +117,7 @@ class ProposalSheet(object):
         if len(ProposalConstants.HDR_PRP) != len(self.headers_prp):
             message.append(
                 'Not all property headers found. Expected: {}'.format(', '.join(ProposalConstants.HDR_PRP)))
-        if len(message) == 0:
+        if not message:
             message = self.__assert_header_consistency(message)
             abort = False
         else:
@@ -166,3 +166,27 @@ class ProposalSheet(object):
                 'Unexpected group-type "{}", expected "nested" '
                 'because the sheet name does not contain a semantic version number.'.format(et))
         return message
+
+    @staticmethod
+    def read_entity_properties(sheet) -> VirtualProperties:
+        headers = []
+        value_dict = {}
+        col_lut = {}
+        for row in sheet.iter_rows():
+            if not headers:
+                for cell in row:
+                    headers.append(cell.value)
+                    col_lut[cell.column] = cell.value
+            else:
+                key = None
+
+                for cell in row:
+                    if not key:
+                        key = cell.value
+                        value_dict[key] = {}
+                    else:
+                        col = col_lut[cell.column]
+                        value_dict[key][col] = cell.value
+        vp = VirtualProperties({})
+        vp.set_headers_and_value_dict(headers, value_dict)
+        return vp

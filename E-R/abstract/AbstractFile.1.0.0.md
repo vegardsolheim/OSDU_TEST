@@ -36,12 +36,12 @@ The schema fragment representing single files
 
 # AbstractFile.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [File.CompressedVectorHeaders.1.0.0](../dataset/File.CompressedVectorHeaders.1.0.0.md) | allOf | one |
-| Included by | [File.Generic.1.0.0](../dataset/File.Generic.1.0.0.md) | allOf | one |
-| Included by | [File.GeoJSON.1.0.0](../dataset/File.GeoJSON.1.0.0.md) | allOf | one |
-| Included by | [File.WITSML.1.0.0](../dataset/File.WITSML.1.0.0.md) | allOf | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [File.CompressedVectorHeaders.1.0.0](../dataset/File.CompressedVectorHeaders.1.0.0.md) | allOf | one |  |
+| Included by | [File.Generic.1.0.0](../dataset/File.Generic.1.0.0.md) | allOf | one |  |
+| Included by | [File.GeoJSON.1.0.0](../dataset/File.GeoJSON.1.0.0.md) | allOf | one |  |
+| Included by | [File.WITSML.1.0.0](../dataset/File.WITSML.1.0.0.md) | allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

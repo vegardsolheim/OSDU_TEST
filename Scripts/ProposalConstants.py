@@ -42,4 +42,5 @@ class ProposalConstants(object):
     ACTION = HDR_PRP[HDR_PRP_ACT]
     PRIMITIVES = ['object', 'string', 'number', 'integer', 'boolean', 'const']
     VALIDATION_SHEET = 'Validation'
+    VIRTUAL_PROPERTIES_SHEET = 'VirtualPropertiesSpecification'
     PROPOSAL_TEMPLATE = Constants.PROPOSAL_TEMPLATE

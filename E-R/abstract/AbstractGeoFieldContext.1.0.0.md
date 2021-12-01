@@ -23,9 +23,9 @@ A single, typed field entity reference, which is 'abstracted' to AbstractGeoCont
 
 # AbstractGeoFieldContext.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [AbstractGeoContext.1.0.0](AbstractGeoContext.1.0.0.md) | oneOf | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [AbstractGeoContext.1.0.0](AbstractGeoContext.1.0.0.md) | oneOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

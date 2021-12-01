@@ -24,6 +24,10 @@
       {
         "id": "surrogate-key:wpc-1",
         "kind": "osdu:wks:work-product-component--WellLog:1.1.0",
+        "tags": {
+          "Searchkey": "time-depth curve",
+          "TimeDepthSource": "Checkshot"
+        },
         "meta": [
           {
             "kind": "Unit",
@@ -46,7 +50,7 @@
             "surrogate-key:file-1"
           ],
           "Name": "checkshot_resamp_15_0_19_SR.data.csv",
-          "Description": "Sampled and smoothed checkshots",
+          "Description": "Time Depth curve from resampled and smoothed checkshots",
           "WellboreID": "osdu:master-data--Wellbore:NPD-2105:",
           "WellLogTypeID": "osdu:reference-data--LogType:Raw:",
           "TopMeasuredDepth": 0.0,
@@ -70,11 +74,14 @@
               "CurveID": "OWT",
               "IsProcessed": true,
               "TopDepth": 0.0,
-              "BaseDepth": 2905.0,
-              "DepthUnit": "osdu:reference-data--UnitOfMeasure:m:",
-              "CurveUnit": "osdu:reference-data--UnitOfMeasure:ms:",
-              "Mnemonic": "OWT",
-              "LogCurveTypeID": "osdu:reference-data--LogCurveType:OWT:"
+              "BaseDepth": 3064.5,
+              "DepthUnit": "partition-id:reference-data--UnitOfMeasure:m:",
+              "CurveUnit": "partition-id:reference-data--UnitOfMeasure:ms:",
+              "Mnemonic": "OneWay",
+              "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:SeismicTimeSmoothed:",
+              "LogCurveMainFamilyID": "partition-id:reference-data--LogCurveMainFamily:TimeDepth:",
+              "LogCurveFamilyID": "partition-id:reference-data--LogCurveFamily:OneWayTime:",
+              "NumberOfColumns": 1
             }
           ],
           "ReferenceCurveID": "TVD",
