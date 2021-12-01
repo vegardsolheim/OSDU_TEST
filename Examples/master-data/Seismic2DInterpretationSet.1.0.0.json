@@ -50,6 +50,7 @@
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Authorized:",
     "NameAliases": [
       {
         "AliasName": "Example AliasName",

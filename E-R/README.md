@@ -189,6 +189,7 @@
 * [StandardsOrganisation.1.0.0](reference-data/StandardsOrganisation.1.0.0.md)
 * [StringClass.1.0.0](reference-data/StringClass.1.0.0.md)
 * [SurveyToolType.1.0.0](reference-data/SurveyToolType.1.0.0.md)
+* [TechnicalAssuranceType.1.0.0](reference-data/TechnicalAssuranceType.1.0.0.md)
 * [TectonicSettingType.1.0.0](reference-data/TectonicSettingType.1.0.0.md)
 * [TrajectoryStationPropertyType.1.0.0](reference-data/TrajectoryStationPropertyType.1.0.0.md)
 * [TubularAssemblyStatusType.1.0.0](reference-data/TubularAssemblyStatusType.1.0.0.md)

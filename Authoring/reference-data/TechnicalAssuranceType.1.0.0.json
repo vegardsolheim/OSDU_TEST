@@ -1,0 +1,31 @@
+{
+  "x-osdu-review-status": "Pending",
+  "x-osdu-governance-model": "OPEN",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/TechnicalAssuranceType.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TechnicalAssuranceType",
+  "description": "The purpose of TechnicalAssurance is to describe the quality lifecycle of a resource. When used, it is implied that a quality review process is being applied. The process may be internal or external to the data system. This lifecycle is more appropriate to work product components and allows users to differentiate similar objects.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {}
+    }
+  ]
+}
