@@ -4692,6 +4692,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:TechnicalAssuranceType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TechnicalAssuranceType",
+        "Description": "The purpose of TechnicalAssurance is to describe the quality lifecycle of a resource. When used, it is implied that a quality review process is being applied. The process may be internal or external to the data system. This lifecycle is more appropriate to work product components and allows users to differentiate similar objects.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TechnicalAssuranceType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:TectonicSettingType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -5489,14 +5526,14 @@
       },
       "data": {
         "Name": "WellboreTrajectoryType",
-        "Description": "Used to describe the type of wellbore trajectories.",
+        "Description": "The general path of a wellbore from surface to target or total depth in the vertical plane.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellboreTrajectoryType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
