@@ -177,7 +177,7 @@ class ReferenceValueTypeDependencies(object):
                             Constants.DEPENDENCIES + Constants.JSON)
         self.__dependencies = Constants.load_json(path)
         self.__merged_manifests = self.__dependencies.get('MergedManifests', {})
-        self.__ingestion_sequence = self.__dependencies.get('IngestionSequence', [])
+        self.__ingestion_sequence = self.__dependencies.get(Constants.INGESTION, [])
         self.__manifests_to_be_ordered = self.__dependencies.get(Constants.TO_ORDER, [])
         self.merged_manifests = {}
         for value in self.__merged_manifests.values():
@@ -413,13 +413,17 @@ class TypeCatalog(object):
                 kind_parts = data['SchemaKind'].split(':')[2:]  # strip osdu:wks
                 kind = ':'.join(kind_parts)
                 result[kind] = {Constants.SYS_KIND: kind, 'GovernanceModel': data.get('GovernanceModel', 'Missing')}
+                un_versioned_kind = ':'.join(kind.split(':')[:-1])
+                result[un_versioned_kind] = result[kind]
         return result
 
     def governance_model(self, kind: str) -> str:
         t = self.__types.get(kind)
         if t:
             return t.get('GovernanceModel', 'Missing')
-        return 'Missing'
+        un_versioned_kind = ':'.join(kind.split(':')[:-1])
+        t = self.__types.get(un_versioned_kind)
+        return 'Missing' if t is None else t.get('GovernanceModel', 'Missing')
 
 
 class WorkbookReader(object):
@@ -522,14 +526,17 @@ class IntegrityTest(object):
                     continue
                 print('...{}'.format(self.current_kind))
                 catalog = Constants.load_json(rp)
+                unique_ids = []
                 for member in catalog.get(Constants.REFERENCE_DATA, []):
                     mid = member.get(Constants.SYS_ID)
                     self.current_record_id = mid
                     if mid is None:
                         Logger.log_error_or_warning('Error: missing record id in {}'.format(rp))
                         continue
-                    elif mid not in self.known_ids:
-                        self.known_ids.append(mid)
+                    elif mid not in unique_ids:
+                        unique_ids.append(mid)
+                        if mid not in self.known_ids:
+                            self.known_ids.append(mid)
                     else:
                         Logger.log_error_or_warning('Error: duplicate record id {} in {}'.format(mid, rp))
                     self.__check_referential_integrity_dict(member)
@@ -844,15 +851,11 @@ class ManifestGenerator(object):
                 'Proposal {} Spelling [{}]: {}'.format(Constants.SPELL.context, record_id, ', '.join(errors)))
 
     @staticmethod
-    def __extract_array_elements(value) -> list:
-        if isinstance(value, str) and value.startswith('[') and value.endswith(']'):  # typed json serialized array
+    def __extract_array_elements(value: str) -> list:
+        if value.startswith('[') and value.endswith(']'):  # typed json serialized array
             return json.loads(value)
-        elif isinstance(value, str):
-            return value.split(Constants.ARRAY_LIST_SEPARATOR)
-        elif isinstance(value, list):
-            return value
         else:
-            return [value]
+            return value.split(Constants.ARRAY_LIST_SEPARATOR)
 
     @staticmethod
     def __create_manifest_record(entity: str, identity: str, data: dict, path: str, sha: str) -> dict:
@@ -1108,9 +1111,10 @@ class ManifestGenerator(object):
         look_up = {}
         for i, key in enumerate(self.dependencies.ingestion_sequence()):
             kind = self.scanner.json_manifests.file_name_to_kind(key)
-            fn = self.scanner.json_manifests.all.get(key, 'Missing')
-            result.append({Constants.SYS_KIND: kind, 'Key': key, 'FileName': fn})
-            look_up[key] = i
+            fn = self.scanner.json_manifests.all.get(key)
+            if fn:
+                result.append({Constants.SYS_KIND: kind, 'Key': key, 'FileName': fn})
+                look_up[key] = i
         Constants.save_json(self.ingestion_seq_path, result)
         return look_up
 
