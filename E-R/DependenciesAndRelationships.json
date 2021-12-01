@@ -2313,6 +2313,43 @@
       }
     ]
   },
+  "ChronoStratigraphy.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ChronoStratigraphy",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicColumnRankUnitTypeID",
+        "targetEntity": "StratigraphicColumnRankUnitType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ParentIDs[]",
+        "targetEntity": "ChronoStratigraphy",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "CollectionPurpose.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -8117,6 +8154,59 @@
       }
     ],
     "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "StratigraphicColumnRankUnitType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "StratigraphicColumnRankUnitType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicRoleTypeID",
+        "targetEntity": "StratigraphicRoleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "StratigraphicRoleType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "StratigraphicRoleType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--StratigraphicRoleType:1.0.0",
     "relations": [
       {
         "cardinality": "1",

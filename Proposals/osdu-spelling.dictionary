@@ -31,6 +31,7 @@ cdpx
 checkshot
 checkshots
 checksum
+chron
 chronostratigraphic
 cmp
 cmpx
@@ -98,6 +99,7 @@ freetext
 g
 geobodies
 geobody
+geochronologic
 geochronological
 geoco
 geodetic
@@ -120,6 +122,7 @@ hti
 https
 iana
 iaxis
+ics
 ijk
 incompliant
 increment
@@ -135,6 +138,7 @@ interpolated
 iogp
 iscwsa
 iso19111
+isochronous
 j
 jaxis
 jcgm
@@ -231,6 +235,7 @@ resqml
 rev2
 rms
 rop
+rrggbb
 rs
 rulebase
 ruleset
