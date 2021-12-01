@@ -165,8 +165,6 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "Name": "SRD at MSL",
-    "Description": "The seismic reference datum at Mean Sea Level.",
     "Height": 0.0,
     "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS.EPSG.5714:",
     "EffectiveDateTime": "2020-02-13T09:13:15.55Z",

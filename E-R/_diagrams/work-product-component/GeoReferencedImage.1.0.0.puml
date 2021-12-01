@@ -114,27 +114,14 @@ class "GeoReferencedImage" <<work-product-component>>
    abstract class "AbstractFeatureCollection" <<abstract>>
    "AbstractBinGrid" *-- "*" "AbstractCoordinates" : "ABCDBinGridLocalCoordinates[]"
    "AbstractBinGrid" *-- "1" "AbstractSpatialLocation" : "ABCDBinGridSpatialLocation"
-   abstract class "AbstractSeismicReferenceDatum" <<abstract>>
-   "AbstractSeismicReferenceDatum" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
-   "GeoReferencedImage" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "GeoReferencedImage" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "SeismicBinGrid" <<work-product-component>>
-   "GeoReferencedImage" --> "1" "SeismicBinGrid" : "BinGridID"
-   "SeismicBinGrid" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "SeismicBinGrid" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   "SeismicBinGrid" *-- "1" "AbstractBinGrid" : "allOf"
-   "GeoReferencedImage" *-- "1" "AbstractBinGrid" : "BinGrid"
-   "GeoReferencedImage" *-- "1" "AbstractSeismicReferenceDatum" : "EmbeddedReferenceLevel"
-   class "ReferenceLevel" <<master-data>>
-   "GeoReferencedImage" --> "1" "ReferenceLevel" : "SharedReferenceLevelID"
-   "ReferenceLevel" *-- "1" "AbstractMaster" : "allOf"
-   "ReferenceLevel" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
+   abstract class "AbstractReferenceLevel" <<abstract>>
+   "AbstractReferenceLevel" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    class "VerticalMeasurementPath" <<reference-data>>
-   "ReferenceLevel" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
+   "AbstractReferenceLevel" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
    class "VerticalMeasurementSource" <<reference-data>>
-   "ReferenceLevel" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
+   "AbstractReferenceLevel" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
    class "WellboreTrajectory" <<work-product-component>>
-   "ReferenceLevel" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+   "AbstractReferenceLevel" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
    "WellboreTrajectory" *-- "1" "AbstractWPCGroupType" : "allOf"
    "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
@@ -185,6 +172,19 @@ class "GeoReferencedImage" <<work-product-component>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   "GeoReferencedImage" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "GeoReferencedImage" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "SeismicBinGrid" <<work-product-component>>
+   "GeoReferencedImage" --> "1" "SeismicBinGrid" : "SharedBinGridID"
+   "SeismicBinGrid" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "SeismicBinGrid" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "SeismicBinGrid" *-- "1" "AbstractBinGrid" : "allOf"
+   "GeoReferencedImage" *-- "1" "AbstractBinGrid" : "EmbeddedBinGrid"
+   "GeoReferencedImage" *-- "1" "AbstractReferenceLevel" : "EmbeddedReferenceLevel"
+   class "ReferenceLevel" <<master-data>>
+   "GeoReferencedImage" --> "1" "ReferenceLevel" : "SharedReferenceLevelID"
+   "ReferenceLevel" *-- "1" "AbstractMaster" : "allOf"
+   "ReferenceLevel" *-- "1" "AbstractReferenceLevel" : "allOf"
    class "master-data/AnyObject" <<master-data>>
    "GeoReferencedImage" --> "1" "master-data/AnyObject" : "AssociatedObjectID"
    class "reference-data/AnyObject" <<reference-data>>

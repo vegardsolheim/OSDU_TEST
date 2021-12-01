@@ -36,7 +36,8 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "EmbeddedReferenceLevel.SeismicDatumOffset",
+        "EmbeddedReferenceLevel.Height",
+        "EmbeddedReferenceLevel.VerticalUncertainty",
         "VerticalLevel"
       ]
     },
@@ -275,9 +276,9 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "SourceBinGridID": "Example Source BinGridID",
-    "BinGridID": "namespace:work-product-component--SeismicBinGrid:SeismicBinGrid-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "BinGrid": {
+    "SourceBinGridExternalID": "Example Source Bin Grid External ID",
+    "SharedBinGridID": "namespace:work-product-component--SeismicBinGrid:SeismicBinGrid-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "EmbeddedBinGrid": {
       "BinGridName": "Example BinGridName",
       "BinGridTypeID": "namespace:reference-data--SeismicBinGridType:Proc:",
       "SourceBinGridID": 2,
@@ -392,12 +393,16 @@
       "P6BinNodeIncrementOnJaxis": 2
     },
     "EmbeddedReferenceLevel": {
-      "SeismicDatumName": "Example Name",
-      "SeismicDatumDescription": "Example Description",
-      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
-      "SeismicDatumOffset": 12345.6,
-      "SeismicReplacementVelocity": 12345.6,
-      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:"
+      "Height": 0.0,
+      "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS.EPSG.5714:",
+      "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+      "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:SRD:",
+      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+      "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+      "VerticalUncertainty": 0.3,
+      "SeismicReplacementVelocity": 1480.0
     },
     "SharedReferenceLevelID": "namespace:master-data--ReferenceLevel:SomeUniqueReferenceLevelID:",
     "AssociatedObjectID": "namespace:work-product--AnyWorkProduct:AnyWorkProduct-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",

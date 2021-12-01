@@ -102,15 +102,15 @@
         {
           "type": "object",
           "properties": {
-            "SourceBinGridID": {
+            "SourceBinGridExternalID": {
               "type": "string",
-              "title": "Source BinGridID",
-              "description": "Identifier of the source bin grid as stored in a corporate database/application. This may be an integer in some systems or may be a string (e.g., the survey name if sourced from an application that does not use numbers)."
+              "title": "Source Bin Grid External ID",
+              "description": "External identifier of the source bin grid as stored in a corporate database/application. This may be an integer in some systems or may be a string (e.g., the survey name if sourced from an application that does not use numbers)."
             },
-            "BinGridID": {
+            "SharedBinGridID": {
               "type": "string",
-              "title": "Bin Grid ID",
-              "description": "For 3D only. Identifies the bin grid associated with the image file.",
+              "title": "Shared Bin Grid ID",
+              "description": "Identifies the bin grid associated with the image file, typically derived from seismic.",
               "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicBinGrid:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -119,13 +119,13 @@
                 }
               ]
             },
-            "BinGrid": {
+            "EmbeddedBinGrid": {
               "$ref": "../abstract/AbstractBinGrid.1.0.0.json",
-              "title": "Bin Grid",
+              "title": "Embedded Bin Grid",
               "description": "The embedded bin grid definition describing the mapping from pixel coordinate system to DataCRS ('world coordinates'). BinGrid member properties are only populated if BinGridID is absent. A populated BinGridID overrides any embedded BinGrid values."
             },
             "EmbeddedReferenceLevel": {
-              "$ref": "../abstract/AbstractSeismicReferenceDatum.1.0.0.json",
+              "$ref": "../abstract/AbstractReferenceLevel.1.0.0.json",
               "title": "Embedded Reference Level",
               "description": "The explicit Vertical or Seismic Reference Datum for image file. Either EmbeddedVerticalReference or SharedVerticalReference must be populated if VerticalLevel is populated."
             },
@@ -177,7 +177,7 @@
             "VerticalLevel": {
               "type": "number",
               "title": "Vertical Level",
-              "description": "The vertical position of this GeoReferencedImage. The axis direction is given by the data.VerticalReferenceDatum.VerticalCRSID. Seismic travel times are always downwards positive. Only present if a vertical stacking of images is required, usually absent.",
+              "description": "The vertical position of this GeoReferencedImage. The axis direction is given by the data.{Embedded|Shared}ReferenceLevel{ID} dataVerticalCoordinateReferenceSystemID. Seismic travel times are always downwards positive. Only present if a vertical stacking of images is required, usually absent.",
               "x-osdu-frame-of-reference": "UOM:length"
             }
           },

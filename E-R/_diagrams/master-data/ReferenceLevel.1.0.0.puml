@@ -98,14 +98,14 @@ class "ReferenceLevel" <<master-data>>
    abstract class "AbstractSpatialLocation" <<abstract>>
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
    abstract class "AbstractFeatureCollection" <<abstract>>
-   "ReferenceLevel" *-- "1" "AbstractMaster" : "allOf"
-   "ReferenceLevel" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
+   abstract class "AbstractReferenceLevel" <<abstract>>
+   "AbstractReferenceLevel" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    class "VerticalMeasurementPath" <<reference-data>>
-   "ReferenceLevel" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
+   "AbstractReferenceLevel" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
    class "VerticalMeasurementSource" <<reference-data>>
-   "ReferenceLevel" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
+   "AbstractReferenceLevel" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
    class "WellboreTrajectory" <<work-product-component>>
-   "ReferenceLevel" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+   "AbstractReferenceLevel" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
    abstract class "AbstractWPCGroupType" <<abstract>>
    "WellboreTrajectory" *-- "1" "AbstractWPCGroupType" : "allOf"
    class "dataset/AnyObject" <<dataset>>
@@ -168,6 +168,8 @@ class "ReferenceLevel" <<master-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   "ReferenceLevel" *-- "1" "AbstractMaster" : "allOf"
+   "ReferenceLevel" *-- "1" "AbstractReferenceLevel" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>
