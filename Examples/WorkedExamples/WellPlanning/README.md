@@ -38,7 +38,9 @@ All depths in OSDU need to be expressed relative to a Zero Depth Point (ZDP). Al
 recorded with respect to the Vertical Reference associated with the WellPlanningWellbore with the type of "Planned ZDP".
 For example there are 2 depths in a HoleSection (MeasuredDepthTop and MeasuredDepthBase). To identify the ZDP value
 associated with these depths you need to navigate to the side-car WellPlanningWellbore via Wellbore to find the VerticalMeasurement
-with a type of "Planned ZDP'.
+with a type of "Planned ZDP".
+
+![Navigation to Depth Reference](Illustrations/NavigationToDepthReference.png)
 
 ## WellActivityProgram
 
