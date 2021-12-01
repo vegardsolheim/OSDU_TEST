@@ -29,11 +29,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Flat-shaped rocks",
         "Code": "Sheet",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2",
-        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 08041f89."
       }
     },
     {
@@ -64,11 +65,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Sheet of rock that is formed in a fracture of a pre-existing rock body.",
         "Code": "Dyke",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2",
-        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 08041f89."
       }
     },
     {
@@ -99,11 +101,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Curved rock formation or structure",
         "Code": "Dome",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2",
-        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 08041f89."
       }
     },
     {
@@ -134,11 +137,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Naturally occurring rock whose shape, as its name implies, resembles a mushroom",
         "Code": "Mushroom",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2",
-        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 08041f89."
       }
     },
     {
@@ -169,11 +173,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "A linear, commonly concave-based depression through which water and sediment flow and into which sediment can be deposited in distinctive, often elongated bodies",
         "Code": "Channel",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2",
-        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 08041f89."
       }
     },
     {
@@ -204,11 +209,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Fan-shaped area at the mouth, or lower end, of a river, formed by eroded material that has been carried downstream and dropped in quantities that can not be carried off by tides or currents.",
         "Code": "Delta",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2",
-        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 08041f89."
       }
     },
     {
@@ -239,11 +245,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Landform composed of wind- or water-driven sand. It typically takes the form of a mound, ridge, or hill",
         "Code": "Dune",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2",
-        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 08041f89."
       }
     },
     {
@@ -274,11 +281,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Triangle-shaped deposit of gravel, sand, and even smaller pieces of sediment, such as silt",
         "Code": "Fan",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2",
-        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 08041f89."
       }
     },
     {
@@ -309,11 +317,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Ridge or shoal of rock, coral or similar relatively stable material, lying beneath the surface of a natural body of water",
         "Code": "Reef",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2",
-        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 08041f89."
       }
     },
     {
@@ -344,11 +353,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
+        "Description": "Prism-shaped mass of sediments and rock fragments which has accumulated where a downgoing oceanic plate meets an overriding plate at a subduction zone",
         "Code": "Wedge",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2",
-        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA b679877f."
+        "Source": "Workbook Authoring/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 08041f89."
       }
     }
   ]
