@@ -16,20 +16,20 @@ Common properties for entities describing an opinion of a volume-based geologic 
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|LithologyTypeID &rarr; [LithologyType](../reference-data/LithologyType.1.0.0.md)| |string|optional|Lithology Type ID|The relationship to a LithologyType, corresponding to Energistics GeologicUnitComposition.|<code>^[\w\-\.]+:reference-data\-\-LithologyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LithologyType](../reference-data/LithologyType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|LithologyTypeID &rarr; [LithologyType](../reference-data/LithologyType.1.0.0.md)| |string|optional|Lithology Type ID|The relationship to a LithologyType, corresponding to Energistics GeologicUnitComposition.|<code>^[\w\-\.]+:reference-data\-\-LithologyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LithologyType](../reference-data/LithologyType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |IsIntrusive| |boolean|optional|Is Intrusive Flag|Corresponding to Energistics GeologicUnitMaterialEmplacement 'intrusive' and 'non-intrusive'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|GeologicUnitShapeTypeID &rarr; [GeologicUnitShapeType](../reference-data/GeologicUnitShapeType.1.0.0.md)| |string|optional|Geologic Unit Shape Type ID|The relationship to a GeologicUnitShapeType like sheet, dyke, dome, mushroom, channel and more.|<code>^[\w\-\.]+:reference-data\-\-GeologicUnitShapeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeologicUnitShapeType](../reference-data/GeologicUnitShapeType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|GeologicUnitShapeTypeID &rarr; [GeologicUnitShapeType](../reference-data/GeologicUnitShapeType.1.0.0.md)| |string|optional|Geologic Unit Shape Type ID|The relationship to a GeologicUnitShapeType like sheet, dyke, dome, mushroom, channel and more.|<code>^[\w\-\.]+:reference-data\-\-GeologicUnitShapeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeologicUnitShapeType](../reference-data/GeologicUnitShapeType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
 # AbstractGeologicUnitInterpretation.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [GeobodyInterpretation.1.0.0](../work-product-component/GeobodyInterpretation.1.0.0.md) | allOf | one |
-| Included by | [RockFluidUnitInterpretation.1.0.0](../work-product-component/RockFluidUnitInterpretation.1.0.0.md) | allOf | one |
-| Included by | [StratigraphicUnitInterpretation.1.0.0](../work-product-component/StratigraphicUnitInterpretation.1.0.0.md) | allOf | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [GeobodyInterpretation.1.0.0](../work-product-component/GeobodyInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [RockFluidUnitInterpretation.1.0.0](../work-product-component/RockFluidUnitInterpretation.1.0.0.md) | allOf | one |  |
+| Included by | [StratigraphicUnitInterpretation.1.0.0](../work-product-component/StratigraphicUnitInterpretation.1.0.0.md) | allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

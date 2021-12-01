@@ -32,10 +32,10 @@ The group of elements which all colum layer grids (ijk or unstructured) contain
 
 # AbstractColumnLayerGridPatch.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [AbstractIjkGridPatch.1.0.0](AbstractIjkGridPatch.1.0.0.md) | allOf | one |
-| Included by | [AbstractUnstructuredColumnLayerGridPatch.1.0.0](AbstractUnstructuredColumnLayerGridPatch.1.0.0.md) | allOf | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [AbstractIjkGridPatch.1.0.0](AbstractIjkGridPatch.1.0.0.md) | allOf | one |  |
+| Included by | [AbstractUnstructuredColumnLayerGridPatch.1.0.0](AbstractUnstructuredColumnLayerGridPatch.1.0.0.md) | allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

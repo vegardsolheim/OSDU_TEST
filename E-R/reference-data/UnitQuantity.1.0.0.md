@@ -220,6 +220,7 @@ A single unit quantity class representing a superclass of mutually comparable qu
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferencePropertyType.1.0.0](../abstract/AbstractReferencePropertyType.1.0.0.md) | UnitQuantityID | one |  |
+| Referred to by | [AbstractReferencePropertyType.1.1.0](../abstract/AbstractReferencePropertyType.1.1.0.md) | UnitQuantityID | one |  |
 | Referred to by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | Parameters[].UnitQuantityID | many (as array) |  |
 | Referred to by | [LogCurveFamily.1.1.0](LogCurveFamily.1.1.0.md) | UnitQuantityID | one |  |
 | Referred to by | [LogCurveType.1.1.0](LogCurveType.1.1.0.md) | UnitQuantityID | one |  |
