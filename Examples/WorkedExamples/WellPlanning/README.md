@@ -13,10 +13,11 @@ Once transferred to OSDU it is stored as a series of objects as described below.
 
 ## Depths in the Well Planning DDMS
 
-All depths in OSDU need to be expressed relative to a Zero Depth Point (ZDP). All depths stored in the Well Planning DDMS are
-recorded with respect to the Vertical Reference associated with the WellPlanningWellbore with the type of "Planned ZDP".
-For example there are 2 depths in a HoleSection (MeasuredDepthTop and MeasuredDepthBase). To identify the ZDP value
-associated with these depths you need to navigate to the side-car WellPlanningWellbore via Wellbore to find the VerticalMeasurement.
+All depths in OSDU need to be expressed relative to a Zero Depth Point (ZDP). All depths stored in the Well Planning
+DDMS are recorded with respect to the Vertical Reference associated with the WellPlanningWellbore with the type of "
+Planned ZDP". For example there are 2 depths in a HoleSection (MeasuredDepthTop and MeasuredDepthBase). To identify the
+ZDP value associated with these depths you need to navigate to the side-car WellPlanningWellbore via Wellbore to find
+the VerticalMeasurement.
 
 ![Navigation to Depth Reference](Illustrations/NavigationToDepthReference.png)
 
@@ -28,8 +29,8 @@ details on the multiple phases in this WellActivityProgram. At the Phase level t
 to accomplish the objective of this phase. In addition, you also have links to the objects that hold the information on
 the planned BHA Runs, Planned Lithology you intend to drill through, any Cementjobs planned, the fluid plan for the
 program, any evaluation tests planned and any WellBarrierEvaluation tests that are planned as part of this
-ActivityProgram. In the worked example you can see here (**insert URL**) this WellActivityProgram has all the activities
-consolidated into 1 phase which has 4 BHARuns planned.
+ActivityProgram. In the worked example you can see [here](./master-data/WellActivityProgram.json) this
+WellActivityProgram has all the activities consolidated into 1 phase which has 4 BHARuns planned.
 
 ## ActivityPlan
 
@@ -40,7 +41,7 @@ lists all the activities in this phase and the order in which they should be per
 ## HoleSection
 
 HoleSection is a constant diameter section of the wellbore. In the worked example there are 3 HoleSections one of which
-can be seen [here](./master-data/HoleSection1.json)
+can be seen [here](./master-data/HoleSection1.json).
 
 ## BHARun
 
@@ -62,41 +63,43 @@ used to denote which fluids are used at which depths. This level also includes a
 fluids are to be used on. It also includes a link to the tubular that is installed in the hole section. Each Fluid
 Interval has a Fluid System associated with it which in turn has a series of sub objects to contain the properties of
 the fluid in the fluid system as well as the BarrelFormulation of the fluids. A worked example of this object can be
-found here (**Insert URL**)
+found [here](./master-data/FluidsProgram1.json).
 
 ## GeometricTargetSet
 
 This object contains all the geometric targets that the planned well trajectory is designed to pass through. In the
 worked example 3 targets that have been identified for this plan are in the GeometricTargetSet and the worked example
-can be found [here](./master-data/GeometricTargetSet.json)
+can be found [here](./master-data/GeometricTargetSet.json).
 
 ## Rig
 
 The Rig object holds the information on the rig that performed the operation on the Well. In this example all the work
-has been performed by one rig and the rig object can be found [here](./master-data/Rig.json)
+has been performed by one rig and the rig object can be found [here](./master-data/Rig.json).
 
 ## Risk
 
 This object contains the risk or nonproductive time events that may be encountered while drilling this wellbore.
 Information that are stored about a Risk are the start and end depths of the risk, it’s cause, consequences and
-mitigation of that risk along with the severity and probability of that risk occurring. (**Insert URL**)
+mitigation of that risk along with the severity and probability of that risk occurring. An example Risk record can be
+found [here](./master-data/Risk.json).
 
 ## SurveyProgram
 
 The SurveyProgram object contains the SurveySections for this job. In this example there are 3 survey sections which
 correspond to the 3 hole sections that form the objective of this drilling program. The information for these survey
 sections, Start and End depths, Survey Company, Tool Type etc. can be seen at this example can be
-found [here](./master-data/SurveyProgram.json)
+found [here](./master-data/SurveyProgram.json).
 
 ## WellboreArchitecture
 
 This is a high-level object that ties the planned HoleSections and InstalledTubulars installed in a wellbore in a single
-place. The example WellboreArchitecture file can be found [here](./master-data/WellboreArchitecture.json)
+place. An example WellboreArchitecture file can be found [here](./master-data/WellboreArchitecture.json).
 
 ## WellboreMarkerSet
 
 This object contains the markers that are of interest to the planned well path. In the worked example there are a total
-of 12 markers defined which appear in the WellboreMarkerSet (**insert URL**)
+of 12 markers defined which appear in the WellboreMarkerSet. An example WellboreMarkerSet can be
+found [here](./master-data/WellboreMarkerSet.json).
 
 # SideCar objects
 
@@ -112,14 +115,14 @@ such the API that accompanies this donation does just that.
 
 This object contains the WellPlanning specific information for a Well. In this case it is the additional data for the
 Well (Geopolitical information and operator information) that is not available from the core OSDU Well object. The
-worked example of this class can be found here (**Insert URL**)
+worked example of this class can be found [here](./master-data/WellPlanningWell.json).
 
 ## WellPlanningWellbore
 
 This object contains the WellPlanning specific information for a Wellbore. In this case it is the additional data for
 the Wellbore that is not available from the core OSDU Well object. This includes links to the Definitive Trajectory,
 SurveyProgram, Targets, WellboreGeometry and the PPFGDataset for the job. The worked example of this class can be found
-here (**Insert URL**)
+here [here](./master-data/WellPlanningWellbore.json).
 
 
 
