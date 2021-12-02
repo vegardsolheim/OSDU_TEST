@@ -268,10 +268,10 @@
     ],
     "SubmitterName": "Example SubmitterName",
     "BusinessActivities": [
-      "Example Business Activity"
+      "Example BusinessActivities"
     ],
     "AuthorIDs": [
-      "Example Author ID"
+      "Example AuthorIDs"
     ],
     "LineageAssertions": [
       {
@@ -287,7 +287,7 @@
       "CoreSampleID": "namespace:master-data--RockSample:SomeUniqueRockSampleID:",
       "CoreIntervalID": "namespace:master-data--CoreInterval:SomeUniqueCoreIntervalID:",
       "CoreAnalysisTypeID": "namespace:reference-data--CoreAnalysisType:Petrophysics:",
-      "DateOfCollection": "Example DateOfCollection",
+      "DateOfCollection": "2020-02-13",
       "SampleType": "namespace:reference-data--CoreSampleType:Barrel:",
       "TypeOfPlug": "namespace:reference-data--CorePlugType:RSWC:",
       "Orientation": "Example Orientation",

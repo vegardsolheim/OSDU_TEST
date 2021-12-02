@@ -9,6 +9,7 @@ An auto-generated placeholder schema representing work-product group-type record
 * Link to &rarr; [Authoring Schema GenericWorkProduct.1.0.0.json](../../Authoring/manifest/GenericWorkProduct.1.0.0.json)
 * Link to &rarr; [Generated Schema GenericWorkProduct.1.0.0.json](../../Generated/manifest/GenericWorkProduct.1.0.0.json)
 * Link to &rarr; [Example Record GenericWorkProduct.1.0.0.json](../../Examples/manifest/GenericWorkProduct.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Core and Rock Sample Analysis](../../Examples/WorkedExamples/CoreAnalysis/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

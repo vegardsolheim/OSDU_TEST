@@ -58,7 +58,7 @@ A RockSampleAnalysisMethod classification, such as 'Amott', 'Klinkenberg', etc.
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
-|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -97,37 +97,38 @@ A RockSampleAnalysisMethod classification, such as 'Amott', 'Klinkenberg', etc.
 
 * Status: Authoring
 * Governance: OPEN
+* The table below shows all 27 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--RockSampleAnalysisMethodType:`|Name|NameAlias[].AliasName|ID|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|`id` with prefix `namespace:reference-data--RockSampleAnalysisMethodType:`|Code|Name|NameAlias[].AliasName|ID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|AIR|Air|AIR|AIR|Method used for measurement of Permeability|AIR|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|AMOTT|Amott|AMOTT|AMOTT|Method used for measurement of Wettability|AMOTT|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|BOYLE|Boyles Law|BOYLE|BOYLE|Method used for measurement of Grain Density|BOYLE|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|BRINE|Brine Saturation|BRINE|BRINE|Method used for measurement of Porosity|BRINE|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|BUOYANC|Buoyancy|BUOYANC|BUOYANC|Method used for measurement of Grain Density|BUOYANC|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|CENTRIF|Centrifuge|CENTRIF|CENTRIF|Method used for measurement of Capillary Pressure|CENTRIF|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|CONTIN|Continuous Injection|CONTIN|CONTIN|Method used for measurement of Resistivity Index and Saturation Exponent|CONTIN|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|DEAN|Dean Stark|DEAN |DEAN |Method used for measurement of Water Saturation|DEAN |Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|HELIUM|Helium Injection|HELIUM|HELIUM|Method used for measurement of Porosity|HELIUM|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|HI_PRESS|High-pressure|HI_PRESS|HI_PRESS|Method used for measurement of Capillary Pressure|HI_PRESS|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|HYDROS|Hydrostatic|HYDROS|HYDROS|Method used for measurement of Formation Resisitvity Factor, Cementation Exponent, and Compressibility|HYDROS|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|KLINK|Klinkenberg|KLINK|KLINK|Method used for measurement of Permeability|KLINK|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|LPSA|LPSA|LPSA|LPSA|Method used for measurement of Grain -size Analysis.  Laser Particle Size Analysis|LPSA|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|MEMBRANE|Membrane Potential|MEMBRANE|MEMBRANE|Method used for measurement of Qv (Electrical Potential)|MEMBRANE|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|MULTI_SAL|Multiple Salinity|MULTI_SAL|MULTI_SAL|Method used for measurement of Qv (Electrical Potential)|MULTI_SAL|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|PENDANT|Pendant Drop|PENDANT|PENDANT|Method used for measurement of Interfacial Tension|PENDANT|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|POR_PLATE|Porous Plate|POR_PLATE|POR_PLATE|Method used for measurement of  Capillary Pressure|POR_PLATE|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|PRES_EQUIL|Pressure equilibrium|PRES_EQUIL|PRES_EQUIL|Method used for measurement of Capillary Pressure, Resistivity Index, and Saturation Exponent|PRES_EQUIL|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|PROBE|Probe|PROBE|PROBE|Method used for measurement of  Permeability|PROBE|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|RETORT|Retort|RETORT|RETORT|Method used for measurement of Water Saturation|RETORT|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|SIEVE|Sieve Analysis|SIEVE|SIEVE|Method used for measurement of  Grain-size Analysis|SIEVE|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|STEAD_STATE|Relative - Steady state|STEAD_STATE|STEAD_STATE|Method used for measurement of Permeability|STEAD_STATE|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|TITRATION|Titration|TITRATION|TITRATION|Method used for measurement of  Cation Exchange Capacity|TITRATION|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|TRIAXIAL|Triaxial|TRIAXIAL|TRIAXIAL|Method used for measurement of  Compressibility|TRIAXIAL|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|UNIAXIAL|Uniaxial|UNIAXIAL|UNIAXIAL|Method used for measurement of Compressibility|UNIAXIAL|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|UNST_STATE|Relative - Unsteady state|UNST_STATE|UNST_STATE|Method used for measurement of Permeability|UNST_STATE|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
-|USBM|USBM|USBM|USBM|Method used for measurement of Wettability. United states Bureau of Mines|USBM|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|AIR|AIR|Air|AIR|AIR|Method used for measurement of Permeability|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|AMOTT|AMOTT|Amott|AMOTT|AMOTT|Method used for measurement of Wettability|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|BOYLE|BOYLE|Boyles Law|BOYLE|BOYLE|Method used for measurement of Grain Density|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|BRINE|BRINE|Brine Saturation|BRINE|BRINE|Method used for measurement of Porosity|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|BUOYANC|BUOYANC|Buoyancy|BUOYANC|BUOYANC|Method used for measurement of Grain Density|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|CENTRIF|CENTRIF|Centrifuge|CENTRIF|CENTRIF|Method used for measurement of Capillary Pressure|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|CONTIN|CONTIN|Continuous Injection|CONTIN|CONTIN|Method used for measurement of Resistivity Index and Saturation Exponent|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|DEAN|DEAN |Dean Stark|DEAN |DEAN |Method used for measurement of Water Saturation|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|HELIUM|HELIUM|Helium Injection|HELIUM|HELIUM|Method used for measurement of Porosity|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|HI_PRESS|HI_PRESS|High-pressure|HI_PRESS|HI_PRESS|Method used for measurement of Capillary Pressure|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|HYDROS|HYDROS|Hydrostatic|HYDROS|HYDROS|Method used for measurement of Formation Resisitvity Factor, Cementation Exponent, and Compressibility|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|KLINK|KLINK|Klinkenberg|KLINK|KLINK|Method used for measurement of Permeability|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|LPSA|LPSA|LPSA|LPSA|LPSA|Method used for measurement of Grain -size Analysis.  Laser Particle Size Analysis|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|MEMBRANE|MEMBRANE|Membrane Potential|MEMBRANE|MEMBRANE|Method used for measurement of Qv (Electrical Potential)|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|MULTI_SAL|MULTI_SAL|Multiple Salinity|MULTI_SAL|MULTI_SAL|Method used for measurement of Qv (Electrical Potential)|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|PENDANT|PENDANT|Pendant Drop|PENDANT|PENDANT|Method used for measurement of Interfacial Tension|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|POR_PLATE|POR_PLATE|Porous Plate|POR_PLATE|POR_PLATE|Method used for measurement of  Capillary Pressure|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|PRES_EQUIL|PRES_EQUIL|Pressure equilibrium|PRES_EQUIL|PRES_EQUIL|Method used for measurement of Capillary Pressure, Resistivity Index, and Saturation Exponent|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|PROBE|PROBE|Probe|PROBE|PROBE|Method used for measurement of  Permeability|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|RETORT|RETORT|Retort|RETORT|RETORT|Method used for measurement of Water Saturation|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|SIEVE|SIEVE|Sieve Analysis|SIEVE|SIEVE|Method used for measurement of  Grain-size Analysis|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|STEAD_STATE|STEAD_STATE|Relative - Steady state|STEAD_STATE|STEAD_STATE|Method used for measurement of Permeability|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|TITRATION|TITRATION|Titration|TITRATION|TITRATION|Method used for measurement of  Cation Exchange Capacity|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|TRIAXIAL|TRIAXIAL|Triaxial|TRIAXIAL|TRIAXIAL|Method used for measurement of  Compressibility|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|UNIAXIAL|UNIAXIAL|Uniaxial|UNIAXIAL|UNIAXIAL|Method used for measurement of Compressibility|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|UNST_STATE|UNST_STATE|Relative - Unsteady state|UNST_STATE|UNST_STATE|Method used for measurement of Permeability|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
+|USBM|USBM|USBM|USBM|USBM|Method used for measurement of Wettability. United states Bureau of Mines|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx; commit SHA 3ab762fa.|
 
 
  
@@ -136,10 +137,10 @@ A RockSampleAnalysisMethod classification, such as 'Amott', 'Klinkenberg', etc.
 
 # RockSampleAnalysisMethodType.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
-| Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | Analyses[].AnalysisMethodTypeID | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | Analyses[].AnalysisMethodTypeID | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -187,6 +187,7 @@ class "Core" <<master-data>>
    "WellLog" --> "*" "LogCurveMainFamily" : "Curves[].LogCurveMainFamilyID"
    class "LogCurveFamily" <<reference-data>>
    "WellLog" --> "*" "LogCurveFamily" : "Curves[].LogCurveFamilyID"
+   "LogCurveFamily" --> "1" "UnitQuantity" : "UnitQuantityID"
    "WellLog" --> "1" "Organisation" : "CompanyID"
    "WellLog" *-- "1" "AbstractFacilityVerticalMeasurement" : "SeismicReferenceElevation"
 }

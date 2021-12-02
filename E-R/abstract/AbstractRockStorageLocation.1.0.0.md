@@ -26,10 +26,10 @@ A record about the rock sample storage location, where (facility), by whom (orga
 
 # AbstractRockStorageLocation.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [Core.1.0.0](../master-data/Core.1.0.0.md) | CoreStorageLocations[] | many (as array) |
-| Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | SampleStorageLocations[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [Core.1.0.0](../master-data/Core.1.0.0.md) | CoreStorageLocations[] | many (as array) |  |
+| Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | SampleStorageLocations[] | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

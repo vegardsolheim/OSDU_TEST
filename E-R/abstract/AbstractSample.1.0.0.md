@@ -69,9 +69,9 @@ The sample table is used to store the physical properties and the most primary i
 
 # AbstractSample.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [FluidSample.1.0.0](../master-data/FluidSample.1.0.0.md) | allOf | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [FluidSample.1.0.0](../master-data/FluidSample.1.0.0.md) | allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -60,6 +60,8 @@ The schema fragment included by facilities. A facility is a grouping of equipmen
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [RockStorageFacility.1.0.0](../master-data/RockStorageFacility.1.0.0.md) | allOf | one |  |
+| Included by | [SampleStorageFacility.1.0.0](../master-data/SampleStorageFacility.1.0.0.md) | allOf | one |  |
 | Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | allOf | one |  |
  

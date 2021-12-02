@@ -58,7 +58,7 @@ The classification of the core, such as  Conventional Core, Mechanical Sidewall 
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
-|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -97,15 +97,16 @@ The classification of the core, such as  Conventional Core, Mechanical Sidewall 
 
 * Status: Authoring
 * Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--CoreType:`|Name|NameAlias[].AliasName|ID|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|`id` with prefix `namespace:reference-data--CoreType:`|Code|Name|NameAlias[].AliasName|ID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CONV|Conventional Core|CONV|CONV|Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths.|Conventional Core|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/CoreType.1.0.0.xlsx; commit SHA bb8a5ae9.|
-|DROP|Drop Cores|DROP|DROP|Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.|DropCores|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/CoreType.1.0.0.xlsx; commit SHA bb8a5ae9.|
-|MSWC|Mechanical Sidewall Core|MSWC|MSWC|Cylindrical sidewall core acquired using wireline logging tool.  Cores are mechanically extracted and thus generally less damaged.  Cores are typically up to 5cm long and 2.5cm wide.|MechanicalSidewallCore|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/CoreType.1.0.0.xlsx; commit SHA bb8a5ae9.|
-|ORIENT|Oriented Core|ORIENT|ORIENT|Standard or conventional continuous core which has diamond needle on inside of coring barrel that allows core to be re-oriented to True North, once on surface.|OrientedCore|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/CoreType.1.0.0.xlsx; commit SHA bb8a5ae9.|
-|RSWC|Rotary Sidewall Core|RSWC|RSWC|Cylindrical sidewall core acquired using wireline logging tool.  Cores are explosively cut and thus generally more damaged.  Cores are typically up to 4.5cm long and 2.5cm wide.|RotarySidewallCore|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/CoreType.1.0.0.xlsx; commit SHA bb8a5ae9.|
+|CONV|Conventional Core|Conventional Core|CONV|CONV|Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths.|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/CoreType.1.0.0.xlsx; commit SHA bb8a5ae9.|
+|DROP|DropCores|Drop Cores|DROP|DROP|Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/CoreType.1.0.0.xlsx; commit SHA bb8a5ae9.|
+|MSWC|MechanicalSidewallCore|Mechanical Sidewall Core|MSWC|MSWC|Cylindrical sidewall core acquired using wireline logging tool.  Cores are mechanically extracted and thus generally less damaged.  Cores are typically up to 5cm long and 2.5cm wide.|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/CoreType.1.0.0.xlsx; commit SHA bb8a5ae9.|
+|ORIENT|OrientedCore|Oriented Core|ORIENT|ORIENT|Standard or conventional continuous core which has diamond needle on inside of coring barrel that allows core to be re-oriented to True North, once on surface.|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/CoreType.1.0.0.xlsx; commit SHA bb8a5ae9.|
+|RSWC|RotarySidewallCore|Rotary Sidewall Core|RSWC|RSWC|Cylindrical sidewall core acquired using wireline logging tool.  Cores are explosively cut and thus generally more damaged.  Cores are typically up to 4.5cm long and 2.5cm wide.|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/CoreType.1.0.0.xlsx; commit SHA bb8a5ae9.|
 
 
  
@@ -114,10 +115,10 @@ The classification of the core, such as  Conventional Core, Mechanical Sidewall 
 
 # CoreType.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [Core.1.0.0](../master-data/Core.1.0.0.md) | CoreTypeID | one |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [Core.1.0.0](../master-data/Core.1.0.0.md) | CoreTypeID | one |  |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -58,7 +58,7 @@ A RockSampleAnalysis type classification, e.g. Grain Density, Total Porosity, Gr
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
-|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -97,29 +97,30 @@ A RockSampleAnalysis type classification, e.g. Grain Density, Total Porosity, Gr
 
 * Status: Authoring
 * Governance: OPEN
+* The table below shows all 19 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--RockSampleAnalysisType:`|Name|NameAlias[].AliasName|ID|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|(COMPANY: insert comment)|
+|`id` with prefix `namespace:reference-data--RockSampleAnalysisType:`|Code|Name|NameAlias[].AliasName|ID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|(COMPANY: insert comment)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CAPPRESS|Drainage Capillary Pressure|CAPPRESS|CAPPRESS|Drainage Capillary Pressure of the Rock Plug or Sample|CAPPRESS|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
-|CEC|Cation Exchange Capacity|CEC|CEC|Cation Exchange Capacity of the Rock Plug or Sample|CEC|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
-|CEMEXP|Cementation Exponent|CEMEXP|CEMEXP|Cementation Exponent of the Rock Plug or Sample|CEMEXP|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
-|COMPRESS|Compressibility|COMPRESS|COMPRESS|Compressibility of the Rock Plug or Sample|COMPRESS|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
-|FLCOMP|Fluid Compatibility|FLCOMP|FLCOMP|Fluid Compatibility of the Rock Plug or Sample|FLCOMP|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
-|FRFACTOR|Formation Resistivity Factor|FRFACTOR|FRFACTOR|Formation Resistivity Factor of the Rock Plug or Sample|FRFACTOR|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
-|GRAINDEN|Grain Density|GRAINDEN|GRAINDEN|Grain Density of the Rock Plug or Sample|GRAINDEN|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
-|GRAINSIZE|Grain Size Analysis|GRAINSIZE|GRAINSIZE|Grain Size Analysis of the Rock Plug or Sample|GRAINSIZE|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
-|HPERM|Horizontal Permeability|HPERM|HPERM|Permeability of the horizontal Rock Plug or Sample|HPERM|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
-|IFT|Interfacial tension|IFT|IFT|Interfacial tension of the Rock Plug or Sample|IFT|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
-|IMBCAPPRESS|Imbibition Capillary Pressure|CAPPRESS|IMBCAPPRESS|Imbibition Capillary Pressure of the Rock Plug or Sample|IMBCAPPRESS|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|Change code to achieve uniqueness|
-|NMR|NMR|NMR|NMR|Nuclear Magnetic Resonance of the Rock Plug or Sample|NMR|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
-|POR|Total Porosity|POR|POR|Total Porosity of the Rock Plug or Sample|POR|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
-|QV|QV|QV|QV|QV of the Rock Plug or Sample|QV|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
-|RESIND|Resistivity Index|RESIND|RESIND|Resistivity Index of the Rock Plug or Sample|RESIND|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
-|SATEXP|Saturation Exponent|SATEXP|SATEXP|Saturation Exponent of the Rock Plug or Sample|SATEXP|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
-|SW|Water Saturation|SW|SW|Water Saturation of the Rock Plug or Sample|SW|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
-|VPERM|Vertical Permeability|VPERM|VPERM|Permeability of the vertical Rock Plug er Sample|VPERM|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
-|WETTAB|Wettability|WETTAB|WETTAB|Wettability of the Rock Plug or Sample|WETTAB|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
+|CAPPRESS|CAPPRESS|Drainage Capillary Pressure|CAPPRESS|CAPPRESS|Drainage Capillary Pressure of the Rock Plug or Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
+|CEC|CEC|Cation Exchange Capacity|CEC|CEC|Cation Exchange Capacity of the Rock Plug or Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
+|CEMEXP|CEMEXP|Cementation Exponent|CEMEXP|CEMEXP|Cementation Exponent of the Rock Plug or Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
+|COMPRESS|COMPRESS|Compressibility|COMPRESS|COMPRESS|Compressibility of the Rock Plug or Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
+|FLCOMP|FLCOMP|Fluid Compatibility|FLCOMP|FLCOMP|Fluid Compatibility of the Rock Plug or Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
+|FRFACTOR|FRFACTOR|Formation Resistivity Factor|FRFACTOR|FRFACTOR|Formation Resistivity Factor of the Rock Plug or Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
+|GRAINDEN|GRAINDEN|Grain Density|GRAINDEN|GRAINDEN|Grain Density of the Rock Plug or Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
+|GRAINSIZE|GRAINSIZE|Grain Size Analysis|GRAINSIZE|GRAINSIZE|Grain Size Analysis of the Rock Plug or Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
+|HPERM|HPERM|Horizontal Permeability|HPERM|HPERM|Permeability of the horizontal Rock Plug or Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
+|IFT|IFT|Interfacial tension|IFT|IFT|Interfacial tension of the Rock Plug or Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
+|IMBCAPPRESS|IMBCAPPRESS|Imbibition Capillary Pressure|CAPPRESS|IMBCAPPRESS|Imbibition Capillary Pressure of the Rock Plug or Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|Change code to achieve uniqueness|
+|NMR|NMR|NMR|NMR|NMR|Nuclear Magnetic Resonance of the Rock Plug or Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
+|POR|POR|Total Porosity|POR|POR|Total Porosity of the Rock Plug or Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
+|QV|QV|QV|QV|QV|QV of the Rock Plug or Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
+|RESIND|RESIND|Resistivity Index|RESIND|RESIND|Resistivity Index of the Rock Plug or Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
+|SATEXP|SATEXP|Saturation Exponent|SATEXP|SATEXP|Saturation Exponent of the Rock Plug or Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
+|SW|SW|Water Saturation|SW|SW|Water Saturation of the Rock Plug or Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
+|VPERM|VPERM|Vertical Permeability|VPERM|VPERM|Permeability of the vertical Rock Plug er Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
+|WETTAB|WETTAB|Wettability|WETTAB|WETTAB|Wettability of the Rock Plug or Sample|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 6061216b.|-|
 
 
  
@@ -128,10 +129,10 @@ A RockSampleAnalysis type classification, e.g. Grain Density, Total Porosity, Gr
 
 # RockSampleAnalysisType.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
-| Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | Analyses[].AnalysisTypeID | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | Analyses[].AnalysisTypeID | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

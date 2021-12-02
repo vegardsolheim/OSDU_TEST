@@ -282,6 +282,8 @@ abstract class "AbstractSample" <<abstract>>
    class "LogCurveType" <<reference-data>>
    "WellLog" --> "*" "LogCurveType" : "Curves[].LogCurveTypeID"
    "LogCurveType" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractPropertyType" <<abstract>>
+   "LogCurveType" *-- "1" "AbstractPropertyType" : "PropertyType"
    class "LogCurveBusinessValue" <<reference-data>>
    "WellLog" --> "*" "LogCurveBusinessValue" : "Curves[].LogCurveBusinessValueID"
    "LogCurveBusinessValue" *-- "1" "AbstractReferenceType" : "allOf"
@@ -291,6 +293,8 @@ abstract class "AbstractSample" <<abstract>>
    class "LogCurveFamily" <<reference-data>>
    "WellLog" --> "*" "LogCurveFamily" : "Curves[].LogCurveFamilyID"
    "LogCurveFamily" *-- "1" "AbstractReferenceType" : "allOf"
+   "LogCurveFamily" *-- "1" "AbstractPropertyType" : "PropertyType"
+   "LogCurveFamily" --> "1" "UnitQuantity" : "UnitQuantityID"
    class "WellLogSamplingDomainType" <<reference-data>>
    "WellLog" --> "1" "WellLogSamplingDomainType" : "SamplingDomainTypeID"
    "WellLogSamplingDomainType" *-- "1" "AbstractReferenceType" : "allOf"
