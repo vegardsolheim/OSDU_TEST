@@ -85,11 +85,6 @@
     "FileName": "Manifests/reference-data/OPEN/UnitOfMeasure.1.0.0.json"
   },
   {
-    "kind": "reference-data--UnitOfMeasureConfiguration:1.0.0",
-    "Key": "UnitOfMeasureConfiguration.1.0.0",
-    "FileName": "Missing"
-  },
-  {
     "kind": "CRS_CT",
     "Key": "CRS_CT",
     "FileName": "Manifests/reference-data/LOCAL/CRS_CT.json"
@@ -235,9 +230,9 @@
     "FileName": "Manifests/reference-data/LOCAL/LogCurveBusinessValue.1.0.0.json"
   },
   {
-    "kind": "reference-data--LogCurveFamily:1.0.0",
-    "Key": "LogCurveFamily.1.0.0",
-    "FileName": "Manifests/reference-data/LOCAL/LogCurveFamily.1.0.0.json"
+    "kind": "reference-data--LogCurveFamily:1.1.0",
+    "Key": "LogCurveFamily.1.1.0",
+    "FileName": "Manifests/reference-data/LOCAL/LogCurveFamily.1.1.0.json"
   },
   {
     "kind": "reference-data--LogCurveMainFamily:1.0.0",
@@ -245,9 +240,9 @@
     "FileName": "Manifests/reference-data/LOCAL/LogCurveMainFamily.1.0.0.json"
   },
   {
-    "kind": "reference-data--LogCurveType:1.0.0",
-    "Key": "LogCurveType.1.0.0",
-    "FileName": "Manifests/reference-data/LOCAL/LogCurveType.1.0.0.json"
+    "kind": "reference-data--LogCurveType:1.1.0",
+    "Key": "LogCurveType.1.1.0",
+    "FileName": "Manifests/reference-data/LOCAL/LogCurveType.1.1.0.json"
   },
   {
     "kind": "reference-data--LogType:1.0.0",

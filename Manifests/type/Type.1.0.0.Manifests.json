@@ -524,7 +524,7 @@
       },
       "data": {
         "Name": "ActivityTemplate",
-        "Description": "Description of one type of activity.",
+        "Description": "Description of one type of activity, e.g., a work-step in a workflow.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ActivityTemplate.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--ActivityTemplate:1.0.0",
@@ -2938,14 +2938,14 @@
       },
       "data": {
         "Name": "LogCurveFamily",
-        "Description": "LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity",
+        "Description": "LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LogCurveFamily.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--LogCurveFamily:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LogCurveFamily.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--LogCurveFamily:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "None"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -3012,14 +3012,14 @@
       },
       "data": {
         "Name": "LogCurveType",
-        "Description": "LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list",
+        "Description": "LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LogCurveType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--LogCurveType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LogCurveType.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--LogCurveType:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "None"
+          "Energistics"
         ],
         "NaturalKeys": [
           "data.Code",
