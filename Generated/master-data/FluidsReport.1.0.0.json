@@ -919,6 +919,7 @@
                   "Rheometer": {
                     "type": "array",
                     "title": "Rheometer",
+                    "description": "Details of the Rheometer tests performed on the fluid sample",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen",
@@ -948,6 +949,7 @@
                         "RheometerViscosities": {
                           "type": "array",
                           "title": "Rheometer Viscosities",
+                          "description": "The viscosities recorder during the Rheometer test",
                           "x-osdu-attribution-authority": "The Open Group",
                           "x-osdu-attribution-publication": "The OSDU Data Platform",
                           "x-osdu-attribution-revision": "evergreen",
