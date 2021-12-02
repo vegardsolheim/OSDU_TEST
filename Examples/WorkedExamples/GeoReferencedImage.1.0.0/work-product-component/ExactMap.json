@@ -149,7 +149,7 @@
     "BusinessActivities": [],
     "AuthorIDs": [],
     "LineageAssertions": [],
-    "BinGrid": {
+    "EmbeddedBinGrid": {
       "BinGridName": "Map Grid",
       "BinGridDefinitionMethodTypeID": "partition-id:reference-data--BinGridDefinitionMethodType:P6:",
       "ABCDBinGridLocalCoordinates": [

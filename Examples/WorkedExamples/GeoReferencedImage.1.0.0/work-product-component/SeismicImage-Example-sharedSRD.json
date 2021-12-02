@@ -151,7 +151,7 @@
         "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "BinGridID": "partition-id:work-product-component--SeismicBinGrid:911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "SharedBinGridID": "partition-id:work-product-component--SeismicBinGrid:911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "SharedReferenceLevelID": "partition-id:master-data--ReferenceLevel:SRD-at-MSL:",
     "AssociatedObjectID": "partition-id:work-product-component--SeismicTraceData:1f855537-dea8-5b2a-a6d6-63fc9a0bbac1:",
     "ImageTypeID": "partition-id:reference-data--GeoReferencedImageType:HorizontalMap:",

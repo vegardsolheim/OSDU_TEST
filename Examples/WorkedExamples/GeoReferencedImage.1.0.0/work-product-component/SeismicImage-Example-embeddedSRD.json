@@ -169,12 +169,13 @@
         "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "BinGridID": "partition-id:work-product-component--SeismicBinGrid:911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "SharedBinGridID": "partition-id:work-product-component--SeismicBinGrid:911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "EmbeddedReferenceLevel": {
-      "SeismicDatumName": "MSL",
-      "SeismicDatumDescription": "Mean Sea Level height 0",
-      "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
-      "SeismicDatumOffset": 0,
+      "Height": 0.0,
+      "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
+      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:SRD:",
+      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalUncertainty": 0.3,
       "SeismicReplacementVelocity": 1480.0
     },
     "AssociatedObjectID": "partition-id:work-product-component--SeismicTraceData:1f855537-dea8-5b2a-a6d6-63fc9a0bbac1:",
