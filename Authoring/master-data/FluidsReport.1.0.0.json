@@ -34,7 +34,7 @@
         },
         "NumReport": {
           "type": "number",
-          "title": "Num Report",
+          "title": "Report Number",
           "description": "Fluids report number.",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -887,7 +887,7 @@
         },
         "WellboreID": {
           "type": "string",
-          "title": "Wellbore I D",
+          "title": "Wellbore ID",
           "description": "Reference to the wellbore that is the subject of this fluids report",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
