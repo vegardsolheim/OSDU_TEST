@@ -100,6 +100,11 @@ like this:
   "SharedReferenceLevelID": "partition-id:master-data--ReferenceLevel:SRD-at-MSL:"
 }
 ```
+The following figure summarises the horizontal and vertica references in the `GeoReferencedImage` - it can carry the 
+full definition if ad-hoc reference are used: `AbstractBinGrid` and `AbstractReferenceLevel` - or relationships to 
+external `SeismicBinGrid` and/or `ReferenceLevel` records.  
+
+![SharedAndEmbeddedReferences.png](illustrations/SharedAndEmbeddedReferences.png)
 
 [Back to TOC](#TOC)
 
