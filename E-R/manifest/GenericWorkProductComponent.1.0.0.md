@@ -66,9 +66,9 @@ An auto-generated placeholder schema representing work-product-component group-t
 
 # GenericWorkProductComponent.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | WorkProductComponents[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | WorkProductComponents[] | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

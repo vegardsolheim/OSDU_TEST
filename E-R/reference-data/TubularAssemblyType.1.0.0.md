@@ -56,7 +56,7 @@ Used to describe the type of tubular assemblies.
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
-|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -86,68 +86,69 @@ Used to describe the type of tubular assemblies.
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 58 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TubularAssemblyType:`|Name|Description|Code|Source|NameAlias[].AliasName|
+|`id` with prefix `namespace:reference-data--TubularAssemblyType:`|Code|Name|Description|Source|NameAlias[].AliasName|
 |-----|-----|-----|-----|-----|-----|
-|CapillaryString|Capillary String|&#x27;Capillary String&#x27; typed Assembly|CapillaryString|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|CasingPatch|Casing Patch|&#x27;Casing Patch&#x27; typed Assembly|CasingPatch|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|casing|
-|CementedMonobore|Cemented Monobore|&#x27;Cemented Monobore&#x27; typed Assembly|CementedMonobore|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|CementingString|Cementing String|&#x27;Cementing String&#x27; typed Assembly|CementingString|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|cementing|
-|CleanoutString|Cleanout String|&#x27;Cleanout String&#x27; typed Assembly|CleanoutString|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|clean out|
-|CoalProtectiveCasing|Coal Protective Casing|&#x27;Coal Protective Casing&#x27; typed Assembly|CoalProtectiveCasing|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|CoiledTubingWithTractor|Coiled Tubing with Tractor|&#x27;Coiled Tubing w/Tractor&#x27; typed Assembly|CoiledTubingWithTractor|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|CoiledTubing|Coiled Tubing|&#x27;Coiled Tubing&#x27; typed Assembly|CoiledTubing|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|CompletionStringLong|Completion String - Long|&#x27;Completion String - Long&#x27; typed Assembly|CompletionStringLong|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|completion or testing|
-|CompletionStringShort|Completion String - Short|&#x27;Completion String - Short&#x27; typed Assembly|CompletionStringShort|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|completion or testing|
-|CompletionStringSingle|Completion String - Single|&#x27;Completion String - Single&#x27; typed Assembly|CompletionStringSingle|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|completion or testing|
-|CompositeCasing|Composite Casing|&#x27;Composite Casing&#x27; typed Assembly|CompositeCasing|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|ConditionMud|Condition Mud|&#x27;Condition Mud&#x27; typed Assembly|ConditionMud|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|ConductorDriven|Conductor - driven|&#x27;Conductor - driven&#x27; typed Assembly|ConductorDriven|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|tubing conveyed logging|
-|ConductorJet|Conductor - jet|&#x27;Conductor - jet&#x27; typed Assembly|ConductorJet|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|ConductorRun|Conductor - run|&#x27;Conductor - run&#x27; typed Assembly|ConductorRun|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|Coring|Coring|&#x27;Coring&#x27; typed Assembly|Coring|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|DirectionalDrillstring|Directional Drillstring|&#x27;Directional Drillstring&#x27; typed Assembly|DirectionalDrillstring|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|directional drilling|
-|Drillstring|Drillstring|&#x27;Drillstring&#x27; typed Assembly|Drillstring|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|drilling|
-|DualConcentric|Dual Concentric|&#x27;Dual Concentric&#x27; typed Assembly|DualConcentric|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|DualPackerWithTail|Dual Packer with Tail|&#x27;Dual Packer with Tail&#x27; typed Assembly|DualPackerWithTail|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|ExpandableCasing|Expandable Casing|&#x27;Expandable Casing&#x27; typed Assembly|ExpandableCasing|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|ExpandableZonalInflowProfilerLiner|Expandable Zonal Inflow Profiler Liner|&#x27;Expandable Zonal Inflow Profiler Liner&#x27; typed Assembly|ExpandableZonalInflowProfilerLiner|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|FishingString|Fishing String|&#x27;Fishing String&#x27; typed Assembly|FishingString|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|fishing|
-|Fish|Fish|&#x27;Fish&#x27; typed Assembly|Fish|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|HoleOpening|Hole Opening |&#x27;Hole Opening &#x27; typed Assembly|HoleOpening|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|underreaming|
-|HotWaterCirculatingString|Hot Water Circulating String|&#x27;Hot Water Circulating String&#x27; typed Assembly|HotWaterCirculatingString|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|InstrumentString|Instrument String|&#x27;Instrument String&#x27; typed Assembly|InstrumentString|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|IntermediateCasing|Intermediate Casing|&#x27;Intermediate Casing&#x27; typed Assembly|IntermediateCasing|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|IntermediateLiner|Intermediate Liner|&#x27;Intermediate Liner&#x27; typed Assembly|IntermediateLiner|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|Jetting|Jetting|&#x27;Jetting&#x27; typed Assembly|Jetting|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|KillString|Kill String|&#x27;Kill String&#x27; typed Assembly|KillString|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|LockdownAssembly|Lockdown Assembly|&#x27;Lockdown Assembly&#x27; typed Assembly|LockdownAssembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|MechanicalItem|Mechanical Item|&#x27;Mechanical Item&#x27; typed Assembly|MechanicalItem|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|MillString|Mill String|&#x27;Mill String&#x27; typed Assembly|MillString|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|MillingString|Milling String|&#x27;Milling String&#x27; typed Assembly|MillingString|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|milling ; dressing ; cutting|
-|PackerWithTail|Packer with Tail|&#x27;Packer with Tail&#x27; typed Assembly|PackerWithTail|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|PackerlessLinerTopPBR|Packerless - Liner top PBR|&#x27;Packerless - Liner top PBR&#x27; typed Assembly|PackerlessLinerTopPBR|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|ProductionCasing|Production Casing|&#x27;Production Casing&#x27; typed Assembly|ProductionCasing|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|ProductionLiner|Production Liner|&#x27;Production Liner&#x27; typed Assembly|ProductionLiner|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|ProductionPackerAssembly|Production Packer Assembly|&#x27;Production Packer Assembly&#x27; typed Assembly|ProductionPackerAssembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|Riser|Riser|&#x27;Riser&#x27; typed Assembly|Riser|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|SandScreens|Sand Screens|&#x27;Sand Screens&#x27; typed Assembly|SandScreens|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|ScabLiner|Scab Liner|&#x27;Scab Liner&#x27; typed Assembly|ScabLiner|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|SharedConductorDriven|Shared Conductor - Driven|&#x27;Shared Conductor - Driven&#x27; typed Assembly|SharedConductorDriven|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|SharedConductorRun|Shared Conductor - Run|&#x27;Shared Conductor - Run&#x27; typed Assembly|SharedConductorRun|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|SlottedLiner|Slotted Liner|&#x27;Slotted Liner&#x27; typed Assembly|SlottedLiner|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|StovePipe|Stove Pipe|&#x27;Stove Pipe&#x27; typed Assembly|StovePipe|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|SuckerRods|Sucker Rods|&#x27;Sucker Rods&#x27; typed Assembly|SuckerRods|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|SurfaceCasing|Surface Casing|&#x27;Surface Casing&#x27; typed Assembly|SurfaceCasing|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|SwagedCasing|Swaged Casing|&#x27;Swaged Casing&#x27; typed Assembly|SwagedCasing|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|TCPString|TCP String|&#x27;TCP String&#x27; typed Assembly|TCPString|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|TaperedString|Tapered String|&#x27;Tapered String&#x27; typed Assembly|TaperedString|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|TiebackString|Tieback String|&#x27;Tieback String&#x27; typed Assembly|TiebackString|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|VelocityString|Velocity String|&#x27;Velocity String&#x27; typed Assembly|VelocityString|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|Whipstock|Whipstock|&#x27;Whipstock&#x27; typed Assembly|Whipstock|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
-|Wiper|Wiper |&#x27;Wiper &#x27; typed Assembly|Wiper|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|check ; reaming|
-|WirelineItem|Wireline Item|&#x27;Wireline Item&#x27; typed Assembly|WirelineItem|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|CapillaryString|CapillaryString|Capillary String|&#x27;Capillary String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|CasingPatch|CasingPatch|Casing Patch|&#x27;Casing Patch&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|casing|
+|CementedMonobore|CementedMonobore|Cemented Monobore|&#x27;Cemented Monobore&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|CementingString|CementingString|Cementing String|&#x27;Cementing String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|cementing|
+|CleanoutString|CleanoutString|Cleanout String|&#x27;Cleanout String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|clean out|
+|CoalProtectiveCasing|CoalProtectiveCasing|Coal Protective Casing|&#x27;Coal Protective Casing&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|CoiledTubingWithTractor|CoiledTubingWithTractor|Coiled Tubing with Tractor|&#x27;Coiled Tubing w/Tractor&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|CoiledTubing|CoiledTubing|Coiled Tubing|&#x27;Coiled Tubing&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|CompletionStringLong|CompletionStringLong|Completion String - Long|&#x27;Completion String - Long&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|completion or testing|
+|CompletionStringShort|CompletionStringShort|Completion String - Short|&#x27;Completion String - Short&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|completion or testing|
+|CompletionStringSingle|CompletionStringSingle|Completion String - Single|&#x27;Completion String - Single&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|completion or testing|
+|CompositeCasing|CompositeCasing|Composite Casing|&#x27;Composite Casing&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ConditionMud|ConditionMud|Condition Mud|&#x27;Condition Mud&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ConductorDriven|ConductorDriven|Conductor - driven|&#x27;Conductor - driven&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|tubing conveyed logging|
+|ConductorJet|ConductorJet|Conductor - jet|&#x27;Conductor - jet&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ConductorRun|ConductorRun|Conductor - run|&#x27;Conductor - run&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|Coring|Coring|Coring|&#x27;Coring&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|DirectionalDrillstring|DirectionalDrillstring|Directional Drillstring|&#x27;Directional Drillstring&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|directional drilling|
+|Drillstring|Drillstring|Drillstring|&#x27;Drillstring&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|drilling|
+|DualConcentric|DualConcentric|Dual Concentric|&#x27;Dual Concentric&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|DualPackerWithTail|DualPackerWithTail|Dual Packer with Tail|&#x27;Dual Packer with Tail&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ExpandableCasing|ExpandableCasing|Expandable Casing|&#x27;Expandable Casing&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ExpandableZonalInflowProfilerLiner|ExpandableZonalInflowProfilerLiner|Expandable Zonal Inflow Profiler Liner|&#x27;Expandable Zonal Inflow Profiler Liner&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|FishingString|FishingString|Fishing String|&#x27;Fishing String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|fishing|
+|Fish|Fish|Fish|&#x27;Fish&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|HoleOpening|HoleOpening|Hole Opening |&#x27;Hole Opening &#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|underreaming|
+|HotWaterCirculatingString|HotWaterCirculatingString|Hot Water Circulating String|&#x27;Hot Water Circulating String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|InstrumentString|InstrumentString|Instrument String|&#x27;Instrument String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|IntermediateCasing|IntermediateCasing|Intermediate Casing|&#x27;Intermediate Casing&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|IntermediateLiner|IntermediateLiner|Intermediate Liner|&#x27;Intermediate Liner&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|Jetting|Jetting|Jetting|&#x27;Jetting&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|KillString|KillString|Kill String|&#x27;Kill String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|LockdownAssembly|LockdownAssembly|Lockdown Assembly|&#x27;Lockdown Assembly&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|MechanicalItem|MechanicalItem|Mechanical Item|&#x27;Mechanical Item&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|MillString|MillString|Mill String|&#x27;Mill String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|MillingString|MillingString|Milling String|&#x27;Milling String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|milling ; dressing ; cutting|
+|PackerWithTail|PackerWithTail|Packer with Tail|&#x27;Packer with Tail&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|PackerlessLinerTopPBR|PackerlessLinerTopPBR|Packerless - Liner top PBR|&#x27;Packerless - Liner top PBR&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ProductionCasing|ProductionCasing|Production Casing|&#x27;Production Casing&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ProductionLiner|ProductionLiner|Production Liner|&#x27;Production Liner&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ProductionPackerAssembly|ProductionPackerAssembly|Production Packer Assembly|&#x27;Production Packer Assembly&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|Riser|Riser|Riser|&#x27;Riser&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|SandScreens|SandScreens|Sand Screens|&#x27;Sand Screens&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ScabLiner|ScabLiner|Scab Liner|&#x27;Scab Liner&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|SharedConductorDriven|SharedConductorDriven|Shared Conductor - Driven|&#x27;Shared Conductor - Driven&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|SharedConductorRun|SharedConductorRun|Shared Conductor - Run|&#x27;Shared Conductor - Run&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|SlottedLiner|SlottedLiner|Slotted Liner|&#x27;Slotted Liner&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|StovePipe|StovePipe|Stove Pipe|&#x27;Stove Pipe&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|SuckerRods|SuckerRods|Sucker Rods|&#x27;Sucker Rods&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|SurfaceCasing|SurfaceCasing|Surface Casing|&#x27;Surface Casing&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|SwagedCasing|SwagedCasing|Swaged Casing|&#x27;Swaged Casing&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|TCPString|TCPString|TCP String|&#x27;TCP String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|TaperedString|TaperedString|Tapered String|&#x27;Tapered String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|TiebackString|TiebackString|Tieback String|&#x27;Tieback String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|VelocityString|VelocityString|Velocity String|&#x27;Velocity String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|Whipstock|Whipstock|Whipstock|&#x27;Whipstock&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
+|Wiper|Wiper|Wiper |&#x27;Wiper &#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|check ; reaming|
+|WirelineItem|WirelineItem|Wireline Item|&#x27;Wireline Item&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|None|
 
 
  
@@ -156,10 +157,10 @@ Used to describe the type of tubular assemblies.
 
 # TubularAssemblyType.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
-| Referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | TubularAssemblyTypeID | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | TubularAssemblyTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

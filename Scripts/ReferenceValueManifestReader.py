@@ -17,30 +17,34 @@ class ReferenceValueManifestReader(object):
         self.scanner = ReferenceValueRepoScanner(published_proposed_priority)
         self.entity = ''
         self.entity_name = ''
-        self.headers = list()
-        self.table = list()
+        self.original_entity = ''
+        self.headers = []
+        self.table = []
         self.state = ''
         self.governance = ''
-        self.manifest_records = list()
+        self.manifest_records = []
 
-    def read_manifest(self, entity: str):
+    def read_manifest(self, original_entity: str):
         self.table.clear()
         self.headers.clear()
-        if entity in self.scanner.manifests:
+        entity = original_entity if original_entity in self.scanner.manifests else \
+            self.scanner.find_latest_manifest_version(original_entity)
+        if entity:
             self.truncated = False
             self.entity = entity
+            self.original_entity = original_entity
             file_path = self.scanner.manifests[entity]
             self.state, self.governance = self.scanner.get_state__and_governance_for_entity(entity)
-            self.manifest_records = list()
+            self.manifest_records = []
             self.entity_name = Constants.entity_name_from_entity_version(entity)
             id_name = '`id` with prefix `namespace:reference-data--{}:`'.format(self.entity_name)
-            self.headers = [id_name]
+            self.headers = [id_name, 'Code']
             if os.path.isfile(file_path):
                 manifest = Utility.load_json(file_path)
                 self.manifest_records = manifest.get(Constants.MANIFEST_REF_DATA)
                 n = 0
                 for manifest_record in self.manifest_records:
-                    record = dict()
+                    record = {}
                     id_code = manifest_record.get(Constants.SYS_ID).split(':', 2)[-1]
                     record[id_name] = id_code
                     if self.entity_name == 'UnitOfMeasureConfiguration':
@@ -55,7 +59,7 @@ class ReferenceValueManifestReader(object):
         for k, v in manifest_record.get(Constants.SYS_DATA, dict()).items():
             self.__flatten_manifest_record(record, k, v)
         self.table.append(record)
-        n = n + 1
+        n += 1
         if n > 100:
             self.truncated = True
         return n
@@ -70,7 +74,7 @@ class ReferenceValueManifestReader(object):
             i_record = copy.deepcopy(proto_record)
             self.__flatten_manifest_record(i_record, config, item)
             self.table.append(i_record)
-            n = n + 1
+            n += 1
             if n > 100:
                 self.truncated = True
                 break
@@ -84,13 +88,10 @@ class ReferenceValueManifestReader(object):
             for v in value:
                 self.__flatten_manifest_record(record, key + '[]', v)
         else:
-            if not isinstance(value, str):
-                v = str(value)
-            else:
-                v = value
+            v = str(value) if not isinstance(value, str) else value
             v = html.escape(v.replace('\n', ' ')).replace('\\&quot;', '&bsol;&quot;')
             if '[]' in key:
-                previous = record.get(key, list())
+                previous = record.get(key, [])
                 previous.append(v)
                 record[key] = previous
             else:
@@ -102,23 +103,36 @@ class ReferenceValueManifestReader(object):
         return len(self.headers) > 0 and len(self.table) > 0
 
     def create_markdown(self) -> list:
-        lines = list()
+        lines = []
         if self.is_ok():
             last = '\n'
             lines.append('\n# Reference Values for {}\n'.format(self.entity))
+            if self.original_entity != self.entity:
+                lines.append('* **Note:** The example records refer to a newer schema version {}.'.format(self.entity))
             lines.append('* Status: {}'.format(self.state))
             lines.append('* Governance: {}'.format(self.governance))
+            if self.manifest_records:
+                n_all = len(self.manifest_records)
+                n_shw = min(100, len(self.manifest_records))
+                wrn = '' if n_shw == n_all else '**is truncated** and shows only '
+                alr = 'shows all' if n_shw == n_all else '{} of total'.format(n_shw)
+                lines.append('* The table below {}{} {} '
+                             'values in the reference-values repository\'s manifest.'.format(wrn, alr, n_all))
             lines.extend(self.__add_table_header())
-            ref_records = list()
+            ref_records = []
             for item in self.table:
-                elements = list()
+                elements = []
                 for key in self.headers:
                     value = item.get(key)
-                    if '[]' in key or isinstance(value, list):  # encoded array elements
-                        if isinstance(value, list):
-                            value = ', <br>'.join(value)
-                        else:
-                            value = ', <br>'.join(str(value).split(self.COL_SEP))
+                    if (
+                            '[]' in key
+                            and isinstance(value, list)
+                            or '[]' not in key
+                            and isinstance(value, list)
+                    ):
+                        value = ', <br>'.join(value)
+                    elif '[]' in key:
+                        value = ', <br>'.join(str(value).split(self.COL_SEP))
                     elif value is not None:
                         value = str(value)
                     else:

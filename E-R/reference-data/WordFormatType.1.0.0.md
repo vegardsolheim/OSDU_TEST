@@ -56,7 +56,7 @@ Reference data for primitive data format types which describe the computer inter
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
-|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -86,23 +86,24 @@ Reference data for primitive data format types which describe the computer inter
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 13 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WordFormatType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--WordFormatType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|ASCII|ASCII|ASCII character (only - cannot represent additional unicodes)|ASCII|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
-|EBCDIC|EBCDIC|EBCDIC character|EBCDIC|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
-|FIXEDPOINTGAIN|FIXED_POINT_GAIN|Fixed point using one byte to hold binary gain values.|FIXEDPOINTGAIN|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
-|FIXEDPOINT|FIXED_POINT|Signed integer using a sign bit|FIXEDPOINT|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
-|IBMFLOAT|IBM_FLOAT|IBM Floating point|IBMFLOAT|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
-|IEEEFLOAT|IEEE_FLOAT|IEEE Floating point|IEEEFLOAT|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
-|INT|INT|Signed two&#x27;s complement integer|INT|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
-|NATIVE|NATIVE|Word format is non-standard but follows the rules of the file&#x27;s format specification and is deduced from context|NATIVE|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
-|UCS2|UCS-2|Universal character of 2 bytes|UCS2|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
-|UINT|UINT|Unsigned integer|UINT|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
-|UTF16|UTF-16|Unicode character of 2 or 4 bytes|UTF16|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
-|UTF32|UTF-32|Unicode character of 4 bytes|UTF32|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
-|UTF8|UTF-8|Unicode character of 1-4 bytes|UTF8|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
+|ASCII|ASCII|ASCII|ASCII character (only - cannot represent additional unicodes)|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
+|EBCDIC|EBCDIC|EBCDIC|EBCDIC character|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
+|FIXEDPOINTGAIN|FIXEDPOINTGAIN|FIXED_POINT_GAIN|Fixed point using one byte to hold binary gain values.|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
+|FIXEDPOINT|FIXEDPOINT|FIXED_POINT|Signed integer using a sign bit|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
+|IBMFLOAT|IBMFLOAT|IBM_FLOAT|IBM Floating point|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
+|IEEEFLOAT|IEEEFLOAT|IEEE_FLOAT|IEEE Floating point|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
+|INT|INT|INT|Signed two&#x27;s complement integer|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
+|NATIVE|NATIVE|NATIVE|Word format is non-standard but follows the rules of the file&#x27;s format specification and is deduced from context|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
+|UCS2|UCS2|UCS-2|Universal character of 2 bytes|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
+|UINT|UINT|UINT|Unsigned integer|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
+|UTF16|UTF16|UTF-16|Unicode character of 2 or 4 bytes|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
+|UTF32|UTF32|UTF-32|Unicode character of 4 bytes|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
+|UTF8|UTF8|UTF-8|Unicode character of 1-4 bytes|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
@@ -111,11 +112,11 @@ Reference data for primitive data format types which describe the computer inter
 
 # WordFormatType.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping[].WordFormat | many (as array) |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
-| Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | WordFormat | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping[].WordFormat | many (as array) |  |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | WordFormat | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

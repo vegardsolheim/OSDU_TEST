@@ -56,7 +56,7 @@ A representation of some or all of an original product adapted to a purpose.
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
-|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -86,26 +86,27 @@ A representation of some or all of an original product adapted to a purpose.
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 16 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ArtefactRole:`|Name|Description|Code|AttributionAuthority|Source|NameAlias[].AliasName|
+|`id` with prefix `namespace:reference-data--ArtefactRole:`|Code|Name|Description|AttributionAuthority|Source|NameAlias[].AliasName|
 |-----|-----|-----|-----|-----|-----|-----|
-|AdaptedContent|Adapted Content|Original content modified for a new purpose.|AdaptedContent|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
-|AlternateFormat|Alternate Format|A full representation of the orginal content|AlternateFormat|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
-|ContentMetadata|Content Metadata|Information about the content, e.g. format, date, storage location.|ContentMetadata|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
-|ContentOverview|Content Overview|Used for preview of a map, core photograph, satellite image, etc.|ContentOverview|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|Thumbnail|
-|ContentSummary|Content Summary|Original content reduced to its essentials.|ContentSummary|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
-|ConvertedContent|Converted Content|A different presentation of the original content, e.g. OVDS or OpenZGY for SEG Y data|ConvertedContent|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
-|DigitizedContent|Digitized Content|Original analog record converted to a digital record, e.g. well log|DigitizedContent|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
-|EmbeddedCaption|Embedded Caption|A description added to a document to explain some content, e.g. chart or photograph.|EmbeddedCaption|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
-|EmbeddedImage|Embedded Image|Image from another source placed in a document|EmbeddedImage|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
-|EmbeddedText|Embedded Text|Text content from another source placed in a document|EmbeddedText|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
-|ExtractedContent|Extracted Content|A portion of the original content, e.g. trace header from a large SEG Y file|ExtractedContent|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
-|FullIndex|Full Index|Index created for or extracted from a document|FullIndex|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
-|ProjectedImage|Projected Image|Original image displayed in a different projection.|ProjectedImage|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
-|ProjectedMap|Projected Map|Original map content displayed in a different projection.|ProjectedMap|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
-|ScaledImage|Scaled Image|Original image displayed at a different scale.|ScaledImage|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
-|ScaledMap|Scaled Map|Original map content displayed at a different scale.|ScaledMap|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|AdaptedContent|AdaptedContent|Adapted Content|Original content modified for a new purpose.|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|AlternateFormat|AlternateFormat|Alternate Format|A full representation of the orginal content|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ContentMetadata|ContentMetadata|Content Metadata|Information about the content, e.g. format, date, storage location.|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ContentOverview|ContentOverview|Content Overview|Used for preview of a map, core photograph, satellite image, etc.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|Thumbnail|
+|ContentSummary|ContentSummary|Content Summary|Original content reduced to its essentials.|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ConvertedContent|ConvertedContent|Converted Content|A different presentation of the original content, e.g. OVDS or OpenZGY for SEG Y data|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|DigitizedContent|DigitizedContent|Digitized Content|Original analog record converted to a digital record, e.g. well log|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|EmbeddedCaption|EmbeddedCaption|Embedded Caption|A description added to a document to explain some content, e.g. chart or photograph.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|EmbeddedImage|EmbeddedImage|Embedded Image|Image from another source placed in a document|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|EmbeddedText|EmbeddedText|Embedded Text|Text content from another source placed in a document|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ExtractedContent|ExtractedContent|Extracted Content|A portion of the original content, e.g. trace header from a large SEG Y file|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|FullIndex|FullIndex|Full Index|Index created for or extracted from a document|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ProjectedImage|ProjectedImage|Projected Image|Original image displayed in a different projection.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ProjectedMap|ProjectedMap|Projected Map|Original map content displayed in a different projection.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ScaledImage|ScaledImage|Scaled Image|Original image displayed at a different scale.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
+|ScaledMap|ScaledMap|Scaled Map|Original map content displayed at a different scale.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|None|
 
 
  
@@ -114,11 +115,11 @@ A representation of some or all of an original product adapted to a purpose.
 
 # ArtefactRole.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].RoleID | many (as array) |
-| Referred to by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | Artefacts[].RoleID | many (as array) |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].RoleID | many (as array) |  |
+| Referred to by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | Artefacts[].RoleID | many (as array) |  |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

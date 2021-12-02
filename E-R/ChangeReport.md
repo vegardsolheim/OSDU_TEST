@@ -131,7 +131,7 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
 6. **AbstractFacility** and **FacilityType**
    1. Add a description to `AbstractFacility` clarifying the term facility in OSDU.
    2. Update the description for `FacilityType` accordingly.
-6. **WellLog:1.1.0 Corrections**<br>
+7. **WellLog:1.1.0 Corrections**<br>
    Based on issue 
    [#255](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/issues/255) 
    "Well Log Curve depths and units in WellLog_1.1.0", some 
@@ -139,3 +139,56 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
    `data.Curves[].DepthUnit`) have been revived. The names stay unchanged to 
    avoid disruptions for consumers. The description have been updated to note that
    the values may refer to other references than only depth.
+8. **ActivityTemplate**, **ActivityTemplateArc**
+   1. Added `data.Name` and `data.Description` to 
+      [`osdu:wks:master-data--ActivityTemplate:1.0.0`](./master-data/ActivityTemplate.1.0.0.md), 
+      which was an oversight during the definition phase. It is expected that this type is not 
+      in widespread use; therefore the minor version is not incremented.
+   2. Added `data.Description` to 
+      [`osdu:wks:master-data--ActivityTemplateArc:1.0.0`](./master-data/ActivityTemplateArc.1.0.0.md).
+      It is expected that this type is not in widespread use; therefore the minor version 
+      is not incremented.
+
+
+# Snapshot 2021-11-09
+Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-2021-11-09.md).
+
+1. **VirtualProperties**<br>
+   Based on the community [search-service ADR #69](https://community.opengroup.org/osdu/platform/system/search-service/-/issues/69) 
+   the schemas for storable records were extended to carry a JSON extension tag defining
+   virtual properties to resolve the following two challenges:
+   1. Ambiguous Location information<br>
+      A number of schemas offer more than one property with map coordinates. The `data.VirtualProperties.DefaultLocation`
+      list disambiguates the locations by providing a priority. This way a deterministic map location be achieved.
+   2. Default Name<br>
+      There is no standard name property for all schemas. While `Name` is present in most of the OSDU schemas there are
+      notable exceptions, e.g. Well and Wellbore with `FacilityName` instead. The `data.VirtualProperties.DefaultName`
+      definition refers to where the default name property is to be derived from.
+2. **VirtualProperties Support**<br>
+   1. The script to create new proposal workbooks or proposal workbooks from existing schemas has been modified
+      to populate a new fixed sheet 'VirtualPropertiesSpecification'.
+   2. The script to parse schema proposals to JSON schema definitions has been updated to create the  data block 
+      under the `x-osdu-virtual-properties` tag.
+   3. An overview report about the VirtualProperties has been provided in 
+      [VirtualPropertiesReport.md](VirtualPropertiesReport.md).
+3. **Indexing Hint Changes**<br>
+   The following schema fragments were changed such that queries into arrays of objects frequently used return more 
+   scoped responses. This causes a massive re-indexing of existing records since virtually all storable osdu kinds 
+   include the following fragments - see more details in the following Migration Guides:
+   1. [`osdu:wks:AbstractFacility:1.0.0`](../Guides/MigrationGuides/M10/AbstractFacility.1.0.0.md)
+   2. [`osdu:wks:AbstractMaster:1.0.0`](../Guides/MigrationGuides/M10/AbstractMaster.1.0.0.md)
+   3. [`osdu:wks:AbstractProject:1.0.0`](../Guides/MigrationGuides/M10/AbstractProject.1.0.0.md)
+   4. [`osdu:wks:AbstractReferenceType:1.0.0`](../Guides/MigrationGuides/M10/AbstractReferenceType.1.0.0.md)
+   5. [`osdu:wks:AbstractWorkProductComponent:1.0.0`](../Guides/MigrationGuides/M10/AbstractWorkProductComponent.1.0.0.md)
+4. **LogCurveType** and **LogCurveFamily** augmented with explicit relationships; the associated OSDU reference value 
+   manifests for LogCurveType and LogCurveFamily are updated with the new relationships.<br> 
+   1. `LogCurveType:1.1.0` records now relate to other reference-data types, such as:
+      1. &rarr; [`PropertyType`](reference-data/PropertyType.1.0.0.md), via 
+         [AbstractPropertyType](abstract/AbstractPropertyType.1.0.0.md) `data.PropertyType.PropertyTypeID` and `data.PropertyType.Name`
+      2. &rarr; [`UnitQuantity`](reference-data/UnitQuantity.1.0.0.md), via `data.UnitQuantityID`
+      3. &rarr; [`StandardsOrganisation`](reference-data/StandardsOrganisation.1.0.0.md) via `data.AcquisitionCompanyID`
+   2. `LogCurveFamily:1.1.0`
+      1. &rarr; [`PropertyType`](reference-data/PropertyType.1.0.0.md), via 
+         [AbstractPropertyType](abstract/AbstractPropertyType.1.0.0.md) `data.PropertyType.PropertyTypeID` and `data.PropertyType.Name`
+      2. &rarr; [`UnitQuantity`](reference-data/UnitQuantity.1.0.0.md), via `data.UnitQuantityID`
+

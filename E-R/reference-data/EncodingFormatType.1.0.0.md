@@ -56,7 +56,7 @@ Used to describe the type of encoding formats.
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
-|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -86,20 +86,21 @@ Used to describe the type of encoding formats.
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 10 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--EncodingFormatType:`|Name|NameAlias[].AliasName|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|`id` with prefix `namespace:reference-data--EncodingFormatType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|application%2Fgeo%2Bjson|application/geo+json|GeoJSON|GeoJSON is an open standard format designed for representing simple geographical features, along with their non-spatial attributes. It is based on the JSON format.|application/geo+json|geojson.org|https://datatracker.ietf.org/doc/html/rfc7946|RFC 7946, August 2016 (with errata)|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA b218521c.|
-|application%2Fpdf|application/pdf|pdf, <br>PDF|Media type for portable document format (PDF).|application/pdf|IANA|https://www.rfc-editor.org/rfc/rfc8118.html|RFC 8118, March 2017|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA e8de6951.|
-|application%2Fvnd.openxmlformats-officedocument.spreadsheetml.sheet|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|XLSX|Excel or OpenOffice spreadsheets.|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|IANA|https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|MURATA Makoto, 2011-03-16|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
-|image%2Fjpeg|image/jpeg|jpg, <br>JPG, <br>jpeg, <br>JPEG, <br>jif, <br>JIF|Media type (previously mime type) for JPEG images.|image/jpeg|IANA|https://www.rfc-editor.org/rfc/rfc2046.html|RFC 2046, November 1996|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796.|
-|image%2Fpng|image/png|png, <br>PNG|Media type for portable network graphic images.|image/png|W3C|https://www.w3.org/TR/PNG/#A-Media-type|PNG Specification W3C, Recommendation 10 November 2003|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796.|
-|image%2Ftiff|image/tiff|tif, <br>tiff, <br>TIF, <br>TIFF|Media type for TIFF (Tag Image File Format) Revision 6.0 is defined in detail by  Adobe.  The documentation can be obtained from Adobe at http://partners.adobe.com/asn/developer/PDFS/TN/TIFF6.pdf.|image/tiff|IANA|https://www.rfc-editor.org/rfc/rfc3302.html|RFC 3302, September 2002|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796.|
-|text%2Fcsv|text/csv|CSV|Text with comma-separated values.|text/csv|IANA|https://tools.ietf.org/html/rfc4180|RFC 4180, October 2005|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
-|text%2Fmarkdown|text/markdown|MD|Text as markdown.|text/markdown|-|https://tools.ietf.org/html/rfc7763|RFC 7763, March 2016|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
-|text%2Fxml|text/xml|XML|Text as Extensible Markup Language (XML).|text/xml|-|https://tools.ietf.org/html/rfc7303|RFC 7303, July 2014|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
-|x-gis%2Fx-shapefile|x-gis/x-shapefile|shapefile|The media type for Esri shapefiles, a vector data format for geographic information systems.|x-gis/x-shapefile|Esri|https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf|ESRI Shapefile Technical Description, July 1998|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA b218521c.|
+|application%2Fgeo%2Bjson|application/geo+json|application/geo+json|GeoJSON|GeoJSON is an open standard format designed for representing simple geographical features, along with their non-spatial attributes. It is based on the JSON format.|geojson.org|https://datatracker.ietf.org/doc/html/rfc7946|RFC 7946, August 2016 (with errata)|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA b218521c.|
+|application%2Fpdf|application/pdf|application/pdf|pdf, <br>PDF|Media type for portable document format (PDF).|IANA|https://www.rfc-editor.org/rfc/rfc8118.html|RFC 8118, March 2017|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA e8de6951.|
+|application%2Fvnd.openxmlformats-officedocument.spreadsheetml.sheet|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|XLSX|Excel or OpenOffice spreadsheets.|IANA|https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|MURATA Makoto, 2011-03-16|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
+|image%2Fjpeg|image/jpeg|image/jpeg|jpg, <br>JPG, <br>jpeg, <br>JPEG, <br>jif, <br>JIF|Media type (previously mime type) for JPEG images.|IANA|https://www.rfc-editor.org/rfc/rfc2046.html|RFC 2046, November 1996|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796.|
+|image%2Fpng|image/png|image/png|png, <br>PNG|Media type for portable network graphic images.|W3C|https://www.w3.org/TR/PNG/#A-Media-type|PNG Specification W3C, Recommendation 10 November 2003|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796.|
+|image%2Ftiff|image/tiff|image/tiff|tif, <br>tiff, <br>TIF, <br>TIFF|Media type for TIFF (Tag Image File Format) Revision 6.0 is defined in detail by  Adobe.  The documentation can be obtained from Adobe at http://partners.adobe.com/asn/developer/PDFS/TN/TIFF6.pdf.|IANA|https://www.rfc-editor.org/rfc/rfc3302.html|RFC 3302, September 2002|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796.|
+|text%2Fcsv|text/csv|text/csv|CSV|Text with comma-separated values.|IANA|https://tools.ietf.org/html/rfc4180|RFC 4180, October 2005|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
+|text%2Fmarkdown|text/markdown|text/markdown|MD|Text as markdown.|-|https://tools.ietf.org/html/rfc7763|RFC 7763, March 2016|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
+|text%2Fxml|text/xml|text/xml|XML|Text as Extensible Markup Language (XML).|-|https://tools.ietf.org/html/rfc7303|RFC 7303, July 2014|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|
+|x-gis%2Fx-shapefile|x-gis/x-shapefile|x-gis/x-shapefile|shapefile|The media type for Esri shapefiles, a vector data format for geographic information systems.|Esri|https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf|ESRI Shapefile Technical Description, July 1998|Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA b218521c.|
 
 
  
@@ -108,12 +109,12 @@ Used to describe the type of encoding formats.
 
 # EncodingFormatType.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [AbstractDataset.1.0.0](../abstract/AbstractDataset.1.0.0.md) | EncodingFormatTypeID | one |
-| Referred to by | [AbstractFileSourceInfo.1.0.0](../abstract/AbstractFileSourceInfo.1.0.0.md) | EncodingFormatTypeID | one |
-| Referred to by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | EncodingFormatTypeID | one |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractDataset.1.0.0](../abstract/AbstractDataset.1.0.0.md) | EncodingFormatTypeID | one |  |
+| Referred to by | [AbstractFileSourceInfo.1.0.0](../abstract/AbstractFileSourceInfo.1.0.0.md) | EncodingFormatTypeID | one |  |
+| Referred to by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | EncodingFormatTypeID | one |  |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

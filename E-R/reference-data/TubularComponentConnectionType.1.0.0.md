@@ -56,7 +56,7 @@ Used to describe the type of tubular component connections.
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
-|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -86,20 +86,21 @@ Used to describe the type of tubular component connections.
 
 * Status: Published
 * Governance: LOCAL
+* The table below shows all 10 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TubularComponentConnectionType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--TubularComponentConnectionType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|AnyCementedInPlace|Any.Cemented-in-Place|Cemented in Place typed connection for any type of Tubular Component|AnyCementedInPlace|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|CasingLanded|Casing.Landed|Landed typed connection of a Casing Component|CasingLanded|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|CasingSelfSealingThreaded|Casing.Self-Sealing-Threaded|Self-Sealing-Threaded  typed connection of a Casing Component|CasingSelfSealingThreaded|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|RodEatingNippleCup|Rod.Eating Nipple-Cup|Eating Nipple-Cup  typed connection of a Rod Component|RodEatingNippleCup|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|TubingDogsCompressionFitNotSealed|Tubing.DogsCompressionFit-NotSealed|Dogs Compression Fit NotSealed  typed connection of a Tubing Component|TubingDogsCompressionFitNotSealed|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|box|box|Component connection from &#x27;box&#x27; type|box|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|flange|flange|Component connection from &#x27;flange&#x27; type|flange|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|mandrel|mandrel|Component connection from &#x27;mandrel&#x27; type|mandrel|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|pin|pin|Component connection from &#x27;pin&#x27; type|pin|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
-|welded|welded|Component connection from &#x27;welded&#x27; type|welded|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|AnyCementedInPlace|AnyCementedInPlace|Any.Cemented-in-Place|Cemented in Place typed connection for any type of Tubular Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|CasingLanded|CasingLanded|Casing.Landed|Landed typed connection of a Casing Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|CasingSelfSealingThreaded|CasingSelfSealingThreaded|Casing.Self-Sealing-Threaded|Self-Sealing-Threaded  typed connection of a Casing Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|RodEatingNippleCup|RodEatingNippleCup|Rod.Eating Nipple-Cup|Eating Nipple-Cup  typed connection of a Rod Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|TubingDogsCompressionFitNotSealed|TubingDogsCompressionFitNotSealed|Tubing.DogsCompressionFit-NotSealed|Dogs Compression Fit NotSealed  typed connection of a Tubing Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|box|box|box|Component connection from &#x27;box&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|flange|flange|flange|Component connection from &#x27;flange&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|mandrel|mandrel|mandrel|Component connection from &#x27;mandrel&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|pin|pin|pin|Component connection from &#x27;pin&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
+|welded|welded|welded|Component connection from &#x27;welded&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|
 
 
  
@@ -108,11 +109,11 @@ Used to describe the type of tubular component connections.
 
 # TubularComponentConnectionType.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
-| Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentTopConnectionTypeID | one |
-| Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentBottomConnectionTypeID | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentTopConnectionTypeID | one |  |
+| Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentBottomConnectionTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

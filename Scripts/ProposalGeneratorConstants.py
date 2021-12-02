@@ -38,8 +38,8 @@ class ProposalGeneratorConstants(object):
     REC_STS = REC_NAMES[19]
     REC_ACM = REC_NAMES[20]
     ABSTRACTIONS = ['abstract/AbstractFacility.', 'abstract/AbstractProject.', 'abstract/AbstractWorkProductComponent.',
-                    'abstract/AbstractWPCGroupType.', 'abstract/AbstractReferenceType.',
-                    'abstract/AbstractCommonResources']
+                    'abstract/AbstractWPCGroupType.', 'abstract/AbstractMaster.', 'abstract/AbstractReferenceType.',
+                    'abstract/AbstractCommonResources.']
     GROUP_TYPES = ['master-data', 'master-data/Facility', 'master-data/Project', 'master-data/SideCar',
                    'reference-data', 'abstract', 'work-product',
                    'work-product-component', 'work-product-component/SideCar',

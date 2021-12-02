@@ -39,15 +39,13 @@ class Utility(object):
 
     @staticmethod
     def __get_root_path(root):
-        if os.path.isfile(root):
-            path = os.path.abspath(os.path.dirname(root))
-        else:
-            path = root
-        return path
+        return os.path.abspath(os.path.dirname(root)) if os.path.isfile(root) else root
 
     @staticmethod
     def load_json(path):
         """Load a JSON file given as path"""
+        if path is None:
+            Logger.error_abort('Error loading JSON - source schema does not exist')
         try:
             with open(path, "r", encoding=Constants.UTF8) as text_file:
                 j_obj = json.load(text_file)
@@ -74,8 +72,7 @@ class Utility(object):
         parts[0] = os.path.abspath(top_path)
         if sub_folder is not None:
             parts[0] = os.path.join(parts[0], sub_folder)
-        target = os.path.join(*parts)
-        return target
+        return os.path.join(*parts)
 
     @staticmethod
     def get_authoring_path(name: str, exit_on_error=True) -> Union[str, None]:

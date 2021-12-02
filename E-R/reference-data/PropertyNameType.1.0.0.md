@@ -56,7 +56,7 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
-|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -86,17 +86,18 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 7 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PropertyNameType:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--PropertyNameType:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|Delta|Delta|Anisotropy parameter - near offset |Delta|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
-|Epsilon|Epsilon|Anisotropy parameter - horizontal versus vertical difference|Epsilon|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
-|Eta|Eta|Anisotropy parameter - long offset deviation from nmo|Eta|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
-|V0|V0|Velocity parameter - zero offset|V0|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
-|Vnmo|Vnmo|Velocity parameter - hyperbolic moveout|Vnmo|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
-|Vp|Vp|Velocity parameter - primary wave group velocity|Vp|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
-|Vs|Vs|Velocity parameter - shear wave group velocity|Vs|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
+|Delta|Delta|Delta|Anisotropy parameter - near offset |Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
+|Epsilon|Epsilon|Epsilon|Anisotropy parameter - horizontal versus vertical difference|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
+|Eta|Eta|Eta|Anisotropy parameter - long offset deviation from nmo|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
+|V0|V0|V0|Velocity parameter - zero offset|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
+|Vnmo|Vnmo|Vnmo|Velocity parameter - hyperbolic moveout|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
+|Vp|Vp|Vp|Velocity parameter - primary wave group velocity|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
+|Vs|Vs|Vs|Velocity parameter - shear wave group velocity|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|
 
 
  
@@ -105,10 +106,10 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 
 # PropertyNameType.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
-| Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | PropertyNameTypes[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | PropertyNameTypes[] | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -28,9 +28,9 @@ A schema fragment providing a spatial reference context, i.e. relationship(s) to
 
 # AbstractSpatialReference.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [FileCollection.Esri.Shape.1.0.0](../dataset/FileCollection.Esri.Shape.1.0.0.md) | SpatialReference | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [FileCollection.Esri.Shape.1.0.0](../dataset/FileCollection.Esri.Shape.1.0.0.md) | SpatialReference | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

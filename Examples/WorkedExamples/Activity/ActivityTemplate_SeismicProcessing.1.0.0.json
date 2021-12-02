@@ -28,6 +28,8 @@
   },
   "meta": [],
   "data": {
+    "Name": "Seismic Processing",
+    "Description": "A template for a seismic processing work-step. This template is likely consisting of multiple child activity templates, which are not worked out here. The main purpose is to demonstrate the linking of activity templates via ActivityTemplateArc.",
     "Source": "Ian Adams, Shell",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "VersionCreationReason": "Demonstrate workflow design",

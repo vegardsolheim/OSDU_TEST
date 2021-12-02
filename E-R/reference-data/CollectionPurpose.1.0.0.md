@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# CollectionPurpose [Status: Pending]
+# CollectionPurpose [Status: Accepted]
 A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CollectionPurpose:1.0.0`
 * Governance Authorities: OSDU
@@ -57,7 +57,7 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
-|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -96,15 +96,16 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--CollectionPurpose:`|Name|Description|Code|AttributionAuthority|Source|AttributionPublication|
+|`id` with prefix `namespace:reference-data--CollectionPurpose:`|Code|Name|Description|AttributionAuthority|Source|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|
-|Folder|Folder|A collection which a human being has created to arbitrarily differentiate some data especially in a UI tree view of its data.|Folder|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
-|Project|Project |A Project generally contains one to multiple collections. A Project is often the highest hierarchical level of collections.|Project |OSDU|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|-|
-|Realization|Realization|A collection of members within a case representing a given parameter combination.|Realization|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
-|Scenario|Scenario|A collection containing members of scenario, which is a group of realizations, often based on multiple hypothesis. A scenario may be modelled all the way to one or multiple cases (that differ in the values drawn from the same statistical distributions of parameters). |Scenario|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
-|Study|Study|A collection containing members of a same analysis context.|Study|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
+|Folder|Folder|Folder|A collection which a human being has created to arbitrarily differentiate some data especially in a UI tree view of its data.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
+|Project|Project |Project |A Project generally contains one to multiple collections. A Project is often the highest hierarchical level of collections.|OSDU|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|-|
+|Realization|Realization|Realization|A collection of members within a case representing a given parameter combination.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
+|Scenario|Scenario|Scenario|A collection containing members of scenario, which is a group of realizations, often based on multiple hypothesis. A scenario may be modelled all the way to one or multiple cases (that differ in the values drawn from the same statistical distributions of parameters). |Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
+|Study|Study|Study|A collection containing members of a same analysis context.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
 
 
  
@@ -113,10 +114,10 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 
 # CollectionPurpose.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | PurposeID | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | PurposeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -58,7 +58,7 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
-|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -97,16 +97,17 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellLogSamplingDomainType:`|Name|Description|Code|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|`id` with prefix `namespace:reference-data--WellLogSamplingDomainType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Depth|Depth|Sampling is along the wellbore from the vertical reference point as defined in WellLog data.VerticalMeasurement.|Depth|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
-|SeismicOneWayTravelTime|Seismic One-Way Travel Time|Sampling is in seismic one-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|SeismicOneWayTravelTime|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
-|SeismicTwoWayTravelTime|Seismic Two Way Travel Time|Sampling is in seismic two-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|SeismicTwoWayTravelTime|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
-|TimePast-1900-01-01|Time past Jan 1, 1900|Sampling is  in time past the Network Time Protocol epoch January 1, 1900. If WellLog data.ZeroTime is populated, it is measured relative to data.ZeroTime.|TimePast-1900-01-01|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
-|TimePast-1970-01-01|Time past Jan 1, 1970|Sampling is in time past 1970-01-01T00:00:00, the UNIX epoch. If WellLog data.ZeroTime is populated, it is measured relative to data.ZeroTime.|TimePast-1970-01-01|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
-|TimeUnreferenced|Time Unreferenced|Sampling is in non-absolute time, e.g. a simulated calendar time.|TimeUnreferenced|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
+|Depth|Depth|Depth|Sampling is along the wellbore from the vertical reference point as defined in WellLog data.VerticalMeasurement.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
+|SeismicOneWayTravelTime|SeismicOneWayTravelTime|Seismic One-Way Travel Time|Sampling is in seismic one-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
+|SeismicTwoWayTravelTime|SeismicTwoWayTravelTime|Seismic Two Way Travel Time|Sampling is in seismic two-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
+|TimePast-1900-01-01|TimePast-1900-01-01|Time past Jan 1, 1900|Sampling is  in time past the Network Time Protocol epoch January 1, 1900. If WellLog data.ZeroTime is populated, it is measured relative to data.ZeroTime.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
+|TimePast-1970-01-01|TimePast-1970-01-01|Time past Jan 1, 1970|Sampling is in time past 1970-01-01T00:00:00, the UNIX epoch. If WellLog data.ZeroTime is populated, it is measured relative to data.ZeroTime.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
+|TimeUnreferenced|TimeUnreferenced|Time Unreferenced|Sampling is in non-absolute time, e.g. a simulated calendar time.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|
 
 
  
@@ -115,10 +116,10 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 
 # WellLogSamplingDomainType.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
-| Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | SamplingDomainTypeID | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | SamplingDomainTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

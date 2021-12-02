@@ -56,7 +56,7 @@ Reference data for header names of standard fields used in storage file formats,
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
-|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -86,34 +86,35 @@ Reference data for header names of standard fields used in storage file formats,
 
 * Status: Published
 * Governance: OPEN
+* The table below shows all 24 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--HeaderKeyName:`|Name|Description|Code|Source|
+|`id` with prefix `namespace:reference-data--HeaderKeyName:`|Code|Name|Description|Source|
 |-----|-----|-----|-----|-----|
-|CMPX|CMPX|X coordinate of bin center|CMPX|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|CMPY|CMPY|Y coordinate of bin center|CMPY|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|CMP|CMP|Bin number for 2D|CMP|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|Crossline|Crossline|Crossline coordinate of bin center|Crossline|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|DATUMELEVREC|Datum Elevation REC|Elevation of vertical datum at receiver, referenced to geodetic datum of CRS|DATUMELEVREC|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|DATUMELEVSRC|Datum Elevation SRC|Elevation of vertical datum at source, referenced to geodetic datum of CRS|DATUMELEVSRC|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|Inline|Inline|Inline coordinate of bin center|Inline|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|NSAMP|NSAMP|Number of samples|NSAMP|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|RECELEV|REC-Elev|Receiver elevation|RECELEV|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|RECWATERZ|REC-Water-Z|Receiver water depth|RECWATERZ|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|RECX|RECX|X coordinate of receiver|RECX|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|RECY|RECY|Y coordinate of receiver|RECY|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|SAMPINT|SAMPINT|Sample interval|SAMPINT|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|SPSCALAR|SP-Scalar|Scalar for Shotpoint number|SPSCALAR|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|SP|SP|Shotpoint number|SP|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|SRCELEV|SRC-Elev|Source ground elevation|SRCELEV|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|SRCWATERZ|SRC-Water-Z|Source water depth|SRCWATERZ|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|SRCX|SRCX|X coordinate of energy source|SRCX|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|SRCY|SRCY|Y coordinate of energy source|SRCY|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|SRCZ|SRCZ|Source depth|SRCZ|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|STARTTIME|Start Time|The time associated with the first sample, often the delay recording time.|STARTTIME|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|TIMEDATUM|Time Datum|Elevation at zero time, usually referenced to MSL.|TIMEDATUM|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|XYSCALAR|XY-Scalar|Scalar for position coordinates|XYSCALAR|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|ZSCALAR|Z-Scalar|Scalar for elevations|ZSCALAR|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|CMPX|CMPX|CMPX|X coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|CMPY|CMPY|CMPY|Y coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|CMP|CMP|CMP|Bin number for 2D|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|Crossline|Crossline|Crossline|Crossline coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|DATUMELEVREC|DATUMELEVREC|Datum Elevation REC|Elevation of vertical datum at receiver, referenced to geodetic datum of CRS|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|DATUMELEVSRC|DATUMELEVSRC|Datum Elevation SRC|Elevation of vertical datum at source, referenced to geodetic datum of CRS|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|Inline|Inline|Inline|Inline coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|NSAMP|NSAMP|NSAMP|Number of samples|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|RECELEV|RECELEV|REC-Elev|Receiver elevation|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|RECWATERZ|RECWATERZ|REC-Water-Z|Receiver water depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|RECX|RECX|RECX|X coordinate of receiver|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|RECY|RECY|RECY|Y coordinate of receiver|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SAMPINT|SAMPINT|SAMPINT|Sample interval|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SPSCALAR|SPSCALAR|SP-Scalar|Scalar for Shotpoint number|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SP|SP|SP|Shotpoint number|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SRCELEV|SRCELEV|SRC-Elev|Source ground elevation|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SRCWATERZ|SRCWATERZ|SRC-Water-Z|Source water depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SRCX|SRCX|SRCX|X coordinate of energy source|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SRCY|SRCY|SRCY|Y coordinate of energy source|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|SRCZ|SRCZ|SRCZ|Source depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|STARTTIME|STARTTIME|Start Time|The time associated with the first sample, often the delay recording time.|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|TIMEDATUM|TIMEDATUM|Time Datum|Elevation at zero time, usually referenced to MSL.|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|XYSCALAR|XYSCALAR|XY-Scalar|Scalar for position coordinates|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|ZSCALAR|ZSCALAR|Z-Scalar|Scalar for elevations|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
 
 
  
@@ -122,10 +123,10 @@ Reference data for header names of standard fields used in storage file formats,
 
 # HeaderKeyName.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping[].KeyName | many (as array) |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping[].KeyName | many (as array) |  |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
