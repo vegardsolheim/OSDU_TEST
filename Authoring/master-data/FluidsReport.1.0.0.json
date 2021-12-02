@@ -89,7 +89,7 @@
               },
               "TVD": {
                 "type": "number",
-                "title": "T V D",
+                "title": "TVD",
                 "description": "The true vertical depth where the fluid readings were recorded.",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
@@ -578,18 +578,19 @@
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
               },
-              "Company": {
+              "CompanyID": {
                 "type": "string",
                 "title": "Company",
-                "description": "Name of company e.g. Fluids Contracting Company",
+                "description": "Reference to the Company performing the analysis",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
-                "x-osdu-attribution-revision": "evergreen"
+                "x-osdu-attribution-revision": "evergreen",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
-              "Engineer": {
+              "MudEngineer": {
                 "type": "string",
-                "title": "Engineer",
-                "description": "Engineer name",
+                "title": "Mud Engineer",
+                "description": "The name of the Mud Engineer",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"

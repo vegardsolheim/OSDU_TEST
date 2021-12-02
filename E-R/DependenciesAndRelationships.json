@@ -4183,6 +4183,13 @@
         "type": "relation"
       },
       {
+        "cardinality": "*",
+        "name": "Fluid[].CompanyID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
         "cardinality": "1",
         "name": "WellboreID",
         "targetEntity": "Wellbore",
