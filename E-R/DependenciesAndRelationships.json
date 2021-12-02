@@ -2494,6 +2494,13 @@
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DrillingParams[].MudClass",
+        "targetEntity": "MudClass",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ],
     "superseded_by": "BHARun.1.1.0"

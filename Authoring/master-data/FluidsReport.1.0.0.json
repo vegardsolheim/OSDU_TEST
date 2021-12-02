@@ -823,7 +823,7 @@
                   "properties": {
                     "TemperatureRheometer": {
                       "type": "number",
-                      "title": "Temperatuer Rheometer",
+                      "title": "Temperature Rheometer",
                       "description": "The temperature at which the rheometer values were measured",
                       "x-osdu-frame-of-reference": "UOM:temperature",
                       "x-osdu-attribution-authority": "The Open Group",
