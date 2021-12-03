@@ -140,6 +140,147 @@ class WorkbookReaderWriter(object):
                     'Error: no permission to write {} - file opened in Excel?'.format(self.xls_path))
 
 
+class DesiredCatalog(object):
+    C_HEADERS = ['CODESPACE', 'CODE', 'NAME', 'TYPE', 'KIND', 'OSDU "Id"']
+    B_HEADERS = ['CRS', 'CODE', 'CT', 'CODE', 'CRS NAME (LOOKED UP)', 'CT NAME (LOOKED UP)', 'TYPE', 'KIND',
+                 'OSDU "Id"', 'LOOKUP STATUS']
+
+    def __init__(self, path: Union[str, None], wkt_look_up: EsriWkt.EsriWkt):
+        self.ok = path is not None
+        self.crs_s = None
+        self.trf_s = None
+        self.ebc_s = None
+        self.wkt_look_up = wkt_look_up
+        if self.ok:
+            self.wb = openpyxl.load_workbook(filename=path, data_only=True)
+            self.__parse()
+            self.__augment_with_wkt()
+
+    def __parse(self):
+        relevant = ['CRS', 'CT', 'BoundCRS']
+        for sheet in self.wb.sheetnames:
+            if sheet not in relevant:
+                continue
+            if sheet == relevant[0]:
+                self.crs_s = self.__parse_crs_ct_eb(self.wb[sheet], self.C_HEADERS)
+            elif sheet == relevant[1]:
+                self.trf_s = self.__parse_crs_ct_eb(self.wb[sheet], self.C_HEADERS)
+            else:
+                self.ebc_s = self.__parse_crs_ct_eb(self.wb[sheet], self.B_HEADERS)
+
+    def __parse_crs_ct_eb(self, sheet: openpyxl.workbook.workbook.Worksheet, headers: list) -> list:
+        got_header = False
+        ebc = headers == self.B_HEADERS
+        look_up = {}
+        items = []
+        for i, row in enumerate(sheet):
+            if not got_header:
+                got_header = self.__extract_header(row, headers, look_up, ebc)
+            else:
+                item = DesiredCatalogItem(row, look_up)
+                if item.ok:
+                    items.append(item)
+        return items
+
+    @staticmethod
+    def __extract_header(row: tuple, headers: list, look_up: dict, prefix_code) -> bool:
+        last = ''
+        for cell in row:
+            if cell.value in headers:
+                key = '{}_{}'.format(last, cell.value) if prefix_code and cell.value == 'CODE' else cell.value
+                look_up[cell.column] = key
+                look_up[key] = cell.column
+                last = cell.value
+        return len(look_up) == len(headers) * 2
+
+    def __augment_with_wkt(self):
+        found_y = 0
+        found_n = 0
+        for crs in self.crs_s:
+            cid = crs.code()
+            if cid is not None:
+                wkt = self.wkt_look_up.look_up_crs(cid).get(EsriWkt.EsriWkt.WKT)
+                if wkt:
+                    crs.set_wkt(wkt)
+                    found_y += 1
+                else:
+                    found_n += 1
+                    print('{} {} {}'.format(cid, crs.name(), str(crs)))
+        print('CRSs found: {} and not found: {}'.format(found_y, found_n))
+        found_n = 0
+        found_y = 0
+        for trf in self.trf_s:
+            cid = trf.code()
+            if cid is not None:
+                wkt = self.wkt_look_up.look_up_trf(cid).get(EsriWkt.EsriWkt.WKT)
+                if wkt:
+                    trf.set_wkt(wkt)
+                    found_y += 1
+                else:
+                    found_n += 1
+                    print('{} {} {}'.format(cid, trf.name(), str(trf)))
+        print('TRFs found: {} and not found: {}'.format(found_y, found_n))
+
+
+class DesiredCatalogItem(object):
+    __CODESPACE = DesiredCatalog.C_HEADERS[0]
+    __CODE = DesiredCatalog.C_HEADERS[1]
+    __CRS_CODE = 'CRS_' + DesiredCatalog.C_HEADERS[1]
+    __TRF_CODE = 'CT_' + DesiredCatalog.C_HEADERS[1]
+    __NAME = DesiredCatalog.C_HEADERS[2]
+    __TYPE = DesiredCatalog.C_HEADERS[3]
+    __KIND = DesiredCatalog.C_HEADERS[4]
+    __SYS_ID = DesiredCatalog.C_HEADERS[5]
+    __CRS_NAME = DesiredCatalog.B_HEADERS[4]
+    __TRF_NAME = DesiredCatalog.B_HEADERS[5]
+
+    def __init__(self, row: tuple, look_up: dict):
+        self.__properties = {}
+        for cell in row:
+            if cell.column in look_up and cell.value is not None:
+                self.__properties[look_up[cell.column]] = cell.value[1:-1] if \
+                    look_up[cell.column] == self.__SYS_ID else cell.value
+        self.ok = len(self.__properties) == len(look_up) / 2
+
+    def __str__(self):
+        if self.ok:
+            return self.__properties.get(DesiredCatalog.C_HEADERS[5], 'Error in OSDU Id')
+
+    def kind(self) -> Union[str, None]:
+        return self.__properties.get(self.__KIND)
+
+    def code(self) -> Union[str, None]:
+        return self.__properties.get(self.__CODE)
+
+    def eb_crs_code(self) -> Union[str, None]:
+        return self.__properties.get(self.__CRS_CODE)
+
+    def eb_crs_name(self) -> Union[str, None]:
+        return self.__properties.get(self.__CRS_NAME)
+
+    def eb_trf_code(self) -> Union[str, None]:
+        return self.__properties.get(self.__TRF_CODE)
+
+    def eb_trf_name(self) -> Union[str, None]:
+        return self.__properties.get(self.__TRF_NAME)
+
+    def item_type(self) -> Union[str, None]:
+        return self.__properties.get(self.__TYPE)
+
+    def sys_id(self) -> Union[str, None]:
+        return self.__properties.get(self.__SYS_ID)
+
+    def name(self) -> Union[str, None]:
+        return self.__properties.get(self.__NAME)
+
+    def codespace(self) -> Union[str, None]:
+        return self.__properties.get(self.__CODESPACE)
+
+    def set_wkt(self, wkt: str):
+        if self.ok:
+            self.__properties[EsriWkt.EsriWkt.WKT] = wkt
+
+
 class GeoRepository(object):
     GEO_REPOSITORY_URL = 'https://apps.epsg.org/api/v1/{}/{}'
     LOCAL_CACHE = os.path.join(os.path.dirname(__file__), '.http_cache')
@@ -214,9 +355,9 @@ class GeoRepository(object):
         j_obj = json.loads(response.text)
         if len(j_obj) > 0:
             if (
-                'Results' in j_obj
-                and len(j_obj['Results']) > 0
-                or 'Results' not in j_obj
+                    'Results' in j_obj
+                    and len(j_obj['Results']) > 0
+                    or 'Results' not in j_obj
             ):
                 GeoRepository.__save_json(path, j_obj)
             else:
@@ -316,10 +457,13 @@ class EpsgManifestGenerator(object):
                             default='OSDU')
         parser.add_argument('-url', help='The url to the GeoRepository API (including a trailing "/").',
                             default='https://apps.epsg.org/api/v1/')
+        parser.add_argument('-source', help='the absolute path to the standard workbook with geospatial definitions. ',
+                            default='CRS_CT_EBCRS_list_OSDU.xlsx')
         parser.add_argument('-workbook', help='Transfer definitions to the workbook, default False.',
                             action='store_true', default=False)
         arguments = parser.parse_args()
         self.esri = EsriWkt.EsriWkt()
+        self.desired_catalog = DesiredCatalog(self.__set_crs_list(arguments.source), self.esri)
         self.units = UnitOfMeasures()
         GeoRepository.set_url(arguments.url)
         self.non_std_code_space = arguments.code_space
@@ -378,7 +522,7 @@ class EpsgManifestGenerator(object):
             for key, value in data.items():
                 ctx = copy.deepcopy(context)
                 if isinstance(value, list):
-                    ctx.append(key+'[]')
+                    ctx.append(key + '[]')
                 else:
                     ctx.append(key)
                 EpsgManifestGenerator.__fill_one_record(ctx, value, record)
@@ -790,11 +934,11 @@ class EpsgManifestGenerator(object):
         if isinstance(target_object, CoordinateReferenceSystem.CoordinateReferenceSystem):
             family = CoordinateReferenceSystem
         elif isinstance(
-            target_object,
-            (
-                CoordinateTransformation.CoordinateTransformation,
-                CoordinateTransformation.ConcatenatedTransformation,
-            ),
+                target_object,
+                (
+                        CoordinateTransformation.CoordinateTransformation,
+                        CoordinateTransformation.ConcatenatedTransformation,
+                ),
         ):
             family = CoordinateTransformation
         else:
@@ -971,6 +1115,17 @@ class EpsgManifestGenerator(object):
                 manifest = self.trf_catalog.get(cat_id)
             result = manifest.get('data')
         return result
+
+    @staticmethod
+    def __set_crs_list(source: str) -> Union[str, None]:
+        if os.path.isfile(source) and os.path.exists(source):
+            print(os.path.abspath(source))
+            return os.path.abspath(source)
+        else:
+            path = os.path.join(os.path.dirname(__file__), 'OSDU', source)
+            if os.path.isfile(path) and os.path.exists(path):
+                return os.path.abspath(path)
+        return None
 
 
 class UnitOfMeasures(object):
