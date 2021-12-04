@@ -293,15 +293,21 @@ class GeoRepository(object):
     HEADERS = {
         'Accept': 'application/json'
     }
+    GEO_CRS_2D = 'geographic 2D'
     TYPE_LOOKUP = {'projected': 'ProjectedCoordRefSystem',
-                   'geographic 2D': 'GeodeticCoordRefSystem',
+                   GEO_CRS_2D: 'GeodeticCoordRefSystem',
                    'geographic 3D': 'GeodeticCoordRefSystem',
                    'geocentric': 'GeodeticCoordRefSystem',
                    'vertical': 'VerticalCoordRefSystem'}
     ENUM_LOOKUP = {'projected': CoordinateReferenceSystem.CRSType.PROJECTED_CRS,
-                   'geographic 2D': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
+                   'dynamic projected': CoordinateReferenceSystem.CRSType.PROJECTED_CRS,
+                   GEO_CRS_2D
+: CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
+                   'dynamic geographic 2D': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
                    'geographic 3D': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
+                   'dynamic geographic 3D': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
                    'geocentric': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
+                   'dynamic geocentric': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
                    'bound CRS': CoordinateReferenceSystem.CRSType.BOUND_CRS,
                    'vertical': CoordinateReferenceSystem.CRSType.VERTICAL_CRS}
 
@@ -328,7 +334,7 @@ class GeoRepository(object):
         )
 
     @staticmethod
-    def get_item(geo_repository_type: str, code: str) -> dict:
+    def get_item(geo_repository_type: str, code: str) -> Union[dict, None]:
         path = GeoRepository.create_path(geo_repository_type, code)
         if os.path.isfile(path):
             try:
@@ -344,7 +350,7 @@ class GeoRepository(object):
                 if response.status_code in range(200, 300):
                     return GeoRepository.__extract_one_item(path, response)
                 else:
-                    Logger.error_abort('Error on request {}: {}.'.format(url, str(response.text)))
+                    Logger.log_error_or_warning('Error on request {}: {}.'.format(url, str(response.text)))
             except requests.exceptions.RequestException as err:
                 Logger.error_abort('Error on request {}: {}.'.format(url, str(err)))
             except json.decoder.JSONDecodeError as err:
@@ -436,8 +442,9 @@ class EpsgManifestGenerator(object):
     CRS_KIND = '{}:reference-data--CoordinateReferenceSystem:1.0.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
     TRF_KIND = '{}:reference-data--CoordinateTransformation:1.0.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
     SEP = '::'
-    ID_FMT = SEP.join(3 * ['{}'])
-    PR_VERSION = 'PE_10_3_1'
+    ID_FMT = '{}:{}::{}'
+    ID_EB_FMT = '{}:{}::{}_{}::{}'
+    PR_VERSION = 'PE_10_9_1'
     # property names
     NAME = 'Name'
     CODE = 'Code'
@@ -461,6 +468,8 @@ class EpsgManifestGenerator(object):
                             default='CRS_CT_EBCRS_list_OSDU.xlsx')
         parser.add_argument('-workbook', help='Transfer definitions to the workbook, default False.',
                             action='store_true', default=False)
+        self.total = 0
+        self.count = 0
         arguments = parser.parse_args()
         self.esri = EsriWkt.EsriWkt()
         self.desired_catalog = DesiredCatalog(self.__set_crs_list(arguments.source), self.esri)
@@ -469,24 +478,69 @@ class EpsgManifestGenerator(object):
         self.non_std_code_space = arguments.code_space
         self.crs_catalog = self.__load_crs_manifest()
         self.trf_catalog = self.__load_trf_manifest()
-        self.crs = arguments.crs
-        self.trf = arguments.trf
-        if self.crs is not None:
-            lb_crs = self.__create_lb_crs(self.crs)
-            print('Created CRS {}'.format(self.__get_catalog_item_name(lb_crs)))
-        if self.trf is not None:
-            trf = self.__create_trf(self.trf)
-            print('Created TRF {}'.format(self.__get_catalog_item_name(trf)))
-        if self.crs is not None and self.trf is not None:
-            eb = self.__create_bound_crs()
-            print('Created BoundCRS {}'.format(self.__get_catalog_item_name(eb)))
-
-        if self.crs is not None or self.trf is not None:
-            self.__save_crs_manifest()
-            self.__save_trf_manifest()
+        if arguments.crs is None and arguments.trf is None:
+            self.__process_desired_catalog()
+        else:
+            self.crs = arguments.crs
+            self.trf = arguments.trf
+            if self.crs:
+                self.total += 1
+            if self.trf:
+                self.total += 1
+            if self.crs and self.trf:
+                self.total += 1
+            self.__process_one_crs_or_ct()
         if arguments.workbook:
             self.__transfer_to_crs_workbook()
             self.__transfer_to_trf_workbook()
+
+    def __process_desired_catalog(self):
+        self.total = len(self.desired_catalog.crs_s) + len(self.desired_catalog.trf_s) + len(self.desired_catalog.ebc_s)
+        self.__create_desired_crs_s(GeoRepository.GEO_CRS_2D)
+        self.__create_desired_crs_s()
+        self.__create_desired_trf_s()
+        self.__create_desired_eb_crs_s()
+
+    def __create_desired_crs_s(self, kind=''):
+        self.trf = None
+        for item in self.desired_catalog.crs_s:
+            if item.kind() is not None and item.code() is not None:
+                self.crs = None
+                if item.kind() == kind or item.kind() != kind and kind == '':
+                    self.crs = item.code()
+                    self.__process_one_crs_or_ct()
+
+    def __create_desired_trf_s(self):
+        self.crs = None
+        for item in self.desired_catalog.trf_s:
+            if item.code() is not None:
+                self.trf = item.code()
+                self.__process_one_crs_or_ct()
+
+    def __create_desired_eb_crs_s(self):
+        self.crs = None
+        for item in self.desired_catalog.ebc_s:
+            if item.eb_crs_code() is not None and item.eb_trf_code() is not None:
+                self.crs = item.eb_crs_code()
+                self.trf = item.eb_trf_code()
+                self.__process_one_crs_or_ct()
+
+    def __process_one_crs_or_ct(self):
+        if self.crs is not None:
+            lb_crs = self.__create_lb_crs(self.crs)
+            self.count += 1
+            print('Created CRS {} of {}: "{}"'.format(self.count, self.total, self.__get_catalog_item_name(lb_crs)))
+        if self.trf is not None:
+            self.count += 1
+            trf = self.__create_trf(self.trf)
+            print('Created TRF {} of {}: "{}"'.format(self.count, self.total, self.__get_catalog_item_name(trf)))
+        if self.crs is not None and self.trf is not None:
+            self.count += 1
+            eb = self.__create_bound_crs()
+            print('Created BoundCRS {} of {}: "{}'.format(self.count, self.total, self.__get_catalog_item_name(eb)))
+        if self.crs is not None or self.trf is not None:
+            self.__save_crs_manifest()
+            self.__save_trf_manifest()
 
     def __transfer_to_crs_workbook(self):
         path = os.path.join(*self.CRS_WB)
@@ -586,7 +640,10 @@ class EpsgManifestGenerator(object):
         keys = sorted(self.crs_catalog.keys())
         for key in keys:
             record = self.crs_catalog[key]
-            crs = CoordinateReferenceSystem.coordinate_reference_system_to_dict(record['data'])
+            if not isinstance(record['data'], dict):
+                crs = CoordinateReferenceSystem.coordinate_reference_system_to_dict(record['data'])
+            else:
+                crs = record['data']
             record['data'] = crs
             crs_list.append(record)
         path = os.path.join(*EpsgManifestGenerator.CRS_MANIFEST)
@@ -597,7 +654,10 @@ class EpsgManifestGenerator(object):
         keys = sorted(self.trf_catalog.keys())
         for key in keys:
             record = self.trf_catalog[str(key)]
-            trf = CoordinateTransformation.coordinate_transformation_to_dict(record['data'])
+            if not isinstance(record['data'], dict):
+                trf = CoordinateTransformation.coordinate_transformation_to_dict(record['data'])
+            else:
+                trf = record['data']
             record['data'] = trf
             trf_list.append(record)
         path = os.path.join(*EpsgManifestGenerator.TRF_MANIFEST)
@@ -643,6 +703,9 @@ class EpsgManifestGenerator(object):
     def __create_bound_crs(self):
         crs, crs_id = self.__look_up_crs(self.crs)
         trf, trf_id = self.__look_up_trf(self.trf)
+        if crs is None or trf is None:
+            Logger.log_error_or_warning('Problems with BoundCRS {} {}'.format(self.crs, self.trf))
+            return 'No id'
         data = CoordinateReferenceSystem.CoordinateReferenceSystem()
         code = crs.code_as_number * 1000 + trf.variant
         data.code = str(code)
@@ -651,7 +714,11 @@ class EpsgManifestGenerator(object):
         data.transformation = self.__extract_b_crs_trf(trf, trf_id)
         data.kind = 'bound CRS'
         data.coordinate_reference_system_type = CoordinateReferenceSystem.CRSType.BOUND_CRS
-        data.id = self.ID_FMT.format(data.coordinate_reference_system_type.value, self.non_std_code_space, code)
+        data.id = self.ID_EB_FMT.format(data.coordinate_reference_system_type.value,
+                                        data.source_crs.authority_code.authority,
+                                        data.source_crs.authority_code.code,
+                                        data.transformation.authority_code.authority,
+                                        data.transformation.authority_code.code)
         data.name = self.__create_eb_name(crs, trf)
         record = self.__create_manifest_record(self.CRS_KIND, data.id, data)
         # borrow from crs:
@@ -764,7 +831,7 @@ class EpsgManifestGenerator(object):
     def __create_trf(self, code: str) -> str:
         item_id = ''
         trf = GeoRepository.get_trf(code)
-        if len(trf) > 0:
+        if trf and len(trf) > 0:
             data = CoordinateTransformation.coordinate_transformation_from_dict(dict())
             data.name = trf.get(self.NAME)
             data.code = code

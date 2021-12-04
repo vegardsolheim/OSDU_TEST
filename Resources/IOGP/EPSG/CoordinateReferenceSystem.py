@@ -1090,5 +1090,4 @@ def coordinate_reference_system_from_dict(s: Any) -> CoordinateReferenceSystem:
 
 def coordinate_reference_system_to_dict(x: CoordinateReferenceSystem) -> Any:
     crs = to_class(CoordinateReferenceSystem, x)
-    cleaned = {k: v for k, v in crs.items() if v is not None}
-    return cleaned
+    return {k: v for k, v in crs.items() if v is not None}
