@@ -1,3 +1,5 @@
+import copy
+import sys
 import datetime
 import json
 import os
@@ -7,6 +9,7 @@ import pathlib
 import urllib
 import fnmatch
 import argparse
+from shutil import copy2
 from typing import Union, Tuple
 from git import Repo
 # noinspection PyPackageRequirements
@@ -69,6 +72,7 @@ class Constants(object):
     # exclusions
     EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State', '(COMMENTS: insert comment)']
     EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx']
+    OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     ACTION = EXCLUDED_COLUMNS[0]
     STATE = EXCLUDED_COLUMNS[2]
     DO_NOT_ADD = ['Rejected', 'Deferred', 'Skip', 'Remove']
@@ -418,7 +422,10 @@ class TypeCatalog(object):
         return result
 
     def governance_model(self, kind: str) -> str:
-        t = self.__types.get(kind)
+        if Constants.OSDU_CRS_CT_CATALOG_XLS.replace('.xlsx', '') in kind:
+            t = self.__types.get(Constants.REF_DATA + Constants.GROUP_TYPE_SEPARATOR + 'CoordinateReferenceSystem')
+        else:
+            t = self.__types.get(kind)
         if t:
             return t.get('GovernanceModel', 'Missing')
         un_versioned_kind = ':'.join(kind.split(':')[:-1])
@@ -686,23 +693,38 @@ class ManifestGenerator(object):
                 print('Reading {}...'.format(os.path.basename(d[Constants.PATH])))
                 path = d[Constants.PATH]
                 reader = WorkbookReader(file_path=path)
+                self.entity = reader.entity
                 if reader.is_ok():
-                    self.entity = reader.entity
-                    Constants.CURRENT_ENTITY = reader.entity
-                    Constants.SPELL.context = reader.entity
-                    fn = '{}{}'.format(reader.entity, Constants.JSON)
-                    versioned_type = self.__kind_fragment_from_file_name(reader.entity)
-                    full_type = '{}{}{}'.format(Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR, versioned_type)
-                    gov = self.type_catalog.governance_model(full_type)
-                    m_file = os.path.join(Constants.MANIFESTS, Constants.REF_DATA, gov, fn)
+                    m_file = self.__set_up_manifest_file_path(d)
                     self.__create_manifest_records(reader, m_file, d[Constants.SHA])
                     print('Generated {}.'.format(os.path.basename(m_file)))
-                    d[Constants.MANIFEST] = m_file
+                elif 'Coordinate' in path:
+                    d = self.data.get(Constants.OSDU_CRS_CT_CATALOG_XLS, {})
+                    m_file = self.__set_up_manifest_file_path(d)
+                    self.__copy_from_iogp_resources(d, m_file)
+                    print('Copied {}.'.format(os.path.basename(m_file)))
                 else:
                     print('No manifest created - empty workbook.')
         if self.to_process is None or 'MergedManifests' in self.to_process:
             self.__merge_manifests()
         self.__order_manifests()
+
+    def __set_up_manifest_file_path(self, d: dict):
+        Constants.CURRENT_ENTITY = self.entity
+        Constants.SPELL.context = self.entity
+        fn = '{}{}'.format(self.entity, Constants.JSON)
+        versioned_type = self.__kind_fragment_from_file_name(self.entity)
+        full_type = '{}{}{}'.format(Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR, versioned_type)
+        gov = self.type_catalog.governance_model(full_type)
+        m_file = os.path.join(Constants.MANIFESTS, Constants.REF_DATA, gov, fn)
+        d[Constants.MANIFEST] = m_file
+        return m_file
+
+    def __copy_from_iogp_resources(self, d: dict, path: str):
+        fn = os.path.basename(path)
+        src = os.path.join(Constants.ROOT, Constants.RESOURCES, 'IOGP', Constants.MANIFESTS, Constants.REF_DATA, fn)
+        trg = os.path.join(Constants.ROOT, path)
+        copy2(src, trg)
 
     def __process_this_one(self, ref_value_workbook: str) -> bool:
         if self.to_process is None:
@@ -978,11 +1000,15 @@ class ManifestGenerator(object):
 
     def __get_json_manifests_links(self, d: dict) -> str:
         r_p = self.__get_relative_path(os.path.abspath(d[Constants.MANIFEST]))
+        make_link = os.path.isfile(d[Constants.MANIFEST])
         k = os.path.basename(d[Constants.MANIFEST])
         bn = os.path.splitext(os.path.basename(d[Constants.MANIFEST]))[0]
         sn = self.sequence_look_up.get(bn)
         sn = ' [{}]'.format(sn) if sn is not None else ''
-        mf_link = '&rarr; [{}]({}){}'.format(k, r_p, sn)
+        if make_link:
+            mf_link = '&rarr; [{}]({}){}'.format(k, r_p, sn)
+        else:
+            mf_link = d[Constants.MANIFEST]
         merged = self.dependencies.get_merged_manifest(bn)
         if merged is not None:
             found = ReferenceCatalogs.find_files(search_expression=merged + Constants.JSON)
@@ -1010,6 +1036,8 @@ class ManifestGenerator(object):
     @staticmethod
     def __find_manifest(search: str) -> list:
         found = []
+        if Constants.OSDU_CRS_CT_CATALOG_XLS in search:
+            return ['See CoordinateReferenceSystem,<br>see CoordinateTransformation']
         path = os.path.join(Constants.ROOT, Constants.MANIFESTS)
         search_for = os.path.basename(search)
         search_for = search_for.rsplit(ManifestGenerator.XLSX_EXTENSION, 1)[0] + Constants.JSON
@@ -1035,18 +1063,55 @@ class ManifestGenerator(object):
         rel_path = os.path.relpath(path, base_path)
         return pathlib.Path(rel_path).as_posix()
 
-    @staticmethod
-    def __get_folder_and_record(data):
+    def __get_folder_and_record(self, data) -> Tuple[dict, str]:
+        exceptional, d, folder = self.__check_exceptional_types(data)
+        if exceptional:
+            return d, folder
         if Constants.PUBLISHED in data:
             d = data[Constants.PUBLISHED]
             folder = Constants.PUBLISHED
         elif Constants.AUTHORING in data:
             d = data[Constants.AUTHORING]
             folder = Constants.AUTHORING
-        else:
-            d = None
-            folder = None
         return d, folder
+
+    def __check_exceptional_types(self, data: dict) -> Tuple[bool, Union[dict, None], Union[str, None]]:
+        exceptional = False
+        folder = Constants.PUBLISHED
+        d = data.get(folder)
+        if not d:
+            folder = Constants.AUTHORING
+            d = data.get(folder)
+        if not d:
+            return self.__desired_osdu_crs_catalog_exception(data)
+        if 'Coordinate' in d.get(Constants.PATH, ''):
+            return self.__coordinate_catalog_exceptions(d, folder)
+        folder = d.get(Constants.PATH)
+        return exceptional, d, folder
+
+    @staticmethod
+    def __desired_osdu_crs_catalog_exception(data: dict) -> Tuple[bool, Union[dict, None], Union[str, None]]:
+        exceptional = True
+        d = None
+        folder = None
+        for k, v in data.items():
+            if Constants.OSDU_CRS_CT_CATALOG_XLS in v.get(Constants.PATH, ''):
+                d = v
+                folder = k
+                break
+        return exceptional, d,  folder
+
+    def __coordinate_catalog_exceptions(self, d: dict, folder: str) -> Tuple[bool, Union[dict, None], Union[str, None]]:
+        path = d.get(Constants.PATH, '')
+        exceptional = True
+        for k, v in self.data.get(Constants.OSDU_CRS_CT_CATALOG_XLS, {}).items():
+            d = copy.deepcopy(v)
+            folder = k
+            manifests = self.__find_manifest(path)
+            if manifests:
+                d[Constants.MANIFEST] = manifests[0]
+            break
+        return exceptional, d, folder
 
     @staticmethod
     def __save_md(lines, path):
@@ -1179,6 +1244,7 @@ class GitScanner(object):
             folder, workbook = self.__get_folder_and_workbook(_path)
             if folder and workbook and workbook not in Constants.EXCLUDED_WORKBOOKS:
                 print('.', end='')
+                sys.stdout.flush()
                 data = self.data.get(workbook, dict())
                 data[folder] = {}
                 status = self.UNCOMMITTED_CHANGES if _path in self.uncommitted else 'Committed'

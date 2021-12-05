@@ -434,6 +434,7 @@ class EpsgManifestGenerator(object):
     ROOT = os.path.dirname(__file__)
     REF_ROOT = os.path.dirname(os.path.dirname(ROOT))
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'
+    OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     CRS_WB = [REF_ROOT, 'Authoring', 'CoordinateReferenceSystem.1.0.0.xlsx']
     CRS_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateReferenceSystem.1.0.0.json']
     TRF_WB = [REF_ROOT, 'Authoring', 'CoordinateTransformation.1.0.0.xlsx']
@@ -465,7 +466,7 @@ class EpsgManifestGenerator(object):
         parser.add_argument('-url', help='The url to the GeoRepository API (including a trailing "/").',
                             default='https://apps.epsg.org/api/v1/')
         parser.add_argument('-source', help='the absolute path to the standard workbook with geospatial definitions. ',
-                            default='CRS_CT_EBCRS_list_OSDU.xlsx')
+                            default=self.OSDU_CRS_CT_CATALOG_XLS)
         parser.add_argument('-workbook', help='Transfer definitions to the workbook, default False.',
                             action='store_true', default=False)
         self.total = 0
