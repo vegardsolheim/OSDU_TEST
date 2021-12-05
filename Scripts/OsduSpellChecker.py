@@ -34,7 +34,8 @@ class OsduSpellChecker(object):
             words = text.split()
             split_words = []
             for word in words:
-                split_words.extend(OsduSpellChecker.__camel_case_split(word))
+                if len(word) > 1:  # ignore single letters
+                    split_words.extend(OsduSpellChecker.__camel_case_split(word))
             errors = self.spell.unknown(split_words)
             self.word_list.update(errors)
         return errors
