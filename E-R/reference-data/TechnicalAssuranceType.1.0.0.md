@@ -7,7 +7,7 @@
 The purpose of TechnicalAssurance is to describe the quality lifecycle of a resource. When used, it is implied that a quality review process is being applied. The process may be internal or external to the data system. This lifecycle is more appropriate to work product components and allows users to differentiate similar objects.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TechnicalAssuranceType:1.0.0`
 * Governance Authorities: OSDU
-* Reference value type, governance model: OPEN
+* Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook TechnicalAssuranceType.1.0.0.xlsx](../../Proposals/reference-data/TechnicalAssuranceType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema TechnicalAssuranceType.1.0.0.json](../../Authoring/reference-data/TechnicalAssuranceType.1.0.0.json)
 * Link to &rarr; [Generated Schema TechnicalAssuranceType.1.0.0.json](../../Generated/reference-data/TechnicalAssuranceType.1.0.0.json)
@@ -95,17 +95,18 @@ The purpose of TechnicalAssurance is to describe the quality lifecycle of a reso
 # Reference Values for TechnicalAssuranceType.1.0.0
 
 * Status: Authoring
-* Governance: OPEN
-* The table below shows all 5 values in the reference-values repository's manifest.
+* Governance: FIXED
+* The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TechnicalAssuranceType:`|Code|Name|Description|Source|
-|-----|-----|-----|-----|-----|
-|Authorized|Authorized|Authorized|This data item is authorized for general consumption.|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d.|
-|Checked|Checked|Checked|This data item is checked.|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d.|
-|Preferred|Preferred|Preferred|This data item is declared as preferred in the scope of the parent.|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d.|
-|Superseded|Superseded|Superseded|This data item is no longer preferred or authorised for general usage.|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d.|
-|Unqualified|Unqualified|Unqualified|This data item is not qualified for general usage.|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d.|
+|`id` with prefix `namespace:reference-data--TechnicalAssuranceType:`|Code|Name|Description|Source|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|
+|Authorized|Authorized|Authorized|This data item is authorized for general consumption.|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d.|-|
+|Certified|Certified|Certified|This data item is certified for general use.|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 9c56d255.|-|
+|Checked|Checked|Checked|This data item is checked.|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d.|-|
+|Preferred|Preferred|Preferred|This data item is declared as preferred in the scope of the parent.|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 9c56d255.|True|
+|Superseded|Superseded|Superseded|This data item is no longer preferred or authorised for general usage.|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d.|-|
+|Unqualified|Unqualified|Unqualified|This data item is not qualified for general usage.|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d.|-|
 
 
  
@@ -118,6 +119,14 @@ The purpose of TechnicalAssurance is to describe the quality lifecycle of a reso
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) | TechnicalAssuranceID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram TechnicalAssuranceType
+ 
+![TechnicalAssuranceType.1.0.0](../_diagrams/reference-data/TechnicalAssuranceType.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

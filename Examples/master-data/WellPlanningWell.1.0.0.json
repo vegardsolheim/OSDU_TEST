@@ -40,6 +40,7 @@
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Authorized:",
     "WellID": "namespace:master-data--Well:SomeUniqueWellID:",
     "TimeZone": "Example Time Zone",
     "TypeWell": "Example Type Well",
