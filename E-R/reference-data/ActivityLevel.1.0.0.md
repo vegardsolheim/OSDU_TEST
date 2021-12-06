@@ -94,7 +94,7 @@ Proposed reference values: L1, L2, L3, L4, L5, L6
 
 # Reference Values for ActivityLevel.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 10 values in the reference-values repository's manifest.
 

@@ -94,7 +94,7 @@ A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown
 
 # Reference Values for CementJobType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
 

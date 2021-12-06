@@ -94,7 +94,7 @@ Name of lithostratigraphy, regionally dependent
 
 # Reference Values for LithoStratigraphy.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 

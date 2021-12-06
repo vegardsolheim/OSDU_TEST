@@ -95,7 +95,7 @@ The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic,
 
 # Reference Values for StratigraphicRoleType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 6 values in the reference-values repository's manifest.
 

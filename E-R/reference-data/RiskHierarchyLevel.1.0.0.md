@@ -94,7 +94,7 @@ Area within organisation where risks will be most applicable, includes Well-leve
 
 # Reference Values for RiskHierarchyLevel.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
 

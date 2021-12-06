@@ -94,7 +94,7 @@ Key milestones in a well activity program, usually based on the major sections o
 
 # Reference Values for WellActivityPhaseType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 23 values in the reference-values repository's manifest.
 

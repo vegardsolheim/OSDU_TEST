@@ -94,7 +94,7 @@ Items added to cement slurry or cement spacers, washes and fluids
 
 # Reference Values for AdditiveType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 48 values in the reference-values repository's manifest.
 

@@ -94,7 +94,7 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
 
 # Reference Values for RiskCategory.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 11 values in the reference-values repository's manifest.
 
