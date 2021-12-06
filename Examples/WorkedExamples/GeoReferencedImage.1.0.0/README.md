@@ -100,9 +100,10 @@ like this:
   "SharedReferenceLevelID": "partition-id:master-data--ReferenceLevel:SRD-at-MSL:"
 }
 ```
-The following figure summarises the horizontal and vertica references in the `GeoReferencedImage` - it can carry the 
-full definition if ad-hoc reference are used: `AbstractBinGrid` and `AbstractReferenceLevel` - or relationships to 
-external `SeismicBinGrid` and/or `ReferenceLevel` records.  
+
+The following figure summarises the horizontal and vertica references in the `GeoReferencedImage` - it can carry the
+full definition if ad-hoc reference are used: `AbstractBinGrid` and `AbstractReferenceLevel` - or relationships to
+external `SeismicBinGrid` and/or `ReferenceLevel` records.
 
 ![SharedAndEmbeddedReferences.png](illustrations/SharedAndEmbeddedReferences.png)
 
@@ -124,27 +125,27 @@ the [work-product-component--GeoReferencedImage record](./work-product-component
 
 # Relevant Schemas
 
-|Group-Type | Entity Type Documentation | Proposal Workbook |
-|---|---|---|
-| abstract | [`osdu:wks:AbstractSeismicReferenceDatum:1.0.0`](../../../E-R/abstract/AbstractSeismicReferenceDatum.1.0.0.md) | [AbstractSeismicReferenceDatum](../../../Proposals/abstract/AbstractSeismicReferenceDatum.1.0.0.xlsx) |
-| dataset | [`osdu:wks:dataset--File.Image.JPEG:1.0.0`](../../../E-R/dataset/File.Image.JPEG.1.0.0.md) | [File.Image.JPEG](../../../Proposals/dataset/File.Image.JPEG.1.0.0.xlsx)
-| dataset | [`osdu:wks:dataset--File.Image.PNG:1.0.0`](../../../E-R/dataset/File.Image.PNG.1.0.0.md) | [File.Image.PNG](../../../Proposals/dataset/File.Image.PNG.1.0.0.xlsx)
-| dataset | [`osdu:wks:dataset--File.Image.TIFF:1.0.0`](../../../E-R/dataset/File.Image.TIFF.1.0.0.md) | [File.Image.TIFF](../../../Proposals/dataset/File.Image.TIFF.1.0.0.xlsx)
-| dataset | [`osdu:wks:dataset--File.Image.WorldFile:1.0.0`](../../../E-R/dataset/File.Image.WorldFile.1.0.0.md) | [File.Image.WorldFile](../../../Proposals/dataset/File.Image.WorldFile.1.0.0.xlsx)
-| dataset | [`osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0`](../../../E-R/dataset/File.OGC.GeoTIFF.1.0.0.md) |[File.OGC.GeoTIFF](../../../Proposals/dataset/File.OGC.GeoTIFF.1.0.0.xlsx) |
-| master-data | [`osdu:wks:master-data--ReferenceLevel:1.0.0`](../../../E-R/master-data/ReferenceLevel.1.0.0.md) | [ReferenceLevel](../../../Proposals/master-data/ReferenceLevel.1.0.0.xlsx) | 
-| reference-data | [`osdu:wks:reference-data--GeoReferencedImageType:1.0.0`](../../../E-R/reference-data/GeoReferencedImageType.1.0.0.md) | [GeoReferencedImageType](../../../Proposals/reference-data/GeoReferencedImageType.1.0.0.xlsx)
+| Group-Type             | Entity Type Documentation                                                                                                      | Proposal Workbook                                                                             |
+|------------------------|--------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+| abstract               | [`osdu:wks:AbstractReferenceLevel:1.0.0`](../../../E-R/abstract/AbstractReferenceLevel.1.0.0.md)                               | [AbstractReferenceLevel](../../../Proposals/abstract/AbstractReferenceLevel.1.0.0.xlsx)       |
+| dataset                | [`osdu:wks:dataset--File.Image.JPEG:1.0.0`](../../../E-R/dataset/File.Image.JPEG.1.0.0.md)                                     | [File.Image.JPEG](../../../Proposals/dataset/File.Image.JPEG.1.0.0.xlsx)                      |
+| dataset                | [`osdu:wks:dataset--File.Image.PNG:1.0.0`](../../../E-R/dataset/File.Image.PNG.1.0.0.md)                                       | [File.Image.PNG](../../../Proposals/dataset/File.Image.PNG.1.0.0.xlsx)                        |
+| dataset                | [`osdu:wks:dataset--File.Image.TIFF:1.0.0`](../../../E-R/dataset/File.Image.TIFF.1.0.0.md)                                     | [File.Image.TIFF](../../../Proposals/dataset/File.Image.TIFF.1.0.0.xlsx)                      |
+| dataset                | [`osdu:wks:dataset--File.Image.WorldFile:1.0.0`](../../../E-R/dataset/File.Image.WorldFile.1.0.0.md)                           | [File.Image.WorldFile](../../../Proposals/dataset/File.Image.WorldFile.1.0.0.xlsx)            |
+| dataset                | [`osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0`](../../../E-R/dataset/File.OGC.GeoTIFF.1.0.0.md)                                   | [File.OGC.GeoTIFF](../../../Proposals/dataset/File.OGC.GeoTIFF.1.0.0.xlsx)                    |
+| master-data            | [`osdu:wks:master-data--ReferenceLevel:1.0.0`](../../../E-R/master-data/ReferenceLevel.1.0.0.md)                               | [ReferenceLevel](../../../Proposals/master-data/ReferenceLevel.1.0.0.xlsx)                    | 
+| reference-data         | [`osdu:wks:reference-data--GeoReferencedImageType:1.0.0`](../../../E-R/reference-data/GeoReferencedImageType.1.0.0.md)         | [GeoReferencedImageType](../../../Proposals/reference-data/GeoReferencedImageType.1.0.0.xlsx) |
 | work-product-component | [`osdu:wks:work-product-component--GeoReferencedImage:1.0.0`](../../../E-R/work-product-component/GeoReferencedImage.1.0.0.md) | [GeoReferencedImage](../../../Proposals/work-product-component/GeoReferencedImage.1.0.0.xlsx) | 
 
 GeoTIFF is a Tagged Image File Format (TIFF) image file which contains the spatial referencing information embedded
 within the file With companion World Files [see Wikipedia](https://en.wikipedia.org/wiki/World_file)
 
-Raster format | Raster file name | World file name
-----|----|----
-[GIF](https://en.wikipedia.org/wiki/GIF) | mymap.gif | mymap.gfw
-[JPEG](https://en.wikipedia.org/wiki/JPEG) | mymap.jpg | mymap.jgw
-[JPEG 2000](https://en.wikipedia.org/wiki/JPEG_2000) | mymap.jp2 | mymap.j2w
-[PNG](https://en.wikipedia.org/wiki/Portable_Network_Graphics) | mymap.png | mymap.pgw
-[TIFF](https://en.wikipedia.org/wiki/TIFF) | mymap.tif | mymap.tfw
+| Raster format                                                  | Raster file name | World file name |
+|----------------------------------------------------------------|------------------|-----------------|
+| [GIF](https://en.wikipedia.org/wiki/GIF)                       | mymap.gif        | mymap.gfw       |
+| [JPEG](https://en.wikipedia.org/wiki/JPEG)                     | mymap.jpg        | mymap.jgw       |
+| [JPEG 2000](https://en.wikipedia.org/wiki/JPEG_2000)           | mymap.jp2        | mymap.j2w       |
+| [PNG](https://en.wikipedia.org/wiki/Portable_Network_Graphics) | mymap.png        | mymap.pgw       |
+| [TIFF](https://en.wikipedia.org/wiki/TIFF)                     | mymap.tif        | mymap.tfw       |
 
 
