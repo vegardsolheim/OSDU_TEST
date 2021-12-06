@@ -296,11 +296,9 @@ class ErAnalyzer(object):
         arrow = '-->'
         if rel_type is not None and rel_type == 'composition':
             arrow = '*--'
-        crd = ''
         if '.' in relation:
             relation = relation.split('.')[0]
-        if cardinality is not None:
-            crd = '"{}"'.format(cardinality)
+        crd = '"{}"'.format(cardinality) if cardinality is not None else ''
         entity = ErAnalyzer.__swap_dots_remove_version_no(entity)  # swap . with : to prevent hiccups in puml
         # relationship name can stay as is
         return '   "{}" {} {} "{}" : "{}"'.format(entity, arrow, crd, relation, name)
@@ -310,9 +308,7 @@ class ErAnalyzer(object):
         if group_type is None:
             group_type = ErAnalyzer.__get_group_type(name)
         entity = ErAnalyzer.__swap_dots_remove_version_no(name)  # swap . with : to prevent hiccups in puml
-        prefix = '   '
-        if main_class:
-            prefix = ''
+        prefix = '' if main_class else '   '
         if name.startswith('Abstract') or group_type == 'abstract':
             prefix += 'abstract '
         stereotype = group_type
