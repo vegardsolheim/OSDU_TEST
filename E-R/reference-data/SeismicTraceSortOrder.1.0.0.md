@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# SeismicTraceSortOrder [Status: Pending]
+# SeismicTraceSortOrder [Status: Accepted]
 The types of sorting orders for pre-stack seismic datasets. It describes the trace order of the persisted dataset.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0`
 * Governance Authorities: OSDU

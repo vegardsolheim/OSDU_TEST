@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# SeismicAcquisitionType [Status: Pending]
+# SeismicAcquisitionType [Status: Accepted]
 The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicAcquisitionType:1.0.0`
 * Governance Authorities: OSDU

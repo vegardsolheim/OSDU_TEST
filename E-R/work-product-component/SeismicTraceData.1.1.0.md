@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# SeismicTraceData [Status: Pending]
+# SeismicTraceData [Status: Accepted]
 A single logical dataset containing seismic samples.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SeismicTraceData:1.1.0`
 * Governance Authorities: OSDU

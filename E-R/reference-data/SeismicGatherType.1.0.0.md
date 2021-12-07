@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# SeismicGatherType [Status: Pending]
+# SeismicGatherType [Status: Accepted]
 The type of gathers represented in seismic pre-stack datasets.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicGatherType:1.0.0`
 * Governance Authorities: SomeAuthority

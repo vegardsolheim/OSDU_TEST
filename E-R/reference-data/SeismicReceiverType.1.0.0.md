@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# SeismicReceiverType [Status: Pending]
+# SeismicReceiverType [Status: Accepted]
 A catalog member defining a receiver type in seismic data acquisition.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicReceiverType:1.0.0`
 * Governance Authorities: OSDU
