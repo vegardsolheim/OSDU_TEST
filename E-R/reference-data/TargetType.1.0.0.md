@@ -94,7 +94,7 @@ Target Category such as geological target or driller target
 
 # Reference Values for TargetType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 

@@ -94,7 +94,7 @@ Proposed reference values: risk, event, near miss, best practice, lessons learne
 
 # Reference Values for RiskType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 5 values in the reference-values repository's manifest.
 

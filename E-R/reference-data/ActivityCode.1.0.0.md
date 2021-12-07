@@ -95,7 +95,7 @@ ActivityCode for Well Construction and Intervention (for L1), Construct well (fo
 
 # Reference Values for ActivityCode.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below **is truncated** and shows only 100 of total 7394 values in the reference-values repository's manifest.
 

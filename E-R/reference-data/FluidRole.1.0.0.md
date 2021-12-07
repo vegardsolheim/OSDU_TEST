@@ -94,7 +94,7 @@ Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole C
 
 # Reference Values for FluidRole.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
 

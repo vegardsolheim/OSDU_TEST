@@ -94,7 +94,7 @@ Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio
 
 # Reference Values for FluidPropertyName.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 21 values in the reference-values repository's manifest.
 

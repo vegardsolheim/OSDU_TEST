@@ -94,7 +94,7 @@ Reference list of facet names, includes items such as such as  Minimum, Maximum 
 
 # Reference Values for FluidPropertyFacetName.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 

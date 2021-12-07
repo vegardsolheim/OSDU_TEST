@@ -94,7 +94,7 @@ BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Dril
 
 # Reference Values for ReasonTripType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 20 values in the reference-values repository's manifest.
 

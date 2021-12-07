@@ -97,7 +97,7 @@ The reference value type defining a column position in a stratigraphic chart, wh
 
 # Reference Values for StratigraphicColumnRankUnitType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 15 values in the reference-values repository's manifest.
 

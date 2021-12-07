@@ -94,7 +94,7 @@ Well Barrier Element test sub-types for the barrier component being tested such 
 
 # Reference Values for TestSubType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 48 values in the reference-values repository's manifest.
 

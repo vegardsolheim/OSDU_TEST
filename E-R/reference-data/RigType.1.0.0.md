@@ -94,7 +94,7 @@ Types of Drilling Rigs. Possible reference values: Barge, Coiled Tubing, Floater
 
 # Reference Values for RigType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 40 values in the reference-values repository's manifest.
 

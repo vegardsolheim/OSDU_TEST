@@ -95,7 +95,7 @@ The reference values for risk sub-categories following the WITSML standard.
 
 # Reference Values for RiskSubCategory.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below **is truncated** and shows only 100 of total 111 values in the reference-values repository's manifest.
 

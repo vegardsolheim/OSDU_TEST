@@ -94,7 +94,7 @@ Geological description for the type of lithology
 
 # Reference Values for LithologyType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 185 values in the reference-values repository's manifest.
 
