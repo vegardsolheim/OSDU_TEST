@@ -2426,10 +2426,10 @@
                 "x-osdu-attribution-publication": "WITSML",
                 "x-osdu-attribution-revision": 2
               },
-              "OrganizationID": {
+              "OrganisationID": {
                 "type": "string",
-                "title": "Organization ID",
-                "description": "A reference to the organization for which is the company primarily involved in managing the incident.",
+                "title": "Organisation ID",
+                "description": "A reference to the organisation for which is the company primarily involved in managing the incident.",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": 2,

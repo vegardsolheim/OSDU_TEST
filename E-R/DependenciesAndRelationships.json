@@ -5609,7 +5609,7 @@
       },
       {
         "cardinality": "*",
-        "name": "Incident[].OrganizationID",
+        "name": "Incident[].OrganisationID",
         "targetEntity": "Organisation",
         "targetGroup": "master-data",
         "type": "relation"
