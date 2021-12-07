@@ -1,0 +1,1349 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Accelerator",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Accelerator",
+        "Description": "Accelerator",
+        "AttributionAuthority": "SLB",
+        "ID": "Accelerator",
+        "Code": "Accelerator",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Anti%20Foam",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Anti Foam",
+        "Description": "Anti Foam",
+        "AttributionAuthority": "Shell",
+        "ID": "Anti%20Foam",
+        "Code": "Anti Foam",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Anti%20Gelation",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Anti Gelation",
+        "Description": "Anti Gelation",
+        "AttributionAuthority": "Shell",
+        "ID": "Anti%20Gelation",
+        "Code": "Anti Gelation",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Anti%20Settling",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Anti Settling",
+        "Description": "Anti Settling",
+        "AttributionAuthority": "Shell",
+        "ID": "Anti%20Settling",
+        "Code": "Anti Settling",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Anti%20Static",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Anti Static",
+        "Description": "Anti Static",
+        "AttributionAuthority": "Shell",
+        "ID": "Anti%20Static",
+        "Code": "Anti Static",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Antifoam",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Antifoam ",
+        "Description": "Antifoam ",
+        "AttributionAuthority": "SLB",
+        "ID": "Antifoam",
+        "Code": "Antifoam ",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Bactericide",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bactericide",
+        "Description": "Bactericide",
+        "AttributionAuthority": "Shell",
+        "ID": "Bactericide",
+        "Code": "Bactericide",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Bond%20Accelerator",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bond Accelerator",
+        "Description": "Bond Accelerator",
+        "AttributionAuthority": "Shell",
+        "ID": "Bond%20Accelerator",
+        "Code": "Bond Accelerator",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Bonding%20Agent",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bonding Agent",
+        "Description": "Bonding Agent",
+        "AttributionAuthority": "Shell",
+        "ID": "Bonding%20Agent",
+        "Code": "Bonding Agent",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Cement",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cement",
+        "Description": "Cement",
+        "AttributionAuthority": "Shell",
+        "ID": "Cement",
+        "Code": "Cement",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Corrosion%20Inhibitor",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Corrosion Inhibitor",
+        "Description": "Corrosion Inhibitor",
+        "AttributionAuthority": "Shell",
+        "ID": "Corrosion%20Inhibitor",
+        "Code": "Corrosion Inhibitor",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Defoamer",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Defoamer",
+        "Description": "Defoamer",
+        "AttributionAuthority": "Shell",
+        "ID": "Defoamer",
+        "Code": "Defoamer",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Dispenser",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dispenser",
+        "Description": "Dispenser",
+        "AttributionAuthority": "Shell",
+        "ID": "Dispenser",
+        "Code": "Dispenser",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Dispersant",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dispersant",
+        "Description": "Dispersant",
+        "AttributionAuthority": "SLB",
+        "ID": "Dispersant",
+        "Code": "Dispersant",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Dye",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dye",
+        "Description": "Dye",
+        "AttributionAuthority": "Shell",
+        "ID": "Dye",
+        "Code": "Dye",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Emulsifier",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Emulsifier",
+        "Description": "Emulsifier",
+        "AttributionAuthority": "Shell",
+        "ID": "Emulsifier",
+        "Code": "Emulsifier",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Expansion",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Expansion",
+        "Description": "Expansion",
+        "AttributionAuthority": "Shell",
+        "ID": "Expansion",
+        "Code": "Expansion",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Extender",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Extender",
+        "Description": "Extender",
+        "AttributionAuthority": "SLB",
+        "ID": "Extender",
+        "Code": "Extender",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Fe%20sequestering",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fe sequestering",
+        "Description": "Fe sequestering",
+        "AttributionAuthority": "Shell",
+        "ID": "Fe%20sequestering",
+        "Code": "Fe sequestering",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Fiber",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fiber",
+        "Description": "Fiber",
+        "AttributionAuthority": "Shell",
+        "ID": "Fiber",
+        "Code": "Fiber",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Flow%20Enhancer",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Flow Enhancer",
+        "Description": "Flow Enhancer",
+        "AttributionAuthority": "Shell",
+        "ID": "Flow%20Enhancer",
+        "Code": "Flow Enhancer",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Fluid%20Loss",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fluid Loss",
+        "Description": "Fluid Loss",
+        "AttributionAuthority": "SLB",
+        "ID": "Fluid%20Loss",
+        "Code": "Fluid Loss",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Foaming%20Agent",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Foaming Agent",
+        "Description": "Foaming Agent",
+        "AttributionAuthority": "Shell",
+        "ID": "Foaming%20Agent",
+        "Code": "Foaming Agent",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Formation%20Sealer",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Formation Sealer",
+        "Description": "Formation Sealer",
+        "AttributionAuthority": "Shell",
+        "ID": "Formation%20Sealer",
+        "Code": "Formation Sealer",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Free%20Water",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Free Water",
+        "Description": "Free Water",
+        "AttributionAuthority": "Shell",
+        "ID": "Free%20Water",
+        "Code": "Free Water",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Free%20Water%20Ctrl",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Free Water Ctrl",
+        "Description": "Free Water Ctrl",
+        "AttributionAuthority": "Shell",
+        "ID": "Free%20Water%20Ctrl",
+        "Code": "Free Water Ctrl",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Friction%20Reducing",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Friction Reducing\u00a0",
+        "Description": "Friction Reducing\u00a0",
+        "AttributionAuthority": "SLB",
+        "ID": "Friction%20Reducing",
+        "Code": "Friction Reducing\u00a0",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Gas%20Migration",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Migration",
+        "Description": "Gas Migration",
+        "AttributionAuthority": "Shell",
+        "ID": "Gas%20Migration",
+        "Code": "Gas Migration",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Gelling%20Agent",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gelling Agent",
+        "Description": "Gelling Agent",
+        "AttributionAuthority": "Shell",
+        "ID": "Gelling%20Agent",
+        "Code": "Gelling Agent",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Light%20Weight",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Light Weight",
+        "Description": "Light Weight",
+        "AttributionAuthority": "Shell",
+        "ID": "Light%20Weight",
+        "Code": "Light Weight",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Liquid%20Extender",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Liquid Extender",
+        "Description": "Liquid Extender",
+        "AttributionAuthority": "Shell",
+        "ID": "Liquid%20Extender",
+        "Code": "Liquid Extender",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Lost%20circulation",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lost circulation",
+        "Description": "Lost circulation",
+        "AttributionAuthority": "SLB",
+        "ID": "Lost%20circulation",
+        "Code": "Lost circulation",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Mixing%20Fluid",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mixing Fluid",
+        "Description": "Mixing Fluid",
+        "AttributionAuthority": "Shell",
+        "ID": "Mixing%20Fluid",
+        "Code": "Mixing Fluid",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Mutual%20Solvent",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mutual Solvent",
+        "Description": "Mutual Solvent",
+        "AttributionAuthority": "Shell",
+        "ID": "Mutual%20Solvent",
+        "Code": "Mutual Solvent",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Preflush",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Preflush",
+        "Description": "Preflush",
+        "AttributionAuthority": "Shell",
+        "ID": "Preflush",
+        "Code": "Preflush",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Retarder",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Retarder",
+        "Description": "Retarder",
+        "AttributionAuthority": "SLB",
+        "ID": "Retarder",
+        "Code": "Retarder",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Retarder%20Acc",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Retarder Acc",
+        "Description": "Retarder Acc",
+        "AttributionAuthority": "Shell",
+        "ID": "Retarder%20Acc",
+        "Code": "Retarder Acc",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Scale%20Inhibitor",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Scale Inhibitor",
+        "Description": "Scale Inhibitor",
+        "AttributionAuthority": "Shell",
+        "ID": "Scale%20Inhibitor",
+        "Code": "Scale Inhibitor",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Solvent",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Solvent",
+        "Description": "Solvent",
+        "AttributionAuthority": "Shell",
+        "ID": "Solvent",
+        "Code": "Solvent",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Spacer",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Spacer",
+        "Description": "Spacer",
+        "AttributionAuthority": "Shell",
+        "ID": "Spacer",
+        "Code": "Spacer",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Stabilizer",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stabilizer",
+        "Description": "Stabilizer",
+        "AttributionAuthority": "Shell",
+        "ID": "Stabilizer",
+        "Code": "Stabilizer",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Strength",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Strength",
+        "Description": "Strength",
+        "AttributionAuthority": "Shell",
+        "ID": "Strength",
+        "Code": "Strength",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Surfactant",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Surfactant",
+        "Description": "Surfactant",
+        "AttributionAuthority": "Shell",
+        "ID": "Surfactant",
+        "Code": "Surfactant",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Suspending%20Agent",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Suspending Agent",
+        "Description": "Suspending Agent",
+        "AttributionAuthority": "Shell",
+        "ID": "Suspending%20Agent",
+        "Code": "Suspending Agent",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Thixotropic",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Thixotropic",
+        "Description": "Thixotropic",
+        "AttributionAuthority": "Shell",
+        "ID": "Thixotropic",
+        "Code": "Thixotropic",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Viscosifier",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Viscosifier",
+        "Description": "Viscosifier",
+        "AttributionAuthority": "SLB",
+        "ID": "Viscosifier",
+        "Code": "Viscosifier",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Water%20sensitive",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Water sensitive",
+        "Description": "Water sensitive",
+        "AttributionAuthority": "Shell",
+        "ID": "Water%20sensitive",
+        "Code": "Water sensitive",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AdditiveType:Weighting%20agent",
+      "kind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Weighting agent",
+        "Description": "Weighting agent",
+        "AttributionAuthority": "SLB",
+        "ID": "Weighting%20agent",
+        "Code": "Weighting agent",
+        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+      }
+    }
+  ]
+}

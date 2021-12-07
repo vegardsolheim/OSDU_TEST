@@ -413,13 +413,17 @@ class TypeCatalog(object):
                 kind_parts = data['SchemaKind'].split(':')[2:]  # strip osdu:wks
                 kind = ':'.join(kind_parts)
                 result[kind] = {Constants.SYS_KIND: kind, 'GovernanceModel': data.get('GovernanceModel', 'Missing')}
+                un_versioned_kind = ':'.join(kind.split(':')[:-1])
+                result[un_versioned_kind] = result[kind]
         return result
 
     def governance_model(self, kind: str) -> str:
         t = self.__types.get(kind)
         if t:
             return t.get('GovernanceModel', 'Missing')
-        return 'Missing'
+        un_versioned_kind = ':'.join(kind.split(':')[:-1])
+        t = self.__types.get(un_versioned_kind)
+        return 'Missing' if t is None else t.get('GovernanceModel', 'Missing')
 
 
 class WorkbookReader(object):
@@ -522,14 +526,17 @@ class IntegrityTest(object):
                     continue
                 print('...{}'.format(self.current_kind))
                 catalog = Constants.load_json(rp)
+                unique_ids = []
                 for member in catalog.get(Constants.REFERENCE_DATA, []):
                     mid = member.get(Constants.SYS_ID)
                     self.current_record_id = mid
                     if mid is None:
                         Logger.log_error_or_warning('Error: missing record id in {}'.format(rp))
                         continue
-                    elif mid not in self.known_ids:
-                        self.known_ids.append(mid)
+                    elif mid not in unique_ids:
+                        unique_ids.append(mid)
+                        if mid not in self.known_ids:
+                            self.known_ids.append(mid)
                     else:
                         Logger.log_error_or_warning('Error: duplicate record id {} in {}'.format(mid, rp))
                     self.__check_referential_integrity_dict(member)
@@ -927,6 +934,7 @@ class ManifestGenerator(object):
         return value
 
     def report(self):
+        tbl = '|{}|'
         print('Updating the report...')
         r_p = self.__get_relative_path(os.path.abspath(self.ingestion_seq_path))
         lines = ['# List of Reference Value Workbooks and Manifests', '', '',
@@ -938,8 +946,8 @@ class ManifestGenerator(object):
                  ]
         header = ['Reference Value Type (Schema Version)', 'Governance Model', 'Source Folder', 'Value Count',
                   'Commit SHA', 'Status', 'Workbook', 'Manifest<br>[Sequence No.]', 'Last Commit Date (UTC)']
-        lines.append('|'.join(header))
-        lines.append('|'.join('-----' for _ in range(len(header))))
+        lines.append(tbl.format('|'.join(header)))
+        lines.append(tbl.format('|'.join('-----' for _ in range(len(header)))))
         sorted_keys = sorted(self.data.keys())
         for key in sorted_keys:
             data = self.data.get(key)
@@ -965,7 +973,7 @@ class ManifestGenerator(object):
                          '`{}`'.format(d.get(Constants.SHA, 'SHA not found')),
                          d.get(Constants.COMMIT, 'commit status not found'),
                          wb_link, mf_link, '<tt>{}</tt>'.format(last_committed)]
-                lines.append('|'.join(parts))
+                lines.append(tbl.format('|'.join(parts)))
         path = os.path.join(Constants.MANIFESTS, Constants.README)
         self.__save_md(lines, path)
 

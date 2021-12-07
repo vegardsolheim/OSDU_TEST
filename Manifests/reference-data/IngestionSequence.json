@@ -5,6 +5,16 @@
     "FileName": "Manifests/reference-data/OPEN/ANT_ANTC_OT_SO.json"
   },
   {
+    "kind": "reference-data--ActivityLevel:1.0.0",
+    "Key": "ActivityLevel.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/ActivityLevel.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--ActivityCode:1.0.0",
+    "Key": "ActivityCode.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/ActivityCode.1.0.0.json"
+  },
+  {
     "kind": "reference-data--ActivityType:1.0.0",
     "Key": "ActivityType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ActivityType.1.0.0.json"
@@ -13,6 +23,11 @@
     "kind": "reference-data--ActualIndicatorType:1.0.0",
     "Key": "ActualIndicatorType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ActualIndicatorType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--AdditiveType:1.0.0",
+    "Key": "AdditiveType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/AdditiveType.1.0.0.json"
   },
   {
     "kind": "reference-data--AgreementType:1.0.0",
@@ -45,6 +60,11 @@
     "FileName": "Manifests/reference-data/OPEN/BasinType.1.0.0.json"
   },
   {
+    "kind": "reference-data--BhaStatus:1.0.0",
+    "Key": "BhaStatus.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/BhaStatus.1.0.0.json"
+  },
+  {
     "kind": "reference-data--BinGridDefinitionMethodType:1.0.0",
     "Key": "BinGridDefinitionMethodType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/BinGridDefinitionMethodType.1.0.0.json"
@@ -55,6 +75,26 @@
     "FileName": "Manifests/reference-data/OPEN/CalculationMethodType.1.0.0.json"
   },
   {
+    "kind": "reference-data--CementJobType:1.0.0",
+    "Key": "CementJobType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/CementJobType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--StratigraphicRoleType:1.0.0",
+    "Key": "StratigraphicRoleType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/StratigraphicRoleType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--StratigraphicColumnRankUnitType:1.0.0",
+    "Key": "StratigraphicColumnRankUnitType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/StratigraphicColumnRankUnitType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--ChronoStratigraphy:1.0.0",
+    "Key": "ChronoStratigraphy.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/ChronoStratigraphy.1.0.0.json"
+  },
+  {
     "kind": "reference-data--CollectionPurpose:1.0.0",
     "Key": "CollectionPurpose.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/CollectionPurpose.1.0.0.json"
@@ -63,6 +103,11 @@
     "kind": "reference-data--CompressionMethodType:1.0.0",
     "Key": "CompressionMethodType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/CompressionMethodType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--ContactRoleType:1.0.0",
+    "Key": "ContactRoleType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/ContactRoleType.1.0.0.json"
   },
   {
     "kind": "reference-data--ContractorType:1.0.0",
@@ -155,6 +200,36 @@
     "FileName": "Manifests/reference-data/OPEN/FeatureType.1.0.0.json"
   },
   {
+    "kind": "reference-data--FluidPropertyFacetName:1.0.0",
+    "Key": "FluidPropertyFacetName.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/FluidPropertyFacetName.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--FluidPropertyName:1.0.0",
+    "Key": "FluidPropertyName.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/FluidPropertyName.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--FluidRheologicalModelType:1.0.0",
+    "Key": "FluidRheologicalModelType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/FluidRheologicalModelType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--FluidRole:1.0.0",
+    "Key": "FluidRole.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/FluidRole.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--FluidType:1.0.0",
+    "Key": "FluidType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/FluidType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--FormationPressureTestType:1.0.0",
+    "Key": "FormationPressureTestType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/FormationPressureTestType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--GeoPoliticalEntityType:1.0.0",
     "Key": "GeoPoliticalEntityType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/GeoPoliticalEntityType.1.0.0.json"
@@ -195,14 +270,24 @@
     "FileName": "Manifests/reference-data/LOCAL/LinerType.1.0.0.json"
   },
   {
+    "kind": "reference-data--LithoStratigraphy:1.0.0",
+    "Key": "LithoStratigraphy.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/LithoStratigraphy.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--LithologyType:1.0.0",
+    "Key": "LithologyType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/LithologyType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--LogCurveBusinessValue:1.0.0",
     "Key": "LogCurveBusinessValue.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/LogCurveBusinessValue.1.0.0.json"
   },
   {
-    "kind": "reference-data--LogCurveFamily:1.0.0",
-    "Key": "LogCurveFamily.1.0.0",
-    "FileName": "Manifests/reference-data/LOCAL/LogCurveFamily.1.0.0.json"
+    "kind": "reference-data--LogCurveFamily:1.1.0",
+    "Key": "LogCurveFamily.1.1.0",
+    "FileName": "Manifests/reference-data/LOCAL/LogCurveFamily.1.1.0.json"
   },
   {
     "kind": "reference-data--LogCurveMainFamily:1.0.0",
@@ -210,9 +295,9 @@
     "FileName": "Manifests/reference-data/LOCAL/LogCurveMainFamily.1.0.0.json"
   },
   {
-    "kind": "reference-data--LogCurveType:1.0.0",
-    "Key": "LogCurveType.1.0.0",
-    "FileName": "Manifests/reference-data/LOCAL/LogCurveType.1.0.0.json"
+    "kind": "reference-data--LogCurveType:1.1.0",
+    "Key": "LogCurveType.1.1.0",
+    "FileName": "Manifests/reference-data/LOCAL/LogCurveType.1.1.0.json"
   },
   {
     "kind": "reference-data--LogType:1.0.0",
@@ -325,6 +410,11 @@
     "FileName": "Manifests/reference-data/LOCAL/PlayType.1.0.0.json"
   },
   {
+    "kind": "reference-data--PlugType:1.0.0",
+    "Key": "PlugType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/PlugType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--ProcessingParameterType:1.0.0",
     "Key": "ProcessingParameterType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ProcessingParameterType.1.0.0.json"
@@ -370,6 +460,11 @@
     "FileName": "Manifests/reference-data/OPEN/QuantitativeAccuracyBand.1.0.0.json"
   },
   {
+    "kind": "reference-data--ReasonTripType:1.0.0",
+    "Key": "ReasonTripType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/ReasonTripType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--ResourceCurationStatus:1.0.0",
     "Key": "ResourceCurationStatus.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/ResourceCurationStatus.1.0.0.json"
@@ -383,6 +478,51 @@
     "kind": "reference-data--ResourceSecurityClassification:1.0.0",
     "Key": "ResourceSecurityClassification.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ResourceSecurityClassification.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--RigType:1.0.0",
+    "Key": "RigType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/RigType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--RiskCategory:1.0.0",
+    "Key": "RiskCategory.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/RiskCategory.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--RiskConsequenceCategory:1.0.0",
+    "Key": "RiskConsequenceCategory.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/RiskConsequenceCategory.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--RiskConsequenceSubCategory:1.0.0",
+    "Key": "RiskConsequenceSubCategory.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/RiskConsequenceSubCategory.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--RiskDiscipline:1.0.0",
+    "Key": "RiskDiscipline.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/RiskDiscipline.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--RiskHierarchyLevel:1.0.0",
+    "Key": "RiskHierarchyLevel.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/RiskHierarchyLevel.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--RiskResponseStatus:1.0.0",
+    "Key": "RiskResponseStatus.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/RiskResponseStatus.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--RiskSubCategory:1.0.0",
+    "Key": "RiskSubCategory.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/RiskSubCategory.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--RiskType:1.0.0",
+    "Key": "RiskType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/RiskType.1.0.0.json"
   },
   {
     "kind": "reference-data--SchemaFormatType:1.0.0",
@@ -505,9 +645,29 @@
     "FileName": "Manifests/reference-data/OPEN/SurveyToolType.1.0.0.json"
   },
   {
+    "kind": "reference-data--TargetShape:1.0.0",
+    "Key": "TargetShape.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/TargetShape.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--TargetType:1.0.0",
+    "Key": "TargetType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/TargetType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--TectonicSettingType:1.0.0",
     "Key": "TectonicSettingType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/TectonicSettingType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--TestSubType:1.0.0",
+    "Key": "TestSubType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/TestSubType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--TestType:1.0.0",
+    "Key": "TestType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/TestType.1.0.0.json"
   },
   {
     "kind": "reference-data--TrajectoryStationPropertyType:1.0.0",
@@ -583,6 +743,16 @@
     "kind": "reference-data--VerticalMeasurementType:1.0.0",
     "Key": "VerticalMeasurementType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/VerticalMeasurementType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--WellActivityPhaseType:1.0.0",
+    "Key": "WellActivityPhaseType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/WellActivityPhaseType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--WellActivityProgramType:1.0.0",
+    "Key": "WellActivityProgramType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/WellActivityProgramType.1.0.0.json"
   },
   {
     "kind": "reference-data--WellInterestType:1.0.0",
