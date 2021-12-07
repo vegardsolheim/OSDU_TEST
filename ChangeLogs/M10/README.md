@@ -93,11 +93,11 @@ is not (yet) supported and would require an augmentation of the UnitQuantity.1.0
 Additional values have been added to support checkshots and time-depth curves represented as 
 `work-product-component--WellLog`:
 
-Name | Description | Code
----|---|---
-Schlumberger:OneWayTime | One Way Time from checkshot | Schlumberger:OneWayTime
-Schlumberger:TwoWayTime | Two Way Time from checkshot | Schlumberger:TwoWayTime
-Schlumberger:SeismicTimeSmoothed | Smoothed seismic time curve.| Schlumberger:SeismicTimeSmoothed
+| Name                             | Description                  | Code                             |
+|----------------------------------|------------------------------|----------------------------------|
+| Schlumberger:OneWayTime          | One Way Time from checkshot  | Schlumberger:OneWayTime          |
+| Schlumberger:TwoWayTime          | Two Way Time from checkshot  | Schlumberger:TwoWayTime          |
+| Schlumberger:SeismicTimeSmoothed | Smoothed seismic time curve. | Schlumberger:SeismicTimeSmoothed |
 
 [Back to TOC](#TOC)
 
@@ -108,11 +108,11 @@ LogCurveFamily is augmented with relationships. Previously the relationships wer
 
 ### LogCurveFamily:1.1.0 New Properties
 
-| LogCurveFamily:1.1.0 Property Name | Target Type |
-|---|---|
-|data.PropertyType.PropertyTypeID | `osdu:wks:reference-data--PropertyType:1.0.0`|
-|data.PropertyType.Name|The name of the PropertyType, de-normalized, derived from the record referenced in PropertyTypeID.|
-|data.UnitQuantityID | `osdu:wks:reference-data--UnitQuantity:1.0.0`| 
+| LogCurveFamily:1.1.0 Property Name | Target Type                                                                                        |
+|------------------------------------|----------------------------------------------------------------------------------------------------|
+| data.PropertyType.PropertyTypeID   | `osdu:wks:reference-data--PropertyType:1.0.0`                                                      |
+| data.PropertyType.Name             | The name of the PropertyType, de-normalized, derived from the record referenced in PropertyTypeID. |
+| data.UnitQuantityID                | `osdu:wks:reference-data--UnitQuantity:1.0.0`                                                      | 
 
 [Back to TOC](#TOC)
 
@@ -142,12 +142,12 @@ Unit property, which can be used to establish relationships.
 Additional values have been added to support checkshots and time-depth curves represented as 
 `work-product-component--WellLog`:
 
-Name | Description | Code
----|---|---
-Checkshot One-way Time | The checkshot one-way time LogCurveFamily. |	CheckshotOneWayTime
-Checkshot Two-way Time | The checkshot two-way time LogCurveFamily. |	CheckshotTwoWayTime
-One-way Time | General one-way time LogCurveFamily to be used for time-depth relationships. | OneWayTime
-Two-way Time | General two-way time LogCurveFamily to be used for time-depth relationships. | TwoWayTime
+| Name                   | Description                                                                  | Code                 |
+|------------------------|------------------------------------------------------------------------------|----------------------|
+| Checkshot One-way Time | The checkshot one-way time LogCurveFamily.                                   | 	CheckshotOneWayTime |
+| Checkshot Two-way Time | The checkshot two-way time LogCurveFamily.                                   | 	CheckshotTwoWayTime |
+| One-way Time           | General one-way time LogCurveFamily to be used for time-depth relationships. | OneWayTime           |
+| Two-way Time           | General two-way time LogCurveFamily to be used for time-depth relationships. | TwoWayTime           |
 
 ## LogCurveMainFamily.1.0.0
 
@@ -156,12 +156,22 @@ Two-way Time | General two-way time LogCurveFamily to be used for time-depth rel
 Additional values have been added to support checkshots and time-depth curves represented as 
 `work-product-component--WellLog`:
 
-Name | Description | Code
----|---|---
-TimeDepth | This Main Family contains CheckshotOneWayTime, CheckshotTwoWayTime, OneWayTime, and TwoWayTime. | TimeDepth
+| Name      | Description                                                                                     | Code      |
+|-----------|-------------------------------------------------------------------------------------------------|-----------|
+| TimeDepth | This Main Family contains CheckshotOneWayTime, CheckshotTwoWayTime, OneWayTime, and TwoWayTime. | TimeDepth |
 
 [Back to TOC](#TOC)
 
+## New Seismic Reference Data
+
+| kind                                                    | Description                                                                                                        | Number of Records | Governance<br>Model | Workbook                                                                               | Manifest                                                                                                   |
+|---------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|-------------------|---------------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
+| `osdu:wks:reference-data--SeismicAcquisitionType:1.0.0` | The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.                                    | OPEN              | 15                  | [SeismicAcquisitionType.1.0.0.xlsx](../../Authoring/SeismicAcquisitionType.1.0.0.xlsx) | [SeismicAcquisitionType.1.0.0.json](../../Manifests/reference-data/OPEN/SeismicAcquisitionType.1.0.0.json) |
+| `osdu:wks:reference-data--SeismicGatherType:1.0.0`      | The type of gathers represented in seismic pre-stack datasets.                                                     | OPEN              | 10                  | [SeismicGatherType.1.0.0.xlsx](../../Authoring/SeismicGatherType.1.0.0.xlsx)           | [SeismicGatherType.1.0.0.json](../../Manifests/reference-data/OPEN/SeismicGatherType.1.0.0.json)           |
+| `osdu:wks:reference-data--SeismicReceiverType:1.0.0`    | A catalog member defining a receiver type in seismic data acquisition.                                             | OPEN              | 6                   | [SeismicReceiverType.1.0.0.xlsx](../../Authoring/SeismicReceiverType.1.0.0.xlsx)       | [SeismicReceiverType.1.0.0.json](../../Manifests/reference-data/OPEN/SeismicReceiverType.1.0.0.json)       |
+| `osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0`  | The types of sorting orders for pre-stack seismic datasets. It describes the trace order of the persisted dataset. | OPEN              | 8                   | [SeismicTraceSortOrder.1.0.0.xlsx](../../Authoring/SeismicTraceSortOrder.1.0.0.xlsx)   | [SeismicTraceSortOrder.1.0.0.json](../../Manifests/reference-data/OPEN/SeismicTraceSortOrder.1.0.0.json)   |
+
+[Back to TOC](#TOC)
 
 ## StandardsOrganisation
 
@@ -208,3 +218,5 @@ M10 integrates the reference data support for well planning schemas. The followi
 | `osdu:wks:reference-data--TestType:1.0.0` | Well Barrier Element test types | FIXED | 19 | [TestType.1.0.0.xlsx](../../Published/TestType.1.0.0.xlsx) | [TestType.1.0.0.json](../../Manifests/reference-data/FIXED/TestType.1.0.0.json) |
 | `osdu:wks:reference-data--WellActivityPhaseType:1.0.0` | Key milestones in a well activity program, usually based on the major sections of the well or non well-related work | OPEN | 23 | [WellActivityPhaseType.1.0.0.xlsx](../../Published/WellActivityPhaseType.1.0.0.xlsx) | [WellActivityPhaseType.1.0.0.json](../../Manifests/reference-data/OPEN/WellActivityPhaseType.1.0.0.json) |
 | `osdu:wks:reference-data--WellActivityProgramType:1.0.0` | Type of well activity program. Can be "Primary" or "Contingency" | OPEN | 2 | [WellActivityProgramType.1.0.0.xlsx](../../Published/WellActivityProgramType.1.0.0.xlsx) | [WellActivityProgramType.1.0.0.json](../../Manifests/reference-data/OPEN/WellActivityProgramType.1.0.0.json) |
+
+[Back to TOC](#TOC)
