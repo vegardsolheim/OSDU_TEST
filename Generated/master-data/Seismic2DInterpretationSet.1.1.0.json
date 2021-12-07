@@ -109,11 +109,11 @@
               "type": "array",
               "description": "The set of processing geometries comprising the 2D Interpretation Survey (often referred to as survey in the context of an interpretation application but not a survey in the context of acquisition).",
               "x-osdu-indexing": {
-                "type": "flattened"
+                "type": "nested"
               },
               "items": {
                 "type": "object",
-                "description": "The set of processing geometries comprising the 2D Interpretation Survey (often referred to as survey in the context of an interpretation application but not a survey in the context of acquisition).",
+                "description": "A processing geometry comprising the 2D Interpretation Survey (often referred to as survey in the context of an interpretation application but not a survey in the context of acquisition).",
                 "properties": {
                   "SeismicLineGeometryID": {
                     "type": "string",
@@ -154,7 +154,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",
