@@ -6,12 +6,14 @@ from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
 from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
+from Scripts.EntityDependencies import EntityDependencies
 
 
 class GenerateProposedReferenceValueWorkbooks(object):
     """Scan all Generated/reference-data schema definitions, which include AbstractReferenceType.1.0.0.json
     and check whether a proposal workbook in the reference-values repo path (via environment REFERENCE_VALUES_REPO)
     exists. If not, create an empty workbook with the schema's properties."""
+    EXCLUDED = ['UnitOfMeasureConfiguration.1.0.0']
 
     def __init__(self):
         if Constants.REFERENCE_VALUES_REPO is None:
@@ -38,17 +40,20 @@ class GenerateProposedReferenceValueWorkbooks(object):
             entity = os.path.splitext(os.path.basename(file))[0]
             existing.add(entity)
         for entity in defined:
-            if entity not in existing:
+            is_deprecated = EntityDependencies.ENTITY_DEPENDENCIES.get(entity, {}).get('superseded_by',
+                                                                                       entity) != entity
+            if entity not in existing and entity not in self.EXCLUDED and not is_deprecated:
                 book = ReferenceValueProposalWorkbook(entity)
                 book.save_wb()
 
     @staticmethod
     def __is_reference(path: str) -> bool:
-        ref_type = False
         schema = Utility.load_json(path)
-        if schema is not None:
-            ref_type = GenerateProposedReferenceValueWorkbooks.__process(schema)
-        return ref_type
+        return (
+            GenerateProposedReferenceValueWorkbooks.__process(schema)
+            if schema is not None
+            else False
+        )
 
     @staticmethod
     def __process(schema: Union[list, dict, str]) -> bool:
@@ -75,8 +80,7 @@ class GenerateProposedReferenceValueWorkbooks(object):
         for value in schema.values():
             if GenerateProposedReferenceValueWorkbooks.__is_abstract_reference_type(value):
                 return True
-            else:
-                is_ref = GenerateProposedReferenceValueWorkbooks.__process(value)
-                if is_ref:
-                    return is_ref
+            is_ref = GenerateProposedReferenceValueWorkbooks.__process(value)
+            if is_ref:
+                return is_ref
         return False
