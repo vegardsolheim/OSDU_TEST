@@ -133,6 +133,7 @@
             "DrillActivity": {
               "type": "array",
               "title": "Drill Activity",
+              "description": "An Array of drilling activities performed during this reporting period.",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
@@ -553,6 +554,7 @@
             "WellboreID": {
               "type": "string",
               "title": "Wellbore ID",
+              "description": "A link to the wellbore in which these activities took place",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
@@ -648,6 +650,7 @@
             "StatusInfo": {
               "type": "array",
               "title": "Status Info",
+              "description": "Information regarding the status of the wellbore during this reporting period",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
@@ -658,6 +661,7 @@
                 "properties": {
                   "StatusDateTime": {
                     "type": "string",
+                    "title": "Status Date Time",
                     "description": "The date and time for which the well status is reported.",
                     "format": "date-time",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -666,6 +670,7 @@
                   },
                   "ReportEndMD": {
                     "type": "number",
+                    "title": "Report End MD",
                     "description": "Wellbore measured depth at the end of the report period.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -674,6 +679,7 @@
                   },
                   "ReportEndTVD": {
                     "type": "number",
+                    "title": "Report End TVD",
                     "description": "Wellbore true vertical depth at the end of the report.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -682,6 +688,7 @@
                   },
                   "PlugTopMD": {
                     "type": "number",
+                    "title": "Plug Top MD",
                     "description": "The measured plug back depth.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -690,6 +697,7 @@
                   },
                   "DiameterHole": {
                     "type": "number",
+                    "title": "Hole Diameter",
                     "description": "Hole nominal inside diameter.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -698,6 +706,7 @@
                   },
                   "DiameterHoleStartMD": {
                     "type": "number",
+                    "title": "Diameter Hole Start MD",
                     "description": "Measured depth to the start of the current hole diameter.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -706,6 +715,7 @@
                   },
                   "DiameterPilot": {
                     "type": "number",
+                    "title": "Pile Diameter",
                     "description": "Pilot hole nominal inside diameter.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -714,6 +724,7 @@
                   },
                   "DiameterPilotPlanMD": {
                     "type": "number",
+                    "title": "Pilot Diameter Plan MD",
                     "description": "The planned measured depth of the pilot hole.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -722,6 +733,7 @@
                   },
                   "DiameterPilotPlanTVD": {
                     "type": "number",
+                    "title": "Pilot Diameter Plan TVD",
                     "description": "The planned true vertical depth of the pilot hole.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -730,6 +742,7 @@
                   },
                   "TypeWellbore": {
                     "type": "string",
+                    "title": "Wellbore Type",
                     "description": "Type of wellbore.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -737,6 +750,7 @@
                   },
                   "KickoffMD": {
                     "type": "number",
+                    "title": "Kickoff MD",
                     "description": "Measured depth to the kickoff point of the wellbore.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -745,6 +759,7 @@
                   },
                   "KickoffTVD": {
                     "type": "number",
+                    "title": "Kickoff TVD",
                     "description": "True vertical depth to the kickoff point of the wellbore.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -753,6 +768,7 @@
                   },
                   "FormationStrength": {
                     "type": "number",
+                    "title": "Formation Strength",
                     "description": "The measured formation strength. This should be the final measurement before the end of the report period.",
                     "x-osdu-frame-of-reference": "massPerVolume",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -761,6 +777,7 @@
                   },
                   "FormationStrengthMD": {
                     "type": "number",
+                    "title": "Formation Strength MD",
                     "description": "The measured depth of the formation strength measurement.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -769,6 +786,7 @@
                   },
                   "FormationStrengthTVD": {
                     "type": "number",
+                    "title": "Formation Strength TVD",
                     "description": "The true vertical depth of the formation strength measurement.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -777,6 +795,7 @@
                   },
                   "CasingDiameterLast": {
                     "type": "number",
+                    "title": "Last Casing Diameter",
                     "description": "Diameter of the last casing joint.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -785,6 +804,7 @@
                   },
                   "CasingMDLast": {
                     "type": "number",
+                    "title": "Last Casing MD",
                     "description": "Measured depth of the last casing joint.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -793,6 +813,7 @@
                   },
                   "CasingTVDLast": {
                     "type": "number",
+                    "title": "Last Casing TVD",
                     "description": "True vertical depth of last casing joint.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -801,6 +822,7 @@
                   },
                   "PresTestType": {
                     "type": "string",
+                    "title": "Pressure Test Type",
                     "description": "The type of pressure test that was run.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -808,6 +830,7 @@
                   },
                   "MdPlanned": {
                     "type": "number",
+                    "title": "Planned MD",
                     "description": "The measured depth planned to be reached.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -816,6 +839,7 @@
                   },
                   "DrilledDistance": {
                     "type": "number",
+                    "title": "Drilled Distance",
                     "description": "Distance drilled.  This should be measured along the centerline of the wellbore.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -824,6 +848,7 @@
                   },
                   "Summary24Hr": {
                     "type": "string",
+                    "title": "24Hr Summary",
                     "description": "A summary of the activities performed and the status of the ongoing activities.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -831,6 +856,7 @@
                   },
                   "Forecast24Hr": {
                     "type": "string",
+                    "title": "24Hr Forecast",
                     "description": "A summary of  planned activities for the next reporting period.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -838,6 +864,7 @@
                   },
                   "RopCurrent": {
                     "type": "number",
+                    "title": "Current ROP",
                     "description": "Rate of penetration at the end of the reporting period.",
                     "x-osdu-frame-of-reference": "lengthPerTime",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -846,6 +873,7 @@
                   },
                   "Rig": {
                     "type": "string",
+                    "title": "Rig",
                     "description": "A pointer to the rig used.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -853,6 +881,7 @@
                   },
                   "ElapsedTimeStart": {
                     "type": "number",
+                    "title": "Elapsed Start Time",
                     "description": "Time from the start of operations (commonly in days).",
                     "x-osdu-frame-of-reference": "time",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -861,6 +890,7 @@
                   },
                   "ElapsedTimeSpud": {
                     "type": "number",
+                    "title": "Elapsed Spud Time",
                     "description": "Time since the bit broke ground (commonly in days).",
                     "x-osdu-frame-of-reference": "time",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -869,6 +899,7 @@
                   },
                   "ElapsedTimeLoc": {
                     "type": "number",
+                    "title": "Elapsed Time Location",
                     "description": "Time the rig has been on location (commonly in days).",
                     "x-osdu-frame-of-reference": "time",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -877,6 +908,7 @@
                   },
                   "ElapsedTimeDrill": {
                     "type": "number",
+                    "title": "Elapsed Drilling Time",
                     "description": "Drilling time.",
                     "x-osdu-frame-of-reference": "time",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -885,6 +917,7 @@
                   },
                   "RopAverage": {
                     "type": "number",
+                    "title": "Average ROP",
                     "description": "Average rate of penetration.",
                     "x-osdu-frame-of-reference": "lengthPerTime",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -893,6 +926,7 @@
                   },
                   "Supervisor": {
                     "type": "string",
+                    "title": "Supervisor",
                     "description": "Name of the rig supervisor",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -900,6 +934,7 @@
                   },
                   "Engineer": {
                     "type": "string",
+                    "title": "Engineer",
                     "description": "Name of the operator's drilling engineer.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -907,6 +942,7 @@
                   },
                   "Geologist": {
                     "type": "string",
+                    "title": "Geologist",
                     "description": "Name of operator's wellsite geologist.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -914,6 +950,7 @@
                   },
                   "ElapsedTimeDrillRot": {
                     "type": "number",
+                    "title": "Elapsed Time Rotary Drilling",
                     "description": "Time spent rotary drilling.",
                     "x-osdu-frame-of-reference": "time",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -922,6 +959,7 @@
                   },
                   "ElapsedTimeDrillSlid": {
                     "type": "number",
+                    "title": "Elapsed Time Sliding Drilling",
                     "description": "Time spent slide drilling from the start of the bit run.",
                     "x-osdu-frame-of-reference": "time",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -930,6 +968,7 @@
                   },
                   "ElapsedTimeCirc": {
                     "type": "number",
+                    "title": "Elapsed Time Circulating",
                     "description": "Time spent circulating from the start of the bit run.",
                     "x-osdu-frame-of-reference": "time",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -938,6 +977,7 @@
                   },
                   "ElapsedTimeReam": {
                     "type": "number",
+                    "title": "Elapsed Time Reaming",
                     "description": "Time spent reaming from the start of the bit run.",
                     "x-osdu-frame-of-reference": "time",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -946,6 +986,7 @@
                   },
                   "ElapsedTimeHold": {
                     "type": "number",
+                    "title": "Relapsed Time Holding",
                     "description": "Time spent with no directional drilling work (commonly in hours).",
                     "x-osdu-frame-of-reference": "time",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -954,6 +995,7 @@
                   },
                   "ElapsedTimeSteering": {
                     "type": "number",
+                    "title": "Elapsed Time Steering",
                     "description": "Time spent steering the bottomhole assembly (commonly in hours).",
                     "x-osdu-frame-of-reference": "time",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -962,6 +1004,7 @@
                   },
                   "DistDrillRot": {
                     "type": "number",
+                    "title": "Drilled Distance Rotating",
                     "description": "Distance drilled: rotating.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -970,6 +1013,7 @@
                   },
                   "DistDrillSlid": {
                     "type": "number",
+                    "title": "Drilled Distance Sliding",
                     "description": "Distance drilled: sliding.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -978,6 +1022,7 @@
                   },
                   "DistReam": {
                     "type": "number",
+                    "title": "Drilled Distance Reaming",
                     "description": "Distance reamed.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -986,6 +1031,7 @@
                   },
                   "DistHold": {
                     "type": "number",
+                    "title": "Drilled Distance Holding Angle",
                     "description": "Distance covered while holding angle with a steerable drilling assembly.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -994,6 +1040,7 @@
                   },
                   "DistSteering": {
                     "type": "number",
+                    "title": "Drilled Distance Steering",
                     "description": "Distance covered while actively steering with a steerable drilling assembly.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -1002,6 +1049,7 @@
                   },
                   "NumPOB": {
                     "type": "integer",
+                    "title": "Number POB",
                     "description": "Total number of personnel on board the rig.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1009,6 +1057,7 @@
                   },
                   "NumContract": {
                     "type": "integer",
+                    "title": "Number of contractors",
                     "description": "Number of contractor personnel on the rig.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1016,6 +1065,7 @@
                   },
                   "NumOperator": {
                     "type": "integer",
+                    "title": "Number of operator personnel",
                     "description": "Number of operator personnel on the rig.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1023,6 +1073,7 @@
                   },
                   "NumService": {
                     "type": "integer",
+                    "title": "Number of Service Personnel",
                     "description": "Number of service company personnel on the rig.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1030,6 +1081,7 @@
                   },
                   "NumAFE": {
                     "type": "string",
+                    "title": "AFE number",
                     "description": "Authorization for expenditure (AFE) number that this cost item applies to.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1037,6 +1089,7 @@
                   },
                   "ConditionHole": {
                     "type": "string",
+                    "title": "Hole Condition",
                     "description": "Description of the hole condition.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1044,6 +1097,7 @@
                   },
                   "TvdLot": {
                     "type": "number",
+                    "title": "LOT TVD",
                     "description": "True vertical depth of a leak off test point.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -1052,6 +1106,7 @@
                   },
                   "PresLotEmw": {
                     "type": "number",
+                    "title": "Pressure LOT EMW",
                     "description": "Leak off test equivalent mud weight.",
                     "x-osdu-frame-of-reference": "massPerVolume",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -1060,6 +1115,7 @@
                   },
                   "PresKickTol": {
                     "type": "number",
+                    "title": "Kick Tolerance Pressure",
                     "description": "Kick tolerance pressure.",
                     "x-osdu-frame-of-reference": "pressure",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -1068,6 +1124,7 @@
                   },
                   "VolKickTol": {
                     "type": "number",
+                    "title": "Kick Tolerance Volume",
                     "description": "Kick tolerance volume.",
                     "x-osdu-frame-of-reference": "volume",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -1076,6 +1133,7 @@
                   },
                   "MAASP": {
                     "type": "number",
+                    "title": "MAASP",
                     "description": "Maximum allowable shut-in casing pressure.",
                     "x-osdu-frame-of-reference": "pressure",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -1084,20 +1142,15 @@
                   },
                   "Tubular": {
                     "type": "string",
+                    "title": "Tubular",
                     "description": "A pointer to the tubular (assembly) used in this report period.",
-                    "x-osdu-attribution-authority": "The Open Group",
-                    "x-osdu-attribution-publication": "The OSDU Data Platform",
-                    "x-osdu-attribution-revision": "evergreen"
-                  },
-                  "ExtensionNameValue": {
-                    "type": "extensionnamevalue",
-                    "description": "Extensions to the schema based on a name-value construct.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
                   },
                   "DayCostMud": {
                     "type": "number",
+                    "title": "Daily Mud Cost",
                     "description": "The cost per day of the mud used",
                     "x-osdu-frame-of-reference": "cost",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -1113,6 +1166,7 @@
             "FluidsIDs": {
               "type": "array",
               "title": "Fluid IDs",
+              "description": "References to the Fluids Reports generated during this reporting period.",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
@@ -1130,6 +1184,7 @@
             "PorePressure": {
               "type": "array",
               "title": "Pore Pressure",
+              "description": "A reference to the PPFG information for this reporting period",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
@@ -1147,6 +1202,7 @@
             "TimedComments": {
               "type": "array",
               "title": "TimedComments",
+              "description": "A series of time stamped comments which comprise part of this operations report.",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
@@ -1158,6 +1214,7 @@
                   "Comment": {
                     "type": "string",
                     "title": "Comment",
+                    "description": "A comment that has been recorded at a particular time",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -1165,6 +1222,7 @@
                   "CommentTime": {
                     "type": "string",
                     "title": "Comment Time",
+                    "description": "The time that the comment was made",
                     "format": "date-time",
                     "x-osdu-frame-of-reference": "DateTime",
                     "x-osdu-attribution-authority": "The Open Group",
