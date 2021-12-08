@@ -1576,9 +1576,9 @@
                       }
                     ]
                   },
-                  "Headcount": {
+                  "HeadCount": {
                     "type": "number",
-                    "title": "Headcount",
+                    "title": "Head Count",
                     "description": "Number of people on board for that company.",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
@@ -1633,7 +1633,7 @@
                 },
                 "required": [
                   "OrganizationID",
-                  "Headcount"
+                  "HeadCount"
                 ]
               }
             },
@@ -3030,7 +3030,14 @@
                     "example": "circulating, background gas,\nconnection gas,\ndrilling background, gas,\ndrilling gas peak,\nflow check gas,\nno readings,\nother,\nshut down gas,\ntrip gas, unknown",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
-                    "x-osdu-attribution-revision": 2
+                    "x-osdu-attribution-revision": 2,
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GasReadingType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "GasReadingType"
+                      }
+                    ]
                   }
                 },
                 "required": [
