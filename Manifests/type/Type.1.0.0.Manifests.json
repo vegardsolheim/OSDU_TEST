@@ -6387,7 +6387,7 @@
       },
       "data": {
         "Name": "TechnicalAssuranceType",
-        "Description": "The purpose of TechnicalAssurance is to describe the quality lifecycle of a resource. When used, it is implied that a quality review process is being applied. The process may be internal or external to the data system. This lifecycle is more appropriate to work product components and allows users to differentiate similar objects.",
+        "Description": "The reference value type describing a record's overall suitability and quality for consumption. Certified records should require additional consideration by applications before creating new versions. If this is not populated then one can assume the data has not been evaluated or its quality is unknown (=Unevaluated).",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TechnicalAssuranceType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
