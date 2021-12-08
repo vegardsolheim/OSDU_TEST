@@ -934,6 +934,7 @@ class ManifestGenerator(object):
         return value
 
     def report(self):
+        tbl = '|{}|'
         print('Updating the report...')
         r_p = self.__get_relative_path(os.path.abspath(self.ingestion_seq_path))
         lines = ['# List of Reference Value Workbooks and Manifests', '', '',
@@ -945,8 +946,8 @@ class ManifestGenerator(object):
                  ]
         header = ['Reference Value Type (Schema Version)', 'Governance Model', 'Source Folder', 'Value Count',
                   'Commit SHA', 'Status', 'Workbook', 'Manifest<br>[Sequence No.]', 'Last Commit Date (UTC)']
-        lines.append('|'.join(header))
-        lines.append('|'.join('-----' for _ in range(len(header))))
+        lines.append(tbl.format('|'.join(header)))
+        lines.append(tbl.format('|'.join('-----' for _ in range(len(header)))))
         sorted_keys = sorted(self.data.keys())
         for key in sorted_keys:
             data = self.data.get(key)
@@ -972,7 +973,7 @@ class ManifestGenerator(object):
                          '`{}`'.format(d.get(Constants.SHA, 'SHA not found')),
                          d.get(Constants.COMMIT, 'commit status not found'),
                          wb_link, mf_link, '<tt>{}</tt>'.format(last_committed)]
-                lines.append('|'.join(parts))
+                lines.append(tbl.format('|'.join(parts)))
         path = os.path.join(Constants.MANIFESTS, Constants.README)
         self.__save_md(lines, path)
 
