@@ -166,6 +166,15 @@
       "propertyNames": [
         "CementStages[].CementingFluid.CementAdditives[].Concentration"
       ]
+    },
+    {
+      "kind": "Unit",
+      "name": "s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"s\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:s:",
+      "propertyNames": [
+        "CementStages[].ViscoFunnelMud"
+      ]
     }
   ],
   "data": {
@@ -382,7 +391,7 @@
         "OutsideCasingVolume": 12345.6,
         "TypeOriginalMud": "Example Type Original Mud",
         "WtMud": 12345.6,
-        "ViscoFunnelMud": "Example Viscosity Funnel Mud",
+        "ViscoFunnelMud": 12345.6,
         "PlasticViscoMud": 12345.6,
         "YieldPointMud": 12345.6,
         "Gel10Sec": 12345.6,

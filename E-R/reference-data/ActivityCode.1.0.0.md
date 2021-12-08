@@ -57,7 +57,7 @@ ActivityCode for Well Construction and Intervention (for L1), Construct well (fo
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
-|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -79,6 +79,7 @@ ActivityCode for Well Construction and Intervention (for L1), Construct well (fo
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.ActivityLevelID &rarr; [ActivityLevel](ActivityLevel.1.0.0.md)| |string|optional|Activity Level ID|The relationship to the ActivityLevel record describing the ActivityCode's position in the hierarchy.|<code>^[\w\-\.]+:reference-data\-\-ActivityLevel:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ActivityLevel](ActivityLevel.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ActivityLevel:L4:|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -94,114 +95,114 @@ ActivityCode for Well Construction and Intervention (for L1), Construct well (fo
 
 # Reference Values for ActivityCode.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below **is truncated** and shows only 100 of total 7394 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ActivityCode:`|Code|Name|Description|AttributionAuthority|ID|Source|
+|`id` with prefix `namespace:reference-data--ActivityCode:`|Code|Name|ActivityLevelID|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|-----|
-|adfl_cnds_cw_wcic|adfl_cnds_cw_wcic|Analyse and design field location|L4|SLB|adfl_cnds_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|cas_cs_cw_wcic|cas_cs_cw_wcic|Case section|L4|SLB|cas_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|cas_cs_iw_wcic|cas_cs_iw_wcic|Case section|L4|SLB|cas_cs_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|ccr_ds_cs_cw_wcic|ccr_ds_cs_cw_wcic|Cut casing run|L5|SLB|ccr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|ces_cs_cw_wcic|ces_cs_cw_wcic|Cement section|L4|SLB|ces_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|ces_cs_iw_wcic|ces_cs_iw_wcic|Cement section|L4|SLB|ces_cs_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|chwcr_ds_cs_cw_wcic|chwcr_ds_cs_cw_wcic|Cased hole window cutting run|L5|SLB|chwcr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|chwr_ds_cs_cw_wcic|chwr_ds_cs_cw_wcic|Cased hole whipstock run|L5|SLB|chwr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|cnds_cw_wcic|cnds_cw_wcic|Construct new drill site|L3|SLB|cnds_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|cnl_ild_cnds_cw_wcic|cnl_ild_cnds_cw_wcic|Construct new location|L5|SLB|cnl_ild_cnds_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|cor_cas_cs_cw_wcic|cor_cas_cs_cw_wcic|Clean out run|L5|SLB|cor_cas_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|cor_ds_cs_cw_wcic|cor_ds_cs_cw_wcic|Clean out run|L5|SLB|cor_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|cpcr_ds_cs_cw_wcic|cpcr_ds_cs_cw_wcic|Cut and pull casing run|L5|SLB|cpcr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|cr_ds_cs_cw_wcic|cr_ds_cs_cw_wcic|Coring run|L5|SLB|cr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|cs_cw_wcic|cs_cw_wcic|Construct section|L3|SLB|cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|cs_iw_wcic|cs_iw_wcic|Construct section|L3|SLB|cs_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|cw_cw_wcic|cw_cw_wcic|Complete well|L3|SLB|cw_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|cw_iw_wcic|cw_iw_wcic|Complete well|L3|SLB|cw_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|cw_wcic|cw_wcic|Construct well|L2|SLB|cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|d_cw_wcic|d_cw_wcic|Demobilization|L3|SLB|d_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|d_iw_wcic|d_iw_wcic|Demobilization|L3|SLB|d_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|dr_ds_cs_cw_wcic|dr_ds_cs_cw_wcic|Drilling run|L5|SLB|dr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|driftr_cas_cs_cw_wcic|driftr_cas_cs_cw_wcic|Drift run|L5|SLB|driftr_cas_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|driftr_ds_cs_cw_wcic|driftr_ds_cs_cw_wcic|Drift run|L5|SLB|driftr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|ds_cs_cw_wcic|ds_cs_cw_wcic|Drill section|L4|SLB|ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|ds_cs_iw_wcic|ds_cs_iw_wcic|Drill section|L4|SLB|ds_cs_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|dstr_ds_cs_cw_wcic|dstr_ds_cs_cw_wcic|Drill stem test run|L5|SLB|dstr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|fr_ds_cs_cw_wcic|fr_ds_cs_cw_wcic|Fishing run|L5|SLB|fr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|hor_cas_cs_cw_wcic|hor_cas_cs_cw_wcic|Hole opening run|L5|SLB|hor_cas_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|hor_ds_cs_cw_wcic|hor_ds_cs_cw_wcic|Hole opening run|L5|SLB|hor_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|ilcioh_cw_cw_wcic|ilcioh_cw_cw_wcic|Install lower completion in open hole|L4|SLB|ilcioh_cw_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|ilcipc_cw_cw_wcic|ilcipc_cw_cw_wcic|Install lower completion inside production casing|L4|SLB|ilcipc_cw_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|ilcipc_cw_iw_wcic|ilcipc_cw_iw_wcic|Install lower completion inside production casing|L4|SLB|ilcipc_cw_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|ilcipc_ww_iw_wcic|ilcipc_ww_iw_wcic|Install lower completion inside production casing|L4|SLB|ilcipc_ww_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|ilcwpc_cw_cw_wcic|ilcwpc_cw_cw_wcic|Install lower completion with production casing|L4|SLB|ilcwpc_cw_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|ilcwpc_cw_iw_wcic|ilcwpc_cw_iw_wcic|Install lower completion with production casing|L4|SLB|ilcwpc_cw_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|ild_cnds_cw_wcic|ild_cnds_cw_wcic|Implement location design|L4|SLB|ild_cnds_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|irm_cw_wcic|irm_cw_wcic|Interwell rig move|L3|SLB|irm_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|irm_iw_wcic|irm_iw_wcic|Interwell rig move|L3|SLB|irm_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|istp_cw_cw_wcic|istp_cw_cw_wcic|Install single trip completion|L4|SLB|istp_cw_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|istp_cw_iw_wcic|istp_cw_iw_wcic|Install single trip completion|L4|SLB|istp_cw_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|istp_ww_iw_wcic|istp_ww_iw_wcic|Install single trip completion|L4|SLB|istp_ww_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|iuc_cw_cw_wcic|iuc_cw_cw_wcic|Install upper completion|L4|SLB|iuc_cw_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|iuc_cw_iw_wcic|iuc_cw_iw_wcic|Install upper completion|L4|SLB|iuc_cw_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|iuc_ww_iw_wcic|iuc_ww_iw_wcic|Install upper completion|L4|SLB|iuc_ww_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|iw_wcic|iw_wcic|Intervene well|L2|SLB|iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|lnl_adfl_cnds_cw_wcic|lnl_adfl_cnds_cw_wcic|Layout new location|L5|SLB|lnl_adfl_cnds_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|m_cw_wcic|m_cw_wcic|Mobilization|L3|SLB|m_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|m_iw_wcic|m_iw_wcic|Mobilization|L3|SLB|m_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|mr_ds_cs_cw_wcic|mr_ds_cs_cw_wcic|Milling run|L5|SLB|mr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|mrnl_rmnl_irm_cw_wcic|mrnl_rmnl_irm_cw_wcic|Move rig to new location|L5|SLB|mrnl_rmnl_irm_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|mrnl_rmsnl_m_cw_wcic|mrnl_rmsnl_m_cw_wcic|Move rig to new location|L5|SLB|mrnl_rmsnl_m_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|ohsr_ds_cs_cw_wcic|ohsr_ds_cs_cw_wcic|Open hole sidetrack run|L5|SLB|ohsr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|pcr_ds_cs_cw_wcic|pcr_ds_cs_cw_wcic|Pull casing run|L5|SLB|pcr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|pdtltr_cas_cs_cw_wcic|pdtltr_cas_cs_cw_wcic|Polish dress test liner top run|L5|SLB|pdtltr_cas_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|pdtltr_ds_cs_cw_wcic|pdtltr_ds_cs_cw_wcic|Polish dress test liner top run|L5|SLB|pdtltr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|pnl_pnlprm_m_cw_wcic|pnl_pnlprm_m_cw_wcic|Prepare new location|L5|SLB|pnl_pnlprm_m_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|pnlprm_m_cw_wcic|pnlprm_m_cw_wcic|Prepare new location prior to rig move|L4|SLB|pnlprm_m_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|pnlprm_m_iw_wcic|pnlprm_m_iw_wcic|Prepare new location prior to rig move|L4|SLB|pnlprm_m_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|pslprm_d_cw_wcic|pslprm_d_cw_wcic|Prepare storage location prior to rig move|L4|SLB|pslprm_d_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|pslprm_d_iw_wcic|pslprm_d_iw_wcic|Prepare storage location prior to rig move|L4|SLB|pslprm_d_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|pww_ww_iw_wcic|pww_ww_iw_wcic|Prepare well for workover|L4|SLB|pww_ww_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rc_cas_cs_cw_wcic|rc_cas_cs_cw_wcic|Run casing|L5|SLB|rc_cas_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rchwr_cas_cs_cw_wcic|rchwr_cas_cs_cw_wcic|Retrieve cased hole whipstock run|L5|SLB|rchwr_cas_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rchwr_ds_cs_cw_wcic|rchwr_ds_cs_cw_wcic|Retrieve cased hole whipstock run|L5|SLB|rchwr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rl_cas_cs_cw_wcic|rl_cas_cs_cw_wcic|Run liner|L5|SLB|rl_cas_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rlc_ww_iw_wcic|rlc_ww_iw_wcic|Remove lower completion|L4|SLB|rlc_ww_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rmcl_irm_cw_wcic|rmcl_irm_cw_wcic|Rig move within current location|L4|SLB|rmcl_irm_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rmcl_irm_iw_wcic|rmcl_irm_iw_wcic|Rig move within current location|L4|SLB|rmcl_irm_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rmnl_irm_cw_wcic|rmnl_irm_cw_wcic|Rig move to new location|L4|SLB|rmnl_irm_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rmnl_irm_iw_wcic|rmnl_irm_iw_wcic|Rig move to new location|L4|SLB|rmnl_irm_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rmpr_ds_cs_cw_wcic|rmpr_ds_cs_cw_wcic|Recover mechanical plug run|L5|SLB|rmpr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rms_d_cw_wcic|rms_d_cw_wcic|Rig move to storage|L4|SLB|rms_d_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rms_d_iw_wcic|rms_d_iw_wcic|Rig move to storage|L4|SLB|rms_d_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rmsnl_m_cw_wcic|rmsnl_m_cw_wcic|Rig move from storage to new location|L4|SLB|rmsnl_m_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rmsnl_m_iw_wcic|rmsnl_m_iw_wcic|Rig move from storage to new location|L4|SLB|rmsnl_m_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rohwr_ds_cs_cw_wcic|rohwr_ds_cs_cw_wcic|Retrieve open hole whipstock run|L5|SLB|rohwr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|root|root|Well Construct &amp; Intervene|L1|SLB|root|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rt_cas_cs_cw_wcic|rt_cas_cs_cw_wcic|Run tubing|L5|SLB|rt_cas_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|ruc_ww_iw_wcic|ruc_ww_iw_wcic|Remove upper completion|L4|SLB|ruc_ww_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rusfbs_cw_cw_wcic|rusfbs_cw_cw_wcic|Rig up surface flow back system|L4|SLB|rusfbs_cw_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rusfbs_cw_iw_wcic|rusfbs_cw_iw_wcic|Rig up surface flow back system|L4|SLB|rusfbs_cw_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rusfbs_ww_iw_wcic|rusfbs_ww_iw_wcic|Rig up surface flow back system|L4|SLB|rusfbs_ww_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|rwo_ww_iw_wcic|rwo_ww_iw_wcic|Remedial well operations|L4|SLB|rwo_ww_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|scpr_ds_cs_cw_wcic|scpr_ds_cs_cw_wcic|Set cement plug run|L5|SLB|scpr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|smpr_ds_cs_cw_wcic|smpr_ds_cs_cw_wcic|Set mechanical plug run|L5|SLB|smpr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|sohwr_ds_cs_cw_wcic|sohwr_ds_cs_cw_wcic|Set open hole whipstock run|L5|SLB|sohwr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|sr_ds_cs_cw_wcic|sr_ds_cs_cw_wcic|Slickline run|L5|SLB|sr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|sw_cs_cw_wcic|sw_cs_cw_wcic|Secure well|L4|SLB|sw_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|sw_cs_iw_wcic|sw_cs_iw_wcic|Secure well|L4|SLB|sw_cs_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|sw_cw_cw_wcic|sw_cw_cw_wcic|Secure well|L4|SLB|sw_cw_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|sw_cw_iw_wcic|sw_cw_iw_wcic|Secure well|L4|SLB|sw_cw_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|sw_ww_iw_wcic|sw_ww_iw_wcic|Secure well|L4|SLB|sw_ww_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|swr_rmcl_irm_cw_wcic|swr_rmcl_irm_cw_wcic|Skid or walk rig|L5|SLB|swr_rmcl_irm_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|tlr_ds_cs_cw_wcic|tlr_ds_cs_cw_wcic|ThruBit logging run|L5|SLB|tlr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|wco_cw_cw_wcic|wco_cw_cw_wcic|Wellbore clean out|L4|SLB|wco_cw_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|wco_cw_iw_wcic|wco_cw_iw_wcic|Wellbore clean out|L4|SLB|wco_cw_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|wco_ww_iw_wcic|wco_ww_iw_wcic|Wellbore clean out|L4|SLB|wco_ww_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|wlc_ww_iw_wcic|wlc_ww_iw_wcic|Workover lower completion|L4|SLB|wlc_ww_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|wr_ds_cs_cw_wcic|wr_ds_cs_cw_wcic|Wireline run|L5|SLB|wr_ds_cs_cw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
-|ww_iw_wcic|ww_iw_wcic|Workover well|L3|SLB|ww_iw_wcic|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA ac265cb5.|
+|adfl_cnds_cw_wcic|adfl_cnds_cw_wcic|Analyse and design field location|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Analyse and design field location; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|cas_cs_cw_wcic|cas_cs_cw_wcic|Case section|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Case section; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|cas_cs_iw_wcic|cas_cs_iw_wcic|Case section|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Case section; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|ccr_ds_cs_cw_wcic|ccr_ds_cs_cw_wcic|Cut casing run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Cut casing run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|ces_cs_cw_wcic|ces_cs_cw_wcic|Cement section|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Cement section; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|ces_cs_iw_wcic|ces_cs_iw_wcic|Cement section|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Cement section; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|chwcr_ds_cs_cw_wcic|chwcr_ds_cs_cw_wcic|Cased hole window cutting run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Cased hole window cutting run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|chwr_ds_cs_cw_wcic|chwr_ds_cs_cw_wcic|Cased hole whipstock run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Cased hole whipstock run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|cnds_cw_wcic|cnds_cw_wcic|Construct new drill site|{{NAMESPACE}}:reference-data--ActivityLevel:L3:|Construct new drill site; level: L3|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|cnl_ild_cnds_cw_wcic|cnl_ild_cnds_cw_wcic|Construct new location|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Construct new location; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|cor_cas_cs_cw_wcic|cor_cas_cs_cw_wcic|Clean out run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Clean out run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|cor_ds_cs_cw_wcic|cor_ds_cs_cw_wcic|Clean out run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Clean out run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|cpcr_ds_cs_cw_wcic|cpcr_ds_cs_cw_wcic|Cut and pull casing run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Cut and pull casing run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|cr_ds_cs_cw_wcic|cr_ds_cs_cw_wcic|Coring run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Coring run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|cs_cw_wcic|cs_cw_wcic|Construct section|{{NAMESPACE}}:reference-data--ActivityLevel:L3:|Construct section; level: L3|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|cs_iw_wcic|cs_iw_wcic|Construct section|{{NAMESPACE}}:reference-data--ActivityLevel:L3:|Construct section; level: L3|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|cw_cw_wcic|cw_cw_wcic|Complete well|{{NAMESPACE}}:reference-data--ActivityLevel:L3:|Complete well; level: L3|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|cw_iw_wcic|cw_iw_wcic|Complete well|{{NAMESPACE}}:reference-data--ActivityLevel:L3:|Complete well; level: L3|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|cw_wcic|cw_wcic|Construct well|{{NAMESPACE}}:reference-data--ActivityLevel:L2:|Construct well; level: L2|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|d_cw_wcic|d_cw_wcic|Demobilization|{{NAMESPACE}}:reference-data--ActivityLevel:L3:|Demobilization; level: L3|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|d_iw_wcic|d_iw_wcic|Demobilization|{{NAMESPACE}}:reference-data--ActivityLevel:L3:|Demobilization; level: L3|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|dr_ds_cs_cw_wcic|dr_ds_cs_cw_wcic|Drilling run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Drilling run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|driftr_cas_cs_cw_wcic|driftr_cas_cs_cw_wcic|Drift run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Drift run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|driftr_ds_cs_cw_wcic|driftr_ds_cs_cw_wcic|Drift run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Drift run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|ds_cs_cw_wcic|ds_cs_cw_wcic|Drill section|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Drill section; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|ds_cs_iw_wcic|ds_cs_iw_wcic|Drill section|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Drill section; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|dstr_ds_cs_cw_wcic|dstr_ds_cs_cw_wcic|Drill stem test run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Drill stem test run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|fr_ds_cs_cw_wcic|fr_ds_cs_cw_wcic|Fishing run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Fishing run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|hor_cas_cs_cw_wcic|hor_cas_cs_cw_wcic|Hole opening run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Hole opening run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|hor_ds_cs_cw_wcic|hor_ds_cs_cw_wcic|Hole opening run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Hole opening run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|ilcioh_cw_cw_wcic|ilcioh_cw_cw_wcic|Install lower completion in open hole|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Install lower completion in open hole; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|ilcipc_cw_cw_wcic|ilcipc_cw_cw_wcic|Install lower completion inside production casing|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Install lower completion inside production casing; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|ilcipc_cw_iw_wcic|ilcipc_cw_iw_wcic|Install lower completion inside production casing|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Install lower completion inside production casing; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|ilcipc_ww_iw_wcic|ilcipc_ww_iw_wcic|Install lower completion inside production casing|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Install lower completion inside production casing; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|ilcwpc_cw_cw_wcic|ilcwpc_cw_cw_wcic|Install lower completion with production casing|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Install lower completion with production casing; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|ilcwpc_cw_iw_wcic|ilcwpc_cw_iw_wcic|Install lower completion with production casing|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Install lower completion with production casing; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|ild_cnds_cw_wcic|ild_cnds_cw_wcic|Implement location design|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Implement location design; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|irm_cw_wcic|irm_cw_wcic|Interwell rig move|{{NAMESPACE}}:reference-data--ActivityLevel:L3:|Interwell rig move; level: L3|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|irm_iw_wcic|irm_iw_wcic|Interwell rig move|{{NAMESPACE}}:reference-data--ActivityLevel:L3:|Interwell rig move; level: L3|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|istp_cw_cw_wcic|istp_cw_cw_wcic|Install single trip completion|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Install single trip completion; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|istp_cw_iw_wcic|istp_cw_iw_wcic|Install single trip completion|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Install single trip completion; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|istp_ww_iw_wcic|istp_ww_iw_wcic|Install single trip completion|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Install single trip completion; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|iuc_cw_cw_wcic|iuc_cw_cw_wcic|Install upper completion|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Install upper completion; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|iuc_cw_iw_wcic|iuc_cw_iw_wcic|Install upper completion|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Install upper completion; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|iuc_ww_iw_wcic|iuc_ww_iw_wcic|Install upper completion|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Install upper completion; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|iw_wcic|iw_wcic|Intervene well|{{NAMESPACE}}:reference-data--ActivityLevel:L2:|Intervene well; level: L2|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|lnl_adfl_cnds_cw_wcic|lnl_adfl_cnds_cw_wcic|Layout new location|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Layout new location; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|m_cw_wcic|m_cw_wcic|Mobilization|{{NAMESPACE}}:reference-data--ActivityLevel:L3:|Mobilization; level: L3|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|m_iw_wcic|m_iw_wcic|Mobilization|{{NAMESPACE}}:reference-data--ActivityLevel:L3:|Mobilization; level: L3|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|mr_ds_cs_cw_wcic|mr_ds_cs_cw_wcic|Milling run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Milling run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|mrnl_rmnl_irm_cw_wcic|mrnl_rmnl_irm_cw_wcic|Move rig to new location|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Move rig to new location; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|mrnl_rmsnl_m_cw_wcic|mrnl_rmsnl_m_cw_wcic|Move rig to new location|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Move rig to new location; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|ohsr_ds_cs_cw_wcic|ohsr_ds_cs_cw_wcic|Open hole sidetrack run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Open hole sidetrack run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|pcr_ds_cs_cw_wcic|pcr_ds_cs_cw_wcic|Pull casing run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Pull casing run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|pdtltr_cas_cs_cw_wcic|pdtltr_cas_cs_cw_wcic|Polish dress test liner top run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Polish dress test liner top run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|pdtltr_ds_cs_cw_wcic|pdtltr_ds_cs_cw_wcic|Polish dress test liner top run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Polish dress test liner top run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|pnl_pnlprm_m_cw_wcic|pnl_pnlprm_m_cw_wcic|Prepare new location|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Prepare new location; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|pnlprm_m_cw_wcic|pnlprm_m_cw_wcic|Prepare new location prior to rig move|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Prepare new location prior to rig move; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|pnlprm_m_iw_wcic|pnlprm_m_iw_wcic|Prepare new location prior to rig move|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Prepare new location prior to rig move; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|pslprm_d_cw_wcic|pslprm_d_cw_wcic|Prepare storage location prior to rig move|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Prepare storage location prior to rig move; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|pslprm_d_iw_wcic|pslprm_d_iw_wcic|Prepare storage location prior to rig move|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Prepare storage location prior to rig move; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|pww_ww_iw_wcic|pww_ww_iw_wcic|Prepare well for workover|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Prepare well for workover; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rc_cas_cs_cw_wcic|rc_cas_cs_cw_wcic|Run casing|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Run casing; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rchwr_cas_cs_cw_wcic|rchwr_cas_cs_cw_wcic|Retrieve cased hole whipstock run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Retrieve cased hole whipstock run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rchwr_ds_cs_cw_wcic|rchwr_ds_cs_cw_wcic|Retrieve cased hole whipstock run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Retrieve cased hole whipstock run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rl_cas_cs_cw_wcic|rl_cas_cs_cw_wcic|Run liner|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Run liner; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rlc_ww_iw_wcic|rlc_ww_iw_wcic|Remove lower completion|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Remove lower completion; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rmcl_irm_cw_wcic|rmcl_irm_cw_wcic|Rig move within current location|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Rig move within current location; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rmcl_irm_iw_wcic|rmcl_irm_iw_wcic|Rig move within current location|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Rig move within current location; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rmnl_irm_cw_wcic|rmnl_irm_cw_wcic|Rig move to new location|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Rig move to new location; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rmnl_irm_iw_wcic|rmnl_irm_iw_wcic|Rig move to new location|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Rig move to new location; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rmpr_ds_cs_cw_wcic|rmpr_ds_cs_cw_wcic|Recover mechanical plug run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Recover mechanical plug run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rms_d_cw_wcic|rms_d_cw_wcic|Rig move to storage|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Rig move to storage; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rms_d_iw_wcic|rms_d_iw_wcic|Rig move to storage|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Rig move to storage; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rmsnl_m_cw_wcic|rmsnl_m_cw_wcic|Rig move from storage to new location|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Rig move from storage to new location; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rmsnl_m_iw_wcic|rmsnl_m_iw_wcic|Rig move from storage to new location|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Rig move from storage to new location; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rohwr_ds_cs_cw_wcic|rohwr_ds_cs_cw_wcic|Retrieve open hole whipstock run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Retrieve open hole whipstock run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|root|root|Well Construct &amp; Intervene|{{NAMESPACE}}:reference-data--ActivityLevel:L1:|Well Construct &amp; Intervene; level: L1|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rt_cas_cs_cw_wcic|rt_cas_cs_cw_wcic|Run tubing|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Run tubing; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|ruc_ww_iw_wcic|ruc_ww_iw_wcic|Remove upper completion|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Remove upper completion; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rusfbs_cw_cw_wcic|rusfbs_cw_cw_wcic|Rig up surface flow back system|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Rig up surface flow back system; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rusfbs_cw_iw_wcic|rusfbs_cw_iw_wcic|Rig up surface flow back system|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Rig up surface flow back system; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rusfbs_ww_iw_wcic|rusfbs_ww_iw_wcic|Rig up surface flow back system|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Rig up surface flow back system; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|rwo_ww_iw_wcic|rwo_ww_iw_wcic|Remedial well operations|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Remedial well operations; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|scpr_ds_cs_cw_wcic|scpr_ds_cs_cw_wcic|Set cement plug run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Set cement plug run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|smpr_ds_cs_cw_wcic|smpr_ds_cs_cw_wcic|Set mechanical plug run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Set mechanical plug run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|sohwr_ds_cs_cw_wcic|sohwr_ds_cs_cw_wcic|Set open hole whipstock run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Set open hole whipstock run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|sr_ds_cs_cw_wcic|sr_ds_cs_cw_wcic|Slickline run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Slickline run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|sw_cs_cw_wcic|sw_cs_cw_wcic|Secure well|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Secure well; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|sw_cs_iw_wcic|sw_cs_iw_wcic|Secure well|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Secure well; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|sw_cw_cw_wcic|sw_cw_cw_wcic|Secure well|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Secure well; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|sw_cw_iw_wcic|sw_cw_iw_wcic|Secure well|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Secure well; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|sw_ww_iw_wcic|sw_ww_iw_wcic|Secure well|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Secure well; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|swr_rmcl_irm_cw_wcic|swr_rmcl_irm_cw_wcic|Skid or walk rig|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Skid or walk rig; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|tlr_ds_cs_cw_wcic|tlr_ds_cs_cw_wcic|ThruBit logging run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|ThruBit logging run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|wco_cw_cw_wcic|wco_cw_cw_wcic|Wellbore clean out|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Wellbore clean out; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|wco_cw_iw_wcic|wco_cw_iw_wcic|Wellbore clean out|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Wellbore clean out; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|wco_ww_iw_wcic|wco_ww_iw_wcic|Wellbore clean out|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Wellbore clean out; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|wlc_ww_iw_wcic|wlc_ww_iw_wcic|Workover lower completion|{{NAMESPACE}}:reference-data--ActivityLevel:L4:|Workover lower completion; level: L4|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|wr_ds_cs_cw_wcic|wr_ds_cs_cw_wcic|Wireline run|{{NAMESPACE}}:reference-data--ActivityLevel:L5:|Wireline run; level: L5|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
+|ww_iw_wcic|ww_iw_wcic|Workover well|{{NAMESPACE}}:reference-data--ActivityLevel:L3:|Workover well; level: L3|SLB|Workbook Authoring/ActivityCode.1.0.0.xlsx; commit SHA 11f1d81c.|
 
 **_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
 

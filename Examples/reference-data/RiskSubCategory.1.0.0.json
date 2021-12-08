@@ -57,7 +57,7 @@
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
-    "RiskCategoryID": "namespace:reference-data--RiskCategory:Hyd:",
+    "RiskCategoryID": "namespace:reference-data--RiskCategory:Hydraulics:",
     "ExtensionProperties": {}
   }
 }

@@ -171,3 +171,81 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
       under the `x-osdu-virtual-properties` tag.
    3. An overview report about the VirtualProperties has been provided in 
       [VirtualPropertiesReport.md](VirtualPropertiesReport.md).
+3. **Indexing Hint Changes**<br>
+   The following schema fragments were changed such that queries into arrays of objects frequently used return more 
+   scoped responses. This causes a massive re-indexing of existing records since virtually all storable osdu kinds 
+   include the following fragments - see more details in the following Migration Guides:
+   1. [`osdu:wks:AbstractFacility:1.0.0`](../Guides/MigrationGuides/M10/AbstractFacility.1.0.0.md)
+   2. [`osdu:wks:AbstractMaster:1.0.0`](../Guides/MigrationGuides/M10/AbstractMaster.1.0.0.md)
+   3. [`osdu:wks:AbstractProject:1.0.0`](../Guides/MigrationGuides/M10/AbstractProject.1.0.0.md)
+   4. [`osdu:wks:AbstractReferenceType:1.0.0`](../Guides/MigrationGuides/M10/AbstractReferenceType.1.0.0.md)
+   5. [`osdu:wks:AbstractWorkProductComponent:1.0.0`](../Guides/MigrationGuides/M10/AbstractWorkProductComponent.1.0.0.md)
+4. **LogCurveType** and **LogCurveFamily** augmented with explicit relationships; the associated OSDU reference value 
+   manifests for LogCurveType and LogCurveFamily are updated with the new relationships.<br> 
+   1. `LogCurveType:1.1.0` records now relate to other reference-data types, such as:
+      1. &rarr; [`PropertyType`](reference-data/PropertyType.1.0.0.md), via 
+         [AbstractPropertyType](abstract/AbstractPropertyType.1.0.0.md) `data.PropertyType.PropertyTypeID` and `data.PropertyType.Name`
+      2. &rarr; [`UnitQuantity`](reference-data/UnitQuantity.1.0.0.md), via `data.UnitQuantityID`
+      3. &rarr; [`StandardsOrganisation`](reference-data/StandardsOrganisation.1.0.0.md) via `data.AcquisitionCompanyID`
+   2. `LogCurveFamily:1.1.0`
+      1. &rarr; [`PropertyType`](reference-data/PropertyType.1.0.0.md), via 
+         [AbstractPropertyType](abstract/AbstractPropertyType.1.0.0.md) `data.PropertyType.PropertyTypeID` and `data.PropertyType.Name`
+      2. &rarr; [`UnitQuantity`](reference-data/UnitQuantity.1.0.0.md), via `data.UnitQuantityID`
+5. **New Schemas for Well Planning DDMS**
+   1. `abstract`
+      1. [`osdu:wks:AbstractContact:1.0.0`](./abstract/AbstractContact.1.0.0.md)
+   2. `master-data`
+      1. [`osdu:wks:master-data--ActivityPlan:1.0.0`](./master-data/ActivityPlan.1.0.0.md)
+      2. [`osdu:wks:master-data--BHARun:1.0.0`](./master-data/BHARun.1.0.0.md)
+      3. [`osdu:wks:master-data--CasingDesign:1.0.0`](./master-data/CasingDesign.1.0.0.md)
+      4. [`osdu:wks:master-data--EvaluationPlan:1.0.0`](./master-data/EvaluationPlan.1.0.0.md)
+      5. [`osdu:wks:master-data--FluidsProgram:1.0.0`](./master-data/FluidsProgram.1.0.0.md)
+      6. [`osdu:wks:master-data--GeometricTargetSet:1.0.0`](./master-data/GeometricTargetSet.1.0.0.md)
+      7. [`osdu:wks:master-data--HoleSection:1.0.0`](./master-data/HoleSection.1.0.0.md)
+      8. [`osdu:wks:master-data--PlannedCementJob:1.0.0`](./master-data/PlannedCementJob.1.0.0.md)
+      9. [`osdu:wks:master-data--Rig:1.0.0`](./master-data/Rig.1.0.0.md)
+      10. [`osdu:wks:master-data--RigUtilization:1.0.0`](./master-data/RigUtilization.1.0.0.md)
+      11. [`osdu:wks:master-data--Risk:1.0.0`](./master-data/Risk.1.0.0.md)
+      12. [`osdu:wks:master-data--SurveyProgram:1.0.0`](./master-data/SurveyProgram.1.0.0.md)
+      13. [`osdu:wks:master-data--WellActivityProgram:1.0.0`](./master-data/WellActivityProgram.1.0.0.md)
+      14. [`osdu:wks:master-data--WellBarrierElementTest:1.0.0`](./master-data/WellBarrierElementTest.1.0.0.md)
+      15. [`osdu:wks:master-data--WellPlanningWell:1.0.0`](./master-data/WellPlanningWell.1.0.0.md)
+      16. [`osdu:wks:master-data--WellPlanningWellbore:1.0.0`](./master-data/WellPlanningWellbore.1.0.0.md)
+      17. [`osdu:wks:master-data--WellboreArchitecture:1.0.0`](./master-data/WellboreArchitecture.1.0.0.md)
+   3. `reference-data`
+      1. [`osdu:wks:reference-data--ActivityCode:1.0.0`](./reference-data/ActivityCode.1.0.0.md)
+      2. [`osdu:wks:reference-data--ActivityLevel:1.0.0`](./reference-data/ActivityLevel.1.0.0.md)
+      3. [`osdu:wks:reference-data--AdditiveType:1.0.0`](./reference-data/AdditiveType.1.0.0.md)
+      4. [`osdu:wks:reference-data--BhaStatus:1.0.0`](./reference-data/BhaStatus.1.0.0.md)
+      5. [`osdu:wks:reference-data--CementJobType:1.0.0`](./reference-data/CementJobType.1.0.0.md)
+      6. [`osdu:wks:reference-data--ChronoStratigraphy:1.0.0`](./reference-data/ChronoStratigraphy.1.0.0.md)
+      7. [`osdu:wks:reference-data--ContactRoleType:1.0.0`](./reference-data/ContactRoleType.1.0.0.md) 
+      8. [`osdu:wks:reference-data--FluidPropertyFacetName:1.0.0`](./reference-data/FluidPropertyFacetName.1.0.0.md)
+      9. [`osdu:wks:reference-data--FluidPropertyName:1.0.0`](./reference-data/FluidPropertyName.1.0.0.md)
+      10. [`osdu:wks:reference-data--FluidRheologicalModelType:1.0.0`](./reference-data/FluidRheologicalModelType.1.0.0.md)
+      11. [`osdu:wks:reference-data--FluidRole:1.0.0`](./reference-data/FluidRole.1.0.0.md)
+      12. [`osdu:wks:reference-data--FluidType:1.0.0`](./reference-data/FluidType.1.0.0.md)
+      13. [`osdu:wks:reference-data--FormationPressureTestType:1.0.0`](./reference-data/FormationPressureTestType.1.0.0.md)
+      14. [`osdu:wks:reference-data--LithoStratigraphy:1.0.0`](./reference-data/LithoStratigraphy.1.0.0.md)
+      15. [`osdu:wks:reference-data--LithologyType:1.0.0`](./reference-data/LithologyType.1.0.0.md)
+      16. [`osdu:wks:reference-data--PlugType:1.0.0`](./reference-data/PlugType.1.0.0.md)
+      17. [`osdu:wks:reference-data--ReasonTripType:1.0.0`](./reference-data/ReasonTripType.1.0.0.md)
+      18. [`osdu:wks:reference-data--RigType:1.0.0`](./reference-data/RigType.1.0.0.md)
+      19. [`osdu:wks:reference-data--RiskCategory:1.0.0`](./reference-data/RiskCategory.1.0.0.md)
+      20. [`osdu:wks:reference-data--RiskConsequenceCategory:1.0.0`](./reference-data/RiskConsequenceCategory.1.0.0.md)
+      21. [`osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0`](./reference-data/RiskConsequenceSubCategory.1.0.0.md)
+      22. [`osdu:wks:reference-data--RiskDiscipline:1.0.0`](./reference-data/RiskDiscipline.1.0.0.md)
+      23. [`osdu:wks:reference-data--RiskHierarchyLevel:1.0.0`](./reference-data/RiskHierarchyLevel.1.0.0.md)
+      24. [`osdu:wks:reference-data--RiskResponseStatus:1.0.0`](./reference-data/RiskResponseStatus.1.0.0.md)
+      25. [`osdu:wks:reference-data--RiskSubCategory:1.0.0`](./reference-data/RiskSubCategory.1.0.0.md)
+      26. [`osdu:wks:reference-data--RiskType:1.0.0`](./reference-data/RiskType.1.0.0.md)
+      27. [`osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0`](./reference-data/StratigraphicColumnRankUnitType.1.0.0.md)
+      28. [`osdu:wks:reference-data--StratigraphicRoleType:1.0.0`](./reference-data/StratigraphicRoleType.1.0.0.md)
+      29. [`osdu:wks:reference-data--TargetShape:1.0.0`](./reference-data/TargetShape.1.0.0.md)
+      30. [`osdu:wks:reference-data--TargetType:1.0.0`](./reference-data/TargetType.1.0.0.md)
+      31. [`osdu:wks:reference-data--TestSubType:1.0.0`](./reference-data/TestSubType.1.0.0.md)
+      32. [`osdu:wks:reference-data--TestType:1.0.0`](./reference-data/TestType.1.0.0.md)
+      33. [`osdu:wks:reference-data--WellActivityPhaseType:1.0.0`](./reference-data/WellActivityPhaseType.1.0.0.md)
+      34. [`osdu:wks:reference-data--WellActivityProgramType:1.0.0`](./reference-data/WellActivityProgramType.1.0.0.md)
+   4. `work-product-component`
+      1. [`osdu:wks:work-product-component--PlannedLithology:1.0.0`](./work-product-component/PlannedLithology.1.0.0.md) 

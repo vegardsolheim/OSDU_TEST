@@ -100,6 +100,9 @@ class "ActivityCode" <<reference-data>>
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
    "ActivityCode" *-- "1" "AbstractReferenceType" : "allOf"
+   class "ActivityLevel" <<reference-data>>
+   "ActivityCode" --> "1" "ActivityLevel" : "ActivityLevelID"
+   "ActivityLevel" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

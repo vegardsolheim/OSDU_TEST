@@ -242,6 +242,7 @@ class "PlannedCementJob" <<master-data>>
    "PlannedLithology" --> "*" "LithoStratigraphy" : "GeologyIntervals[].LithostratigraphicIDs[]"
    class "ChronoStratigraphy" <<reference-data>>
    "PlannedLithology" --> "*" "ChronoStratigraphy" : "GeologyIntervals[].ChronostratigraphicIDs[]"
+   "ChronoStratigraphy" --> "*" "ChronoStratigraphy" : "ParentIDs[]"
    "PlannedLithology" --> "*" "WellboreTrajectory" : "GeologyIntervals[].ReferenceWellboreTrajectoryID"
    class "TubularAssembly" <<work-product-component>>
    "PlannedCementJob" --> "1" "TubularAssembly" : "WorkStringID"

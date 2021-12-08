@@ -379,7 +379,10 @@ class Report(object):
     def __record_indexer_hints(self, cumulative_name: str, parent_schema):
         if isinstance(parent_schema, dict) and parent_schema.get(Constants.TYPE, '') == Constants.ARRAY:
             items = parent_schema.get(Constants.ITEMS, {})
-            if items.get(Constants.TYPE, '') == Constants.OBJECT or items.get(Constants.D_REF) is not None:
+            if items.get(Constants.TYPE, '') == Constants.OBJECT or \
+                    items.get(Constants.ALL_OF) is not None or \
+                    items.get(Constants.ONE_OF) is not None or \
+                    items.get(Constants.D_REF) is not None:
                 hint = parent_schema.get(Constants.OSDU_INDEXING_TAG)
                 comments = []
                 if self.is_deprecated:
@@ -913,7 +916,7 @@ class Report(object):
         dir_path = os.path.dirname(path)
         e_r = os.path.basename(dir_path)
         lines = [Constants.TOC_ANCHOR, '### Table of Contents', ' ', '[[_TOC_]]', ' ', '# List of Documented Entities',
-                 ' ']
+                 ' ', '* Link to entity type documentation &mdash; _Schema description_', ' ']
         group = ''
         for file in sorted(files):
             if Report.__skip_it(file, e_r):  # Constants.PROPOSAL_TEMPLATE.split('.')[0] in file:
@@ -922,11 +925,12 @@ class Report(object):
                     os.path.basename(file) != os.path.basename(path):  # ignore the README.md and siblings
                 ref = pathlib.Path(os.path.relpath(file, dir_path)).as_posix()
                 entity = os.path.basename(os.path.splitext(file)[0])
+                description = Report.__get_description(entity)
                 new_group = os.path.basename(os.path.dirname(file))
                 if new_group != group:
                     lines.append('## "{}" Schemas'.format(new_group))
                     group = new_group
-                lines.append(fmt.format(entity, ref))
+                lines.append(fmt.format(entity, ref) + description)
         lines.append('# Other Reports')
         lines.append('### Supported File Formats')
         ref = pathlib.Path(os.path.relpath(SupportedFormatsReport.SUPPORTED_FORMATS_REPORT_PATH, dir_path)).as_posix()
@@ -957,3 +961,13 @@ class Report(object):
         skip = skip or os.path.basename(os.path.dirname(path)) == e_r
         skip = skip or os.path.basename(path) == os.path.basename(Constants.get_overview_readme_path())
         return skip
+
+    def __get_description(entity: str) -> str:
+        file = Report.ENTITY_TYPE_TO_MD.entity_json.get(entity)
+        if file is None:
+            return ''
+        schema = Utility.load_json(file)
+        description = schema.get(Constants.DESCRIPTION)
+        if description is None:
+            return ''
+        return ' &mdash; _{}_'.format(description.replace('\n', ''))

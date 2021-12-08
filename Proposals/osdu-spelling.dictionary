@@ -43,6 +43,7 @@ cementer
 checkshot
 checkshots
 checksum
+chron
 chronostratigraphic
 cmp
 cmpx
@@ -72,9 +73,11 @@ datums
 dbf
 ddmmyyyy
 deconvolution
+denormalized
 depositional
 deprecated
 descriptors
+disambiguates
 discoverability
 discretisation
 discretised
@@ -110,6 +113,7 @@ finalization
 flowrate
 freetext
 g
+geochronologic
 geochronological
 geoco
 geodetic
@@ -135,6 +139,7 @@ hti
 https
 iana
 iaxis
+ics
 incompliant
 increment
 infos
@@ -147,6 +152,7 @@ interpolated
 iogp
 iscwsa
 iso19111
+isochronous
 j
 jackup
 jaxis
@@ -262,6 +268,7 @@ riserless
 rms
 rop
 rpm
+rrggbb
 rs
 rulebase
 ruleset

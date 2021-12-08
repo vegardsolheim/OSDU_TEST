@@ -238,11 +238,12 @@ class "WellActivityProgram" <<master-data>>
    "ActivityPlan" --> "1" "Wellbore" : "WellboreID"
    class "ActivityCode" <<reference-data>>
    "ActivityPlan" --> "*" "ActivityCode" : "WellPlanningActivities[].ActivityCodeID"
+   class "ActivityLevel" <<reference-data>>
+   "ActivityCode" --> "1" "ActivityLevel" : "ActivityLevelID"
    class "PPFGCurveProbability" <<reference-data>>
    "ActivityPlan" --> "*" "PPFGCurveProbability" : "WellPlanningActivities[].ProductiveTimeStatistics[].ProbabilityTypeID"
    "ActivityPlan" --> "*" "PPFGCurveProbability" : "WellPlanningActivities[].NonProductiveTimeStatistics[].ProbabilityTypeID"
    "ActivityPlan" --> "*" "PPFGCurveProbability" : "WellPlanningActivities[].RateOfPenetrationStatistics[].ProbabilityTypeID"
-   class "ActivityLevel" <<reference-data>>
    "ActivityPlan" --> "*" "ActivityLevel" : "WellPlanningActivities[].ActivityLevel"
    "ActivityPlan" --> "*" "Risk" : "WellPlanningActivities[].RiskIDs[]"
    "WellActivityProgram" --> "*" "Wellbore" : "Phases[].WellboreID"
@@ -334,6 +335,7 @@ class "WellActivityProgram" <<master-data>>
    "PlannedLithology" --> "*" "LithoStratigraphy" : "GeologyIntervals[].LithostratigraphicIDs[]"
    class "ChronoStratigraphy" <<reference-data>>
    "PlannedLithology" --> "*" "ChronoStratigraphy" : "GeologyIntervals[].ChronostratigraphicIDs[]"
+   "ChronoStratigraphy" --> "*" "ChronoStratigraphy" : "ParentIDs[]"
    "PlannedLithology" --> "*" "WellboreTrajectory" : "GeologyIntervals[].ReferenceWellboreTrajectoryID"
    class "HoleSection" <<master-data>>
    "WellPlanningWellbore" --> "1" "HoleSection" : "HoleSectionID"

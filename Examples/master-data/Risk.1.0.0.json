@@ -184,13 +184,13 @@
     "RiskAssociatedObjectIDs": [
       "Example RiskAssociatedObjectIDs"
     ],
-    "PublicationDate": "Example Publication Date",
+    "PublicationDate": "2020-02-13T09:13:15.55Z",
     "InitialSeverity": 12345.6,
     "InitialProbability": 12345.6,
     "InitialRiskScore": 12345.6,
     "ResidualRiskScore": 12345.6,
     "RiskHierarchyLevelID": "namespace:reference-data--RiskHierarchyLevel:GLOB:",
-    "RiskCategoryID": "namespace:reference-data--RiskCategory:Hyd:",
+    "RiskCategoryID": "namespace:reference-data--RiskCategory:Hydraulics:",
     "RiskSubCategoryID": "namespace:reference-data--RiskSubCategory:AbnormalTendencyChanges:",
     "RiskDisciplineID": "namespace:reference-data--RiskDiscipline:FLUID:",
     "Mitigations": [

@@ -99,7 +99,7 @@ class ProposalSheet(object):
     @staticmethod
     def __check_and_set_value(name, prp, value):
         if isinstance(value, str) and len(value) > 0:
-            prp[name] = value.strip()
+            prp[name] = value.strip().replace('_x000D_','\n')
         elif isinstance(value, (int, float)):
             prp[name] = value
 

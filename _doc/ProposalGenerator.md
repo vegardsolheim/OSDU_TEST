@@ -98,9 +98,8 @@ Supported keywords:
 Error message| reason
 -------------|-------
 Error: no proposal to update.|The update option is used, but no proposal is found, which could be updated.
-Error: Cannot find {entity} source in Generated folder or invalid folder/group-type {group-type}. | The proposal generation cannot succeed. Either the entity (-e) name is not found as Generated JSON schema or the -g option is not one of the allowed 'group-type/specialization' values. Note that for example "master-data/project" _
-must_ be enclosed in quotes. Error: no argument(s) supplied | At least the option -e must be declared. Error: Proposals
-do not support "oneOf" JSON keywords. Please edit JSON in Authoring manually. | Unsupported JSON keyword. Error:
+Error: Cannot find {entity} source in Generated folder or invalid folder/group-type {group-type}. | The proposal generation cannot succeed. Either the entity (-e) name is not found as Generated JSON schema or the -g option is not one of the allowed 'group-type/specialization' values. Note that for example "master-data/project" _must_ be enclosed in quotes. Error: no argument(s) supplied | At least the option -e must be declared. Error: Proposals do not support "oneOf" JSON keywords. Please edit JSON in Authoring manually. | Unsupported JSON keyword. Error:
+Error loading JSON - source schema does not exist | The update request requires a matching JSON schema in the Generated folder
 Proposal already exists {entity} | Already existing proposals are by default protected. Use `-overwrite` to turn the
 error into a warning. Error: invalid semantic version number "{requested-version}"; expected: 2.3.1 | The semantic version number must be formatted as integer numbers in the format `{major-version}.{minor-version}.{patch}`. Letters are
 not permitted and exactly 3 numbers must be provided. Warning: overwrite existing {entity} | The proposal workbook already exists but `-overwrite` is active. Incorrect entity.version structure {entity.version} - it should be

@@ -35,13 +35,13 @@
               "IntervalTopMeasuredDepth": {
                 "type": "number",
                 "title": "Interval Top Measured Depth",
-                "description": "The top measured depth of the interval in which the fluid will be used (in many cases, this Measured Depth will be the same than the one provided by WellboreArchitecture.HoleSection content). Depth relative to Planned wellbore ZDP (data.VerticalMeasurement) via WellboreID.",
+                "description": "The top measured depth of the interval in which the fluid will be used (in many cases, this Measured Depth will be the same than the one provided by WellboreArchitecture.HoleSection content). Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                 "x-osdu-frame-of-reference": "UOM:length"
               },
               "IntervalBaseMeasuredDepth": {
                 "type": "number",
                 "title": "Interval Base Measured Depth",
-                "description": "The bottom measured depth of the interval in which the fluid will be used (in many cases, this Measured Depth will be the same than the one provided by WellboreArchitecture.HoleSection content). Depth relative to Planned wellbore ZDP (data.VerticalMeasurement) via WellboreID.",
+                "description": "The bottom measured depth of the interval in which the fluid will be used (in many cases, this Measured Depth will be the same than the one provided by WellboreArchitecture.HoleSection content). Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                 "x-osdu-frame-of-reference": "UOM:length"
               },
               "HoleSectionID": {

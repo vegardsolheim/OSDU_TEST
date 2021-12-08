@@ -268,15 +268,16 @@
         ],
         "ActivityCodeCatalogVersion": "Example Catalog Version",
         "ActivityLevel": "namespace:reference-data--ActivityLevel:L1:",
-        "PlannedStartTime": "Example Planned Start Time",
-        "PlannedEndTime": "Example Planned End Time",
-        "PlannedDuration": "Example Planned Duration",
+        "PlannedStartTime": "2020-02-13T09:13:15.55Z",
+        "PlannedEndTime": "2020-02-13T09:13:15.55Z",
+        "PlannedDuration": "2020-02-13T09:13:15.55Z",
         "RiskIDs": [
           "namespace:master-data--Risk:SomeUniqueRiskID:"
         ],
         "IsOptional": true
       }
     ],
+    "Name": "Example Name",
     "ExtensionProperties": {}
   }
 }

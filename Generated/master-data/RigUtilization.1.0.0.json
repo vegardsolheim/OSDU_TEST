@@ -129,13 +129,13 @@
             "StartHoleDepth": {
               "type": "number",
               "title": "Start Hole Depth",
-              "description": "Measured depth of the wellbore when operations performed with this rig started. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement) via HoleSectionID.",
+              "description": "Measured depth of the wellbore when operations performed with this rig started. Depth relative to Planned wellbore ZDP. Navigate via HoleSectionId and WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "EndHoleDepth": {
               "type": "number",
               "title": "End Hole Depth",
-              "description": "Measured depth of the wellbore when operations performed with this rig ended. Depth relative to Planned wellbore ZDP (data.VerticalMeasurement) via HoleSectionID.",
+              "description": "Measured depth of the wellbore when operations performed with this rig ended. Depth relative to Planned wellbore ZDP. Navigate via HoleSectionId and WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "StartDateActivity": {
@@ -273,7 +273,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

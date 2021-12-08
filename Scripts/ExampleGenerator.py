@@ -216,7 +216,6 @@ class ExampleGenerator(object):
             simple = {'Object': 'Object Value'}
         else:  # string
             simple = self.__auto_generate_simple_string_property(key, s_fragment)
-
         return simple
 
     def __auto_generate_simple_string_property(self, key, s_fragment):
@@ -226,11 +225,11 @@ class ExampleGenerator(object):
             return self.__reference_from_pattern(pattern, relationship_hints)
         elif Constants.ENUM in s_fragment:
             return s_fragment[Constants.ENUM][0]
-        elif Constants.TITLE in s_fragment:
-            return 'Example ' + s_fragment[Constants.TITLE]
         elif Constants.FORMAT in s_fragment:
             fmt = s_fragment[Constants.FORMAT]
             return '2020-02-13T09:13:15.55Z' if fmt == 'date-time' else '2020-02-13'
+        elif Constants.TITLE in s_fragment:
+            return 'Example ' + s_fragment[Constants.TITLE]
         else:
             kps = key.split('.')
             k = kps[len(kps) - 1].replace('[]', '')
