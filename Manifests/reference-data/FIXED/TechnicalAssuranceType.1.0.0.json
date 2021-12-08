@@ -2,137 +2,6 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Authorized",
-      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Authorized",
-        "Description": "This data item is authorized for general consumption.",
-        "Code": "Authorized",
-        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Checked",
-      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Checked",
-        "Description": "This data item is checked.",
-        "Code": "Checked",
-        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Preferred",
-      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Preferred",
-        "InactiveIndicator": true,
-        "Description": "This data item is declared as preferred in the scope of the parent.",
-        "Code": "Preferred",
-        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 9c56d255."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Superseded",
-      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Superseded",
-        "Description": "This data item is no longer preferred or authorised for general usage.",
-        "Code": "Superseded",
-        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Unqualified",
-      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Unqualified",
-        "Description": "This data item is not qualified for general usage.",
-        "Code": "Unqualified",
-        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d."
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Certified",
       "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
       "acl": {
@@ -153,9 +22,128 @@
       },
       "data": {
         "Name": "Certified",
-        "Description": "This data item is certified for general use.",
+        "Description": "A particular record is of known quality and has undergone quality verification to have met, or exceeded, defined business requirements. Confirmation may be associated with an auditable business process.",
         "Code": "Certified",
-        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 9c56d255."
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md",
+        "AttributionRevision": "M10",
+        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Trusted",
+      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Trusted",
+        "Description": "A particular record has been deemed acceptable for use and is of known quality.",
+        "Code": "Trusted",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md",
+        "AttributionRevision": "M10",
+        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Suitable",
+      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Suitable",
+        "Description": "A particular record has been deemed acceptable for use, but quality is not known. ",
+        "Code": "Suitable",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md",
+        "AttributionRevision": "M10",
+        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Unsuitable",
+      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unsuitable",
+        "Description": "A particular record's quality is known and has been deemed not suitable for general use. ",
+        "Code": "Unsuitable",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md",
+        "AttributionRevision": "M10",
+        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Unevaluated",
+      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unevaluated",
+        "Description": "A particular record's quality and suitability is unknown. This is the absent value for this list.",
+        "Code": "Unevaluated",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md",
+        "AttributionRevision": "M10",
+        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4."
       }
     }
   ]
