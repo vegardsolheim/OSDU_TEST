@@ -144,7 +144,7 @@
                 "properties": {
                   "ActivityID": {
                     "type": "string",
-                    "title": "Activity I D",
+                    "title": "Activity ID",
                     "description": "Identifier of the activity",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -327,7 +327,7 @@
                   },
                   "OperatorID": {
                     "type": "string",
-                    "title": "Operator",
+                    "title": "Operator ID",
                     "description": "Reference to the Organisation that represents the Operator",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -342,7 +342,7 @@
                   },
                   "ServiceProviderID": {
                     "type": "string",
-                    "title": "Service Provider",
+                    "title": "Service Provider ID",
                     "description": "Reference to the Organisation that represents the Service Provider",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -455,7 +455,7 @@
                   },
                   "ParentID": {
                     "type": "string",
-                    "title": "Parent id",
+                    "title": "Parent ID",
                     "description": "The UID of the parent activity",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -656,7 +656,7 @@
               "x-osdu-attribution-revision": "evergreen",
               "items": {
                 "type": "object",
-                "title": "Drilling Report Status Info",
+                "title": "DrillingReportStatusInfo",
                 "description": "Status information related to a Drilling Report",
                 "properties": {
                   "StatusDateTime": {
@@ -715,7 +715,7 @@
                   },
                   "DiameterPilot": {
                     "type": "number",
-                    "title": "Pile Diameter",
+                    "title": "Pilot Diameter",
                     "description": "Pilot hole nominal inside diameter.",
                     "x-osdu-frame-of-reference": "length",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -1148,7 +1148,7 @@
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
                   },
-                  "DayCostMud": {
+                  "CostDayMud": {
                     "type": "number",
                     "title": "Daily Mud Cost",
                     "description": "The cost per day of the mud used",
@@ -1961,8 +1961,6 @@
                     "type": "string",
                     "title": "Item Cost",
                     "description": "Cost for the product for the report interval.",
-                    "format": "date-time",
-                    "x-osdu-frame-of-reference": "DateTime",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
