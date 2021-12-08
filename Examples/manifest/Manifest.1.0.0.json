@@ -54,7 +54,7 @@
         "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
         "Source": "Example Data Source",
         "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-        "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Authorized:"
+        "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:"
       }
     }
   ],
@@ -112,7 +112,7 @@
         "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
         "Source": "Example Data Source",
         "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-        "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Authorized:"
+        "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:"
       }
     }
   ],
@@ -170,7 +170,7 @@
         "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
         "Source": "Example Data Source",
         "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-        "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Authorized:",
+        "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
         "Components": [
           "surrogate-key:wpc-id-1"
         ],
@@ -432,7 +432,7 @@
           "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
           "Source": "Example Data Source",
           "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-          "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Authorized:",
+          "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
           "Datasets": [
             "surrogate-key:.+"
           ],
@@ -505,7 +505,7 @@
           "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
           "Source": "Example Data Source",
           "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-          "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Authorized:",
+          "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
           "Name": "Dataset X221/15",
           "Description": "As originally delivered by ACME.com.",
           "TotalSize": "13245217273",
@@ -568,7 +568,7 @@
           "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
           "Source": "Example Data Source",
           "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-          "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Authorized:",
+          "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
           "Name": "Dataset X221/15",
           "Description": "As originally delivered by ACME.com.",
           "TotalSize": "13245217273",

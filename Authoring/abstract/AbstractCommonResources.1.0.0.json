@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractCommonResources.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "OSDU Common Resources",
@@ -53,7 +53,7 @@
     "TechnicalAssuranceID": {
       "type": "string",
       "title": "Technical Assurance ID",
-      "description": "A quality lifecycle description.",
+      "description": "Describes a record's overall suitability and quality for consumption. Certified records should require additional consideration by applications before creating new versions. If this is not populated then one can assume the data has not been evaluated or its quality is unknown (=Unevaluated).",
       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TechnicalAssuranceType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     }
   }

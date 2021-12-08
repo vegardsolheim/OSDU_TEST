@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# TechnicalAssuranceType [Status: Pending]
-The purpose of TechnicalAssurance is to describe the quality lifecycle of a resource. When used, it is implied that a quality review process is being applied. The process may be internal or external to the data system. This lifecycle is more appropriate to work product components and allows users to differentiate similar objects.
+# TechnicalAssuranceType [Status: Accepted]
+The reference value type describing a record's overall suitability and quality for consumption. Certified records should require additional consideration by applications before creating new versions. If this is not populated then one can assume the data has not been evaluated or its quality is unknown (=Unevaluated).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TechnicalAssuranceType:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
@@ -96,17 +96,16 @@ The purpose of TechnicalAssurance is to describe the quality lifecycle of a reso
 
 * Status: Authoring
 * Governance: FIXED
-* The table below shows all 6 values in the reference-values repository's manifest.
+* The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TechnicalAssuranceType:`|Code|Name|Description|Source|InactiveIndicator|
-|-----|-----|-----|-----|-----|-----|
-|Authorized|Authorized|Authorized|This data item is authorized for general consumption.|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d.|-|
-|Certified|Certified|Certified|This data item is certified for general use.|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 9c56d255.|-|
-|Checked|Checked|Checked|This data item is checked.|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d.|-|
-|Preferred|Preferred|Preferred|This data item is declared as preferred in the scope of the parent.|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 9c56d255.|True|
-|Superseded|Superseded|Superseded|This data item is no longer preferred or authorised for general usage.|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d.|-|
-|Unqualified|Unqualified|Unqualified|This data item is not qualified for general usage.|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA d2028f4d.|-|
+|`id` with prefix `namespace:reference-data--TechnicalAssuranceType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Certified|Certified|Certified|A particular record is of known quality and has undergone quality verification to have met, or exceeded, defined business requirements. Confirmation may be associated with an auditable business process.|OSDU|https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md|M10|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4.|
+|Suitable|Suitable|Suitable|A particular record has been deemed acceptable for use, but quality is not known. |OSDU|https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md|M10|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4.|
+|Trusted|Trusted|Trusted|A particular record has been deemed acceptable for use and is of known quality.|OSDU|https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md|M10|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4.|
+|Unevaluated|Unevaluated|Unevaluated|A particular record&#x27;s quality and suitability is unknown. This is the absent value for this list.|OSDU|https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md|M10|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4.|
+|Unsuitable|Unsuitable|Unsuitable|A particular record&#x27;s quality is known and has been deemed not suitable for general use. |OSDU|https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md|M10|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4.|
 
 
  
