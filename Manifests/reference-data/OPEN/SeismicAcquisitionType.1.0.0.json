@@ -248,7 +248,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAcquisitionType:Land3D_Orthogonal",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAcquisitionType:Land3D.Orthogonal",
       "kind": "osdu:wks:reference-data--SeismicAcquisitionType:1.0.0",
       "acl": {
         "owners": [
@@ -268,14 +268,14 @@
       },
       "data": {
         "Name": "Land 3D Orthogonal",
-        "ID": "Land3D_Orthogonal",
+        "ID": "Land3D.Orthogonal",
         "Description": "Multiple receiver lines and source lines that are laid out according to specific survey design criteria (most common is orthogonal)",
         "Code": "Land 3D Orthogonal",
-        "Source": "Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d."
+        "Source": "Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 2eb5f8a3."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAcquisitionType:Land3D_ShotGrid",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAcquisitionType:Land3D.ShotGrid",
       "kind": "osdu:wks:reference-data--SeismicAcquisitionType:1.0.0",
       "acl": {
         "owners": [
@@ -295,14 +295,14 @@
       },
       "data": {
         "Name": "Land 3D Shot Grid",
-        "ID": "Land3D_ShotGrid",
+        "ID": "Land3D.ShotGrid",
         "Description": "Grid of shots into either multiple receiver lines or a receiver grid. ",
         "Code": "Land 3D Shot Grid",
-        "Source": "Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d."
+        "Source": "Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 2eb5f8a3."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicAcquisitionType:Land3D_ReceiverGrid",
+      "id": "{{NAMESPACE}}:reference-data--SeismicAcquisitionType:Land3D.ReceiverGrid",
       "kind": "osdu:wks:reference-data--SeismicAcquisitionType:1.0.0",
       "acl": {
         "owners": [
@@ -322,10 +322,10 @@
       },
       "data": {
         "Name": "Land 3D Receiver Grid",
-        "ID": "Land3D_ReceiverGrid",
+        "ID": "Land3D.ReceiverGrid",
         "Description": "Grid of receivers into either multiple source lines or a source grid. ",
         "Code": "Land 3D Receiver Grid",
-        "Source": "Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d."
+        "Source": "Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 2eb5f8a3."
       }
     },
     {
