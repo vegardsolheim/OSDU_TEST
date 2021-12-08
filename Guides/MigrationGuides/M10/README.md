@@ -17,7 +17,7 @@ ones under the group-type `dataset`.
 * LogCurveFamily:1.0.0 to [osdu:wks:reference-data--LogCurveFamily:1.1.0](LogCurveFamily.1.0.0.md)
 * LogCurveType:1.0.0 to [osdu:wks:reference-data--LogCurveType:1.1.0](LogCurveType.1.0.0.md)
 
-## Seismic Pre-Stack Support
+## Seismic Activity and Pre-Stack Support
 
 1. Seismic2DInterpretationSet:1.0.0 [`osdu:wks:master-data--Seismic2InterpretationSet:1.1.0`](Seismic2DInterpretationSet.1.0.0.md)
 2. Seismic3DInterpretationSet:1.0.0 [`osdu:wks:master-data--Seismic3InterpretationSet:1.1.0`](Seismic3DInterpretationSet.1.0.0.md)
