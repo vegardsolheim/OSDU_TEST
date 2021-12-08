@@ -94,7 +94,7 @@ Consequence category of the risk for possible effects on Asset, Business & Reput
 
 # Reference Values for RiskConsequenceCategory.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 

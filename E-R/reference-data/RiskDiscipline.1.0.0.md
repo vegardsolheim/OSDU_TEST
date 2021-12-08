@@ -94,7 +94,7 @@ Organisational unit accountable for maintaining appropriate focus on a risk and 
 
 # Reference Values for RiskDiscipline.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 12 values in the reference-values repository's manifest.
 

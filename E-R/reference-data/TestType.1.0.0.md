@@ -94,7 +94,7 @@ Well Barrier Element test types
 
 # Reference Values for TestType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 19 values in the reference-values repository's manifest.
 

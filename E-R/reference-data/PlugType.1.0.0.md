@@ -94,7 +94,7 @@ Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off.
 
 # Reference Values for PlugType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
 

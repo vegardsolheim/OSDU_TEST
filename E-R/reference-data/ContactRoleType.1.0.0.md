@@ -94,7 +94,7 @@ Role of the contact within the associated organisation, such as Account owner, S
 
 # Reference Values for ContactRoleType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
 

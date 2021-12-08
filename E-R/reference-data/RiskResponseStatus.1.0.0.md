@@ -94,7 +94,7 @@ Describes the status of the action such as In progress, done, cancelled…
 
 # Reference Values for RiskResponseStatus.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
 

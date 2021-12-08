@@ -101,7 +101,7 @@ The reference value type for Chronostratigraphic classification. The purpose of 
 
 # Reference Values for ChronoStratigraphy.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 179 values in the reference-values repository's manifest.
 

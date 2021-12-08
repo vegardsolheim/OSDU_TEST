@@ -95,7 +95,7 @@ References the consequence sub-category of the risk. Possible effects arising we
 
 # Reference Values for RiskConsequenceSubCategory.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 38 values in the reference-values repository's manifest.
 

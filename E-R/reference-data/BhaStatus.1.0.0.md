@@ -94,7 +94,7 @@ The status of the Bottom Hole Assembly. Proposed reference values: final, progre
 
 # Reference Values for BhaStatus.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 

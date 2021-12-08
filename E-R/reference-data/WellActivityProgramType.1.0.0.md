@@ -94,7 +94,7 @@ Type of well activity program. Can be "Primary" or "Contingency"
 
 # Reference Values for WellActivityProgramType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 
