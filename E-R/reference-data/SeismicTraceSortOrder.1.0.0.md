@@ -94,7 +94,7 @@ The types of sorting orders for pre-stack seismic datasets. It describes the tra
 
 # Reference Values for SeismicTraceSortOrder.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
 

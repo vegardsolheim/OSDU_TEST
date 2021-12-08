@@ -94,7 +94,7 @@ The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.
 
 # Reference Values for SeismicAcquisitionType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 15 values in the reference-values repository's manifest.
 
@@ -104,9 +104,9 @@ The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.
 |4D|4D Time Lapse|4D Time Lapse|4D|A 3D survey repeated over time in order to detect changes in overburden and reservoir. Time lapse survey.|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|4D|
 |FAZ|Marine 3D Full Azimuth|Marine 3D Full Azimuth|FAZ|Single boat with one or more sources and multiple towed streamers.  Data is aquired while following a circular path|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|FAZ|
 |Land2D|Land 2D|Land 2D|Land2D|A single line of receivers with a source recorded at a certain internal along the line, typically between the receivers|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|None|
-|Land3D_Orthogonal|Land 3D Orthogonal|Land 3D Orthogonal|Land3D_Orthogonal|Multiple receiver lines and source lines that are laid out according to specific survey design criteria (most common is orthogonal)|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|None|
-|Land3D_ReceiverGrid|Land 3D Receiver Grid|Land 3D Receiver Grid|Land3D_ReceiverGrid|Grid of receivers into either multiple source lines or a source grid. |Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|None|
-|Land3D_ShotGrid|Land 3D Shot Grid|Land 3D Shot Grid|Land3D_ShotGrid|Grid of shots into either multiple receiver lines or a receiver grid. |Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|None|
+|Land3D.Orthogonal|Land 3D Orthogonal|Land 3D Orthogonal|Land3D.Orthogonal|Multiple receiver lines and source lines that are laid out according to specific survey design criteria (most common is orthogonal)|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 2eb5f8a3.|None|
+|Land3D.ReceiverGrid|Land 3D Receiver Grid|Land 3D Receiver Grid|Land3D.ReceiverGrid|Grid of receivers into either multiple source lines or a source grid. |Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 2eb5f8a3.|None|
+|Land3D.ShotGrid|Land 3D Shot Grid|Land 3D Shot Grid|Land3D.ShotGrid|Grid of shots into either multiple receiver lines or a receiver grid. |Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 2eb5f8a3.|None|
 |MAZ|Marine 3D Multi-Azimuth|Marine 3D Multi-Azimuth|MAZ|Single boat with one or more sources and multiple towed streamers.  Data is aquired in multiple shooting directions|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|MAZ|
 |Marine2D|Marine 2D|Marine 2D|Marine2D|Single source and single boat with a single towed streamer |Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|None|
 |NAZ|Marine 3D Narrow Azimuth|Marine 3D Narrow Azimuth|NAZ|Single boat with one or more sources and multiple towed streamers.  Data is aquired in a single primary shooting direction|Workbook Authoring/SeismicAcquisitionType.1.0.0.xlsx; commit SHA ad1f788d.|NAZ|

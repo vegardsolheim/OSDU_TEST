@@ -94,7 +94,7 @@ The type of gathers represented in seismic pre-stack datasets.
 
 # Reference Values for SeismicGatherType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 10 values in the reference-values repository's manifest.
 
