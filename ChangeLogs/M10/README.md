@@ -1,6 +1,7 @@
+<a name="TOC"></a>
+
 [[_TOC_]]
 
-<a name="TOC"></a>
 
 # M10 Changes
 
@@ -88,16 +89,18 @@ relationships were only described in `data.Description`.
 In total, only one record `Schlumberger:DOC` lacks relationships to UnitQuantity and PropertyType because the quantity
 is not (yet) supported and would require an augmentation of the UnitQuantity.1.0.0 manifest - which is not planned.
 
+[Back to TOC](#TOC)
+
 ### Additional Values LogCurveType
 
 Additional values have been added to support checkshots and time-depth curves represented as 
 `work-product-component--WellLog`:
 
-Name | Description | Code
----|---|---
-Schlumberger:OneWayTime | One Way Time from checkshot | Schlumberger:OneWayTime
-Schlumberger:TwoWayTime | Two Way Time from checkshot | Schlumberger:TwoWayTime
-Schlumberger:SeismicTimeSmoothed | Smoothed seismic time curve.| Schlumberger:SeismicTimeSmoothed
+| Name                             | Description                  | Code                             |
+|----------------------------------|------------------------------|----------------------------------|
+| Schlumberger:OneWayTime          | One Way Time from checkshot  | Schlumberger:OneWayTime          |
+| Schlumberger:TwoWayTime          | Two Way Time from checkshot  | Schlumberger:TwoWayTime          |
+| Schlumberger:SeismicTimeSmoothed | Smoothed seismic time curve. | Schlumberger:SeismicTimeSmoothed |
 
 [Back to TOC](#TOC)
 
@@ -137,17 +140,19 @@ Unit property, which can be used to establish relationships.
        original property name as in the source.
     3. If no match was found, the family record is dropped.
 
+[Back to TOC](#TOC)
+
 ### Additional Values LogCurveFamily
 
 Additional values have been added to support checkshots and time-depth curves represented as 
 `work-product-component--WellLog`:
 
-Name | Description | Code
----|---|---
-Checkshot One-way Time | The checkshot one-way time LogCurveFamily. |	CheckshotOneWayTime
-Checkshot Two-way Time | The checkshot two-way time LogCurveFamily. |	CheckshotTwoWayTime
-One-way Time | General one-way time LogCurveFamily to be used for time-depth relationships. | OneWayTime
-Two-way Time | General two-way time LogCurveFamily to be used for time-depth relationships. | TwoWayTime
+| Name                   | Description                                                                  | Code                 |
+|------------------------|------------------------------------------------------------------------------|----------------------|
+| Checkshot One-way Time | The checkshot one-way time LogCurveFamily.                                   | 	CheckshotOneWayTime |
+| Checkshot Two-way Time | The checkshot two-way time LogCurveFamily.                                   | 	CheckshotTwoWayTime |
+| One-way Time           | General one-way time LogCurveFamily to be used for time-depth relationships. | OneWayTime           |
+| Two-way Time           | General two-way time LogCurveFamily to be used for time-depth relationships. | TwoWayTime           |
 
 ## LogCurveMainFamily.1.0.0
 
@@ -156,9 +161,9 @@ Two-way Time | General two-way time LogCurveFamily to be used for time-depth rel
 Additional values have been added to support checkshots and time-depth curves represented as 
 `work-product-component--WellLog`:
 
-Name | Description | Code
----|---|---
-TimeDepth | This Main Family contains CheckshotOneWayTime, CheckshotTwoWayTime, OneWayTime, and TwoWayTime. | TimeDepth
+| Name      | Description                                                                                     | Code      |
+|-----------|-------------------------------------------------------------------------------------------------|-----------|
+| TimeDepth | This Main Family contains CheckshotOneWayTime, CheckshotTwoWayTime, OneWayTime, and TwoWayTime. | TimeDepth |
 
 [Back to TOC](#TOC)
 
@@ -208,3 +213,16 @@ M10 integrates the reference data support for well planning schemas. The followi
 | `osdu:wks:reference-data--TestType:1.0.0` | Well Barrier Element test types | FIXED | 19 | [TestType.1.0.0.xlsx](../../Published/TestType.1.0.0.xlsx) | [TestType.1.0.0.json](../../Manifests/reference-data/FIXED/TestType.1.0.0.json) |
 | `osdu:wks:reference-data--WellActivityPhaseType:1.0.0` | Key milestones in a well activity program, usually based on the major sections of the well or non well-related work | OPEN | 23 | [WellActivityPhaseType.1.0.0.xlsx](../../Published/WellActivityPhaseType.1.0.0.xlsx) | [WellActivityPhaseType.1.0.0.json](../../Manifests/reference-data/OPEN/WellActivityPhaseType.1.0.0.json) |
 | `osdu:wks:reference-data--WellActivityProgramType:1.0.0` | Type of well activity program. Can be "Primary" or "Contingency" | OPEN | 2 | [WellActivityProgramType.1.0.0.xlsx](../../Published/WellActivityProgramType.1.0.0.xlsx) | [WellActivityProgramType.1.0.0.json](../../Manifests/reference-data/OPEN/WellActivityProgramType.1.0.0.json) |
+
+[Back to TOC](#TOC)
+
+## Technical Assurance
+
+M10 adds a new reference value type `TechnicalAssuranceType`, which is referenced from `AbstractCommonResources`, a 
+schema fragment included by every OSDU entity type.
+
+| kind                                                    | Description                                                                                                                                                                                                                                                                                                                    | Number of Records | Governance<br>Model | Workbook                                                                               | Manifest                                                                                                    |
+|---------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|---------------------|----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
+| `osdu:wks:reference-data--TechnicalAssuranceType:1.0.0` | The reference value type describing a record's overall suitability and quality for consumption. Certified records should require additional consideration by applications before creating new versions. If this is not populated then one can assume the data has not been evaluated or its quality is unknown (=Unevaluated). | FIXED             | 5                   | [TechnicalAssuranceType.1.0.0.xlsx](../../Authoring/TechnicalAssuranceType.1.0.0.xlsx) | [TechnicalAssuranceType.1.0.0.json](../../Manifests/reference-data/FIXED/TechnicalAssuranceType.1.0.0.json) |
+
+[Back to TOC](#TOC)
