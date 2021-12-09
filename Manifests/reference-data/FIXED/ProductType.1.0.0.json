@@ -56,58 +56,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ProductType:high_dollar_one_off",
-      "kind": "osdu:wks:reference-data--ProductType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "High $ One Off",
-        "Code": "high_dollar_one_off",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--ProductType:tangible",
-      "kind": "osdu:wks:reference-data--ProductType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Tangible",
-        "Code": "tangible",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947."
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--ProductType:bha_lwd_not_in_standard_bha",
       "kind": "osdu:wks:reference-data--ProductType:1.0.0",
       "acl": {
@@ -209,9 +157,10 @@
       },
       "data": {
         "Name": "Logistics",
+        "Description": "Anything that requires transport to a well location.",
         "Code": "logistics",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947."
+        "Source": "Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA eadefa26."
       }
     }
   ]
