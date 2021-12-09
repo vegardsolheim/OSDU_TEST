@@ -114,6 +114,7 @@ The status of the Bottom Hole Assembly. Proposed reference values: final, progre
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [BHARun.1.0.0](../master-data/BHARun.1.0.0.md) | StatusBhaID | one |  |
+| Referred to by | [BHARun.1.1.0](../master-data/BHARun.1.1.0.md) | StatusBhaID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

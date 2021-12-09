@@ -140,6 +140,14 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [Agreement.1.0.0](Agreement.1.0.0.md) | Counterparties[] | many (as array) |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | FluidsSupplierID | one |  |
+| Referred to by | [FluidsReport.1.0.0](FluidsReport.1.0.0.md) | Fluid[].CompanyID | many (as array) |  |
+| Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | DrillActivity[].OperatorID | many (as array) |  |
+| Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | DrillActivity[].ServiceProviderID | many (as array) |  |
+| Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | CustomerId | one |  |
+| Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | StewardingCompanyID | one |  |
+| Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | StewardingCompanyTeamID | one |  |
+| Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | Personnel[].OrganizationID | many (as array) |  |
+| Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | Incident[].OrganisationID | many (as array) |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.0.0](PlannedCementJob.1.0.0.md) | ContractorID | one |  |

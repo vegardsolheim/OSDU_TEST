@@ -370,6 +370,8 @@ class "WellBarrierElementTest" <<master-data>>
    "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MinimumFlowratePump.Point[].PointsSources[].ValueUnitID"
    "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[].ValueUnitID"
    "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[].PointsSources[].ValueUnitID"
+   class "MudClass" <<reference-data>>
+   "BHARun" --> "*" "MudClass" : "DrillingParams[].MudClass"
    "WellActivityProgram" --> "*" "PlannedLithology" : "Phases[].PlannedLithologyIDs[]"
    class "PlannedCementJob" <<master-data>>
    "WellActivityProgram" --> "*" "PlannedCementJob" : "Phases[].PlannedCementJobIDs[]"

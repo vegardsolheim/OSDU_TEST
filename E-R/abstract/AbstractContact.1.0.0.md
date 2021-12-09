@@ -30,6 +30,7 @@ An object with properties that describe a specific person or other point-of-cont
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | JobContact[] | many (as array) |  |
 | Included by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | Preventions[].Responsibles[] | many (as array) |  |
 | Included by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | Mitigations[].Responsibles[] | many (as array) |  |
 | Included by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RiskResponsibles[] | many (as array) |  |

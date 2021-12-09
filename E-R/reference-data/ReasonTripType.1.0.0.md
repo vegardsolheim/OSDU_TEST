@@ -132,6 +132,7 @@ BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Dril
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [BHARun.1.0.0](../master-data/BHARun.1.0.0.md) | TripReasonID | one |  |
+| Referred to by | [BHARun.1.1.0](../master-data/BHARun.1.1.0.md) | TripReasonID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

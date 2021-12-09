@@ -175,9 +175,11 @@ Well Tubular data contains information on the tubular assemblies and their compo
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [BHARun.1.0.0](../master-data/BHARun.1.0.0.md) | TubularID | one |  |
+| Referred to by | [BHARun.1.1.0](../master-data/BHARun.1.1.0.md) | TubularID | one |  |
 | Referred to by | [CasingDesign.1.0.0](../master-data/CasingDesign.1.0.0.md) | TubularID | one |  |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].InstalledTubularAssemblyID | many (as array) |  |
+| Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | DrillActivity[].TubularID | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | WorkStringID | one |  |
 | Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | TubularAssemblyID | one |  |

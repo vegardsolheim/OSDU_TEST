@@ -7,6 +7,7 @@
 A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--BHARun:1.0.0`
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--BHARun:1.1.0`](BHARun.1.1.0.md)
 * Link to &rarr; [Proposal workbook BHARun.1.0.0.xlsx](../../Proposals/master-data/BHARun.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema BHARun.1.0.0.json](../../Authoring/master-data/BHARun.1.0.0.json)
 * Link to &rarr; [Generated Schema BHARun.1.0.0.json](../../Generated/master-data/BHARun.1.0.0.json)
