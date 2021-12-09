@@ -464,7 +464,7 @@
                   "PredecessorID": {
                     "type": "string",
                     "title": "Predecessor ID",
-                    "description": "The UID of the preceeding activity",
+                    "description": "The UID of the preceding activity",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -1297,7 +1297,7 @@
               "type": "number",
               "title": "Total Days",
               "description": "Cumulative days for the job through the end of the current report",
-              "x-osdu-frame-of-reference": "UOM: time",
+              "x-osdu-frame-of-reference": "UOM:time",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "1.0.0"
@@ -1306,7 +1306,7 @@
               "type": "number",
               "title": "Target Days",
               "description": "Planned days for the total job",
-              "x-osdu-frame-of-reference": "UOM: time",
+              "x-osdu-frame-of-reference": "UOM:time",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "1.0.0"
@@ -1315,7 +1315,7 @@
               "type": "number",
               "title": "Total Non-Productive Time",
               "description": "Total days of non-productive time through the end of the current report",
-              "x-osdu-frame-of-reference": "UOM: time",
+              "x-osdu-frame-of-reference": "UOM:time",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "1.0.0"
@@ -1344,7 +1344,7 @@
                     "type": "number",
                     "title": "Precipitation Amount",
                     "description": "Amount of precipitation.",
-                    "x-osdu-frame-of-reference": "UOM: length",
+                    "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1353,7 +1353,7 @@
                     "type": "number",
                     "title": "Sea Current Direction",
                     "description": "Azimuth of current.",
-                    "x-osdu-frame-of-reference": "UOM: plane angle",
+                    "x-osdu-frame-of-reference": "UOM:plane angle",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1362,7 +1362,7 @@
                     "type": "number",
                     "title": "Wave Direction",
                     "description": "The direction from which the waves are coming, measured from true north.",
-                    "x-osdu-frame-of-reference": "UOM: plane angle",
+                    "x-osdu-frame-of-reference": "UOM:plane angle",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1371,7 +1371,7 @@
                     "type": "number",
                     "title": "Wind Direction",
                     "description": "The direction from which the wind is blowing, measured from true north.",
-                    "x-osdu-frame-of-reference": "UOM: plane angle",
+                    "x-osdu-frame-of-reference": "UOM:plane angle",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1380,7 +1380,7 @@
                     "type": "number",
                     "title": "Barometric Pressure",
                     "description": "Atmospheric pressure.",
-                    "x-osdu-frame-of-reference": "UOM: pressure",
+                    "x-osdu-frame-of-reference": "UOM:pressure",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1422,7 +1422,7 @@
                     "type": "number",
                     "title": "Current Sea Speed",
                     "description": "The speed of the ocean current.",
-                    "x-osdu-frame-of-reference": "UOM: length per time",
+                    "x-osdu-frame-of-reference": "UOM:length per time",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1478,7 +1478,7 @@
                     "type": "number",
                     "title": "Sea Temperature",
                     "description": "Sea temperature.",
-                    "x-osdu-frame-of-reference": "UOM: Temperature",
+                    "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1487,7 +1487,7 @@
                     "type": "number",
                     "title": "Surface Temperature Minimum",
                     "description": "Minimum temperature above ground. Temperature of the atmosphere.",
-                    "x-osdu-frame-of-reference": "UOM: Temperature",
+                    "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1496,7 +1496,7 @@
                     "type": "number",
                     "title": "Surface Temperature Maximum",
                     "description": "Maximum temperature above ground.",
-                    "x-osdu-frame-of-reference": "UOM: Temperature",
+                    "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1505,7 +1505,7 @@
                     "type": "number",
                     "title": "Wind Chill Temperature",
                     "description": "A measure of the combined chilling effect of wind and low temperature on living things, also named chill factor, e.g., according to the US weather service table, an air temperature of 30 degF with a 10 mph corresponds to a windchill of 22 degF.",
-                    "x-osdu-frame-of-reference": "UOM: Temperature",
+                    "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1529,7 +1529,7 @@
                     "type": "number",
                     "title": "Wind Speed",
                     "description": "Wind speed.",
-                    "x-osdu-frame-of-reference": "UOM: length per time",
+                    "x-osdu-frame-of-reference": "UOM:length per time",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1538,7 +1538,7 @@
                     "type": "number",
                     "title": "Horizontal Visibility",
                     "description": "Horizontal visibility.",
-                    "x-osdu-frame-of-reference": "UOM: length",
+                    "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1596,7 +1596,7 @@
                     "type": "string",
                     "title": "Organization Role",
                     "description": "Role the organization is playing for the service being provided",
-                    "example": "Operator, Rig Contractor, Service Company",
+                    "example": "namespace:reference-data--PersonnelOrganisationRole:rig_contractor:",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PersonnelOrganisationRole:[\\w\\-\\.\\:\\%]+:[0-9]*$",
@@ -1611,7 +1611,7 @@
                     "type": "string",
                     "title": "Service Type",
                     "description": "Service provided by the company.",
-                    "example": "MWD, Cementing, Logging",
+                    "example": "namespace:reference-data--PersonnelServiceType:cementing:",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2,
@@ -1690,7 +1690,7 @@
                     "type": "number",
                     "title": "Pump Efficiency",
                     "description": "Pump efficiency.",
-                    "x-osdu-frame-of-reference": "UOM: power per power",
+                    "x-osdu-frame-of-reference": "UOM:power per power",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1699,7 +1699,7 @@
                     "type": "number",
                     "title": "Pump Pressure",
                     "description": "Pump pressure recorded.",
-                    "x-osdu-frame-of-reference": "UOM: pressure",
+                    "x-osdu-frame-of-reference": "UOM:pressure",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1716,7 +1716,7 @@
                     "type": "number",
                     "title": "Pump Output",
                     "description": "Pump output (included for efficiency).",
-                    "x-osdu-frame-of-reference": "UOM: volume per time",
+                    "x-osdu-frame-of-reference": "UOM:volume per time",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1725,7 +1725,7 @@
                     "type": "number",
                     "title": "Pump Stroke Rate",
                     "description": "Pump rate (strokes per minute).",
-                    "x-osdu-frame-of-reference": "UOM: angular velocity",
+                    "x-osdu-frame-of-reference": "UOM:angular velocity",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1757,7 +1757,7 @@
                     "type": "number",
                     "title": "Pump Displacement",
                     "description": "how much fluid is moved by the pump in one cycle",
-                    "x-osdu-frame-of-reference": "UOM: volume per rotation",
+                    "x-osdu-frame-of-reference": "UOM:volume per rotation",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform"
                   },
@@ -1790,7 +1790,7 @@
                     "type": "number",
                     "title": "Mud Volume Start",
                     "description": "Volume of mud at start of report interval (including pits and hole).",
-                    "x-osdu-frame-of-reference": "UOM: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1799,15 +1799,16 @@
                     "type": "number",
                     "title": "Mud Volume End",
                     "description": "Volume of mud at the end of the report interval (including pits and hole).",
-                    "x-osdu-frame-of-reference": "UOM: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
                   },
                   "DateTime": {
-                    "type": "datetime",
+                    "type": "string",
                     "title": "Date Time",
                     "description": "Date and time of the mud volume",
+                    "format": "date-time",
                     "x-osdu-frame-of-reference": "Datetime",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform"
@@ -1816,7 +1817,7 @@
                     "type": "number",
                     "title": "Mud Volume Measure Depth Top",
                     "description": "Top measured depth for which the mud volume reading was conducted",
-                    "x-osdu-frame-of-reference": "UOM: Length",
+                    "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform"
                   },
@@ -1824,7 +1825,7 @@
                     "type": "number",
                     "title": "Mud Volume Measure Depth Base",
                     "description": "Bottom measured depth for which the mud volume reading was conducted",
-                    "x-osdu-frame-of-reference": "UOM: Length",
+                    "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform"
                   },
@@ -1832,7 +1833,7 @@
                     "type": "number",
                     "title": "Mud Volume TVD Top",
                     "description": "Top  true vertical depth interval over which the mud volume reading was conducted.",
-                    "x-osdu-frame-of-reference": "UOM: Length",
+                    "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform"
                   },
@@ -1840,7 +1841,7 @@
                     "type": "number",
                     "title": "Mud Volume TVD Base",
                     "description": "Bottom true vertical depth interval over which the mud volume reading was conducted.",
-                    "x-osdu-frame-of-reference": "UOM: Length",
+                    "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform"
                   },
@@ -1848,7 +1849,7 @@
                     "type": "string",
                     "title": "Mud Volume Built",
                     "description": "Volume of mud built.",
-                    "x-osdu-frame-of-reference": "UOM: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1857,7 +1858,7 @@
                     "type": "number",
                     "title": "Mud Volume Casing",
                     "description": "Volume of mud contained in casing annulus.",
-                    "x-osdu-frame-of-reference": "UOM: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1866,7 +1867,7 @@
                     "type": "number",
                     "title": "Mud Volume Dumped",
                     "description": "Volume of mud dumped.",
-                    "x-osdu-frame-of-reference": "UOM: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1875,7 +1876,7 @@
                     "type": "number",
                     "title": "Mud Volume Hole",
                     "description": "Volume of mud contained in the openhole annulus.",
-                    "x-osdu-frame-of-reference": "UOM: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1884,7 +1885,7 @@
                     "type": "number",
                     "title": "Mud Volume Received",
                     "description": "Volume of mud received from mud warehouse.",
-                    "x-osdu-frame-of-reference": "UOM: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1893,7 +1894,7 @@
                     "type": "number",
                     "title": "Mud Volume Returned",
                     "description": "Volume of mud returned to mud warehouse.",
-                    "x-osdu-frame-of-reference": "UOM: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1902,7 +1903,7 @@
                     "type": "number",
                     "title": "Mud Volume Riser",
                     "description": "Volume of mud contained in riser section annulus.",
-                    "x-osdu-frame-of-reference": "UOM: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1911,7 +1912,7 @@
                     "type": "number",
                     "title": "Mud Volume String",
                     "description": "Volume of mud contained within active string.",
-                    "x-osdu-frame-of-reference": "UOM: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -1920,7 +1921,7 @@
                     "type": "number",
                     "title": "Total Mud Volume",
                     "description": "Actual total mud volume that was measured",
-                    "x-osdu-frame-of-reference": "UOM: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform"
                   },
@@ -1928,7 +1929,7 @@
                     "type": "number",
                     "title": "Expected Mud Volume",
                     "description": "Total mud volume that was expected",
-                    "x-osdu-frame-of-reference": "UOM: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform"
                   },
@@ -1969,7 +1970,7 @@
                     "type": "number",
                     "title": "Volume Item",
                     "description": "Item volume per unit.",
-                    "x-osdu-frame-of-reference": "UOM: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform"
                   },
@@ -1977,7 +1978,7 @@
                     "type": "number",
                     "title": "WeightItem",
                     "description": "Item weight per unit.",
-                    "x-osdu-frame-of-reference": "UOM: mass",
+                    "x-osdu-frame-of-reference": "UOM:mass",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform"
                   },
@@ -2267,7 +2268,7 @@
                     "type": "string",
                     "title": "Activity Phase",
                     "description": "Activity code classification describing higher level steps in the Well Activity",
-                    "example": "Hole Sections, Major Completion or Intervention",
+                    "example": "namespace:reference-data--WellActivityPhaseType:LCOMP:",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellActivityPhaseType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
@@ -2289,7 +2290,7 @@
                     "type": "string",
                     "title": "Product Type",
                     "description": "High Level cost category qualifier",
-                    "example": "Cement, Mud/Fluids, High $ One Off, Tangible, BHA: LWD Not in Standard BHA, Core, Call \nOut",
+                    "example": "namespace:reference-data--ProductType:cement:",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ProductType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
@@ -2338,7 +2339,7 @@
                     "type": "number",
                     "title": "Volume Fluid Discharged",
                     "description": "Daily whole mud discarded.",
-                    "x-osdu-frame-of-reference": "UOM: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2473,7 +2474,7 @@
                     "type": "number",
                     "title": "Pressure Annular",
                     "description": "Blow out preventer annular preventer pressure tested to.",
-                    "x-osdu-frame-of-reference": "UOM: pressure",
+                    "x-osdu-frame-of-reference": "UOM:pressure",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2482,7 +2483,7 @@
                     "type": "number",
                     "title": "Pressure Choke Line",
                     "description": "Choke line pressure tested to.",
-                    "x-osdu-frame-of-reference": "UOM: pressure",
+                    "x-osdu-frame-of-reference": "UOM:pressure",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2491,7 +2492,7 @@
                     "type": "number",
                     "title": "Pressure Choke Man",
                     "description": "Choke line manifold pressure tested to.",
-                    "x-osdu-frame-of-reference": "UOM: pressure",
+                    "x-osdu-frame-of-reference": "UOM:pressure",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2500,7 +2501,7 @@
                     "type": "number",
                     "title": "Pressure Diverter",
                     "description": "Blow out preventer diverter pressure tested to.",
-                    "x-osdu-frame-of-reference": "UOM: pressure",
+                    "x-osdu-frame-of-reference": "UOM:pressure",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2509,7 +2510,7 @@
                     "type": "number",
                     "title": "Pressure Kelly Hose",
                     "description": "Kelly hose pressure tested to.",
-                    "x-osdu-frame-of-reference": "UOM: pressure",
+                    "x-osdu-frame-of-reference": "UOM:pressure",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2518,7 +2519,7 @@
                     "type": "number",
                     "title": "Pressure Last Casing",
                     "description": "Last casing pressure test pressure.",
-                    "x-osdu-frame-of-reference": "UOM: pressure",
+                    "x-osdu-frame-of-reference": "UOM:pressure",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2527,7 +2528,7 @@
                     "type": "number",
                     "title": "Pressure BOP Ram",
                     "description": "Blow out preventer ram pressure tested to.",
-                    "x-osdu-frame-of-reference": "UOM: pressure",
+                    "x-osdu-frame-of-reference": "UOM:pressure",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2536,7 +2537,7 @@
                     "type": "number",
                     "title": "Pressure Standpipe Manifold",
                     "description": "Standpipe manifold pressure tested to.",
-                    "x-osdu-frame-of-reference": "UOM: pressure",
+                    "x-osdu-frame-of-reference": "UOM:pressure",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2553,7 +2554,7 @@
                     "type": "number",
                     "title": "Volume Cuttings Discharge",
                     "description": "Volume of cuttings discharged.",
-                    "x-osdu-frame-of-reference": "UOM: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2562,7 +2563,7 @@
                     "type": "number",
                     "title": "Oil Cuttings Discharge",
                     "description": "Oil on cuttings daily discharge.",
-                    "x-osdu-frame-of-reference": "UOM: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2571,7 +2572,7 @@
                     "type": "number",
                     "title": "Volume Waste Discharged",
                     "description": "Volume of sanitary waste discharged.",
-                    "x-osdu-frame-of-reference": "UOM: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2748,35 +2749,35 @@
                     "type": "number",
                     "title": "Mud Lost Measure Depth Top",
                     "description": "Top measured depth for which the mud loss reading was occurred",
-                    "x-osdu-frame-of-reference": "UOM: Length",
+                    "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-publication": "The OSDU Data Platform"
                   },
                   "MudLostVolumeMeasureDepthBase": {
                     "type": "number",
                     "title": "Mud Lost Measure Depth Base",
                     "description": "Bottom measured depth for which the mud loss reading was occurred",
-                    "x-osdu-frame-of-reference": "UOM: Length",
+                    "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-publication": "The OSDU Data Platform"
                   },
                   "MudLostVolumeTvdTop": {
                     "type": "number",
                     "title": "Mud Lost TVD Top",
                     "description": "Top  true vertical depth interval over which the mud loss reading was occurred",
-                    "x-osdu-frame-of-reference": "UOM: Length",
+                    "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-publication": "The OSDU Data Platform"
                   },
                   "MudLostVolumeTvdBase": {
                     "type": "number",
                     "title": "Mud Lost TVD Base",
                     "description": "Bottom true vertical depth interval over which the mud loss reading was occurred",
-                    "x-osdu-frame-of-reference": "UOM: Length",
+                    "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-publication": "The OSDU Data Platform"
                   },
                   "MudLostVolumeAbandonDownhole": {
                     "type": "number",
                     "title": "Mud Lost Volume Abandon Downhole",
                     "description": "Mud volume lost downhole during abandonment.",
-                    "x-osdu-frame-of-reference": "uom: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2785,7 +2786,7 @@
                     "type": "number",
                     "title": "Mud Lost Volume Behind Casing Downhole",
                     "description": "Mud volume lost downhole behind casing.",
-                    "x-osdu-frame-of-reference": "uom: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2794,7 +2795,7 @@
                     "type": "number",
                     "title": "Mud Lost Volume Circulating Downhole",
                     "description": "Mud volume lost downhole while circulating.",
-                    "x-osdu-frame-of-reference": "uom: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2803,7 +2804,7 @@
                     "type": "number",
                     "title": "Mud Lost Volume Cementing Downhole",
                     "description": "Mud volume lost downhole while cementing.",
-                    "x-osdu-frame-of-reference": "uom: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2812,7 +2813,7 @@
                     "type": "number",
                     "title": "Mud Lost Volume Casing Hole",
                     "description": "Mud volume lost at the time of the report. Captures volumes of mud lost for specific activities or onsite locations and total volumes for surface and down hole.",
-                    "x-osdu-frame-of-reference": "uom: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2821,7 +2822,7 @@
                     "type": "number",
                     "title": "Mud Lost Volume Cleaner Surface",
                     "description": "Volume of mud lost in mud cleaning equipment (at surface).",
-                    "x-osdu-frame-of-reference": "uom: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2830,7 +2831,7 @@
                     "type": "number",
                     "title": "Mud Lost Volume Other Location Downhole",
                     "description": "Mud volume lost downhole from other location.",
-                    "x-osdu-frame-of-reference": "uom: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2839,7 +2840,7 @@
                     "type": "number",
                     "title": "Mud Lost Volume Other Location Surface",
                     "description": "Surface volume lost other location.",
-                    "x-osdu-frame-of-reference": "uom: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2848,7 +2849,7 @@
                     "type": "number",
                     "title": "Mud Lost Volume Surface",
                     "description": "Volume of mud lost in pit room (at surface).",
-                    "x-osdu-frame-of-reference": "uom: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2857,7 +2858,7 @@
                     "type": "number",
                     "title": "Mud Lost Volume Shaker Surface",
                     "description": "Volume of mud lost at shakers (at surface).",
-                    "x-osdu-frame-of-reference": "uom: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2866,7 +2867,7 @@
                     "type": "number",
                     "title": "Mud Lost Volume Tripping Surface",
                     "description": "Volume of mud lost while tripping (at surface).",
-                    "x-osdu-frame-of-reference": "uom: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2875,7 +2876,7 @@
                     "type": "number",
                     "title": "Total Mud Lost Volume Downhole",
                     "description": "Total volume of mud lost downhole.",
-                    "x-osdu-frame-of-reference": "uom: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2884,7 +2885,7 @@
                     "type": "number",
                     "title": "Total Mud Lost Volume Surface",
                     "description": "Total volume of mud lost at surface.",
-                    "x-osdu-frame-of-reference": "uom: volume",
+                    "x-osdu-frame-of-reference": "UOM:volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2919,9 +2920,10 @@
                 "description": "General information about a gas reading taken during the drill report period",
                 "properties": {
                   "DateTime": {
-                    "type": "date",
+                    "type": "string",
                     "title": "Datetime",
                     "description": "Date and time of the gas reading.",
+                    "format": "date-time",
                     "x-osdu-frame-of-reference": "DateTime",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
@@ -2931,7 +2933,7 @@
                     "type": "number",
                     "title": "Total Gas Max",
                     "description": "The highest gas reading.",
-                    "x-osdu-frame-of-reference": "UOM: volume per volume",
+                    "x-osdu-frame-of-reference": "UOM:volume per volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2940,7 +2942,7 @@
                     "type": "number",
                     "title": "Total Gas Min",
                     "description": "The lowest gas reading.",
-                    "x-osdu-frame-of-reference": "UOM: volume per volume",
+                    "x-osdu-frame-of-reference": "UOM:volume per volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2949,7 +2951,7 @@
                     "type": "number",
                     "title": "Total Gas Average",
                     "description": "The average gas reading",
-                    "x-osdu-frame-of-reference": "UOM: volume per volume",
+                    "x-osdu-frame-of-reference": "UOM:volume per volume",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform"
                   },
@@ -2957,7 +2959,7 @@
                     "type": "number",
                     "title": "Gas Reading Measure Depth Top",
                     "description": "Top measured depth for which the gas reading was conducted",
-                    "x-osdu-frame-of-reference": "UOM: Length",
+                    "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform"
                   },
@@ -2965,7 +2967,7 @@
                     "type": "number",
                     "title": "Gas Reading TVD Base",
                     "description": "Bottom true vertical depth interval over which the gas reading was conducted.",
-                    "x-osdu-frame-of-reference": "UOM: Length",
+                    "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform"
                   },
@@ -2973,7 +2975,7 @@
                     "type": "number",
                     "title": "Methane",
                     "description": "Methane (C1) concentration",
-                    "x-osdu-frame-of-reference": "UOM: volume per volume",
+                    "x-osdu-frame-of-reference": "UOM:volume per volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2982,7 +2984,7 @@
                     "type": "number",
                     "title": "Ethane",
                     "description": "Ethane (C2) concentration.",
-                    "x-osdu-frame-of-reference": "UOM: volume per volume",
+                    "x-osdu-frame-of-reference": "UOM:volume per volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -2991,7 +2993,7 @@
                     "type": "number",
                     "title": "Propane",
                     "description": "Propane (C3) concentration.",
-                    "x-osdu-frame-of-reference": "UOM: volume per volume",
+                    "x-osdu-frame-of-reference": "UOM:volume per volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -3000,7 +3002,7 @@
                     "type": "number",
                     "title": "Isobutane",
                     "description": "Iso-butane (iC4) concentration.",
-                    "x-osdu-frame-of-reference": "UOM: volume per volume",
+                    "x-osdu-frame-of-reference": "UOM:volume per volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -3009,7 +3011,7 @@
                     "type": "number",
                     "title": "Norbutane",
                     "description": "Nor-butane (nC4) concentration.",
-                    "x-osdu-frame-of-reference": "UOM: volume per volume",
+                    "x-osdu-frame-of-reference": "UOM:volume per volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -3018,7 +3020,7 @@
                     "type": "number",
                     "title": "Isopentane",
                     "description": "Iso-pentane (iC5) concentration",
-                    "x-osdu-frame-of-reference": "UOM: volume per volume",
+                    "x-osdu-frame-of-reference": "UOM:volume per volume",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2
@@ -3026,8 +3028,8 @@
                   "ReadingType": {
                     "type": "string",
                     "title": "Reading Type",
-                    "description": "Type of gas reading.",
-                    "example": "circulating, background gas,\nconnection gas,\ndrilling background, gas,\ndrilling gas peak,\nflow check gas,\nno readings,\nother,\nshut down gas,\ntrip gas, unknown",
+                    "description": "Type of gas reading, e.g.circulating, background gas, connection gas, drilling background, gas, drilling gas peak, flow check gas, no readings, other, shut down gas, trip gas, unknown.",
+                    "example": "namespace:reference-data--GasReadingType:background_gas:",
                     "x-osdu-attribution-authority": "Energistics",
                     "x-osdu-attribution-publication": "WITSML",
                     "x-osdu-attribution-revision": 2,
