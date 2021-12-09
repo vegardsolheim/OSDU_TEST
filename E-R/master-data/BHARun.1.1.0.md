@@ -426,6 +426,14 @@ A single bottom hole assembly run. This represents the period beginning when the
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
+# E-R Diagram BHARun
+ 
+![BHARun.1.1.0](../_diagrams/master-data/BHARun.1.1.0.png)
+ 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
 # About the Report
  
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:

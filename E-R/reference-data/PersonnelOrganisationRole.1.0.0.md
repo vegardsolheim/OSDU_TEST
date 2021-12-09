@@ -101,11 +101,11 @@ Type of Organisational Role that a person can perform
 
 |`id` with prefix `namespace:reference-data--PersonnelOrganisationRole:`|Code|Name|Description|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|
-|operator|operator|Operator|Personnel working for the operating company that the well is being drilled for|OSDU|Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA No SHA yet.|
-|regulatory|regulatory|Regulatory|Personnel from a government/regulatory authority|OSDU|Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA No SHA yet.|
-|rig_contractor|rig_contractor|Rig Contractor|Personnel working for the rig contractor executing the work on behalf of the operator|OSDU|Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA No SHA yet.|
-|security|security|Security|Security contractor personnel|OSDU|Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA No SHA yet.|
-|service_company|service_company|Service Company|Service contractor personnel|OSDU|Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA No SHA yet.|
+|operator|operator|Operator|Personnel working for the operating company that the well is being drilled for|OSDU|Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA 2fbb4dd9.|
+|regulatory|regulatory|Regulatory|Personnel from a government/regulatory authority|OSDU|Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA 2fbb4dd9.|
+|rig_contractor|rig_contractor|Rig Contractor|Personnel working for the rig contractor executing the work on behalf of the operator|OSDU|Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA 2fbb4dd9.|
+|security|security|Security|Security contractor personnel|OSDU|Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA 2fbb4dd9.|
+|service_company|service_company|Service Company|Service contractor personnel|OSDU|Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA 2fbb4dd9.|
 
 
  
@@ -118,6 +118,14 @@ Type of Organisational Role that a person can perform
 |-----|-----|-----|-----|-----|
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | Personnel[].OrganizationRole | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram PersonnelOrganisationRole
+ 
+![PersonnelOrganisationRole.1.0.0](../_diagrams/reference-data/PersonnelOrganisationRole.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

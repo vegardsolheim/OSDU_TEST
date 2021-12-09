@@ -96,7 +96,7 @@ Type of product produced
 
 * Status: Authoring
 * Governance: FIXED
-* The table below shows all 8 values in the reference-values repository's manifest.
+* The table below shows all 6 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--ProductType:`|Code|Name|Description|AttributionAuthority|Source|
@@ -105,10 +105,8 @@ Type of product produced
 |call_out|call_out|Call out|Call out resources to inspect, repair, maintain the well|OSDU|Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947.|
 |cement|cement|Cement |A powder, consisting of alumina, silica, lime, and other substances that hardens when mixed with water.  Extensively used in the oil industry to bond casing to the walls of the wellbore.|oilgasglossary.com|Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947.|
 |core|core|Core|A cylindrical sample of geologic formation, usually reservoir rock, taken during or after drilling a well. Cores can be full-diameter cores (that is, they are nearly as large in diameter as the drill bit) taken at the time of drilling the zone, or sidewall cores (generally less than 1 in. [2.5 cm] in diameter) taken after a hole has been drilled.|glossary.oilfield.slb.com|Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947.|
-|high_dollar_one_off|high_dollar_one_off|High $ One Off|-|OSDU|Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947.|
-|logistics|logistics|Logistics|-|OSDU|Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947.|
+|logistics|logistics|Logistics|Anything that requires transport to a well location.|OSDU|Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA eadefa26.|
 |mud|mud|Mud/Fluids|A specially compounded liquid circulated through the wellbore during rotary drilling operations.|oilgasglossary.com|Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947.|
-|tangible|tangible|Tangible|-|OSDU|Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947.|
 
 
  
@@ -121,6 +119,14 @@ Type of product produced
 |-----|-----|-----|-----|-----|
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | Cost[].ProductType | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram ProductType
+ 
+![ProductType.1.0.0](../_diagrams/reference-data/ProductType.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
