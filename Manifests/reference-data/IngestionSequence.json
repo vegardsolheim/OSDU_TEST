@@ -230,6 +230,11 @@
     "FileName": "Manifests/reference-data/OPEN/FormationPressureTestType.1.0.0.json"
   },
   {
+    "kind": "reference-data--GasReadingType:1.0.0",
+    "Key": "GasReadingType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/GasReadingType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--GeoPoliticalEntityType:1.0.0",
     "Key": "GeoPoliticalEntityType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/GeoPoliticalEntityType.1.0.0.json"
@@ -400,6 +405,16 @@
     "FileName": "Manifests/reference-data/OPEN/ParameterType.1.0.0.json"
   },
   {
+    "kind": "reference-data--PersonnelOrganisationRole:1.0.0",
+    "Key": "PersonnelOrganisationRole.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/PersonnelOrganisationRole.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--PersonnelServiceType:1.0.0",
+    "Key": "PersonnelServiceType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/PersonnelServiceType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--PetroleumSystemElementType:1.0.0",
     "Key": "PetroleumSystemElementType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/PetroleumSystemElementType.1.0.0.json"
@@ -418,6 +433,11 @@
     "kind": "reference-data--ProcessingParameterType:1.0.0",
     "Key": "ProcessingParameterType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ProcessingParameterType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--ProductType:1.0.0",
+    "Key": "ProductType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/ProductType.1.0.0.json"
   },
   {
     "kind": "reference-data--ProjectRole:1.0.0",
@@ -443,6 +463,11 @@
     "kind": "reference-data--ProspectType:1.0.0",
     "Key": "ProspectType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ProspectType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--PumpOpType:1.0.0",
+    "Key": "PumpOpType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/PumpOpType.1.0.0.json"
   },
   {
     "kind": "reference-data--QualitativeSpatialAccuracyType:1.0.0",
@@ -723,6 +748,11 @@
     "kind": "reference-data--VerticalMeasurementType:1.0.0",
     "Key": "VerticalMeasurementType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/VerticalMeasurementType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--WeatherType:1.0.0",
+    "Key": "WeatherType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/WeatherType.1.0.0.json"
   },
   {
     "kind": "reference-data--WellActivityPhaseType:1.0.0",
