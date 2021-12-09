@@ -25,6 +25,7 @@ class Constants(object):
     PUBLISHED = 'Published'
     MANIFESTS = 'Manifests'
     RESOURCES = 'Resources'
+    COMPARE_TO_AREA = 'CompareToArea'
     ROOT = os.path.abspath(os.path.dirname(__file__))
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'  # the schema version of the Manifest
     REFERENCE_DATA = 'ReferenceData'
@@ -176,7 +177,7 @@ class ReferenceValueTypeDependencies(object):
                             Constants.DEPENDENCIES + Constants.JSON)
         self.__dependencies = Constants.load_json(path)
         self.__merged_manifests = self.__dependencies.get('MergedManifests', {})
-        self.__ingestion_sequence = self.__dependencies.get('IngestionSequence', [])
+        self.__ingestion_sequence = self.__dependencies.get(Constants.INGESTION, [])
         self.__manifests_to_be_ordered = self.__dependencies.get(Constants.TO_ORDER, [])
         self.merged_manifests = {}
         for value in self.__merged_manifests.values():
@@ -412,13 +413,17 @@ class TypeCatalog(object):
                 kind_parts = data['SchemaKind'].split(':')[2:]  # strip osdu:wks
                 kind = ':'.join(kind_parts)
                 result[kind] = {Constants.SYS_KIND: kind, 'GovernanceModel': data.get('GovernanceModel', 'Missing')}
+                un_versioned_kind = ':'.join(kind.split(':')[:-1])
+                result[un_versioned_kind] = result[kind]
         return result
 
     def governance_model(self, kind: str) -> str:
         t = self.__types.get(kind)
         if t:
             return t.get('GovernanceModel', 'Missing')
-        return 'Missing'
+        un_versioned_kind = ':'.join(kind.split(':')[:-1])
+        t = self.__types.get(un_versioned_kind)
+        return 'Missing' if t is None else t.get('GovernanceModel', 'Missing')
 
 
 class WorkbookReader(object):
@@ -521,14 +526,17 @@ class IntegrityTest(object):
                     continue
                 print('...{}'.format(self.current_kind))
                 catalog = Constants.load_json(rp)
+                unique_ids = []
                 for member in catalog.get(Constants.REFERENCE_DATA, []):
                     mid = member.get(Constants.SYS_ID)
                     self.current_record_id = mid
                     if mid is None:
                         Logger.log_error_or_warning('Error: missing record id in {}'.format(rp))
                         continue
-                    elif mid not in self.known_ids:
-                        self.known_ids.append(mid)
+                    elif mid not in unique_ids:
+                        unique_ids.append(mid)
+                        if mid not in self.known_ids:
+                            self.known_ids.append(mid)
                     else:
                         Logger.log_error_or_warning('Error: duplicate record id {} in {}'.format(mid, rp))
                     self.__check_referential_integrity_dict(member)
@@ -636,6 +644,8 @@ class ManifestGenerator(object):
                             default=None)
         parser.add_argument('-no_manifests', help='Do not generate manifests, just update the README.md',
                             action='store_true', default=False)
+        parser.add_argument('-no_integrity_tests', help='Do not run the referential integrity tests',
+                            action='store_true', default=False)
         arguments = parser.parse_args()
         self.to_process = arguments.r
         if arguments.r is not None and isinstance(arguments.r, str):
@@ -655,7 +665,8 @@ class ManifestGenerator(object):
         self.ingestion_seq_path = os.path.join(Constants.ROOT, Constants.MANIFESTS, Constants.REF_DATA,
                                                Constants.INGESTION + Constants.JSON)
         self.sequence_look_up = self.__create_ingestion_sequence()
-        IntegrityTest(self.ingestion_seq_path)
+        if not arguments.no_integrity_tests:
+            IntegrityTest(self.ingestion_seq_path)
         self.report()
         if self.scanner.untracked_or_uncommitted:
             warn = 'Warning: one or more reference value workbooks contain uncommitted changes.\n' \
@@ -923,6 +934,7 @@ class ManifestGenerator(object):
         return value
 
     def report(self):
+        tbl = '|{}|'
         print('Updating the report...')
         r_p = self.__get_relative_path(os.path.abspath(self.ingestion_seq_path))
         lines = ['# List of Reference Value Workbooks and Manifests', '', '',
@@ -934,8 +946,8 @@ class ManifestGenerator(object):
                  ]
         header = ['Reference Value Type (Schema Version)', 'Governance Model', 'Source Folder', 'Value Count',
                   'Commit SHA', 'Status', 'Workbook', 'Manifest<br>[Sequence No.]', 'Last Commit Date (UTC)']
-        lines.append('|'.join(header))
-        lines.append('|'.join('-----' for _ in range(len(header))))
+        lines.append(tbl.format('|'.join(header)))
+        lines.append(tbl.format('|'.join('-----' for _ in range(len(header)))))
         sorted_keys = sorted(self.data.keys())
         for key in sorted_keys:
             data = self.data.get(key)
@@ -961,7 +973,7 @@ class ManifestGenerator(object):
                          '`{}`'.format(d.get(Constants.SHA, 'SHA not found')),
                          d.get(Constants.COMMIT, 'commit status not found'),
                          wb_link, mf_link, '<tt>{}</tt>'.format(last_committed)]
-                lines.append('|'.join(parts))
+                lines.append(tbl.format('|'.join(parts)))
         path = os.path.join(Constants.MANIFESTS, Constants.README)
         self.__save_md(lines, path)
 
@@ -999,7 +1011,7 @@ class ManifestGenerator(object):
     @staticmethod
     def __find_manifest(search: str) -> list:
         found = []
-        path = os.path.dirname(os.path.abspath(__file__))
+        path = os.path.join(Constants.ROOT, Constants.MANIFESTS)
         search_for = os.path.basename(search)
         search_for = search_for.rsplit(ManifestGenerator.XLSX_EXTENSION, 1)[0] + Constants.JSON
         for root, dirs, files in os.walk(path):
@@ -1100,9 +1112,10 @@ class ManifestGenerator(object):
         look_up = {}
         for i, key in enumerate(self.dependencies.ingestion_sequence()):
             kind = self.scanner.json_manifests.file_name_to_kind(key)
-            fn = self.scanner.json_manifests.all.get(key, 'Missing')
-            result.append({Constants.SYS_KIND: kind, 'Key': key, 'FileName': fn})
-            look_up[key] = i
+            fn = self.scanner.json_manifests.all.get(key)
+            if fn:
+                result.append({Constants.SYS_KIND: kind, 'Key': key, 'FileName': fn})
+                look_up[key] = i
         Constants.save_json(self.ingestion_seq_path, result)
         return look_up
 

@@ -1456,6 +1456,34 @@
         "AttributionRevision": "2021-03-05T12:00:00Z",
         "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LogCurveMainFamily:TimeDepth",
+      "kind": "osdu:wks:reference-data--LogCurveMainFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Time Depth",
+        "Description": "This Main Family contains CheckshotOneWayTime, CheckshotTwoWayTime, OneWayTime, and TwoWayTime.",
+        "Code": "TimeDepth",
+        "AttributionAuthority": "OSDU, Schlumberger",
+        "AttributionRevision": "2021-11-21T12:00:00Z",
+        "Source": "Workbook Published/LogCurveMainFamily.1.0.0.xlsx; commit SHA 4be4abe9."
+      }
     }
   ]
 }

@@ -25,7 +25,7 @@
         "Description": "The International Organization for Standardization is an international standard-setting body composed of representatives from various national standards organizations.",
         "Code": "ISO",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -52,7 +52,7 @@
         "Description": "The Professional Petroleum Data Management  is an interprofessional standard-setting body composed of representatives from various Oil & Gas Producers and Services companies aiming to provide a unified data model, reference value lists, and standardized data management practices for Oil & Gas activities",
         "Code": "PPDM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -79,7 +79,7 @@
         "Description": "Energistics an interprofessional standard-setting body composed of representatives from various Oil & Gas Producers and Services companies aiming to provide standardized format and protocols for Data Exchanges ",
         "Code": "Energistics",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -108,7 +108,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "http://w3.energistics.org/PWLS/pwls_10.htm",
         "AttributionRevision": "1.0.1",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -137,7 +137,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "http://w3.energistics.org/PWLS/pwls_20.htm",
         "AttributionRevision": "2.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -166,7 +166,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "https://www.energistics.org/practical-well-log-standard-v3/",
         "AttributionRevision": "3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -195,7 +195,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "https://www.energistics.org/wp-content/uploads/2017/03/RESQML_TECHNICAL_REFERENCE_Guide_v201.pdf",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -222,7 +222,7 @@
         "Description": "EPSG was a scientific organization with ties to the European petroleum industry consisting of specialists working in applied geodesy, surveying, and cartography related to oil exploration.",
         "Code": "EPSG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -249,7 +249,7 @@
         "Description": "The International Association of Oil & Gas Producers (IOGP) is the petroleum industry's global forum in which members identify and share best practices to achieve improvements in health, safety, the environment, security, social responsibility, engineering and operations",
         "Code": "IOGP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -276,7 +276,7 @@
         "Description": "The American Petroleum Institute (API) is the largest U.S. trade association for the oil and natural gas industry. Its mission is to promote safety across the industry globally and influence public policy in support of a strong, viable U.S. oil and natural gas industry.",
         "Code": "API",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -303,7 +303,7 @@
         "Description": "Used for so-called industry standard aliases.",
         "Code": "Industry",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -335,7 +335,7 @@
         "Description": "ASTM International, formerly known as American Society for Testing and Materials, is an international standards organization that develops and publishes voluntary consensus technical standards for a wide range of materials, products, systems, and services. ",
         "Code": "ASTM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -371,7 +371,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -412,7 +412,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -448,7 +448,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -479,12 +479,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:"
           }
         ],
-        "Description": "Schlumberger",
+        "Description": "Schlumberger. Company code used by PWLS 3.0 Logs.",
         "Code": "Schlumberger",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -513,7 +513,7 @@
         "AttributionAuthority": "Schlumberger",
         "AttributionPublication": "http://w3.energistics.org/LIS/lis-79.pdf",
         "AttributionRevision": "1986",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -541,7 +541,7 @@
         "Code": "ISCWSA",
         "AttributionAuthority": "ISCWSA",
         "AttributionPublication": "https://www.iscwsa.net",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -570,7 +570,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -594,12 +594,12 @@
       },
       "data": {
         "Name": "Pason",
-        "Description": "Pason, code used by PWLS 3.0 Logs.",
+        "Description": "Pason. Company code used by PWLS 3.0 Logs.",
         "Code": "Pason",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     },
     {
@@ -623,12 +623,283 @@
       },
       "data": {
         "Name": "BP",
-        "Description": "BP, code used by PWLS 3.0 Logs.",
+        "Description": "BP. Company code used by PWLS 3.0 Logs.",
         "Code": "BP",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 64d55e62."
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics.EPSG",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics.EPSG",
+        "NameAlias": [
+          {
+            "AliasName": "EPSG",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics:"
+          }
+        ],
+        "Description": "The Energistics Standard Mapping from \"Code - Unit of Measure\" values in the \"EPSG V8.1\" data base to \"unit/symbol\" values in the \"Energistics Unit of Measure Dictionary V1.0\" dictionary.",
+        "Code": "Energistics.EPSG",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "Energistics Unit of Measure Dictionary",
+        "AttributionRevision": "V1.0",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics.OpenSpirit",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics.OpenSpirit",
+        "NameAlias": [
+          {
+            "AliasName": "OpenSpirit",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics:"
+          }
+        ],
+        "Description": "The Energistics Standard Mapping from  \"UnitMeasurement/Name\" and \"Unit/Symbol\" values in the \"Open Spirit Unit Dictionary V3.0\" dictionary to \"quantityClass/name\" and \"unit/symbol\" values in the \"Energistics Unit of Measure Dictionary V1.0\" dictionary.",
+        "Code": "Energistics.OpenSpirit",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "Energistics Unit of Measure Dictionary",
+        "AttributionRevision": "V1.0",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics.POSC",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics.POSC",
+        "NameAlias": [
+          {
+            "AliasName": "POSC",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics:"
+          }
+        ],
+        "Description": "The Energistics Standard Mapping from \"UnitOfMeasure/QuantityType\", \"QuantityClass/name\", \"UnitOfMeasure/CatalogSymbol\" values in the \"POSC Unit Dictionary V2.2\" dictionary to \"quantityClass/name\"  and \"unit/symbol\" values in the \"Energistics Unit of Measure Dictionary V1.0\" dictionary.",
+        "Code": "Energistics.POSC",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "Energistics Unit of Measure Dictionary",
+        "AttributionRevision": "V1.0",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics.RP66_V1",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics.RP66_V1",
+        "NameAlias": [
+          {
+            "AliasName": "RP66_V1",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics:"
+          }
+        ],
+        "Description": "The Energistics Standard Mapping from \"RP66 V1\" Appendix-F Unit Symbols to \"unit/symbol\" values in the \"Energistics Unit of Measure Dictionary V1.0\" dictionary.",
+        "Code": "Energistics.RP66_V1",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "Energistics Unit of Measure Dictionary",
+        "AttributionRevision": "V1.0",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics.RP66_V2",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics.RP66_V2",
+        "NameAlias": [
+          {
+            "AliasName": "RP66_V2",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics:"
+          }
+        ],
+        "Description": "The Energistics Standard Mapping from \"RP66 V2\" Part-5 Unit Symbols to \"unit/symbol\" values in the \"Energistics Unit of Measure Dictionary V1.0\" dictionary.",
+        "Code": "Energistics.RP66_V2",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "Energistics Unit of Measure Dictionary",
+        "AttributionRevision": "V1.0",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:OSDU",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "OSDU",
+        "Description": "Used as organisation code for standard or reference values governed by the Open Subsurface Data Universe (OSDU) themselves.",
+        "Code": "OSDU",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "https://osduforum.org",
+        "AttributionRevision": "R3",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:CWLS",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Canadian Well Logging Society",
+        "NameAlias": [
+          {
+            "AliasName": "CWLS",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
+        "Description": "Canadian Well Logging Society - The oldest organization devoted to log analysis, incorporated in Calgary, Canada in 1957.",
+        "Code": "CWLS",
+        "AttributionAuthority": "CWLS",
+        "AttributionPublication": "https://www.cwls.org",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ICS",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "International Commission on Stratigraphy",
+        "Description": "The International Commission on Stratigraphy (ICS) is the largest and oldest constituent scientific body in the International Union of Geological Sciences (IUGS). Its primary objective is to define precisely global units (systems, series and stages) of the International Chronostratigraphic Chart that, in turn, are the basis for the units (periods, epochs and age) of the International Geological Time Scale; thus setting global standards for the fundamental scale for expressing the history of the Earth.",
+        "Code": "ICS",
+        "AttributionAuthority": "ICS",
+        "AttributionPublication": "https://stratigraphy.org",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06."
       }
     }
   ]
