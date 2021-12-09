@@ -85,7 +85,7 @@ class Report(object):
             self.__process_schema_proposal(schema, cumulative_name, entity)
             proposal_path = self.md_path + '.csv'
             print('Creating Review Proposal csv: {}'.format(proposal_path))
-            with open(proposal_path, "w", encoding='utf-8') as text_file:
+            with open(proposal_path, "w", encoding=Constants.UTF8) as text_file:
                 for key, value in self.all_structures_as_sheets.items():
                     text_file.write('Sheet: {}\n'.format(key))
                     for item in value:
@@ -952,7 +952,7 @@ class Report(object):
         lines.extend(['', Constants.BACK_TO_TOC])
 
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding='utf-8') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(lines))
 
     @staticmethod
