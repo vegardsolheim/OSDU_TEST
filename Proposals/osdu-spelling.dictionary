@@ -69,7 +69,9 @@ cts
 curation
 d
 datasets
+datetime
 datums
+dayrate
 dbf
 ddmmyyyy
 deconvolution
@@ -97,6 +99,7 @@ ebcdic
 ecd
 ed50
 elev
+emw
 endian
 endianness
 energistics
@@ -133,10 +136,13 @@ hh
 hh24
 hookload
 horz
+hr
+hrs
 hse
 hthp
 hti
 https
+iadc
 iana
 iaxis
 ics
@@ -152,7 +158,9 @@ interpolated
 iogp
 iscwsa
 iso19111
+isobutane
 isochronous
+isopentane
 j
 jackup
 jaxis
@@ -197,6 +205,7 @@ modeling
 monikers
 monotonic
 monotonically
+mph
 msl
 mudline
 mwd
@@ -209,8 +218,11 @@ nats
 nda
 nmo
 nondisclosure
+norbutane
 northing
 noscale
+npt
+openhole
 optionally
 orthorhombic
 osdu
@@ -227,6 +239,7 @@ params
 pb
 pc
 pdf
+pentane
 persistable
 petrophysical
 petrophysicist
@@ -237,6 +250,7 @@ pk
 placeholder
 plugback
 pm
+pob
 polyline
 poststack
 pp
@@ -298,9 +312,11 @@ srn
 ss
 st
 steerable
+stewarding
 stratigraphic
 stratigraphy
 stringified
+subcode
 submitter
 subsea
 superclass
@@ -311,10 +327,12 @@ tct
 td
 templated
 tfm
+th
 thr
 timestamp
 titration
 tl
+tol
 topdrive
 totco
 tr
@@ -365,6 +383,7 @@ wbe
 wellbore
 wellbores
 wellpath
+wellsite
 westing
 wgs
 wgs84
