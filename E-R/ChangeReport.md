@@ -249,3 +249,22 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
       34. [`osdu:wks:reference-data--WellActivityProgramType:1.0.0`](./reference-data/WellActivityProgramType.1.0.0.md)
    4. `work-product-component`
       1. [`osdu:wks:work-product-component--PlannedLithology:1.0.0`](./work-product-component/PlannedLithology.1.0.0.md) 
+6. **New Schemas related to GeoReferencedImage**<br>
+   This milestone adds support for image datasets, generic image and  geo-referenced image work-product-components. To 
+   provide vertical references embedded and shared reference levels are included. The 
+   following types are added:
+   1. **abstract**
+      1. [`osdu:wks:AbstractReferenceLevel:1.0.0`](./abstract/AbstractReferenceLevel.1.0.0.md)
+   2. **dataset** group-type:
+      1. [`osdu:wks:dataset--File.Image.JPEG:1.0.0`](./dataset/File.Image.JPEG.1.0.0.md)
+      2. [`osdu:wks:dataset--File.Image.PNG:1.0.0`](./dataset/File.Image.PNG.1.0.0.md)
+      3. [`osdu:wks:dataset--File.Image.TIFF:1.0.0`](./dataset/File.Image.TIFF.1.0.0.md)
+      4. [`osdu:wks:dataset--File.Image.WorldFile:1.0.0`](./dataset/File.Image.WorldFile.1.0.0.md)
+      5. [`osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0`](./dataset/File.OGC.GeoTIFF.1.0.0.md)
+   3. **master-data**
+      1. [`osdu:wks:master-data--ReferenceLevel:1.0.0`](./master-data/ReferenceLevel.1.0.0.md)
+   4. **reference-data**
+      1. [`osdu:wks:reference-data--GeoReferencedImageType:1.0.0`](./reference-data/GeoReferencedImageType.1.0.0.md)
+   5. **work-product-component**
+      1. [`osdu:wks:work-product-component--GenericImage:1.0.0`](./work-product-component/GenericImage.1.0.0.md)
+      2. [`osdu:wks:work-product-component--GeoReferencedImage:1.0.0`](./work-product-component/GeoReferencedImage.1.0.0.md)
