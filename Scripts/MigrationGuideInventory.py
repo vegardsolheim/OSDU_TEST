@@ -50,7 +50,7 @@ class MigrationGuideInventory(object):
         if os.path.isfile(md_path):
             entity_version = os.path.basename(md_path).replace('.md', '')
             name = Constants.entity_name_from_entity_version(entity_version)
-            with open(md_path) as f:
+            with open(md_path, encoding=Constants.UTF8) as f:
                 content = f.read()
             links = dict(MigrationGuideInventory.INLINE_LINK_RE.findall(content))
             for key, value in links.items():
