@@ -22,12 +22,12 @@
       },
       "data": {
         "Name": "Certified",
-        "Description": "A particular record is of known quality and has undergone quality verification to have met, or exceeded, defined business requirements. Confirmation may be associated with an auditable business process.",
+        "Description": "A particular record can be used with high confidence for general business use, and it has undergone extensive quality verification to have met or exceeded defined business requirements that define high quality. Confirmation may be associated with an auditable business process.",
         "Code": "Certified",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md",
         "AttributionRevision": "M10",
-        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4."
+        "Source": "Workbook Published/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 1a197712."
       }
     },
     {
@@ -51,12 +51,12 @@
       },
       "data": {
         "Name": "Trusted",
-        "Description": "A particular record has been deemed acceptable for use and is of known quality.",
+        "Description": "A particular record can be used with high confidence for general business use due to its high level of known overall quality.",
         "Code": "Trusted",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md",
         "AttributionRevision": "M10",
-        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4."
+        "Source": "Workbook Published/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 1a197712."
       }
     },
     {
@@ -80,12 +80,12 @@
       },
       "data": {
         "Name": "Suitable",
-        "Description": "A particular record has been deemed acceptable for use, but quality is not known. ",
+        "Description": "A particular record has been deemed acceptable for general business use due to its adequate level of known or assumed overall quality, but it may contain quality problems that are minor and do not pose severe business risk.",
         "Code": "Suitable",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md",
         "AttributionRevision": "M10",
-        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4."
+        "Source": "Workbook Published/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 1a197712."
       }
     },
     {
@@ -109,12 +109,12 @@
       },
       "data": {
         "Name": "Unsuitable",
-        "Description": "A particular record's quality is known and has been deemed not suitable for general use. ",
+        "Description": "A particular record has been deemed unacceptable for general business use due to known or assumed quality problems that pose severe business risk.",
         "Code": "Unsuitable",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md",
         "AttributionRevision": "M10",
-        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4."
+        "Source": "Workbook Published/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 1a197712."
       }
     },
     {
@@ -138,12 +138,12 @@
       },
       "data": {
         "Name": "Unevaluated",
-        "Description": "A particular record's quality and suitability is unknown. This is the absent value for this list.",
+        "Description": "A particular record's quality and suitability for business use has not been assessed by a data quality process or otherwise assumed. This is the \"absent value\" for this list.",
         "Code": "Unevaluated",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md",
         "AttributionRevision": "M10",
-        "Source": "Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4."
+        "Source": "Workbook Published/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 1a197712."
       }
     }
   ]
