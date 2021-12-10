@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # TechnicalAssuranceType [Status: Accepted]
-The reference value type describing a record's overall suitability and quality for consumption. Certified records should require additional consideration by applications before creating new versions. If this is not populated then one can assume the data has not been evaluated or its quality is unknown (=Unevaluated).
+The reference value type describing a record's overall suitability for general business consumption based on data quality. Clarifications: Since Certified is the highest classification of suitable quality, any further change or versioning of a Certified record should be carefully considered and justified. If a Technical Assurance value is not populated then one can assume the data has not been evaluated or its quality is unknown  (=Unevaluated). Technical Assurance values are not intended to be used for the identification of a single "preferred" or "definitive" record by comparison with other records.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TechnicalAssuranceType:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
@@ -94,18 +94,18 @@ The reference value type describing a record's overall suitability and quality f
 
 # Reference Values for TechnicalAssuranceType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--TechnicalAssuranceType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Certified|Certified|Certified|A particular record is of known quality and has undergone quality verification to have met, or exceeded, defined business requirements. Confirmation may be associated with an auditable business process.|OSDU|https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md|M10|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4.|
-|Suitable|Suitable|Suitable|A particular record has been deemed acceptable for use, but quality is not known. |OSDU|https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md|M10|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4.|
-|Trusted|Trusted|Trusted|A particular record has been deemed acceptable for use and is of known quality.|OSDU|https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md|M10|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4.|
-|Unevaluated|Unevaluated|Unevaluated|A particular record&#x27;s quality and suitability is unknown. This is the absent value for this list.|OSDU|https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md|M10|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4.|
-|Unsuitable|Unsuitable|Unsuitable|A particular record&#x27;s quality is known and has been deemed not suitable for general use. |OSDU|https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md|M10|Workbook Authoring/TechnicalAssuranceType.1.0.0.xlsx; commit SHA 365286d4.|
+|Certified|Certified|Certified|A particular record can be used with high confidence for general business use, and it has undergone extensive quality verification to have met or exceeded defined business requirements that define high quality. Confirmation may be associated with an auditable business process.|OSDU|https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md|M10|Workbook Published/TechnicalAssuranceType.1.0.0.xlsx; commit SHA No SHA yet.|
+|Suitable|Suitable|Suitable|A particular record has been deemed acceptable for general business use due to its adequate level of known or assumed overall quality, but it may contain quality problems that are minor and do not pose severe business risk.|OSDU|https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md|M10|Workbook Published/TechnicalAssuranceType.1.0.0.xlsx; commit SHA No SHA yet.|
+|Trusted|Trusted|Trusted|A particular record can be used with high confidence for general business use due to its high level of known overall quality.|OSDU|https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md|M10|Workbook Published/TechnicalAssuranceType.1.0.0.xlsx; commit SHA No SHA yet.|
+|Unevaluated|Unevaluated|Unevaluated|A particular record&#x27;s quality and suitability for business use has not been assessed by a data quality process or otherwise assumed. This is the &quot;absent value&quot; for this list.|OSDU|https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md|M10|Workbook Published/TechnicalAssuranceType.1.0.0.xlsx; commit SHA No SHA yet.|
+|Unsuitable|Unsuitable|Unsuitable|A particular record has been deemed unacceptable for general business use due to known or assumed quality problems that pose severe business risk.|OSDU|https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md|M10|Workbook Published/TechnicalAssuranceType.1.0.0.xlsx; commit SHA No SHA yet.|
 
 
  
