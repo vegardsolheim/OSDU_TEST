@@ -32,7 +32,20 @@
     },
     {
       "type": "object",
-      "properties": {}
+      "properties": {
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "The name of the reference point or vertical reference plane.",
+          "example": "SRD at MSL"
+        },
+        "Description": {
+          "type": "string",
+          "title": "Description",
+          "description": "A description or remarks about this reference point.",
+          "example": "The seismic reference datum at Mean Sea Level."
+        }
+      }
     }
   ]
 }
