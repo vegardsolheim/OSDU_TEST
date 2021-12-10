@@ -22,7 +22,7 @@ class IndexerHintsReport(object):
             ih = 'object (default)'
         else:
             ih = indexer_hint.get(Constants.TYPE, 'Incorrect indexer hint')
-        if len(comment) == 0:
+        if comment == '':
             comment = '-'
         record = IndexerHintsReport.__FMT.format('|'.join([kind, ck, ih, comment]))
         if kind not in IndexerHintsReport.HINTS:
@@ -93,5 +93,5 @@ class IndexerHintsReport(object):
     def save(e_to_md: EntityTypeToMarkdown):
         path = IndexerHintsReport.path()
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding='utf-8') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(IndexerHintsReport.report(e_to_md)))

@@ -155,7 +155,7 @@ class VirtualPropertiesReport(object):
     def save(e_to_md: EntityTypeToMarkdown):
         path = VirtualPropertiesReport.path()
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding='utf-8') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(VirtualPropertiesReport.report(e_to_md)))
 
     @staticmethod
