@@ -1,0 +1,463 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Eonothem",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Eonothem",
+        "NameAlias": [
+          {
+            "AliasName": "Eon"
+          }
+        ],
+        "Description": "In stratigraphy and geology, an eonothem is the totality of rock strata laid down in the stratigraphic record deposited during a certain eon of the continuous geologic timescale.",
+        "Code": "Chronostratigraphic.Eonothem",
+        "AttributionPublication": "https://en.wikipedia.org/wiki/Eonothem",
+        "Rank": 0,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Erathem",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Erathem",
+        "NameAlias": [
+          {
+            "AliasName": "Era"
+          }
+        ],
+        "Description": "In stratigraphy, paleontology, geology, and geobiology an erathem is the total stratigraphic unit deposited during a certain corresponding span of time during an era in the geologic timescale.",
+        "Code": "Chronostratigraphic.Erathem",
+        "AttributionPublication": "https://en.wikipedia.org/wiki/Erathem",
+        "Rank": 1,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.System",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "System",
+        "NameAlias": [
+          {
+            "AliasName": "Period"
+          }
+        ],
+        "Description": "A system in stratigraphy is a unit of rock layers that were laid down together within the same corresponding geological period. The associated period is a chronological time unit, a part of the geological time scale, while the system is a unit of chronostratigraphy. Systems are unrelated to lithostratigraphy, which subdivides rock layers on their lithology. Systems are subdivisions of erathems and are themselves divided into series and stages.",
+        "Code": "Chronostratigraphic.System",
+        "AttributionPublication": "https://en.wikipedia.org/wiki/System_(stratigraphy)",
+        "Rank": 2,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Series",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Series",
+        "NameAlias": [
+          {
+            "AliasName": "Epoch"
+          }
+        ],
+        "Description": "Series are subdivisions of rock layers based on the age of the rock and formally defined by international conventions of the geological timescale. A series is therefore a sequence of strata defining a chronostratigraphic unit. Series are subdivisions of systems and are themselves divided into stages.",
+        "Code": "Chronostratigraphic.Series",
+        "AttributionPublication": "https://en.wikipedia.org/wiki/Series_(stratigraphy)",
+        "Rank": 3,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stage",
+        "NameAlias": [
+          {
+            "AliasName": "Age"
+          }
+        ],
+        "Description": "In chronostratigraphy, a stage is a succession of rock strata laid down in a single age on the geologic timescale, which usually represents millions of years of deposition. A given stage of rock and the corresponding age of time will by convention have the same name, and the same boundaries.",
+        "Code": "Chronostratigraphic.Stage",
+        "AttributionPublication": "https://en.wikipedia.org/wiki/Stage_(stratigraphy)",
+        "Rank": 4,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Chronozone",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Chronozone",
+        "NameAlias": [
+          {
+            "AliasName": "Chron"
+          }
+        ],
+        "Description": "A chronozone or chron is a unit in chronostratigraphy, defined by events such as geomagnetic reversals (magnetozones), or based on the presence of specific fossils (biozone or biochronozone). According to the International Commission on Stratigraphy, the term \"chronozone\" refers to the rocks formed during a particular time period, while \"chron\" refers to that time period",
+        "Code": "Chronostratigraphic.Chronozone",
+        "AttributionPublication": "https://en.wikipedia.org/wiki/Chronozone",
+        "Rank": 5,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Unknown",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unknown",
+        "Description": "The reference value to be used for unknown Chronostratigraphic StratigraphicColumnRankUnitType values.",
+        "Code": "Chronostratigraphic.Unknown",
+        "Rank": -1,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Lithostratigraphic.Group",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Group",
+        "Description": "A group is a lithostratigraphic unit, a part of the geologic record preserved in rock strata. Groups are generally divided into individual formations. Groups may sometimes be combined into supergroups.",
+        "Code": "Lithostratigraphic.Group",
+        "AttributionPublication": "https://en.wikipedia.org/wiki/Group_(stratigraphy)",
+        "Rank": 0,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Lithostratigraphic:",
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Lithostratigraphic.Formation",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Formation",
+        "Description": "The fundamental unit of lithostratigraphy. A body of rock that is sufficiently distinctive and continuous that it can be mapped. In stratigraphy, a formation is a body of strata of predominantly one type or combination of types; multiple formations form groups, and subdivisions of formations are members.",
+        "Code": "Lithostratigraphic.Formation",
+        "AttributionPublication": "https://glossary.oilfield.slb.com/en/terms/f/formation",
+        "Rank": 1,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Lithostratigraphic:",
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Lithostratigraphic.Member",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Member",
+        "Description": "A subdivision of a formation (see Lithostratigraphic.Formation)",
+        "Code": "Lithostratigraphic.Member",
+        "Rank": 2,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Lithostratigraphic:",
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Lithostratigraphic.Unknown",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unknown",
+        "Description": "The reference value to be used for unknown Lithostratigraphic StratigraphicColumnRankUnitType values.",
+        "Code": "Lithostratigraphic.Unknown",
+        "Rank": -1,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Lithostratigraphic:",
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Unknown",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unknown",
+        "Description": "The reference value to be used for unknown Biostratigraphic StratigraphicColumnRankUnitType values.",
+        "Code": "Biostratigraphic.Unknown",
+        "Rank": -1,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Biostratigraphic:",
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chemostratigraphic.Unknown",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unknown",
+        "Description": "The reference value to be used for unknown Chemostratigraphic StratigraphicColumnRankUnitType values.",
+        "Code": "Chemostratigraphic.Unknown",
+        "Rank": -1,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chemostratigraphic:",
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Magnetostratigraphic.Unknown",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unknown",
+        "Description": "The reference value to be used for unknown Magnetostratigraphic StratigraphicColumnRankUnitType values.",
+        "Code": "Magnetostratigraphic.Unknown",
+        "Rank": -1,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Magnetostratigraphic:",
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Seismicstratigraphic.Unknown",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unknown",
+        "Description": "The reference value to be used for unknown Seismicstratigraphic StratigraphicColumnRankUnitType values.",
+        "Code": "Seismicstratigraphic.Unknown",
+        "Rank": -1,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Seismicstratigraphic:",
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+      }
+    }
+  ]
+}
