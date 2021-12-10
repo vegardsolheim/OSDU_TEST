@@ -11,6 +11,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 * Link to &rarr; [Generated Schema Wellbore.1.0.0.json](../../Generated/master-data/Wellbore.1.0.0.json)
 * Link to &rarr; [Example Record Wellbore.1.0.0.json](../../Examples/master-data/Wellbore.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
+* Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
 * Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -218,17 +219,29 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [ActivityPlan.1.0.0](ActivityPlan.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [BHARun.1.0.0](BHARun.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [CasingDesign.1.0.0](CasingDesign.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [EvaluationPlan.1.0.0](EvaluationPlan.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeometricTargetSet.1.0.0](GeometricTargetSet.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [HoleSection.1.0.0](HoleSection.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | OffsetWellboreIDs[] | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [Risk.1.0.0](Risk.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | ParentWellboreID | one |  |
+| Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].WellboreID | many (as array) |  |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | WellboreID | one |  |
+| Side-Car extension | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [WellboreArchitecture.1.0.0](WellboreArchitecture.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | WellboreID | one |  |

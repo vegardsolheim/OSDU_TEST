@@ -118,6 +118,8 @@ A reference level or horizontal reference surface, which can be re-used by many 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.Name| |string|optional|Name|The name of the reference point or vertical reference plane.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|SRD at MSL|
+|data.Description| |string|optional|Description|A description or remarks about this reference point.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|The seismic reference datum at Mean Sea Level.|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
