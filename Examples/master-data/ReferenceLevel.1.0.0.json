@@ -175,6 +175,8 @@
     "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "VerticalUncertainty": 0.3,
     "SeismicReplacementVelocity": 1480.0,
+    "Name": "SRD at MSL",
+    "Description": "The seismic reference datum at Mean Sea Level.",
     "ExtensionProperties": {}
   }
 }
