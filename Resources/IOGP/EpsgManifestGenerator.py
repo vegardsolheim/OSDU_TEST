@@ -245,13 +245,13 @@ class DesiredCatalogItem(object):
         return self.__properties.get(self.__CODE)
 
     def eb_crs_code(self) -> Union[str, None]:
-        return self.__properties.get(self.__CRS_CODE)
+        return str(self.__properties.get(self.__CRS_CODE))
 
     def eb_crs_name(self) -> Union[str, None]:
         return self.__properties.get(self.__CRS_NAME)
 
     def eb_trf_code(self) -> Union[str, None]:
-        return self.__properties.get(self.__TRF_CODE)
+        return str(self.__properties.get(self.__TRF_CODE))
 
     def eb_trf_name(self) -> Union[str, None]:
         return self.__properties.get(self.__TRF_NAME)
@@ -502,9 +502,9 @@ class EpsgManifestGenerator(object):
 
     def __process_desired_catalog(self):
         self.total = len(self.desired_catalog.crs_s) + len(self.desired_catalog.trf_s) + len(self.desired_catalog.ebc_s)
-        self.__create_desired_crs_s(GeoRepository.GEO_CRS_2D)
-        self.__create_desired_crs_s()
-        self.__create_desired_trf_s()
+        # self.__create_desired_crs_s(GeoRepository.GEO_CRS_2D)
+        # self.__create_desired_crs_s()
+        # self.__create_desired_trf_s()
         self.__create_desired_eb_crs_s()
 
     def __create_desired_crs_s(self, kind=''):
@@ -695,23 +695,23 @@ class EpsgManifestGenerator(object):
                          t_code: str) -> Tuple[Union[CoordinateReferenceSystem.CoordinateReferenceSystem, None],
                                                Union[str, None]]:
         for key, record in self.crs_catalog.items():
-            if record[
-                'data'].coordinate_reference_system_type.value == CoordinateReferenceSystem.CRSType.BOUND_CRS.value:
+            if record['data'].coordinate_reference_system_type.value == \
+                    CoordinateReferenceSystem.CRSType.BOUND_CRS.value:
                 c_c = str(record['data'].source_crs.authority_code.code)
                 t_c = str(record['data'].transformation.authority_code.code)
                 if c_c == c_code and t_c == t_code:
                     return record.get('data'), record.get('id')
         crs, crs_id = self.__look_up_crs(c_code)
         if (
-            crs
-            and crs_id
-            and (
+                crs
+                and crs_id
+                and (
                 crs.code == '4326'
                 or (
-                    crs.base_crs
-                    and str(crs.base_crs.authority_code.code) == '4326'
+                        crs.base_crs
+                        and str(crs.base_crs.authority_code.code) == '4326'
                 )
-            )
+        )
         ):
             return crs, crs_id
         return None, None
