@@ -173,7 +173,7 @@ class DesiredCatalog(object):
         ebc = headers == self.B_HEADERS
         look_up = {}
         items = []
-        for i, row in enumerate(sheet):
+        for row in sheet:
             if not got_header:
                 got_header = self.__extract_header(row, headers, look_up, ebc)
             else:
@@ -194,32 +194,22 @@ class DesiredCatalog(object):
         return len(look_up) == len(headers) * 2
 
     def __augment_with_wkt(self):
-        found_y = 0
-        found_n = 0
         for crs in self.crs_s:
             cid = crs.code()
             if cid is not None:
                 wkt = self.wkt_look_up.look_up_crs(cid).get(EsriWkt.EsriWkt.WKT)
                 if wkt:
                     crs.set_wkt(wkt)
-                    found_y += 1
                 else:
-                    found_n += 1
-                    print('{} {} {}'.format(cid, crs.name(), str(crs)))
-        print('CRSs found: {} and not found: {}'.format(found_y, found_n))
-        found_n = 0
-        found_y = 0
+                    Logger.log_error_or_warning('{} {} {}'.format(cid, crs.name(), str(crs)))
         for trf in self.trf_s:
             cid = trf.code()
             if cid is not None:
                 wkt = self.wkt_look_up.look_up_trf(cid).get(EsriWkt.EsriWkt.WKT)
                 if wkt:
                     trf.set_wkt(wkt)
-                    found_y += 1
                 else:
-                    found_n += 1
-                    print('{} {} {}'.format(cid, trf.name(), str(trf)))
-        print('TRFs found: {} and not found: {}'.format(found_y, found_n))
+                    Logger.log_error_or_warning('{} {} {}'.format(cid, trf.name(), str(trf)))
 
 
 class DesiredCatalogItem(object):
@@ -245,6 +235,8 @@ class DesiredCatalogItem(object):
     def __str__(self):
         if self.ok:
             return self.__properties.get(DesiredCatalog.C_HEADERS[5], 'Error in OSDU Id')
+        else:
+            return 'Invalid Desired Catalog Item'
 
     def kind(self) -> Union[str, None]:
         return self.__properties.get(self.__KIND)
@@ -280,6 +272,11 @@ class DesiredCatalogItem(object):
         if self.ok:
             self.__properties[EsriWkt.EsriWkt.WKT] = wkt
 
+    def wkt(self) -> Union[str, None]:
+        if not self.ok:
+            return None
+        return self.__properties.get(EsriWkt.EsriWkt.WKT)
+
 
 class GeoRepository(object):
     GEO_REPOSITORY_URL = 'https://apps.epsg.org/api/v1/{}/{}'
@@ -302,7 +299,7 @@ class GeoRepository(object):
     ENUM_LOOKUP = {'projected': CoordinateReferenceSystem.CRSType.PROJECTED_CRS,
                    'dynamic projected': CoordinateReferenceSystem.CRSType.PROJECTED_CRS,
                    GEO_CRS_2D
-: CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
+                   : CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
                    'dynamic geographic 2D': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
                    'geographic 3D': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
                    'dynamic geographic 3D': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
@@ -465,8 +462,13 @@ class EpsgManifestGenerator(object):
                             default='OSDU')
         parser.add_argument('-url', help='The url to the GeoRepository API (including a trailing "/").',
                             default='https://apps.epsg.org/api/v1/')
-        parser.add_argument('-source', help='the absolute path to the standard workbook with geospatial definitions. ',
+        parser.add_argument('-source', help='the absolute path to the standard workbook with geospatial definitions. '
+                                            'Only active without -crs and/or -trf options.'
+                                            'Default: CRS_CT_EBCRS_list_OSDU.xlsx',
                             default=self.OSDU_CRS_CT_CATALOG_XLS)
+        parser.add_argument('-check', help='Cross-check catalog content against the desired catalog. '
+                                           'Only active without -crs and/or -trf options. Default False.',
+                            action='store_true', default=False)
         parser.add_argument('-workbook', help='Transfer definitions to the workbook, default False.',
                             action='store_true', default=False)
         self.total = 0
@@ -480,7 +482,10 @@ class EpsgManifestGenerator(object):
         self.crs_catalog = self.__load_crs_manifest()
         self.trf_catalog = self.__load_trf_manifest()
         if arguments.crs is None and arguments.trf is None:
-            self.__process_desired_catalog()
+            if arguments.check:
+                self.__check_against_desired_catalog()
+            else:
+                self.__process_desired_catalog()
         else:
             self.crs = arguments.crs
             self.trf = arguments.trf
@@ -526,12 +531,19 @@ class EpsgManifestGenerator(object):
                 self.trf = item.eb_trf_code()
                 self.__process_one_crs_or_ct()
 
+    def __is_crs_based_on_wgs_84(self) -> bool:
+        crs, crs_id = self.__look_up_crs(self.crs)
+        if crs:
+            return crs.base_crs is not None and crs.base_crs.authority_code.code == 4326
+        return False
+
     def __process_one_crs_or_ct(self):
+        lb_crs = ''
         if self.crs is not None:
             lb_crs = self.__create_lb_crs(self.crs)
             self.count += 1
             print('Created CRS {} of {}: "{}"'.format(self.count, self.total, self.__get_catalog_item_name(lb_crs)))
-        if self.trf is not None:
+        if self.trf is not None and not self.__is_crs_based_on_wgs_84():
             self.count += 1
             trf = self.__create_trf(self.trf)
             print('Created TRF {} of {}: "{}"'.format(self.count, self.total, self.__get_catalog_item_name(trf)))
@@ -638,8 +650,7 @@ class EpsgManifestGenerator(object):
 
     def __save_crs_manifest(self):
         crs_list = []
-        keys = sorted(self.crs_catalog.keys())
-        for key in keys:
+        for key in self.crs_catalog.keys():
             record = self.crs_catalog[key]
             if not isinstance(record['data'], dict):
                 crs = CoordinateReferenceSystem.coordinate_reference_system_to_dict(record['data'])
@@ -652,8 +663,7 @@ class EpsgManifestGenerator(object):
 
     def __save_trf_manifest(self):
         trf_list = []
-        keys = sorted(self.trf_catalog.keys())
-        for key in keys:
+        for key in self.trf_catalog.keys():
             record = self.trf_catalog[str(key)]
             if not isinstance(record['data'], dict):
                 trf = CoordinateTransformation.coordinate_transformation_to_dict(record['data'])
@@ -679,6 +689,31 @@ class EpsgManifestGenerator(object):
             if key.split(self.SEP)[-1] == code:
                 record = self.trf_catalog[key]
                 return record.get('data'), record.get('id')
+        return None, None
+
+    def __look_up_eb_crs(self, c_code: str,
+                         t_code: str) -> Tuple[Union[CoordinateReferenceSystem.CoordinateReferenceSystem, None],
+                                               Union[str, None]]:
+        for key, record in self.crs_catalog.items():
+            if record[
+                'data'].coordinate_reference_system_type.value == CoordinateReferenceSystem.CRSType.BOUND_CRS.value:
+                c_c = str(record['data'].source_crs.authority_code.code)
+                t_c = str(record['data'].transformation.authority_code.code)
+                if c_c == c_code and t_c == t_code:
+                    return record.get('data'), record.get('id')
+        crs, crs_id = self.__look_up_crs(c_code)
+        if (
+            crs
+            and crs_id
+            and (
+                crs.code == '4326'
+                or (
+                    crs.base_crs
+                    and str(crs.base_crs.authority_code.code) == '4326'
+                )
+            )
+        ):
+            return crs, crs_id
         return None, None
 
     @staticmethod
@@ -713,9 +748,9 @@ class EpsgManifestGenerator(object):
         data.code_as_number = code
         data.source_crs = self.__extract_crs(crs, CoordinateReferenceSystem.SourceCRS(), crs_id)
         data.transformation = self.__extract_b_crs_trf(trf, trf_id)
-        data.kind = 'bound CRS'
+        data.kind = 'Bound{}'.format(self.__kind_to_id(crs.kind))
         data.coordinate_reference_system_type = CoordinateReferenceSystem.CRSType.BOUND_CRS
-        data.id = self.ID_EB_FMT.format(data.coordinate_reference_system_type.value,
+        data.id = self.ID_EB_FMT.format(data.kind,
                                         data.source_crs.authority_code.authority,
                                         data.source_crs.authority_code.code,
                                         data.transformation.authority_code.authority,
@@ -792,6 +827,11 @@ class EpsgManifestGenerator(object):
             pass  # whatever worked
         return result
 
+    @staticmethod
+    def __kind_to_id(kind: str) -> str:
+        n_parts = [part.title() for part in kind.split(' ')]
+        return ''.join(n_parts)
+
     def __create_lb_crs(self, code: str) -> str:
         item_id = ''
         crs = GeoRepository.get_crs(code)
@@ -801,8 +841,9 @@ class EpsgManifestGenerator(object):
             data.code_as_number = int(code)
             data.code_space = self.CODE_SPACE
             t = GeoRepository.ENUM_LOOKUP[crs['Kind']]
+            id_part = self.__kind_to_id(crs['Kind'])
             data.coordinate_reference_system_type = t
-            data.id = self.ID_FMT.format(t.value, self.CODE_SPACE, code)
+            data.id = self.ID_FMT.format(id_part, self.CODE_SPACE, code)
             data.name = crs.get(EpsgManifestGenerator.NAME)
             data.datum = self.__extract_datum(crs.get('Datum'))
             data.kind = crs.get('Kind')
@@ -842,9 +883,9 @@ class EpsgManifestGenerator(object):
             data.concatenated_transformations = self.__extract_concatenated_transformations(
                 trf.get('CoordOperations'))
             data.method = self.__extract_trf_method(trf.get('TransformationMethod'))
-            t = 'Transformation'
+            t = 'Single'
             if data.concatenated_transformations is not None:
-                t = 'ConcatenatedTransformation'
+                t = 'Concatenated'
             data.coordinate_transformation_type = t
             data.trf_id = self.ID_FMT.format(t, self.CODE_SPACE, code)
             rd = trf.get('RevisionDate')
@@ -1194,6 +1235,49 @@ class EpsgManifestGenerator(object):
             if os.path.isfile(path) and os.path.exists(path):
                 return os.path.abspath(path)
         return None
+
+    def __check_against_desired_catalog(self):
+        for crs_spc in self.desired_catalog.crs_s:
+            code = crs_spc.code()
+            crs, crs_id = self.__look_up_crs(code)
+            ok = self.__compare_ids(str(crs_spc), crs_id)
+            wkt = crs_spc.wkt()
+            if not ok:
+                Logger.log_error_or_warning('No matching CRS found: {} - name: {}'.format(str(crs_spc), crs_spc.name()))
+            elif wkt is None:
+                Logger.log_error_or_warning('No WKT for {} - name: {}'.format(str(crs_spc), crs_spc.name()))
+        for trf_spc in self.desired_catalog.trf_s:
+            code = trf_spc.code()
+            trf, trf_id = self.__look_up_trf(code)
+            ok = self.__compare_trf_ids(str(trf_spc), trf_id)
+            wkt = trf_spc.wkt()
+            if not ok:
+                Logger.log_error_or_warning('No matching TRF found: {} - name: {}'.format(str(trf_spc), trf_spc.name()))
+            elif wkt is None:
+                Logger.log_error_or_warning('No WKT for {} - name: {}'.format(str(trf_spc), trf_spc.name()))
+        for crs_spc in self.desired_catalog.ebc_s:
+            c_code = crs_spc.eb_crs_code()
+            t_code = crs_spc.eb_trf_code()
+            crs, crs_id = self.__look_up_eb_crs(c_code, t_code)
+            if crs is None or crs_id is None:
+                Logger.log_error_or_warning(
+                    'No matching BoundCRS found: {} - name: {}'.format(str(crs_spc), crs_spc.name()))
+            elif crs.persistable_reference is None:
+                Logger.log_error_or_warning(
+                    'No PersistableReference for {} - name: {}'.format(str(crs_spc), crs_spc.name()))
+
+    @staticmethod
+    def __compare_ids(expected: str, actual: str) -> bool:
+        # {{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4314:
+        exp = ':'.join(expected.split(':')[3:])
+        act = ':'.join(actual.split(':')[3:])
+        return exp == act
+
+    @staticmethod
+    def __compare_trf_ids(expected: str, actual: str) -> bool:
+        exp = ':'.join(expected.split(':')[2:])
+        act = ':'.join(actual.split(':')[3:])
+        return exp == act
 
 
 class UnitOfMeasures(object):
