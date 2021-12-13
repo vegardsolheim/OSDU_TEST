@@ -2,6 +2,7 @@
 
 [[_TOC_]]
 
+
 # M10 Changes
 
 ## OSDUJsonExtensions
@@ -211,6 +212,17 @@ M10 integrates the reference data support for well planning schemas. The followi
 | `osdu:wks:reference-data--TestType:1.0.0` | Well Barrier Element test types | FIXED | 19 | [TestType.1.0.0.xlsx](../../Published/TestType.1.0.0.xlsx) | [TestType.1.0.0.json](../../Manifests/reference-data/FIXED/TestType.1.0.0.json) |
 | `osdu:wks:reference-data--WellActivityPhaseType:1.0.0` | Key milestones in a well activity program, usually based on the major sections of the well or non well-related work | OPEN | 23 | [WellActivityPhaseType.1.0.0.xlsx](../../Published/WellActivityPhaseType.1.0.0.xlsx) | [WellActivityPhaseType.1.0.0.json](../../Manifests/reference-data/OPEN/WellActivityPhaseType.1.0.0.json) |
 | `osdu:wks:reference-data--WellActivityProgramType:1.0.0` | Type of well activity program. Can be "Primary" or "Contingency" | OPEN | 2 | [WellActivityProgramType.1.0.0.xlsx](../../Published/WellActivityProgramType.1.0.0.xlsx) | [WellActivityProgramType.1.0.0.json](../../Manifests/reference-data/OPEN/WellActivityProgramType.1.0.0.json) |
+
+[Back to TOC](#TOC)
+
+## Technical Assurance
+
+M10 adds a new reference value type `TechnicalAssuranceType`, which is referenced from `AbstractCommonResources`, a 
+schema fragment included by every OSDU entity type.
+
+| kind                                                    | Description                                                                                                                                                                                                                                                                                                                    | Number of Records | Governance<br>Model | Workbook                                                                               | Manifest                                                                                                    |
+|---------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|---------------------|----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
+| `osdu:wks:reference-data--TechnicalAssuranceType:1.0.0` | The reference value type describing a record's overall suitability and quality for consumption. Certified records should require additional consideration by applications before creating new versions. If this is not populated then one can assume the data has not been evaluated or its quality is unknown (=Unevaluated). | FIXED             | 5                   | [TechnicalAssuranceType.1.0.0.xlsx](../../Published/TechnicalAssuranceType.1.0.0.xlsx) | [TechnicalAssuranceType.1.0.0.json](../../Manifests/reference-data/FIXED/TechnicalAssuranceType.1.0.0.json) |
 
 [Back to TOC](#TOC)
 
