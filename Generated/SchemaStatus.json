@@ -230,6 +230,7 @@
   "osdu:wks:reference-data--SurveyToolType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--TargetShape:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--TargetType:1.0.0": "DEVELOPMENT",
+  "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--TectonicSettingType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--TestSubType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--TestType:1.0.0": "DEVELOPMENT",

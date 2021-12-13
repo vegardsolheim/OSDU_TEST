@@ -249,7 +249,18 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
       34. [`osdu:wks:reference-data--WellActivityProgramType:1.0.0`](./reference-data/WellActivityProgramType.1.0.0.md)
    4. `work-product-component`
       1. [`osdu:wks:work-product-component--PlannedLithology:1.0.0`](./work-product-component/PlannedLithology.1.0.0.md) 
-6. **New Schemas related to GeoReferencedImage**<br>
+6. **Technical Assurance**
+   * The Schema Usage Guide promised the existence of such a property, which was however never included in the schemas. 
+     The community found it important enough to add such a governance property to all storable records via 
+     `AbstractCommonResources`. To avoid disruption it has been decided not to increment the minor version of this 
+     schema fragment, the usual procedure if schemas are augmented with new properties. There is no record migration 
+     required since absent values are meant to represent "Unevaluated" technical assurance.<br>
+     Changes:
+     1. [`osdu:wks:AbstractCommonResources:1.0.0`](./abstract/AbstractCommonResources.1.0.0.md) got `
+        referring to
+     2. [`osdu:wks:reference-data--TechnicalAssuranceType:1.0.0`](./reference-data/TechnicalAssuranceType.1.0.0.md) as
+        a new reference type.
+7. **New Schemas related to GeoReferencedImage**<br>
    This milestone adds support for image datasets, generic image and  geo-referenced image work-product-components. To 
    provide vertical references embedded and shared reference levels are included. The 
    following types are added:
