@@ -773,7 +773,7 @@ class CoordinateTransformation:
         result["PreferredUsage"] = from_union([lambda x: to_class(PreferredUsage, x), from_none], self.preferred_usage)
         result["RevisionDate"] = from_union([lambda x: x.isoformat(), from_none], self.revision_date)
         if not result["RevisionDate"].endswith('+00:00'):
-            result["RevisionDate"] += "Z"
+            result["RevisionDate"] += "+00:00"
         result["SourceCRS"] = from_union([lambda x: to_class(SourceCRS, x), from_none], self.source_crs)
         result["TargetCRS"] = from_union([lambda x: to_class(TargetCRS, x), from_none], self.target_crs)
         result["Usages"] = from_union([lambda x: from_list(lambda x: to_class(Usage, x), x), from_none], self.usages)
