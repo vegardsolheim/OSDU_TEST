@@ -698,9 +698,10 @@ class ManifestGenerator(object):
                     m_file = self.__set_up_manifest_file_path(d)
                     self.__create_manifest_records(reader, m_file, d[Constants.SHA])
                     print('Generated {}.'.format(os.path.basename(m_file)))
-                elif 'Coordinate' in path:
+                elif Constants.OSDU_CRS_CT_CATALOG_XLS.replace(self.XLSX_EXTENSION, '') in path:
+                    self.entity = key.replace(self.XLSX_EXTENSION, '')
                     d = self.data.get(Constants.OSDU_CRS_CT_CATALOG_XLS, {})
-                    m_file = self.__set_up_manifest_file_path(d)
+                    m_file = self.__set_up_manifest_file_path(data)
                     self.__copy_from_iogp_resources(d, m_file)
                     print('Copied {}.'.format(os.path.basename(m_file)))
                 else:
@@ -721,6 +722,8 @@ class ManifestGenerator(object):
         return m_file
 
     def __copy_from_iogp_resources(self, d: dict, path: str):
+        if Constants.OSDU_CRS_CT_CATALOG_XLS.replace(self.XLSX_EXTENSION, '') in path:
+            return
         fn = os.path.basename(path)
         src = os.path.join(Constants.ROOT, Constants.RESOURCES, 'IOGP', Constants.MANIFESTS, Constants.REF_DATA, fn)
         trg = os.path.join(Constants.ROOT, path)

@@ -150,6 +150,7 @@ class DesiredCatalog(object):
         self.crs_s = None
         self.trf_s = None
         self.ebc_s = None
+        self.total_count = 0
         self.wkt_look_up = wkt_look_up
         if self.ok:
             self.wb = openpyxl.load_workbook(filename=path, data_only=True)
@@ -180,6 +181,7 @@ class DesiredCatalog(object):
                 item = DesiredCatalogItem(row, look_up)
                 if item.ok:
                     items.append(item)
+                    self.total_count += item.count()
         return items
 
     @staticmethod
@@ -241,8 +243,14 @@ class DesiredCatalogItem(object):
     def kind(self) -> Union[str, None]:
         return self.__properties.get(self.__KIND)
 
+    def count(self) -> int:
+        count = 0
+        if self.ok:
+            count = 3 if self.__properties.get(self.__TYPE, '') == 'Bound CRS' else 1
+        return count
+
     def code(self) -> Union[str, None]:
-        return self.__properties.get(self.__CODE)
+        return str(self.__properties.get(self.__CODE))
 
     def eb_crs_code(self) -> Union[str, None]:
         return str(self.__properties.get(self.__CRS_CODE))
@@ -441,6 +449,7 @@ class EpsgManifestGenerator(object):
     TRF_KIND = '{}:reference-data--CoordinateTransformation:1.0.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
     SEP = '::'
     ID_FMT = '{}:{}::{}'
+    ID_TRF_FMT = '{}::{}'
     ID_EB_FMT = '{}:{}::{}_{}::{}'
     PR_VERSION = 'PE_10_9_1'
     # property names
@@ -501,10 +510,10 @@ class EpsgManifestGenerator(object):
             self.__transfer_to_trf_workbook()
 
     def __process_desired_catalog(self):
-        self.total = len(self.desired_catalog.crs_s) + len(self.desired_catalog.trf_s) + len(self.desired_catalog.ebc_s)
-        # self.__create_desired_crs_s(GeoRepository.GEO_CRS_2D)
-        # self.__create_desired_crs_s()
-        # self.__create_desired_trf_s()
+        self.total = self.desired_catalog.total_count
+        self.__create_desired_crs_s(GeoRepository.GEO_CRS_2D)
+        self.__create_desired_crs_s()
+        self.__create_desired_trf_s()
         self.__create_desired_eb_crs_s()
 
     def __create_desired_crs_s(self, kind=''):
@@ -830,7 +839,7 @@ class EpsgManifestGenerator(object):
     @staticmethod
     def __kind_to_id(kind: str) -> str:
         n_parts = [part.title() for part in kind.split(' ')]
-        return ''.join(n_parts)
+        return ''.join(n_parts).replace('Dynamic', '')  # skip Dynamic prefix
 
     def __create_lb_crs(self, code: str) -> str:
         item_id = ''
@@ -883,11 +892,11 @@ class EpsgManifestGenerator(object):
             data.concatenated_transformations = self.__extract_concatenated_transformations(
                 trf.get('CoordOperations'))
             data.method = self.__extract_trf_method(trf.get('TransformationMethod'))
-            t = 'Single'
+            t = 'Transformation'
             if data.concatenated_transformations is not None:
-                t = 'Concatenated'
+                t = 'ConcatenatedTransformation'
             data.coordinate_transformation_type = t
-            data.trf_id = self.ID_FMT.format(t, self.CODE_SPACE, code)
+            data.trf_id = self.ID_TRF_FMT.format(self.CODE_SPACE, code)
             rd = trf.get('RevisionDate')
             data.revision_date = datetime.datetime.fromisoformat(rd)
             data.source_crs = self.__extract_crs_from_dict(trf.get('SourceCrs'), CoordinateTransformation.SourceCRS())
@@ -915,8 +924,8 @@ class EpsgManifestGenerator(object):
                         result.append(t)
         return result
 
-    def __extract_crs(self,
-                      crs_in: Union[CoordinateReferenceSystem.CoordinateReferenceSystem, None],
+    @staticmethod
+    def __extract_crs(crs_in: Union[CoordinateReferenceSystem.CoordinateReferenceSystem, None],
                       target_type: Union[CoordinateReferenceSystem.BaseCRS,
                                          CoordinateTransformation.SourceCRS,
                                          CoordinateTransformation.TargetCRS],
