@@ -1,6 +1,6 @@
-[[_TOC_]]
-
 <a name="TOC"></a>
+
+[[_TOC_]]
 
 # M10 Changes
 
@@ -88,6 +88,8 @@ relationships were only described in `data.Description`.
 In total, only one record `Schlumberger:DOC` lacks relationships to UnitQuantity and PropertyType because the quantity
 is not (yet) supported and would require an augmentation of the UnitQuantity.1.0.0 manifest - which is not planned.
 
+[Back to TOC](#TOC)
+
 ### Additional Values LogCurveType
 
 Additional values have been added to support checkshots and time-depth curves represented as 
@@ -137,6 +139,8 @@ Unit property, which can be used to establish relationships.
        original property name as in the source.
     3. If no match was found, the family record is dropped.
 
+[Back to TOC](#TOC)
+
 ### Additional Values LogCurveFamily
 
 Additional values have been added to support checkshots and time-depth curves represented as 
@@ -170,6 +174,9 @@ Additional values have been added to support checkshots and time-depth curves re
 | `osdu:wks:reference-data--SeismicGatherType:1.0.0`      | The type of gathers represented in seismic pre-stack datasets.                                                     | OPEN              | 10                  | [SeismicGatherType.1.0.0.xlsx](../../Published/SeismicGatherType.1.0.0.xlsx)           | [SeismicGatherType.1.0.0.json](../../Manifests/reference-data/OPEN/SeismicGatherType.1.0.0.json)           |
 | `osdu:wks:reference-data--SeismicReceiverType:1.0.0`    | A catalog member defining a receiver type in seismic data acquisition.                                             | OPEN              | 6                   | [SeismicReceiverType.1.0.0.xlsx](../../Published/SeismicReceiverType.1.0.0.xlsx)       | [SeismicReceiverType.1.0.0.json](../../Manifests/reference-data/OPEN/SeismicReceiverType.1.0.0.json)       |
 | `osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0`  | The types of sorting orders for pre-stack seismic datasets. It describes the trace order of the persisted dataset. | OPEN              | 8                   | [SeismicTraceSortOrder.1.0.0.xlsx](../../Published/SeismicTraceSortOrder.1.0.0.xlsx)   | [SeismicTraceSortOrder.1.0.0.json](../../Manifests/reference-data/OPEN/SeismicTraceSortOrder.1.0.0.json)   |
+| Name      | Description                                                                                     | Code      |
+|-----------|-------------------------------------------------------------------------------------------------|-----------|
+| TimeDepth | This Main Family contains CheckshotOneWayTime, CheckshotTwoWayTime, OneWayTime, and TwoWayTime. | TimeDepth |
 
 [Back to TOC](#TOC)
 
@@ -218,5 +225,16 @@ M10 integrates the reference data support for well planning schemas. The followi
 | `osdu:wks:reference-data--TestType:1.0.0` | Well Barrier Element test types | FIXED | 19 | [TestType.1.0.0.xlsx](../../Published/TestType.1.0.0.xlsx) | [TestType.1.0.0.json](../../Manifests/reference-data/FIXED/TestType.1.0.0.json) |
 | `osdu:wks:reference-data--WellActivityPhaseType:1.0.0` | Key milestones in a well activity program, usually based on the major sections of the well or non well-related work | OPEN | 23 | [WellActivityPhaseType.1.0.0.xlsx](../../Published/WellActivityPhaseType.1.0.0.xlsx) | [WellActivityPhaseType.1.0.0.json](../../Manifests/reference-data/OPEN/WellActivityPhaseType.1.0.0.json) |
 | `osdu:wks:reference-data--WellActivityProgramType:1.0.0` | Type of well activity program. Can be "Primary" or "Contingency" | OPEN | 2 | [WellActivityProgramType.1.0.0.xlsx](../../Published/WellActivityProgramType.1.0.0.xlsx) | [WellActivityProgramType.1.0.0.json](../../Manifests/reference-data/OPEN/WellActivityProgramType.1.0.0.json) |
+
+[Back to TOC](#TOC)
+
+## Technical Assurance
+
+M10 adds a new reference value type `TechnicalAssuranceType`, which is referenced from `AbstractCommonResources`, a 
+schema fragment included by every OSDU entity type.
+
+| kind                                                    | Description                                                                                                                                                                                                                                                                                                                    | Number of Records | Governance<br>Model | Workbook                                                                               | Manifest                                                                                                    |
+|---------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|---------------------|----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
+| `osdu:wks:reference-data--TechnicalAssuranceType:1.0.0` | The reference value type describing a record's overall suitability and quality for consumption. Certified records should require additional consideration by applications before creating new versions. If this is not populated then one can assume the data has not been evaluated or its quality is unknown (=Unevaluated). | FIXED             | 5                   | [TechnicalAssuranceType.1.0.0.xlsx](../../Published/TechnicalAssuranceType.1.0.0.xlsx) | [TechnicalAssuranceType.1.0.0.json](../../Manifests/reference-data/FIXED/TechnicalAssuranceType.1.0.0.json) |
 
 [Back to TOC](#TOC)
