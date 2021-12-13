@@ -148,5 +148,5 @@ class Utility(object):
     @staticmethod
     def save_md(lines, path):
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding='utf-8') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(lines))
