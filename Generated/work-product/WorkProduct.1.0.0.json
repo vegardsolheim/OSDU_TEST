@@ -76,7 +76,7 @@
       "example": "some-user@some-company-cloud.com"
     },
     "ancestry": {
-      "description": "The links to data, which constitute the inputs.",
+      "description": "The links to data, which constitute the inputs, from which this record instance is derived.",
       "title": "Ancestry",
       "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
     },
@@ -166,7 +166,7 @@
             },
             "LineageAssertions": {
               "type": "array",
-              "description": "Defines relationships with other objects (any kind of Resource) upon which this work product depends.  The assertion is directed only from the asserting WP to ancestor objects, not children.  It should not be used to refer to files or artefacts within the WP -- the association within the WP is sufficient and Artefacts are actually children of the main WP file. They should be recorded in the Data.Artefacts[] array.",
+              "description": "Defines relationships with other objects (any kind of Resource) upon which this work product depends.  The assertion is directed only from the asserting WP to ancestor objects, not children.  It should not be used to refer to files or artefacts within the WP -- the association within the WP is sufficient and Artefacts are actually children of the main WP file. They should be recorded in the data.Artefacts[] array.",
               "items": {
                 "type": "object",
                 "title": "LineageAssertion",
