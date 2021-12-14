@@ -167,7 +167,6 @@ Additional values have been added to support checkshots and time-depth curves re
 
 [Back to TOC](#TOC)
 
-
 ## StandardsOrganisation
 
 Added a value for ICS for "International Commission on Stratigraphy" https://stratigraphy.org.
@@ -224,5 +223,16 @@ schema fragment included by every OSDU entity type.
 | kind                                                    | Description                                                                                                                                                                                                                                                                                                                    | Number of Records | Governance<br>Model | Workbook                                                                               | Manifest                                                                                                    |
 |---------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|---------------------|----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
 | `osdu:wks:reference-data--TechnicalAssuranceType:1.0.0` | The reference value type describing a record's overall suitability and quality for consumption. Certified records should require additional consideration by applications before creating new versions. If this is not populated then one can assume the data has not been evaluated or its quality is unknown (=Unevaluated). | FIXED             | 5                   | [TechnicalAssuranceType.1.0.0.xlsx](../../Published/TechnicalAssuranceType.1.0.0.xlsx) | [TechnicalAssuranceType.1.0.0.json](../../Manifests/reference-data/FIXED/TechnicalAssuranceType.1.0.0.json) |
+
+[Back to TOC](#TOC)
+
+## GeoReferencedImageType
+
+A new reference value type was added to characterize geo-referenced images.
+
+
+| kind | Description | Number of Records | Governance<br>Model | Workbook | Manifest |
+|---|---|---|---|---|---|
+| `osdu:wks:reference-data--GeoReferencedImageType:1.0.0` | The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain. | 4 | FIXED | [GeoReferencedImageType.1.0.0.xlsx](../../Published/GeoReferencedImageType.1.0.0.xlsx) | [GeoReferencedImageType.1.0.0.json](../../Manifests/reference-data/FIXED/GeoReferencedImageType.1.0.0.json) |
 
 [Back to TOC](#TOC)
