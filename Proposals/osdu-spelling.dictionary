@@ -92,6 +92,7 @@ ebcdic
 ecd
 ed50
 elev
+ellipsoids
 endian
 endianness
 energistics
@@ -106,6 +107,8 @@ fiber
 finalization
 flowrate
 freetext
+fs
+ft
 g
 geochronologic
 geochronological
@@ -114,6 +117,7 @@ geodetic
 geoid
 geojson
 geosteering
+gr
 grav
 greencyn
 grouptype
@@ -135,6 +139,7 @@ incompliant
 increment
 infos
 inline
+inlined
 inlines
 int32
 interdependencies
@@ -148,6 +153,7 @@ j
 jackup
 jaxis
 jcgm
+jgw
 jobpro
 jobset
 json
@@ -196,6 +202,7 @@ nmo
 nondisclosure
 northing
 noscale
+ogc
 optionally
 orthorhombic
 osdu
@@ -212,6 +219,7 @@ pdf
 persistable
 petrophysical
 petrophysicist
+pgw
 ph
 phv
 picklist
@@ -219,6 +227,7 @@ pk
 placeholder
 plugback
 pm
+png
 polyline
 poststack
 pp
@@ -274,6 +283,7 @@ spacings
 specialisations
 specializations
 spline
+srd
 srn
 ss
 st
@@ -290,7 +300,9 @@ tabular
 td
 templated
 tfm
+tfw
 thr
+tif
 timestamp
 tl
 topdrive
@@ -335,6 +347,7 @@ volcanics
 vp
 vs
 vti
+w
 watergun
 wats
 wavelet

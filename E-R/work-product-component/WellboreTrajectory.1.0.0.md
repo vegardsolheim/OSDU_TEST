@@ -180,8 +180,11 @@ Work Product Component describing an individual instance of a wellbore trajector
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | WellboreTVDTrajectoryID | one |  |
+| Referred to by | [AbstractReferenceLevel.1.0.0](../abstract/AbstractReferenceLevel.1.0.0.md) | WellboreTVDTrajectoryID | one |  |
 | Referred to by | [CasingDesign.1.0.0](../master-data/CasingDesign.1.0.0.md) | TrajectoryID | one |  |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PPFGDataset.1.0.0](PPFGDataset.1.0.0.md) | ReferenceWellTrajectoryID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedLithology.1.0.0](PlannedLithology.1.0.0.md) | GeologyIntervals[].ReferenceWellboreTrajectoryID | many (as array) |  |

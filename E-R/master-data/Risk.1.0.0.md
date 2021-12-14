@@ -181,6 +181,8 @@ Possible risk potentially encountered during the run of a drilling program or a 
 |-----|-----|-----|-----|-----|
 | Referred to by | [ActivityPlan.1.0.0](ActivityPlan.1.0.0.md) | WellPlanningActivities[].RiskIDs[] | many (as array) |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | RiskIDs[] | many (as array) |  |
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].RiskIDs[] | many (as array) |  |

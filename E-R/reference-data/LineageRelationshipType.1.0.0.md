@@ -105,7 +105,9 @@ Used by LineageAssertion to describe the nature of the line of descent of a work
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md) | LineageAssertions[].LineageRelationshipType | many (as array) |  |
+| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | LineageAssertions[].LineageRelationshipType | many (as array) |  |
+| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | LineageAssertions[].LineageRelationshipType | many (as array) |  |
  
