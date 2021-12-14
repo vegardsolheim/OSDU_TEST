@@ -2226,7 +2226,7 @@
                 "title": "Operating Time Bit",
                 "description": "Operating time spent by bit for run.\n\nBUSINESS RULE: When reporting an actual as opposed to design, this is required.",
                 "format": "date-time",
-                "x-osdu-frame-of-reference": "DateTime",
+                "x-osdu-frame-of-reference": "UOM:time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2298,7 +2298,7 @@
                 "type": "number",
                 "title": "Average Torque On Bottom",
                 "description": "Average Torque: on bottom.",
-                "x-osdu-frame-of-reference": "UOM:momentOfForce",
+                "x-osdu-frame-of-reference": "UOM:moment of force",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2307,7 +2307,7 @@
                 "type": "number",
                 "title": "Maximum Torque On Bottom",
                 "description": "Maximum torque: on bottom.",
-                "x-osdu-frame-of-reference": "UOM:momentOfForce",
+                "x-osdu-frame-of-reference": "UOM:moment of force",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2316,7 +2316,7 @@
                 "type": "number",
                 "title": "Minimum Torque On Bottom",
                 "description": "Minimum torque: on bottom.",
-                "x-osdu-frame-of-reference": "UOM:momentOfForce",
+                "x-osdu-frame-of-reference": "UOM:moment of force",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2325,7 +2325,7 @@
                 "type": "number",
                 "title": "Average Torque Off Bottom",
                 "description": "Average torque: off bottom.",
-                "x-osdu-frame-of-reference": "UOM:momentOfForce",
+                "x-osdu-frame-of-reference": "UOM:moment of force",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2334,7 +2334,7 @@
                 "type": "number",
                 "title": "Average Torque Downhole",
                 "description": "Average torque: downhole.",
-                "x-osdu-frame-of-reference": "UOM:momentOfForce",
+                "x-osdu-frame-of-reference": "UOM:moment of force",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2361,7 +2361,7 @@
                 "type": "number",
                 "title": "Weight Mud",
                 "description": "Drilling fluid density.",
-                "x-osdu-frame-of-reference": "UOM:massPerVolume",
+                "x-osdu-frame-of-reference": "UOM:mass per volume",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2370,7 +2370,7 @@
                 "type": "number",
                 "title": "Average Flowrate Pump",
                 "description": "Average mud pump flow rate.",
-                "x-osdu-frame-of-reference": "UOM:volumePerTime",
+                "x-osdu-frame-of-reference": "UOM:volume per time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2379,7 +2379,7 @@
                 "type": "number",
                 "title": "Maximum Flowrate Pump",
                 "description": "Maximum mud pump flow rate.",
-                "x-osdu-frame-of-reference": "UOM:volumePerTime",
+                "x-osdu-frame-of-reference": "UOM:volume per time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2388,7 +2388,7 @@
                 "type": "number",
                 "title": "Minimum Flowrate Pump",
                 "description": "Minimum mud pump flow rate.",
-                "x-osdu-frame-of-reference": "UOM:volumePerTime",
+                "x-osdu-frame-of-reference": "UOM:volume per time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2397,7 +2397,7 @@
                 "type": "number",
                 "title": "Average Velocity Nozzle",
                 "description": "Bit nozzle average velocity.",
-                "x-osdu-frame-of-reference": "UOM:lengthPerTime",
+                "x-osdu-frame-of-reference": "UOM:length per time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2523,7 +2523,7 @@
                 "type": "number",
                 "title": "Rpm Average",
                 "description": "Average surface turn rate (commonly in rpm) through Interval.",
-                "x-osdu-frame-of-reference": "UOM:angularVelocity",
+                "x-osdu-frame-of-reference": "UOM:angular velocity",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2532,7 +2532,7 @@
                 "type": "number",
                 "title": "Rpm Max",
                 "description": "Maximum turn rate (commonly in rpm).",
-                "x-osdu-frame-of-reference": "UOM:angularVelocity",
+                "x-osdu-frame-of-reference": "UOM:angular velocity",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2541,7 +2541,7 @@
                 "type": "number",
                 "title": "Rpm Min",
                 "description": "Minimum turn rate (commonly in rpm).",
-                "x-osdu-frame-of-reference": "UOM:angularVelocity",
+                "x-osdu-frame-of-reference": "UOM:angular velocity",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2550,7 +2550,7 @@
                 "type": "number",
                 "title": "Rpm Average Downhole",
                 "description": "Average turn rate (commonly in rpm) downhole.",
-                "x-osdu-frame-of-reference": "UOM:angularVelocity",
+                "x-osdu-frame-of-reference": "UOM:angular velocity",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2559,7 +2559,7 @@
                 "type": "number",
                 "title": "Rop Average",
                 "description": "Average rate of penetration through Interval.",
-                "x-osdu-frame-of-reference": "UOM:angularVelocity",
+                "x-osdu-frame-of-reference": "UOM:angular velocity",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2568,7 +2568,7 @@
                 "type": "number",
                 "title": "Rop Max",
                 "description": "Maximum rate of penetration through Interval.",
-                "x-osdu-frame-of-reference": "UOM:angularVelocity",
+                "x-osdu-frame-of-reference": "UOM:angular velocity",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2577,7 +2577,7 @@
                 "type": "number",
                 "title": "Rop Min",
                 "description": "Minimum rate of penetration through Interval.",
-                "x-osdu-frame-of-reference": "UOM:angularVelocity",
+                "x-osdu-frame-of-reference": "UOM:angular velocity",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2622,7 +2622,7 @@
                 "type": "number",
                 "title": "Azimuth Top",
                 "description": "Azimuth at start measured depth.",
-                "x-osdu-frame-of-reference": "UOM:planeAngle",
+                "x-osdu-frame-of-reference": "UOM:plane angle",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2631,7 +2631,7 @@
                 "type": "number",
                 "title": "Azimuth Bottom",
                 "description": "Azimuth at stop measured depth.",
-                "x-osdu-frame-of-reference": "UOM:planeAngle",
+                "x-osdu-frame-of-reference": "UOM:plane angle",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2640,7 +2640,7 @@
                 "type": "number",
                 "title": "Inclination Start",
                 "description": "Inclination at start measured depth.",
-                "x-osdu-frame-of-reference": "UOM:planeAngle",
+                "x-osdu-frame-of-reference": "UOM:plane angle",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2649,7 +2649,7 @@
                 "type": "number",
                 "title": "Inclination Max",
                 "description": "Maximum inclination.",
-                "x-osdu-frame-of-reference": "UOM:planeAngle",
+                "x-osdu-frame-of-reference": "UOM:plane angle",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2658,7 +2658,7 @@
                 "type": "number",
                 "title": "Inclination Min",
                 "description": "Minimum inclination.",
-                "x-osdu-frame-of-reference": "UOM:planeAngle",
+                "x-osdu-frame-of-reference": "UOM:plane angle",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2667,7 +2667,7 @@
                 "type": "number",
                 "title": "Inclination Stop",
                 "description": "Inclination at stop measured depth.",
-                "x-osdu-frame-of-reference": "UOM:planeAngle",
+                "x-osdu-frame-of-reference": "UOM:plane angle",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -2693,7 +2693,7 @@
                 "type": "number",
                 "title": "Minimum Bit Flowrate",
                 "description": "The minimum flowrate at the bit during the run",
-                "x-osdu-frame-of-reference": "UOM:volumePerTime",
+                "x-osdu-frame-of-reference": "UOM:volume per time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"

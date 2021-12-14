@@ -166,7 +166,6 @@
                     "title": "Date Time",
                     "description": "The time when fluid readings were recorded.",
                     "format": "date-time",
-                    "x-osdu-frame-of-reference": "DateTime",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -229,7 +228,7 @@
                     "type": "number",
                     "title": "Temperature Flow Line",
                     "description": "Flow line temperature measurement where the fluid reading was recorded.",
-                    "x-osdu-frame-of-reference": "UOM:temperature",
+                    "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -271,7 +270,7 @@
                     "type": "number",
                     "title": "Temperature Viscosity",
                     "description": "Funnel viscosity temperature.",
-                    "x-osdu-frame-of-reference": "UOM:temperature",
+                    "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -368,7 +367,7 @@
                     "type": "number",
                     "title": "Filtrate Temperature Hthp",
                     "description": "High temperature high pressure (HTHP) temperature.",
-                    "x-osdu-frame-of-reference": "UOM:temperature",
+                    "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -537,7 +536,7 @@
                     "type": "number",
                     "title": "Mud Temp Ph",
                     "description": "Mud pH measurement temperature.",
-                    "x-osdu-frame-of-reference": "UOM:temperature",
+                    "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -654,7 +653,7 @@
                     "type": "number",
                     "title": "Elect Stab",
                     "description": "Measurement of the emulsion stability and oil-wetting capability in oil-based muds.",
-                    "x-osdu-frame-of-reference": "UOM:electrical potential",
+                    "x-osdu-frame-of-reference": "UOM:electric potential difference",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -849,7 +848,7 @@
                     "type": "number",
                     "title": "Tct",
                     "description": "True crystallization temperature.",
-                    "x-osdu-frame-of-reference": "UOM:temperature",
+                    "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -932,7 +931,7 @@
                           "type": "number",
                           "title": "Temperature Rheometer",
                           "description": "The temperature at which the rheometer values were measured",
-                          "x-osdu-frame-of-reference": "UOM:temperature",
+                          "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
                           "x-osdu-attribution-authority": "The Open Group",
                           "x-osdu-attribution-publication": "The OSDU Data Platform",
                           "x-osdu-attribution-revision": "evergreen"
@@ -971,7 +970,7 @@
                                 "type": "number",
                                 "title": "Viscosity",
                                 "description": "The raw reading from a rheometer. This could be, but is not necessarily, a viscosity.",
-                                "x-osdu-frame-of-reference": "UOM:viscosity",
+                                "x-osdu-frame-of-reference": "UOM:dynamic viscosity",
                                 "x-osdu-attribution-authority": "The Open Group",
                                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                                 "x-osdu-attribution-revision": "evergreen"
