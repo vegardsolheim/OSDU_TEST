@@ -660,6 +660,11 @@
     "FileName": "Manifests/reference-data/OPEN/TargetType.1.0.0.json"
   },
   {
+    "kind": "reference-data--TechnicalAssuranceType:1.0.0",
+    "Key": "TechnicalAssuranceType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/TechnicalAssuranceType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--TectonicSettingType:1.0.0",
     "Key": "TectonicSettingType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/TectonicSettingType.1.0.0.json"
