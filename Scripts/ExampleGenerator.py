@@ -88,7 +88,7 @@ class ExampleGenerator(object):
     @staticmethod
     def __strip_last_property(key):
         parts = key.split('.')
-        return '.'.join(parts[0:len(parts) - 1])
+        return '.'.join(parts[:len(parts) - 1])
 
     @staticmethod
     def __keep_last_property(key):

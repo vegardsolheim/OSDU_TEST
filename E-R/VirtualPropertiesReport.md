@@ -16,6 +16,11 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.Generic:1.0.0](dataset/File.Generic.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.GeoJSON:1.0.0](dataset/File.GeoJSON.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.Image.JPEG:1.0.0](dataset/File.Image.JPEG.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.Image.PNG:1.0.0](dataset/File.Image.PNG.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.Image.TIFF:1.0.0](dataset/File.Image.TIFF.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.Image.WorldFile:1.0.0](dataset/File.Image.WorldFile.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0](dataset/File.OGC.GeoTIFF.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.WITSML:1.0.0](dataset/File.WITSML.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0](dataset/FileCollection.Esri.Shape.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -45,6 +50,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--PlannedCementJob:1.0.0](master-data/PlannedCementJob.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Play:1.0.0](master-data/Play.1.0.0.md) |  data.SpatialLocation | data.PlayName | |
 |&rarr; [osdu:wks:master-data--Prospect:1.0.0](master-data/Prospect.1.0.0.md) |  data.SpatialLocation | data.ProspectName | |
+|&rarr; [osdu:wks:master-data--ReferenceLevel:1.0.0](master-data/ReferenceLevel.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Rig:1.0.0](master-data/Rig.1.0.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--RigUtilization:1.0.0](master-data/RigUtilization.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--Risk:1.0.0](master-data/Risk.1.0.0.md) |  data.SpatialLocation | data.Name | |
@@ -110,6 +116,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--FluidType:1.0.0](reference-data/FluidType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--FormationPressureTestType:1.0.0](reference-data/FormationPressureTestType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0](reference-data/GeoPoliticalEntityType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--GeoReferencedImageType:1.0.0](reference-data/GeoReferencedImageType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--GeologicalFormation:1.0.0](reference-data/GeologicalFormation.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--HeaderKeyName:1.0.0](reference-data/HeaderKeyName.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--InterpolationMethod:1.0.0](reference-data/InterpolationMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -243,6 +250,8 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](work-product-component/DataQuality.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--Document:1.0.0](work-product-component/Document.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--FaultSystem:1.0.0](work-product-component/FaultSystem.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [osdu:wks:work-product-component--GenericImage:1.0.0](work-product-component/GenericImage.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [osdu:wks:work-product-component--GeoReferencedImage:1.0.0](work-product-component/GeoReferencedImage.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint<br>3: data.EmbeddedBinGrid.ABCDBinGridSpatialLocation | data.Name | Spatial priority as per schema<br>Spatial priority as per schema<br>Not in list|
 |&rarr; [osdu:wks:work-product-component--NotionalSeismicLine:1.0.0](work-product-component/NotionalSeismicLine.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--PPFGDataset:1.0.0](work-product-component/PPFGDataset.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--PersistedCollection:1.0.0](work-product-component/PersistedCollection.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|

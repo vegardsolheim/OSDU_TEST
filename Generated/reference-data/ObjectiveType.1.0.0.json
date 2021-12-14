@@ -76,7 +76,7 @@
       "example": "some-user@some-company-cloud.com"
     },
     "ancestry": {
-      "description": "The links to data, which constitute the inputs.",
+      "description": "The links to data, which constitute the inputs, from which this record instance is derived.",
       "title": "Ancestry",
       "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
     },

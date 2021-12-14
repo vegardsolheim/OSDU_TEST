@@ -76,6 +76,7 @@ Properties shared with all master-data schema instances.
 | Included by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | allOf | one |  |
 | Included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | allOf | one |  |
 | Included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | allOf | one |  |
+| Included by | [ReferenceLevel.1.0.0](../master-data/ReferenceLevel.1.0.0.md) | allOf | one |  |
 | Included by | [Rig.1.0.0](../master-data/Rig.1.0.0.md) | allOf | one |  |
 | Included by | [RigUtilization.1.0.0](../master-data/RigUtilization.1.0.0.md) | allOf | one |  |
 | Included by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | allOf | one |  |
