@@ -109,34 +109,45 @@
     },
     {
       "kind": "Unit",
-      "name": "Euc",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
+      "name": "N.m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"N.m\",\"baseMeasurement\":{\"ancestry\":\"L2M/T2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:N.m:",
       "propertyNames": [
         "DrillingParams[].AverageTorqueOnBottom",
         "DrillingParams[].MaximumTorqueOnBottom",
         "DrillingParams[].MinimumTorqueOnBottom",
         "DrillingParams[].AverageTorqueOffBottom",
-        "DrillingParams[].AverageTorqueDownhole",
-        "DrillingParams[].WeightMud",
+        "DrillingParams[].AverageTorqueDownhole"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "kg/m3",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg/m3\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fm3:",
+      "propertyNames": [
+        "DrillingParams[].WeightMud"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m3/s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/s\",\"baseMeasurement\":{\"ancestry\":\"L3/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+      "propertyNames": [
         "DrillingParams[].AverageFlowratePump",
         "DrillingParams[].MaximumFlowratePump",
         "DrillingParams[].MinimumFlowratePump",
-        "DrillingParams[].AverageVelocityBitNozzle",
-        "DrillingParams[].AverageRpm",
-        "DrillingParams[].MaximumRpm",
-        "DrillingParams[].MinimumRpm",
-        "DrillingParams[].AverageRpmDownhole",
-        "DrillingParams[].AverageROP",
-        "DrillingParams[].MaximumROP",
-        "DrillingParams[].MinimumROP",
-        "DrillingParams[].AzimuthTop",
-        "DrillingParams[].AzimuthBottom",
-        "DrillingParams[].InclinationStart",
-        "DrillingParams[].MaximumInclination",
-        "DrillingParams[].MinimumInclination",
-        "DrillingParams[].InclinationStop",
         "DrillingParams[].MinimumBitFlowrate"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m/s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+      "propertyNames": [
+        "DrillingParams[].AverageVelocityBitNozzle"
       ]
     },
     {
@@ -170,6 +181,35 @@
         "DrillingParams[].TimeDrillingSliding",
         "DrillingParams[].TimeCirculating",
         "DrillingParams[].TimeReaming"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "rad/s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad/s\",\"baseMeasurement\":{\"ancestry\":\"A/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+      "propertyNames": [
+        "DrillingParams[].AverageRpm",
+        "DrillingParams[].MaximumRpm",
+        "DrillingParams[].MinimumRpm",
+        "DrillingParams[].AverageRpmDownhole",
+        "DrillingParams[].AverageROP",
+        "DrillingParams[].MaximumROP",
+        "DrillingParams[].MinimumROP"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "rad",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad:",
+      "propertyNames": [
+        "DrillingParams[].AzimuthTop",
+        "DrillingParams[].AzimuthBottom",
+        "DrillingParams[].InclinationStart",
+        "DrillingParams[].MaximumInclination",
+        "DrillingParams[].MinimumInclination",
+        "DrillingParams[].InclinationStop"
       ]
     }
   ],
