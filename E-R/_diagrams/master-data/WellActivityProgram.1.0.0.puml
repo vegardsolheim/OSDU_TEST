@@ -261,6 +261,10 @@ class "WellActivityProgram" <<master-data>>
    "TubularAssembly" --> "1" "TubularAssembly" : "ParentAssemblyID"
    class "StringClass" <<reference-data>>
    "TubularAssembly" --> "1" "StringClass" : "StringClassID"
+   class "HoleSection" <<master-data>>
+   "BHARun" --> "1" "HoleSection" : "HoleSectionID"
+   "HoleSection" *-- "1" "AbstractMaster" : "allOf"
+   "HoleSection" --> "1" "Wellbore" : "WellboreID"
    class "BhaStatus" <<reference-data>>
    "BHARun" --> "1" "BhaStatus" : "StatusBhaID"
    "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumTorqueOnBottom.Point[].ValueUnitID"
@@ -337,10 +341,7 @@ class "WellActivityProgram" <<master-data>>
    "PlannedLithology" --> "*" "ChronoStratigraphy" : "GeologyIntervals[].ChronostratigraphicIDs[]"
    "ChronoStratigraphy" --> "*" "ChronoStratigraphy" : "ParentIDs[]"
    "PlannedLithology" --> "*" "WellboreTrajectory" : "GeologyIntervals[].ReferenceWellboreTrajectoryID"
-   class "HoleSection" <<master-data>>
    "WellPlanningWellbore" --> "1" "HoleSection" : "HoleSectionID"
-   "HoleSection" *-- "1" "AbstractMaster" : "allOf"
-   "HoleSection" --> "1" "Wellbore" : "WellboreID"
    class "PPFGDataset" <<work-product-component>>
    "WellPlanningWellbore" --> "1" "PPFGDataset" : "PPFGDatasetID"
    "PPFGDataset" *-- "1" "AbstractWPCGroupType" : "allOf"
