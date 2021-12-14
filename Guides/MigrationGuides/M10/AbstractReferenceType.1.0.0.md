@@ -137,6 +137,12 @@ In order to become effective, the records including the `AbstractReferenceType` 
 | Included by | [WellboreTrajectoryType.1.0.0](../../../E-R/reference-data/WellboreTrajectoryType.1.0.0.md) | allOf | one |  |
 | Included by | [WordFormatType.1.0.0](../../../E-R/reference-data/WordFormatType.1.0.0.md) | allOf | one |  |
 
+## Adjust Queries
+
+Search queries will have to be adapted from flattened 
+([see tutorial](https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#flattened-query)) 
+to nested syntax ([see tutorial](https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#nested-query)).
+
 # Links
 
 * [Back to Milestone](README.md)
