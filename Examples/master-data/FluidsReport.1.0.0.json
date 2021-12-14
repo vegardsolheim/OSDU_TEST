@@ -96,18 +96,16 @@
     },
     {
       "kind": "Unit",
-      "name": "Euc",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
+      "name": "K",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"K\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:K:",
       "propertyNames": [
         "Fluid[].TemperatureFlowLine",
         "Fluid[].TemperatureViscosity",
         "Fluid[].FiltrateTemperatureHthp",
         "Fluid[].MudTempPh",
-        "Fluid[].ElectStab",
         "Fluid[].Tct",
-        "Fluid[].Rheometer[].TemperatureRheometer",
-        "Fluid[].Rheometer[].RheometerViscosities[].Viscosity"
+        "Fluid[].Rheometer[].TemperatureRheometer"
       ]
     },
     {
@@ -125,7 +123,8 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Pa.s\",\"baseMeasurement\":{\"ancestry\":\"M/LT\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Pa.s:",
       "propertyNames": [
-        "Fluid[].PlasticViscosity"
+        "Fluid[].PlasticViscosity",
+        "Fluid[].Rheometer[].RheometerViscosities[].Viscosity"
       ]
     },
     {
@@ -163,6 +162,15 @@
         "Fluid[].SolCorPc",
         "Fluid[].SaltPc",
         "Fluid[].SodiumChloridePc"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "V",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"V\",\"baseMeasurement\":{\"ancestry\":\"L2M/IT3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:V:",
+      "propertyNames": [
+        "Fluid[].ElectStab"
       ]
     },
     {
