@@ -350,7 +350,36 @@
     "StartDateTime": "2020-02-13T09:13:15.55Z",
     "EndDateTime": "2020-02-13T09:13:15.55Z",
     "BitRecord": [
-      {}
+      {
+        "numBit": "Example Identifier",
+        "diameterBit": 12345.6,
+        "diameterPassThrough": 12345.6,
+        "diameterPilot": 12345.6,
+        "manufacturer": "Example Manufacturer",
+        "typeBit": "namespace:reference-data--BitType:SomeUniqueBitTypeID:",
+        "cost": 12345.6,
+        "costCurrency": "Example Cost Currency",
+        "mfgCode": "Example Manufacturer Code",
+        "IADCCode": "Example IADC code",
+        "initialConditionInner": 12345.6,
+        "initialConditionOuter": 12345.6,
+        "initialConditionDull": "namespace:reference-data--BitDullCode:SomeUniqueBitDullCodeID:",
+        "initialConditionLocation": "Example Initial Condition Location",
+        "initialConditionBearing": "Example Initial Condition Bearing",
+        "initialConditionGauge": "Example Initial Condition Gauge",
+        "initialConditionOther": "Example Initial Condition Other",
+        "initialConditionReason": "namespace:reference-data--BitReasonPulled:SomeUniqueBitReasonPulledID:",
+        "finalConditionInner": 12345.6,
+        "finalConditionOuter": 12345.6,
+        "finalConditionDull": "namespace:reference-data--BitDullCode:SomeUniqueBitDullCodeID:",
+        "finalConditionLocation": "Example Final Condition Location",
+        "finalConditionBearing": "Example Final Condition Bearing",
+        "finalConditionGauge": "Example Final Condition Gauge",
+        "finalConditionOther": "Example Final Condition Other",
+        "finalConditionReason": "namespace:reference-data--BitReasonPulled:SomeUniqueBitReasonPulledID:",
+        "driveType": "Example Drive Type",
+        "bitClass": "Example Bit Class"
+      }
     ],
     "DrillActivity": [
       {
