@@ -35,8 +35,8 @@ The IADC list of reasons why a bit might have been pulled
 |createUser| |string|optional|Resource Object Creation User Reference|The user reference, which created the first version of this resource object. Set by the System.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|some-user@some-company-cloud.com|
 |modifyTime| |string|optional|Resource Object Version Creation DateTime|Timestamp of the time at which this version of the OSDU resource object was created. Set by the System. The value is a combined date-time string in ISO-8601 given in UTC.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2020-12-16T11:52:24.477Z|
 |modifyUser| |string|optional|Resource Object Version Creation User Reference|The user reference, which created this version of this resource object. Set by the System.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|some-user@some-company-cloud.com|
-|_ancestry_|_[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)_|_object_|_optional_|_Parent List_|_The links to data, which constitute the inputs. Fragment Description: A list of entity IDs in the data ecosystem, which act as legal parents to the current entity. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|ancestry.parents[]|[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)|string|optional|Parents|An array of none, one or many entity references in the data ecosystem, which identify the source of data in the legal sense. In contract to other relationships, the source record version is required. Example: the 'parents' will be queried when e.g. the subscription of source data services is terminated; access to the derivatives is also terminated.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
+|_ancestry_|_[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)_|_object_|_optional_|_Parent List_|_The links to data, which constitute the inputs, from which this record instance is derived. Fragment Description: A list of entity id:version references to record instances recorded in the data platform, from which the current record is derived and from which the legal tags must be derived. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|ancestry.parents[]|[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)|string|optional|Parents|An array of none, one or many entity references of 'direct parents' in the data platform, which mark the current record as a derivative. In contrast to other relationships, the source record version is required. During record creation or update the ancestry.parents[] relationships are used to collect the legal tags from the sources and aggregate them in the legal.legaltags[] array. As a consequence, should e.g., one or more of the legal tags of the source data expire, the access to the derivatives is also terminated. For details, see ComplianceService tutorial, 'Creating derivative Records'.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
 |_meta[]_|_[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_Frame of Reference Meta Data Item_|_The Frame of Reference meta data section linking the named properties to self-contained definitions. Fragment Description: A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -92,10 +92,46 @@ The IADC list of reasons why a bit might have been pulled
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for BitReasonPulled.1.0.0
+
+* Status: Authoring
+* Governance: FIXED
+* The table below shows all 19 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--BitReasonPulled:`|Code|Name|Description|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|
+|BHA|BHA|BHA|Change Bottom Hole Assembly|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|CM|CM|CM|Condition Mud|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|CP|CP|CP|Core Point|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|DMF|DMF|DMF|Downhole Motor Failure|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|DP|DP|DP|Drill Plug|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|DST|DST|DST|Drill Stem Test|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|DTF|DTF|DTF|Downhole Tool Failure|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|FM|FM|FM|Formation Change|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|HP|HP|HP|Hole Problems|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|HR|HR|HR|Hours on Bit|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|LOG|LOG|LOG|Run Logs|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|PP|PP|PP|Pump Pressure|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|PR|PR|PR|Penetration Rate|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|RIG|RIG|RIG|Rig Repairs|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|TD|TD|TD|Total Depth/Casing Depth|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|TQ|TQ|TQ|Torque|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|TW|TW|TW|Twist Off|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|WC|WC|WC|Weather Conditions|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # BitReasonPulled.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | BitRecord[].initialConditionReason | many (as array) |  |
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | BitRecord[].finalConditionReason | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
