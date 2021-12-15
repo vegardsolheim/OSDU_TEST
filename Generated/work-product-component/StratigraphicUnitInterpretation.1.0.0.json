@@ -132,9 +132,9 @@
                 }
               ]
             },
-            "StratigraphicUnitTypeID": {
+            "StratigraphicRoleTypeID": {
               "type": "string",
-              "title": "Stratigraphic Unit Type ID",
+              "title": "Stratigraphic Role Type ID",
               "description": "The reference to the stratigraphic unit type (Energistics RESQML StratigraphicUnitKind) for this StratigraphicUnitInterpretation.",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-StratigraphicUnitType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
@@ -155,6 +155,16 @@
               "title": "MaximumThickness",
               "description": "The maximum thickness of the StratigraphicUnitInterpretation.",
               "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "ColumnStratigraphicHorizonTopID": {
+              "type": "object",
+              "title": "ColumnStratigraphicHorizonTopID",
+              "description": "Top Stratigraphic Horizon bounding the stratigraphic unit in a context of a reference stratigraphic column (Denormalized information) and not in an context of a model which can have several interpretations. Expecting one single horizon."
+            },
+            "ColumnStratigraphicHorizonBaseID": {
+              "type": "object",
+              "title": "ColumnStratigraphicHorizonBaseID",
+              "description": "Base Stratigraphic Horizon bounding the stratigraphic unit  in a context of a stratigraphic column (Denormalized information) and not in an context of a model which can have several interpretations. Expecting one single horizon."
             }
           },
           "title": "IndividualProperties"

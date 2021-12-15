@@ -899,7 +899,7 @@
       },
       {
         "cardinality": "1",
-        "name": "StratigraphicOrganizationInterpretationID",
+        "name": "StratigraphicColumnRankInterpretationID",
         "targetEntity": "AnyObject",
         "targetGroup": "work-product-component",
         "type": "relation"
@@ -8164,6 +8164,104 @@
       }
     ]
   },
+  "StratigraphicColumn.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
+    ],
+    "entity_name": "StratigraphicColumn",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--StratigraphicColumn:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "StratigraphicColumnRankInterpretation.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractInterpretation.1.0.0"
+    ],
+    "entity_name": "StratigraphicColumnRankInterpretation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicRoleType",
+        "targetEntity": "StratigraphicRoleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicColumnRankUnitType",
+        "targetEntity": "StratigraphicColumnRankUnitType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "StratigraphicUnitInterpretationSet[]",
+        "targetEntity": "StratigraphicUnitInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SequenceStratigraphicSchemaType",
+        "targetEntity": "SequenceStratigraphicSchemaType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "StratigraphicColumnRankUnitType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -8278,7 +8376,7 @@
       },
       {
         "cardinality": "1",
-        "name": "StratigraphicUnitTypeID",
+        "name": "StratigraphicRoleTypeID",
         "targetEntity": "StratigraphicUnitType",
         "targetGroup": "reference-data",
         "type": "relation"

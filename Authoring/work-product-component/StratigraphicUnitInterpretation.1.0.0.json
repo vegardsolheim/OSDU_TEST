@@ -39,9 +39,9 @@
           "description": "The reference to the deposition geometry type (Energistics RESQML DepositionMode) of this StratigraphicUnitInterpretation. RESQML BUSINESS RULE: The deposition mode for a geological unit MUST be consistent with the boundary relations of a genetic boundary. If it is not, then the boundary relation declaration is retained.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DepositionGeometryType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "StratigraphicUnitTypeID": {
+        "StratigraphicRoleTypeID": {
           "type": "string",
-          "title": "Stratigraphic Unit Type ID",
+          "title": "Stratigraphic Role Type ID",
           "description": "The reference to the stratigraphic unit type (Energistics RESQML StratigraphicUnitKind) for this StratigraphicUnitInterpretation.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-StratigraphicUnitType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
@@ -56,6 +56,16 @@
           "title": "MaximumThickness",
           "description": "The maximum thickness of the StratigraphicUnitInterpretation.",
           "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "ColumnStratigraphicHorizonTopID": {
+          "type": "object",
+          "title": "ColumnStratigraphicHorizonTopID",
+          "description": "Top Stratigraphic Horizon bounding the stratigraphic unit in a context of a reference stratigraphic column (Denormalized information) and not in an context of a model which can have several interpretations. Expecting one single horizon."
+        },
+        "ColumnStratigraphicHorizonBaseID": {
+          "type": "object",
+          "title": "ColumnStratigraphicHorizonBaseID",
+          "description": "Base Stratigraphic Horizon bounding the stratigraphic unit  in a context of a stratigraphic column (Denormalized information) and not in an context of a model which can have several interpretations. Expecting one single horizon."
         }
       }
     }

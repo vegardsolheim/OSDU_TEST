@@ -5,7 +5,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:AbstractGridRepresentation:1.0.0",
   "title": "AbstractGridRepresentation",
-  "description": "The group of elements which all different kind of grids contain",
+  "description": "The group of elements contained by all different kind of grids",
   "type": "object",
   "allOf": [
     {
@@ -94,10 +94,10 @@
                 }
               }
             },
-            "StratigraphicOrganizationInterpretationID": {
+            "StratigraphicColumnRankInterpretationID": {
               "type": "string",
               "title": "StratigraphicOrganizationInterpretationID",
-              "description": "Reference to the stratigraphic organization interpretation (generally a Stratigraphic Column Rank but can also be a StratigraphicOccurrenceInterpretation) which this grid is derived from.",
+              "description": "Reference to the stratigraphic column rank interpretation which this grid is derived from.",
               "format": "uri-reference",
               "example": "namespace:work-product-component--StratigraphicColumnRankInterpretation:85348741-3433-406B-9189-22B298C3E2D2:",
               "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$",
@@ -110,7 +110,7 @@
           },
           "required": [
             "StratigraphicUnitsIndices",
-            "StratigraphicOrganizationInterpretationID"
+            "StratigraphicColumnRankInterpretationID"
           ]
         },
         "RockFluidOrganizationInterpretationIDS": {
