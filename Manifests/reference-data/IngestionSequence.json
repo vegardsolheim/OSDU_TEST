@@ -70,9 +70,19 @@
     "FileName": "Manifests/reference-data/FIXED/BinGridDefinitionMethodType.1.0.0.json"
   },
   {
+    "kind": "reference-data--BoundaryRelationType:1.0.0",
+    "Key": "BoundaryRelationType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/BoundaryRelationType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--CalculationMethodType:1.0.0",
     "Key": "CalculationMethodType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/CalculationMethodType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--CellShapeType:1.0.0",
+    "Key": "CellShapeType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/CellShapeType.1.0.0.json"
   },
   {
     "kind": "reference-data--CementJobType:1.0.0",
@@ -100,6 +110,36 @@
     "FileName": "Manifests/reference-data/OPEN/CollectionPurpose.1.0.0.json"
   },
   {
+    "kind": "reference-data--FacetRole:1.0.0",
+    "Key": "FacetRole.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/FacetRole.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--FacetType:1.0.0",
+    "Key": "FacetType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/FacetType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--UnitQuantity:1.0.0",
+    "Key": "UnitQuantity.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/UnitQuantity.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--PropertyType:1.0.0",
+    "Key": "PropertyType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/PropertyType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--ColumnBasedTableType:1.0.0",
+    "Key": "ColumnBasedTableType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/ColumnBasedTableType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--ColumnShapeType:1.0.0",
+    "Key": "ColumnShapeType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/ColumnShapeType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--CompressionMethodType:1.0.0",
     "Key": "CompressionMethodType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/CompressionMethodType.1.0.0.json"
@@ -113,16 +153,6 @@
     "kind": "reference-data--ContractorType:1.0.0",
     "Key": "ContractorType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ContractorType.1.0.0.json"
-  },
-  {
-    "kind": "reference-data--UnitQuantity:1.0.0",
-    "Key": "UnitQuantity.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/UnitQuantity.1.0.0.json"
-  },
-  {
-    "kind": "reference-data--PropertyType:1.0.0",
-    "Key": "PropertyType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/PropertyType.1.0.0.json"
   },
   {
     "kind": "reference-data--UnitOfMeasure:1.0.0",
@@ -150,6 +180,11 @@
     "FileName": "Manifests/reference-data/FIXED/DataRulePurposeType.1.0.0.json"
   },
   {
+    "kind": "reference-data--DepositionGeometryType:1.0.0",
+    "Key": "DepositionGeometryType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/DepositionGeometryType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--DimensionType:1.0.0",
     "Key": "DimensionType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/DimensionType.1.0.0.json"
@@ -163,6 +198,11 @@
     "kind": "reference-data--DocumentType:1.0.0",
     "Key": "DocumentType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/DocumentType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--DomainType:1.0.0",
+    "Key": "DomainType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/DomainType.1.0.0.json"
   },
   {
     "kind": "reference-data--DrillingReasonType:1.0.0",
@@ -195,9 +235,24 @@
     "FileName": "Manifests/reference-data/OPEN/FacilityType.1.0.0.json"
   },
   {
+    "kind": "reference-data--FaultThrowType:1.0.0",
+    "Key": "FaultThrowType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/FaultThrowType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--FeatureType:1.0.0",
     "Key": "FeatureType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/FeatureType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--FluidContactType:1.0.0",
+    "Key": "FluidContactType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/FluidContactType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--FluidPhaseType:1.0.0",
+    "Key": "FluidPhaseType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/FluidPhaseType.1.0.0.json"
   },
   {
     "kind": "reference-data--FluidPropertyFacetName:1.0.0",
@@ -240,6 +295,11 @@
     "FileName": "Manifests/reference-data/FIXED/GeoReferencedImageType.1.0.0.json"
   },
   {
+    "kind": "reference-data--GeologicUnitShapeType:1.0.0",
+    "Key": "GeologicUnitShapeType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/GeologicUnitShapeType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--GeologicalFormation:1.0.0",
     "Key": "GeologicalFormation.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/GeologicalFormation.1.0.0.json"
@@ -250,9 +310,29 @@
     "FileName": "Manifests/reference-data/OPEN/HeaderKeyName.1.0.0.json"
   },
   {
+    "kind": "reference-data--HorizonStratigraphicRoleType:1.0.0",
+    "Key": "HorizonStratigraphicRoleType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/HorizonStratigraphicRoleType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--IndexableElement:1.0.0",
+    "Key": "IndexableElement.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/IndexableElement.1.0.0.json"
+  },
+  {
     "kind": "reference-data--InterpolationMethod:1.0.0",
     "Key": "InterpolationMethod.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/InterpolationMethod.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--InterpretationType:1.0.0",
+    "Key": "InterpretationType.1.0.0",
+    "FileName": "Manifests/reference-data/LOCAL/InterpretationType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--KDirectionType:1.0.0",
+    "Key": "KDirectionType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/KDirectionType.1.0.0.json"
   },
   {
     "kind": "reference-data--LegalStatus:1.0.0",
@@ -410,6 +490,11 @@
     "FileName": "Manifests/reference-data/LOCAL/PetroleumSystemElementType.1.0.0.json"
   },
   {
+    "kind": "reference-data--PillarShapeType:1.0.0",
+    "Key": "PillarShapeType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/PillarShapeType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--PlayType:1.0.0",
     "Key": "PlayType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/PlayType.1.0.0.json"
@@ -445,6 +530,11 @@
     "FileName": "Manifests/reference-data/OPEN/PropertyNameType.1.0.0.json"
   },
   {
+    "kind": "reference-data--PropertyTableLookupType:1.0.0",
+    "Key": "PropertyTableLookupType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/PropertyTableLookupType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--ProspectType:1.0.0",
     "Key": "ProspectType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ProspectType.1.0.0.json"
@@ -468,6 +558,16 @@
     "kind": "reference-data--ReasonTripType:1.0.0",
     "Key": "ReasonTripType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/ReasonTripType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--RepresentationRole:1.0.0",
+    "Key": "RepresentationRole.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/RepresentationRole.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--RepresentationType:1.0.0",
+    "Key": "RepresentationType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/RepresentationType.1.0.0.json"
   },
   {
     "kind": "reference-data--ResourceCurationStatus:1.0.0",
@@ -610,6 +710,16 @@
     "FileName": "Manifests/reference-data/OPEN/SeismicWaveType.1.0.0.json"
   },
   {
+    "kind": "reference-data--SequenceStratigraphicSchemaType:1.0.0",
+    "Key": "SequenceStratigraphicSchemaType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/SequenceStratigraphicSchemaType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--SequenceStratigraphySurfaceType:1.0.0",
+    "Key": "SequenceStratigraphySurfaceType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/SequenceStratigraphySurfaceType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--SpatialGeometryType:1.0.0",
     "Key": "SpatialGeometryType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/SpatialGeometryType.1.0.0.json"
@@ -618,6 +728,16 @@
     "kind": "reference-data--SpatialParameterType:1.0.0",
     "Key": "SpatialParameterType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/SpatialParameterType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--StratigraphicColumnValidityAreaType:1.0.0",
+    "Key": "StratigraphicColumnValidityAreaType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/StratigraphicColumnValidityAreaType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--StratigraphicUnitType:1.0.0",
+    "Key": "StratigraphicUnitType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/StratigraphicUnitType.1.0.0.json"
   },
   {
     "kind": "reference-data--StringClass:1.0.0",
@@ -705,6 +825,11 @@
     "FileName": "Manifests/reference-data/LOCAL/TubularUmbilicalType.1.0.0.json"
   },
   {
+    "kind": "reference-data--ValueChainStatusType:1.0.0",
+    "Key": "ValueChainStatusType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/ValueChainStatusType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--VelocityAnalysisMethod:1.0.0",
     "Key": "VelocityAnalysisMethod.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/VelocityAnalysisMethod.1.0.0.json"
@@ -743,6 +868,11 @@
     "kind": "reference-data--WellActivityProgramType:1.0.0",
     "Key": "WellActivityProgramType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/WellActivityProgramType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--WellComponentType:1.0.0",
+    "Key": "WellComponentType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/WellComponentType.1.0.0.json"
   },
   {
     "kind": "reference-data--WellInterestType:1.0.0",
