@@ -9,8 +9,8 @@ accuracies
 affine
 anhydrite
 anisotropy
-annums
 annulus
+annums
 aou
 auth
 autotracked
@@ -102,8 +102,8 @@ ellipsoids
 endian
 endianness
 energistics
-enumerations
 enum
+enumerations
 env
 epsg
 erathem
@@ -119,7 +119,6 @@ freetext
 fs
 ft
 g
-geochronologic
 geobodies
 geobody
 geochronologic
@@ -129,8 +128,8 @@ geodetic
 geoid
 geojson
 geomechanical
-gp
 geosteering
+gp
 gr
 grav
 greencyn
@@ -138,10 +137,10 @@ grouptype
 gyroscopic
 h
 h2s
-hexahedra
-hexahedral
 hb
 herschel
+hexahedra
+hexahedral
 hh
 hh24
 horz
@@ -150,7 +149,6 @@ hti
 https
 iana
 iaxis
-ics
 ics
 ijk
 incompliant
@@ -254,8 +252,8 @@ pk
 placeholder
 plugback
 pm
-polyhedra
 png
+polyhedra
 polyline
 poststack
 pp
@@ -288,7 +286,6 @@ rheology
 riserless
 rms
 rop
-rrggbb
 rpm
 rrggbb
 rs
@@ -323,7 +320,6 @@ std
 steerable
 stratigraphic
 stratigraphically
-stratigraphy
 stratigraphy
 stringified
 submitter
@@ -414,9 +410,9 @@ www
 x
 x000d
 xline
-yyyy
 xlot
 yp
+yyyy
 z
 z0
 za
