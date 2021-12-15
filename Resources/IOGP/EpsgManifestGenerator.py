@@ -202,16 +202,12 @@ class DesiredCatalog(object):
                 wkt = self.wkt_look_up.look_up_crs(cid).get(EsriWkt.EsriWkt.WKT)
                 if wkt:
                     crs.set_wkt(wkt)
-                else:
-                    Logger.log_error_or_warning('{} {} {}'.format(cid, crs.name(), str(crs)))
         for trf in self.trf_s:
             cid = trf.code()
             if cid is not None:
                 wkt = self.wkt_look_up.look_up_trf(cid).get(EsriWkt.EsriWkt.WKT)
                 if wkt:
                     trf.set_wkt(wkt)
-                else:
-                    Logger.log_error_or_warning('{} {} {}'.format(cid, trf.name(), str(trf)))
 
 
 class DesiredCatalogItem(object):
@@ -271,7 +267,9 @@ class DesiredCatalogItem(object):
         return self.__properties.get(self.__SYS_ID)
 
     def name(self) -> Union[str, None]:
-        return self.__properties.get(self.__NAME)
+        if self.__NAME in self.__properties:
+            return self.__properties.get(self.__NAME)
+        return self.__properties.get('CRS NAME (LOOKED UP)')
 
     def codespace(self) -> Union[str, None]:
         return self.__properties.get(self.__CODESPACE)
@@ -453,8 +451,8 @@ class EpsgManifestGenerator(object):
     ID_EB_FMT = '{}:{}::{}_{}::{}'
     PR_VERSION = 'PE_10_9_1'
     # property names
-    NAME = 'Name'
-    CODE = 'Code'
+    NAME_KEY = 'Name'
+    CODE_KEY = 'Code'
     LATEST_VERSION_ID = '{}:'
 
     def __init__(self):
@@ -853,7 +851,7 @@ class EpsgManifestGenerator(object):
             id_part = self.__kind_to_id(crs['Kind'])
             data.coordinate_reference_system_type = t
             data.id = self.ID_FMT.format(id_part, self.CODE_SPACE, code)
-            data.name = crs.get(EpsgManifestGenerator.NAME)
+            data.name = crs.get(EpsgManifestGenerator.NAME_KEY)
             data.datum = self.__extract_datum(crs.get('Datum'))
             data.kind = crs.get('Kind')
             data.code_as_number = crs.get('Code')
@@ -884,7 +882,7 @@ class EpsgManifestGenerator(object):
         trf = GeoRepository.get_trf(code)
         if trf and len(trf) > 0:
             data = CoordinateTransformation.coordinate_transformation_from_dict(dict())
-            data.name = trf.get(self.NAME)
+            data.name = trf.get(self.NAME_KEY)
             data.code = code
             data.code_as_number = int(code)
             data.variant = trf.get('Variant')
@@ -988,7 +986,7 @@ class EpsgManifestGenerator(object):
         crs = None
         if crs_in is not None:
             crs = target_type
-            code = crs_in.get(EpsgManifestGenerator.CODE)
+            code = crs_in.get(EpsgManifestGenerator.CODE_KEY)
             crs_id = self.__latest_version(self.__create_lb_crs(str(code)))
             if isinstance(target_type, CoordinateReferenceSystem.BaseCRS):
                 family = CoordinateReferenceSystem
@@ -1005,7 +1003,7 @@ class EpsgManifestGenerator(object):
             crs.authority_code = ac_constructor()
             crs.authority_code.code = code
             crs.authority_code.authority = EpsgManifestGenerator.CODE_SPACE
-            crs.name = crs_in.get(EpsgManifestGenerator.NAME)
+            crs.name = crs_in.get(EpsgManifestGenerator.NAME_KEY)
         return crs
 
     def __extract_trf_from_dict(self, trf_in: Union[dict, None]) -> \
@@ -1014,10 +1012,10 @@ class EpsgManifestGenerator(object):
         if trf_in is not None:
             trf = CoordinateTransformation.ConcatenatedTransformation()
             trf.authority_code = CoordinateTransformation.ConcatenatedTransformationAuthorityCode()
-            code = trf_in.get(EpsgManifestGenerator.CODE)
+            code = trf_in.get(EpsgManifestGenerator.CODE_KEY)
             trf.authority_code.code = code
             trf.authority_code.authority = EpsgManifestGenerator.CODE_SPACE
-            trf.name = trf_in.get(EpsgManifestGenerator.NAME)
+            trf.name = trf_in.get(EpsgManifestGenerator.NAME_KEY)
             if code is not None:
                 trf.transformation_id = self.__latest_version(self.__create_trf(str(code)))
         return trf
@@ -1028,9 +1026,9 @@ class EpsgManifestGenerator(object):
         if prj_in is not None:
             prj = CoordinateReferenceSystem.Projection()
             prj.authority_code = CoordinateReferenceSystem.ProjectionOperationAuthorityCode()
-            prj.authority_code.code = prj_in.get(EpsgManifestGenerator.CODE)
+            prj.authority_code.code = prj_in.get(EpsgManifestGenerator.CODE_KEY)
             prj.authority_code.authority = EpsgManifestGenerator.CODE_SPACE
-            prj.name = prj_in.get(EpsgManifestGenerator.NAME)
+            prj.name = prj_in.get(EpsgManifestGenerator.NAME_KEY)
         return prj
 
     def __extract_coordinate_system(self, cs: Union[dict, None]) -> \
@@ -1039,9 +1037,9 @@ class EpsgManifestGenerator(object):
         if cs is not None and len(cs) > 0:
             c_sys = CoordinateReferenceSystem.CoordinateSystem()
             c_sys.authority_code = CoordinateReferenceSystem.CoordinateSystemAuthorityCode()
-            c_sys.authority_code.code = cs.get(EpsgManifestGenerator.CODE)
+            c_sys.authority_code.code = cs.get(EpsgManifestGenerator.CODE_KEY)
             c_sys.authority_code.authority = self.CODE_SPACE
-            c_sys.name = cs.get(EpsgManifestGenerator.NAME)
+            c_sys.name = cs.get(EpsgManifestGenerator.NAME_KEY)
         return c_sys
 
     def __extract_usage(self, trf: dict,
@@ -1065,15 +1063,15 @@ class EpsgManifestGenerator(object):
         usages = []
         for u in trf.get('Usage', list()):
             usage = family.Usage()
-            usage.name = u.get(EpsgManifestGenerator.NAME)
+            usage.name = u.get(EpsgManifestGenerator.NAME_KEY)
             usage.authority_code = family.UsageAuthorityCode()
-            usage.authority_code.code = u.get(EpsgManifestGenerator.CODE)
+            usage.authority_code.code = u.get(EpsgManifestGenerator.CODE_KEY)
             usage.authority_code.authority = self.CODE_SPACE
             usage.scope = family.Scope()
             usage.scope.authority_code = family.ScopeAuthorityCode()
-            usage.scope.authority_code.code = u.get('Scope', dict()).get(EpsgManifestGenerator.CODE)
+            usage.scope.authority_code.code = u.get('Scope', dict()).get(EpsgManifestGenerator.CODE_KEY)
             usage.scope.authority_code.authority = self.CODE_SPACE
-            usage.scope.name = u.get('Scope', dict()).get(EpsgManifestGenerator.NAME)
+            usage.scope.name = u.get('Scope', dict()).get(EpsgManifestGenerator.NAME_KEY)
             usage.extent = self.__extract_extent(u.get('Extent'), family)
             if preferred is None:
                 preferred = usage
@@ -1096,8 +1094,8 @@ class EpsgManifestGenerator(object):
             extent.bounding_box_west_bound_longitude = ext.get('BoundingBoxWestBoundLongitude')
             extent.bounding_box_south_bound_latitude = ext.get('BoundingBoxSouthBoundLatitude')
             extent.bounding_box_north_bound_latitude = ext.get('BoundingBoxNorthBoundLatitude')
-            extent.name = ext.get(EpsgManifestGenerator.NAME)
-            e_code = ext.get(EpsgManifestGenerator.CODE)
+            extent.name = ext.get(EpsgManifestGenerator.NAME_KEY)
+            e_code = ext.get(EpsgManifestGenerator.CODE_KEY)
             if e_code is not None:
                 extent.authority_code = family.ExtentAuthorityCode()
                 extent.authority_code.code = e_code
@@ -1108,9 +1106,9 @@ class EpsgManifestGenerator(object):
         datum = CoordinateReferenceSystem.Datum()
         if datum_in is not None:
             datum.authority_code = CoordinateReferenceSystem.DatumAuthorityCode()
-            datum.authority_code.code = datum_in[EpsgManifestGenerator.CODE]
+            datum.authority_code.code = datum_in[EpsgManifestGenerator.CODE_KEY]
             datum.authority_code.authority = self.CODE_SPACE
-            datum.name = datum_in.get(EpsgManifestGenerator.NAME)
+            datum.name = datum_in.get(EpsgManifestGenerator.NAME_KEY)
         return datum
 
     def __extract_datum_ensemble(self, ensemble_in: Union[dict, None]) -> \
@@ -1118,7 +1116,7 @@ class EpsgManifestGenerator(object):
         ensemble = None
         if ensemble_in is not None:
             ensemble = CoordinateReferenceSystem.DatumEnsemble()
-            ensemble.name = ensemble_in.get(EpsgManifestGenerator.NAME)
+            ensemble.name = ensemble_in.get(EpsgManifestGenerator.NAME_KEY)
             ac = ensemble_in.get('AuthorityCode')
             if ac is not None:
                 ensemble.authority_code = CoordinateReferenceSystem.DatumEnsembleAuthorityCode()
@@ -1133,9 +1131,9 @@ class EpsgManifestGenerator(object):
         if method_in is not None:
             method = CoordinateTransformation.TransformationMethod()
             method.authority_code = CoordinateTransformation.MethodAuthorityCode()
-            method.authority_code.code = method_in.get(EpsgManifestGenerator.CODE)
+            method.authority_code.code = method_in.get(EpsgManifestGenerator.CODE_KEY)
             method.authority_code.authority = EpsgManifestGenerator.CODE_SPACE
-            method.name = method_in.get(EpsgManifestGenerator.NAME)
+            method.name = method_in.get(EpsgManifestGenerator.NAME_KEY)
         return method
 
     def __create_lb_pr(self, code: str) -> Union[str, None]:
@@ -1246,24 +1244,25 @@ class EpsgManifestGenerator(object):
         return None
 
     def __check_against_desired_catalog(self):
+        no_pr_fmt = 'No PersistableReference for {} - name: {}'
         for crs_spc in self.desired_catalog.crs_s:
             code = crs_spc.code()
             crs, crs_id = self.__look_up_crs(code)
             ok = self.__compare_ids(str(crs_spc), crs_id)
-            wkt = crs_spc.wkt()
+            pr = crs.persistable_reference if crs is not None else None
             if not ok:
                 Logger.log_error_or_warning('No matching CRS found: {} - name: {}'.format(str(crs_spc), crs_spc.name()))
-            elif wkt is None:
-                Logger.log_error_or_warning('No WKT for {} - name: {}'.format(str(crs_spc), crs_spc.name()))
+            elif pr is None:
+                Logger.log_error_or_warning(no_pr_fmt.format(str(crs_spc), crs_spc.name()))
         for trf_spc in self.desired_catalog.trf_s:
             code = trf_spc.code()
             trf, trf_id = self.__look_up_trf(code)
             ok = self.__compare_trf_ids(str(trf_spc), trf_id)
-            wkt = trf_spc.wkt()
+            pr = trf.persistable_reference if trf is not None else None
             if not ok:
                 Logger.log_error_or_warning('No matching TRF found: {} - name: {}'.format(str(trf_spc), trf_spc.name()))
-            elif wkt is None:
-                Logger.log_error_or_warning('No WKT for {} - name: {}'.format(str(trf_spc), trf_spc.name()))
+            elif pr is None:
+                Logger.log_error_or_warning(no_pr_fmt.format(str(trf_spc), trf_spc.name()))
         for crs_spc in self.desired_catalog.ebc_s:
             c_code = crs_spc.eb_crs_code()
             t_code = crs_spc.eb_trf_code()
@@ -1272,21 +1271,15 @@ class EpsgManifestGenerator(object):
                 Logger.log_error_or_warning(
                     'No matching BoundCRS found: {} - name: {}'.format(str(crs_spc), crs_spc.name()))
             elif crs.persistable_reference is None:
-                Logger.log_error_or_warning(
-                    'No PersistableReference for {} - name: {}'.format(str(crs_spc), crs_spc.name()))
+                Logger.log_error_or_warning(no_pr_fmt.format(str(crs_spc), crs_spc.name()))
 
     @staticmethod
     def __compare_ids(expected: str, actual: str) -> bool:
-        # {{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4314:
-        exp = ':'.join(expected.split(':')[3:])
-        act = ':'.join(actual.split(':')[3:])
-        return exp == act
+        return expected == actual
 
     @staticmethod
     def __compare_trf_ids(expected: str, actual: str) -> bool:
-        exp = ':'.join(expected.split(':')[2:])
-        act = ':'.join(actual.split(':')[3:])
-        return exp == act
+        return expected == actual
 
 
 class UnitOfMeasures(object):
