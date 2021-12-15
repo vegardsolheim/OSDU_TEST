@@ -1,0 +1,313 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidRole:Cement%20Displacement",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cement Displacement",
+        "Description": "Cement Displacement",
+        "AttributionAuthority": "OSDU",
+        "ID": "Cement%20Displacement",
+        "Code": "Cement Displacement",
+        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidRole:Chemical%20Wash",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Chemical Wash",
+        "Description": "Chemical Wash",
+        "AttributionAuthority": "OSDU",
+        "ID": "Chemical%20Wash",
+        "Code": "Chemical Wash",
+        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidRole:Completion%20Fluid",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Completion Fluid",
+        "Description": "Completion Fluid",
+        "AttributionAuthority": "OSDU",
+        "ID": "Completion%20Fluid",
+        "Code": "Completion Fluid",
+        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidRole:Drilling%20Fluid",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drilling Fluid",
+        "Description": "Drilling Fluid",
+        "AttributionAuthority": "OSDU",
+        "ID": "Drilling%20Fluid",
+        "Code": "Drilling Fluid",
+        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidRole:Flush",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Flush",
+        "Description": "Flush",
+        "AttributionAuthority": "OSDU",
+        "ID": "Flush",
+        "Code": "Flush",
+        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidRole:Hole%20Cleaning%20Sweep",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hole Cleaning Sweep",
+        "Description": "Hole Cleaning Sweep",
+        "AttributionAuthority": "OSDU",
+        "ID": "Hole%20Cleaning%20Sweep",
+        "Code": "Hole Cleaning Sweep",
+        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidRole:Pipe%20Release%20Pill",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pipe Release Pill",
+        "Description": "Pipe Release Pill",
+        "AttributionAuthority": "OSDU",
+        "ID": "Pipe%20Release%20Pill",
+        "Code": "Pipe Release Pill",
+        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidRole:Plug",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Plug",
+        "Description": "Plug",
+        "AttributionAuthority": "OSDU",
+        "ID": "Plug",
+        "Code": "Plug",
+        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidRole:Spacer",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Spacer",
+        "Description": "Spacer",
+        "AttributionAuthority": "OSDU",
+        "ID": "Spacer",
+        "Code": "Spacer",
+        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidRole:Suspension%20Fluid",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Suspension Fluid",
+        "Description": "Suspension Fluid",
+        "AttributionAuthority": "OSDU",
+        "ID": "Suspension%20Fluid",
+        "Code": "Suspension Fluid",
+        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidRole:Packer%20Fluid",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Packer Fluid",
+        "Description": "Packer Fluid",
+        "AttributionAuthority": "OSDU",
+        "ID": "Packer%20Fluid",
+        "Code": "Packer Fluid",
+        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+      }
+    }
+  ]
+}

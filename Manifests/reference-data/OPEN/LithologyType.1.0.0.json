@@ -34,7 +34,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -70,7 +70,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -106,7 +106,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -142,7 +142,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -178,7 +178,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -214,7 +214,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -250,7 +250,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -286,7 +286,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -322,7 +322,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -358,7 +358,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -394,7 +394,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -430,7 +430,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -467,7 +467,7 @@
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
         "Comment": "Changed Code from BAS to BSN, accepted by Marcus Apel on Oct182021.",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -503,7 +503,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -536,7 +536,7 @@
         "Description": "Lithology type for bitumen",
         "Code": "BIT",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -572,7 +572,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -608,7 +608,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -641,7 +641,7 @@
         "Description": "Lithology type for boulders",
         "Code": "BO",
         "AttributionAuthority": "SLB",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -677,7 +677,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -710,7 +710,7 @@
         "Description": "Lithology type for bundstone",
         "Code": "BU",
         "AttributionAuthority": "SLB",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -746,7 +746,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -782,7 +782,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -818,7 +818,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -854,7 +854,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -890,7 +890,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -923,7 +923,7 @@
         "Description": "Lithology type for clay shale",
         "Code": "CSH",
         "AttributionAuthority": "SLB",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -959,7 +959,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -995,7 +995,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -1028,7 +1028,7 @@
         "Description": "Lithology type for coal anthracite",
         "Code": "COA",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -1061,7 +1061,7 @@
         "Description": "Lithology type for coal bituminous",
         "Code": "COB",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -1094,7 +1094,7 @@
         "Description": "Lithology type for coal lignite",
         "Code": "COL",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -1127,7 +1127,7 @@
         "Description": "Lithology type for cobbles",
         "Code": "CB",
         "AttributionAuthority": "SLB",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -1163,7 +1163,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -1196,7 +1196,7 @@
         "Description": "Lithology type for conglomerate grain supported",
         "Code": "CGS",
         "AttributionAuthority": "EQN",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -1229,7 +1229,7 @@
         "Description": "Lithology type for conglomerate matrix supported",
         "Code": "CMS",
         "AttributionAuthority": "EQN",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -1265,7 +1265,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -1301,7 +1301,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -1334,7 +1334,7 @@
         "Description": "Lithology type for diatomite",
         "Code": "DIA",
         "AttributionAuthority": "SLB",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -1370,7 +1370,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -1406,7 +1406,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -1443,7 +1443,7 @@
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
         "Comment": "dolerite (RESQML Code = DOT) = Well Planning basalt dolerite (SLB Code = BD) AliasName_1, accepted by Stuart Donaldson on Oct182021.",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -1479,7 +1479,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -1515,7 +1515,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -1551,7 +1551,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -1584,7 +1584,7 @@
         "Description": "Lithology type for dykes sills",
         "Code": "DYS",
         "AttributionAuthority": "EQN",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -1620,7 +1620,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -1653,7 +1653,7 @@
         "Description": "Lithology type for evaporite",
         "Code": "EVT",
         "AttributionAuthority": "SLB",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -1686,7 +1686,7 @@
         "Description": "Lithology type for evaporites anhydrites",
         "Code": "EVA",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -1719,7 +1719,7 @@
         "Description": "Lithology type for evaporites gypsum",
         "Code": "EVG",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -1752,7 +1752,7 @@
         "Description": "Lithology type for evaporites halite",
         "Code": "EVH",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -1788,7 +1788,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -1824,7 +1824,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -1860,7 +1860,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -1896,7 +1896,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -1932,7 +1932,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -1968,7 +1968,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2004,7 +2004,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2040,7 +2040,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2076,7 +2076,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2112,7 +2112,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2148,7 +2148,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2184,7 +2184,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2220,7 +2220,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2256,7 +2256,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2292,7 +2292,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2325,7 +2325,7 @@
         "Description": "Lithology type for glacial till",
         "Code": "GLA",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -2361,7 +2361,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2397,7 +2397,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2430,7 +2430,7 @@
         "Description": "Lithology type for grainstone",
         "Code": "GRN",
         "AttributionAuthority": "SLB",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -2466,7 +2466,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2502,7 +2502,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2538,7 +2538,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2574,7 +2574,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2610,7 +2610,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2646,7 +2646,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2679,7 +2679,7 @@
         "Description": "Lithology type for greywacke",
         "Code": "GRW",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -2715,7 +2715,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2751,7 +2751,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2787,7 +2787,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2823,7 +2823,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2859,7 +2859,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2895,7 +2895,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2931,7 +2931,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -2967,7 +2967,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3003,7 +3003,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3039,7 +3039,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3075,7 +3075,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3111,7 +3111,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3147,7 +3147,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3183,7 +3183,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3219,7 +3219,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3255,7 +3255,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3291,7 +3291,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3327,7 +3327,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3363,7 +3363,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3399,7 +3399,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3435,7 +3435,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3468,7 +3468,7 @@
         "Description": "Lithology type for limestone argillaceous",
         "Code": "LSA",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -3501,7 +3501,7 @@
         "Description": "Lithology type for limestone dolomitic",
         "Code": "LSD",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -3534,7 +3534,7 @@
         "Description": "Lithology type for limestone fossiliferous",
         "Code": "LSF",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -3567,7 +3567,7 @@
         "Description": "Lithology type for limestone micritic",
         "Code": "LSM",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -3600,7 +3600,7 @@
         "Description": "Lithology type for limestone ooilitic",
         "Code": "LSO",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -3633,7 +3633,7 @@
         "Description": "Lithology type for limestone porous",
         "Code": "LSP",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -3666,7 +3666,7 @@
         "Description": "Lithology type for limestone sparitic",
         "Code": "LSS",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -3702,7 +3702,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3738,7 +3738,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3774,7 +3774,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3810,7 +3810,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3846,7 +3846,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3882,7 +3882,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3918,7 +3918,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3954,7 +3954,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -3990,7 +3990,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4026,7 +4026,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4062,7 +4062,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4098,7 +4098,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4134,7 +4134,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4170,7 +4170,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4203,7 +4203,7 @@
         "Description": "Lithology type for packstone",
         "Code": "PAS",
         "AttributionAuthority": "SLB",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -4239,7 +4239,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4272,7 +4272,7 @@
         "Description": "Lithology type for pebbles",
         "Code": "PEB",
         "AttributionAuthority": "SLB",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -4308,7 +4308,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4344,7 +4344,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4380,7 +4380,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4416,7 +4416,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4452,7 +4452,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4488,7 +4488,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4524,7 +4524,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4560,7 +4560,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4596,7 +4596,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4633,7 +4633,7 @@
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
         "Comment": "potassium and magnesium salts (RESQML Code = KMS) = Well Planning K/Mg Salt (Shell Code = KMG) AliasName_1, accepted by Stuart Donaldson on Oct182021.",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4669,7 +4669,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4705,7 +4705,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4741,7 +4741,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4777,7 +4777,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4813,7 +4813,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4846,7 +4846,7 @@
         "Description": "Lithology type for radiolarite",
         "Code": "RAD",
         "AttributionAuthority": "SLB",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -4882,7 +4882,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4918,7 +4918,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -4951,7 +4951,7 @@
         "Description": "Lithology type for salt",
         "Code": "SAL",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -4987,7 +4987,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -5023,7 +5023,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -5056,7 +5056,7 @@
         "Description": "Lithology type for sandstone coarse",
         "Code": "SSC",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -5089,7 +5089,7 @@
         "Description": "Lithology type for sandstone fine",
         "Code": "SSF",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -5122,7 +5122,7 @@
         "Description": "Lithology type for sandstone fossiliferous",
         "Code": "SFO",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -5155,7 +5155,7 @@
         "Description": "Lithology type for sandstone medium",
         "Code": "SSM",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -5188,7 +5188,7 @@
         "Description": "Lithology type for sandstone silty",
         "Code": "SSS",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -5224,7 +5224,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -5260,7 +5260,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -5296,7 +5296,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -5332,7 +5332,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -5368,7 +5368,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -5401,7 +5401,7 @@
         "Description": "Lithology type for shale calcareous",
         "Code": "SCA",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -5434,7 +5434,7 @@
         "Description": "Lithology type for shale dolomitic",
         "Code": "SDO",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -5467,7 +5467,7 @@
         "Description": "Lithology type for shale sandy",
         "Code": "SSA",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -5500,7 +5500,7 @@
         "Description": "Lithology type for shale silicious",
         "Code": "SSI",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -5533,7 +5533,7 @@
         "Description": "Lithology type for shale silty",
         "Code": "SSL",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -5567,7 +5567,7 @@
         "Code": "SLN",
         "AttributionAuthority": "SLB",
         "Comment": "Changed Code from SIS to SLN, accepted by Marcus Apel on Oct182021.",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -5603,7 +5603,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -5639,7 +5639,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -5675,7 +5675,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -5711,7 +5711,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -5747,7 +5747,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -5783,7 +5783,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -5819,7 +5819,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -5855,7 +5855,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -5891,7 +5891,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -5927,7 +5927,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -5963,7 +5963,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -5999,7 +5999,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -6035,7 +6035,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -6071,7 +6071,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -6107,7 +6107,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -6143,7 +6143,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -6179,7 +6179,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -6215,7 +6215,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -6251,7 +6251,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -6287,7 +6287,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -6323,7 +6323,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -6359,7 +6359,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -6392,7 +6392,7 @@
         "Description": "Lithology type for volcanic clastic rock",
         "Code": "VCR",
         "AttributionAuthority": "EQN",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -6425,7 +6425,7 @@
         "Description": "Lithology type for volcanic lava",
         "Code": "VOL",
         "AttributionAuthority": "EQN",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -6458,7 +6458,7 @@
         "Description": "Lithology type for volcanic rock",
         "Code": "VOR",
         "AttributionAuthority": "SLB",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     },
     {
@@ -6494,7 +6494,7 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 11a01e25."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 351a609e."
       }
     },
     {
@@ -6527,7 +6527,7 @@
         "Description": "Lithology type for wakstone",
         "Code": "WAK",
         "AttributionAuthority": "SLB",
-        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA 6ce1e268."
+        "Source": "Workbook Authoring/LithologyType.1.0.0.xlsx; commit SHA b8d71a08."
       }
     }
   ]

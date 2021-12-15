@@ -32,7 +32,7 @@
         "AttributionPublication": "https://en.wikipedia.org/wiki/Eonothem",
         "Rank": 0,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA f5a839d2."
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
       }
     },
     {
@@ -66,7 +66,7 @@
         "AttributionPublication": "https://en.wikipedia.org/wiki/Erathem",
         "Rank": 1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA f5a839d2."
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
       }
     },
     {
@@ -100,7 +100,7 @@
         "AttributionPublication": "https://en.wikipedia.org/wiki/System_(stratigraphy)",
         "Rank": 2,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA f5a839d2."
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
       }
     },
     {
@@ -134,7 +134,7 @@
         "AttributionPublication": "https://en.wikipedia.org/wiki/Series_(stratigraphy)",
         "Rank": 3,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA f5a839d2."
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
       }
     },
     {
@@ -168,7 +168,7 @@
         "AttributionPublication": "https://en.wikipedia.org/wiki/Stage_(stratigraphy)",
         "Rank": 4,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA f5a839d2."
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
       }
     },
     {
@@ -202,7 +202,7 @@
         "AttributionPublication": "https://en.wikipedia.org/wiki/Chronozone",
         "Rank": 5,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA f5a839d2."
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
       }
     },
     {
@@ -230,7 +230,7 @@
         "Code": "Chronostratigraphic.Unknown",
         "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA f5a839d2."
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
       }
     },
     {
@@ -259,7 +259,7 @@
         "AttributionPublication": "https://en.wikipedia.org/wiki/Group_(stratigraphy)",
         "Rank": 0,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Lithostratigraphic:",
-        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA f5a839d2."
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
       }
     },
     {
@@ -288,7 +288,7 @@
         "AttributionPublication": "https://glossary.oilfield.slb.com/en/terms/f/formation",
         "Rank": 1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Lithostratigraphic:",
-        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA f5a839d2."
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
       }
     },
     {
@@ -316,7 +316,7 @@
         "Code": "Lithostratigraphic.Member",
         "Rank": 2,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Lithostratigraphic:",
-        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA f5a839d2."
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
       }
     },
     {
@@ -344,7 +344,7 @@
         "Code": "Lithostratigraphic.Unknown",
         "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Lithostratigraphic:",
-        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA f5a839d2."
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
       }
     },
     {
@@ -372,7 +372,7 @@
         "Code": "Biostratigraphic.Unknown",
         "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Biostratigraphic:",
-        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA f5a839d2."
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
       }
     },
     {
@@ -400,7 +400,7 @@
         "Code": "Chemostratigraphic.Unknown",
         "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chemostratigraphic:",
-        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA f5a839d2."
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
       }
     },
     {
@@ -428,7 +428,7 @@
         "Code": "Magnetostratigraphic.Unknown",
         "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Magnetostratigraphic:",
-        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA f5a839d2."
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
       }
     },
     {
@@ -456,7 +456,7 @@
         "Code": "Seismicstratigraphic.Unknown",
         "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Seismicstratigraphic:",
-        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA f5a839d2."
+        "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
       }
     }
   ]
