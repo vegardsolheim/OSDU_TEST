@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--ValueChainStatusType:1.0.0",
   "title": "ValueChainStatusType",
-  "description": "Member where the custom stratigraphic column has been produced.",
+  "description": "Phase of the value chain where the custom stratigraphic column has been produced.",
   "type": "object",
   "properties": {
     "id": {
