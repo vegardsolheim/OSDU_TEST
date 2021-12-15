@@ -585,6 +585,11 @@
     "FileName": "Manifests/reference-data/OPEN/SeismicWaveType.1.0.0.json"
   },
   {
+    "kind": "reference-data--SequenceStratigraphicSchemaType:1.0.0",
+    "Key": "SequenceStratigraphicSchemaType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/SequenceStratigraphicSchemaType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--SequenceStratigraphySurfaceType:1.0.0",
     "Key": "SequenceStratigraphySurfaceType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/SequenceStratigraphySurfaceType.1.0.0.json"
@@ -598,6 +603,11 @@
     "kind": "reference-data--SpatialParameterType:1.0.0",
     "Key": "SpatialParameterType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/SpatialParameterType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--StratigraphicColumnValidityAreaType:1.0.0",
+    "Key": "StratigraphicColumnValidityAreaType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/StratigraphicColumnValidityAreaType.1.0.0.json"
   },
   {
     "kind": "reference-data--StratigraphicUnitType:1.0.0",
@@ -663,6 +673,11 @@
     "kind": "reference-data--TubularUmbilicalType:1.0.0",
     "Key": "TubularUmbilicalType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/TubularUmbilicalType.1.0.0.json"
+  },
+  {
+    "kind": "reference-data--ValueChainStatusType:1.0.0",
+    "Key": "ValueChainStatusType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/ValueChainStatusType.1.0.0.json"
   },
   {
     "kind": "reference-data--VelocityAnalysisMethod:1.0.0",
