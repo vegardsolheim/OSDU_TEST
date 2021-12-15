@@ -280,14 +280,14 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
       1. [`osdu:wks:work-product-component--GenericImage:1.0.0`](./work-product-component/GenericImage.1.0.0.md)
       2. [`osdu:wks:work-product-component--GeoReferencedImage:1.0.0`](./work-product-component/GeoReferencedImage.1.0.0.md)
 8. **Seismic Model Enhancements**
-   6. **AbstractProjectActivity** <br> 
+   1. **AbstractProjectActivity** <br> 
       The following types include &rarr; `AbstractProjectActivity` enabling these seismic master-data to behave like 
       activities:
       1. [`osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0`](./master-data/Seismic2DInterpretationSet.1.1.0.md)
       2. [`osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0`](./master-data/Seismic3DInterpretationSet.1.1.0.md)
       3. [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0`](./master-data/SeismicAcquisitionSurvey.1.1.0.md)
       4. [`osdu:wks:master-data--SeismicProcessingProject:1.1.0`](./master-data/SeismicProcessingProject.1.1.0.md)
-   7. **Pre-Stack Support** <br>
+   2. **Pre-Stack Support** <br>
       Support pre-stack seismic data in acquisition surveys and trace data with reference values: 
       1. [`osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0`](./master-data/Seismic3DInterpretationSet.1.1.0.md) 
          also contains additional properties to support pre-stack. In order to clarify the model, a number of 
