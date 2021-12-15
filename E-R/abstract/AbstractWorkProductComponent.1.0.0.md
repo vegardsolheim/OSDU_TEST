@@ -63,7 +63,7 @@ Generic reference object containing the universal properties of a Work Product C
 |SubmitterName| |string|optional|Submitter Name|Name of the person that first submitted the work product component to OSDU.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |BusinessActivities[]| |string|optional|Business Activities|Array of business processes/workflows that the work product component has been through (ex. well planning, exploration).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |AuthorIDs[]| |string|optional|Author IDs|Array of Authors' names of the work product component.  Could be a person or company entity.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|_LineageAssertions[]_| |_object_|_optional_|_LineageAssertion_|_Defines relationships with other objects (any kind of Resource) upon which this work product component depends.  The assertion is directed only from the asserting WPC to ancestor objects, not children.  It should not be used to refer to files or artefacts within the WPC -- the association within the WPC is sufficient and Artefacts are actually children of the main WPC file. They should be recorded in the Data.Artefacts[] array._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_LineageAssertions[]_| |_object_|_optional_|_LineageAssertion_|_Defines relationships with other objects (any kind of Resource) upon which this work product component depends.  The assertion is directed only from the asserting WPC to ancestor objects, not children.  It should not be used to refer to files or artefacts within the WPC -- the association within the WPC is sufficient and Artefacts are actually children of the main WPC file. They should be recorded in the data.Artefacts[] array._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |LineageAssertions[].ID| |string|optional|Id|The object reference identifying the DIRECT, INDIRECT, REFERENCE dependency.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |LineageAssertions[].LineageRelationshipType &rarr; [LineageRelationshipType](../reference-data/LineageRelationshipType.1.0.0.md)| |string|optional|Lineage Relationship Type|Used by LineageAssertion to describe the nature of the line of descent of a work product component from a prior Resource, such as DIRECT, INDIRECT, REFERENCE.  It is not for proximity (number of nodes away), it is not to cover all the relationships in a full ontology or graph, and it is not to describe the type of activity that created the asserting WPC.  LineageAssertion does not encompass a full provenance, process history, or activity model.|<code>^[\w\-\.]+:reference-data\-\-LineageRelationshipType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LineageRelationshipType](../reference-data/LineageRelationshipType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
@@ -75,46 +75,22 @@ Generic reference object containing the universal properties of a Work Product C
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [Activity.1.0.0](../work-product-component/Activity.1.0.0.md) | allOf | one |  |
-| Included by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | allOf | one |  |
 | Included by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | allOf | one |  |
 | Included by | [Document.1.0.0](../work-product-component/Document.1.0.0.md) | allOf | one |  |
-| Included by | [EarthModelInterpretation.1.0.0](../work-product-component/EarthModelInterpretation.1.0.0.md) | allOf | one |  |
-| Included by | [FaultInterpretation.1.0.0](../work-product-component/FaultInterpretation.1.0.0.md) | allOf | one |  |
 | Included by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | allOf | one |  |
-| Included by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | allOf | one |  |
-| Included by | [GenericRepresentation.1.0.0](../work-product-component/GenericRepresentation.1.0.0.md) | allOf | one |  |
-| Included by | [GeobodyBoundaryInterpretation.1.0.0](../work-product-component/GeobodyBoundaryInterpretation.1.0.0.md) | allOf | one |  |
-| Included by | [GeobodyInterpretation.1.0.0](../work-product-component/GeobodyInterpretation.1.0.0.md) | allOf | one |  |
-| Included by | [GpGridRepresentation.1.0.0](../work-product-component/GpGridRepresentation.1.0.0.md) | allOf | one |  |
-| Included by | [GridConnectionSetRepresentation.1.0.0](../work-product-component/GridConnectionSetRepresentation.1.0.0.md) | allOf | one |  |
-| Included by | [HorizonInterpretation.1.0.0](../work-product-component/HorizonInterpretation.1.0.0.md) | allOf | one |  |
-| Included by | [IjkGridRepresentation.1.0.0](../work-product-component/IjkGridRepresentation.1.0.0.md) | allOf | one |  |
-| Included by | [LocalBoundaryFeature.1.0.0](../work-product-component/LocalBoundaryFeature.1.0.0.md) | allOf | one |  |
-| Included by | [LocalModelFeature.1.0.0](../work-product-component/LocalModelFeature.1.0.0.md) | allOf | one |  |
-| Included by | [LocalRockVolumeFeature.1.0.0](../work-product-component/LocalRockVolumeFeature.1.0.0.md) | allOf | one |  |
+| Included by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | allOf | one |  |
+| Included by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | allOf | one |  |
 | Included by | [NotionalSeismicLine.1.0.0](../work-product-component/NotionalSeismicLine.1.0.0.md) | allOf | one |  |
 | Included by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | allOf | one |  |
 | Included by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | allOf | one |  |
-| Included by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | allOf | one |  |
-| Included by | [RockFluidUnitInterpretation.1.0.0](../work-product-component/RockFluidUnitInterpretation.1.0.0.md) | allOf | one |  |
-| Included by | [SealedSurfaceFramework.1.0.0](../work-product-component/SealedSurfaceFramework.1.0.0.md) | allOf | one |  |
+| Included by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicBinGrid.1.0.0](../work-product-component/SeismicBinGrid.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | allOf | one |  |
-| Included by | [StratigraphicColumn.1.0.0](../work-product-component/StratigraphicColumn.1.0.0.md) | allOf | one |  |
-| Included by | [StratigraphicColumnRankInterpretation.1.0.0](../work-product-component/StratigraphicColumnRankInterpretation.1.0.0.md) | allOf | one |  |
-| Included by | [StratigraphicUnitInterpretation.1.0.0](../work-product-component/StratigraphicUnitInterpretation.1.0.0.md) | allOf | one |  |
-| Included by | [StratigraphicWellboreIntervalSet.1.0.0](../work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md) | allOf | one |  |
-| Included by | [StructuralOrganizationInterpretation.1.0.0](../work-product-component/StructuralOrganizationInterpretation.1.0.0.md) | allOf | one |  |
-| Included by | [SubRepresentation.1.0.0](../work-product-component/SubRepresentation.1.0.0.md) | allOf | one |  |
-| Included by | [TimeSeries.1.0.0](../work-product-component/TimeSeries.1.0.0.md) | allOf | one |  |
 | Included by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | allOf | one |  |
 | Included by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | allOf | one |  |
 | Included by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | allOf | one |  |
-| Included by | [UnsealedSurfaceFramework.1.0.0](../work-product-component/UnsealedSurfaceFramework.1.0.0.md) | allOf | one |  |
-| Included by | [UnstructuredColumnLayerGridRepresentation.1.0.0](../work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.md) | allOf | one |  |
-| Included by | [UnstructuredGridRepresentation.1.0.0](../work-product-component/UnstructuredGridRepresentation.1.0.0.md) | allOf | one |  |
 | Included by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | allOf | one |  |
 | Included by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | allOf | one |  |
 | Included by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | allOf | one |  |

@@ -76,7 +76,7 @@
       "example": "some-user@some-company-cloud.com"
     },
     "ancestry": {
-      "description": "The links to data, which constitute the inputs.",
+      "description": "The links to data, which constitute the inputs, from which this record instance is derived.",
       "title": "Ancestry",
       "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
     },
@@ -109,7 +109,7 @@
             },
             "NaturalKeys": {
               "title": "Natural Keys",
-              "description": "Identifies the natural keys if declared. The keys are identified via the dot notation; example: assume the ProjectName is the natural key for a SeismicAcquisitionSurvey then the natural key reference would be \"[Data.ProjectName]\".",
+              "description": "Identifies the natural keys if declared. The keys are identified via the dot notation; example: assume the ProjectName is the natural key for a SeismicAcquisitionSurvey then the natural key reference would be \"[data.ProjectName]\".",
               "type": "array",
               "items": {
                 "type": "string"

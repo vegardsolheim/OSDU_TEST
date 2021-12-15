@@ -11,6 +11,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 * Link to &rarr; [Generated Schema Wellbore.1.0.0.json](../../Generated/master-data/Wellbore.1.0.0.json)
 * Link to &rarr; [Example Record Wellbore.1.0.0.json](../../Examples/master-data/Wellbore.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
+* Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
 * Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -35,8 +36,8 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 |createUser| |string|optional|Resource Object Creation User Reference|The user reference, which created the first version of this resource object. Set by the System.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|some-user@some-company-cloud.com|
 |modifyTime| |string|optional|Resource Object Version Creation DateTime|Timestamp of the time at which this version of the OSDU resource object was created. Set by the System. The value is a combined date-time string in ISO-8601 given in UTC.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2020-12-16T11:52:24.477Z|
 |modifyUser| |string|optional|Resource Object Version Creation User Reference|The user reference, which created this version of this resource object. Set by the System.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|some-user@some-company-cloud.com|
-|_ancestry_|_[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)_|_object_|_optional_|_Parent List_|_The links to data, which constitute the inputs. Fragment Description: A list of entity IDs in the data ecosystem, which act as legal parents to the current entity. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|ancestry.parents[]|[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)|string|optional|Parents|An array of none, one or many entity references in the data ecosystem, which identify the source of data in the legal sense. In contract to other relationships, the source record version is required. Example: the 'parents' will be queried when e.g. the subscription of source data services is terminated; access to the derivatives is also terminated.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
+|_ancestry_|_[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)_|_object_|_optional_|_Parent List_|_The links to data, which constitute the inputs, from which this record instance is derived. Fragment Description: A list of entity id:version references to record instances recorded in the data platform, from which the current record is derived and from which the legal tags must be derived. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|ancestry.parents[]|[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)|string|optional|Parents|An array of none, one or many entity references of 'direct parents' in the data platform, which mark the current record as a derivative. In contrast to other relationships, the source record version is required. During record creation or update the ancestry.parents[] relationships are used to collect the legal tags from the sources and aggregate them in the legal.legaltags[] array. As a consequence, should e.g., one or more of the legal tags of the source data expire, the access to the derivatives is also terminated. For details, see ComplianceService tutorial, 'Creating derivative Records'.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
 |_meta[]_|_[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_Frame of Reference Meta Data Item_|_The Frame of Reference meta data section linking the named properties to self-contained definitions. Fragment Description: A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -218,22 +219,31 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [ActivityPlan.1.0.0](ActivityPlan.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [BHARun.1.0.0](BHARun.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [CasingDesign.1.0.0](CasingDesign.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [IsolatedInterval.1.0.0](IsolatedInterval.1.0.0.md) | WellboreID | one |  |
-| Referred to by | [IsolatedInterval.1.0.0](IsolatedInterval.1.0.0.md) | IsolatedIntervalBases[].WellboreID | many (as array) |  |
+| Referred to by | [EvaluationPlan.1.0.0](EvaluationPlan.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeometricTargetSet.1.0.0](GeometricTargetSet.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [HoleSection.1.0.0](HoleSection.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | OffsetWellboreIDs[] | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [StratigraphicWellboreIntervalSet.1.0.0](../work-product-component/StratigraphicWellboreIntervalSet.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [Risk.1.0.0](Risk.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | ParentWellboreID | one |  |
+| Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].WellboreID | many (as array) |  |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | WellboreID | one |  |
+| Side-Car extension | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [WellboreArchitecture.1.0.0](WellboreArchitecture.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | WellboreID | one |  |
-| Referred to by | [WellboreOpeningInterval.1.0.0](WellboreOpeningInterval.1.0.0.md) | WellboreID | one |  |
-| Referred to by | [WellboreOpeningInterval.1.0.0](WellboreOpeningInterval.1.0.0.md) | VerticalMeasurementID | one |  |
 | Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | WellboreID | one |  |
  

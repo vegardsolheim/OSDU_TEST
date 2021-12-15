@@ -1,0 +1,826 @@
+{
+  "id": "osdu:master-data--ActivityPlan:1ab94d56-12c1-4406-bdd4-911be2ce21ac",
+  "kind": "osdu:wks:master-data--ActivityPlan:1.0.0",
+  "version": 1635454835338,
+  "legal": {
+    "legaltags": [
+      "slb-osdu-dev-sis-internal-hq-public-usa-dataset-1"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ]
+  },
+  "acl": {
+    "viewers": [
+      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
+    ],
+    "owners": [
+      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
+    ]
+  },
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
+    "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
+    "WellPlanningActivities": [
+      {
+        "Name": "Construct well",
+        "DepthRange": {
+          "HoleDepthStart": 0.0,
+          "HoleDepthEnd": 0.0,
+          "ActivityDepthStart": 0.0,
+          "ActivityDepthEnd": 0.0
+        },
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Construct%20well:",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L2:",
+        "ProductiveTimeDuration": 1578316.331342093,
+        "NonProductiveTimeDuration": 78915.81656710464,
+        "ActivityID": "aa494960-54c2-4f8d-8584-898f7d437cbc"
+      },
+      {
+        "Name": "Interwell rig move",
+        "DepthRange": {
+          "HoleDepthStart": 0.0,
+          "HoleDepthEnd": 0.0,
+          "ActivityDepthStart": 0.0,
+          "ActivityDepthEnd": 0.0
+        },
+        "ParentID": "aa494960-54c2-4f8d-8584-898f7d437cbc",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Interwell%20rig%20move:",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L3:",
+        "ProductiveTimeDuration": 28800.0,
+        "NonProductiveTimeDuration": 1440.0,
+        "ObjectReferencesID": [
+          "42375243-a23b-4323-93e5-5b0f34021732"
+        ],
+        "ActivityID": "53b0201a-1f5d-4f29-b068-e00b385e643e"
+      },
+      {
+        "Name": "Rig move to new location",
+        "DepthRange": {
+          "HoleDepthStart": 0.0,
+          "HoleDepthEnd": 0.0,
+          "ActivityDepthStart": 0.0,
+          "ActivityDepthEnd": 0.0
+        },
+        "ParentID": "53b0201a-1f5d-4f29-b068-e00b385e643e",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Rig%20move%20to%20new%20location:",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L4:",
+        "ProductiveTimeDuration": 28800.0,
+        "NonProductiveTimeDuration": 1440.0,
+        "ActivityID": "80e0f275-abaa-461e-996e-6b079cb82157"
+      },
+      {
+        "Name": "Move rig to new location",
+        "DepthRange": {
+          "HoleDepthStart": 0.0,
+          "HoleDepthEnd": 0.0,
+          "ActivityDepthStart": 0.0,
+          "ActivityDepthEnd": 0.0
+        },
+        "ParentID": "80e0f275-abaa-461e-996e-6b079cb82157",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Move%20rig%20to%20new%20location:",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L5:",
+        "ProductiveTimeDuration": 28800.0,
+        "NonProductiveTimeDuration": 1440.0,
+        "ActivityID": "285e1fc3-56e9-472c-bbfc-2a80851d6944"
+      },
+      {
+        "Name": "Transport rig to new location",
+        "DepthRange": {
+          "HoleDepthStart": 9.144,
+          "HoleDepthEnd": 9.144,
+          "ActivityDepthStart": 0.0,
+          "ActivityDepthEnd": 0.0
+        },
+        "ParentID": "285e1fc3-56e9-472c-bbfc-2a80851d6944",
+        "ProductiveTimeDuration": 28800.0,
+        "NonProductiveTimeDuration": 1440.0,
+        "ActivityID": "74b523ea-5f0a-4192-936b-65b11b64662e"
+      },
+      {
+        "Name": "Construct section | 17.5 in",
+        "DepthRange": {
+          "HoleDepthStart": 0.0,
+          "HoleDepthEnd": 0.0,
+          "ActivityDepthStart": 9.144,
+          "ActivityDepthEnd": 274.32
+        },
+        "ParentID": "aa494960-54c2-4f8d-8584-898f7d437cbc",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Construct%20section:",
+        "PredecessorsID": "53b0201a-1f5d-4f29-b068-e00b385e643e",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L3:",
+        "ProductiveTimeDuration": 115590.27358263466,
+        "NonProductiveTimeDuration": 5779.5136791317345,
+        "ObjectReferencesID": [
+          "341b6f97-8dc9-42bc-b825-0049d8753b51"
+        ],
+        "ActivityID": "e930edeb-9cb7-4b0b-9d23-8a0e1d35de8b"
+      },
+      {
+        "Name": "Drill section | 30–900 ft",
+        "DepthRange": {
+          "HoleDepthStart": 0.0,
+          "HoleDepthEnd": 0.0,
+          "ActivityDepthStart": 9.144,
+          "ActivityDepthEnd": 274.32
+        },
+        "ParentID": "e930edeb-9cb7-4b0b-9d23-8a0e1d35de8b",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Drill%20section:",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L4:",
+        "ProductiveTimeDuration": 64180.658629363636,
+        "NonProductiveTimeDuration": 3209.0329314681826,
+        "ActivityID": "8377e344-ab4f-411a-b736-e865005132ff"
+      },
+      {
+        "Name": "Drilling run | 30–900 ft",
+        "DepthRange": {
+          "HoleDepthStart": 9.144,
+          "HoleDepthEnd": 274.32,
+          "ActivityDepthStart": 9.144,
+          "ActivityDepthEnd": 274.32
+        },
+        "ParentID": "8377e344-ab4f-411a-b736-e865005132ff",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Drilling%20run:",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L5:",
+        "ProductiveTimeDuration": 64180.658629363636,
+        "NonProductiveTimeDuration": 3209.0329314681826,
+        "ActivityID": "8edbb259-e01e-4c25-afe9-b99ed1d2d376"
+      },
+      {
+        "Name": "Make up BHA | 0–30 ft",
+        "DepthRange": {
+          "HoleDepthStart": 9.144,
+          "HoleDepthEnd": 9.144,
+          "ActivityDepthStart": 0.0,
+          "ActivityDepthEnd": 9.144
+        },
+        "ParentID": "8edbb259-e01e-4c25-afe9-b99ed1d2d376",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "429ff43b-0156-4fc4-863a-b09c62149e69"
+      },
+      {
+        "Name": "Drill to depth | 17.5 in | 30–900 ft",
+        "DepthRange": {
+          "HoleDepthStart": 9.144,
+          "HoleDepthEnd": 274.32,
+          "ActivityDepthStart": 9.144,
+          "ActivityDepthEnd": 274.32
+        },
+        "ParentID": "8edbb259-e01e-4c25-afe9-b99ed1d2d376",
+        "ProductiveTimeDuration": 52070.92363636364,
+        "NonProductiveTimeDuration": 2603.546181818182,
+        "ActivityID": "3ca64b4e-6d10-41b1-85d3-2c3d32a8be95"
+      },
+      {
+        "Name": "Circulate to condition hole",
+        "DepthRange": {
+          "HoleDepthStart": 274.32,
+          "HoleDepthEnd": 274.32,
+          "ActivityDepthStart": 274.32,
+          "ActivityDepthEnd": 274.32
+        },
+        "ParentID": "8edbb259-e01e-4c25-afe9-b99ed1d2d376",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "a77b187b-7a64-47d3-b6d0-a59320f167d0"
+      },
+      {
+        "Name": "Trip out to depth | 900–463.42 ft",
+        "DepthRange": {
+          "HoleDepthStart": 274.32,
+          "HoleDepthEnd": 274.32,
+          "ActivityDepthStart": 274.32,
+          "ActivityDepthEnd": 141.2509247112
+        },
+        "ParentID": "8edbb259-e01e-4c25-afe9-b99ed1d2d376",
+        "ProductiveTimeDuration": 1309.7349930000003,
+        "NonProductiveTimeDuration": 65.48674965000002,
+        "ActivityID": "80057aa9-5800-4a86-9c04-02212c524eb1"
+      },
+      {
+        "Name": "Lay down BHA | 463.42–0 ft",
+        "DepthRange": {
+          "HoleDepthStart": 274.32,
+          "HoleDepthEnd": 274.32,
+          "ActivityDepthStart": 141.2509247112,
+          "ActivityDepthEnd": 0.0
+        },
+        "ParentID": "8edbb259-e01e-4c25-afe9-b99ed1d2d376",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "a8b27270-a289-46c8-a2d4-52f740f53155"
+      },
+      {
+        "Name": "Case section",
+        "DepthRange": {
+          "HoleDepthStart": 0.0,
+          "HoleDepthEnd": 0.0,
+          "ActivityDepthStart": 9.144,
+          "ActivityDepthEnd": 274.32
+        },
+        "ParentID": "e930edeb-9cb7-4b0b-9d23-8a0e1d35de8b",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Case%20section:",
+        "PredecessorsID": "8377e344-ab4f-411a-b736-e865005132ff",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L4:",
+        "ProductiveTimeDuration": 51409.614953271026,
+        "NonProductiveTimeDuration": 2570.480747663552,
+        "ActivityID": "4bc9ed35-51fc-4bac-9c4c-c7f712f9a4d2"
+      },
+      {
+        "Name": "Run casing",
+        "DepthRange": {
+          "HoleDepthStart": 9.144,
+          "HoleDepthEnd": 274.32,
+          "ActivityDepthStart": 9.144,
+          "ActivityDepthEnd": 274.32
+        },
+        "ParentID": "4bc9ed35-51fc-4bac-9c4c-c7f712f9a4d2",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Run%20casing:",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L5:",
+        "ProductiveTimeDuration": 51409.614953271026,
+        "NonProductiveTimeDuration": 2570.480747663552,
+        "ActivityID": "979a9855-f6be-428f-8d5c-e5a8ad9962fd"
+      },
+      {
+        "Name": "Rig up to run casing",
+        "DepthRange": {
+          "HoleDepthStart": 274.32,
+          "HoleDepthEnd": 274.32,
+          "ActivityDepthStart": 0.0,
+          "ActivityDepthEnd": 0.0
+        },
+        "ParentID": "979a9855-f6be-428f-8d5c-e5a8ad9962fd",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "c9bbf4c1-15b4-4319-a1ce-b9a808d93d35"
+      },
+      {
+        "Name": "Run in casing to depth | 13.625 in | 0–900 ft",
+        "DepthRange": {
+          "HoleDepthStart": 274.32,
+          "HoleDepthEnd": 274.32,
+          "ActivityDepthStart": 0.0,
+          "ActivityDepthEnd": 274.32
+        },
+        "ParentID": "979a9855-f6be-428f-8d5c-e5a8ad9962fd",
+        "ProductiveTimeDuration": 40609.614953271026,
+        "NonProductiveTimeDuration": 2030.4807476635515,
+        "ActivityID": "390061b3-1902-4686-9208-d67c0304e3fb"
+      },
+      {
+        "Name": "Circulate to condition hole",
+        "DepthRange": {
+          "HoleDepthStart": 274.32,
+          "HoleDepthEnd": 274.32,
+          "ActivityDepthStart": 274.32,
+          "ActivityDepthEnd": 274.32
+        },
+        "ParentID": "979a9855-f6be-428f-8d5c-e5a8ad9962fd",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "f684e6f3-84a5-4e3c-9548-43c550146dd1"
+      },
+      {
+        "Name": "Rig down after casing run",
+        "DepthRange": {
+          "HoleDepthStart": 274.32,
+          "HoleDepthEnd": 274.32,
+          "ActivityDepthStart": 274.32,
+          "ActivityDepthEnd": 274.32
+        },
+        "ParentID": "979a9855-f6be-428f-8d5c-e5a8ad9962fd",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "bfe6944b-9a36-48d7-846c-6cde2714381a"
+      },
+      {
+        "Name": "Construct section | 12.25 in",
+        "DepthRange": {
+          "HoleDepthStart": 0.0,
+          "HoleDepthEnd": 0.0,
+          "ActivityDepthStart": 274.32,
+          "ActivityDepthEnd": 1066.8
+        },
+        "ParentID": "aa494960-54c2-4f8d-8584-898f7d437cbc",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Construct%20section:",
+        "PredecessorsID": "e930edeb-9cb7-4b0b-9d23-8a0e1d35de8b",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L3:",
+        "ProductiveTimeDuration": 335619.1719899368,
+        "NonProductiveTimeDuration": 16780.958599496837,
+        "ObjectReferencesID": [
+          "494566fd-8058-4f59-bae2-03953ac2707c"
+        ],
+        "ActivityID": "9b83be09-b5c2-4a49-80e3-87e07453f613"
+      },
+      {
+        "Name": "Drill section | 900–3500 ft",
+        "DepthRange": {
+          "HoleDepthStart": 0.0,
+          "HoleDepthEnd": 0.0,
+          "ActivityDepthStart": 274.32,
+          "ActivityDepthEnd": 1066.8
+        },
+        "ParentID": "9b83be09-b5c2-4a49-80e3-87e07453f613",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Drill%20section:",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L4:",
+        "ProductiveTimeDuration": 282892.5344353516,
+        "NonProductiveTimeDuration": 14144.626721767578,
+        "ActivityID": "9d85ac3d-c3c9-40cf-a6fc-6fa106aa3784"
+      },
+      {
+        "Name": "Drilling run | 900–3500 ft",
+        "DepthRange": {
+          "HoleDepthStart": 274.32,
+          "HoleDepthEnd": 1066.8,
+          "ActivityDepthStart": 274.32,
+          "ActivityDepthEnd": 1066.8
+        },
+        "ParentID": "9d85ac3d-c3c9-40cf-a6fc-6fa106aa3784",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Drilling%20run:",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L5:",
+        "ProductiveTimeDuration": 282892.5344353516,
+        "NonProductiveTimeDuration": 14144.626721767578,
+        "ActivityID": "efb3865e-da7b-4c75-ba62-edd7b95c81ed"
+      },
+      {
+        "Name": "Make up BHA | 0–900 ft",
+        "DepthRange": {
+          "HoleDepthStart": 274.32,
+          "HoleDepthEnd": 274.32,
+          "ActivityDepthStart": 0.0,
+          "ActivityDepthEnd": 274.32
+        },
+        "ParentID": "efb3865e-da7b-4c75-ba62-edd7b95c81ed",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "4d24df33-8da2-4af1-a0e0-add24b4d5486"
+      },
+      {
+        "Name": "Drill to depth | 12.25 in | 900–3500 ft",
+        "DepthRange": {
+          "HoleDepthStart": 274.32,
+          "HoleDepthEnd": 1066.8,
+          "ActivityDepthStart": 274.32,
+          "ActivityDepthEnd": 1066.8
+        },
+        "ParentID": "efb3865e-da7b-4c75-ba62-edd7b95c81ed",
+        "ProductiveTimeDuration": 264455.9894353516,
+        "NonProductiveTimeDuration": 13222.799471767581,
+        "ActivityID": "d1b9ce3e-f131-4ea9-9968-49fbf51fbaa8"
+      },
+      {
+        "Name": "Circulate to condition hole",
+        "DepthRange": {
+          "HoleDepthStart": 1066.8,
+          "HoleDepthEnd": 1066.8,
+          "ActivityDepthStart": 1066.8,
+          "ActivityDepthEnd": 1066.8
+        },
+        "ParentID": "efb3865e-da7b-4c75-ba62-edd7b95c81ed",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "28a68147-c5b9-480d-8bd2-e24fc7bfb6a1"
+      },
+      {
+        "Name": "Trip out to depth | 3500–954.49 ft",
+        "DepthRange": {
+          "HoleDepthStart": 1066.8,
+          "HoleDepthEnd": 1066.8,
+          "ActivityDepthStart": 1066.8,
+          "ActivityDepthEnd": 290.927028
+        },
+        "ParentID": "efb3865e-da7b-4c75-ba62-edd7b95c81ed",
+        "ProductiveTimeDuration": 7636.545000000001,
+        "NonProductiveTimeDuration": 381.8272500000001,
+        "ActivityID": "b67299e2-ccb5-409f-a93b-f4c98fead111"
+      },
+      {
+        "Name": "Lay down BHA | 954.49–0 ft",
+        "DepthRange": {
+          "HoleDepthStart": 1066.8,
+          "HoleDepthEnd": 1066.8,
+          "ActivityDepthStart": 290.927028,
+          "ActivityDepthEnd": 0.0
+        },
+        "ParentID": "efb3865e-da7b-4c75-ba62-edd7b95c81ed",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "dfe7ebc4-c484-40ec-8e4e-577a96b863d7"
+      },
+      {
+        "Name": "Case section",
+        "DepthRange": {
+          "HoleDepthStart": 0.0,
+          "HoleDepthEnd": 0.0,
+          "ActivityDepthStart": 274.32,
+          "ActivityDepthEnd": 1066.8
+        },
+        "ParentID": "9b83be09-b5c2-4a49-80e3-87e07453f613",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Case%20section:",
+        "PredecessorsID": "9d85ac3d-c3c9-40cf-a6fc-6fa106aa3784",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L4:",
+        "ProductiveTimeDuration": 52726.637554585155,
+        "NonProductiveTimeDuration": 2636.3318777292584,
+        "ActivityID": "3571ad42-ff5a-402c-b542-bb541f9eee77"
+      },
+      {
+        "Name": "Run casing",
+        "DepthRange": {
+          "HoleDepthStart": 274.32,
+          "HoleDepthEnd": 1066.8,
+          "ActivityDepthStart": 274.32,
+          "ActivityDepthEnd": 1066.8
+        },
+        "ParentID": "3571ad42-ff5a-402c-b542-bb541f9eee77",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Run%20casing:",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L5:",
+        "ProductiveTimeDuration": 52726.637554585155,
+        "NonProductiveTimeDuration": 2636.3318777292584,
+        "ActivityID": "a15cabb6-ab37-46e9-a3a4-0178179d8015"
+      },
+      {
+        "Name": "Rig up to run casing",
+        "DepthRange": {
+          "HoleDepthStart": 1066.8,
+          "HoleDepthEnd": 1066.8,
+          "ActivityDepthStart": 0.0,
+          "ActivityDepthEnd": 0.0
+        },
+        "ParentID": "a15cabb6-ab37-46e9-a3a4-0178179d8015",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "470dc680-71e8-41cf-b092-6f579e18bed7"
+      },
+      {
+        "Name": "Run in casing to depth | 9.625 in | 0–3500 ft",
+        "DepthRange": {
+          "HoleDepthStart": 1066.8,
+          "HoleDepthEnd": 1066.8,
+          "ActivityDepthStart": 0.0,
+          "ActivityDepthEnd": 1066.8
+        },
+        "ParentID": "a15cabb6-ab37-46e9-a3a4-0178179d8015",
+        "ProductiveTimeDuration": 41926.637554585155,
+        "NonProductiveTimeDuration": 2096.331877729258,
+        "ActivityID": "0909b5b0-a3e7-4e29-8b5c-5f9c58057d19"
+      },
+      {
+        "Name": "Circulate to condition hole",
+        "DepthRange": {
+          "HoleDepthStart": 1066.8,
+          "HoleDepthEnd": 1066.8,
+          "ActivityDepthStart": 1066.8,
+          "ActivityDepthEnd": 1066.8
+        },
+        "ParentID": "a15cabb6-ab37-46e9-a3a4-0178179d8015",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "32b53658-43e1-4889-84a4-7e93895188de"
+      },
+      {
+        "Name": "Rig down after casing run",
+        "DepthRange": {
+          "HoleDepthStart": 1066.8,
+          "HoleDepthEnd": 1066.8,
+          "ActivityDepthStart": 1066.8,
+          "ActivityDepthEnd": 1066.8
+        },
+        "ParentID": "a15cabb6-ab37-46e9-a3a4-0178179d8015",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "8468940f-b99e-4b8d-a838-63f645562d59"
+      },
+      {
+        "Name": "Construct section | 8.5 in",
+        "DepthRange": {
+          "HoleDepthStart": 0.0,
+          "HoleDepthEnd": 0.0,
+          "ActivityDepthStart": 1066.8,
+          "ActivityDepthEnd": 3304.3748975616
+        },
+        "ParentID": "aa494960-54c2-4f8d-8584-898f7d437cbc",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Construct%20section:",
+        "PredecessorsID": "9b83be09-b5c2-4a49-80e3-87e07453f613",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L3:",
+        "ProductiveTimeDuration": 1098306.8857695216,
+        "NonProductiveTimeDuration": 54915.34428847607,
+        "ObjectReferencesID": [
+          "da97410e-b8fb-447e-848b-dbe88ca442b3"
+        ],
+        "ActivityID": "f996ded3-7149-4b32-85bc-79a3d48e26fb"
+      },
+      {
+        "Name": "Drill section | 3500–10841.12 ft",
+        "DepthRange": {
+          "HoleDepthStart": 0.0,
+          "HoleDepthEnd": 0.0,
+          "ActivityDepthStart": 1066.8,
+          "ActivityDepthEnd": 3304.3748975616
+        },
+        "ParentID": "f996ded3-7149-4b32-85bc-79a3d48e26fb",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Drill%20section:",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L4:",
+        "ProductiveTimeDuration": 983161.7864334574,
+        "NonProductiveTimeDuration": 49158.089321672865,
+        "ActivityID": "edffa8ae-44a3-42f7-9b37-add4eae957d6"
+      },
+      {
+        "Name": "Drilling run | 3500–7600 ft",
+        "DepthRange": {
+          "HoleDepthStart": 1066.8,
+          "HoleDepthEnd": 2316.48,
+          "ActivityDepthStart": 1066.8,
+          "ActivityDepthEnd": 2316.48
+        },
+        "ParentID": "edffa8ae-44a3-42f7-9b37-add4eae957d6",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Drilling%20run:",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L5:",
+        "ProductiveTimeDuration": 528302.0883424253,
+        "NonProductiveTimeDuration": 26415.10441712127,
+        "ActivityID": "4ca984f6-dd40-473d-bd78-42494c8f948e"
+      },
+      {
+        "Name": "Make up BHA | 0–1458.3 ft",
+        "DepthRange": {
+          "HoleDepthStart": 1066.8,
+          "HoleDepthEnd": 1066.8,
+          "ActivityDepthStart": 0.0,
+          "ActivityDepthEnd": 444.4902664152
+        },
+        "ParentID": "4ca984f6-dd40-473d-bd78-42494c8f948e",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "10ad4145-9e34-42a6-9ed6-5e396ed51249"
+      },
+      {
+        "Name": "Trip in to depth | 1458.3–3500 ft",
+        "DepthRange": {
+          "HoleDepthStart": 1066.8,
+          "HoleDepthEnd": 1066.8,
+          "ActivityDepthStart": 444.4902664152,
+          "ActivityDepthEnd": 1066.8
+        },
+        "ParentID": "4ca984f6-dd40-473d-bd78-42494c8f948e",
+        "ProductiveTimeDuration": 6125.095803000001,
+        "NonProductiveTimeDuration": 306.2547901500001,
+        "ActivityID": "6bb8a829-ef67-4ca7-aae2-5a0149d53a37"
+      },
+      {
+        "Name": "Drill to depth | 8.5 in | 3500–7600 ft",
+        "DepthRange": {
+          "HoleDepthStart": 1066.8,
+          "HoleDepthEnd": 2316.48,
+          "ActivityDepthStart": 1066.8,
+          "ActivityDepthEnd": 2316.48
+        },
+        "ParentID": "4ca984f6-dd40-473d-bd78-42494c8f948e",
+        "ProductiveTimeDuration": 492951.89673642535,
+        "NonProductiveTimeDuration": 24647.59483682127,
+        "ActivityID": "a2082480-ff5a-43dc-bd71-90c2cf9b30f9"
+      },
+      {
+        "Name": "Circulate to condition hole",
+        "DepthRange": {
+          "HoleDepthStart": 2316.48,
+          "HoleDepthEnd": 2316.48,
+          "ActivityDepthStart": 2316.48,
+          "ActivityDepthEnd": 2316.48
+        },
+        "ParentID": "4ca984f6-dd40-473d-bd78-42494c8f948e",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "5251a192-2550-4179-b3bd-5b1214920f61"
+      },
+      {
+        "Name": "Trip out to depth | 7600–1458.3 ft",
+        "DepthRange": {
+          "HoleDepthStart": 2316.48,
+          "HoleDepthEnd": 2316.48,
+          "ActivityDepthStart": 2316.48,
+          "ActivityDepthEnd": 444.4902664152
+        },
+        "ParentID": "4ca984f6-dd40-473d-bd78-42494c8f948e",
+        "ProductiveTimeDuration": 18425.095803000004,
+        "NonProductiveTimeDuration": 921.2547901500002,
+        "ActivityID": "ba53ac71-f2ee-411c-a357-debc1aff412d"
+      },
+      {
+        "Name": "Lay down BHA | 1458.3–0 ft",
+        "DepthRange": {
+          "HoleDepthStart": 2316.48,
+          "HoleDepthEnd": 2316.48,
+          "ActivityDepthStart": 444.4902664152,
+          "ActivityDepthEnd": 0.0
+        },
+        "ParentID": "4ca984f6-dd40-473d-bd78-42494c8f948e",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "e21d228b-ea1e-4fd0-bd75-088d6304709a"
+      },
+      {
+        "Name": "Drilling run | 7600–10841.12 ft",
+        "DepthRange": {
+          "HoleDepthStart": 2316.48,
+          "HoleDepthEnd": 3304.3748975616,
+          "ActivityDepthStart": 2316.48,
+          "ActivityDepthEnd": 3304.3748975616
+        },
+        "ParentID": "edffa8ae-44a3-42f7-9b37-add4eae957d6",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Drilling%20run:",
+        "PredecessorsID": "4ca984f6-dd40-473d-bd78-42494c8f948e",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L5:",
+        "ProductiveTimeDuration": 454859.698091032,
+        "NonProductiveTimeDuration": 22742.9849045516,
+        "ActivityID": "74c7e8ac-e8ab-4a0f-ba24-39ac0f59596c"
+      },
+      {
+        "Name": "Make up BHA | 0–158.53 ft",
+        "DepthRange": {
+          "HoleDepthStart": 2316.48,
+          "HoleDepthEnd": 2316.48,
+          "ActivityDepthStart": 0.0,
+          "ActivityDepthEnd": 48.3193194648
+        },
+        "ParentID": "74c7e8ac-e8ab-4a0f-ba24-39ac0f59596c",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "9fcb9308-a5ac-46ed-9f42-0aca3be590ba"
+      },
+      {
+        "Name": "Trip in to depth | 158.53–7600 ft",
+        "DepthRange": {
+          "HoleDepthStart": 2316.48,
+          "HoleDepthEnd": 2316.48,
+          "ActivityDepthStart": 48.3193194648,
+          "ActivityDepthEnd": 2316.48
+        },
+        "ParentID": "74c7e8ac-e8ab-4a0f-ba24-39ac0f59596c",
+        "ProductiveTimeDuration": 22324.416147000004,
+        "NonProductiveTimeDuration": 1116.2208073500003,
+        "ActivityID": "ba4da7ad-308c-450f-87aa-35c1501637e6"
+      },
+      {
+        "Name": "Drill to depth | 8.5 in | 7600–10841.12 ft",
+        "DepthRange": {
+          "HoleDepthStart": 2316.48,
+          "HoleDepthEnd": 3304.3748975616,
+          "ActivityDepthStart": 2316.48,
+          "ActivityDepthEnd": 3304.3748975616
+        },
+        "ParentID": "74c7e8ac-e8ab-4a0f-ba24-39ac0f59596c",
+        "ProductiveTimeDuration": 389687.4908210319,
+        "NonProductiveTimeDuration": 19484.3745410516,
+        "ActivityID": "6891201a-7ce3-4e75-b36a-c056b152347b"
+      },
+      {
+        "Name": "Circulate to condition hole",
+        "DepthRange": {
+          "HoleDepthStart": 3304.3748975616,
+          "HoleDepthEnd": 3304.3748975616,
+          "ActivityDepthStart": 3304.3748975616,
+          "ActivityDepthEnd": 3304.3748975616
+        },
+        "ParentID": "74c7e8ac-e8ab-4a0f-ba24-39ac0f59596c",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "6d08451b-54df-4fca-abb8-cac405ca760c"
+      },
+      {
+        "Name": "Trip out to depth | 10841.12–158.53 ft",
+        "DepthRange": {
+          "HoleDepthStart": 3304.3748975616,
+          "HoleDepthEnd": 3304.3748975616,
+          "ActivityDepthStart": 3304.3748975616,
+          "ActivityDepthEnd": 48.3193194648
+        },
+        "ParentID": "74c7e8ac-e8ab-4a0f-ba24-39ac0f59596c",
+        "ProductiveTimeDuration": 32047.791123000006,
+        "NonProductiveTimeDuration": 1602.3895561500003,
+        "ActivityID": "82421316-1dac-42c7-b690-1cca60b2713d"
+      },
+      {
+        "Name": "Lay down BHA | 158.53–0 ft",
+        "DepthRange": {
+          "HoleDepthStart": 3304.3748975616,
+          "HoleDepthEnd": 3304.3748975616,
+          "ActivityDepthStart": 48.3193194648,
+          "ActivityDepthEnd": 0.0
+        },
+        "ParentID": "74c7e8ac-e8ab-4a0f-ba24-39ac0f59596c",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "88ca5ab3-6f49-4e39-bbc0-17d74197384e"
+      },
+      {
+        "Name": "Case section",
+        "DepthRange": {
+          "HoleDepthStart": 0.0,
+          "HoleDepthEnd": 0.0,
+          "ActivityDepthStart": 1066.8,
+          "ActivityDepthEnd": 3304.3748975616
+        },
+        "ParentID": "f996ded3-7149-4b32-85bc-79a3d48e26fb",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Case%20section:",
+        "PredecessorsID": "edffa8ae-44a3-42f7-9b37-add4eae957d6",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L4:",
+        "ProductiveTimeDuration": 115145.09933606417,
+        "NonProductiveTimeDuration": 5757.25496680321,
+        "ActivityID": "f10a63e9-6cba-44f2-8529-cff99896bc47"
+      },
+      {
+        "Name": "Run casing",
+        "DepthRange": {
+          "HoleDepthStart": 1066.8,
+          "HoleDepthEnd": 3304.3748975616,
+          "ActivityDepthStart": 1066.8,
+          "ActivityDepthEnd": 3304.3748975616
+        },
+        "ParentID": "f10a63e9-6cba-44f2-8529-cff99896bc47",
+        "ActivityCodeID": "namespace:reference-data--ActivityCode:Run%20casing:",
+        "ActivityLevel": "namespace:reference-data--ActivityLevel:L5:",
+        "ProductiveTimeDuration": 115145.09933606417,
+        "NonProductiveTimeDuration": 5757.25496680321,
+        "ActivityID": "8afb07e4-eae3-49a8-b82d-3b9a23474cbb"
+      },
+      {
+        "Name": "Rig up to run casing",
+        "DepthRange": {
+          "HoleDepthStart": 3304.3748975616,
+          "HoleDepthEnd": 3304.3748975616,
+          "ActivityDepthStart": 0.0,
+          "ActivityDepthEnd": 0.0
+        },
+        "ParentID": "8afb07e4-eae3-49a8-b82d-3b9a23474cbb",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "f3bbd347-2c12-4716-8145-0e913e29d246"
+      },
+      {
+        "Name": "Run in casing to depth | 7 in | 0–10841.12 ft",
+        "DepthRange": {
+          "HoleDepthStart": 3304.3748975616,
+          "HoleDepthEnd": 3304.3748975616,
+          "ActivityDepthStart": 0.0,
+          "ActivityDepthEnd": 3304.3748975616
+        },
+        "ParentID": "8afb07e4-eae3-49a8-b82d-3b9a23474cbb",
+        "ProductiveTimeDuration": 104345.09933606417,
+        "NonProductiveTimeDuration": 5217.254966803209,
+        "ActivityID": "95341c02-cc7e-446a-9f01-71c7e6b4f3de"
+      },
+      {
+        "Name": "Circulate to condition hole",
+        "DepthRange": {
+          "HoleDepthStart": 3304.3748975616,
+          "HoleDepthEnd": 3304.3748975616,
+          "ActivityDepthStart": 3304.3748975616,
+          "ActivityDepthEnd": 3304.3748975616
+        },
+        "ParentID": "8afb07e4-eae3-49a8-b82d-3b9a23474cbb",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "c154bbcd-67d3-4ff2-a648-dc4ca814daea"
+      },
+      {
+        "Name": "Rig down after casing run",
+        "DepthRange": {
+          "HoleDepthStart": 3304.3748975616,
+          "HoleDepthEnd": 3304.3748975616,
+          "ActivityDepthStart": 3304.3748975616,
+          "ActivityDepthEnd": 3304.3748975616
+        },
+        "ParentID": "8afb07e4-eae3-49a8-b82d-3b9a23474cbb",
+        "ProductiveTimeDuration": 3600.0,
+        "NonProductiveTimeDuration": 180.0,
+        "ActivityID": "cb10a7c3-5786-4602-bfe4-d6be9507fa76"
+      }
+    ],
+    "ExtensionProperties": {
+      "Name": "Activity Plan",
+      "GenerateTime": "2021-10-28T12:54:45.2931043Z"
+    }
+  },
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "",
+      "propertyNames": [
+        "HoleDepthStart",
+        "HoleDepthEnd",
+        "ActivityDepthStart",
+        "ActivityDepthEnd"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "s",
+      "persistableReference": "",
+      "propertyNames": [
+        "ProductiveTimeDuration",
+        "NonProductiveTimeDuration"
+      ]
+    }
+  ]
+}

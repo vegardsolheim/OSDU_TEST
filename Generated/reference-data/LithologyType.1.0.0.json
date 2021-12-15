@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--LithologyType:1.0.0",
   "title": "LithologyType",
-  "description": "LithologyType describes types of compositions of geologic units. This set of reference values is inspired by Energistics RESQML. Examples: intrusive mud, intrusive clay, organic, evaporite salt, etc.",
+  "description": "Geological description for the type of lithology",
   "type": "object",
   "properties": {
     "id": {
@@ -76,7 +76,7 @@
       "example": "some-user@some-company-cloud.com"
     },
     "ancestry": {
-      "description": "The links to data, which constitute the inputs.",
+      "description": "The links to data, which constitute the inputs, from which this record instance is derived.",
       "title": "Ancestry",
       "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
     },
@@ -119,11 +119,10 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
-    "OSDU",
-    "Energistics"
+    "osdu"
   ],
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

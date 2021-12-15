@@ -122,7 +122,7 @@ class WorkedExamples(object):
     def __get_readme_referenced_kinds(md_path: str) -> list:
         result = []
         if os.path.isfile(md_path):
-            with open(md_path) as f:
+            with open(md_path, encoding=Constants.UTF8) as f:
                 content = f.read()
             links = dict(WorkedExamples.INLINE_LINK_RE.findall(content))
             for key, value in links.items():

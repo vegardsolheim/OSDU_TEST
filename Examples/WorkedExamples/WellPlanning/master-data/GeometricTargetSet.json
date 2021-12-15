@@ -1,0 +1,73 @@
+{
+  "id": "osdu:master-data--GeometricTargetSet:056af576-8040-4ef9-9c88-f933f02a753a",
+  "kind": "osdu:wks:master-data--GeometricTargetSet:1.0.0",
+  "version": 1635454828841,
+  "legal": {
+    "legaltags": [
+      "slb-osdu-dev-sis-internal-hq-public-usa-dataset-1"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ]
+  },
+  "acl": {
+    "viewers": [
+      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
+    ],
+    "owners": [
+      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
+    ]
+  },
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
+    "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
+    "WellboreName": "Jorge_Well-01",
+    "Targets": [
+      {
+        "Name": "Target # 1",
+        "Type": "namespace:reference-data--TargetType:unknown:",
+        "Location": {
+          "Coordinates": [
+            {
+              "y": 32.12549396789688,
+              "x": -103.98255311810178
+            }
+          ]
+        },
+        "Geometry": {
+          "Shape": "namespace:reference-data--TargetShape:Point:"
+        }
+      },
+      {
+        "Name": "Target #2",
+        "Type": "namespace:reference-data--TargetType:unknown:",
+        "Location": {
+          "Coordinates": [
+            {
+              "y": 32.13367715536589,
+              "x": -103.98775207629409
+            }
+          ]
+        },
+        "Geometry": {
+          "Shape": "namespace:reference-data--TargetShape:Point:"
+        }
+      },
+      {
+        "Name": "CP_SNudge (Katy Nov_USL_KF5.pet)",
+        "Type": "namespace:reference-data--TargetType:unknown:",
+        "Location": {
+          "Coordinates": [
+            {
+              "y": 32.12354301392657,
+              "x": -103.98156737522785
+            }
+          ]
+        },
+        "Geometry": {
+          "Shape": "namespace:reference-data--TargetShape:Point:"
+        }
+      }
+    ]
+  }
+}
