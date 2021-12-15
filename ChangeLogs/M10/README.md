@@ -110,11 +110,11 @@ LogCurveFamily is augmented with relationships. Previously the relationships wer
 
 ### LogCurveFamily:1.1.0 New Properties
 
-| LogCurveFamily:1.1.0 Property Name | Target Type                                                                                        |
-|------------------------------------|----------------------------------------------------------------------------------------------------|
-| data.PropertyType.PropertyTypeID   | `osdu:wks:reference-data--PropertyType:1.0.0`                                                      |
-| data.PropertyType.Name             | The name of the PropertyType, de-normalized, derived from the record referenced in PropertyTypeID. |
-| data.UnitQuantityID                | `osdu:wks:reference-data--UnitQuantity:1.0.0`                                                      | 
+| LogCurveFamily:1.1.0 Property Name | Target Type |
+|---|---|
+|data.PropertyType.PropertyTypeID | `osdu:wks:reference-data--PropertyType:1.0.0`|
+|data.PropertyType.Name|The name of the PropertyType, de-normalized, derived from the record referenced in PropertyTypeID.|
+|data.UnitQuantityID | `osdu:wks:reference-data--UnitQuantity:1.0.0`| 
 
 [Back to TOC](#TOC)
 
@@ -174,9 +174,6 @@ Additional values have been added to support checkshots and time-depth curves re
 | `osdu:wks:reference-data--SeismicGatherType:1.0.0`      | The type of gathers represented in seismic pre-stack datasets.                                                     | OPEN              | 10                  | [SeismicGatherType.1.0.0.xlsx](../../Published/SeismicGatherType.1.0.0.xlsx)           | [SeismicGatherType.1.0.0.json](../../Manifests/reference-data/OPEN/SeismicGatherType.1.0.0.json)           |
 | `osdu:wks:reference-data--SeismicReceiverType:1.0.0`    | A catalog member defining a receiver type in seismic data acquisition.                                             | OPEN              | 6                   | [SeismicReceiverType.1.0.0.xlsx](../../Published/SeismicReceiverType.1.0.0.xlsx)       | [SeismicReceiverType.1.0.0.json](../../Manifests/reference-data/OPEN/SeismicReceiverType.1.0.0.json)       |
 | `osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0`  | The types of sorting orders for pre-stack seismic datasets. It describes the trace order of the persisted dataset. | OPEN              | 8                   | [SeismicTraceSortOrder.1.0.0.xlsx](../../Published/SeismicTraceSortOrder.1.0.0.xlsx)   | [SeismicTraceSortOrder.1.0.0.json](../../Manifests/reference-data/OPEN/SeismicTraceSortOrder.1.0.0.json)   |
-| Name      | Description                                                                                     | Code      |
-|-----------|-------------------------------------------------------------------------------------------------|-----------|
-| TimeDepth | This Main Family contains CheckshotOneWayTime, CheckshotTwoWayTime, OneWayTime, and TwoWayTime. | TimeDepth |
 
 [Back to TOC](#TOC)
 
@@ -236,5 +233,16 @@ schema fragment included by every OSDU entity type.
 | kind                                                    | Description                                                                                                                                                                                                                                                                                                                    | Number of Records | Governance<br>Model | Workbook                                                                               | Manifest                                                                                                    |
 |---------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|---------------------|----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
 | `osdu:wks:reference-data--TechnicalAssuranceType:1.0.0` | The reference value type describing a record's overall suitability and quality for consumption. Certified records should require additional consideration by applications before creating new versions. If this is not populated then one can assume the data has not been evaluated or its quality is unknown (=Unevaluated). | FIXED             | 5                   | [TechnicalAssuranceType.1.0.0.xlsx](../../Published/TechnicalAssuranceType.1.0.0.xlsx) | [TechnicalAssuranceType.1.0.0.json](../../Manifests/reference-data/FIXED/TechnicalAssuranceType.1.0.0.json) |
+
+[Back to TOC](#TOC)
+
+## GeoReferencedImageType
+
+A new reference value type was added to characterize geo-referenced images.
+
+
+| kind | Description | Number of Records | Governance<br>Model | Workbook | Manifest |
+|---|---|---|---|---|---|
+| `osdu:wks:reference-data--GeoReferencedImageType:1.0.0` | The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain. | 4 | FIXED | [GeoReferencedImageType.1.0.0.xlsx](../../Published/GeoReferencedImageType.1.0.0.xlsx) | [GeoReferencedImageType.1.0.0.json](../../Manifests/reference-data/FIXED/GeoReferencedImageType.1.0.0.json) |
 
 [Back to TOC](#TOC)

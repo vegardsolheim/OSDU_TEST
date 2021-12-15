@@ -235,6 +235,11 @@
     "FileName": "Manifests/reference-data/OPEN/GeoPoliticalEntityType.1.0.0.json"
   },
   {
+    "kind": "reference-data--GeoReferencedImageType:1.0.0",
+    "Key": "GeoReferencedImageType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/GeoReferencedImageType.1.0.0.json"
+  },
+  {
     "kind": "reference-data--GeologicalFormation:1.0.0",
     "Key": "GeologicalFormation.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/GeologicalFormation.1.0.0.json"
