@@ -22,11 +22,11 @@
       },
       "data": {
         "Name": "I",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
+        "Description": "Linked to FacetType direction: Indicates that the property is aligned with the I axis. For instance permeability in the I direction.",
         "Code": "I",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -50,11 +50,11 @@
       },
       "data": {
         "Name": "J",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
+        "Description": "Linked to FacetType direction: Indicates that the property property is aligned with the J axis. For instance permeability in the J direction.",
         "Code": "J",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -78,11 +78,11 @@
       },
       "data": {
         "Name": "K",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
+        "Description": "Linked to FacetType direction: Indicates that the  property is aligned with the K axis. For instance vertical permeability (along K).",
         "Code": "K",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -106,11 +106,11 @@
       },
       "data": {
         "Name": "X",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
+        "Description": "Linked to FacetType direction: Indicates that the property is defined along X direction. ",
         "Code": "X",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -134,11 +134,11 @@
       },
       "data": {
         "Name": "Y",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
+        "Description": "Linked to FacetType direction: Indicates that the property is defined along Y direction. ",
         "Code": "Y",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -162,11 +162,11 @@
       },
       "data": {
         "Name": "Z",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
+        "Description": "Linked to FacetType direction: Indicates that the property  is defined along Z direction. ",
         "Code": "Z",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -190,11 +190,11 @@
       },
       "data": {
         "Name": "I+",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
+        "Description": "Linked to FacetType direction: Indicates that the property is directional along I direction for a reservoir grid (along increasing I values)",
         "Code": "I+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -218,11 +218,11 @@
       },
       "data": {
         "Name": "J+",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
+        "Description": "Linked to FacetType direction: Indicates that the property is directional along J direction for a reservoir grid (along increasing J values)",
         "Code": "J+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -246,11 +246,11 @@
       },
       "data": {
         "Name": "K+",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
+        "Description": "Linked to FacetType direction: Indicates that the property is directional along K direction for a reservoir grid (along increasing K values)",
         "Code": "K+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -274,11 +274,11 @@
       },
       "data": {
         "Name": "X+",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
+        "Description": "Linked to FacetType direction: Indicates that the property is directional along X direction for vectorial properties (along increasing X values)",
         "Code": "X+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -302,11 +302,11 @@
       },
       "data": {
         "Name": "Y+",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
+        "Description": "Linked to FacetType direction: Indicates that the property is directional along Y direction for vectorial properties (along increasing Y values)",
         "Code": "Y+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -330,11 +330,11 @@
       },
       "data": {
         "Name": "Z+",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
+        "Description": "Linked to FacetType direction: Indicates that the property is directional along Z direction for vectorial properties (along increasing Z values)",
         "Code": "Z+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -358,11 +358,11 @@
       },
       "data": {
         "Name": "I-",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
+        "Description": "Linked to FacetType direction: Indicates that the property is directional along I direction for a reservoir grid (along decreasing I values)",
         "Code": "I-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -386,11 +386,11 @@
       },
       "data": {
         "Name": "J-",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
+        "Description": "Linked to FacetType direction: Indicates that the property is directional along J direction for a reservoir grid (along decreasing J values)",
         "Code": "J-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -414,11 +414,11 @@
       },
       "data": {
         "Name": "K-",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
+        "Description": "Linked to FacetType direction: Indicates that the property is directional along K direction for a reservoir grid (along decreasing K values)",
         "Code": "K-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -442,11 +442,11 @@
       },
       "data": {
         "Name": "X-",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
+        "Description": "Linked to FacetType direction: Indicates that the property is directional along X direction for vectorial properties (along decreasing X values)",
         "Code": "X-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -470,11 +470,11 @@
       },
       "data": {
         "Name": "Y-",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
+        "Description": "Linked to FacetType direction: Indicates that the property is directional along X direction for vectorial properties (along decreasing Y values)",
         "Code": "Y-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -498,11 +498,11 @@
       },
       "data": {
         "Name": "Z-",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.",
+        "Description": "Linked to FacetType direction: Indicates that the property is directional along X direction for vectorial properties (along decreasing Z values)",
         "Code": "Z-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -526,11 +526,11 @@
       },
       "data": {
         "Name": "net",
-        "Description": "Linked to FacetType netgross: Indicates that the property is of kind net or gross, i.e., indicates that the spatial support of a property is averaged only over the net rock or all of the rock. rock or all of the rock.",
+        "Description": "Linked to FacetType netgross: Indicates that the property is of kind net, for instance indicates that the spatial support of a property is averaged only over the net rock",
         "Code": "net",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -554,11 +554,11 @@
       },
       "data": {
         "Name": "gross",
-        "Description": "Linked to FacetType netgross: Indicates that the property is of kind net or gross, i.e., indicates that the spatial support of a property is averaged only over the net rock or all of the rock. rock or all of the rock.",
+        "Description": "Linked to FacetType netgross: Indicates that the property is of kind gross,for instance indicates that the spatial support of a property is averaged over the gross rock ",
         "Code": "gross",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -582,11 +582,11 @@
       },
       "data": {
         "Name": "plus",
-        "Description": "Linked to FacetType direction and used in association with an axis definition such as I, J, K, X, Y, Z, ...: Indicates the direction on a particular axis. Example \"T-\" : My property is associated to the negative direction of my T axis.",
+        "Description": "Linked to FacetType side: Indicates on which side of a surface the property applies, in this case it indicates a plus side",
         "Code": "plus",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -610,11 +610,11 @@
       },
       "data": {
         "Name": "minus",
-        "Description": "Linked to FacetType direction and used in association with an axis definition such as I, J, K, X, Y, Z, ...: Indicates the direction on a particular axis. Example \"T+\" : My property is associated to the positive direction of my T axis.",
+        "Description": "Linked to FacetType side: Indicates on which side of a surface the property applies, in this case it indicates a minus side",
         "Code": "minus",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -638,11 +638,11 @@
       },
       "data": {
         "Name": "average",
-        "Description": "Linked to FacetType Statistics - Indicates values such as minimum, maximum, average, etc.",
+        "Description": "Linked to FacetType Statistics - Indicates that property value defines a average (i.e. average property) ",
         "Code": "average",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -666,11 +666,11 @@
       },
       "data": {
         "Name": "maximum",
-        "Description": "Linked to FacetType Statistics - Indicates values such as minimum, maximum, average, etc.",
+        "Description": "Linked to FacetType Statistics - Indicates that property value defines a maximum ",
         "Code": "maximum",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -694,11 +694,11 @@
       },
       "data": {
         "Name": "minimum",
-        "Description": "Linked to FacetType Statistics - Indicates values such as minimum, maximum, average, etc.",
+        "Description": "Linked to FacetType Statistics - Indicates that property value defines a minimum ",
         "Code": "minimum",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -722,11 +722,11 @@
       },
       "data": {
         "Name": "minimum threshold",
-        "Description": "Linked to FacetType Statistics - Indicates values such as minimum, maximum, average, etc.",
+        "Description": "Linked to FacetType Statistics - Indicates that property value defines a minimum threshold",
         "Code": "minimum threshold",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -750,11 +750,11 @@
       },
       "data": {
         "Name": "maximum threshold",
-        "Description": "Linked to FacetType Statistics - Indicates values such as minimum, maximum, average, etc.",
+        "Description": "Linked to FacetType Statistics - Indicates that property value defines a maximum threshold",
         "Code": "maximum threshold",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -834,11 +834,11 @@
       },
       "data": {
         "Name": "reservoir condition",
-        "Description": "Linked to FacetType conditions: Indicates condition of how the property was acquired, e.g., distinguishing surface condition of a fluid compared to reservoir conditions.",
+        "Description": "Linked to FacetType conditions: Indicates condition of how the property was acquired, e.g.,  reservoir conditions.",
         "Code": "reservoir condition",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     },
     {
@@ -946,11 +946,11 @@
       },
       "data": {
         "Name": "condensate",
-        "Description": "Linked to FacetType \"what\". Indicates that the gas is the element a measure is based on. ",
+        "Description": "Linked to FacetType \"what\". Indicates that condensate is the element a measure is based on. ",
         "Code": "condensate",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA ae720efd."
+        "Source": "Workbook Authoring/FacetRole.1.0.0.xlsx; commit SHA 37f17bcc."
       }
     }
   ]

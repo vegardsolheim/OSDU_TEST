@@ -101,12 +101,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
           }
         ],
-        "Description": "Volume of the hydrostatic column for which only the oleic and aqueous phases may be mobile. Typically below the gas-oil Pc=0 free fluid surface.Pc(gas-oil)=0 free fluid surface.",
+        "Description": "Volume of the hydrostatic column for which only the oil and aqueous phases may be mobile. Typically below Pc(gas-oil)=0 free fluid surface.",
         "Code": "OilColumn",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "AttributionRevision": "2",
-        "Source": "Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA 111b4daf."
+        "Source": "Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA 82051e70."
       }
     },
     {
