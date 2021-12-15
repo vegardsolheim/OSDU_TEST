@@ -285,7 +285,7 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    "StratigraphicUnitInterpretation" --> "1" "DepositionGeometryType" : "DepositionGeometryTypeID"
    "DepositionGeometryType" *-- "1" "AbstractReferenceType" : "allOf"
    class "StratigraphicUnitType" <<reference-data>>
-   "StratigraphicUnitInterpretation" --> "1" "StratigraphicUnitType" : "StratigraphicUnitTypeID"
+   "StratigraphicUnitInterpretation" --> "1" "StratigraphicUnitType" : "StratigraphicRoleTypeID"
    "StratigraphicUnitType" *-- "1" "AbstractReferenceType" : "allOf"
    "AbstractRepresentation" --> "1" "StructuralOrganizationInterpretation" : "InterpretationID"
    "AbstractRepresentation" --> "1" "FaultInterpretation" : "InterpretationID"
@@ -319,7 +319,7 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    "UnstructuredGridRepresentation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "UnstructuredGridRepresentation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "UnstructuredGridRepresentation" *-- "1" "AbstractGridRepresentation" : "allOf"
-   "AbstractGridRepresentation" --> "1" "work-product-component/AnyObject" : "StratigraphicOrganizationInterpretationID"
+   "AbstractGridRepresentation" --> "1" "work-product-component/AnyObject" : "StratigraphicColumnRankInterpretationID"
    "AbstractGridRepresentation" --> "*" "RockFluidOrganizationInterpretation" : "RockFluidOrganizationInterpretationIDS[]"
    abstract class "AbstractUnstructuredGridPatch" <<abstract>>
    "UnstructuredGridRepresentation" *-- "1" "AbstractUnstructuredGridPatch" : "allOf"

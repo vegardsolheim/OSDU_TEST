@@ -119,6 +119,7 @@ The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic,
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [StratigraphicColumnRankInterpretation.1.0.0](../work-product-component/StratigraphicColumnRankInterpretation.1.0.0.md) | StratigraphicRoleType | one |  |
 | Referred to by | [StratigraphicColumnRankUnitType.1.0.0](StratigraphicColumnRankUnitType.1.0.0.md) | StratigraphicRoleTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

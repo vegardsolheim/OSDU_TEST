@@ -131,6 +131,7 @@ The reference value type defining a column position in a stratigraphic chart, wh
 |-----|-----|-----|-----|-----|
 | Referred to by | [ChronoStratigraphy.1.0.0](ChronoStratigraphy.1.0.0.md) | StratigraphicColumnRankUnitTypeID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [StratigraphicColumnRankInterpretation.1.0.0](../work-product-component/StratigraphicColumnRankInterpretation.1.0.0.md) | StratigraphicColumnRankUnitType | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

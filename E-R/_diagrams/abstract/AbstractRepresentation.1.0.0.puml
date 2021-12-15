@@ -284,7 +284,7 @@ abstract class "AbstractRepresentation" <<abstract>>
    "StratigraphicUnitInterpretation" --> "1" "DepositionGeometryType" : "DepositionGeometryTypeID"
    "DepositionGeometryType" *-- "1" "AbstractReferenceType" : "allOf"
    class "StratigraphicUnitType" <<reference-data>>
-   "StratigraphicUnitInterpretation" --> "1" "StratigraphicUnitType" : "StratigraphicUnitTypeID"
+   "StratigraphicUnitInterpretation" --> "1" "StratigraphicUnitType" : "StratigraphicRoleTypeID"
    "StratigraphicUnitType" *-- "1" "AbstractReferenceType" : "allOf"
    "AbstractRepresentation" --> "1" "StructuralOrganizationInterpretation" : "InterpretationID"
    "AbstractRepresentation" --> "1" "FaultInterpretation" : "InterpretationID"
