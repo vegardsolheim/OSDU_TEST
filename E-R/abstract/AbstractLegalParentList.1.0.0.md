@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # Parent List 
-A list of entity IDs in the data ecosystem, which act as legal parents to the current entity. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible.
+A list of entity id:version references to record instances recorded in the data platform, from which the current record is derived and from which the legal tags must be derived. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractLegalParentList:1.0.0`
 * Link to &rarr; [Authoring Schema AbstractLegalParentList.1.0.0.json](../../Authoring/abstract/AbstractLegalParentList.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractLegalParentList.1.0.0.json](../../Generated/abstract/AbstractLegalParentList.1.0.0.json)
@@ -15,7 +15,7 @@ A list of entity IDs in the data ecosystem, which act as legal parents to the cu
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|parents[]| |string|optional|Parents|An array of none, one or many entity references in the data ecosystem, which identify the source of data in the legal sense. In contract to other relationships, the source record version is required. Example: the 'parents' will be queried when e.g. the subscription of source data services is terminated; access to the derivatives is also terminated.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
+|parents[]| |string|optional|Parents|An array of none, one or many entity references of 'direct parents' in the data platform, which mark the current record as a derivative. In contrast to other relationships, the source record version is required. During record creation or update the ancestry.parents[] relationships are used to collect the legal tags from the sources and aggregate them in the legal.legaltags[] array. As a consequence, should e.g., one or more of the legal tags of the source data expire, the access to the derivatives is also terminated. For details, see ComplianceService tutorial, 'Creating derivative Records'.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

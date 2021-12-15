@@ -50,6 +50,7 @@
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "WellPlanningWellID": "namespace:master-data--WellPlanningWell:SomeUniqueWellPlanningWellID:",
     "SurveyProgramIDs": [

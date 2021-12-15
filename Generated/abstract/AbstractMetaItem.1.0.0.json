@@ -41,7 +41,7 @@
         },
         "propertyNames": {
           "title": "UOM Property Names",
-          "description": "The list of property names, to which this meta data item provides Unit context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like \"Data.StructureA.PropertyB\" to define a unique context.",
+          "description": "The list of property names, to which this meta data item provides Unit context to. A full path like \"StructureA.PropertyB\" is required to define a unique context; \"data\" is omitted since frame-of reference normalization only applies to the data block.",
           "type": "array",
           "example": [
             "HorizontalDeflection.EastWest",
@@ -92,7 +92,7 @@
         },
         "propertyNames": {
           "title": "CRS Property Names",
-          "description": "The list of property names, to which this meta data item provides CRS context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like \"Data.StructureA.PropertyB\" to define a unique context.",
+          "description": "The list of property names, to which this meta data item provides CRS context to. A full path like \"StructureA.PropertyB\" is required to define a unique context; \"data\" is omitted since frame-of reference normalization only applies to the data block.",
           "type": "array",
           "example": [
             "KickOffPosition.X",
@@ -131,7 +131,7 @@
         },
         "propertyNames": {
           "title": "DateTime Property Names",
-          "description": "The list of property names, to which this meta data item provides DateTime context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like \"Data.StructureA.PropertyB\" to define a unique context.",
+          "description": "The list of property names, to which this meta data item provides DateTime context to. A full path like \"StructureA.PropertyB\" is required to define a unique context; \"data\" is omitted since frame-of reference normalization only applies to the data block.",
           "type": "array",
           "example": [
             "Acquisition.StartTime",
@@ -170,7 +170,7 @@
         },
         "propertyNames": {
           "title": "AzimuthReference Property Names",
-          "description": "The list of property names, to which this meta data item provides AzimuthReference context to. Data structures, which come in a single frame of reference, can register the property name, others require a full path like \"Data.StructureA.PropertyB\" to define a unique context.",
+          "description": "The list of property names, to which this meta data item provides AzimuthReference context to. A full path like \"StructureA.PropertyB\" is required to define a unique context; \"data\" is omitted since frame-of reference normalization only applies to the data block.",
           "type": "array",
           "example": [
             "Bearing"
