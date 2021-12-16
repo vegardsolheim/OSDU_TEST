@@ -209,8 +209,12 @@ class OsduSchemaComposer(object):
         self.__customize_governance_authorities(governance_authorities)
         if natural_keys:
             data_record['NaturalKeys'] = natural_keys
-        if len(governance_model) > 0 and (
-                Constants.is_schema_a_reference_data_type(schema) or governance_model != 'LOCAL'):
+        if governance_model != '' and (
+            (
+                Constants.is_schema_a_reference_data_type(schema)
+                or governance_model != 'LOCAL'
+            )
+        ):
             data_record['GovernanceModel'] = governance_model
 
     @staticmethod
@@ -637,7 +641,7 @@ class OsduSchemaComposer(object):
             for info in infos:
                 pattern = derived_properties.name_to_pattern.get(rel_name)
                 groups, entities = Constants.unpack_pattern(pattern)
-                for i, entity in enumerate(entities):
+                for entity in entities:
                     self.__check_that_property_exists_in_target(entity, info)
                 if len(entities) == 0:
                     prp = info.get(DerivedPropertiesAndRelationships.DERIVE_PROPERTY_NAME).split('.')[-1]
@@ -1122,7 +1126,11 @@ class OsduSchemaComposer(object):
             for i, key in enumerate(ref_value_types):
                 related_types = self.__get_reference_value_relations(key)
                 for dep in related_types:
-                    if dep not in ref_value_types[0:i] and dep not in n_done and key != dep:
+                    if (
+                        dep not in ref_value_types[:i]
+                        and dep not in n_done
+                        and key != dep
+                    ):
                         n_done.append(dep)
                         recursive_types.append([key, dep])
                         swap = True
