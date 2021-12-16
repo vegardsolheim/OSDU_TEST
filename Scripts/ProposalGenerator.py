@@ -144,7 +144,7 @@ class ProposalGenerator(object):
                 start_idx = self.__scan_properties(ws, one_of, start_idx=start_idx)
         elif not self.__is_extension(schema):
             required = schema.get(Constants.REQUIRED, list())
-            for n, (k, p) in enumerate(prp.items()):
+            for k, p in prp.items():
                 record = self.__make_property_record(k, p, required)
                 self.workbook.add_record_to_sheet(ws, record, start_idx)
                 start_idx += 1
@@ -436,9 +436,9 @@ class ProposalGenerator(object):
             result[Pgc.HDR_GTY] = kind.split(':')[-2].split(Constants.SEPARATOR_UNESCAPED)[0]
         if result[Pgc.HDR_GTY] == result[Pgc.HDR_NAM]:  # this is not a real group-type
             result[Pgc.HDR_GTY] = self.folder  # derive pseudo group-type from path
-        if result[Pgc.HDR_GTY] == 'master-data':
+        if result[Pgc.HDR_GTY] == Constants.MASTER_DATA_GROUP_TYPE:  # 'master-data'
             self.__set_master_sub_type(result, side_car)
-        elif result[Pgc.HDR_GTY] == 'work-product-component':
+        elif result[Pgc.HDR_GTY] == Constants.WPC_GROUP_TYPE:  # 'work-product-component'
             self.__set_wpc_sub_type(result, side_car)
         self.__set_virtual_property_defaults(result)
         return result
@@ -481,12 +481,20 @@ class ProposalGenerator(object):
                 elif 'AbstractFacility' in d_ref:
                     result[Pgc.HDR_GTY] = Constants.MASTER_DATA_FACILITY
 
-    @staticmethod
-    def __set_wpc_sub_type(result: dict, side_car: Union[list, None]):
+    def __set_wpc_sub_type(self, result: dict, side_car: Union[list, None]):
         if side_car is not None:
             result[Pgc.HDR_GTY] = 'work-product-component/SideCar'
         else:
-            result[Pgc.HDR_GTY] = 'work-product-component'
+            result[Pgc.HDR_GTY] = self.__wpc_abstraction()
+
+    def __wpc_abstraction(self) -> str:
+        result = 'work-product-component'
+        all_of = self.generated.get(Constants.PROPERTIES, {}).get(Constants.SYS_DATA, {}).get(Constants.ALL_OF, [])
+        for one in all_of:
+            d_ref = one.get(Constants.D_REF) if isinstance(one, dict) else None
+            if d_ref is not None and 'AbstractWPCActivity' in d_ref:
+                return '{}/Activity'.format(result)
+        return result
 
     def __get_sem_version_number(self, kind: str) -> str:
         sm = self.sem_version if self.sem_version is not None else kind.split(':')[-1]

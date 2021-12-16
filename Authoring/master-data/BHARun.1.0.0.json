@@ -41,6 +41,15 @@
           "x-osdu-attribution-revision": "evergreen",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
+        "HoleSectionID": {
+          "type": "string",
+          "title": "Hole Section ID",
+          "description": "This represents a foreign key to the Hole Section in which this BHA Run was performed.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "evergreen",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-HoleSection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
         "ActivityStartDateTime": {
           "type": "string",
           "title": "Activity Start Date-Time",

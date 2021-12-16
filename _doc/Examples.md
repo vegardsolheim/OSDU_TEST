@@ -23,8 +23,7 @@ The _SelfContainedSchemas_ folder is excluded from GitLab.
 
 Usage:
 ```
-python Examples.py -h
-usage: Examples.py [-h] [-e E] [-v V] [-s] [-q]
+usage: Examples.py [-h] [-e E] [-v V] [-s] [-q] [-file]
 
 Given the generated schemas, create example records, or validate records. If
 neither -v nor -e is specified all worked example records are validated as
@@ -39,6 +38,7 @@ optional arguments:
               the schema to validate against unless -e defines a schema.
   -s          Save self-contained schemas (default false)
   -q          Quick, skip reference-value validation (default false)
+  -file       print file name prior to validation (default false)
 ```
 
 ## Example generation
@@ -79,31 +79,31 @@ It will take the following priority:
 
 # Environment Variables
 
-Environment Variable Name | Description
-------------|-----------
-REFERENCE_VALUES_REPO | path to a local copy of the [OSDU reference value repo](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values). 
+| Environment Variable Name | Description                                                                                                                                       |
+|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| REFERENCE_VALUES_REPO     | path to a local copy of the [OSDU reference value repo](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values). |
 
 # Variables in JSON
 Manifests are by default created with variables enclosed by double curly braces, e.g. {{VARIABLE}}.
 
-Variable Symbol in record(s) | Replacement in validation | Descriptions
--------|---------------|--------------
-`{{NAMESPACE}}` | `namespace` | The OSDU instance name or partition ID (globally unique).
-`{{DATA_OWNERS_GROUP}}` | `data-owners@osdu.com` | The data owners group as email address.
-`{{DATA_VIEWERS_GROUP}}` | `everybody@osdu.com` | The data viewers group as email address.
-`{{LEGAL_TAG}}` | `SomeLegalTag` | The legal tag used for the record
-`{{ISO_3166_ALPHA_2_CODE}}` | `US` | 2-letter country code for `otherRelevantDataCountries`.
+| Variable Symbol in record(s) | Replacement in validation | Descriptions                                              |
+|------------------------------|---------------------------|-----------------------------------------------------------|
+| `{{NAMESPACE}}`              | `namespace`               | The OSDU instance name or partition ID (globally unique). |
+| `{{DATA_OWNERS_GROUP}}`      | `data-owners@osdu.com`    | The data owners group as email address.                   |
+| `{{DATA_VIEWERS_GROUP}}`     | `everybody@osdu.com`      | The data viewers group as email address.                  |
+| `{{LEGAL_TAG}}`              | `SomeLegalTag`            | The legal tag used for the record                         |
+| `{{ISO_3166_ALPHA_2_CODE}}`  | `US`                      | 2-letter country code for `otherRelevantDataCountries`.   |
 
 # Error Messages
 
-Error message | Description
-----|----
-Error: {path} failed validation. | The record in {path} failed JSON schema validation. This line is reported below the validator's error dump.
-Error: no schema found. | The `-e` option search did not find any schema file under the [Generated](../Generated) folder
-Error: invalid record path. | The `-v` path does not lead to an existing file.
-Error: kind not found in record. | The record supplied with `-v` does not contain a `kind`.
-Error: invalid kind format, must be {namespace}:{context}:{entity}:{semantic-version} | The `kind` does not follow the expected pattern.
-Error in {path}; record id: {id} | Schema validation failed for the record in {path}. See the detailed schema validation error printout above.
-Error in {kind}: {property} uses an x-osdu-frame-of-reference "UOM:{UnitQuantity}" - no match in UnitQuantity | The `UnitQuantity` used in the `UOM:<value>` does not exist in the `UnitQuantity` manifest. Validation will not work and the generated example will be wrong or misleading in the example `meta[]` values. 
-Warning: Warning {kind}: Anonymous Object with properties: {list} | Schema validation has challenges with `allOf`, `oneOf`and `anyOf` array element matching. Anonymous objects are to be avoided. Please add a unique `title` to the object (unique within the `allOf`, `oneOf`, `anyOf` array). 
-Warning: kind {kind} did not resolve to a schema definition. | Validation could not be performed since the {kind} is not one of the OSDU defined canonical kinds.
+| Error message                                                                                                 | Description                                                                                                                                                                                                                   |
+|---------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Error: {path} failed validation.                                                                              | The record in {path} failed JSON schema validation. This line is reported below the validator's error dump.                                                                                                                   |
+| Error: no schema found.                                                                                       | The `-e` option search did not find any schema file under the [Generated](../Generated) folder                                                                                                                                |
+| Error: invalid record path.                                                                                   | The `-v` path does not lead to an existing file.                                                                                                                                                                              |
+| Error: kind not found in record.                                                                              | The record supplied with `-v` does not contain a `kind`.                                                                                                                                                                      |
+| Error: invalid kind format, must be {namespace}:{context}:{entity}:{semantic-version}                         | The `kind` does not follow the expected pattern.                                                                                                                                                                              |
+| Error in {path}; record id: {id}                                                                              | Schema validation failed for the record in {path}. See the detailed schema validation error printout above.                                                                                                                   |
+| Error in {kind}: {property} uses an x-osdu-frame-of-reference "UOM:{UnitQuantity}" - no match in UnitQuantity | The `UnitQuantity` used in the `UOM:<value>` does not exist in the `UnitQuantity` manifest. Validation will not work and the generated example will be wrong or misleading in the example `meta[]` values.                    |
+| Warning: Warning {kind}: Anonymous Object with properties: {list}                                             | Schema validation has challenges with `allOf`, `oneOf`and `anyOf` array element matching. Anonymous objects are to be avoided. Please add a unique `title` to the object (unique within the `allOf`, `oneOf`, `anyOf` array). |
+| Warning: kind {kind} did not resolve to a schema definition.                                                  | Validation could not be performed since the {kind} is not one of the OSDU defined canonical kinds.                                                                                                                            |

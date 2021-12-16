@@ -38,11 +38,15 @@ class MainExampleGenerator(object):
                             default=False)
         parser.add_argument('-q', action='store_true', help='Quick, skip reference-value validation (default false)',
                             default=False)
+        parser.add_argument('-file', action='store_true', help='print file name prior to validation (default false)',
+                            default=False)
         arguments = parser.parse_args()
         self.fragments = {}
         if arguments.v is None and arguments.e is None:
             we = WorkedExamples()
             for file in we.get_jsons_to_validate():
+                if arguments.file:
+                    print('...validating file File {}'.format(file))
                 record = Utility.load_json(file)
                 self.__validate_one_json_record(record)
         if arguments.e is None:
