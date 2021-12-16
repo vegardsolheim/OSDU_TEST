@@ -2005,6 +2005,13 @@
       },
       {
         "cardinality": "1",
+        "name": "HoleSectionID",
+        "targetEntity": "HoleSection",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "StatusBhaID",
         "targetEntity": "BhaStatus",
         "targetGroup": "reference-data",
