@@ -128,7 +128,7 @@ class VirtualProperties(object):
         r = result
         k = key
         if '.' in key:
-            for ky in key.split('.')[0:-1]:
+            for ky in key.split('.')[:-1]:
                 if ky not in r:
                     r[ky] = {}
                 r = r[ky]
@@ -157,7 +157,7 @@ class VirtualProperties(object):
     @staticmethod
     def __create_nested_structure(part, result):
         d_parts = part.split('.')
-        for d_part in d_parts[0:-1]:
+        for d_part in d_parts[:-1]:
             if d_part not in result:
                 result[d_part] = {}
             result = result[d_part]

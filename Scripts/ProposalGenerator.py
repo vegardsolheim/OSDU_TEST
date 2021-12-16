@@ -144,7 +144,7 @@ class ProposalGenerator(object):
                 start_idx = self.__scan_properties(ws, one_of, start_idx=start_idx)
         elif not self.__is_extension(schema):
             required = schema.get(Constants.REQUIRED, list())
-            for n, (k, p) in enumerate(prp.items()):
+            for k, p in prp.items():
                 record = self.__make_property_record(k, p, required)
                 self.workbook.add_record_to_sheet(ws, record, start_idx)
                 start_idx += 1
