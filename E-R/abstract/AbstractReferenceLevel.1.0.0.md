@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# AbstractReferenceLevel [Status: Pending]
+# AbstractReferenceLevel [Status: Accepted]
 A reference level or horizontal reference surface definition, which can be used embedded in other schemas.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractReferenceLevel:1.0.0`
 * Link to &rarr; [Proposal workbook AbstractReferenceLevel.1.0.0.xlsx](../../Proposals/abstract/AbstractReferenceLevel.1.0.0.xlsx)
