@@ -26,7 +26,8 @@
         "Code": "BHA",
         "AttributionAuthority": "IADC",
         "ID": "BHA",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -54,7 +55,8 @@
         "Code": "DMF",
         "AttributionAuthority": "IADC",
         "ID": "DMF",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -82,7 +84,8 @@
         "Code": "DSF",
         "AttributionAuthority": "IADC",
         "ID": "DSF",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -110,7 +113,8 @@
         "Code": "DST",
         "AttributionAuthority": "IADC",
         "ID": "DST",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -138,7 +142,8 @@
         "Code": "DTF",
         "AttributionAuthority": "IADC",
         "ID": "DTF",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -166,7 +171,8 @@
         "Code": "LOG",
         "AttributionAuthority": "IADC",
         "ID": "LOG",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -194,7 +200,8 @@
         "Code": "RIG",
         "AttributionAuthority": "IADC",
         "ID": "RIG",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -222,7 +229,8 @@
         "Code": "CM",
         "AttributionAuthority": "IADC",
         "ID": "CM",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -250,7 +258,8 @@
         "Code": "CP",
         "AttributionAuthority": "IADC",
         "ID": "CP",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -278,7 +287,8 @@
         "Code": "DP",
         "AttributionAuthority": "IADC",
         "ID": "DP",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -306,7 +316,8 @@
         "Code": "FM",
         "AttributionAuthority": "IADC",
         "ID": "FM",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -334,7 +345,8 @@
         "Code": "HP",
         "AttributionAuthority": "IADC",
         "ID": "HP",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -362,7 +374,8 @@
         "Code": "HR",
         "AttributionAuthority": "IADC",
         "ID": "HR",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -390,7 +403,8 @@
         "Code": "PP",
         "AttributionAuthority": "IADC",
         "ID": "PP",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -418,7 +432,8 @@
         "Code": "PR",
         "AttributionAuthority": "IADC",
         "ID": "PR",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -446,7 +461,8 @@
         "Code": "TD",
         "AttributionAuthority": "IADC",
         "ID": "TD",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -474,7 +490,8 @@
         "Code": "TQ",
         "AttributionAuthority": "IADC",
         "ID": "TQ",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -502,7 +519,8 @@
         "Code": "TW",
         "AttributionAuthority": "IADC",
         "ID": "TW",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -530,7 +548,8 @@
         "Code": "WC",
         "AttributionAuthority": "IADC",
         "ID": "WC",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -558,7 +577,8 @@
         "Code": "WO",
         "AttributionAuthority": "IADC",
         "ID": "WO",
-        "Source": "Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22."
+        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     }
   ]

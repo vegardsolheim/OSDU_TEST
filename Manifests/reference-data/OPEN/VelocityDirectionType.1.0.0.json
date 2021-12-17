@@ -24,7 +24,8 @@
         "Name": "Vertical",
         "Description": "The velocity follows the vertical direction",
         "Code": "Vertical",
-        "Source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -50,7 +51,8 @@
         "Name": "Dip-Azimuth",
         "Description": "The velocity follows the Dip-Azimuth direction",
         "Code": "DipAzimuth",
-        "Source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/VelocityDirectionType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     }
   ]
