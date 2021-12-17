@@ -268,7 +268,7 @@ class ChangeReport(object):
     @staticmethod
     def __key_in_context(parent_key: str, key: str) -> str:
         parts = []
-        if len(parent_key) > 0:
+        if parent_key != '':
             parts.append(parent_key)
         parts.append(key)
         return '.'.join(parts)

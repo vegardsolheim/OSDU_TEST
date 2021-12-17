@@ -37,10 +37,10 @@ class ExtractPropertyList(object):
                     self.__process_schema(item, cumulative_name, parent_type)
 
     def __process_schema_type(self, cumulative_name: str, parent_type: str, schema: dict):
-        typ = schema.get(Constants.TYPE, None)
+        typ = schema.get(Constants.TYPE)
         if typ in Constants.BASE_TYPES or 'const' in schema:
             self.property_set.add(cumulative_name)
-        elif 'array' == typ:
+        elif typ == 'array':
             items = schema['items']
             self.__process_schema(items, cumulative_name + '[]', parent_type)
         elif 'oneOf' in schema or 'anyOf' in schema:
@@ -70,7 +70,7 @@ class ExtractPropertyList(object):
             if path:
                 schema = Utility.load_json(path)
         if schema is None:
-            schema = dict()
+            schema = {}
         return schema
 
     @staticmethod

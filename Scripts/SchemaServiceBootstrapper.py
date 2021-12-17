@@ -147,7 +147,7 @@ class SchemaServiceBootstrapper(object):
             for i, key in enumerate(done):
                 dep_info = self.dependencies.get(key)
                 for dep in dep_info["dependencies"]:
-                    if dep not in done[0:i]:
+                    if dep not in done[:i]:
                         n_done.append(dep)
                         swap = True
                 if key not in n_done:
