@@ -661,6 +661,7 @@ class ManifestGenerator(object):
             for item in items:
                 self.to_process.append(item.strip())
         Constants()  # initialize constants using the environment
+        self.last_commit_date = Constants.OSDU_R3_DATE
         self.dependencies = ReferenceValueTypeDependencies()
         ReferenceCatalogs()
         self.entity = None
@@ -945,13 +946,15 @@ class ManifestGenerator(object):
     def report(self):
         tbl = '|{}|'
         print('Updating the report...')
+        lcd = self.last_commit_date.astimezone(pytz.UTC).isoformat()
         r_p = self.__get_relative_path(os.path.abspath(self.ingestion_seq_path))
         lines = ['# List of Reference Value Workbooks and Manifests', '', '',
                  'Please use the arrow keys on your keyboard or the scrollbar below the table to scroll horizontally. '
                  'Some columns may not fit on the screen.', '',
                  'There are some interdependencies between different reference value types, which require a specific '
                  'manifest processing/loading sequence. This sequence is published in ' +
-                 Constants.ARROW_LINK.format(Constants.INGESTION, r_p) + '.', ' '
+                 Constants.ARROW_LINK.format(Constants.INGESTION, r_p) + '.', ' ',
+                 '**Youngest commit date for all manifests: {} UTC**'.format(lcd), ' '
                  ]
         header = ['Reference Value Type (Schema Version)', 'Governance Model', 'Source Folder', 'Value Count',
                   'Commit SHA', 'Status', 'Workbook', 'Manifest<br>[Sequence No.]', 'Last Commit Date (UTC)']
@@ -976,8 +979,7 @@ class ManifestGenerator(object):
                 else:
                     mf_link = 'Empty workbook, no manifest file.'
                 n_records = d.get(Constants.NO_OF_RECORDS, 'None')
-                last_committed = d.get(Constants.DATE, '-').replace('+00:00',
-                                                                    '').replace(' ', '&nbsp;').replace('-', '&#8209;')
+                last_committed = d.get(Constants.DATE, '-').replace('+00:00', '').replace('-', '&#8209;')
                 parts = [versioned_type, gov_model, folder, n_records,
                          '`{}`'.format(d.get(Constants.SHA, 'SHA not found')),
                          d.get(Constants.COMMIT, 'commit status not found'),
@@ -1086,7 +1088,7 @@ class ManifestGenerator(object):
         return result
 
     def __patch_commit_date(self, record: dict, current_path: str, workbook_sha: str):
-        src = record.get(Constants.SYS_DATA,{}).get(Constants.DATA_SOURCE, GitScanner.NO_SHA + '.')
+        src = record.get(Constants.SYS_DATA, {}).get(Constants.DATA_SOURCE, GitScanner.NO_SHA + '.')
         committed_path = src.split(';')[0].split(' ')[-1]
         cdt = None
         if not src[:-1].endswith(GitScanner.NO_SHA):
@@ -1148,6 +1150,7 @@ class ManifestGenerator(object):
                                'LastCommitDate': last_commit_date.isoformat()})
                 look_up[key] = i
         Constants.save_json(self.ingestion_seq_path, result)
+        self.last_commit_date = lcd
         print('Youngest commit date of all manifests: {}'.format(lcd.isoformat()))
         return look_up
 
@@ -1234,7 +1237,7 @@ class GitScanner(object):
                 if len(log) > 0:
                     commit_id = self.repo.git.log(_path).splitlines()[0].split(' ')[-1]
                     commit = self.repo.commit(commit_id)
-                    data[folder][Constants.DATE] = str(commit.committed_datetime.replace(tzinfo=datetime.timezone.utc))
+                    data[folder][Constants.DATE] = commit.committed_datetime.astimezone(pytz.UTC).isoformat()
                     if status == self.UNCOMMITTED_CHANGES:
                         sha = self.NO_SHA
                         self.untracked_or_uncommitted = True
