@@ -3,9 +3,6 @@ aaa
 aaagr
 aab
 aac
-auxetic
-contractional
-lamé
 aacc
 aaccl
 aace
@@ -870,6 +867,7 @@ autogain
 autotracked
 autotracking
 auu
+auxetic
 auxf
 auxg
 auxl
@@ -2293,6 +2291,7 @@ constructandlinereservepits
 constructcellar
 constructenvironmentalberms
 contbi
+contractional
 controlmode
 conul
 convolve
@@ -6522,6 +6521,7 @@ inclinometry
 inco
 incoherence
 incompliant
+incompressibility
 incp
 inct
 incx
@@ -7064,6 +7064,7 @@ lagtime
 lak
 laminations
 lamode
+lamé
 landcasinginwellhead
 landtubinghanger
 landtubinginwellhead
