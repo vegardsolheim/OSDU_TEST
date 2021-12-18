@@ -1092,8 +1092,8 @@ class ManifestGenerator(object):
         committed_path = src.split(';')[0].split(' ')[-1]
         cdt = None
         if not src[:-1].endswith(GitScanner.NO_SHA):
-            if committed_path != current_path:  # take workbook sha, update 'Source'
-                sha = workbook_sha
+            if committed_path != current_path and committed_path.startswith('Authoring'):  # Authoring > Published
+                sha = workbook_sha  # take workbook sha, update 'Source'
                 record[Constants.SYS_DATA][Constants.DATA_SOURCE] = Constants.DATA_SOURCE_FMT.format(current_path,
                                                                                                      workbook_sha)
             else:
@@ -1256,7 +1256,7 @@ class GitScanner(object):
     def __make_sha_look_up(self) -> dict:
         commit_dict = {}
         oldest = None
-        for c in self.repo.iter_commits('master'):
+        for c in self.repo.iter_commits(str(self.repo.active_branch)):
             k = c.hexsha
             k = self.repo.git.rev_parse(k, short=8)
             if oldest is None:
