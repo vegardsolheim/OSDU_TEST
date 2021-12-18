@@ -720,6 +720,7 @@ class ManifestGenerator(object):
 
     def __create_manifest_records(self, reader: WorkbookReader, file_path: str, sha: str):
         look_up, previous_records = self.__read_previous_manifest_records(file_path)
+        previous_count = len(previous_records)
         records = []
         ids = list()
         n = 2
@@ -737,6 +738,11 @@ class ManifestGenerator(object):
                     else:
                         ids.append(identity)
         records = self.__swap_placeholders(records)
+        if len(records) < previous_count:
+            wbn = os.path.basename(file_path).replace(Constants.JSON, '')
+            Logger.log_error_or_warning('Error (likely): '
+                                        'the current workbook {} produced less records ({}) '
+                                        'then earlier {}.'.format(wbn, len(records), previous_count))
         Constants.save_json(file_path, {Constants.SYS_KIND: Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: records})
 
     @staticmethod
