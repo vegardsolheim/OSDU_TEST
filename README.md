@@ -89,14 +89,28 @@ see [Publishing](#publishing).
 
 ## The Sibling Repository `schema`
 
+There is coupling between the schema repository and the reference-values repositories. The schema for reference values
+is defined by the schema definitions in the schema repository. Most of the time the reference values are just decorated
+names like enumerations. In other cases the schema may express relationships to other reference-value types. Such
+relationships are built into the schema.
+
+Reference value type declarations, specifically the OSDU Governance mode, are defined in the schema and then published
+into the [type/Type.1.0.0.Manifests](./Manifests/type/Type.1.0.0.Manifests.json) - each time
+the [OsduSchemaComposer](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/_doc/OsduSchemaComposer.md)
+is run. The OsduSchemaComposer also manages interdependencies, which allows the manifest generation to figure out the
+ingestion sequence and which types have to be merged due to interdependencies. This resource is made available to the
+reference-values repository
+as [ReferenceValueTypeDependencies.json](./Manifests/reference-data/ReferenceValueTypeDependencies.json)
+
 The [schema](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master)
 repository contains the Python script `ErAnalyzer.py`, which offers the command line option `-ref_val_workbooks`; with
 this option activated and the environment set to
 > `REFERENCE_VALUES_REPO=<path-to-the-local-reference-values-repository>`
 
-then new, empty workbooks with the columns required by the schema are generated in the `Authoring`folder. They need to
-be added using
-`git`, of course.
+then new, empty workbooks with the columns required by the schema are generated in the `Authoring` folder. They need to
+be added using `git`, of course.
+
+[Back to TOC](#TOC)
 
 ### Reference Value Documentation
 
