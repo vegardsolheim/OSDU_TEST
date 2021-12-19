@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2021-12-19T15:15:13+00:00 UTC**
+**Youngest commit date for all manifests: 2021-12-19T17:29:51+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -20,7 +20,7 @@ There are some interdependencies between different reference value types, which 
 |AnisotropyType:1.0.0|OPEN|Published|5|`592f48a5`|Committed|&rarr; [AnisotropyType.1.0.0.xlsx](../Published/AnisotropyType.1.0.0.xlsx)|&rarr; [AnisotropyType.1.0.0.json](reference-data/OPEN/AnisotropyType.1.0.0.json) [7]|<tt>2021&#8209;02&#8209;09T02:37:48</tt>|
 |ArtefactRole:1.0.0|LOCAL|Published|16|`c1d72417`|Committed|&rarr; [ArtefactRole.1.0.0.xlsx](../Published/ArtefactRole.1.0.0.xlsx)|&rarr; [ArtefactRole.1.0.0.json](reference-data/LOCAL/ArtefactRole.1.0.0.json) [8]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |ArtificialLiftType:1.0.0|LOCAL|Published|6|`a087c15b`|Committed|&rarr; [ArtificialLiftType.1.0.0.xlsx](../Published/ArtificialLiftType.1.0.0.xlsx)|&rarr; [ArtificialLiftType.1.0.0.json](reference-data/LOCAL/ArtificialLiftType.1.0.0.json) [9]|<tt>2021&#8209;05&#8209;21T07:16:42</tt>|
-|AzimuthReferenceType:1.0.0|OPEN|Published|6|`ff228e3a`|Committed|&rarr; [AzimuthReferenceType.1.0.0.xlsx](../Published/AzimuthReferenceType.1.0.0.xlsx)|&rarr; [AzimuthReferenceType.1.0.0.json](reference-data/OPEN/AzimuthReferenceType.1.0.0.json) [10]|<tt>2021&#8209;09&#8209;15T10:10:44</tt>|
+|AzimuthReferenceType:1.0.0|OPEN|Authoring|10|`aa60f21e`|Committed|&rarr; [AzimuthReferenceType.1.0.0.xlsx](../Authoring/AzimuthReferenceType.1.0.0.xlsx)|&rarr; [AzimuthReferenceType.1.0.0.json](reference-data/OPEN/AzimuthReferenceType.1.0.0.json) [10]|<tt>2021&#8209;12&#8209;19T17:29:51</tt>|
 |BasinType:1.0.0|OPEN|Published|30|`c1d72417`|Committed|&rarr; [BasinType.1.0.0.xlsx](../Published/BasinType.1.0.0.xlsx)|&rarr; [BasinType.1.0.0.json](reference-data/OPEN/BasinType.1.0.0.json) [11]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |BhaStatus:1.0.0|OPEN|Published|2|`951f2a10`|Committed|&rarr; [BhaStatus.1.0.0.xlsx](../Published/BhaStatus.1.0.0.xlsx)|&rarr; [BhaStatus.1.0.0.json](reference-data/OPEN/BhaStatus.1.0.0.json) [12]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |BinGridDefinitionMethodType:1.0.0|FIXED|Published|2|`49916c87`|Committed|&rarr; [BinGridDefinitionMethodType.1.0.0.xlsx](../Published/BinGridDefinitionMethodType.1.0.0.xlsx)|&rarr; [BinGridDefinitionMethodType.1.0.0.json](reference-data/FIXED/BinGridDefinitionMethodType.1.0.0.json) [13]|<tt>2021&#8209;02&#8209;09T02:36:40</tt>|

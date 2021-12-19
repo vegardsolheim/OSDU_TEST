@@ -63,7 +63,7 @@
     "kind": "reference-data--AzimuthReferenceType:1.0.0",
     "Key": "AzimuthReferenceType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/AzimuthReferenceType.1.0.0.json",
-    "LastCommitDate": "2021-09-15T12:10:44+02:00"
+    "LastCommitDate": "2021-12-19T18:29:51+01:00"
   },
   {
     "kind": "reference-data--BasinType:1.0.0",

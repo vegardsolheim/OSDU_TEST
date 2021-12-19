@@ -1,0 +1,14 @@
+{
+  "Azimuth Reference Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "AzimuthReferenceType"
+  },
+  "R_NORTH": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "AzimuthReferenceType"
+  },
+  "Reference North": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "AzimuthReferenceType"
+  }
+}
