@@ -58,6 +58,7 @@
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
+    "CommitDate": "2021-02-08T21:36:40-05:00",
     "ParentPropertyTypeID": "namespace:reference-data--PropertyType:46943a75-5fa3-4acf-8d9f-d9c4c748b1c9:",
     "ParentName": "azimuth",
     "UnitQuantityID": "namespace:reference-data--UnitQuantity:plane%20angle:",
