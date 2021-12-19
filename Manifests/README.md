@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2021-12-10T07:42:03+00:00 UTC**
+**Youngest commit date for all manifests: 2021-12-19T15:15:13+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -26,7 +26,7 @@ There are some interdependencies between different reference value types, which 
 |BinGridDefinitionMethodType:1.0.0|FIXED|Published|2|`49916c87`|Committed|&rarr; [BinGridDefinitionMethodType.1.0.0.xlsx](../Published/BinGridDefinitionMethodType.1.0.0.xlsx)|&rarr; [BinGridDefinitionMethodType.1.0.0.json](reference-data/FIXED/BinGridDefinitionMethodType.1.0.0.json) [13]|<tt>2021&#8209;02&#8209;09T02:36:40</tt>|
 |CalculationMethodType:1.0.0|OPEN|Published|6|`c1d72417`|Committed|&rarr; [CalculationMethodType.1.0.0.xlsx](../Published/CalculationMethodType.1.0.0.xlsx)|&rarr; [CalculationMethodType.1.0.0.json](reference-data/OPEN/CalculationMethodType.1.0.0.json) [14]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |CementJobType:1.0.0|OPEN|Published|4|`951f2a10`|Committed|&rarr; [CementJobType.1.0.0.xlsx](../Published/CementJobType.1.0.0.xlsx)|&rarr; [CementJobType.1.0.0.json](reference-data/OPEN/CementJobType.1.0.0.json) [15]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
-|ChronoStratigraphy:1.0.0|OPEN|Published|179|`951f2a10`|Committed|&rarr; [ChronoStratigraphy.1.0.0.xlsx](../Published/ChronoStratigraphy.1.0.0.xlsx)|&rarr; [ChronoStratigraphy.1.0.0.json](reference-data/OPEN/ChronoStratigraphy.1.0.0.json) [18]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
+|ChronoStratigraphy:1.0.0|OPEN|Published|179|`873ee80e`|Committed|&rarr; [ChronoStratigraphy.1.0.0.xlsx](../Published/ChronoStratigraphy.1.0.0.xlsx)|&rarr; [ChronoStratigraphy.1.0.0.json](reference-data/OPEN/ChronoStratigraphy.1.0.0.json) [18]|<tt>2021&#8209;12&#8209;19T15:15:13</tt>|
 |CollectionPurpose:1.0.0|OPEN|Published|5|`5ce162db`|Committed|&rarr; [CollectionPurpose.1.0.0.xlsx](../Published/CollectionPurpose.1.0.0.xlsx)|&rarr; [CollectionPurpose.1.0.0.json](reference-data/OPEN/CollectionPurpose.1.0.0.json) [19]|<tt>2021&#8209;07&#8209;06T16:02:04</tt>|
 |CompressionMethodType:1.0.0|LOCAL|Published|29|`c1d72417`|Committed|&rarr; [CompressionMethodType.1.0.0.xlsx](../Published/CompressionMethodType.1.0.0.xlsx)|&rarr; [CompressionMethodType.1.0.0.json](reference-data/LOCAL/CompressionMethodType.1.0.0.json) [20]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |ContactRoleType:1.0.0|OPEN|Published|7|`951f2a10`|Committed|&rarr; [ContactRoleType.1.0.0.xlsx](../Published/ContactRoleType.1.0.0.xlsx)|&rarr; [ContactRoleType.1.0.0.json](reference-data/OPEN/ContactRoleType.1.0.0.json) [21]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
