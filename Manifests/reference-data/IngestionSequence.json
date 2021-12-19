@@ -650,13 +650,14 @@
   {
     "kind": "reference-data--SeismicAcquisitionType:1.0.0",
     "Key": "SeismicAcquisitionType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/SeismicAcquisitionType.1.0.0.json"
+    "FileName": "Manifests/reference-data/OPEN/SeismicAcquisitionType.1.0.0.json",
+    "LastCommitDate": "2021-12-08T19:13:29+01:00"
   },
   {
     "kind": "reference-data--SeismicAttributeType:1.0.0",
     "Key": "SeismicAttributeType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/SeismicAttributeType.1.0.0.json",
-    "LastCommitDate": "2021-02-10T09:05:03+01:00"
+    "LastCommitDate": "2021-12-17T17:14:27+01:00"
   },
   {
     "kind": "reference-data--SeismicBinGridType:1.0.0",
@@ -691,7 +692,8 @@
   {
     "kind": "reference-data--SeismicGatherType:1.0.0",
     "Key": "SeismicGatherType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/SeismicGatherType.1.0.0.json"
+    "FileName": "Manifests/reference-data/OPEN/SeismicGatherType.1.0.0.json",
+    "LastCommitDate": "2021-12-08T19:13:29+01:00"
   },
   {
     "kind": "reference-data--SeismicGeometryType:1.0.0",
@@ -726,7 +728,8 @@
   {
     "kind": "reference-data--SeismicReceiverType:1.0.0",
     "Key": "SeismicReceiverType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/SeismicReceiverType.1.0.0.json"
+    "FileName": "Manifests/reference-data/OPEN/SeismicReceiverType.1.0.0.json",
+    "LastCommitDate": "2021-12-08T19:13:29+01:00"
   },
   {
     "kind": "reference-data--SeismicStackingType:1.0.0",
@@ -743,7 +746,8 @@
   {
     "kind": "reference-data--SeismicTraceSortOrder:1.0.0",
     "Key": "SeismicTraceSortOrder.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/SeismicTraceSortOrder.1.0.0.json"
+    "FileName": "Manifests/reference-data/OPEN/SeismicTraceSortOrder.1.0.0.json",
+    "LastCommitDate": "2021-12-08T19:13:29+01:00"
   },
   {
     "kind": "reference-data--SeismicWaveType:1.0.0",

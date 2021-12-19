@@ -25,7 +25,8 @@
         "Description": "Collection of traces originating from a single source and recorded by several receivers, with multiple offsets. \n2D: A single shot into a single common receiver line\n3D: A single shot into multiple receiver lines",
         "Code": "CommonShot",
         "ID": "CommonShot",
-        "Source": "Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3."
+        "Source": "Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.",
+        "CommitDate": "2021-12-08T19:13:29+01:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "Collection of traces recorded at a single receiver and originating from several sources, with multiple offsets",
         "Code": "CommonReceiver",
         "ID": "CommonReceiver",
-        "Source": "Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3."
+        "Source": "Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.",
+        "CommitDate": "2021-12-08T19:13:29+01:00"
       }
     },
     {
@@ -84,7 +86,8 @@
         "Description": "Collection of traces originating from a several source and recorded by several receivers, which have a common trace midpoint",
         "Code": "CommonMidPoint",
         "ID": "CommonMidPoint",
-        "Source": "Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3."
+        "Source": "Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.",
+        "CommitDate": "2021-12-08T19:13:29+01:00"
       }
     },
     {
@@ -116,7 +119,8 @@
         "Description": "Collection of traces from a combination of a single common source line into a single common receiver line i.e. all shots along a common source line that are then recorded into a common receiver line. Note: associated with orthogonal source/receiver line acquisition geometries",
         "Code": "CrossSpread",
         "ID": "CrossSpread",
-        "Source": "Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3."
+        "Source": "Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.",
+        "CommitDate": "2021-12-08T19:13:29+01:00"
       }
     },
     {
@@ -148,7 +152,8 @@
         "Description": "Offset Vector Tile - An offset vector tile is a collection of traces whose common mid-point locations fall within the surface area between a pair of adjacent source and adjacent receiver lines in an orthogonal source/receiver line geometry. The subsequent OVT plane is then constructed by taking the same relative OVT from every Xspread in the survey area to create notionally a single fold volume that represents a range of common offsets azimuths (depending on the tiles position relative to the Xspread).",
         "Code": "OffsetVectorTilePlane",
         "ID": "OffsetVectorTilePlane",
-        "Source": "Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3."
+        "Source": "Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.",
+        "CommitDate": "2021-12-08T19:13:29+01:00"
       }
     },
     {
@@ -180,7 +185,8 @@
         "Description": "Collection of traces from migrated partial images at a single location. ",
         "Code": "CommonImagePoint",
         "ID": "CommonImagePoint",
-        "Source": "Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3."
+        "Source": "Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.",
+        "CommitDate": "2021-12-08T19:13:29+01:00"
       }
     },
     {
@@ -212,7 +218,8 @@
         "Description": "Collection of traces representing migrated energy partitioned into defined tiles at a single location. Tiles can be rectangular or circular.",
         "Code": "VectorImagePartition",
         "ID": "VectorImagePartition",
-        "Source": "Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3."
+        "Source": "Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.",
+        "CommitDate": "2021-12-08T19:13:29+01:00"
       }
     },
     {
@@ -239,7 +246,8 @@
         "Description": "A collection of traces associated with a common cabled receiver line that all have a constant GPS acquisition time",
         "Code": "ContinuousAcquisitionCableGather",
         "ID": "ContinuousAcquisitionCableGather",
-        "Source": "Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3."
+        "Source": "Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.",
+        "CommitDate": "2021-12-08T19:13:29+01:00"
       }
     },
     {
@@ -266,7 +274,8 @@
         "Description": "A collection of traces associated with a common node that have increasing GPS acquisition time",
         "Code": "ContinuousAcquisitionNodeGather",
         "ID": "ContinuousAcquisitionNodeGather",
-        "Source": "Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3."
+        "Source": "Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.",
+        "CommitDate": "2021-12-08T19:13:29+01:00"
       }
     },
     {
@@ -293,7 +302,8 @@
         "Description": "Migrated or moveout-corrected Common Image Point (CIP) or Common Merge Point (CMP) gathers decomposed into gathers of common incidence angle traces",
         "Code": "CommonIncidenceAngleGather",
         "ID": "CommonIncidenceAngleGather",
-        "Source": "Workbook Authoring/SeismicGatherType.1.0.0.xlsx; commit SHA 563f21d3."
+        "Source": "Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.",
+        "CommitDate": "2021-12-08T19:13:29+01:00"
       }
     }
   ]

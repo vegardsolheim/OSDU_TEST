@@ -1585,7 +1585,8 @@
         "Description": "Acoustic impedance is the property that measures the resistance that a system presents to the flow of a compressional seismic wave. This property is directly proportional to the density of the medium and the velocity propagation of the acoustic wave in the medium. Extremely important attribute for reservoir characterization.",
         "Code": "AcousticImpedance",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 71d1f1e6."
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 71d1f1e6.",
+        "CommitDate": "2021-12-17T17:05:11+01:00"
       }
     },
     {
@@ -1612,7 +1613,8 @@
         "Description": "This property measures the resistance of the system to the passage of the shear wave. It is an effective impedance dependent on the\nangle of incidence. Very important for reservoir characterization.",
         "Code": "ElasticImpedance",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 71d1f1e6."
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 71d1f1e6.",
+        "CommitDate": "2021-12-17T17:05:11+01:00"
       }
     },
     {
@@ -1639,7 +1641,8 @@
         "Description": "The ratio of P-wave and S-wave velocity in rock. An important property in rock physics and AVO analysis.",
         "Code": "VpVsRatio",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 71d1f1e6."
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 71d1f1e6.",
+        "CommitDate": "2021-12-17T17:05:11+01:00"
       }
     },
     {
@@ -1666,7 +1669,8 @@
         "Description": "An important elastic modulus, also known as rigidity or the modulus of rigidity, or the second Lam\u00e9 parameter.",
         "Code": "ShearModulus",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 71d1f1e6."
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 71d1f1e6.",
+        "CommitDate": "2021-12-17T17:05:11+01:00"
       }
     },
     {
@@ -1693,7 +1697,8 @@
         "Description": "One of the elastic moduli, sometimes called incompressibility or volumetric modulus.",
         "Code": "BulkModulus",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 18434c42."
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 18434c42.",
+        "CommitDate": "2021-12-17T17:14:27+01:00"
       }
     },
     {
@@ -1720,7 +1725,8 @@
         "Description": "An elastic parameter: the ratio of transverse contractional strain to longitudinal extensional strain. In other words, a measure of the degree to which a material expands outwards when squeezed, or equivalently contracts when stretched (though some materials, called auxetic, do display the opposite behaviour).",
         "Code": "PoissonsRatio",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 71d1f1e6."
+        "Source": "Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 71d1f1e6.",
+        "CommitDate": "2021-12-17T17:05:11+01:00"
       }
     }
   ]
