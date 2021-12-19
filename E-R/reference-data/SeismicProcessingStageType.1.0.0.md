@@ -69,6 +69,7 @@ Describes what main process or workflow manipulated the data before arriving at 
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -89,15 +90,15 @@ Describes what main process or workflow manipulated the data before arriving at 
 * The table below shows all 7 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicProcessingStageType:`|Code|Name|Description|Source|
-|-----|-----|-----|-----|-----|
-|Field|Field|Field|Indicates that the Seismic processing is at the Field stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
-|Inversion|Inversion|Inversion|Indicates that the Seismic processing is at the Inversion stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
-|Migration|Migration|Migration|Indicates that the Seismic processing is at the Migration stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
-|ModelingResult|ModelingResult|Modeling Result|Indicates that the Seismic processing is at the Modeling Result stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
-|PhaseRotation|PhaseRotation|Phase Rotation|Indicates that the Seismic processing is at the Phase Rotation stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
-|Stack|Stack|Stack|Indicates that the Seismic processing is at the Stack stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
-|SyntheticModel|SyntheticModel|Synthetic Model|Indicates that the Seismic processing is at the Synthetic modeling stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|
+|`id` with prefix `namespace:reference-data--SeismicProcessingStageType:`|Code|Name|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|
+|Field|Field|Field|Indicates that the Seismic processing is at the Field stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Inversion|Inversion|Inversion|Indicates that the Seismic processing is at the Inversion stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Migration|Migration|Migration|Indicates that the Seismic processing is at the Migration stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|ModelingResult|ModelingResult|Modeling Result|Indicates that the Seismic processing is at the Modeling Result stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|PhaseRotation|PhaseRotation|Phase Rotation|Indicates that the Seismic processing is at the Phase Rotation stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Stack|Stack|Stack|Indicates that the Seismic processing is at the Stack stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|SyntheticModel|SyntheticModel|Synthetic Model|Indicates that the Seismic processing is at the Synthetic modeling stage|Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  

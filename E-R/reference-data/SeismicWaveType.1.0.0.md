@@ -69,6 +69,7 @@ The observed wave mode type in this trace data set (P, Sv, etc).
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -89,13 +90,13 @@ The observed wave mode type in this trace data set (P, Sv, etc).
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicWaveType:`|Code|Name|Description|Source|
-|-----|-----|-----|-----|-----|
-|PSh|PSh|P-Sh|Indicates that the seismic waves correspond to a mix of Pressure and Horizontal Shear waves|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|
-|PSv|PSv|P-Sv|Indicates that the seismic waves correspond to a mix of Pressure and Vertical Shear waves|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|
-|P|P|P|Indicates that the seismic waves correspond to Pressure or Primary waves|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|
-|Sh|Sh|Sh|Indicates that the seismic waves correspond to Horizontal Shear waves|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|
-|Sv|Sv|Sv|Indicates that the seismic waves correspond to Vertical Shear waves|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|
+|`id` with prefix `namespace:reference-data--SeismicWaveType:`|Code|Name|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|
+|PSh|PSh|P-Sh|Indicates that the seismic waves correspond to a mix of Pressure and Horizontal Shear waves|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|PSv|PSv|P-Sv|Indicates that the seismic waves correspond to a mix of Pressure and Vertical Shear waves|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|P|P|P|Indicates that the seismic waves correspond to Pressure or Primary waves|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Sh|Sh|Sh|Indicates that the seismic waves correspond to Horizontal Shear waves|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Sv|Sv|Sv|Indicates that the seismic waves correspond to Vertical Shear waves|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  
