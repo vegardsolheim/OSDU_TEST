@@ -31,7 +31,8 @@
         "Code": "UKOOA P1/84",
         "AttributionAuthority": "UKOOA",
         "AttributionPublication": "https://32zn56499nov99m251h4e9t8-wpengine.netdna-ssl.com/wp-content/uploads/2016/12/UKOOA_P184.pdf",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -65,7 +66,8 @@
         "AttributionAuthority": "UKOOA",
         "AttributionPublication": "https://www.iogp.org/wp-content/uploads/2016/12/P1.pdf",
         "AttributionRevision": "1990-06-28 00:00:00",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -99,7 +101,8 @@
         "AttributionAuthority": "IOGP",
         "AttributionPublication": "https://www.iogp.org/bookstore/product/ogp-p111-geophysical-position-data-exchange-format/",
         "AttributionRevision": "2012-11-01 00:00:00",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -133,7 +136,8 @@
         "AttributionAuthority": "IOGP",
         "AttributionPublication": "https://www.iogp.org/bookstore/product/ogp-p611-seismic-bin-grid-data-exchange-format/",
         "AttributionRevision": "2017-07-01 00:00:00",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -167,7 +171,8 @@
         "AttributionAuthority": "CWLS",
         "AttributionPublication": "https://www.cwls.org/wp-content/uploads/2014/09/LAS_20_Update_Jan2014.pdf",
         "AttributionRevision": "2014-01-01 00:00:00",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -201,7 +206,8 @@
         "AttributionAuthority": "CWLS",
         "AttributionPublication": "https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf",
         "AttributionRevision": "2000-06-06 00:00:00",
-        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA ccb71049."
+        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
+        "CommitDate": "2021-08-16T07:46:09+02:00"
       }
     },
     {
@@ -230,7 +236,8 @@
         "AttributionAuthority": "Esri",
         "AttributionPublication": "https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf",
         "AttributionRevision": "ESRI Shapefile Technical Description, July 1998",
-        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA b218521c."
+        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
+        "CommitDate": "2021-08-16T07:46:09+02:00"
       }
     },
     {
@@ -258,7 +265,8 @@
         "Code": "GeoJSON.FeatureCollection",
         "AttributionAuthority": "geojson.org",
         "AttributionPublication": "https://geojson.org/schema/FeatureCollection.json",
-        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA 374c26cc."
+        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
+        "CommitDate": "2021-08-16T07:46:09+02:00"
       }
     },
     {
@@ -300,7 +308,8 @@
         "Code": "Image.TIFF",
         "AttributionPublication": "https://www.adobe.io/content/dam/udp/en/open/standards/tiff/TIFF6.pdf",
         "AttributionRevision": "TIFF Revision 6.0, 1992-06-03",
-        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA d91c6796."
+        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
+        "CommitDate": "2021-08-16T07:46:09+02:00"
       }
     },
     {
@@ -329,7 +338,8 @@
         "AttributionAuthority": "OGC",
         "AttributionPublication": "https://www.ogc.org/standards/geotiff",
         "AttributionRevision": "OGC GeoTIFF 1.1 2019-09-14",
-        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA ccb71049."
+        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
+        "CommitDate": "2021-08-16T07:46:09+02:00"
       }
     },
     {
@@ -377,7 +387,8 @@
         "Code": "Image.JPEG",
         "AttributionPublication": "http://www.jpeg.org/jpeg/",
         "AttributionRevision": "JPEG 1, 1994",
-        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA d91c6796."
+        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
+        "CommitDate": "2021-08-16T07:46:09+02:00"
       }
     },
     {
@@ -413,7 +424,8 @@
         "Code": "Image.PNG",
         "AttributionPublication": "https://www.rfc-editor.org/info/rfc2083",
         "AttributionRevision": "PNG Version 1.0, 1997-06",
-        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA d91c6796."
+        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
+        "CommitDate": "2021-08-16T07:46:09+02:00"
       }
     },
     {
@@ -450,7 +462,8 @@
         "AttributionAuthority": "Adobe",
         "AttributionPublication": "www.iso.org/standard/75839.html",
         "AttributionRevision": "ISO 32000-2:2020, December 2020",
-        "Source": "Workbook Authoring/SchemaFormatType.1.0.0.xlsx; commit SHA cd45e7bf."
+        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
+        "CommitDate": "2021-08-16T07:46:09+02:00"
       }
     }
   ]

@@ -26,7 +26,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Cement%20Displacement",
         "Code": "Cement Displacement",
-        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -54,7 +55,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Chemical%20Wash",
         "Code": "Chemical Wash",
-        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -82,7 +84,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Completion%20Fluid",
         "Code": "Completion Fluid",
-        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -110,7 +113,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Drilling%20Fluid",
         "Code": "Drilling Fluid",
-        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -138,7 +142,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Flush",
         "Code": "Flush",
-        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -166,7 +171,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Hole%20Cleaning%20Sweep",
         "Code": "Hole Cleaning Sweep",
-        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -194,7 +200,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Pipe%20Release%20Pill",
         "Code": "Pipe Release Pill",
-        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -222,7 +229,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Plug",
         "Code": "Plug",
-        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -250,7 +258,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Spacer",
         "Code": "Spacer",
-        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -278,7 +287,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Suspension%20Fluid",
         "Code": "Suspension Fluid",
-        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -306,7 +316,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Packer%20Fluid",
         "Code": "Packer Fluid",
-        "Source": "Workbook Authoring/FluidRole.1.0.0.xlsx; commit SHA c71ca38a."
+        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     }
   ]

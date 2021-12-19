@@ -26,7 +26,8 @@
         "Code": "Point",
         "AttributionAuthority": "OSDU",
         "ID": "Point",
-        "Source": "Workbook Authoring/TargetShape.1.0.0.xlsx; commit SHA 465f33b1."
+        "Source": "Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -54,7 +55,8 @@
         "Code": "Circle",
         "AttributionAuthority": "OSDU",
         "ID": "Circle",
-        "Source": "Workbook Authoring/TargetShape.1.0.0.xlsx; commit SHA 465f33b1."
+        "Source": "Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -82,7 +84,8 @@
         "Code": "Ellipse",
         "AttributionAuthority": "OSDU",
         "ID": "Ellipse",
-        "Source": "Workbook Authoring/TargetShape.1.0.0.xlsx; commit SHA 465f33b1."
+        "Source": "Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -110,7 +113,8 @@
         "Code": "Rectangle",
         "AttributionAuthority": "OSDU",
         "ID": "Rectangle",
-        "Source": "Workbook Authoring/TargetShape.1.0.0.xlsx; commit SHA 465f33b1."
+        "Source": "Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -138,7 +142,8 @@
         "Code": "Polygon",
         "AttributionAuthority": "OSDU",
         "ID": "Polygon",
-        "Source": "Workbook Authoring/TargetShape.1.0.0.xlsx; commit SHA 465f33b1."
+        "Source": "Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     }
   ]

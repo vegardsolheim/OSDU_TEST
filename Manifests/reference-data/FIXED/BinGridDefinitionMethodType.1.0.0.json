@@ -24,7 +24,8 @@
         "Name": "4 Corner Points",
         "Description": "Grid defined in metadata by ABCD properties.",
         "Code": "4Corner",
-        "Source": "Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87."
+        "Source": "Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.",
+        "CommitDate": "2021-02-08T21:36:40-05:00"
       }
     },
     {
@@ -50,7 +51,8 @@
         "Name": "P6",
         "Description": "Grid defined in metadata by SEG P6 properties.",
         "Code": "P6",
-        "Source": "Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87."
+        "Source": "Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.",
+        "CommitDate": "2021-02-08T21:36:40-05:00"
       }
     }
   ]

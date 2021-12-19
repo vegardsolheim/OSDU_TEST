@@ -24,7 +24,8 @@
         "Name": "Processing",
         "Description": "Created by data processing activity.",
         "Code": "Proc",
-        "Source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d."
+        "Source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.",
+        "CommitDate": "2021-01-26T09:06:35-05:00"
       }
     },
     {
@@ -50,7 +51,8 @@
         "Name": "Acquisition",
         "Description": "Created based on nominal acquisition design.",
         "Code": "Acq",
-        "Source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d."
+        "Source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.",
+        "CommitDate": "2021-01-26T09:06:35-05:00"
       }
     },
     {
@@ -76,7 +78,8 @@
         "Name": "Velocity",
         "Description": "Created from velocity modeling.",
         "Code": "Vel",
-        "Source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d."
+        "Source": "Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.",
+        "CommitDate": "2021-01-26T09:06:35-05:00"
       }
     }
   ]

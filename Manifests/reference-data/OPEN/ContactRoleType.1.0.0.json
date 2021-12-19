@@ -24,7 +24,8 @@
         "Name": "Account Owner",
         "Description": "The owner of the Account",
         "Code": "AccountOwner",
-        "Source": "Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c."
+        "Source": "Workbook Published/ContactRoleType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -50,7 +51,8 @@
         "Name": "Sales Representative",
         "Description": "The sales representative associated with the operation",
         "Code": "SalesRepresentative",
-        "Source": "Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c."
+        "Source": "Workbook Published/ContactRoleType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -76,7 +78,8 @@
         "Name": "Technical Support",
         "Description": "The technical support person associated with the operation",
         "Code": "TechnicalSupport",
-        "Source": "Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c."
+        "Source": "Workbook Published/ContactRoleType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -102,7 +105,8 @@
         "Name": "Project Manager",
         "Description": "The project manager associated with the operation",
         "Code": "ProjectManager",
-        "Source": "Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c."
+        "Source": "Workbook Published/ContactRoleType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -128,7 +132,8 @@
         "Name": "Party Chief",
         "Description": "The party chief associated with the operation",
         "Code": "PartyChief",
-        "Source": "Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c."
+        "Source": "Workbook Published/ContactRoleType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -154,7 +159,8 @@
         "Name": "Client Representative",
         "Description": "The client representative associated with the operation",
         "Code": "ClientRepresentative",
-        "Source": "Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c."
+        "Source": "Workbook Published/ContactRoleType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -180,7 +186,8 @@
         "Name": "Senior Observer",
         "Description": "The senior observer associated with the operation",
         "Code": "SeniorObserver",
-        "Source": "Workbook Authoring/ContactRoleType.1.0.0.xlsx; commit SHA 3ace709c."
+        "Source": "Workbook Published/ContactRoleType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     }
   ]

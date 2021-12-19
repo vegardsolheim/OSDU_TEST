@@ -24,7 +24,8 @@
         "Name": "Migration",
         "Description": "Indicates that the Seismic processing is at the Migration stage",
         "Code": "Migration",
-        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -50,7 +51,8 @@
         "Name": "Modeling Result",
         "Description": "Indicates that the Seismic processing is at the Modeling Result stage",
         "Code": "ModelingResult",
-        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -76,7 +78,8 @@
         "Name": "Synthetic Model",
         "Description": "Indicates that the Seismic processing is at the Synthetic modeling stage",
         "Code": "SyntheticModel",
-        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -102,7 +105,8 @@
         "Name": "Inversion",
         "Description": "Indicates that the Seismic processing is at the Inversion stage",
         "Code": "Inversion",
-        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -128,7 +132,8 @@
         "Name": "Phase Rotation",
         "Description": "Indicates that the Seismic processing is at the Phase Rotation stage",
         "Code": "PhaseRotation",
-        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -154,7 +159,8 @@
         "Name": "Stack",
         "Description": "Indicates that the Seismic processing is at the Stack stage",
         "Code": "Stack",
-        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -180,7 +186,8 @@
         "Name": "Field",
         "Description": "Indicates that the Seismic processing is at the Field stage",
         "Code": "Field",
-        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/SeismicProcessingStageType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     }
   ]
