@@ -69,6 +69,7 @@ Used to describe the log curve business values.
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -89,12 +90,12 @@ Used to describe the log curve business values.
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--LogCurveBusinessValue:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|
-|-----|-----|-----|-----|-----|-----|-----|
-|High|High|High|Those Curves that are commonly used for standard petrophysical analyses.|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|
-|Low|Low|Low|These are Curves that are used early in the acquisition process and require specialised (usually acquisition) software to handle them.|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|
-|Med|Med|Medium|Those Curves that are direct pre-cursors of the primary (or High value) curves.|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|
-|Undefined|Undefined|Undefined|Curves that are of little or no interest beyond the acquisition phase.|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|
+|`id` with prefix `namespace:reference-data--LogCurveBusinessValue:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|High|High|High|Those Curves that are commonly used for standard petrophysical analyses.|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Low|Low|Low|These are Curves that are used early in the acquisition process and require specialised (usually acquisition) software to handle them.|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Med|Med|Medium|Those Curves that are direct pre-cursors of the primary (or High value) curves.|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Undefined|Undefined|Undefined|Curves that are of little or no interest beyond the acquisition phase.|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  
