@@ -1,3 +1,5 @@
+<a name="TOC"></a>
+
 [[_TOC_]]
 
 # Indexing Hint Changes
@@ -136,6 +138,13 @@ In order to become effective, the records including the `AbstractReferenceType` 
 | Included by | [WellLogSamplingDomainType.1.0.0](../../../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreTrajectoryType.1.0.0](../../../E-R/reference-data/WellboreTrajectoryType.1.0.0.md) | allOf | one |  |
 | Included by | [WordFormatType.1.0.0](../../../E-R/reference-data/WordFormatType.1.0.0.md) | allOf | one |  |
+
+[Back to TOC](#TOC)
+
+# New CommitDate Property
+
+M10 also adds a `CommitDate`, which is populated by OSDU governed and published reference values. This property is 
+useful to optimize reference value content during milestone upgrades. **_No migration action required._**
 
 # Links
 
