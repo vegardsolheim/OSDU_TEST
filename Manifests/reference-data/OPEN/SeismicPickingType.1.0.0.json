@@ -24,7 +24,8 @@
         "Name": "Primary Seed",
         "Description": "Primary Seed used as Seismic picking method ",
         "Code": "PrimarySeed",
-        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -50,7 +51,8 @@
         "Name": "Interpolated Seed",
         "Description": "Interpolated Seed used as Seismic picking method ",
         "Code": "InterpolatedSeed",
-        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -76,7 +78,8 @@
         "Name": "Autotracked",
         "Description": "Seismic picking performed using autotracking method ",
         "Code": "Autotracked",
-        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -102,7 +105,8 @@
         "Name": "Mixed",
         "Description": "Seismic picking method used mixed methods (Primary seed, Interpolated seed, Autotracking or Manual)",
         "Code": "Mixed",
-        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -128,7 +132,8 @@
         "Name": "Manual",
         "Description": "Manual picking performed for Seismic Picking",
         "Code": "Manual",
-        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/SeismicPickingType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     }
   ]

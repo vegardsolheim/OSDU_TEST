@@ -1,4 +1,4 @@
-<a name="TOC"></a>
+<a name="TOC"></a>**Table of Contents**
 
 [[_TOC_]]
 
@@ -236,3 +236,17 @@ A new reference value type was added to characterize geo-referenced images.
 | `osdu:wks:reference-data--GeoReferencedImageType:1.0.0` | The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain. | 4 | FIXED | [GeoReferencedImageType.1.0.0.xlsx](../../Published/GeoReferencedImageType.1.0.0.xlsx) | [GeoReferencedImageType.1.0.0.json](../../Manifests/reference-data/FIXED/GeoReferencedImageType.1.0.0.json) |
 
 [Back to TOC](#TOC)
+
+## Reference Value Content Upgrade Support
+
+A `CommitDate` has been added to all reference value manifests. This date-time captures the date and time when the 
+particular record was committed, typically the commit date of the associated reference value workbook. The transition 
+from Authoring to Published is a separate commit, which is typically what the OSDU platform consumers are interested in.
+
+The M10 snapshot comes with updated manifests, which have the `CommitDate` populated. The `Source` values have also been 
+updated where they were still referring Authoring workbooks. All date-times come with UTC offset as registered with 
+GitLab. A reference date is published in the [Manifests/README.md](../../Manifests/README.md) under 
+> **Youngest commit date for all manifests: yyyy-MM-ddThh:mm:ss+00:00 UTC**
+
+The corresponding value for the final M9 snapshot has been determined to be:
+> **Youngest commit date for all manifests: 2021-09-23T10:27:40+00:00 UTC**

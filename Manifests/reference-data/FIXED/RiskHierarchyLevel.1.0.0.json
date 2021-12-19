@@ -25,7 +25,8 @@
         "Description": "Group wide or Global risks",
         "Code": "GLOB",
         "AttributionAuthority": "BP",
-        "Source": "Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304."
+        "Source": "Workbook Published/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "Region wide risks",
         "Code": "REG",
         "AttributionAuthority": "BP",
-        "Source": "Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304."
+        "Source": "Workbook Published/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -79,7 +81,8 @@
         "Description": "Risks with applicability at a Field level",
         "Code": "FLD",
         "AttributionAuthority": "BP",
-        "Source": "Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304."
+        "Source": "Workbook Published/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -106,7 +109,8 @@
         "Description": "Risks associated with a Well",
         "Code": "WELL",
         "AttributionAuthority": "BP",
-        "Source": "Workbook Authoring/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 9d1f7304."
+        "Source": "Workbook Published/RiskHierarchyLevel.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     }
   ]

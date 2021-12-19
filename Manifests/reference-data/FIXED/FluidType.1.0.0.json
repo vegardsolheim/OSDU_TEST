@@ -26,7 +26,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "WBM%20-%20PAD%20Mud",
         "Code": "WBM - PAD Mud",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -54,7 +55,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "WBM%20-%20Flocculated",
         "Code": "WBM - Flocculated",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -82,7 +84,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "WBM%20-%20Gel",
         "Code": "WBM - Gel",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -110,7 +113,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "WBM%20-%20Salt%20Saturated",
         "Code": "WBM - Salt Saturated",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -138,7 +142,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "WBM%20-%20KCl%2FPolymer",
         "Code": "WBM - KCl/Polymer",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -166,7 +171,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "WBM%20-%20Silicate",
         "Code": "WBM - Silicate",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -194,7 +200,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "WBM%20-%20High%20Performance",
         "Code": "WBM - High Performance",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -222,7 +229,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "WBM%20-%20RDF",
         "Code": "WBM - RDF",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -250,7 +258,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Invert%20Emulsion%20-%20Synthetic",
         "Code": "Invert Emulsion - Synthetic",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -278,7 +287,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Invert%20Emulsion%20-%20Mineral%20Oil",
         "Code": "Invert Emulsion - Mineral Oil",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -306,7 +316,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Invert%20Emulsion%20-%20RDF",
         "Code": "Invert Emulsion - RDF",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -334,7 +345,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Invert%20Emulsion%20-%20Diesel",
         "Code": "Invert Emulsion - Diesel",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -362,7 +374,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Direct%20Emulsion%20Fluid",
         "Code": "Direct Emulsion Fluid",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -390,7 +403,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Foam",
         "Code": "Foam",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -418,7 +432,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Seawater",
         "Code": "Seawater",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -446,7 +461,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Fresh%20Water",
         "Code": "Fresh Water",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -474,7 +490,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Completion%20Brine%20NaCl%2C%20KCl",
         "Code": "Completion Brine NaCl, KCl",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -502,7 +519,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Completion%20Brine%20CaCl2",
         "Code": "Completion Brine CaCl2",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -530,7 +548,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Completion%20Brine%20CaBr2",
         "Code": "Completion Brine CaBr2",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -558,7 +577,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Completion%20Brine%20NaBr",
         "Code": "Completion Brine NaBr",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -586,7 +606,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Completion%20Brine%20ZnBr2",
         "Code": "Completion Brine ZnBr2",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -614,7 +635,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Completion%20Brine%20Na%20Formate",
         "Code": "Completion Brine Na Formate",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -642,7 +664,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Completion%20Brine%20K%20Formate",
         "Code": "Completion Brine K Formate",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -670,7 +693,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Completion%20Brine%20Cs%20Formate",
         "Code": "Completion Brine Cs Formate",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -698,7 +722,8 @@
         "AttributionAuthority": "IPTGlobal",
         "ID": "MonoethyleneGlycol",
         "Code": "MonoethyleneGlycol",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -726,7 +751,8 @@
         "AttributionAuthority": "IPTGlobal",
         "ID": "BopFluid",
         "Code": "BopFluid",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -754,7 +780,8 @@
         "AttributionAuthority": "IPTGlobal",
         "ID": "HydraulicFluid",
         "Code": "HydraulicFluid",
-        "Source": "Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60."
+        "Source": "Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     }
   ]

@@ -24,7 +24,8 @@
         "Name": "Reservoir",
         "Description": "'Reservoir'  type element of the petroleum system description",
         "Code": "Reservoir",
-        "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -50,7 +51,8 @@
         "Name": "Source",
         "Description": "Source'  type element of the petroleum system description",
         "Code": "Source",
-        "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -76,7 +78,8 @@
         "Name": "Seal",
         "Description": "Seal'  type element of the petroleum system description",
         "Code": "Seal",
-        "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -102,7 +105,8 @@
         "Name": "Geometry",
         "Description": "Geometry'  type element of the petroleum system description",
         "Code": "Geometry",
-        "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     }
   ]

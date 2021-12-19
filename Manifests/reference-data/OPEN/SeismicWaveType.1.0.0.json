@@ -24,7 +24,8 @@
         "Name": "P",
         "Description": "Indicates that the seismic waves correspond to Pressure or Primary waves",
         "Code": "P",
-        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -50,7 +51,8 @@
         "Name": "Sh",
         "Description": "Indicates that the seismic waves correspond to Horizontal Shear waves",
         "Code": "Sh",
-        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -76,7 +78,8 @@
         "Name": "Sv",
         "Description": "Indicates that the seismic waves correspond to Vertical Shear waves",
         "Code": "Sv",
-        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -102,7 +105,8 @@
         "Name": "P-Sv",
         "Description": "Indicates that the seismic waves correspond to a mix of Pressure and Vertical Shear waves",
         "Code": "PSv",
-        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -128,7 +132,8 @@
         "Name": "P-Sh",
         "Description": "Indicates that the seismic waves correspond to a mix of Pressure and Horizontal Shear waves",
         "Code": "PSh",
-        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     }
   ]

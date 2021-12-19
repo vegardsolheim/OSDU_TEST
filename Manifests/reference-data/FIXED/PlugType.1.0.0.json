@@ -26,7 +26,8 @@
         "AttributionAuthority": "IADC",
         "ID": "Abandonment",
         "Code": "Abandonment",
-        "Source": "Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974."
+        "Source": "Workbook Published/PlugType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -54,7 +55,8 @@
         "AttributionAuthority": "IADC",
         "ID": "Kick-Off",
         "Code": "Kick-Off",
-        "Source": "Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974."
+        "Source": "Workbook Published/PlugType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -82,7 +84,8 @@
         "AttributionAuthority": "IADC",
         "ID": "Well%20Control",
         "Code": "Well Control",
-        "Source": "Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974."
+        "Source": "Workbook Published/PlugType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -110,7 +113,8 @@
         "AttributionAuthority": "IADC",
         "ID": "Lost%20Circulation",
         "Code": "Lost Circulation",
-        "Source": "Workbook Authoring/PlugType.1.0.0.xlsx; commit SHA f2e3d974."
+        "Source": "Workbook Published/PlugType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     }
   ]

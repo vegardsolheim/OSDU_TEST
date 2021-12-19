@@ -25,7 +25,8 @@
         "Description": "Operated",
         "AttributionAuthority": "OSDU",
         "Code": "Operated",
-        "Source": "Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "NonOperatedJointVenture",
         "AttributionAuthority": "OSDU",
         "Code": "Non Operated Joint Venture",
-        "Source": "Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -79,7 +81,8 @@
         "Description": "Competitor",
         "AttributionAuthority": "OSDU",
         "Code": "Competitor",
-        "Source": "Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     }
   ]
