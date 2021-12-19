@@ -178,7 +178,9 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
    1. [`osdu:wks:AbstractFacility:1.0.0`](../Guides/MigrationGuides/M10/AbstractFacility.1.0.0.md)
    2. [`osdu:wks:AbstractMaster:1.0.0`](../Guides/MigrationGuides/M10/AbstractMaster.1.0.0.md)
    3. [`osdu:wks:AbstractProject:1.0.0`](../Guides/MigrationGuides/M10/AbstractProject.1.0.0.md)
-   4. [`osdu:wks:AbstractReferenceType:1.0.0`](../Guides/MigrationGuides/M10/AbstractReferenceType.1.0.0.md)
+   4. [`osdu:wks:AbstractReferenceType:1.0.0`](../Guides/MigrationGuides/M10/AbstractReferenceType.1.0.0.md) - also 
+      adding a new property `CommitDate`, which does not require any migration effort. The population is taken care of 
+      by the reference-values repository. 
    5. [`osdu:wks:AbstractWorkProductComponent:1.0.0`](../Guides/MigrationGuides/M10/AbstractWorkProductComponent.1.0.0.md)
 4. **LogCurveType** and **LogCurveFamily** augmented with explicit relationships; the associated OSDU reference value 
    manifests for LogCurveType and LogCurveFamily are updated with the new relationships.<br> 

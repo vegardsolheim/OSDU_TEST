@@ -70,6 +70,7 @@ Type of well activity program. Can be "Primary" or "Contingency"
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,10 +100,10 @@ Type of well activity program. Can be "Primary" or "Contingency"
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellActivityProgramType:`|Code|Name|Description|AttributionAuthority|Source|NameAlias[].AliasName|
-|-----|-----|-----|-----|-----|-----|-----|
-|CONT|CONT|Contingency|Secondary or Backup program|OSDU|Workbook Authoring/WellActivityProgramType.1.0.0.xlsx; commit SHA e030d7d3.|Backup|
-|PRIM|PRIM|Primary|Primary or Principal program|OSDU|Workbook Authoring/WellActivityProgramType.1.0.0.xlsx; commit SHA e030d7d3.|None|
+|`id` with prefix `namespace:reference-data--WellActivityProgramType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|NameAlias[].AliasName|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|CONT|CONT|Contingency|Secondary or Backup program|OSDU|Workbook Published/WellActivityProgramType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|Backup|
+|PRIM|PRIM|Primary|Primary or Principal program|OSDU|Workbook Published/WellActivityProgramType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|None|
 
 
  

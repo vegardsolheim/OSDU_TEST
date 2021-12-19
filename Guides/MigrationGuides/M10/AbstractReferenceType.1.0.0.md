@@ -1,3 +1,5 @@
+<a name="TOC"></a>
+
 [[_TOC_]]
 
 # Indexing Hint Changes
@@ -137,11 +139,12 @@ In order to become effective, the records including the `AbstractReferenceType` 
 | Included by | [WellboreTrajectoryType.1.0.0](../../../E-R/reference-data/WellboreTrajectoryType.1.0.0.md) | allOf | one |  |
 | Included by | [WordFormatType.1.0.0](../../../E-R/reference-data/WordFormatType.1.0.0.md) | allOf | one |  |
 
-## Adjust Queries
+[Back to TOC](#TOC)
 
-Search queries will have to be adapted from flattened 
-([see tutorial](https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#flattened-query)) 
-to nested syntax ([see tutorial](https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#nested-query)).
+# New CommitDate Property
+
+M10 also adds a `CommitDate`, which is populated by OSDU governed and published reference values. This property is 
+useful to optimize reference value content during milestone upgrades. **_No migration action required._**
 
 # Links
 
