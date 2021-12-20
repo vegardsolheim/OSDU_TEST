@@ -70,6 +70,7 @@ A catalog member defining a receiver type in seismic data acquisition.
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,14 +100,14 @@ A catalog member defining a receiver type in seismic data acquisition.
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicReceiverType:`|Code|Name|Description|ID|Source|
-|-----|-----|-----|-----|-----|-----|
-|3-ComponentGeophone|3-ComponentGeophone|3-Component Geophone|Three-component (three mutually orthogonal) geophone.|3-ComponentGeophone|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
-|LandStreamer|LandStreamer|Land Streamer|A towable geophone configuration for use on land.|LandStreamer|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
-|MarineStreamer|MarineStreamer|Marine Streamer|A marine cable incorporating pressure sensors designed for continuous towing through the water.|MarineStreamer|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
-|OBC|OBC|Ocean Bottom Cable|A cable designed to be laid or dragged on the sea floor containing receivers for several stations, usually 3- or 4-component usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone)..|OBC|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
-|OBS|OBS|Ocean Bottom Seismometer|A seismometer designed for planting on the sea floor, usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone).|OBS|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
-|VerticalComponentGeophone|VerticalComponentGeophone|Vertical Component Geophone|A simple, single (vertical) component geophone.|VerticalComponentGeophone|Workbook Authoring/SeismicReceiverType.1.0.0.xlsx; commit SHA 7403d9dd.|
+|`id` with prefix `namespace:reference-data--SeismicReceiverType:`|Code|Name|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|3-ComponentGeophone|3-ComponentGeophone|3-Component Geophone|Three-component (three mutually orthogonal) geophone.|3-ComponentGeophone|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
+|LandStreamer|LandStreamer|Land Streamer|A towable geophone configuration for use on land.|LandStreamer|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
+|MarineStreamer|MarineStreamer|Marine Streamer|A marine cable incorporating pressure sensors designed for continuous towing through the water.|MarineStreamer|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
+|OBC|OBC|Ocean Bottom Cable|A cable designed to be laid or dragged on the sea floor containing receivers for several stations, usually 3- or 4-component usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone)..|OBC|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
+|OBS|OBS|Ocean Bottom Seismometer|A seismometer designed for planting on the sea floor, usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone).|OBS|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
+|VerticalComponentGeophone|VerticalComponentGeophone|Vertical Component Geophone|A simple, single (vertical) component geophone.|VerticalComponentGeophone|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
 
 
  
