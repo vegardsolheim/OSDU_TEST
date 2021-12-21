@@ -62,7 +62,6 @@
     "AzimuthReferenceType": "partition_id:reference-data--AzimuthReferenceType:GridNorth:",
     "ProjectedCRSID": "partition_id:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23095001:",
     "VerticalMeasurement": {
-      "VerticalMeasurementID": "Rotary Table",
       "VerticalMeasurement": 42.51,
       "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:RT:",
       "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
@@ -72,22 +71,22 @@
     "AvailableTrajectoryStationProperties": [
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:MD:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:m:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:m:",
         "Name": "md"
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:AzimuthGN:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:dega:",
         "Name": "azimuthGN"
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:AzimuthTN:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:dega:",
         "Name": "azimuthTN"
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:Inclination:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:dega:",
         "Name": "inclination"
       },
       {
@@ -112,17 +111,17 @@
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:Wgs84Longitude:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:dega:",
         "Name": "wgs84Longitude"
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:Wgs84Latitude:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:dega:",
         "Name": "wgs84Latitude"
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:DLS:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:1%2F30%20dega%2Fm:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:1%2F30%20dega%2Fm:",
         "Name": "dls"
       },
       {
@@ -131,52 +130,52 @@
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:TVD:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:m:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:m:",
         "Name": "dz"
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:DX-GN:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:m:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:m:",
         "Name": "DX-GN"
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:DY-GN:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:m:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:m:",
         "Name": "DY-GN"
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:TVDSS:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:m:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:m:",
         "Name": "TVDSS"
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:Wgs84DeltaLatitude:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:dega:",
         "Name": "Wgs84DeltaLatitude"
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:Wgs84DeltaLongitude:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:dega:",
         "Name": "Wgs84DeltaLongitude"
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:ClosureDistancePrj:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:m:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:m:",
         "Name": "ClosureDistanceProjected"
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:ClosureDistanceDirectionPrj:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:dega:",
         "Name": "ClosureDistanceDirectionProjected"
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:ClosureDistanceTrueNorth:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:m:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:m:",
         "Name": "ClosureDistanceTrueNorth"
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:ClosureDistanceDirectionTN:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:dega:",
         "Name": "ClosureDistanceDirectionTrueNorth"
       }
     ],

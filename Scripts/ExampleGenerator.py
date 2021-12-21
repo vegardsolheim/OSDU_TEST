@@ -566,7 +566,7 @@ class ExampleGenerator(object):
         example['Data']['WorkProduct'][Constants.SYS_ID] = 'surrogate-key:wp-id-1'
         example['Data']['WorkProduct'][Constants.SYS_DATA]['Components'] = [wpc_key]
         example['Data']['WorkProductComponents'][0][Constants.SYS_ID] = wpc_key
-        example['Data']['WorkProductComponents'][0][Constants.SYS_DATA]['DatasetIDs'] = [file_key]
+        example['Data']['WorkProductComponents'][0][Constants.SYS_DATA]['Datasets'] = [file_key]
         example['Data']['WorkProductComponents'][0][Constants.SYS_DATA]['Artefacts'][0]['ResourceID'] = artefact_key
         example['Data']['Datasets'][0][Constants.SYS_ID] = file_key
         example['Data']['Datasets'].append(copy.deepcopy(example['Data']['Datasets'][0]))
