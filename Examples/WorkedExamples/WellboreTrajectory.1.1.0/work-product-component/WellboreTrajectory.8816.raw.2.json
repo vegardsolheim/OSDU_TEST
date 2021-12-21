@@ -31,7 +31,6 @@
     "AzimuthReferenceType": "partition_id:reference-data--AzimuthReferenceType:GridNorth:",
     "ProjectedCRSID": "partition_id:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23095001:",
     "VerticalMeasurement": {
-      "VerticalMeasurementID": "Rotary Table",
       "VerticalMeasurement": 42.51,
       "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:RT:",
       "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
@@ -41,17 +40,17 @@
     "AvailableTrajectoryStationProperties": [
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:MD:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:m:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:m:",
         "Name": "MeasuredDepth"
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:AzimuthGN:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:dega:",
         "Name": "Azimuth"
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:Inclination:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:dega:",
         "Name": "Inclination"
       },
       {
