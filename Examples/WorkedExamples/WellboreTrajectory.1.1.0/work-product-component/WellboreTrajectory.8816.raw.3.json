@@ -36,17 +36,17 @@
     "AvailableTrajectoryStationProperties": [
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:MD:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:m:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:m:",
         "Name": "MeasuredDepth"
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:AzimuthGN:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:dega:",
         "Name": "Azimuth"
       },
       {
         "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:Inclination:",
-        "CurveUnit": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:dega:",
         "Name": "Inclination"
       },
       {

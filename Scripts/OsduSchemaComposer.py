@@ -1033,7 +1033,7 @@ class OsduSchemaComposer(object):
     @staticmethod
     def __set_alternative_surrogate_key_pattern(schema):
         if isinstance(schema, dict):
-            candidate_keys = ['id', 'Datasets', 'DatasetIDs', 'ResourceID', 'Components']
+            candidate_keys = ['id', 'Datasets', 'ResourceID', 'Components']
             for k, v in schema.items():
                 if k in candidate_keys:
                     OsduSchemaComposer.__enable_surrogate_key_in_pattern(v)

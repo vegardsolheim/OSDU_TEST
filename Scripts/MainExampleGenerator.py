@@ -12,6 +12,7 @@ from Scripts.WorkedExamples import WorkedExamples
 from Scripts.ExampleGenerator import ExampleGenerator
 from Scripts.ExampleValidator import ExampleValidator
 from Scripts.Logger import Logger
+from Scripts.AllSchemaProperties import AllSchemaProperties
 
 
 class MainExampleGenerator(object):
@@ -21,6 +22,7 @@ class MainExampleGenerator(object):
                                         Constants.DATASET_DATA_GROUP_TYPE, Constants.SEPARATOR_UNESCAPED),
         '{}:{}:{}{}FileCollection.Generic'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
                                                   Constants.DATASET_DATA_GROUP_TYPE, Constants.SEPARATOR_UNESCAPED)]
+    RECORD_IN_CONTEXT = ''
 
     def __init__(self):
         parser = argparse.ArgumentParser(
@@ -48,6 +50,7 @@ class MainExampleGenerator(object):
                 if arguments.file:
                     print('...validating file File {}'.format(file))
                 record = Utility.load_json(file)
+                MainExampleGenerator.RECORD_IN_CONTEXT = file
                 self.__validate_one_json_record(record)
         if arguments.e is None:
             entities = self.__all_entities()
@@ -65,10 +68,12 @@ class MainExampleGenerator(object):
                 p = entity.replace('Generated', 'SelfContainedSchemas')
                 if arguments.s:
                     Utility.save_json(schema, p)
+                app = AllSchemaProperties(schema)
                 generator = ExampleGenerator(schema, entity)
                 example = generator.generate()
                 p = entity.replace('Generated', 'Examples')
                 Utility.save_json(example, p)
+                app.scan_record(example, p)
                 validator = ExampleValidator(schema, example)
                 is_ok = validator.validate()
                 if not is_ok:
@@ -76,6 +81,7 @@ class MainExampleGenerator(object):
                     Logger.log_error_or_warning(msg)
                 self.__validate_reference_manifests(entity, schema, arguments)
                 self.__validate_spatial_catalogs(entity, schema, arguments)
+        AllSchemaProperties.report()
         Logger.report(report_spelling=False)
 
     @staticmethod
@@ -125,10 +131,11 @@ class MainExampleGenerator(object):
         return record if isinstance(record, list) else [record]
 
     @staticmethod
-    def __validate_one(path, record):
+    def __validate_one(path: str, record):
         scs = SelfContainedSchema(Utility.load_json(path), dict())
         schema = scs.create()
         record = MainExampleGenerator.__replace_curly_variables(record)
+        MainExampleGenerator.__match_generic_kind(schema, record)
         validator = ExampleValidator(schema, record)
         is_ok = validator.validate()
         if is_ok:
@@ -136,6 +143,8 @@ class MainExampleGenerator(object):
                 print('Manifest schema validation passed, analysing manifest components.')
                 MainExampleGenerator.__validate_manifest(record)
             else:
+                app = AllSchemaProperties(schema)
+                app.scan_record(record, MainExampleGenerator.RECORD_IN_CONTEXT)
                 print('The record {} was successfully validated against schema {}.'.format(
                     os.path.basename(record.get(Constants.SYS_ID, 'no id')),
                     os.path.basename(path)
@@ -143,6 +152,14 @@ class MainExampleGenerator(object):
         else:
             msg = 'Error in {}; record id: {}'.format(path, record.get(Constants.SYS_ID, 'No id found'))
             Logger.log_error_or_warning(msg)
+
+    @staticmethod
+    def __match_generic_kind(schema: dict, record: dict):
+        record_kind = record.get(Constants.SYS_KIND, '')
+        schema_kind = Constants.get_kind(schema)
+        if record_kind != schema_kind:
+            parts = [Constants.SRN_NAMESPACE_PREFIX_P, record_kind.split(':')[2], Constants.ANY_PATTERN]
+            schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.PATTERN] = ':'.join(parts) + '$'
 
     @staticmethod
     def __validate_manifest(manifest: dict):
@@ -176,12 +193,23 @@ class MainExampleGenerator(object):
 
     @staticmethod
     def __get_schema_path(kind: str) -> Union[str, None]:
-        entity = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+        entity = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1] + '.' + kind.split(':')[-1]
         paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, entity + '.*')
         if len(paths) > 0:
             return paths[0]
         group = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
-        entity = Constants.get_generic_entity_name_for_group_type(group) + '*.*'
+        if group == Constants.DATASET_DATA_GROUP_TYPE and entity.startswith(
+            'FileCollection'
+        ):
+            entity = 'FileCollection.Generic*.*'
+        elif (
+            group == Constants.DATASET_DATA_GROUP_TYPE
+            and not entity.startswith('FileCollection')
+            and entity.startswith('File')
+        ):
+            entity = 'File.Generic*.*'
+        else:
+            entity = Constants.get_generic_entity_name_for_group_type(group) + '*.*'
         paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, entity)
         if len(paths) > 0:
             return paths[0]
