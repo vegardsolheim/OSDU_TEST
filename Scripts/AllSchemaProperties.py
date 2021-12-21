@@ -63,7 +63,8 @@ class AllSchemaProperties(object):
             if prefix in self.all_properties or '.tags.' in prefix or 'data.ExtensionProperties' in prefix or \
                     'Wgs84Coordinates.features[].properties' in prefix or 'AsIngested.features[].properties' in prefix:
                 return
-            self.suspicious_properties.append(prefix)
+            if prefix not in self.suspicious_properties:
+                self.suspicious_properties.append(prefix)
 
     @staticmethod
     def report():
