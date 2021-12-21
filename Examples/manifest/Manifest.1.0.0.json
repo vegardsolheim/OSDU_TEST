@@ -434,7 +434,7 @@
           "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
           "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
           "Datasets": [
-            "surrogate-key:.+"
+            "surrogate-key:file-1"
           ],
           "Artefacts": [
             {
@@ -444,10 +444,7 @@
             }
           ],
           "IsExtendedLoad": true,
-          "IsDiscoverable": true,
-          "DatasetIDs": [
-            "surrogate-key:file-1"
-          ]
+          "IsDiscoverable": true
         }
       }
     ],
