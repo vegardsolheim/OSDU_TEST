@@ -1,0 +1,150 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--TargetShape:Point",
+      "kind": "osdu:wks:reference-data--TargetShape:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Point",
+        "Description": "A point at the location specified",
+        "Code": "Point",
+        "AttributionAuthority": "OSDU",
+        "ID": "Point",
+        "Source": "Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TargetShape:Circle",
+      "kind": "osdu:wks:reference-data--TargetShape:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Circle",
+        "Description": "A circle or a semicircle or a pie-slice",
+        "Code": "Circle",
+        "AttributionAuthority": "OSDU",
+        "ID": "Circle",
+        "Source": "Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TargetShape:Ellipse",
+      "kind": "osdu:wks:reference-data--TargetShape:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ellipse",
+        "Description": "An ellipse or a semi-ellipse",
+        "Code": "Ellipse",
+        "AttributionAuthority": "OSDU",
+        "ID": "Ellipse",
+        "Source": "Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TargetShape:Rectangle",
+      "kind": "osdu:wks:reference-data--TargetShape:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rectangle",
+        "Description": "A square or rectangle",
+        "Code": "Rectangle",
+        "AttributionAuthority": "OSDU",
+        "ID": "Rectangle",
+        "Source": "Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TargetShape:Polygon",
+      "kind": "osdu:wks:reference-data--TargetShape:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Polygon",
+        "Description": "User defined shape",
+        "Code": "Polygon",
+        "AttributionAuthority": "OSDU",
+        "ID": "Polygon",
+        "Source": "Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    }
+  ]
+}

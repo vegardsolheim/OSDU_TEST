@@ -1,0 +1,593 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:Type",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Type",
+        "Description": "Type",
+        "ID": "Type",
+        "Code": "Type",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:Density",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Density",
+        "Description": "Density",
+        "ID": "Density",
+        "Code": "Density",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:Pv",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pv",
+        "Description": "Pv",
+        "ID": "Pv",
+        "Code": "Pv",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:Yp",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Yp",
+        "Description": "Yp",
+        "ID": "Yp",
+        "Code": "Yp",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:6%20rpm",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "6 rpm",
+        "Description": "6 rpm",
+        "ID": "6%20rpm",
+        "Code": "6 rpm",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:Gel10Sec",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gel10Sec",
+        "Description": "Gel10Sec",
+        "ID": "Gel10Sec",
+        "Code": "Gel10Sec",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:Gel10Min",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gel10Min",
+        "Description": "Gel10Min",
+        "ID": "Gel10Min",
+        "Code": "Gel10Min",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:Gel30Min",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gel30Min",
+        "Description": "Gel30Min",
+        "ID": "Gel30Min",
+        "Code": "Gel30Min",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:Filtrate%20API%20FL",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Filtrate API FL",
+        "Description": "Filtrate API FL",
+        "ID": "Filtrate%20API%20FL",
+        "Code": "Filtrate API FL",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:FiltrateHthp",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FiltrateHthp",
+        "Description": "FiltrateHthp",
+        "ID": "FiltrateHthp",
+        "Code": "FiltrateHthp",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:HTHP%20Temp%20%28Deg%20F%29",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "HTHP Temp (Deg F)",
+        "Description": "HTHP Temp (Deg F)",
+        "ID": "HTHP%20Temp%20%28Deg%20F%29",
+        "Code": "HTHP Temp (Deg F)",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:Oil%2FWater%20Ratio",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Oil/Water Ratio",
+        "Description": "Oil/Water Ratio",
+        "ID": "Oil%2FWater%20Ratio",
+        "Code": "Oil/Water Ratio",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:Chlorides",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Chlorides",
+        "Description": "Chlorides",
+        "ID": "Chlorides",
+        "Code": "Chlorides",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:Lime",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lime",
+        "Description": "Lime",
+        "ID": "Lime",
+        "Code": "Lime",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:ElectStab",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ElectStab",
+        "Description": "ElectStab",
+        "ID": "ElectStab",
+        "Code": "ElectStab",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:Ph",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ph",
+        "Description": "Ph",
+        "ID": "Ph",
+        "Code": "Ph",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:Potassium",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Potassium",
+        "Description": "Potassium",
+        "ID": "Potassium",
+        "Code": "Potassium",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:TSS",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TSS",
+        "Description": "TSS",
+        "ID": "TSS",
+        "Code": "TSS",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:TCT",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TCT",
+        "Description": "TCT",
+        "ID": "TCT",
+        "Code": "TCT",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:Tau0",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tau0",
+        "Description": "Tau0",
+        "ID": "Tau0",
+        "Code": "Tau0",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidPropertyName:Comments",
+      "kind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Comments",
+        "Description": "Comments",
+        "ID": "Comments",
+        "Code": "Comments",
+        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    }
+  ]
+}

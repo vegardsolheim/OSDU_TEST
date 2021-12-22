@@ -1,13 +1,532 @@
+import copy
 import os
 import openpyxl
 import json
 from operator import attrgetter
 from openpyxl.worksheet.worksheet import Worksheet
+from openpyxl.workbook import Workbook
 from openpyxl.utils.cell import coordinate_from_string
 import urllib
 import math
 from typing import Tuple, Union
 import argparse
+import re
+from csv import reader, DictReader
+
+
+class Utility(object):
+    def __init__(self):
+        pass  # nothing to do here
+
+    @staticmethod
+    def load_json(path):
+        """Load a JSON file given as path"""
+        try:
+            with open(path, "r") as text_file:
+                j_obj = json.load(text_file)
+            return j_obj
+        except json.decoder.JSONDecodeError as err:
+            print('Error loading JSON {}: {}.'.format(path, str(err)))
+            exit(-1)
+
+    @staticmethod
+    def save_json(json_doc, path, sort_keys=False):
+        """Save a JSON schema to a file given as path"""
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w") as text_file:
+            json.dump(json_doc, text_file, sort_keys=sort_keys, indent=2)
+
+    @staticmethod
+    def get_repo_root() -> str:
+        file_path = os.path.abspath(__file__)
+        return os.path.dirname(os.path.dirname(os.path.dirname(file_path)))
+
+    @staticmethod
+    def get_current_root() -> str:
+        return os.path.dirname(os.path.abspath(__file__))
+
+    @staticmethod
+    def almost_equal(x: float, y: float, epsilon: float) -> bool:
+        rel_diff = abs(x - y) / (1.0 + 0.5 * (abs(x) + abs(y)))
+        if epsilon == 0:
+            return rel_diff == 0
+        else:
+            return rel_diff < epsilon
+
+    @staticmethod
+    def camel_case_split(text):
+        words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text)
+        return words.title()
+
+    @staticmethod
+    def get_code_from_id(record_id: str) -> str:
+        code = ':'.join(record_id[:-1].split(':')[2:])
+        return urllib.parse.unquote(code)
+
+    @staticmethod
+    def id_from_code(p_type: str, pid: str) -> str:
+        return '{}:reference-data--{}:{}:'.format(EnergisticsPropertyConverter.SRN_NAMESPACE_PREFIX, p_type, pid)
+
+
+class Constants(object):
+    PARTITION = '{{NAMESPACE}}'
+    RAW_E_UOM = 'EnergisticsUoM.json'
+    POSC = 'Energistics.POSC'
+    OPEN_SPIRIT = 'Energistics.OpenSpirit'
+    OPEN_SPIRIT_JSON = 'OpenSpirit.json'
+    EPSG = 'Energistics.EPSG'
+    RP66_V1 = 'Energistics.RP66_V1'
+    RP66_V2 = 'Energistics.RP66_V2'
+    REPO_ROOT = Utility.get_repo_root()
+    ENERGISTICS_ROOT = Utility.get_current_root()
+    DISPLAY_NAME_TEMPLATE = 'DisplayNameAliasesTemplate.json'
+    DISPLAY_NAME_MAPPING = 'DisplayNameAliasesMapping.json'
+    STD_TRANSLATE = {'Name': 'Name',
+                     'Description': 'Description',
+                     'Code': 'Code',
+                     'Source': 'Publication',
+                     'AliasName_1': 'AliasName_1',
+                     'AliasNameTypeID_1': 'AliasNameTypeID_1',
+                     'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1'
+                     }
+    SUCCESS = 'Reference value workbook {} was created successfully.'
+    XLS_ERROR = 'Error: no permission to write {} - file opened in Excel?'
+    FIXED = {'Authority': 'OSDU, Schlumberger',
+             'Revision': '2021-03-05T12:00:00+00:00'}
+    DATA = 'data'
+    REFERENCE_DATA = 'ReferenceData'
+    WARN = 'Error: no permission to write {} - file opened in Excel?'
+
+    @staticmethod
+    def create_id(fmt: str, codes: list):
+        return Constants.PARTITION + fmt.format(*codes)
+
+
+class GeneratorOptions(object):
+    def __init__(self):
+        parser = argparse.ArgumentParser(
+            description="Convert Energistics resources into OSDU reference-value workbooks.")
+        parser.add_argument('-c',
+                            help='LogCurveType parsing (PWLS 3), default false',
+                            action='store_true', default=False)
+        parser.add_argument('-f', help='MainFamilies and Families',
+                            action='store_true', default=False)
+        parser.add_argument('-p', help='PropertyType parsing (PWLS 3)',
+                            action='store_true', default=False)
+        parser.add_argument('-uq', help='UnitQuantity V1 parsing and workbook generation',
+                            action='store_true', default=False)
+        parser.add_argument('-uom', help='UnitOfMeasure V1 parsing and workbook generation',
+                            action='store_true', default=False)
+        parser.add_argument('-uom_symbols', help='UnitOfMeasure V1 parsing and symbol alias map generation',
+                            action='store_true', default=False)
+        parser.add_argument('-lis', help='LIS/LAS legacy unit csv parsing and symbol alias map generation',
+                            action='store_true', default=False)
+        parser.add_argument('-workbook', help='Transfer definitions to the workbook, default False.',
+                            action='store_true', default=False)
+        arguments = parser.parse_args()
+        self.property_type = arguments.p
+        self.families = arguments.f
+        self.curve_type = arguments.c
+        self.unit_quantity = arguments.uq
+        self.unit_of_measure = arguments.uom
+        self.unit_symbol_mapping = False
+        self.lis = arguments.lis
+        if arguments.uom_symbols:
+            self.unit_of_measure = True
+            self.unit_symbol_mapping = True
+
+
+class UnitEssence(object):
+    def __init__(self, code: str, scale: float, offset: float, dim: str):
+        self.essence = {
+            "scaleOffset": {
+                "scale": scale,
+                "offset": offset
+            },
+            "symbol": code,
+            "baseMeasurement": {
+                "ancestry": dim,
+                "type": "UM"
+            },
+            "type": "USO"
+        }
+
+    def persistable_reference(self) -> str:
+        return json.dumps(self.essence, separators=(',', ':'))
+
+
+class UnitQuantityEssence(object):
+    def __init__(self, dim: str):
+        self.essence = {
+            "baseMeasurement": {
+                "ancestry": dim,
+                "type": "UM"
+            }}
+
+    def persistable_reference(self) -> str:
+        return json.dumps(self.essence, separators=(',', ':'))
+
+
+class LisSymbolMapBuilder(object):
+    EPS = 1e-15
+    STANDARD_FORM = 'Standard Form'
+    REL_PATH = ['EnergisticsMappings', 'OSDU']
+    UOM_ID = ':reference-data--UnitOfMeasure:{}:'
+    DIM_ID = ':reference-data--UnitQuantity:{}:'
+    EX_UOM_ID = ':reference-data--ExternalUnitOfMeasure:{}::{}:'
+    EX_DIM_ID = ':reference-data--ExternalUnitQuantity:{}::{}:'
+    MAP_STATE_ID = ':reference-data--CatalogMapStateType:{}:'
+    LIS_LAS = 'LIS-LAS'
+    SLB_DIM = 'SLB-OSDD'
+    EXT_NAMESPACE_ID = ':reference-data--ExternalCatalogNamespace:{}:'
+    DEFAULT = {
+        'Authority': 'Schlumberger',
+        'Revision': '2021-10-08T12:00:00Z'
+    }
+
+    def __init__(self):
+        self.lis_dictionary = {}
+        self.lis_dim_dictionary = {}
+        path = os.path.join(Utility.get_current_root(), *self.REL_PATH, 'Slb-UnitDimension.csv')
+        self.__build_unit_dimension_dictionary(path)
+        path = os.path.join(Utility.get_current_root(), *self.REL_PATH, 'LIS-Units-OSDD.csv')
+        self.__build_unit_dictionary(path)
+        self.summary = []
+        self.units = {}
+        self.unit_quantities = {}
+        self.__load_energistcs_catalog()
+        self.other_dim_maps = UnitQuantityAliasMappings()
+        self.other_maps = UnitOfMeasureAliasMappings(
+            sources=['EPSG.json', Constants.OPEN_SPIRIT_JSON, 'POSC.json', 'RP66_V1.json', 'RP66_V2.json'],
+            def_organizations=[Constants.EPSG, Constants.OPEN_SPIRIT, Constants.POSC, Constants.RP66_V1,
+                               Constants.RP66_V2]
+        )
+        self.__complete_external_unit_quantity()
+        self.__create_mappings()
+        self.__find_conversions()
+        self.__find_conversions()
+        for key, value in self.lis_dictionary.items():
+            self.__add_summary_record(key, value)
+        self.__save_summary()
+        self.__save_external_unit_of_measure()
+        self.__save_external_unit_quantity()
+
+    def __find_conversions(self):
+        for key, value in self.lis_dictionary.items():
+            state = self.__state_from_relationship(value)
+            if state in ['corrected', 'conversion', 'precision']:
+                base_of_conversion = self.__find_base_of_conversion(value)
+                if base_of_conversion:
+                    value['CorrectToExternalUnitOfMeasureID'] = base_of_conversion
+                else:
+                    print('No conversion found: {} ({}) {} - {}'.format(key, value['Name'], state, value['Dimension']))
+
+    def __find_base_of_conversion(self, ref_value: dict) -> Union[str, None]:
+        dim = ref_value.get('Dimension')
+        ref_code = ref_value.get('Code')
+        scale = ref_value.get('Scale')
+        if not dim and not scale:
+            return None
+        result = None
+        tn = 10000000
+        for value in self.lis_dictionary.values():
+            v_dim = value.get('Dimension', '')
+            ctn = value.get('Create Trans', 10000000)
+            state = self.__state_from_relationship(value)
+            if v_dim == dim and value.get('Offset', -1.0) == 0.0 and value.get('Scale', 2.0) == 1.0 and \
+                    state == 'identical' and ctn < tn:
+                tn = ctn
+                result = Constants.create_id(self.EX_UOM_ID,
+                                             [self.LIS_LAS, urllib.parse.quote(value.get('ID', 'Error'), safe=':')])
+        if result:
+            return result
+        s_ratio = 1e31
+        for value in self.lis_dictionary.values():
+            v_dim = value.get('Dimension', '')
+            code = value.get('Code')
+            ratio = value.get('Scale') / scale
+            uom = value.get('UnitOfMeasureID')
+            if not uom:
+                continue
+            if ratio < 1.0:
+                ratio = 1.0 / ratio
+            if v_dim == dim and ref_code != code and ratio < s_ratio:
+                s_ratio = ratio
+                result = Constants.create_id(self.EX_UOM_ID,
+                                             [self.LIS_LAS, urllib.parse.quote(value.get('ID', 'Error'), safe=':')])
+        return result
+
+    @staticmethod
+    def __state_from_relationship(value: dict) -> str:
+        return value.get('MapStateID', ':::').split(':')[2]
+
+    def __save_external_unit_of_measure(self):
+        root = Utility.get_repo_root()
+        target = os.path.join(root, 'Authoring', 'ExternalUnitOfMeasure.1.0.0.xlsx')
+        columns = ["Name", "AliasName_1", "AliasNameTypeID_1", "DefinitionOrganisationID_1", "EffectiveDateTime_1",
+                   "TerminationDateTime_1", "ID", "InactiveIndicator", "Description", "Code", "Authority",
+                   "Publication", "Revision", "CoefficientA", "CoefficientB", "CoefficientC", "CoefficientD",
+                   "ExistenceKind", "CorrectToExternalUnitOfMeasureID", "ExternalUnitQuantityID", "IsBaseUnit",
+                   "MapStateID", "NamespaceID", "PersistableReference", "Source", "UnitDimensionCode",
+                   "UnitDimensionName", "UnitOfMeasureID", "UnitQuantityID"]
+        translate = {col: col for col in columns}
+        translate['Remarks'] = 'Description'
+        translate['Namespace'] = 'NamespaceID'
+        if os.path.exists(target):
+            wb = openpyxl.load_workbook(filename=target, data_only=True)
+            ws = wb['ExternalUnitOfMeasure']
+            ReferenceDataWorkBook.populate_worksheet(ws, translate, {}, self.lis_dictionary)
+            try:
+                wb.save(target)
+                print(Constants.SUCCESS.format(target))
+            except PermissionError:
+                print(EnergisticsPropertyConverter.WARN.format(target))
+
+    def __save_external_unit_quantity(self):
+        root = Utility.get_repo_root()
+        target = os.path.join(root, 'Authoring', 'ExternalUnitQuantity.1.0.0.xlsx')
+        columns = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1', 'EffectiveDateTime_1',
+                   'TerminationDateTime_1', 'ID', 'InactiveIndicator', 'Description', 'Code', 'Authority',
+                   'Publication', 'Revision', 'BaseForConversion', 'ExistenceKind', 'MemberUnits[]', 'MapStateID',
+                   'NamespaceID', 'ParentUnitQuantity', 'PersistableReference', 'UnitDimension', 'UnitQuantityID']
+        translate = {col: col for col in columns}
+        translate['Remarks'] = 'Description'
+        translate['Namespace'] = 'NamespaceID'
+        translate['MemberUnits'] = 'MemberUnits[]'
+        if os.path.exists(target):
+            wb = openpyxl.load_workbook(filename=target, data_only=True)
+            ws = wb['ExternalUnitQuantity']
+            fixed = {
+                'Authority': 'Schlumberger',
+                'Revision': '2021-10-08T12:00:00Z'
+            }
+            ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.lis_dim_dictionary)
+            try:
+                wb.save(target)
+                print(Constants.SUCCESS.format(target))
+            except PermissionError:
+                print(EnergisticsPropertyConverter.WARN.format(target))
+
+    def __complete_external_unit_quantity(self):
+        ns_id = Constants.create_id(self.EXT_NAMESPACE_ID, [self.SLB_DIM])
+        for key, value in self.lis_dim_dictionary.items():
+            energistics, map_state = self.other_dim_maps.find_map_to_energistics(key)
+            value['Name'] = key
+            value['PersistableReference'] = UnitQuantityEssence(key).persistable_reference()
+            value['NamespaceID'] = ns_id
+            value['ID'] = key
+            value['Code'] = '{}::{}'.format(self.SLB_DIM, key)
+            if energistics:
+                value['UnitQuantityID'] = Constants.create_id(self.DIM_ID, [urllib.parse.quote(energistics, safe=':')])
+                value['MapStateID'] = Constants.create_id(self.MAP_STATE_ID, [map_state])
+            else:
+                cf = value['Canonical Form']
+                eu = self.units.get(cf)
+                if eu:
+                    value['UnitQuantityID'] = Constants.create_id(self.DIM_ID,
+                                                                  [urllib.parse.quote(eu['dimension'], safe=':')])
+                    map_state = 'identical'
+            eq = self.__code_from_id(value.get('UnitQuantityID'))
+            if eq and eq in self.unit_quantities:
+                value['UnitDimension'] = self.unit_quantities[eq]['dimension']
+            value['MapStateID'] = Constants.create_id(self.MAP_STATE_ID, [map_state])
+
+    @staticmethod
+    def __code_from_id(record_id: Union[str, None]) -> Union[str, None]:
+        if record_id:
+            rid = record_id[:-1]  # strip trailing colon
+            return urllib.parse.unquote(':'.join(rid.split(':')[2:]))
+        return record_id
+
+    def __create_mappings(self):
+        mappings = {}
+        for key, value in self.lis_dictionary.items():
+            std = value.get(LisSymbolMapBuilder.STANDARD_FORM)
+            if std is not None:
+                if std in self.units:
+                    mapping = self.__compare_to_energistics(key, std, value)
+                    mappings[key] = mapping
+                elif std in self.other_maps.look_up:
+                    mapping = {'mapsTo': '', 'state': 'unsupported'}
+                    other = self.other_maps.look_up[std]
+                    if isinstance(other, str):
+                        mapping = self.__compare_to_energistics(key, other, value)
+                        mappings[key] = mapping
+                    elif isinstance(other, list):
+                        attempts = [self.__compare_to_energistics(key, one, value) for one in other]
+                        for attempt in attempts:
+                            if attempt['state'] == 'identical':
+                                mapping = attempt
+                                mappings[key] = attempt  # let the good one survive
+                        if key not in mappings:
+                            mapping = attempts[0]
+                            mappings[key] = attempts[0]  # if no good mapping was found, assign at least one
+                    else:
+                        print('Oops')
+                else:
+                    dim = value.get('Dimension', '')
+                    osdd_dim = self.lis_dim_dictionary.get(dim)
+                    if osdd_dim and osdd_dim.get('UnitQuantityID'):
+                        state = 'conversion'
+                    else:
+                        state = 'unsupported'
+                    mapping = {'mapsFrom': key, 'mapsTo': '', 'state': state}
+                    mappings[key] = mapping
+                value['ID'] = key
+                value['Code'] = '{}::{}'.format(self.LIS_LAS, key)
+                value['Namespace'] = Constants.create_id(self.EXT_NAMESPACE_ID, [self.LIS_LAS])
+                if mapping.get('state', 'unsupported') == 'identical':
+                    value['UnitOfMeasureID'] = \
+                        Constants.create_id(self.UOM_ID,
+                                            [urllib.parse.quote(mapping.get('mapsTo', 'Error'), safe=':')])
+                value['ExternalUnitQuantityID'] = \
+                    Constants.create_id(self.EX_DIM_ID, [self.SLB_DIM, value.get('Dimension', 'Error')])
+                value['MapStateID'] = \
+                    Constants.create_id(self.MAP_STATE_ID, [mapping.get('state', 'unsupported')])
+                value['PersistableReference'] = \
+                    UnitEssence(key, value['Scale'], value['Offset'], value['Dimension']).persistable_reference()
+                if value.get('Remarks', '').startswith('OSDU'):
+                    value['Authority'] = 'OSDU'
+                    value['Revision'] = '2021-10-15T12:00:00Z'
+                else:
+                    for k, v in self.DEFAULT.items():
+                        value[k] = v
+
+    def __compare_to_energistics(self, key: str, std: str, value: dict) -> dict:
+        match = self.__compare_lis_to_energistics(value, self.units[std])
+        state = 'identical' if match else 'corrected'
+        return {'mapsFrom': key, 'mapsTo': std, 'state': state}
+
+    @staticmethod
+    def __compare_lis_to_energistics(lis: dict, e_uom: dict) -> bool:
+        sc = lis.get('Scale')
+        of = lis.get('Offset')
+        e_sc, e_of = LisSymbolMapBuilder.__energistics_scale_offset(e_uom)
+        if sc is not None and of is not None:
+            if of == 0:
+                return Utility.almost_equal(sc, e_sc, LisSymbolMapBuilder.EPS)
+            else:
+                return Utility.almost_equal(of, e_of, LisSymbolMapBuilder.EPS) and \
+                       Utility.almost_equal(sc, e_sc, LisSymbolMapBuilder.EPS)
+        return False
+
+    @staticmethod
+    def __energistics_scale_offset(e_uom: dict) -> Tuple[float, float]:
+        a_c = Unit.get_number(e_uom, 'A')
+        b_c = Unit.get_number(e_uom, 'B')
+        c_c = Unit.get_number(e_uom, 'C')
+        sc = b_c / c_c
+        of = -a_c / b_c
+        return sc, of
+
+    def __load_energistcs_catalog(self):
+        path = os.path.join(Constants.ENERGISTICS_ROOT, Constants.RAW_E_UOM)
+        catalog = EnergisticsUoMCatalog(Utility.load_json(path))
+        uom = EnergisticsUoMCatalog(catalog.catalog)
+        self.units = {u.get('symbol'): u for u in uom.get_units()}
+        dims = {u.get('dimension'): u for u in uom.get_dimensions()}
+        qs = {u.get('name'): u for u in uom.get_quantities()}
+        self.unit_quantities = {**dims, **qs}
+
+    def __build_unit_dictionary(self, path):
+        standard_form_swap = {'m3/(m.s)': 'm2/s',
+                              ' ': '----',
+                              '""""': '"'}
+        with open(path) as csv_file:
+            for record in DictReader(csv_file):
+                one = {}
+                key = None
+                for k, v in record.items():
+                    if k == 'Code':
+                        v = standard_form_swap.get(v, v)
+                        key = v
+                    elif k == 'Standard Form':
+                        v = standard_form_swap.get(v, v)
+                        one[k] = v
+                    elif v is not None and v != '':
+                        one[k] = float(v) if k in ['Scale', 'Offset', 'Create Trans'] else v
+                if key:
+                    of = one['Offset']
+                    one['CoefficientA'] = 0.0 if of == 0.0 else -of
+                    one['CoefficientB'] = one['Scale']
+                    one['CoefficientC'] = 1.0
+                    one['CoefficientD'] = 0.0
+                    self.lis_dictionary[key] = one
+
+    def __build_unit_dimension_dictionary(self, path):
+        with open(path) as f:
+            content = f.read()
+        headers = []
+        for record in content.split('\n'):
+            if headers:
+                one = {}
+                key = None
+                for i, v in enumerate(record.split(',')):
+                    if i >= len(headers):
+                        continue
+                    if headers[i] == 'Code':
+                        if v == '""""':
+                            v = '"'
+                        key = v
+                    elif v is not None and v != '':
+                        one[headers[i]] = v
+                if key:
+                    self.lis_dim_dictionary[key] = one
+            else:
+                headers = record.split(',')
+
+    def __add_summary_record(self, key: str, value: dict):
+        maps_to = self.__code_from_relationship(value, 'UnitOfMeasureID')
+        maps_indirectly_to = self.__code_from_relationship(value, 'CorrectToExternalUnitOfMeasureID')
+        if maps_to in self.units:
+            e_sc, e_of = self.__energistics_scale_offset(self.units[maps_to])
+        else:
+            lu = maps_indirectly_to.split('::')[-1]
+            if lu:
+                other_value = self.lis_dictionary[lu]
+                maps_to = self.__code_from_relationship(other_value, 'UnitOfMeasureID')
+                e_sc, e_of = self.__energistics_scale_offset(self.units[maps_to])
+                maps_to = '>> {}'.format(maps_to)
+            else:
+                e_sc = ''
+                e_of = ''
+
+        self.summary.append({'Key': key,
+                             'Dimension': value.get('Dimension', ''),
+                             'Name': value.get('Name', ''),
+                             LisSymbolMapBuilder.STANDARD_FORM: value.get(LisSymbolMapBuilder.STANDARD_FORM, ''),
+                             'Scale': value.get('Scale', ''),
+                             'Offset': value.get('Offset,', ''),
+                             'Energistics': maps_to,
+                             'Energistics Scale': e_sc,
+                             'Energistics Offset': e_of,
+                             'UnitOfMeasureID': self.__code_from_relationship(value, 'UnitOfMeasureID'),
+                             'MapState': self.__code_from_relationship(value, 'MapStateID'),
+                             'ExternalUnitQuantityID': self.__code_from_relationship(value, 'ExternalUnitQuantityID'),
+                             'CorrectToExternalUnitOfMeasureID':
+                                 self.__code_from_relationship(value, 'CorrectToExternalUnitOfMeasureID')
+                             })
+
+    @staticmethod
+    def __code_from_relationship(value: dict, key: str) -> str:
+        code = ':'.join(value.get(key, ':::').split(':')[2:])[:-1]
+        return urllib.parse.unquote(code)
+
+    def __save_summary(self):
+        xls_path = os.path.join(Utility.get_current_root(), *self.REL_PATH, 'LIS-Units-OSDD.xlsx')
+        wb = openpyxl.Workbook()
+        ws = wb.create_sheet('Legacy Unit Symbol Mapping', 0)
+        for i, record in enumerate(self.summary):
+            if i == 0:
+                for c, header in enumerate(record.keys()):
+                    ws.cell(i + 1, c + 1, header)
+            for c, value in enumerate(record.values()):
+                ws.cell(i + 2, c + 1, value)
+        if wb is not None:
+            try:
+                wb.save(xls_path)
+            except PermissionError:
+                print(Constants.XLS_ERROR.format(xls_path))
 
 
 class Utility(object):
@@ -92,13 +611,20 @@ class LogCurvesConverter(object):
     LIS_CODE = 'LIS Curve Mnemonic'
     NAME = 'Name'
     CODE = 'Code'
+    UNIT_QUANTITY_ID = 'UnitQuantityID'
+    COMPANY_ID = 'AcquisitionCompanyID'
+    PROPERTY_TYPE_NAME = 'PropertyType.Name'
+    PROPERTY_TYPE_ID = 'PropertyType.PropertyTypeID'
+    ACQUISITION_COMPANY_ID = 'AcquisitionCompanyID'
     SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
     DATE = '2021-02-25T12:00:00Z'
-    WARN = 'Error: no permission to write {} - file opened in Excel?'
+    WARN = Constants.XLS_ERROR
 
     def __init__(self):
-        self.wb = None
-        self.ws_property = self.read_properties()
+        self.property_type_lookup = PublishedPropertyType()
+        self.company_lookup = PublishedStandardsOrganisation()
+        self.unit_quantity_look_up = UnitQuantityFromManifest().unit_quantities
+        self.wb, self.ws_property = self.__read_pwls_logs_properties()
         self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
         if self.wb:
             self.wb.close()
@@ -107,12 +633,16 @@ class LogCurvesConverter(object):
         self.__save_to_workbook()
 
     def __augment_catalog(self):
+        pt_cnt = 0
+        uq_cnt = 0
+        al_cnt = 0
         for key, curve in self.properties.catalog_items.items():
             if key is None:
                 continue
             n = 1
             append_counter = len(curve) > 1
             for c in curve:
+                al_cnt += 1
                 n_key = key
                 if append_counter:
                     n_key = '{}:{}'.format(key, str(n))
@@ -123,12 +653,36 @@ class LogCurvesConverter(object):
                 parts = []
                 if self.CURVE_DESCRIPTION in in_record:
                     parts.append(in_record[self.CURVE_DESCRIPTION])
-                parts.append('Company: {} ({})'.format(company, in_record.get(self.COMPANY_CODE, '---')))
-                if self.PROPERTY_NAME in in_record:
-                    parts.append('PropertyTypeName: {}'.format(in_record[self.PROPERTY_NAME]))
-                if self.UNIT_QUANTITY in in_record:
-                    parts.append('UnitQuantity: {}'.format(in_record[self.UNIT_QUANTITY]))
+                cc = in_record.get(self.COMPANY_CODE)
+                if cc:
+                    cc_id = self.company_lookup.look_up([cc, company])
+                    if cc_id:
+                        record[self.ACQUISITION_COMPANY_ID] = cc_id + ':'
+                    parts.append('Company: {} ({})'.format(company, cc))
+                pn = in_record.get(self.PROPERTY_NAME)
+                if pn:
+                    parts.append('PropertyTypeName: {}'.format(pn))
+                uq = in_record.get(self.UNIT_QUANTITY)
+                if uq:
+                    uq = 'none' if uq == 'unitless' else uq.lower()  # some are capitalised
+                    parts.append('UnitQuantity: {}'.format(uq))
+                    uq_id = self.unit_quantity_look_up.get(uq)
+                    if uq_id:
+                        record[self.UNIT_QUANTITY_ID] = uq_id + ':'  # relationship
+                    else:
+                        uq_cnt += 1
+                        print(n_key + ' ' + '; '.join(parts))
+                if uq and pn:
+                    pt = self.property_type_lookup.look_up(uq.lower(), pn.lower(), n_key)
+                    if pt:
+                        pid = pt.get(PublishedPropertyType.RECORD_ID) + ':'  # relationship
+                        record[self.PROPERTY_TYPE_NAME] = pn
+                        record[self.PROPERTY_TYPE_ID] = pid
+                    else:
+                        pt_cnt += 1
+                        print(n_key + ' ' + '; '.join(parts))
                 the_key = str(n_key).strip()
+
                 record[self.NAME] = the_key
                 record[self.CODE] = the_key
                 record[self.DESCRIPTION] = '; '.join(parts)
@@ -145,25 +699,33 @@ class LogCurvesConverter(object):
                 record['AliasNameTypeID_1'] = '|'.join(ata)
                 record['DefinitionOrganisationID_1'] = '|'.join(doa)
                 self.properties_catalog[n_key] = record
+        print('Summary {} of {} have UnitQuantity unassigned, {} of {} have unassigned PropertyType.'.format(uq_cnt,
+                                                                                                             al_cnt,
+                                                                                                             pt_cnt,
+                                                                                                             al_cnt))
 
-    def read_properties(self) -> Worksheet:
+    def __read_pwls_logs_properties(self) -> Tuple[Workbook, Worksheet]:
         print('Reading {}'.format(self.LOGS_XLSX))
         path = os.path.join(os.path.dirname(__file__), self.LOGS_XLSX)
-        self.wb = openpyxl.load_workbook(filename=path, data_only=True)
+        wb = openpyxl.load_workbook(filename=path, data_only=True)
         print('Loaded {}'.format(self.LOGS_XLSX))
-        return self.wb['Curves']
+        return wb, wb['Curves']
 
     def __save_to_workbook(self):
         translate = {
             self.NAME: 'Name',
             self.CODE: self.CODE,
             self.DESCRIPTION: self.DESCRIPTION,
+            self.PROPERTY_TYPE_NAME: self.PROPERTY_TYPE_NAME,
+            self.PROPERTY_TYPE_ID: self.PROPERTY_TYPE_ID,
+            self.UNIT_QUANTITY_ID: self.UNIT_QUANTITY_ID,
+            self.ACQUISITION_COMPANY_ID: self.ACQUISITION_COMPANY_ID,
             'AliasName_1': 'AliasName_1',
             'AliasNameTypeID_1': 'AliasNameTypeID_1',
             'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1',
         }
         root = Utility.get_repo_root()
-        target = os.path.join(root, 'Published', 'LogCurveType.1.0.0.xlsx')
+        target = os.path.join(root, 'Authoring', 'LogCurveType.1.1.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveType']
@@ -192,7 +754,7 @@ class EnergisticsPropertyConverter(object):
     UNIT_QUANTITY = 'UnitQuantity'
     SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
     DATE = '2021-02-25T12:00:00Z'
-    WARN = 'Error: no permission to write {} - file opened in Excel?'
+    WARN = Constants.XLS_ERROR
     NON_DIM = ['address', 'code', 'type', 'count', 'data mask', 'description',
                'formula', 'geometry', 'grade', 'identifier', 'flag', 'explicit index', 'name', 'ordinal number',
                'direction', 'remarks', 'response equation', 'source']
@@ -219,27 +781,7 @@ class EnergisticsPropertyConverter(object):
         for k, prp in self.properties_catalog.items():
             qty = prp.get(self.PRIMARY_QTY_CLASS)
             if qty is not None and qty == 'unitless':
-                parent_names = self.__get_ancestries(prp)
-                for p in parent_names:
-                    if p in self.NON_DIM:
-                        prp[self.PRIMARY_QTY_CLASS] = 'non-dimensional'
-                        self.properties_catalog[k][self.DIMENSION] = 'non-dimensional'
-                        self.properties_catalog[k][self.UNIT_QUANTITY] = 'non-dimensional'
-                        break
-                    else:
-                        prp[self.PRIMARY_QTY_CLASS] = 'dimensionless'
-                        self.properties_catalog[k][self.DIMENSION] = 'dimensionless'
-                        self.properties_catalog[k][self.UNIT_QUANTITY] = 'dimensionless'
-
-    def __get_ancestries(self, prp: dict) -> list:
-        result = [prp.get(self.PROPERTY_NAME)]
-        code = ''
-        while code not in ['N/A', 'property']:
-            guid = prp.get(self.PARENT_GUID)
-            prp = self.properties_catalog.get(guid)
-            code = prp.get(self.PROPERTY_NAME)
-            result.append(code)
-        return result
+                self.properties_catalog[k][self.PRIMARY_QTY_CLASS] = 'none'
 
     def __add_aliases(self):
         for key, prp in self.properties_catalog.items():
@@ -275,10 +817,13 @@ class EnergisticsPropertyConverter(object):
         print('Populated {} out of {} records with unit quantity information.'.format(n, all_n))
 
     def __augment_unit_quantity(self, one_property):
+        if one_property.get(self.PRIMARY_QTY_CLASS) == 'unitless':
+            one_property[self.PRIMARY_QTY_CLASS] = 'none'
         qty = self.__unit_quantity_by_name(one_property.get(self.PRIMARY_QTY_CLASS))
-        if qty is None and one_property.get(self.PRIMARY_QTY_CLASS) == 'unitless':
-            self.__fill_qty(one_property, 'unitless')
-            return
+        qtn = self.__unit_quantity_by_name(one_property.get(self.PROPERTY_NAME))
+        if isinstance(qtn, dict) and one_property.get(self.PRIMARY_QTY_CLASS) != one_property.get(self.PROPERTY_NAME):
+            qty = qtn  # the name as quantity often resolves to the correct one, but not always
+
         if qty is not None:
             self.__fill_qty(one_property, qty)
         else:
@@ -292,14 +837,14 @@ class EnergisticsPropertyConverter(object):
             one_property['UnitQuantity'] = qty
             one_property['Dimension'] = qty
         elif isinstance(qty, dict):
-            one_property['UnitQuantity'] = qty['name']
+            one_property['UnitQuantity'] = qty['quantity']
             one_property['Dimension'] = qty['dimension']
 
     def __unit_quantity_by_name(self, name: str):
         result = None
         if name is not None:
             if name == 'property':
-                result = '1'
+                result = 'none'
             else:
                 result = self.uom.look_up.get(name)
                 if result is None:
@@ -367,6 +912,8 @@ class ReferenceDataWorkBook(object):
 
     @staticmethod
     def __handle_relationships(column_name: str, raw_value: str) -> str:
+        if isinstance(raw_value, str) and raw_value.startswith(Constants.PARTITION):
+            return raw_value
         if column_name == 'ParentPropertyTypeID':
             value = '{}:reference-data--PropertyType:{}:'.format(EnergisticsPropertyConverter.SRN_NAMESPACE_PREFIX,
                                                                  raw_value)
@@ -403,16 +950,18 @@ class UnitQuantityFromManifest(object):
         self.unit_quantities = {}
         for uq in manifest.get('ReferenceData'):
             uq_id = uq.get('id')
-            uq_code = uq.get('data', dict()).get('Code')
+            uq_code = uq.get(Constants.DATA, dict()).get('Code')
             if uq_id and uq_code:
                 self.unit_quantities[uq_code] = uq_id
+                if uq_code != uq_code.lower():
+                    self.unit_quantities[uq_code.lower()] = uq_id
                 if '(' in uq_code:
                     c = uq_code.replace('(', '').replace(')', '')
                     self.unit_quantities[c] = uq_id
 
 
 class EnergisticsUoM(object):
-    UOM = 'EnergisticsUoM.json'
+    UOM = Constants.RAW_E_UOM
 
     def __init__(self):
         print()
@@ -420,24 +969,92 @@ class EnergisticsUoM(object):
         self.energistics_uom = Utility.load_json(os.path.join(Constants.ENERGISTICS_ROOT, self.UOM))
         self.look_up = {}
         for dim in self.energistics_uom['uomDictionary']['unitDimensionSet']['unitDimension']:
-            name = dim['dimension']
-            self.look_up[name] = {'name': name, 'dimension': dim['dimension']}
             name = dim['name']
-            self.look_up[name] = {'name': name, 'dimension': dim['dimension']}
+            dm = dim['dimension']
+            qty = dm
+            self.look_up[name] = {'name': name, 'dimension': dm, 'quantity': dm}
+            self.look_up[dm] = {'name': name, 'dimension': dm, 'quantity': dm}
         for qty in self.energistics_uom['uomDictionary']['quantityClassSet']['quantityClass']:
             name = qty['name']
             dm = self.look_up[qty['dimension']]['dimension']
-            self.look_up[name] = {'name': name, 'dimension': dm}
+            self.look_up[name] = {'name': name, 'dimension': dm, 'quantity': name}
             if '(' in name:
                 n = name.replace('(', '').replace(')', '')
-                self.look_up[n] = {'name': name, 'dimension': dm}
+                self.look_up[n] = {'name': name, 'dimension': dm, 'quantity': name}
+            if name != name.lower():  # According to PWLS Usage guide
+                self.look_up[name.lower()] = {'name': name, 'dimension': dm, 'quantity': name}
+
+
+class PublishedStandardsOrganisation(object):
+    def __init__(self):
+        root = Utility.get_repo_root()
+        m_path = os.path.join(root, 'Manifests', 'reference-data', 'OPEN', 'StandardsOrganisation.1.0.0.json')
+        manifest = Utility.load_json(m_path)
+        self.c_look_up = {}
+        for record in manifest.get(Constants.REFERENCE_DATA, []):
+            rid = record.get('id')
+            data = record.get(Constants.DATA, {})
+            for p in ['Name', 'Code']:
+                if p in data:
+                    self.c_look_up[data[p]] = rid
+            for alias in data.get('NameAlias', []):
+                a_n = alias.get('AliasName')
+                if a_n:
+                    self.c_look_up[a_n] = rid
+                    if isinstance(a_n, str) and a_n.isnumeric():
+                        a_n = int(a_n)
+                    self.c_look_up[a_n] = rid
+
+    def look_up(self, keys: list) -> Union[str, None]:
+        for key in keys:
+            if key in self.c_look_up:
+                return self.c_look_up[key]
+        return None
+
+
+class PublishedPropertyType(object):
+    KEY_FMT = '{}|{}'
+    RECORD_ID = 'RecordID'
+    UNIT_QUANTITY = 'UnitQuantity'
+    PROPERTY_TYPE = 'PropertyType'
+
+    def __init__(self):
+        root = Utility.get_repo_root()
+        m_path = os.path.join(root, 'Manifests', 'reference-data', 'OPEN', 'PropertyType.1.0.0.json')
+        manifest = Utility.load_json(m_path)
+        self.unit_quantity_property = {}
+        for record in manifest.get(Constants.REFERENCE_DATA, []):
+            data = record.get(Constants.DATA, {})
+            uq = Utility.get_code_from_id(data.get('UnitQuantityID', ''))
+            pc = data.get('Code', '')
+            if len(uq) > 0 and len(pc) > 0:
+                content = {
+                    self.UNIT_QUANTITY: uq,
+                    self.PROPERTY_TYPE: pc,
+                    self.RECORD_ID: record.get('id')
+                }
+                for key in [uq, pc]:
+                    earlier = self.unit_quantity_property.get(key, [])
+                    earlier.append(content)
+                    self.unit_quantity_property[key] = earlier
+            else:
+                print('Problematic {}|{}'.format(uq, pc))
+
+    def look_up(self, uq: str, pn: str, curve: str) -> Union[dict, None]:
+        candidates = self.unit_quantity_property.get(pn, [])
+        for candidate in candidates:
+            if candidate.get(self.UNIT_QUANTITY, '') == uq:
+                return candidate
+        if candidates:
+            return candidates[0]
+        return None
 
 
 class Catalog(object):
     def __init__(self, work_sheet: Worksheet, key: str):
         self.ws = work_sheet
         self.catalog_item_records = []
-        self.catalog_items = dict()
+        self.catalog_items = {}
         self.freeze_row = coordinate_from_string(self.ws.freeze_panes)[1]
         self.past_header = False
         self.look_up = {}
@@ -459,6 +1076,8 @@ class Catalog(object):
                 record[self.look_up[cell.column]] = cell.value
 
     def __add_record_to_catalog(self, key, record):
+        if record is None or len(record) == 0:
+            return  # empty, don't bother
         item = CatalogItem(record, key)
         self.catalog_item_records.append(item)
         cs = self.catalog_items.get(item.get_key(), list())
@@ -494,16 +1113,13 @@ class MainFamiliesAndFamilies(object):
 
     def __make_main_family_workbook(self):
         root = Utility.get_repo_root()
-        target = os.path.join(root, 'Published', 'LogCurveMainFamily.1.0.0.xlsx')
+        target = os.path.join(root, 'Authoring', 'LogCurveMainFamily.1.0.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveMainFamily']
-            translate = Constants.STD_TRANSLATE
-            fixed = {
-                'Authority': 'OSDU, Schlumberger',
-                'Revision': '2021-03-05T12:00:00Z'
-            }
-            ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.main_families)
+            ReferenceDataWorkBook.populate_worksheet(ws, Constants.STD_TRANSLATE, Constants.FIXED, self.main_families)
+            if ws:
+                return  # don't touch LogCurveMainFamily
             try:
                 wb.save(target)
                 print(Constants.SUCCESS.format(target))
@@ -512,16 +1128,15 @@ class MainFamiliesAndFamilies(object):
 
     def __make_family_workbook(self):
         root = Utility.get_repo_root()
-        target = os.path.join(root, 'Published', 'LogCurveFamily.1.0.0.xlsx')
+        trl = copy.deepcopy(Constants.STD_TRANSLATE)
+        for item in [LogCurvesConverter.PROPERTY_TYPE_NAME, LogCurvesConverter.PROPERTY_TYPE_ID,
+                     LogCurvesConverter.UNIT_QUANTITY_ID]:
+            trl[item] = item
+        target = os.path.join(root, 'Authoring', 'LogCurveFamily.1.1.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveFamily']
-            translate = Constants.STD_TRANSLATE
-            fixed = {
-                'Authority': 'OSDU, Schlumberger',
-                'Revision': '2021-03-05T12:00:00Z'
-            }
-            ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.families)
+            ReferenceDataWorkBook.populate_worksheet(ws, trl, Constants.FIXED, self.families)
             try:
                 wb.save(target)
                 print(Constants.SUCCESS.format(target))
@@ -545,7 +1160,14 @@ class MainFamiliesAndFamilies(object):
             if pty == '' and qty == '':
                 return  # give up
             fmt = '{} PropertyType: {} UnitQuantity: {}; Dimension: {}; PropertyTypeID: {}'
-            fam = {'Name': family, 'Description': fmt.format(des, pty, qty, dim, p_guid)}
+            fam = {
+                'Name': family,
+                'Description': fmt.format(des, pty, qty, dim, p_guid),
+                LogCurvesConverter.PROPERTY_TYPE_NAME: pty,
+                LogCurvesConverter.UNIT_QUANTITY_ID: qty
+            }
+            if p_guid != '':
+                fam[LogCurvesConverter.PROPERTY_TYPE_ID] = Utility.id_from_code('PropertyType', p_guid)
             if self.families.get(family) is not None:
                 print('Non-Unique family {}'.format(family))
             self.families[family] = fam
@@ -627,7 +1249,7 @@ class AliasMap(object):
 class UnitQuantityAliasMappings(object):
     def __init__(self):
         self.alias_dict = {}
-        sources = ['OpenSpirit.json', 'POSC_QuantityClass.json', 'POSC_UnitDictionary.json']
+        sources = [Constants.OPEN_SPIRIT_JSON, 'POSC_QuantityClass.json', 'POSC_UnitDictionary.json']
         def_organizations = [Constants.OPEN_SPIRIT, Constants.POSC, Constants.POSC]
         for i, source in enumerate(sources):
             fn = os.path.join(Constants.ENERGISTICS_ROOT, 'EnergisticsMappings', 'UQ-Mappings', source)
@@ -647,13 +1269,24 @@ class UnitQuantityAliasMappings(object):
     def get_alias_properties(self, key: str) -> Tuple[Union[str, None], Union[str, None], Union[str, None]]:
         return AliasMap.get_alias_properties_from_dict(self.alias_dict, key)
 
+    def find_map_to_energistics(self, external_code: str) -> Tuple[Union[str, None], Union[str, None]]:
+        search = Utility.camel_case_split(external_code).lower()
+        for key, aliases in self.alias_dict.items():
+            for alias in aliases:
+                if alias.src == search:
+                    return key, 'identical'
+        return None, 'unsupported'
+
 
 class UnitOfMeasureAliasMappings(object):
-    def __init__(self):
+    def __init__(self, sources=None, def_organizations=None):
+        if sources is None:
+            sources = ['EPSG.json', Constants.OPEN_SPIRIT_JSON, 'POSC.json', 'RP66_V1.json', 'RP66_V2.json']
+        if def_organizations is None:
+            def_organizations = [Constants.EPSG, Constants.OPEN_SPIRIT, Constants.POSC,
+                                 Constants.RP66_V1, Constants.RP66_V2]
         self.alias_dict = {}
-        sources = ['EPSG.json', 'OpenSpirit.json', 'POSC.json', 'RP66_V1.json', 'RP66_V2.json']
-        def_organizations = [Constants.EPSG, Constants.OPEN_SPIRIT, Constants.POSC,
-                             Constants.RP66_V1, Constants.RP66_V2]
+        self.look_up = {}
         for i, source in enumerate(sources):
             fn = os.path.join(Constants.ENERGISTICS_ROOT, 'EnergisticsMappings', 'UoM-Mappings', source)
             mapping_jsn = Utility.load_json(fn)
@@ -663,12 +1296,35 @@ class UnitOfMeasureAliasMappings(object):
                 src = mapping.get('mapsFrom', '')
                 state = mapping.get('state', '')
                 if state == 'identical' and len(target) > 0 and len(src) > 0:
+                    self.__merge_look_op(src, target)
                     aliases = self.alias_dict.get(target, [])
                     alias = AliasMap(src, def_org, 'IndustryCode')
                     if alias not in aliases:
                         aliases.append(alias)
                         n_aliases = sorted(aliases, key=attrgetter('a_t', 'def_org', 'src'))
                         self.alias_dict[target] = n_aliases
+        # add the display symbols
+        fn = os.path.join(Constants.ENERGISTICS_ROOT, 'EnergisticsMappings', 'OSDU', Constants.DISPLAY_NAME_MAPPING)
+        mapping_jsn = Utility.load_json(fn)
+        def_org = 'OSDU'
+        for target, alias in mapping_jsn['SymbolAliases'].items():
+            aliases = self.alias_dict.get(target, [])
+            alias = AliasMap(alias, def_org, 'DisplayName')
+            if alias not in aliases:
+                aliases.append(alias)
+                n_aliases = sorted(aliases, key=attrgetter('a_t', 'def_org', 'src'))
+                self.alias_dict[target] = n_aliases
+
+    def __merge_look_op(self, src: str, target: str):
+        if src not in self.look_up:
+            self.look_up[src] = target
+        else:
+            existing_target = self.look_up[src]
+            if isinstance(existing_target, list):
+                if target not in existing_target:
+                    existing_target.append(target)
+            elif isinstance(existing_target, str) and existing_target != target:
+                self.look_up[src] = [existing_target, target]
 
     def get_alias_properties(self, key: str) -> Tuple[Union[str, None], Union[str, None], Union[str, None]]:
         return AliasMap.get_alias_properties_from_dict(self.alias_dict, key)
@@ -684,7 +1340,7 @@ class UnitOfMeasureConverter(object):
     def __init__(self, options: GeneratorOptions):
         self.uq_mappings = UnitQuantityAliasMappings()
         self.uom_mappings = UnitOfMeasureAliasMappings()
-        path = os.path.join(Constants.ENERGISTICS_ROOT, 'EnergisticsUoM.json')
+        path = os.path.join(Constants.ENERGISTICS_ROOT, Constants.RAW_E_UOM)
         self.options = options
         self.units = []
         self.measurements = {}
@@ -703,9 +1359,41 @@ class UnitOfMeasureConverter(object):
         if self.options.unit_quantity:
             self.__add_uq_aliases()
             self.__save_to_workbook(self.UQ)
+        if self.options.unit_symbol_mapping:
+            self.__augment_unit_symbol_mapping()
         if self.options.unit_of_measure:
             self.__add_uom_aliases()
+        if self.options.unit_of_measure:
             self.__save_to_workbook(self.UOM)
+
+    def __augment_unit_symbol_mapping(self):
+        tbl_fmt = '{}|{}|{}|{}'
+        check = re.compile('^.*((2|3)\d|(\d2|\d3)).*$')
+        path = os.path.join(Constants.ENERGISTICS_ROOT, 'EnergisticsMappings', 'OSDU',
+                            Constants.DISPLAY_NAME_TEMPLATE)
+        name_aliases = Utility.load_json(path)
+        maps = name_aliases.get('Swap', {})
+        name_aliases['SymbolAliases'] = {}
+        aliases = name_aliases.get('SymbolAliases')
+        print(tbl_fmt.format('UnitDimensionName', 'Unit Symbol', 'Display Symbol', 'State'))
+        print(tbl_fmt.format('----', '----', '----', '----'))
+
+        for item in self.units:
+            symbol = item.get('Code')
+            swapped_symbol = symbol
+            for key, value in maps.items():
+                found = check.match(swapped_symbol)
+                if not bool(found) or key not in ['2', '3']:
+                    swapped_symbol = swapped_symbol.replace(key, value)
+            if swapped_symbol == 'in':
+                swapped_symbol = '"'
+            if swapped_symbol != symbol:
+                aliases[symbol] = swapped_symbol
+            state = 'kept' if swapped_symbol == symbol else 'beautified'
+            print(tbl_fmt.format(item.get('UnitDimensionName'), symbol, swapped_symbol, state))
+        path = os.path.join(Constants.ENERGISTICS_ROOT, 'EnergisticsMappings', 'OSDU',
+                            Constants.DISPLAY_NAME_MAPPING)
+        Utility.save_json(name_aliases, path)
 
     def __add_uq_aliases(self):
         for key, item in self.measurements.items():
@@ -839,17 +1527,18 @@ class Unit(object):
             prp['Description'] = description
         prp['Code'] = sym
         prp['ID'] = sym
-        prp['UnitQuantityID'] = energistics_unit['dimension']
+        uq_id = self.__get_unit_quantity_id(sym, energistics_unit['dimension'], catalog)
+        prp['UnitQuantityID'] = uq_id
         prp['UnitOfMeasureSymbol'] = sym
         prp['UnitDimensionCode'] = energistics_unit['dimension']
         prp['Name'] = energistics_unit['name']
         prp['IsBaseUnit'] = 'isBase' in energistics_unit
         dim = catalog.get_dimension(energistics_unit['dimension'])
         prp['UnitDimensionName'] = dim['name']
-        a = self.__get_number(energistics_unit, 'A')
-        b = self.__get_number(energistics_unit, 'B')
-        c = self.__get_number(energistics_unit, 'C')
-        d = self.__get_number(energistics_unit, 'D')
+        a = self.get_number(energistics_unit, 'A')
+        b = self.get_number(energistics_unit, 'B')
+        c = self.get_number(energistics_unit, 'C')
+        d = self.get_number(energistics_unit, 'D')
         prp['CoefficientA'] = a
         prp['CoefficientB'] = b
         prp['CoefficientC'] = c
@@ -870,7 +1559,7 @@ class Unit(object):
         return json.dumps(pr, separators=(',', ':'))
 
     @staticmethod
-    def __get_number(energistics_unit: dict, coefficient: str):
+    def get_number(energistics_unit: dict, coefficient: str):
         default = '0'
         if coefficient in {'B', 'C'}:
             default = '1'
@@ -885,10 +1574,29 @@ class Unit(object):
     def to_dict(self):
         return self.properties
 
+    @staticmethod
+    def __get_unit_quantity_id(sym: str, dimension: str, catalog: EnergisticsUoMCatalog) -> str:
+        if dimension == 'none':
+            candidates = [
+                uq['name']
+                for uq in catalog.get_quantities()
+                if sym in uq.get('memberUnit', [])
+            ]
+            if len(candidates) == 1:
+                return candidates[0]
+            elif len(candidates) <= 0:
+                print('No UnitQuantity found for non-dimensional unit "{}"'.format(sym))
+            else:
+                print('More than one UnitQuantity found for non-dimensional unit "{}"'.format(sym))
+                return candidates[0]
+        return dimension
+
 
 if __name__ == '__main__':
     generator_options = GeneratorOptions()
     pc = None
+    if generator_options.lis:
+        LisSymbolMapBuilder()
     if generator_options.property_type or generator_options.families:
         pc = EnergisticsPropertyConverter()
     if generator_options.families:

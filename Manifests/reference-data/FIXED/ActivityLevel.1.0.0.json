@@ -1,0 +1,295 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityLevel:L1",
+      "kind": "osdu:wks:reference-data--ActivityLevel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L1",
+        "Description": "Value Stream",
+        "Code": "L1",
+        "AttributionAuthority": "SLB",
+        "ID": "L1",
+        "Source": "Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityLevel:L2",
+      "kind": "osdu:wks:reference-data--ActivityLevel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L2",
+        "Description": "Process",
+        "Code": "L2",
+        "AttributionAuthority": "SLB",
+        "ID": "L2",
+        "Source": "Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityLevel:L3",
+      "kind": "osdu:wks:reference-data--ActivityLevel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L3",
+        "Description": "Sub-Process",
+        "Code": "L3",
+        "AttributionAuthority": "SLB",
+        "ID": "L3",
+        "Source": "Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityLevel:L4",
+      "kind": "osdu:wks:reference-data--ActivityLevel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L4",
+        "Description": "Activity",
+        "Code": "L4",
+        "AttributionAuthority": "SLB",
+        "ID": "L4",
+        "Source": "Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityLevel:L5",
+      "kind": "osdu:wks:reference-data--ActivityLevel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L5",
+        "Description": "Activity Pond",
+        "Code": "L5",
+        "AttributionAuthority": "SLB",
+        "ID": "L5",
+        "Source": "Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityLevel:L6",
+      "kind": "osdu:wks:reference-data--ActivityLevel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L6",
+        "Description": "Task Pond",
+        "Code": "L6",
+        "AttributionAuthority": "SLB",
+        "ID": "L6",
+        "Source": "Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityLevel:L7",
+      "kind": "osdu:wks:reference-data--ActivityLevel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L7",
+        "Description": "Spare1",
+        "Code": "L7",
+        "AttributionAuthority": "SLB",
+        "ID": "L7",
+        "Source": "Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityLevel:L8",
+      "kind": "osdu:wks:reference-data--ActivityLevel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L8",
+        "Description": "Spare2",
+        "Code": "L8",
+        "AttributionAuthority": "SLB",
+        "ID": "L8",
+        "Source": "Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityLevel:L9",
+      "kind": "osdu:wks:reference-data--ActivityLevel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L9",
+        "Description": "Spare3",
+        "Code": "L9",
+        "AttributionAuthority": "SLB",
+        "ID": "L9",
+        "Source": "Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityLevel:L10",
+      "kind": "osdu:wks:reference-data--ActivityLevel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L10",
+        "Description": "Spare4",
+        "Code": "L10",
+        "AttributionAuthority": "SLB",
+        "ID": "L10",
+        "Source": "Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    }
+  ]
+}

@@ -24,7 +24,8 @@
         "Name": "Peak",
         "Description": "Picked on local maximum.",
         "Code": "Peak",
-        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.",
+        "CommitDate": "2021-02-10T09:05:03+01:00"
       }
     },
     {
@@ -50,7 +51,8 @@
         "Name": "Trough",
         "Description": "Picked on local minimum.",
         "Code": "Trough",
-        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.",
+        "CommitDate": "2021-02-10T09:05:03+01:00"
       }
     },
     {
@@ -76,7 +78,8 @@
         "Name": "Plus to Minus Zero Crossing",
         "Description": "Picked on zero crossing, high to low.",
         "Code": "ZeroDown",
-        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.",
+        "CommitDate": "2021-02-10T09:05:03+01:00"
       }
     },
     {
@@ -102,7 +105,8 @@
         "Name": "Minus to Plus Zero Crossing",
         "Description": "Picked on zero crossing, low to high.",
         "Code": "ZeroUp",
-        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.",
+        "CommitDate": "2021-02-10T09:05:03+01:00"
       }
     },
     {
@@ -128,7 +132,8 @@
         "Name": "Envelope",
         "Description": "Picked on peak of energy envelope.",
         "Code": "Env",
-        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436."
+        "Source": "Workbook Published/SeismicHorizonType.1.0.0.xlsx; commit SHA d1d02436.",
+        "CommitDate": "2021-02-10T09:05:03+01:00"
       }
     }
   ]
