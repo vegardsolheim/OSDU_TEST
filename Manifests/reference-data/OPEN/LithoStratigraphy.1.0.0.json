@@ -26,7 +26,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Bed",
         "Code": "Bed",
-        "Source": "Workbook Authoring/LithoStratigraphy.1.0.0.xlsx; commit SHA 07ba7f09."
+        "Source": "Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -54,7 +55,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Member",
         "Code": "Member",
-        "Source": "Workbook Authoring/LithoStratigraphy.1.0.0.xlsx; commit SHA 07ba7f09."
+        "Source": "Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -82,7 +84,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Formation",
         "Code": "Formation",
-        "Source": "Workbook Authoring/LithoStratigraphy.1.0.0.xlsx; commit SHA 07ba7f09."
+        "Source": "Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -110,7 +113,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Group",
         "Code": "Group",
-        "Source": "Workbook Authoring/LithoStratigraphy.1.0.0.xlsx; commit SHA 07ba7f09."
+        "Source": "Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -138,7 +142,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Supergroup",
         "Code": "Supergroup",
-        "Source": "Workbook Authoring/LithoStratigraphy.1.0.0.xlsx; commit SHA 07ba7f09."
+        "Source": "Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     }
   ]
