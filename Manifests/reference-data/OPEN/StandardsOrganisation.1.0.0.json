@@ -930,6 +930,34 @@
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
         "CommitDate": "2021-11-22T09:20:33+01:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Equinor",
+        "Description": "Equinor as organisation contributing to OSDU standards.",
+        "Code": "EQN",
+        "AttributionAuthority": "Equinor",
+        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 83d41052.",
+        "CommitDate": "2021-12-22T09:23:30+01:00"
+      }
     }
   ]
 }
