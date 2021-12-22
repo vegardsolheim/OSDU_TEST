@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2021-12-19T15:15:13+00:00 UTC**
+**Youngest commit date for all manifests: 2021-12-22T08:23:30+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -132,7 +132,7 @@ There are some interdependencies between different reference value types, which 
 |SeismicWaveType:1.0.0|OPEN|Published|5|`38615b34`|Committed|&rarr; [SeismicWaveType.1.0.0.xlsx](../Published/SeismicWaveType.1.0.0.xlsx)|&rarr; [SeismicWaveType.1.0.0.json](reference-data/OPEN/SeismicWaveType.1.0.0.json) [124]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
 |SpatialGeometryType:1.0.0|OPEN|Published|10|`c1d72417`|Committed|&rarr; [SpatialGeometryType.1.0.0.xlsx](../Published/SpatialGeometryType.1.0.0.xlsx)|&rarr; [SpatialGeometryType.1.0.0.json](reference-data/OPEN/SpatialGeometryType.1.0.0.json) [125]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |SpatialParameterType:1.0.0|OPEN|Published|4|`38615b34`|Committed|&rarr; [SpatialParameterType.1.0.0.xlsx](../Published/SpatialParameterType.1.0.0.xlsx)|&rarr; [SpatialParameterType.1.0.0.json](reference-data/OPEN/SpatialParameterType.1.0.0.json) [126]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
-|StandardsOrganisation:1.0.0|OPEN|Published|29|`f103be06`|Committed|&rarr; [StandardsOrganisation.1.0.0.xlsx](../Published/StandardsOrganisation.1.0.0.xlsx)|&rarr; [StandardsOrganisation.1.0.0.json](reference-data/OPEN/StandardsOrganisation.1.0.0.json)<br>merged into<br>&rarr; [ANT_ANTC_OT_SO.json](reference-data/OPEN/ANT_ANTC_OT_SO.json) [0]|<tt>2021&#8209;11&#8209;22T08:20:33</tt>|
+|StandardsOrganisation:1.0.0|OPEN|Published|30|`83d41052`|Committed|&rarr; [StandardsOrganisation.1.0.0.xlsx](../Published/StandardsOrganisation.1.0.0.xlsx)|&rarr; [StandardsOrganisation.1.0.0.json](reference-data/OPEN/StandardsOrganisation.1.0.0.json)<br>merged into<br>&rarr; [ANT_ANTC_OT_SO.json](reference-data/OPEN/ANT_ANTC_OT_SO.json) [0]|<tt>2021&#8209;12&#8209;22T08:23:30</tt>|
 |StratigraphicColumnRankUnitType:1.0.0|OPEN|Published|15|`951f2a10`|Committed|&rarr; [StratigraphicColumnRankUnitType.1.0.0.xlsx](../Published/StratigraphicColumnRankUnitType.1.0.0.xlsx)|&rarr; [StratigraphicColumnRankUnitType.1.0.0.json](reference-data/OPEN/StratigraphicColumnRankUnitType.1.0.0.json) [17]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |StratigraphicRoleType:1.0.0|FIXED|Published|6|`951f2a10`|Committed|&rarr; [StratigraphicRoleType.1.0.0.xlsx](../Published/StratigraphicRoleType.1.0.0.xlsx)|&rarr; [StratigraphicRoleType.1.0.0.json](reference-data/FIXED/StratigraphicRoleType.1.0.0.json) [16]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |StringClass:1.0.0|LOCAL|Published|7|`c1d72417`|Committed|&rarr; [StringClass.1.0.0.xlsx](../Published/StringClass.1.0.0.xlsx)|&rarr; [StringClass.1.0.0.json](reference-data/LOCAL/StringClass.1.0.0.json) [127]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
