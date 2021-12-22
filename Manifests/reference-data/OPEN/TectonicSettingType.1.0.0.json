@@ -165,7 +165,8 @@
         "Description": "Dataset computed within a inversion tectonic context",
         "Code": "Inversion",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d."
+        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d.",
+        "CommitDate": "2021-07-30T08:33:57+02:00"
       }
     },
     {
@@ -192,7 +193,8 @@
         "Description": "Dataset computed within a salt-tectonic context",
         "Code": "SaltTectonics",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d."
+        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d.",
+        "CommitDate": "2021-07-30T08:33:57+02:00"
       }
     }
   ]

@@ -31,7 +31,8 @@
         "Code": "Exploration",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Authoring/ValueChainStatusType.1.0.0.xlsx; commit SHA f22bd1e2."
+        "Source": "Workbook Authoring/ValueChainStatusType.1.0.0.xlsx; commit SHA f22bd1e2.",
+        "CommitDate": "2021-12-13T14:06:01+00:00"
       }
     },
     {
@@ -64,7 +65,8 @@
         "Code": "FieldDevelopment",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Authoring/ValueChainStatusType.1.0.0.xlsx; commit SHA f22bd1e2."
+        "Source": "Workbook Authoring/ValueChainStatusType.1.0.0.xlsx; commit SHA f22bd1e2.",
+        "CommitDate": "2021-12-13T14:06:01+00:00"
       }
     },
     {
@@ -97,7 +99,8 @@
         "Code": "Production",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Authoring/ValueChainStatusType.1.0.0.xlsx; commit SHA f22bd1e2."
+        "Source": "Workbook Authoring/ValueChainStatusType.1.0.0.xlsx; commit SHA f22bd1e2.",
+        "CommitDate": "2021-12-13T14:06:01+00:00"
       }
     },
     {
@@ -130,7 +133,8 @@
         "Code": "LateLife",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Authoring/ValueChainStatusType.1.0.0.xlsx; commit SHA f22bd1e2."
+        "Source": "Workbook Authoring/ValueChainStatusType.1.0.0.xlsx; commit SHA f22bd1e2.",
+        "CommitDate": "2021-12-13T14:06:01+00:00"
       }
     }
   ]

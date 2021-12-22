@@ -47,7 +47,8 @@
             "ValueType": "integer"
           }
         ],
-        "Source": "Workbook Authoring/ColumnBasedTableType.1.0.0.xlsx; commit SHA f14e03d8."
+        "Source": "Workbook Authoring/ColumnBasedTableType.1.0.0.xlsx; commit SHA f14e03d8.",
+        "CommitDate": "2021-10-20T12:56:09+02:00"
       }
     }
   ]

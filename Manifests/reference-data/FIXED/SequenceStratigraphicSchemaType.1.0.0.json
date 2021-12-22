@@ -31,7 +31,8 @@
         "Code": "GeneticSequence",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Authoring/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 846b1313."
+        "Source": "Workbook Authoring/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 846b1313.",
+        "CommitDate": "2021-12-13T14:08:33+00:00"
       }
     },
     {
@@ -64,7 +65,8 @@
         "Code": "TR-Sequence",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Authoring/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 846b1313."
+        "Source": "Workbook Authoring/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 846b1313.",
+        "CommitDate": "2021-12-13T14:08:33+00:00"
       }
     },
     {
@@ -97,7 +99,8 @@
         "Code": "DepositionalSequence1",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Authoring/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 846b1313."
+        "Source": "Workbook Authoring/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 846b1313.",
+        "CommitDate": "2021-12-13T14:08:33+00:00"
       }
     },
     {
@@ -130,7 +133,8 @@
         "Code": "DepositionalSequence2",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Authoring/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 846b1313."
+        "Source": "Workbook Authoring/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 846b1313.",
+        "CommitDate": "2021-12-13T14:08:33+00:00"
       }
     },
     {
@@ -163,7 +167,8 @@
         "Code": "DepositionalSequence3",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Authoring/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 846b1313."
+        "Source": "Workbook Authoring/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 846b1313.",
+        "CommitDate": "2021-12-13T14:08:33+00:00"
       }
     },
     {
@@ -196,7 +201,8 @@
         "Code": "DepositionalSequence4",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Authoring/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 846b1313."
+        "Source": "Workbook Authoring/SequenceStratigraphicSchemaType.1.0.0.xlsx; commit SHA 846b1313.",
+        "CommitDate": "2021-12-13T14:08:33+00:00"
       }
     }
   ]

@@ -26,7 +26,8 @@
         "Code": "Horizon ",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/InterpretationType.1.0.0.xlsx; commit SHA 9cf9548e."
+        "Source": "Workbook Authoring/InterpretationType.1.0.0.xlsx; commit SHA 9cf9548e.",
+        "CommitDate": "2021-03-23T17:48:41+01:00"
       }
     },
     {
@@ -54,7 +55,8 @@
         "Code": "Fault",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/InterpretationType.1.0.0.xlsx; commit SHA 9cf9548e."
+        "Source": "Workbook Authoring/InterpretationType.1.0.0.xlsx; commit SHA 9cf9548e.",
+        "CommitDate": "2021-03-23T17:48:41+01:00"
       }
     },
     {
@@ -82,7 +84,8 @@
         "Code": "FluidBoundary",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/InterpretationType.1.0.0.xlsx; commit SHA 9cf9548e."
+        "Source": "Workbook Authoring/InterpretationType.1.0.0.xlsx; commit SHA 9cf9548e.",
+        "CommitDate": "2021-03-23T17:48:41+01:00"
       }
     },
     {
@@ -110,7 +113,8 @@
         "Code": "GeobodyBoundary",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/InterpretationType.1.0.0.xlsx; commit SHA 9cf9548e."
+        "Source": "Workbook Authoring/InterpretationType.1.0.0.xlsx; commit SHA 9cf9548e.",
+        "CommitDate": "2021-03-23T17:48:41+01:00"
       }
     }
   ]

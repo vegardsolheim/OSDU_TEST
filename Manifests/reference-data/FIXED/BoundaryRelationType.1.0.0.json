@@ -24,7 +24,8 @@
         "Name": "Unconformable",
         "Description": "period of erosion/non-deposition. The surface stratum resulting is called an unconformity",
         "Code": "Unconformable",
-        "Source": "Workbook Authoring/BoundaryRelationType.1.0.0.xlsx; commit SHA 1e074638."
+        "Source": "Workbook Authoring/BoundaryRelationType.1.0.0.xlsx; commit SHA 1e074638.",
+        "CommitDate": "2021-10-25T12:40:15+00:00"
       }
     },
     {
@@ -50,7 +51,8 @@
         "Name": "Conformable",
         "Description": "Unbroken deposition, no break or hiatus . The surface strata resulting is called a conformity.",
         "Code": "Conformable",
-        "Source": "Workbook Authoring/BoundaryRelationType.1.0.0.xlsx; commit SHA 1e074638."
+        "Source": "Workbook Authoring/BoundaryRelationType.1.0.0.xlsx; commit SHA 1e074638.",
+        "CommitDate": "2021-10-25T12:40:15+00:00"
       }
     }
   ]

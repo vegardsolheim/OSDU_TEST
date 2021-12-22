@@ -26,7 +26,8 @@
         "Code": "Reverse",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e."
+        "Source": "Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e.",
+        "CommitDate": "2021-03-23T17:48:41+01:00"
       }
     },
     {
@@ -54,7 +55,8 @@
         "Code": "StrikeSlip",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e."
+        "Source": "Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e.",
+        "CommitDate": "2021-03-23T17:48:41+01:00"
       }
     },
     {
@@ -82,7 +84,8 @@
         "Code": "Normal",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e."
+        "Source": "Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e.",
+        "CommitDate": "2021-03-23T17:48:41+01:00"
       }
     },
     {
@@ -110,7 +113,8 @@
         "Code": "Thrust",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e."
+        "Source": "Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e.",
+        "CommitDate": "2021-03-23T17:48:41+01:00"
       }
     },
     {
@@ -138,7 +142,8 @@
         "Code": "Scissor",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e."
+        "Source": "Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e.",
+        "CommitDate": "2021-03-23T17:48:41+01:00"
       }
     },
     {
@@ -166,7 +171,8 @@
         "Code": "Variable",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e."
+        "Source": "Workbook Authoring/FaultThrowType.1.0.0.xlsx; commit SHA 9cf9548e.",
+        "CommitDate": "2021-03-23T17:48:41+01:00"
       }
     }
   ]

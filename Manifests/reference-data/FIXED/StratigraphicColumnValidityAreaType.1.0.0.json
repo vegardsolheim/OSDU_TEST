@@ -31,7 +31,8 @@
         "Code": "global",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f."
+        "Source": "Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f.",
+        "CommitDate": "2021-12-13T14:02:49+00:00"
       }
     },
     {
@@ -64,7 +65,8 @@
         "Code": "basin",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f."
+        "Source": "Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f.",
+        "CommitDate": "2021-12-13T14:02:49+00:00"
       }
     },
     {
@@ -97,7 +99,8 @@
         "Code": "sub-basin",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f."
+        "Source": "Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f.",
+        "CommitDate": "2021-12-13T14:02:49+00:00"
       }
     },
     {
@@ -130,7 +133,8 @@
         "Code": "field",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f."
+        "Source": "Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f.",
+        "CommitDate": "2021-12-13T14:02:49+00:00"
       }
     },
     {
@@ -163,7 +167,8 @@
         "Code": "field-segment",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f."
+        "Source": "Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f.",
+        "CommitDate": "2021-12-13T14:02:49+00:00"
       }
     }
   ]
