@@ -8,6 +8,7 @@ import pathlib
 import urllib
 import fnmatch
 import argparse
+from Resources.OSDU.UnitOfMeasureConfiguration.UoMConfigurations import UoMConfigurations
 from typing import Union, Tuple
 
 from git import Repo
@@ -74,6 +75,7 @@ class Constants(object):
     # exclusions
     EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State', '(COMMENTS: insert comment)']
     EXCEPTION_WORKBOOKS = ['UnitOfMeasureConfiguration.1.0.0.xlsx']
+    UOM_CONFIG = EXCEPTION_WORKBOOKS[0]
     EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx', *EXCEPTION_WORKBOOKS]
     ACTION = EXCLUDED_COLUMNS[0]
     STATE = EXCLUDED_COLUMNS[2]
@@ -692,6 +694,7 @@ class ManifestGenerator(object):
             if not self.__process_this_one(key):
                 if d is None or folder is None:
                     continue
+                self.__handle_exceptions(key, d, folder)
                 m_file = self.__determine_manifest_path(key)
                 d[Constants.MANIFEST] = m_file
                 continue
@@ -718,8 +721,12 @@ class ManifestGenerator(object):
         versioned_type = self.__kind_fragment_from_file_name(versioned_entity)
         full_type = '{}{}{}'.format(Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR, versioned_type)
         gov = self.type_catalog.governance_model(full_type)
-        m_file = os.path.join(Constants.MANIFESTS, Constants.REF_DATA, gov, fn)
-        return m_file
+        return os.path.join(Constants.MANIFESTS, Constants.REF_DATA, gov, fn)
+
+    @staticmethod
+    def __handle_exceptions(ref_value_workbook: str, d: Union[dict, None], folder: Union[str, None]):
+        if ref_value_workbook == Constants.UOM_CONFIG:
+            UoMConfigurations()  # (d, folder)
 
     def __process_this_one(self, ref_value_workbook: str) -> bool:
         if self.to_process is None:
@@ -1065,7 +1072,7 @@ class ManifestGenerator(object):
         return pathlib.Path(rel_path).as_posix()
 
     @staticmethod
-    def __get_folder_and_record(data):
+    def __get_folder_and_record(data) -> Tuple[Union[dict, None], Union[str, None]]:
         if Constants.PUBLISHED in data:
             d = data[Constants.PUBLISHED]
             folder = Constants.PUBLISHED
