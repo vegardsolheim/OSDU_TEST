@@ -1,16 +1,18 @@
 import copy
+import datetime
 import urllib.parse
 
 import openpyxl
 import os
 import json
-import urllib3
+from git import Repo
 from typing import Union, Tuple
 from openpyxl.worksheet.worksheet import Worksheet
 from UnitOfMeasureConfigurationData import UnitOfMeasureConfigurationData, Configuration, AbstractPropertyType
 
 
 class Utility(object):
+    EPSILON = 1e-07
     ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
     REL_PATH = ['Resources', 'OSDU', 'UnitOfMeasureConfiguration']
     UTF8 = 'utf-8'
@@ -31,8 +33,10 @@ class Utility(object):
             json.dump(records, text_file, sort_keys=sort_keys, indent=2)
 
     @staticmethod
-    def manifest_record(identity: str, data: UnitOfMeasureConfigurationData):
+    def manifest_record(identity: str, data: UnitOfMeasureConfigurationData, source: str, date: datetime.datetime):
         records = Cleaner.clean_nones(data.to_dict())
+        records['Source'] = source
+        records['CommitDate'] = date.isoformat()
         return {
             'id': '{{NAMESPACE}}:reference-data--UnitOfMeasureConfiguration:' + urllib.parse.quote(identity, safe=':'),
             'kind': 'osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0',
@@ -40,6 +44,24 @@ class Utility(object):
             'legal': {'legaltags': ['{{LEGAL_TAG}}'], 'otherRelevantDataCountries': ['{{ISO_3166_ALPHA_2_CODE}}']},
             'data': records,
         }
+
+    @staticmethod
+    def almost_equal(x: float, y: float, epsilon=EPSILON) -> bool:
+        rel_diff = abs(x - y) / (1.0 + 0.5 * (abs(x) + abs(y)))
+        if epsilon == 0:
+            return rel_diff == 0
+        else:
+            return rel_diff < epsilon
+
+
+class GitRepo(object):
+    def __init__(self):
+        self.repo = Repo(path=Utility.ROOT)
+
+    def last_commit(self, path: str) -> Tuple[str, datetime.datetime]:
+        commits = self.repo.iter_commits(paths=path)
+        for commit in commits:
+            return self.repo.git.rev_parse(commit, short=8), commit.committed_datetime
 
 
 class Cleaner(object):
@@ -89,23 +111,43 @@ class UoM(object):
 
     def validate_unit(self, code: str,
                       a: Union[int, float], b: Union[int, float],
-                      c: Union[int, float], d: Union[int, float]) -> Tuple[bool, str]:
+                      c: Union[int, float], d: Union[int, float]) -> Tuple[Union[str, None], str]:
         if code not in self.unit_of_measure:
-            return False, 'Unit symbol not found'
+            # search in aliases
+            n_code = None
+            for u in self.unit_of_measure.values():
+                for ali in u.get('NameAlias', []):
+                    if ali.get('AliasName', '') == code:
+                        n_code = u.get('Code')
+                        break
+                if n_code is not None:
+                    code = n_code
+                    break
+            if n_code is None:
+                return n_code, 'Unit symbol not found'
         uom = self.unit_of_measure[code]
         msg = []
-        ea = float(uom['CoefficientA']) == float(a)
+        ea = Utility.almost_equal(float(uom['CoefficientA']), float(a))
         if not ea:
             msg.append('a-coefficient {}|{}'.format(uom['CoefficientA'], a))
-        eb = float(uom['CoefficientB']) == float(b)
+        eb = Utility.almost_equal(float(uom['CoefficientB']), float(b))
         if not eb:
             msg.append('b-coefficient mismatch')
             msg.append('b-coefficient {}|{}'.format(uom['CoefficientB'], b))
-        ec = float(uom['CoefficientC']) == float(c)
+        ec = Utility.almost_equal(float(uom['CoefficientC']), float(c))
         if not ec:
             msg.append('c-coefficient {}|{}'.format(uom['CoefficientC'], c))
         ed = float(uom['CoefficientD']) == float(d)
-        return ea and eb and ec and ed, 'Coefficient issues:' + '; '.join(msg)
+        if not eb and not ec and c != 0:
+            # try ratio
+            e_ratio = float(uom['CoefficientB'])/float(uom['CoefficientC'])
+            c_ratio = float(b)/float(c)
+            if Utility.almost_equal(e_ratio, c_ratio):
+                eb = True
+                ec = True
+        if ea and eb and ec and ed:
+            return code, ''
+        return None, 'Coefficient issues:' + '; '.join(msg)
 
 
 class ExxonMobilConfiguration(object):
@@ -126,12 +168,16 @@ class ExxonMobilConfiguration(object):
     QTY_ID = 'QuantityID'
     UNIT_ID = 'UnitID'
     SYS_ID = 'id'
+    DATA_SOURCE = 'Source'
+    DATA_SOURCE_FMT = 'Workbook {}; commit SHA {}.'
+    COMMIT_DATE = 'CommitDate'
 
     def __init__(self, uom: UoM):
+        self.repo = GitRepo()
         self.configurations = {}
         self.uom = uom
         self.publication = os.path.join(*Utility.REL_PATH, 'ExxonMobil.xlsx')
-        path = os.path.join(Utility.ROOT, *Utility.REL_PATH, 'ExxonMobil.xlsx')
+        path = os.path.join(Utility.ROOT, self.publication)
         self.wb = openpyxl.load_workbook(filename=path, data_only=True)
         required = ['Quantities', 'unitSystems', 'Unit Collections']
         ok = True
@@ -143,13 +189,13 @@ class ExxonMobilConfiguration(object):
         self.unit_system = self.__make_unit_system(self.__read_table(sheet, self.US_C_NAMES))
         sheet = self.wb[required[2]]
         self.unit_collection = self.__read_table(sheet, self.UC_C_NAMES)
-        self.__validate_units()
+        self.__link_to_energistics_uom()
         records = self.__create_configurations()
         manifest = {
             "kind": "osdu:wks:Manifest:1.0.0",
             "ReferenceData": records
         }
-        Utility.save_json(path.replace('.xlsx', '.json'), manifest)
+        Utility.save_json(path.replace('.xlsx', '.json'), manifest, sort_keys=True)
 
     def __make_unit_system(self, tbl: list) -> dict:
         result = {}
@@ -163,12 +209,13 @@ class ExxonMobilConfiguration(object):
         return result
 
     def __create_configurations(self) -> list:
+        sha, commit = self.repo.last_commit(os.path.join(*Utility.REL_PATH, 'ExxonMobil.xlsx'))
+        src = self.DATA_SOURCE_FMT.format(self.publication, sha)
         for item in self.unit_collection:
             self.__augment_configuration(item)
+        self.__report_skipped()
         records = []
-        configurations = [
-            self.configurations[k] for k in sorted(self.configurations.keys())
-        ]
+        configurations = [self.configurations[k] for k in sorted(self.configurations.keys())]
         for us, uqs in self.unit_system.items():
             cfg_s = copy.deepcopy(configurations)
             self.__set_default_units(uqs, cfg_s)
@@ -179,7 +226,7 @@ class ExxonMobilConfiguration(object):
                                                      name=us
                                                      )
             identity = 'ExxonMobil-{}'.format(us)
-            records.append(Utility.manifest_record(identity, uom_cfg))
+            records.append(Utility.manifest_record(identity, uom_cfg, src, commit))
         return records
 
     def __set_default_units(self, uqs: dict, configurations: list):
@@ -191,6 +238,22 @@ class ExxonMobilConfiguration(object):
                     unit_id, qty_id = self.__find_unit(unit_sym)
                     if unit_id is not None:
                         cfg.default_unit_id = unit_id + ':'
+
+    def __report_skipped(self):
+        skipped_uc = []
+        skipped_un = []
+        for uc in self.unit_collection:
+            name = uc[self.UC_NAME]
+            uni_id, uqt_id = self.__find_unit(uc[self.UC_SYM])
+            if name not in self.configurations and name not in skipped_uc:
+                skipped_uc.append(name)
+            uc_us = '"{}" "{}"'.format(name, uc[self.UC_SYM])
+            if uni_id is None and uc_us not in skipped_un:
+                skipped_un.append(uc_us)
+        print('The following {} unit collections did not match an energistics code:'
+              '\n  {}'.format(len(skipped_uc), '\n  '.join(skipped_uc)))
+        print('The following {} unit units did not resolve to an energistics unit:'
+              '\n  {}'.format(len(skipped_un), '\n  '.join(skipped_un)))
 
     def __augment_configuration(self, unit_collection: dict):
         name = unit_collection[self.UC_NAME]
@@ -237,24 +300,15 @@ class ExxonMobilConfiguration(object):
                 return item[self.UNIT_ID][self.SYS_ID], uq_id
         return None, None
 
-    def __validate_units(self):
-        n = 0
+    def __link_to_energistics_uom(self):
         for item in self.qty_and_unit:
             qty_ok = item[self.QTY] in self.uom.unit_quantity
-            ok, msg = self.uom.validate_unit(item[self.USY], item[self.A_C], item[self.B_C],
-                                             item[self.C_C], item[self.D_C])
-            if not ok:
-                print('Mismatching unit definition {} {}: {}'.format(item[self.QTY], item[self.USY], msg))
-                continue
-            if not qty_ok and item[self.QTY] not in self.uom.property_type:
-                print('Quantity not found: {}'.format(item[self.QTY]))
-                continue
+            actual_code, msg = self.uom.validate_unit(item[self.USY], item[self.A_C], item[self.B_C],
+                                                      item[self.C_C], item[self.D_C])
             if qty_ok:
                 item[self.QTY_ID] = self.uom.unit_quantity[item[self.QTY]]
-            if ok:
-                item[self.UNIT_ID] = self.uom.unit_of_measure[item[self.USY]]
-            n += 1
-        print('{} successfully matched UnitQuantity and units'.format(n))
+            if actual_code is not None:
+                item[self.UNIT_ID] = self.uom.unit_of_measure[actual_code]
 
     @staticmethod
     def __read_table(ws: Worksheet, c_names: list) -> list:
