@@ -1,0 +1,173 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicReceiverType:MarineStreamer",
+      "kind": "osdu:wks:reference-data--SeismicReceiverType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Marine Streamer",
+        "Description": "A marine cable incorporating pressure sensors designed for continuous towing through the water.",
+        "Code": "MarineStreamer",
+        "ID": "MarineStreamer",
+        "Source": "Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.",
+        "CommitDate": "2021-12-08T19:13:29+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicReceiverType:VerticalComponentGeophone",
+      "kind": "osdu:wks:reference-data--SeismicReceiverType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Vertical Component Geophone",
+        "Description": "A simple, single (vertical) component geophone.",
+        "Code": "VerticalComponentGeophone",
+        "ID": "VerticalComponentGeophone",
+        "Source": "Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.",
+        "CommitDate": "2021-12-08T19:13:29+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicReceiverType:3-ComponentGeophone",
+      "kind": "osdu:wks:reference-data--SeismicReceiverType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "3-Component Geophone",
+        "Description": "Three-component (three mutually orthogonal) geophone.",
+        "Code": "3-ComponentGeophone",
+        "ID": "3-ComponentGeophone",
+        "Source": "Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.",
+        "CommitDate": "2021-12-08T19:13:29+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicReceiverType:LandStreamer",
+      "kind": "osdu:wks:reference-data--SeismicReceiverType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Land Streamer",
+        "Description": "A towable geophone configuration for use on land.",
+        "Code": "LandStreamer",
+        "ID": "LandStreamer",
+        "Source": "Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.",
+        "CommitDate": "2021-12-08T19:13:29+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicReceiverType:OBS",
+      "kind": "osdu:wks:reference-data--SeismicReceiverType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ocean Bottom Seismometer",
+        "Description": "A seismometer designed for planting on the sea floor, usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone).",
+        "Code": "OBS",
+        "ID": "OBS",
+        "Source": "Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.",
+        "CommitDate": "2021-12-08T19:13:29+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicReceiverType:OBC",
+      "kind": "osdu:wks:reference-data--SeismicReceiverType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ocean Bottom Cable",
+        "Description": "A cable designed to be laid or dragged on the sea floor containing receivers for several stations, usually 3- or 4-component usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone)..",
+        "Code": "OBC",
+        "ID": "OBC",
+        "Source": "Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.",
+        "CommitDate": "2021-12-08T19:13:29+01:00"
+      }
+    }
+  ]
+}
