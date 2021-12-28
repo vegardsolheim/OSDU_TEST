@@ -15,6 +15,7 @@ from Scripts.SupportedFormatsReport import SupportedFormatsReport
 from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
 from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
+from Scripts.Progress import Progress
 
 
 class ErAnalyzer(object):
@@ -59,11 +60,13 @@ class ErAnalyzer(object):
             self.skip_filter = re.compile('.+Type')  # drop all entities with Type in the name
         self.do_all = arguments.e is None
         entities = self.__all_entities() if self.do_all else arguments.e.split(',')
+        Progress.DOCUMENTATION_RANGE = 2*len(entities)
         # round 1, make e-r puml
         for entity in entities:
             print('Working on E-R for {}'.format(entity))
             self.abstract_type = entity.startswith('Abstract')
             self.__create_single_e_r(entity)
+            Progress.increment_documentations()
 
         if arguments.g:
             self.__generate_plant_uml_png()
@@ -82,6 +85,7 @@ class ErAnalyzer(object):
                 print('Working on markdown for {}'.format(entity))
                 dependencies = self.entity_dependencies.get(entity, None)
                 Report(entity, dependencies, workbook_reader, self.generate_review_proposal, self.suppressed_items)
+            Progress.increment_documentations()
         IndexerHintsReport.save(Report.ENTITY_TYPE_TO_MD)
         VirtualPropertiesReport.save(Report.ENTITY_TYPE_TO_MD)
         Report.create_e_r_readme()

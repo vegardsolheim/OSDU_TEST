@@ -4,3 +4,4 @@ pyspellchecker
 parse
 XlsxWriter
 GitPython
+wxPython

@@ -1,5 +1,6 @@
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
+from Scripts.Logger import Logger
 
 
 class AllSchemaProperties(object):
@@ -69,9 +70,9 @@ class AllSchemaProperties(object):
     @staticmethod
     def report():
         if AllSchemaProperties.ALL_REPORTS:
-            print('\nSummary of example records with gratuitous properties:')
+            Logger.log_error_or_warning('\nSummary of example records with gratuitous properties:')
             for key in sorted(AllSchemaProperties.ALL_REPORTS.keys()):
                 path = Utility.get_relative_path(key)
                 items = ['Example file with gratuitous properties: {}'.format(path),
                          *AllSchemaProperties.ALL_REPORTS[key]]
-                print('\n...'.join(items))
+                Logger.log_error_or_warning('\n...'.join(items))

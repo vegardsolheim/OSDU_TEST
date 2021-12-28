@@ -1,9 +1,12 @@
+import os
 from git import Repo
 
 
 class LocalRepo(object):
-    def __init__(self):
-        self.repo = Repo()
+    def __init__(self, path=None):
+        if path is None:
+            path = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        self.repo = Repo(path=path)
         self.branch_name = self.repo.active_branch.name
         for remote in self.repo.remotes:
             for url in remote.urls:

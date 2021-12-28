@@ -20,13 +20,14 @@ from Scripts.EntityDependencies import EntityDependencies
 from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelationships
 from Scripts.VirtualProperties import VirtualProperties
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
+from Scripts.Progress import Progress
 
 
 class OsduSchemaComposer(object):
     """Scan proposals, transform them to Authoring schemas then compose them to Generated,
     complete OSDU compliant production schema."""
 
-    def __init__(self):
+    def __init__(self, arguments=None):
         parser = argparse.ArgumentParser(
             description="Compose a complete OSDU compliant production schema(s).")
         parser.add_argument('-e', type=str,
@@ -42,11 +43,14 @@ class OsduSchemaComposer(object):
         parser.add_argument('-orphans', action='store_true',
                             help='Report types, which are not referenced by others (potential orphans).',
                             default=False)
-        arguments = parser.parse_args()
+        if arguments is None:
+            arguments = parser.parse_args()
         self.recursion_level = 0
         # create schema properties independent of review state?
         Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION = arguments.speculative
         self.spell = OsduSpellChecker()
+        all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
+        Progress.SCHEMA_RANGE = len(all_files)
         ExcelProposalParser(self.spell, arguments.force)
         self.assert_file_name_uniqueness()
         self.entity_dependencies = {}
@@ -109,6 +113,7 @@ class OsduSchemaComposer(object):
                     Constants.X_SCHEMA_SOURCE]
                 if register:
                     self.__register_type(target)
+                Progress.increment_schemas()
             else:
                 status = 'Failed:  '
                 Logger.log_error_or_warning('{} {}'.format(status, Utility.get_relative_path(target)))
