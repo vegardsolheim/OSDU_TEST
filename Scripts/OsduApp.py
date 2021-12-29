@@ -175,15 +175,16 @@ class OsduApp(wx.Frame):
         branch = event.EventObject.GetValue()
         self.__set_branch(cid, branch)
 
-    def __set_branch(self, cid:int, branch:str):
+    def __set_branch(self, cid: int, branch: str):
         old_schema_branch = self.schema_repo_branch
         old_ref_value_branch = self.reference_value_repo_branch
         if cid == self._ref_values_repo_sid:
             git = Constants.REFERENCE_VALUES_REPO
-            print("You selected reference value repo " + branch + " from Combobox")
+            print("You selected reference value repo " + branch + " from Combobox " + str(cid))
         elif cid == self._schema_repo_sid:
             git = None
             rvb = self.paired_repos.get_reference_value_branch(branch)
+            print("You selected schema repo " + branch + '/' + rvb + " from Combobox " + str(cid))
             if rvb is not None:
                 self.__set_branch(self._ref_values_repo_sid, rvb)
         else:
