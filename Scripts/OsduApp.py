@@ -173,6 +173,7 @@ class OsduApp(wx.Frame):
     def __on_schema_repo_branch_select(self, event):
         cid = event.EventObject.GetId()
         branch = event.EventObject.GetValue()
+        print('Callback from {} branch {}'.format(cid, branch))
         self.__set_branch(cid, branch)
 
     def __set_branch(self, cid: int, branch: str):
@@ -181,7 +182,7 @@ class OsduApp(wx.Frame):
                 self.reference_value_repo_branch = branch
                 print("You selected reference value repo " + branch + " from Combobox " + str(cid))
         elif cid == self._schema_repo_sid:
-            if not self.__try_set_branch(None, branch):
+            if self.__try_set_branch(None, branch):
                 self.schema_repo_branch = branch
                 rvb = self.paired_repos.get_reference_value_branch(branch)
                 if rvb is not None and self.__try_set_branch(Constants.REFERENCE_VALUES_REPO, rvb):
