@@ -192,7 +192,7 @@ class OsduApp(wx.Frame):
         self.__update_branches(self.schema_repo_branch, self.reference_value_repo_branch)
 
     def __try_set_branch(self, repo_path: Union[str, None], branch: str) -> bool:
-        repo = LocalRepo(git)
+        repo = LocalRepo(repo_path)
         try:
             br = repo.repo.heads[branch]
             br.checkout()
