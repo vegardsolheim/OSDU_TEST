@@ -186,6 +186,8 @@ class OsduApp(wx.Frame):
             rvb = self.paired_repos.get_reference_value_branch(branch)
             print("You selected schema repo " + branch + '/' + rvb + " from Combobox " + str(cid))
             if rvb is not None:
+                self.__update_branches(branch, rvb)
+                self.reference_value_repo_branch = rvb
                 self.__set_branch(self._ref_values_repo_sid, rvb)
         else:
             return
