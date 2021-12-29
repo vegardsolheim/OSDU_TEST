@@ -138,6 +138,7 @@ class MainExampleGenerator(object):
             Logger.log_error_or_warning('Error: invalid record path.')
             exit(-1)
         record = Utility.load_json(arguments.v)
+        MainExampleGenerator.RECORD_IN_CONTEXT = arguments.v
         return record if isinstance(record, list) else [record]
 
     @staticmethod

@@ -176,21 +176,22 @@ class OsduApp(wx.Frame):
         self.__set_branch(cid, branch)
 
     def __set_branch(self, cid: int, branch: str):
-        old_schema_branch = self.schema_repo_branch
-        old_ref_value_branch = self.reference_value_repo_branch
         if cid == self._ref_values_repo_sid:
-            git = Constants.REFERENCE_VALUES_REPO
-            print("You selected reference value repo " + branch + " from Combobox " + str(cid))
+            if self.__try_set_branch(Constants.REFERENCE_VALUES_REPO, branch):
+                self.reference_value_repo_branch = branch
+                print("You selected reference value repo " + branch + " from Combobox " + str(cid))
         elif cid == self._schema_repo_sid:
-            git = None
-            rvb = self.paired_repos.get_reference_value_branch(branch)
-            print("You selected schema repo " + branch + '/' + rvb + " from Combobox " + str(cid))
-            if rvb is not None:
-                self.__update_branches(branch, rvb)
-                self.reference_value_repo_branch = rvb
-                self.__set_branch(self._ref_values_repo_sid, rvb)
+            if not self.__try_set_branch(None, branch):
+                self.schema_repo_branch = branch
+                rvb = self.paired_repos.get_reference_value_branch(branch)
+                if rvb is not None and self.__try_set_branch(Constants.REFERENCE_VALUES_REPO, rvb):
+                    print("You selected schema repo " + branch + '/' + rvb + " from Combobox " + str(cid))
+                    self.reference_value_repo_branch = rvb
         else:
             return
+        self.__update_branches(self.schema_repo_branch, self.reference_value_repo_branch)
+
+    def __try_set_branch(self, repo_path: Union[str, None], branch: str) -> bool:
         repo = LocalRepo(git)
         try:
             br = repo.repo.heads[branch]
@@ -198,15 +199,8 @@ class OsduApp(wx.Frame):
         except GitCommandError as err:
             with wx.GenericMessageDialog(self, 'GitLab Error\n{}'.format(str(err)), style=wx.OK) as message:
                 message.ShowModal()
-            self.__update_branches(old_schema_branch, old_ref_value_branch)
-            return
-        if cid == self._ref_values_repo_sid:
-            schema_branch = self.schema_repo_branch
-            reference_branch = branch
-        else:
-            schema_branch = branch
-            reference_branch = self.reference_value_repo_branch
-        self.__update_branches(schema_branch, reference_branch)
+            return False
+        return True
 
     def __update_branches(self, schema_branch, reference_branch):
         if self.ref_value_branch_combo is not None and reference_branch is not None:
