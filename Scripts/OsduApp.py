@@ -183,6 +183,9 @@ class OsduApp(wx.Frame):
             print("You selected reference value repo " + branch + " from Combobox")
         elif cid == self._schema_repo_sid:
             git = None
+            rvb = self.paired_repos.get_reference_value_branch(branch)
+            if rvb is not None:
+                self.__set_branch(self._ref_values_repo_sid, rvb)
         else:
             return
         repo = LocalRepo(git)
