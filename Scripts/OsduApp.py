@@ -1,6 +1,7 @@
 import wx
 import os
 import git
+from git import GitCommandError
 import argparse
 from typing import Tuple, Union
 from Scripts.Constants import Constants
@@ -23,6 +24,7 @@ class PairedRepos(object):
         self.PATH = os.path.join(Constants.SCHEMA_ROOT, self.PR_SETUP)
         if os.path.exists(self.PATH):
             self.setup = Utility.load_json(self.PATH)
+            Constants.REFERENCE_VALUES_REPO = self.setup.get(self.RV_REPO)
         else:
             self.setup = {self.RV_REPO: None, self.BRANCH_PAIRS: {}}
 
@@ -59,7 +61,7 @@ class OsduApp(wx.Frame):
         self.panel.SetSizer(self.v_sizer)
         self.__set_up_menubar()
         self.__schema_repo()
-        try_again = True
+        try_again = Constants.REFERENCE_VALUES_REPO is None
         while try_again:
             try_again = not self.__ensure_ref_values_repo_defined()
         self.__ref_values_repo()
@@ -132,6 +134,7 @@ class OsduApp(wx.Frame):
         self.schema_branch_combo = combo
         self._schema_repo_sid = combo.GetId()
         self.schema_repo_branch = repo.branch_name
+        self.reference_value_repo_branch = self.paired_repos.get_reference_value_branch(repo.branch_name)
 
     def __ref_values_repo(self):
         print('Path to reference-values repo: {}'.format(Constants.REFERENCE_VALUES_REPO))
@@ -143,7 +146,8 @@ class OsduApp(wx.Frame):
         combo = self.__create_combo(branches, bs, repo)
         self.ref_value_branch_combo = combo
         self._ref_values_repo_sid = combo.GetId()
-        self.reference_value_repo_branch = repo.branch_name
+        if self.reference_value_repo_branch is not None:
+            self.__set_branch(self._ref_values_repo_sid, self.reference_value_repo_branch)
 
     def __create_combo(self, branches: list, bs: wx.BoxSizer, repo: LocalRepo) -> wx.ComboBox:
         combo = wx.ComboBox(self.panel, choices=branches)
@@ -169,6 +173,11 @@ class OsduApp(wx.Frame):
     def __on_schema_repo_branch_select(self, event):
         cid = event.EventObject.GetId()
         branch = event.EventObject.GetValue()
+        self.__set_branch(cid, branch)
+
+    def __set_branch(self, cid:int, branch:str):
+        old_schema_branch = self.schema_repo_branch
+        old_ref_value_branch = self.reference_value_repo_branch
         if cid == self._ref_values_repo_sid:
             git = Constants.REFERENCE_VALUES_REPO
             print("You selected reference value repo " + branch + " from Combobox")
@@ -177,8 +186,14 @@ class OsduApp(wx.Frame):
         else:
             return
         repo = LocalRepo(git)
-        br = repo.repo.heads[branch]
-        br.checkout()
+        try:
+            br = repo.repo.heads[branch]
+            br.checkout()
+        except GitCommandError as err:
+            with wx.GenericMessageDialog(self, 'GitLab Error\n{}'.format(str(err)), style=wx.OK) as message:
+                message.ShowModal()
+            self.__update_branches(old_schema_branch, old_ref_value_branch)
+            return
         if cid == self._ref_values_repo_sid:
             schema_branch = self.schema_repo_branch
             reference_branch = branch
