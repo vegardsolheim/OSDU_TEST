@@ -2,7 +2,7 @@ import wx
 import os
 import git
 import argparse
-from typing import Tuple
+from typing import Tuple, Union
 from Scripts.Constants import Constants
 from Scripts.LocalRepo import LocalRepo
 from Scripts.OsduSchemaComposer import OsduSchemaComposer
@@ -10,10 +10,46 @@ from Scripts.MainExampleGenerator import MainExampleGenerator
 from Scripts.ErAnalyzer import ErAnalyzer
 from Scripts.Progress import Progress
 from Scripts.Logger import Logger
+from Scripts.Utility import Utility
+
+
+class PairedRepos(object):
+    PR_SETUP = '.PairedRepositories.json'
+    PATH = None
+    RV_REPO = 'ReferenceValueRepo'
+    BRANCH_PAIRS = 'BranchPairs'
+
+    def __init__(self):
+        self.PATH = os.path.join(Constants.SCHEMA_ROOT, self.PR_SETUP)
+        if os.path.exists(self.PATH):
+            self.setup = Utility.load_json(self.PATH)
+        else:
+            self.setup = {self.RV_REPO: None, self.BRANCH_PAIRS: {}}
+
+    def set_reference_value_repo(self, path: str):
+        self.setup[self.RV_REPO] = path
+
+    def set_branch_pair(self, schema_branch: Union[str, None], reference_value_branch: Union[str, None]):
+        if schema_branch is not None and reference_value_branch is not None:
+            self.setup[self.BRANCH_PAIRS][schema_branch] = reference_value_branch
+            self.save()
+
+    def get_reference_value_branch(self, schema_branch: str) -> Union[str, None]:
+        if schema_branch is not None:
+            return self.setup[self.BRANCH_PAIRS].get(schema_branch)
+        return None
+
+    def save(self):
+        Utility.save_json(self.setup, self.PATH, True)
 
 
 class OsduApp(wx.Frame):
     def __init__(self):
+        self.reference_value_repo_branch = None
+        self.schema_repo_branch = None
+        self.schema_branch_combo = None
+        self.ref_value_branch_combo = None
+        self.paired_repos = PairedRepos()
         wx.Frame.__init__(self, None, wx.ID_ANY, "OSDU Schema Generation", size=(700, 500))
         self.SetMinSize(wx.Size(500, 400))
         self._schema_repo_sid = None
@@ -23,7 +59,9 @@ class OsduApp(wx.Frame):
         self.panel.SetSizer(self.v_sizer)
         self.__set_up_menubar()
         self.__schema_repo()
-        self.__ensure_ref_values_repo_defined()
+        try_again = True
+        while try_again:
+            try_again = not self.__ensure_ref_values_repo_defined()
         self.__ref_values_repo()
         self.force, self.speculative = self.__options()
         size = self.__compose_btn()
@@ -91,16 +129,21 @@ class OsduApp(wx.Frame):
         bs.Add(label, 0, wx.EXPAND | wx.ALL, 10)
         branches = [str(branch) for branch in repo.repo.heads]
         combo = self.__create_combo(branches, bs, repo)
+        self.schema_branch_combo = combo
         self._schema_repo_sid = combo.GetId()
+        self.schema_repo_branch = repo.branch_name
 
     def __ref_values_repo(self):
+        print('Path to reference-values repo: {}'.format(Constants.REFERENCE_VALUES_REPO))
         repo = LocalRepo(Constants.REFERENCE_VALUES_REPO)
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Reference Values Repo Branch:", style=wx.ALIGN_RIGHT)
         bs.Add(label, 0, wx.EXPAND | wx.ALL, 10)
         branches = [str(branch) for branch in repo.repo.heads]
         combo = self.__create_combo(branches, bs, repo)
+        self.ref_value_branch_combo = combo
         self._ref_values_repo_sid = combo.GetId()
+        self.reference_value_repo_branch = repo.branch_name
 
     def __create_combo(self, branches: list, bs: wx.BoxSizer, repo: LocalRepo) -> wx.ComboBox:
         combo = wx.ComboBox(self.panel, choices=branches)
@@ -136,6 +179,20 @@ class OsduApp(wx.Frame):
         repo = LocalRepo(git)
         br = repo.repo.heads[branch]
         br.checkout()
+        if cid == self._ref_values_repo_sid:
+            schema_branch = self.schema_repo_branch
+            reference_branch = branch
+        else:
+            schema_branch = branch
+            reference_branch = self.reference_value_repo_branch
+        self.__update_branches(schema_branch, reference_branch)
+
+    def __update_branches(self, schema_branch, reference_branch):
+        if self.ref_value_branch_combo is not None and reference_branch is not None:
+            self.ref_value_branch_combo.ChangeValue(reference_branch)
+        if self.schema_branch_combo is not None and schema_branch is not None:
+            self.schema_branch_combo.ChangeValue(schema_branch)
+        self.paired_repos.set_branch_pair(schema_branch, reference_branch)
 
     def __on_save(self, event):
         with wx.FileDialog(self, "Save the log", wildcard="XYZ files (*.xyz)|*.txt",
@@ -151,20 +208,31 @@ class OsduApp(wx.Frame):
             except IOError:
                 wx.LogError("Cannot open file '{}'.".format(pathname))
 
-    def __ensure_ref_values_repo_defined(self):
+    def __ensure_ref_values_repo_defined(self) -> bool:
         with wx.DirDialog(self, "Select Path to Reference-Values Repository") as fileDialog:
             if fileDialog.ShowModal() == wx.ID_CANCEL:
-                exit(-1)  # the user changed their mind
+                self.Close()  # the user changed their mind
             # Proceed loading the file chosen by the user
             pathname = fileDialog.GetPath()
             if os.path.exists(pathname):
                 try:
-                    LocalRepo(path=pathname)
+                    repo = LocalRepo(path=pathname)
                     os.environ['REFERENCE_VALUES_REPO'] = pathname
+                    Constants.REFERENCE_VALUES_REPO = pathname
+                    readme = os.path.join('Manifests', 'README.md')
+                    sha, time = repo.last_commit(readme)
+                    if sha is not None:
+                        self.paired_repos.set_reference_value_repo(pathname)
+                        return True
+                    msg = 'Error: The path is not a git repository or ' \
+                          'not the reference-value repository\npath: {}'.format(pathname)
                 except git.InvalidGitRepositoryError as err:
-                    exit('Error: The path is not a git repository\n{}'.format(str(err)))
+                    msg = 'Error: The path is not a git repository\n{}'.format(str(err))
             else:
-                exit('Error: Invalid path')
+                msg = 'Error: Invalid path'
+            with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
+                message.ShowModal()
+            return False
 
     def __on_exit(self, event):
         self.Close()
@@ -194,10 +262,14 @@ class OsduApp(wx.Frame):
         MainExampleGenerator(quick=True)
         ErAnalyzer()
 
+    @staticmethod
+    def launch_app():
+        app = wx.App(False)
+        frame = OsduApp()
+        app.SetTopWindow(frame)
+        frame.Show()
+        app.MainLoop()
+
 
 if __name__ == '__main__':
-    app = wx.App(False)
-    frame = OsduApp()
-    app.SetTopWindow(frame)
-    frame.Show()
-    app.MainLoop()
+    OsduApp.launch_app()

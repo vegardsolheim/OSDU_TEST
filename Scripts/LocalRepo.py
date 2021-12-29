@@ -1,4 +1,6 @@
 import os
+import datetime
+from typing import Tuple, Union
 from git import Repo
 
 
@@ -32,3 +34,12 @@ class LocalRepo(object):
         if result.startswith('https://oauth2'):
             result = 'https://{}'.format('@'.join(result.split('@')[1:]))
         return result
+
+    def last_commit(self, path: str) -> Tuple[Union[str, None], Union[datetime.datetime, None]]:
+        try:
+            commits = self.repo.iter_commits(paths=path)
+            for commit in commits:
+                return self.repo.git.rev_parse(commit, short=8), commit.committed_datetime
+        except ValueError:
+            pass
+        return None, None
