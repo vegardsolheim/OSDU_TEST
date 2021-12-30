@@ -16,6 +16,7 @@ from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
 from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 from Scripts.Progress import Progress
+from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 
 
 class ErAnalyzer(object):
@@ -79,6 +80,7 @@ class ErAnalyzer(object):
         Logger.report(report_spelling=False)
 
     def __create_reports(self, entities):
+        Report.ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
         workbook_reader = ReferenceValueManifestReader(self.pub_proposed_priority)
         for entity in entities:
             if not Constants.skip_this(entity):

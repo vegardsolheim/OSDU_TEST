@@ -11,7 +11,6 @@ class EntityTypeToMarkdown(object):
     LT = 'lt'
 
     def __init__(self):
-        print('*****************Initializing EntityTypeToMarkdown')
         self.entity_md = {}
         self.entity_json = {}
         self.__build_dictionaries(self.entity_md, '*.md')
