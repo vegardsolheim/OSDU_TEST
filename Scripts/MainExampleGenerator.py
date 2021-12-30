@@ -16,6 +16,15 @@ from Scripts.AllSchemaProperties import AllSchemaProperties
 from Scripts.Progress import Progress
 
 
+class ExampleGeneratorArguments(object):
+    def __init__(self):
+        self.e = None
+        self.v = None
+        self.q = True
+        self.s = True
+        self.file = False
+
+
 class MainExampleGenerator(object):
     VAL_ERROR = 'Error: {} failed validation.'
     DO_NOT_LOG = [  # these are invented schemas in the worked examples.
@@ -25,28 +34,31 @@ class MainExampleGenerator(object):
                                                   Constants.DATASET_DATA_GROUP_TYPE, Constants.SEPARATOR_UNESCAPED)]
     RECORD_IN_CONTEXT = ''
 
-    def __init__(self, quick=None):
-        parser = argparse.ArgumentParser(
-            description="Given the generated schemas, create example records, or validate records. "
-                        "If neither -v nor -e is specified all worked example records are validated as well.")
-        parser.add_argument('-e', type=str,
-                            help='The entity name to analyze (must match a file name with the same name); '
-                                 'no argument: create examples for all concrete entities in the Generated folder.',
-                            default=None)
-        parser.add_argument('-v', type=str,
-                            help='Validate the given record. The record kind is used to determine the '
-                                 'schema to validate against unless -e defines a schema.',
-                            default=None)
-        parser.add_argument('-s', action='store_true', help='Save self-contained schemas (default false)',
-                            default=False)
-        parser.add_argument('-q', action='store_true', help='Quick, skip reference-value validation (default false)',
-                            default=False)
-        parser.add_argument('-file', action='store_true', help='print file name prior to validation (default false)',
-                            default=False)
+    def __init__(self, in_app=None):
+        if in_app is None:
+            parser = argparse.ArgumentParser(
+                description="Given the generated schemas, create example records, or validate records. "
+                            "If neither -v nor -e is specified all worked example records are validated as well.")
+            parser.add_argument('-e', type=str,
+                                help='The entity name to analyze (must match a file name with the same name); '
+                                     'no argument: create examples for all concrete entities in the Generated folder.',
+                                default=None)
+            parser.add_argument('-v', type=str,
+                                help='Validate the given record. The record kind is used to determine the '
+                                     'schema to validate against unless -e defines a schema.',
+                                default=None)
+            parser.add_argument('-s', action='store_true', help='Save self-contained schemas (default false)',
+                                default=False)
+            parser.add_argument('-q', action='store_true', help='Quick, skip reference-value validation (default false)',
+                                default=False)
+            parser.add_argument('-file', action='store_true', help='print file name prior to validation (default false)',
+                                default=False)
+            arguments = parser.parse_args()
+        elif isinstance(in_app, ExampleGeneratorArguments):
+            arguments = in_app
+        else:
+            arguments = ExampleGeneratorArguments()
         all_entities = []
-        arguments = parser.parse_args()
-        if quick is not None:
-            arguments.q = quick
         self.fragments = {}
         if arguments.v is None and arguments.e is None:
             we = WorkedExamples()

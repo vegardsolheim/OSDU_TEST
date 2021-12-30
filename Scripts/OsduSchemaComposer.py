@@ -27,9 +27,13 @@ class OsduSchemaComposer(object):
     """Scan proposals, transform them to Authoring schemas then compose them to Generated,
     complete OSDU compliant production schema."""
 
-    def __init__(self, arguments=None):
+    @staticmethod
+    def arguments():
         parser = argparse.ArgumentParser(
-            description="Compose a complete OSDU compliant production schema(s).")
+            description="Compose complete OSDU compliant production schema(s).")
+        parser.add_argument('-app', action='store_true',
+                            help='Run the OsduComposer via a User Interface.',
+                            default=False)
         parser.add_argument('-e', type=str,
                             help='The entity name to compose (must match a file name with the same name); '
                                  'no argument: generate all schemas',
@@ -43,8 +47,11 @@ class OsduSchemaComposer(object):
         parser.add_argument('-orphans', action='store_true',
                             help='Report types, which are not referenced by others (potential orphans).',
                             default=False)
+        return parser.parse_args()
+
+    def __init__(self, arguments=None):
         if arguments is None:
-            arguments = parser.parse_args()
+            arguments = self.arguments()
         self.recursion_level = 0
         # create schema properties independent of review state?
         Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION = arguments.speculative

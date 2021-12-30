@@ -5,3 +5,5 @@ parse
 XlsxWriter
 GitPython
 wxPython
+tzlocal
+
