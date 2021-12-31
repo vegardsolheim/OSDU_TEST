@@ -1,0 +1,101 @@
+<a name="TOC"></a> [Schema Usage Guide Table of Contents](../README.md)
+
+[[_TOC_]]
+
+#  Preface
+
+##  Copyright Notice
+
+Copyright © 2022, The Open Group
+
+The Open Group hereby authorizes you to use this document for any purpose, PROVIDED THAT any copy of this document, or
+any part thereof, which you make shall retain all copyright and other proprietary notices contained herein.
+
+This document may contain other proprietary notices and copyright information.
+
+Nothing contained herein shall be construed as conferring by implication, estoppel, or otherwise any license or right
+under any patent or trademark of The Open Group or any third party. Except as expressly provided above, nothing
+contained herein shall be construed as conferring any license or right under any copyright of The Open Group.
+
+Note that any product, process, or technology in this document may be the subject of other intellectual property rights
+reserved by The Open Group, and may not be licensed hereunder.
+
+This document is provided “AS IS” WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. Some jurisdictions
+do not allow the exclusion of implied warranties, so the above exclusion may not apply to you.
+
+Any publication of The Open Group may include technical inaccuracies or typographical errors. Changes may be
+periodically made to these publications; these changes will be incorporated in new editions of these publications. The
+Open Group may make improvements and/or changes in the products and/or the programs described in these publications at
+any time without notice.
+
+Should any viewer of this document respond with information including feedback data, such as questions, comments,
+suggestions, or the like regarding the content of this document, such information shall be deemed to be non-confidential
+and The Open Group shall have no obligation of any kind with respect to such information and shall be free to reproduce,
+use, disclose, and distribute the information to others without limitation. Further, The Open Group shall be free to use
+any ideas, concepts, know-how, or techniques contained in such information for any purpose whatsoever including but not
+limited to developing, manufacturing, and marketing products incorporating such information.
+
+If you did not obtain this copy through The Open Group, it may not be the latest version. For your convenience, the
+latest version of this publication may be downloaded at www.opengroup.org/library.
+
+Published by The Open Group, January 2022. Comments relating to the material contained in this document may be submitted
+to:
+> The Open Group, Apex Plaza, Forbury Road, Reading, Berkshire, RG1 1AX, United Kingdom
+
+or by electronic mail to:
+> ogspecs@opengroup.org
+
+##  The Open Group
+
+The Open Group is a global consortium that enables the achievement of business objectives through technology standards.
+Our diverse membership of more than 700 organizations includes customers, systems and solutions suppliers, tools
+vendors, integrators, academics, and consultants across multiple industries.
+
+The mission of The Open Group is to drive the creation of Boundaryless Information Flow™ achieved by:
+
+* Working with customers to capture, understand, and address current and emerging requirements, establish policies, and
+  share best practices
+* Working with suppliers, consortia, and standards bodies to develop consensus and facilitate interoperability, to
+  evolve and integrate specifications and open source technologies
+* Offering a comprehensive set of services to enhance the operational efficiency of consortia
+* Developing and operating the industry’s premier certification service and encouraging procurement of certified
+  products
+
+Further information on The Open Group is available at www.opengroup.org.
+
+The Open Group publishes a wide range of technical documentation, most of which is focused on development of Standards
+and Guides, but which also includes white papers, technical studies, certification and testing documentation, and
+business titles. Full details and a catalog are available at www.opengroup.org/library.
+
+##  This Document
+
+This document is The Open Group Guide to OSDU schema usage. It has been developed and approved by The Open Group.
+
+This guide is intended to clarify certain complexities within the OSDU data definition framework. It will help data
+modelers, data loaders, and application developers to understand the intention behind some of the schema design choices
+and avoid misusing the schema.
+
+##  Trademarks
+
+ArchiMate®, DirecNet®, Making Standards Work®, Open O® logo, Open O and Check® Certification logo, OpenPegasus®,
+Platform 3.0®, The Open Group®, TOGAF®, UNIX®, UNIXWARE®, and the Open Brand X® logo are registered trademarks and Agile
+Architecture Framework™, Boundaryless Information Flow™, Build with Integrity Buy with Confidence™, Dependability
+Through Assuredness™, Digital Practitioner Body of Knowledge™, DPBoK™, EMMM™, FACE™, the FACE™ logo, FBP™, FHIM Profile
+Builder™, the FHIM logo, IT4IT™, the IT4IT™ logo, O-AAF™, O-DEF™, O-HERA™, O-PAS™, Open FAIR™, Open Platform 3.0™, Open
+Process Automation™, Open Subsurface Data Universe™, Open Trusted Technology Provider™, O-SDU™, OSDU™, Sensor
+Integration Simplified™, SOSA™, and the SOSA™ logo are trademarks of The Open Group. Microsoft® is a registered
+trademark of Microsoft Corporation in the United States and/or other countries.
+
+All other brands, company, and product names are used for identification purposes only and may be trademarks that are
+the sole property of their respective owners.
+
+---
+
+## Links
+
+1. Return to the [Beginning of the Chapter](#TOC)
+2. Next Chapter: [1 Introduction](01-Introduction.md)
+3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
+
+---
