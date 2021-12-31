@@ -67,8 +67,10 @@ class OsduApp(wx.Frame):
         self.ref_value_branch_combo = None
         self.community = None
         self.paired_repos = PairedRepos()
-        os.environ['COMMUNITY_SCHEMA_REPO'] = self.paired_repos.get_community_mirror()
-        wx.Frame.__init__(self, None, wx.ID_ANY, "OSDU Schema Generation", size=(700, 500))
+        community_repo = self.paired_repos.get_community_mirror()
+        if community_repo is not None:
+            os.environ['COMMUNITY_SCHEMA_REPO'] = community_repo
+        wx.Frame.__init__(self, None, title="OSDU Schema Generation")
         self.SetMinSize(wx.Size(600, 500))
         self._schema_repo_sid = None
         self._ref_values_repo_sid = None
@@ -171,13 +173,12 @@ class OsduApp(wx.Frame):
         btn.Bind(wx.EVT_BUTTON, self.__on_community_select)
         bs.Add(btn, 0, wx.EXPAND | wx.ALL, 10)
         self.community = wx.TextCtrl(self.panel, value=str(self.paired_repos.get_community_mirror()),
-                                     style=wx.SUNKEN_BORDER | wx.HSCROLL | wx.TE_READONLY | wx.TE_NO_VSCROLL,
-                                     size=(1, 1))
+                                     style=wx.SUNKEN_BORDER | wx.TE_READONLY | wx.TE_NO_VSCROLL)
         bs.Add(self.community, 1, wx.EXPAND | wx.ALL, 5)
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
 
     def __create_combo(self, branches: list, bs: wx.BoxSizer, repo: LocalRepo) -> wx.ComboBox:
-        combo = wx.ComboBox(self.panel, choices=branches, style=wx.CB_READONLY)
+        combo = wx.ComboBox(self.panel, choices=branches)
         combo.ChangeValue(repo.branch_name)
         bs.Add(combo, 1, wx.EXPAND | wx.ALL, 5)
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
@@ -322,6 +323,8 @@ class OsduApp(wx.Frame):
         frame = OsduApp()
         app.SetTopWindow(frame)
         frame.Show()
+        frame.Update()
+        frame.Refresh()
         app.MainLoop()
 
 
