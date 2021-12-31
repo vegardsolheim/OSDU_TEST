@@ -1,13 +1,13 @@
-<a name="TOC"></a> [Previous Chapter](04-FrameOfReference.md)
+<a name="TOC"></a> Previous Chapter: [4 Frame of Reference](04-FrameOfReference.md)
 
 [[_TOC_]]
 
-# 5   Provenance
+# 5 Provenance
 
 The OSDU schema supplies several ways to track the provenance of a resource. Each amplifies a different aspect of an
 information object’s history and genesis.
 
-## 5.1  LegalTags
+## 5.1 LegalTags
 
 While `LegalTags` is primarily used to support compliance and entitlements, it also describes some aspects of provenance
 related to the entities that originated a data object. Here are some of the properties used in compliance that also
@@ -38,7 +38,7 @@ section ['What are Derivatives'](https://community.opengroup.org/osdu/platform/s
 Data records, which are not derivatives, carry an empty `ancestry.parents[]` array and require a non-empty, properly
 defined `legal.legaltags[]` array of legal tags.
 
-## 5.3  Lineage Assertion
+## 5.3 Lineage Assertion
 
 Work products and work product components can be asserted from other objects, from which they have been digitally
 derived, either directly, indirectly or by reference. This is always a backward reference. For example, a Well Log might
@@ -94,7 +94,7 @@ The fragment is taken from [AbstractWorkProductComponent](../../E-R/abstract/Abs
 
 </details>
 
-## 5.4  Activity
+## 5.4 Activity
 
 The Activity Model plays a key role in explaining how a resource came to be with unlimited levels of detail. While
 Lineage Assertion covers the basic topology of the information resources, it does not describe the details of how the
@@ -134,7 +134,7 @@ delivers [WorkedExamples](../../Examples/WorkedExamples/Activity/README.md)
 , which show simple examples. The [Activity](../../E-R/work-product-component/Activity.1.0.0.md)
 documentation may lead to more worked examples in different domains.
 
-## 5.5  System Properties
+## 5.5 System Properties
 
 The root-level properties that all information resources possess describe some essential provenance characteristics at a
 high level:
@@ -143,7 +143,7 @@ high level:
 - `modifyUser` – names the entity that updated the data object
 - `createTime` – shows when the data object first entered the system
 - `modifyTime` – shows when the data object was updated
-- `ancestry` - see [section 5.2 Ancestry ](#52-ancestry) for details.
+- `ancestry` - see [5.2 Ancestry](#52-ancestry) for details.
 
 However, rather than ancestry in the sense of derivation, this property shows the parentage for the purpose of cascading
 entitlement decisions. It may give a different perspective on provenance. Ideally, Lineage Assertions should be fully
@@ -152,7 +152,7 @@ be limited to relationships where legal claims apply; for example, a set of seis
 a licensed volume with a restrictive license agreement may all use `ancestry.parents` to point back at the original
 licensed volume, regardless of what intermediate products exist within the set.
 
-## 5.6  Work Product Component Properties
+## 5.6 Work Product Component Properties
 
 All work product components share a set of universal properties, several of which explain provenance. In addition to
 Lineage Assertion, described above, there are some useful properties of data genesis:
@@ -166,7 +166,7 @@ Lineage Assertion, described above, there are some useful properties of data gen
 - `data.BusinessActivities` – although not getting down to the level of applications or processes which generated the
   data, this property is useful for describing the high-level business context of the origin and treatment of the data
 
-## 5.7  Business Object Properties
+## 5.7 Business Object Properties
 
 Various properties are used in specific cases to convey additional provenance information. There is not a systematic
 approach, so some ambiguity and gaps may arise. Here are some examples:
@@ -187,8 +187,8 @@ approach, so some ambiguity and gaps may arise. Here are some examples:
 
 ## Links
 
-1. [Return to the top of the page](#TOC)
-2. [Next Chapter](06-LifecycleProperties.md)
-3. [Back to Schema Usage Guide Contents](../README.md)
+1. Return to the [Beginning of the Chapter](#TOC)
+2. Next Chapter: [6 Common Properties](06-LifecycleProperties.md)
+3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
 
 ---

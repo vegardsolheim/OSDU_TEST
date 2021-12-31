@@ -1,13 +1,13 @@
-<a name="TOC"></a> [Previous Chapter](08-GeographicEntities.md)
+<a name="TOC"></a> Previous Chapter: [8 Geographic Entities](08-GeographicEntities.md)
 
 [[_TOC_]]
 
-# 9   Seismic Projects and Related Data
+# 9 Seismic Projects and Related Data
 
 Just as Wells and Wellbores are kinds of facilities, the seismic domain has activities that are kinds of projects. This
 chapter describes the meaning of “project” and how it is used for seismic data.
 
-## 9.1  Abstract Project
+## 9.1 Abstract Project
 
 It is assumed that the reader is already familiar with the abstraction method used for OSDU schema. The concept of
 “project” is an abstraction that serves the purpose of a virtual entity. It defines a business activity that involves
@@ -18,7 +18,7 @@ At the time of writing, the concept of “Activity” is undergoing review and w
 Projects are master data. They describe specific business activities. Digital products (work product components) are
 related to them, usually as the outcome of the activity, and typically by observation or processing.
 
-## 9.2  Seismic Acquisition Survey
+## 9.2 Seismic Acquisition Survey
 
 The Seismic Acquisition Survey is the activity of fielding personnel and material to record seismic data; that is, to
 observe the elastic response of the earth. The outcome is field seismic data plus a number of ancillary products that
@@ -29,7 +29,7 @@ acquisition footprint. Although 2D acquisition has not yet been defined, the int
 2D encompasses all the lines in a single program; that is, the single deployment by an operator to record one area of
 investigation with a consistent set of personnel and parameters.
 
-## 9.3  Seismic Processing Project
+## 9.3 Seismic Processing Project
 
 The Seismic Processing project is the activity of assembling a team of data processors to carry a discrete set of
 seismic data through a set of workflows with some business objective in mind. The chief outcome is a number of trace
@@ -38,7 +38,7 @@ nodes, during which geometrics appear. We call those bin grids in 3D and line ge
 referred to as Common Depth Points (CDPs), Common Midpoints (CMPs), or Common Reflection Points (CRPs). More than one
 Acquisition project may be involved in a single Processing project.
 
-## 9.4  Seismic Interpretation Sets
+## 9.4 Seismic Interpretation Sets
 
 The Seismic 2D Interpretation Set and Seismic 3D Interpretation Set stretch the business activity meaning of a
 project. They are loosely associated with the activity of assembling a team of interpreters to analyze a set of seismic
@@ -53,7 +53,7 @@ in interpretation applications. It should not be confused with usage in the tech
 *survey* refers to the field experiment (i.e., Acquisition project). An Interpretation Set has nothing to do with
 acquisition.
 
-## 9.5  Seismic Project Relationships
+## 9.5 Seismic Project Relationships
 
 The previous discussion hints at some relationships which are more clearly shown in an Entity Relationship diagram; see
 Figure 1.
@@ -104,7 +104,7 @@ project using Lineage Assertion.
 
 ![Figure2NotionalLine.png](Illustrations/09/Figure2NotionalLine.png)
 
-## 9.6  Seismic Project Locations and Related Objects
+## 9.6 Seismic Project Locations and Related Objects
 
 There are a number of ways to express the geographic location of seismic objects. Note that for each of the 3D seismic
 outlines, there are several ways to represent it; for example, using this informal nomenclature:
@@ -120,7 +120,7 @@ This is, for instance, the box defining the minimum and maximum inline and cross
 
 - The “perimeter” is a polygon that outlines the object with more or less precision as dictated by the business
 
-### 9.6.1  Acquisition Footprint
+### 9.6.1 Acquisition Footprint
 
 Since seismic acquisition has not been fully modeled it is important to recognize there is more to come. Specifically,
 navigation information, which is contained in a file and will deserve its own work product component, may have a
@@ -152,8 +152,8 @@ bin-by-bin coordinate information should be in the work product component’s fi
 
 ## Links
 
-1. [Return to the top of the page](#TOC)
-2. [Next Chapter](10-Proposals.md)
-3. [Back to Schema Usage Guide Contents](../README.md)
+1. Return to the [Beginning of the Chapter](#TOC)
+2. Next Chapter: [10 Proposals](10-Proposals.md)
+3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
 
 ---

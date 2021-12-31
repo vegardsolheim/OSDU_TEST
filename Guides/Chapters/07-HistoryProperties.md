@@ -1,14 +1,14 @@
-<a name="TOC"></a> [Previous Chapter](06-LifecycleProperties.md)
+<a name="TOC"></a> Previous Chapter: [6 Common Properties](06-LifecycleProperties.md)
 
 [[_TOC_]]
 
-# 7   History Properties
+# 7 History Properties
 
 A recurring pattern in OSDU schema is an array of names with bounding dates. A good example is `NameAlias`. All
 reference data types have this property structure, which provides synonyms. More than just alternative names, it also
 provides Effective and Termination `DateTimes` so the names can be localized to a time when they were in use.
 
-## 7.1  Use of Effective and Termination DateTimes
+## 7.1 Use of Effective and Termination DateTimes
 
 To ensure a consistent interpretation, there are rules about how to use the Effective and Termination `DateTimes`.
 
@@ -64,7 +64,7 @@ intention:
 - Instance events with unknown `DateTimes` may set both `DateTimes` to “UNKNOWN”
 - `EffectiveDateTime` is always coincident with or earlier than y
 
-## 7.2  Special Cases
+## 7.2 Special Cases
 
 Two special history properties have been added to `AbstractFacility` to cover cases when dates may not be known:
 
@@ -84,8 +84,8 @@ the array chronologically. For consistency and to provide convenience for applic
 
 ## Links
 
-1. [Return to the top of the page](#TOC)
-2. [Next Chapter](08-GeographicEntities.md)
-3. [Back to Schema Usage Guide Contents](../README.md)
+1. Return to the [Beginning of the Chapter](#TOC)
+2. Next Chapter: [8 Geographic Entities](08-GeographicEntities.md)
+3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
 
 ---

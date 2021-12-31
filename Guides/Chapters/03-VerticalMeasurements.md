@@ -1,8 +1,8 @@
-<a name="TOC"></a> [Previous Chapter](02-GroupType.md)
+<a name="TOC"></a> Previous Chapter: [2 Group Type](02-GroupType.md)
 
 [[_TOC_]]
 
-# 3     Vertical Measurements
+# 3 Vertical Measurements
 
 Facility entities have a generalized structure for capturing the vertical location of points of interest in the
 facility. This usually applies to Wellbore facilities and where in the hole the point occurs, though it may apply to
@@ -10,7 +10,7 @@ other facilities such as where ground level is relative to a well head, or where
 This generic style is a shift from many systems, which capture each reference point as a separate, explicit entry. The
 benefit of this style is that it is fully extensible and is easy for related objects to reference.
 
-## 3.1   Vertical Measurement Schema
+## 3.1 Vertical Measurement Schema
 
 For clarity, the schema fragment shown here resolves all the “abstract” references as they are manifested in the
 Wellbore entity, and omits unrelated properties. The actual vertical measurements structure begins with
@@ -169,9 +169,9 @@ The full documentation and access to schemas see [Wellbore](../../E-R/master-dat
 
 </details>
 
-## 3.2   Vertical Measurement Design
+## 3.2 Vertical Measurement Design
 
-### 3.2.1  Definition
+### 3.2.1 Definition
 
 A vertical measurement is a location in a facility as measured up or down. X/Y locations are handled through other
 structures. Elevations may sometimes be used in those other structures, so vertical measurement is intended to be used
@@ -181,7 +181,7 @@ distance measurements, or it may indicate the location of a special event, such 
 not meant to show where subsurface geologic interfaces occur, since that is the purpose of the wellbore marker. It is
 also not meant to describe the detailed wellbore schematic, as that is a special class to be developed.
 
-### 3.2.2  Structure
+### 3.2.2 Structure
 
 A vertical measurement is a member of an array of vertical measurements associated with a facility such as a wellbore.
 Each measurement consists of properties which describe the context and content of the measurement: its position in the
@@ -222,9 +222,9 @@ mudline, which is an Elevation. The True Vertical Depth is a positive number, an
 The sense of direction is explained in the definition of `VerticalMeasurement`. Both are most likely referenced to the
 Mean Sea Level (MSL) through the `VerticalCRSID`.
 
-## 3.3  Vertical Measurement Usage
+## 3.3 Vertical Measurement Usage
 
-### 3.3.1   Within a Wellbore
+### 3.3.1 Within a Wellbore
 
 As a master data entity, Wellbore information will be modified over time as additional operations are carried out.
 Hence, the vertical measurement array will grow over time when new points are established. Initially, it would be
@@ -246,7 +246,7 @@ Wellbore’s array of vertical measurements, which is the most likely reference 
 depth data in objects related to the Wellbore has no vertical measurement reference, such as the Top or Bottom-Measured
 Depth in a WellLog, this one could be used.
 
-### 3.3.2   Within a Well
+### 3.3.2 Within a Well
 
 The Well case is not much different from the Wellbore. Since the Well has more to do with the surface location, the
 points contained here should be ones that are more static during the life of the Well and more associated with the
@@ -258,7 +258,7 @@ about using this value for Wellbore objects when the Wellbore’s default is nul
 the `DefaultVerticalCRSID`, it provides a default datum where elevation information does not have an explicit datum in
 either the Well or its Wellbores.
 
-### 3.3.3   From Another Entity
+### 3.3.3 From Another Entity
 
 When other entities refer to points in a wellbore, they should use the vertical measurement list by reference and not
 re-create their own datum points. This ensures integrity in the vertical measurement.
@@ -269,7 +269,7 @@ Wellbore’s `VerticalMeasurements` array to which the marker-measured depths ar
 need to specify the datum elevation and its geodetic reference in all the marker sets that make use of it. The identity
 of the single entry in the Wellbore’s array is sufficient to locate all the measured depths in the marker set.
 
-### 3.3.4   JSON Example
+### 3.3.4 JSON Example
 
 Here is a scenario with an example following.
 
@@ -370,7 +370,7 @@ be [found here](../../Examples/WorkedExamples/WellboreMarkerSet.1.1.0/README.md)
 In this case the consumer of the WellboreMarkerSet has to look up the definition of the parent Wellbore's
 </details>
 
-### 3.3.5   From Another Entity and With Local Offsets
+### 3.3.5 From Another Entity and With Local Offsets
 
 While it is preferred to point directly at a datum point in the Wellbore array, there may be circumstances where a work
 product component has a private datum. In this case, the datum should be an offset from an existing point in the
@@ -424,6 +424,6 @@ The same wellbore marker at 12110 ft from Original-GL would then appear at 12115
 
 ## Links
 
-1. [Return to the top of the page](#TOC)
-2. [Next Chapter](04-FrameOfReference.md)
-3. [Back to Schema Usage Guide Contents](../README.md)
+1. Return to the [Beginning of the Chapter](#TOC)
+2. Next Chapter: [4 Frame of Reference](04-FrameOfReference.md)
+3. Browse to the [Schema Usage Guide Table of Contents](../README.md)

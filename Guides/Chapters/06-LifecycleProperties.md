@@ -1,8 +1,8 @@
-<a name="TOC"></a> [Previous Chapter](05-Provenance.md)
+<a name="TOC"></a> Previous Chapter: [5 Provenance](05-Provenance.md)
 
 [[_TOC_]]
 
-# 6   Common Properties
+# 6 Common Properties
 
 This section describes the properties in [AbstractCommonResources](../../E-R/abstract/AbstractCommonResources.1.0.0.md),
 which are included by all storable entities.
@@ -15,7 +15,7 @@ of them.
 Note: This discussion has not been validated by actual system behavior or final architectural design. How the platform
 code sets and uses these properties may differ from what is stated below.
 
-## 6.1  ResourceCurationStatus
+## 6.1 ResourceCurationStatus
 
 The `data.ResourceCurationStatus` property allows a resource to pass through a curation process during ingestion so that
 it can be “worked on”. It currently has states of Created, Curating, and Curated. When in the Curating state, it is on
@@ -28,7 +28,7 @@ which is in conflict with the use of `resourceCurationStatus`, as stated above. 
 state where it may be updated before completing the ingestion process. These properties need to be reconciled and
 checked against the behavior of the platform to see if either or both are actually used and what to settle on.
 
-## 6.2  ResourceLifecycleStatus
+## 6.2 ResourceLifecycleStatus
 
 The `data.ResourceLifecycleStatus` property describes where in the ingestion process a resource lies. It currently has
 states of Loading, Received, Accepted, and Rescinded. When it is Accepted, it is available for consumption. Resources
@@ -39,7 +39,7 @@ indexing. The `isDiscoverable` property has been modeled only for group types of
 components. In the future, new properties can be added to better describe the full resource lifecycle status, cover all
 group types, and handle discoverability of metadata **versus** underlying files.
 
-## 6.3  ExistenceKind
+## 6.3 ExistenceKind
 
 The `data.ExistenceKind` property explains the status of the resource in the business context, rather than the data
 platform view of the two preceding properties. Values have not been finalized, but they will likely be similar to
@@ -47,7 +47,7 @@ Proposed, Planned, Active (or Actual), Inactive, and Marked for Disposal. A reso
 how “real” and usable the data is. Changes may be expected before final release, both in the value list and also in how
 the property may apply differently to master data and work product components.
 
-## 6.4  Domain Object Lifecycle Status
+## 6.4 Domain Object Lifecycle Status
 
 Some objects may have lifecycles specific to their role in the business. This lifecycle is more appropriate to master
 data as it generally reflects the real-world disposition of a physical entity. A good example is
@@ -82,8 +82,8 @@ an [`osdu:wks:reference-data--TechnicalAssuranceType:1.0.0`](../../E-R/reference
 
 ## Links
 
-1. [Return to the top of the page](#TOC)
-2. [Next Chapter](07-HistoryProperties.md)
-3. [Back to Schema Usage Guide Contents](../README.md)
+1. Return to the [Beginning of the Chapter](#TOC)
+2. Next Chapter: [7 History Properties](07-HistoryProperties.md)
+3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
 
 ---

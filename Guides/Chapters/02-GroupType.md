@@ -1,8 +1,8 @@
-<a name="TOC"></a> [Previous Chapter](01-Introduction.md)
+<a name="TOC"></a> Previous Chapter: [1 Introduction](01-Introduction.md)
 
 [[_TOC_]]
 
-# 2     Group Type
+# 2 Group Type
 
 All OSDU entities must be classified by a single group type. Group type is a classification that helps to organize the
 entities, and it affects some system behaviors. This chapter provides guidance on how to distinguish the main types,
@@ -17,7 +17,7 @@ informally into three classes:
 - Contextual metadata: information about how the file is used or abides in the digital environment
 - File information: information about the computer characteristics of the file
 
-## 2.1  Master Data
+## 2.1 Master Data
 
 When applied to OSDU group types, the term “master” must not be confused with conventional uses of the term in the
 industry. It is not the same as mastering or golden or other such meanings. Here, an entity of the group type “master
@@ -46,7 +46,7 @@ some characteristics:
   This means that the object is versioned while its identity remains the same.
 
 - The objects tend to be physical (e.g., wellbore, oil field) or business activities (e.g., seismic acquisition); refer
-  to Section 4.3.2 of the *OSDU Technical Standard* (see [Section 1.4](01-Introduction.md#14-available-resources)) for a
+  to Section 4.3.2 of the *OSDU Technical Standard* (see [1.4 Available Resources](01-Introduction.md#14-available-resources)) for a
   list of current entities
 
 ## 2.2 Reference Data
@@ -59,7 +59,7 @@ exist outside a company’s business processes. They have the following characte
 - The catalog of objects grows very slowly
 - They are often “type” concepts
 - Their names and identities are often dictated by entities outside the company, such as standards organizations
-- Refer to Section 4.3.2 of the *OSDU Technical Standard* (see [Section 1.4](01-Introduction.md#14-available-resources))
+- Refer to Section 4.3.2 of the *OSDU Technical Standard* (see [1.4 Available Resources](01-Introduction.md#14-available-resources))
   for a list of current entities; for example, AgreementType, DocumentType, ExistenceKind, FeatureType, LogType,
   MarkerType, ProjectRole, VelocityAnalysisMethod, and UnitOfMeasure
 
@@ -120,7 +120,7 @@ more separate files. These are some characteristics of work product components:
   supplied prior to ingestion under certain circumstances when an existing work product component needs to be updated.
   This creates a new record with the same identifier but a new version number. Referencing objects may include the
   version number to access a particular record or omit it to access the current record. For more details, refer to *OSDU
-  Data Object Identifiers*; see [Section 1.4](01-Introduction.md#14-available-resources).
+  Data Object Identifiers*; see [1.4 Available Resources](01-Introduction.md#14-available-resources).
 
 - Along with the file entity, work product components are immutable in the sense that if any of the business content is
   changed they become a new work product component, with a new identity
@@ -149,7 +149,7 @@ more separate files. These are some characteristics of work product components:
   work product component to be created with a new identity. Of course, since all records are immutable, a new version of
   the work product component record is created with the original identity.
 
-## 2.5  Work Product
+## 2.5 Work Product
 
 A work product is a set of work product components brought together to the data platform for ingestion. This set may
 comprise different entity types and with different genesis. What ties them together is only that they have been
@@ -271,7 +271,7 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 </details>
 
-## Referenced Documents TODO
+## 2.7 Referenced Documents TODO
 
 The following documents are referenced in this Guide.
 (Please note that the links below are good at the time of writing but cannot be guaranteed for the future.)
@@ -285,6 +285,6 @@ The following documents are referenced in this Guide.
 
 ## Links
 
-1. [Return to the top of the page](#TOC)
-2. [Next Chapter](03-VerticalMeasurements.md)
-3. [Back to Schema Usage Guide Contents](../README.md)
+1. Return to the [Beginning of the Chapter](#TOC)
+2. Next Chapter: [3 Vertical Measurements](03-VerticalMeasurements.md)
+3. Browse to the [Schema Usage Guide Table of Contents](../README.md)

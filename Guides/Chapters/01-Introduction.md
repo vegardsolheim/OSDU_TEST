@@ -1,21 +1,21 @@
-<a name="TOC"></a>
+<a name="TOC"></a> Previous Chapter: [ Preface](00-Preface.md)
 
 ![TitleImage.png](Illustrations/01/TitleImage.png)
 
 [[_TOC_]]
 
-# 1   Introduction
+# 1 Introduction
 
 ---
 
-## 1.1   Objective
+## 1.1 Objective
 
 This document explains some of the finer points about the design of the schema and data definitions of the OSDU™ Data
 Platform. It is always possible to use a data model in ways other than the modelers intended. In a system with a goal of
 interoperability, such variance can break the operation of the system. A clear understanding of intentions, as provided
 in this document, will help prevent such breakage.
 
-## 1.2   Audience
+## 1.2 Audience
 
 This document is intended for any users in a position to manipulate the design or content of data schema. This includes:
 
@@ -24,9 +24,9 @@ This document is intended for any users in a position to manipulate the design o
 - Application developers who write applications which consume data and need to predict how data will be delivered
 
 It is assumed that the reader is familiar with JSON Schema syntax. Draft-071 is the version currently in use for OSDU
-schema; see [Section 1.4](#14-available-resources).
+schema; see [1.4 Available Resources](#14-available-resources).
 
-## 1.3   Overview
+## 1.3 Overview
 
 The OSDU data schema defines the shape of information that is stored in the OSDU Data Platform, aside from data files.
 Due to the nature of the NoSQL cloud design of the platform, certain design choices were made in constructing the schema
@@ -43,7 +43,7 @@ should help to inform users of the platform of those who can provide that protec
 - Properties which record a history of values
 - How to use Frames of Reference (FoRs)
 
-## 1.4   Available Resources
+## 1.4 Available Resources
 
 For further information and resources, refer to:
 https://community.opengroup.org/osdu/data/data-definitions/-/tree/master.
@@ -52,6 +52,6 @@ https://community.opengroup.org/osdu/data/data-definitions/-/tree/master.
 
 ## Links
 
-1. [Return to the top of the page](#TOC)
-2. [Next Chapter](02-GroupType.md)
-3. [Back to Schema Usage Guide Contents](../README.md)
+1. Return to the [Beginning of the Chapter](#TOC)
+2. Next Chapter: [2 Group Type](02-GroupType.md)
+3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
