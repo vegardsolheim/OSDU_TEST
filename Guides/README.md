@@ -88,11 +88,11 @@
     * [10.3.2 WellPlanningWellbore Side-Car Example](Chapters/10-Proposals.md#1032-wellplanningwellbore-side-car-example)
   * [10.4 Master Data](Chapters/10-Proposals.md#104-master-data)
   * [10.5 Work Product Component](Chapters/10-Proposals.md#105-work-product-component)
-    * [10.5.1 work-product-component/Activity TODO](Chapters/10-Proposals.md#1051-work-product-component/activity-todo)
+    * [10.5.1 work-product-component/Activity TODO](Chapters/10-Proposals.md#1051-work-product-componentactivity-todo)
   * [10.6 Reference Data](Chapters/10-Proposals.md#106-reference-data)
   * [10.7 Dataset](Chapters/10-Proposals.md#107-dataset)
-    * [10.7.1 dataset/File](Chapters/10-Proposals.md#1071-dataset/file)
-    * [10.7.2 dataset/FileCollection](Chapters/10-Proposals.md#1072-dataset/filecollection)
+    * [10.7.1 dataset/File](Chapters/10-Proposals.md#1071-datasetfile)
+    * [10.7.2 dataset/FileCollection](Chapters/10-Proposals.md#1072-datasetfilecollection)
 
 # Appendix
 

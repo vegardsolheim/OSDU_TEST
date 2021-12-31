@@ -62,10 +62,10 @@ provides examples of how the schema is used with excerpts from sample record JSO
 The `x-osdu-frame-of-reference` tags are added to the property definitions. The tag values describe the meta-context;
 i.e., to which context the property is sensitive. The following contexts are described:
 
-- [Unit of Measure](#4211-unit-of-measure)
-- [Coordinate Reference System (CRS)](#4212-coordinate-reference-system-crs)
-- [DateTime](#4213-datetime)
-- [Azimuth Reference](#4214-azimuth-reference)
+- [4.2.1.1 Unit of Measure](#4211-unit-of-measure)
+- [4.2.1.2 Coordinate Reference System (CRS)](#4212-coordinate-reference-system-crs)
+- [4.2.1.3 DateTime](#4213-datetime)
+- [4.2.1.4 Azimuth Reference](#4214-azimuth-reference)
 
 #### 4.2.1.1 Unit of Measure
 

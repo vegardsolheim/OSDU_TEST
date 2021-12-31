@@ -194,7 +194,7 @@ class UsageGuide(object):
                 title = UsageGuide.__clean_decorators(title)
                 ch_count = UsageGuide.__increment(level, level_count)
                 anchor = title
-                for decorator in ['(', ')', '{', '}', '[', ')']:
+                for decorator in ['(', ')', '{', '}', '[', ')', '/']:
                     anchor = anchor.replace(decorator, '')
                 parts = [t.lower() for t in anchor.split()]
                 anchor = '{}-{}'.format(ch_count.replace('.', ''), '-'.join(parts))
