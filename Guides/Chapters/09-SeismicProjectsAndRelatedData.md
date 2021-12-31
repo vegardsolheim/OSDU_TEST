@@ -18,14 +18,14 @@ At the time of writing, the concept of “Activity” is undergoing review and w
 Projects are master data. They describe specific business activities. Digital products (work product components) are
 related to them, usually as the outcome of the activity, and typically by observation or processing.
 
-## 9.2  Seismic Acquisition Project
+## 9.2  Seismic Acquisition Survey
 
-The Seismic Acquisition project is the activity of fielding personnel and material to record seismic data; that is, to
+The Seismic Acquisition Survey is the activity of fielding personnel and material to record seismic data; that is, to
 observe the elastic response of the earth. The outcome is field seismic data plus a number of ancillary products that
 provide context to the seismic data, such as navigation files and observer logs. Navigation files, it should be noted,
 describe the layout of the surface equipment (energy sources, receivers, and their relationships) not subsurface
 processing coordinates. Similarly, the spatial area that all projects have will then refer to the bounding area of the
-acquisition footprint. Although 2D acquisition has not yet been defined, the intent is that the Acquisition project for
+acquisition footprint. Although 2D acquisition has not yet been defined, the intent is that the Acquisition survey for
 2D encompasses all the lines in a single program; that is, the single deployment by an operator to record one area of
 investigation with a consistent set of personnel and parameters.
 
@@ -38,19 +38,19 @@ nodes, during which geometrics appear. We call those bin grids in 3D and line ge
 referred to as Common Depth Points (CDPs), Common Midpoints (CMPs), or Common Reflection Points (CRPs). More than one
 Acquisition project may be involved in a single Processing project.
 
-## 9.4  Seismic Interpretation Survey
+## 9.4  Seismic Interpretation Sets
 
-The Seismic 2D Interpretation Survey and Seismic 3D Interpretation Survey stretch the business activity meaning of a
+The Seismic 2D Interpretation Set and Seismic 3D Interpretation Set stretch the business activity meaning of a
 project. They are loosely associated with the activity of assembling a team of interpreters to analyze a set of seismic
 trace datasets. It is a loose association because an additional constraint is placed on this definition to restrict the
 set of datasets to those that have been culled to yield a uniform set. This satisfies the needs of interpretation
 systems to be able to hang interpretations on the binning geometry rather than on the trace datasets. In the case of 3D,
-the Interpretation Survey can only have one bin grid. In the case of 2D, it can only have one geometry line per line.
-The Interpretation Survey is distinguished from a typical interpretation project because a typical interpretation
+the Interpretation Set can only have one bin grid. In the case of 2D, it can only have one geometry line per line.
+The Interpretation Set is distinguished from a typical interpretation project because a typical interpretation
 project is merely a collection of datasets that are used together for interpretation. The term “Application project” is
-preferred here. The term “survey” is being used to differentiate it from Application project and reflects standard usage
-in interpretation applications. It should not be confused with usage in the technical geophysics community where *
-survey* refers to the field experiment (i.e., Acquisition project). An Interpretation Survey has nothing to do with
+preferred here. The term “set” is being used to differentiate it from Application project and reflects standard usage
+in interpretation applications. It should not be confused with usage in the technical geophysics community where 
+*survey* refers to the field experiment (i.e., Acquisition project). An Interpretation Set has nothing to do with
 acquisition.
 
 ## 9.5  Seismic Project Relationships
@@ -70,13 +70,13 @@ Figure 1.
 Typically, any trace dataset should be related to its chief Acquisition project and to its generating Processing project
 using the explicit properties. This holds for any trace data, whether field, pre-stack, or stacked.
 
-- A trace dataset can belong to many Interpretation Surveys, but there is one preferred that is the “go to” set in an
+- A trace dataset can belong to many Interpretation Sets, but there is one preferred that is the “go to” set in an
   area
 - Although one volume may be selected for a 3D interpretation, the main relationship for interpretations such as Seismic
-  Horizon is through the Interpretation Survey
+  Horizon is through the Interpretation Set
 
 This relationship defines the binning geometry to which the picks are tied. An interpretation is located with
-inline/crossline, or CDP/line name. The relationship to geometry through the Interpretation Survey is how the picks can
+inline/crossline, or CDP/line name. The relationship to geometry through the Interpretation Set is how the picks can
 be located in the map space. This allows any trace dataset to be used for a pick as long as it maps to the geometry.
 
 - The Notional Seismic Line is not an acquisition line; it is just an optional bundling concept that allows a set of
@@ -87,7 +87,7 @@ This is more useful as a data management concept, such as for cleaning up many d
 explains this further. Each orange and gray segment denotes a separate line geometry. These may have come from different
 suppliers or different national entities, but may refer to the same acquisition event or have some other commonality. It
 would be possible to identify them all as belonging to the same line concept. Some of the geometries may be deemed to be
-more “correct” and identified as preferred by association with a preferred Interpretation Survey.
+more “correct” and identified as preferred by association with a preferred Interpretation Set.
 
 - VelocityModeling does not appear in the diagram as it does not have any explicit relationships to the objects
   represented
