@@ -271,7 +271,7 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 </details>
 
-# Referenced Documents
+## Referenced Documents TODO
 
 The following documents are referenced in this Guide.
 (Please note that the links below are good at the time of writing but cannot be guaranteed for the future.)
