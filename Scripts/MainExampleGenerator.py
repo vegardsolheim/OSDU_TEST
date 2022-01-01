@@ -9,6 +9,7 @@ from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.SelfContainedSchema import SelfContainedSchema
 from Scripts.WorkedExamples import WorkedExamples
+from Scripts.ReferenceValueExamples import ReferenceValueExamples
 from Scripts.ExampleGenerator import ExampleGenerator
 from Scripts.ExampleValidator import ExampleValidator
 from Scripts.Logger import Logger
@@ -58,14 +59,15 @@ class MainExampleGenerator(object):
             arguments = in_app
         else:
             arguments = ExampleGeneratorArguments()
+        ReferenceValueExamples.INITIALIZED = False
+        ReferenceValueExamples.initialize()
         all_entities = []
         self.fragments = {}
         if arguments.v is None and arguments.e is None:
             we = WorkedExamples()
             all_jsons = we.get_jsons_to_validate()
             all_entities = self.__all_entities()
-            Progress.EXAMPLES_RANGE = len(all_entities)
-            Progress.EXAMPLES_RANGE += len(all_jsons)
+            Progress.EXAMPLES_RANGE = len(all_entities) + len(all_jsons)
             for file in all_jsons:
                 if arguments.file:
                     print('...validating file File {}'.format(file))
