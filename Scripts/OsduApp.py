@@ -153,9 +153,7 @@ class OsduApp(wx.Frame):
         repo = LocalRepo()
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Schema Repo Branch:", style=wx.ALIGN_RIGHT)
-        bs.Add(label, 0, wx.EXPAND | wx.ALL, 10)
-        branches = [str(branch) for branch in repo.repo.heads]
-        combo = self.__create_combo(branches, bs, repo)
+        combo = self.__create_combo(bs, label, repo)
         self.schema_branch_combo = combo
         self._schema_repo_sid = combo.GetId()
         self.schema_repo_branch = repo.branch_name
@@ -165,9 +163,7 @@ class OsduApp(wx.Frame):
         repo = LocalRepo(Constants.REFERENCE_VALUES_REPO)
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Reference Values Repo Branch:", style=wx.ALIGN_RIGHT)
-        bs.Add(label, 0, wx.EXPAND | wx.ALL, 10)
-        branches = [str(branch) for branch in repo.repo.heads]
-        combo = self.__create_combo(branches, bs, repo)
+        combo = self.__create_combo(bs, label, repo)
         self.ref_value_branch_combo = combo
         self._ref_values_repo_sid = combo.GetId()
         if self.reference_value_repo_branch is not None:
@@ -183,7 +179,9 @@ class OsduApp(wx.Frame):
         bs.Add(self.community, 1, wx.EXPAND | wx.ALL, 5)
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
 
-    def __create_combo(self, branches: list, bs: wx.BoxSizer, repo: LocalRepo) -> wx.ComboBox:
+    def __create_combo(self, bs: wx.BoxSizer, label: wx.StaticText, repo: LocalRepo) -> wx.ComboBox:
+        branches = [str(branch) for branch in repo.repo.heads]
+        bs.Add(label, 0, wx.EXPAND | wx.ALL, 10)
         style = 0 if self.__on_windows() else wx.CB_READONLY
         combo = wx.ComboBox(self.panel, choices=branches, style=style)
         combo.ChangeValue(repo.branch_name)
