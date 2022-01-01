@@ -38,12 +38,14 @@ Finally, add any new entities created in Authoring, Generated and E-R folders to
 
 ```shell script
 python OsduSchemaComposer.py -h
-usage: OsduSchemaComposer.py [-h] [-e E]
+usage: OsduSchemaComposer.py [-h] [-app] [-e E] [-speculative] [-force]
+                             [-orphans]
 
-Compose a complete OSDU compliant production schema(s).
+Compose complete OSDU compliant production schema(s).
 
 optional arguments:
   -h, --help    show this help message and exit
+  -app          Run the OsduComposer via a User Interface.
   -e E          The entity name to compose (must match a file name with the
                 same name); no argument: generate all schemas
   -speculative  Create speculative schema definitions from proposals,

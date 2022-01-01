@@ -4,3 +4,6 @@ pyspellchecker
 parse
 XlsxWriter
 GitPython
+wxPython
+tzlocal
+
