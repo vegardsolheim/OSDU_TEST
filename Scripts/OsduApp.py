@@ -4,7 +4,6 @@ import git
 import datetime
 from tzlocal import get_localzone
 from git import GitCommandError
-import argparse
 from typing import Tuple, Union
 from Scripts.Constants import Constants
 from Scripts.LocalRepo import LocalRepo
@@ -70,8 +69,11 @@ class OsduApp(wx.Frame):
         community_repo = self.paired_repos.get_community_mirror()
         if community_repo is not None:
             os.environ['COMMUNITY_SCHEMA_REPO'] = community_repo
-        wx.Frame.__init__(self, None, title="OSDU Schema Generation")
-        self.SetMinSize(wx.Size(600, 500))
+        if self.__on_windows():
+            wx.Frame.__init__(self, None, title="OSDU Schema Generation")
+        else:
+            wx.Frame.__init__(self, None, title="OSDU Schema Generation", size=(700, 500))
+        self.SetMinSize(wx.Size(750, 500))
         self._schema_repo_sid = None
         self._ref_values_repo_sid = None
         self.panel = wx.Panel(self)
@@ -89,6 +91,10 @@ class OsduApp(wx.Frame):
         self.__example_gauge(size)
         self.__documentation_gauge(size)
         self.__log_window()
+
+    @staticmethod
+    def __on_windows() -> bool:
+        return os.name == 'nt'
 
     def __compose_btn(self) -> wx.Size:
         bs = wx.BoxSizer(wx.HORIZONTAL)
@@ -178,7 +184,8 @@ class OsduApp(wx.Frame):
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
 
     def __create_combo(self, branches: list, bs: wx.BoxSizer, repo: LocalRepo) -> wx.ComboBox:
-        combo = wx.ComboBox(self.panel, choices=branches)
+        style = 0 if self.__on_windows() else wx.CB_READONLY
+        combo = wx.ComboBox(self.panel, choices=branches, style=style)
         combo.ChangeValue(repo.branch_name)
         bs.Add(combo, 1, wx.EXPAND | wx.ALL, 5)
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
@@ -236,7 +243,7 @@ class OsduApp(wx.Frame):
         self.paired_repos.set_branch_pair(schema_branch, reference_branch)
 
     def __on_save(self, event):
-        with wx.FileDialog(self, "Save the log", wildcard="XYZ files (*.xyz)|*.txt",
+        with wx.FileDialog(self, "Save the log", wildcard="XYZ files (*.log)|*.txt",
                            style=wx.FD_SAVE) as fileDialog:
             if fileDialog.ShowModal() == wx.ID_CANCEL:
                 return  # the user changed their mind
