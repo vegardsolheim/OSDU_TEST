@@ -7,6 +7,8 @@
 A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (binning or bin grid), which is a work product component, although it typically defines a single binning.  A processing project may merge data from multiple field surveys, so it is not required to be equated to a single field survey.  Original processing and re-processing activities generate separate and independent processing projects.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--SeismicProcessingProject:1.0.0`
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--SeismicProcessingProject:1.1.0`](SeismicProcessingProject.1.1.0.md)
+* **Migration Guide** to schema kind [`osdu:wks:master-data--SeismicProcessingProject:1.0.0`](../../Guides/MigrationGuides/M10/SeismicProcessingProject.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicProcessingProject.1.0.0.json](../../Authoring/master-data/SeismicProcessingProject.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicProcessingProject.1.0.0.json](../../Generated/master-data/SeismicProcessingProject.1.0.0.json)
 * Link to &rarr; [Example Record SeismicProcessingProject.1.0.0.json](../../Examples/master-data/SeismicProcessingProject.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -145,7 +147,7 @@ A seismic processing project is a type of business project which manages the cre
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.SeismicAcquisitionSurveys[] &rarr; [SeismicAcquisitionSurvey](SeismicAcquisitionSurvey.1.0.0.md)| |string|optional|Seismic Acquisition Surveys|List of seismic acquisition projects (surveys) that originated the underlying data used in Processing Project.  Trace data work product components have an explicit child relationship.  Other affiliated objects may use Lineage.|<code>^[\w\-\.]+:master-data\-\-SeismicAcquisitionSurvey:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicAcquisitionSurvey](SeismicAcquisitionSurvey.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SeismicAcquisitionSurveys[] &rarr; [SeismicAcquisitionSurvey](SeismicAcquisitionSurvey.1.1.0.md)| |string|optional|Seismic Acquisition Surveys|List of seismic acquisition projects (surveys) that originated the underlying data used in Processing Project.  Trace data work product components have an explicit child relationship.  Other affiliated objects may use Lineage.|<code>^[\w\-\.]+:master-data\-\-SeismicAcquisitionSurvey:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicAcquisitionSurvey](SeismicAcquisitionSurvey.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -168,6 +170,7 @@ A seismic processing project is a type of business project which manages the cre
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | ProcessingProjectID | one |  |
+| Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | ProcessingProjectID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -203,5 +206,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

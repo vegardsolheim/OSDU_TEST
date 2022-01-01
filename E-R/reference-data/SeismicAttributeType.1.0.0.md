@@ -87,7 +87,7 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 
 * Status: Published
 * Governance: LOCAL
-* The table below shows all 53 values in the reference-values repository's manifest.
+* The table below shows all 59 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--SeismicAttributeType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|AttributionRevision|
@@ -96,6 +96,7 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 |AVOIntercept|AVOIntercept|AVO - Intercept|Zero offset amplitude projection of amplitude-versus-offset trend.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
 |AccelBaseplate|AccelBaseplate|Vibrator baseplate|Accelerometer signal on vibrator baseplate.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 |AccelReactionMass|AccelReactionMass|Vibrator reaction mass|Accelerometer signal on vibrator mass.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|AcousticImpedance|AcousticImpedance|AcousticImpedance|Acoustic impedance is the property that measures the resistance that a system presents to the flow of a compressional seismic wave. This property is directly proportional to the density of the medium and the velocity propagation of the acoustic wave in the medium. Extremely important attribute for reservoir characterization.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 71d1f1e6.|2021-12-17T17:05:11+01:00|-|-|
 |AmpAvg|AmpAvg|Amplitude - Average|Mean amplitude over some window.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
 |AmpEnv|AmpEnv|Amplitude - Envelope|Magnitude of a smoothed representation of the signal.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
 |AmpInst|AmpInst|Amplitude - Instantaneous|Magnitude of analytic signal.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
@@ -103,12 +104,14 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 |AmpRMS|AmpRMS|Amplitude - RMS|Root-mean-square over some window.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
 |Amplitude|Amplitude|Amplitude|Undifferentiated seismic data.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
 |Azimuth|Azimuth|Azimuth|Compass direction of dipping inferred event.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
+|BulkModulus|BulkModulus|BulkModulus|One of the elastic moduli, sometimes called incompressibility or volumetric modulus.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 18434c42.|2021-12-17T17:14:27+01:00|-|-|
 |Coherence|Coherence|Coherence|Measure of similarity.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
 |CrosslineComp|CrosslineComp|Multicomponent seismic sensor – Cross-line component|Signal from velocity phone, horizontal particle motion, crossline orientation.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 |Curvature|Curvature|Curvature|Rate of direction change of inferred surface.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
 |DepthDomain|DepthDomain|Depth domain seismic data|Undifferentiated seismic data in depth.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 |DepthVeloc|DepthVeloc|Depth-velocity pairs|Velocities in depth.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 |Dip|Dip|Dip|Slope of inferred event.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
+|ElasticImpedance|ElasticImpedance|ElasticImpedance|This property measures the resistance of the system to the passage of the shear wave. It is an effective impedance dependent on the angle of incidence. Very important for reservoir characterization.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 71d1f1e6.|2021-12-17T17:05:11+01:00|-|-|
 |ElecCrosslineComp|ElecCrosslineComp|Electric field – Cross-line component|Measurement of electric field, horizontal dimension, oriented crossline.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 |ElecInlineComp|ElecInlineComp|Electric field – In-line component|Measurement of electric field, horizontal dimension, oriented inline.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 |ElecRadialRotated|ElecRadialRotated|Rotated electric field – Radial component|Computed electric signal, oriented inline to transducers.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
@@ -130,10 +133,12 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 |PhaseInst|PhaseInst|Phase - Instantaneous|Polar position of analytic signal.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
 |Phase|Phase|Phase|Undifferentiated phase vector data.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
 |Pitch|Pitch|Rotational sensor – Pitch|Vessel motion signal, pitch orientation.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|PoissonsRatio|PoissonsRatio|PoissonsRatio|An elastic parameter: the ratio of transverse contractional strain to longitudinal extensional strain. In other words, a measure of the degree to which a material expands outwards when squeezed, or equivalently contracts when stretched (though some materials, called auxetic, do display the opposite behaviour).|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 71d1f1e6.|2021-12-17T17:05:11+01:00|-|-|
 |Pressure|Pressure|Seismic pressure sensor|Signal from hydrophone.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 |RadialRotated|RadialRotated|Rotated multicomponent seismic sensor – Radial component|Computed multicomponent signal, motion inline to shot-receiver.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 |Roll|Roll|Rotational sensor – Roll|Vessel motion signal, roll orientation.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 |Seismic|Seismic|Time domain seismic data|Undifferentiated seismic data in time.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|ShearModulus|ShearModulus|ShearModulus|An important elastic modulus, also known as rigidity or the modulus of rigidity, or the second Lamé parameter.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 71d1f1e6.|2021-12-17T17:05:11+01:00|-|-|
 |Sweep|Sweep|Sweep|Ideal pilot signal for vibrator.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 |TimeDepth|TimeDepth|Time-depth pairs|Time-to-depth correspondence.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 |TimeVeloc|TimeVeloc|Time-velocity pairs|Velocities in time.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
@@ -143,6 +148,7 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 |VerticalComp|VerticalComp|Multicomponent seismic sensor – Vertical component|Signal from velocity phone, vertical particle motion.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 |VerticalRotated|VerticalRotated|Rotated multicomponent seismic sensor – Vertical component|Computed multicomponent signal, vertical motion.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 |VibRef|VibRef|Vibrator reference|Filtered vibrator pilot.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
+|VpVsRatio|VpVsRatio|VpVsRatio|The ratio of P-wave and S-wave velocity in rock. An important property in rock physics and AVO analysis.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 71d1f1e6.|2021-12-17T17:05:11+01:00|-|-|
 |Waterbreak|Waterbreak|Waterbreak|Signal from waterbreak detector.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 |Yaw|Yaw|Rotational sensor – Yaw|Vessel motion signal, yaw orientation.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 
@@ -160,6 +166,7 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicAttributes[].SeismicAttributeTypeID | many (as array) |  |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | SeismicAttributeTypeID | one |  |
+| Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicAttributeTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -195,5 +202,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._
