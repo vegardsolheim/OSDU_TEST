@@ -70,7 +70,9 @@ business titles. Full details and a catalog are available at www.opengroup.org/l
 
 ##  This Document
 
-This document is The Open Group Guide to OSDU schema usage. It has been developed and approved by The Open Group.
+This document is _The Open Group Guide to OSDU Schema Usage_. It has been developed by The Open Group. The collocation 
+with the schema repository attempts to create a tight connection to schema resources and examples, which are validated 
+against the schemas to provide up-to-date, as correct as possible information.
 
 This guide is intended to clarify certain complexities within the OSDU data definition framework. It will help data
 modelers, data loaders, and application developers to understand the intention behind some of the schema design choices
@@ -89,6 +91,43 @@ trademark of Microsoft Corporation in the United States and/or other countries.
 
 All other brands, company, and product names are used for identification purposes only and may be trademarks that are
 the sole property of their respective owners.
+
+---
+## Instructions to Editors
+
+The creation of the Usage Guide must follow some rules, which are hopefully fairly intuitive. the final preparation of
+the Usage Guide is assisted by the script `Scripts/UserGuide.py`. After editing the markdown files, the script should 
+be run to ensure updated chapter numbering, etc.
+
+### Chapters
+
+Chapters are represented by mark-down files (extension `.md`). The chapter number is encoded in the filename in the 
+following format:
+
+> `{##}-ChapterNameHint.md` where `{##}` is the chapter number with leading zeroes.  
+
+In the project view, the chapters will appear ordered as in the Usage Guide. The chapter number of the file will 
+override any chapter numbers inside the markdown file. The `Scripts/UserGuide.py` will update the numbers as well as 
+any internal links. 
+
+### Chapter References
+
+Markdown hyperlinks are formatted like:
+
+> `[Text](chapter-file-path.md#chapter-anchor)` for chapter references across files<br>
+> `[Text](#chapter-anchor)` for chapter references within the same chapter file
+
+The chapter anchor value is constructed from the chapter paragraph heading, examples:
+
+> Heading `#### 4.2.1.2 Coordinate Reference System (CRS)` &rarr; anchor: `4212-coordinate-reference-system-crs`
+
+When setting up the link for the first time, the anchor needs to be formatted correctly. After the initial set-up the 
+`Scripts/UserGuide.py` swaps the anchors accordingly if the chapter numbers change.
+
+### Internal Chapter Reference Validation
+
+The hybrid manual/automatic chapter referencing is fragile. To avoid broken links from being published, the 
+`Scripts/UserGuide.py` performs a validation and reports broken links.
 
 ---
 
