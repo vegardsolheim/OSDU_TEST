@@ -11,6 +11,7 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
 * Link to &rarr; [Authoring Schema SeismicStackingType.1.0.0.json](../../Authoring/reference-data/SeismicStackingType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicStackingType.1.0.0.json](../../Generated/reference-data/SeismicStackingType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicStackingType.1.0.0.json](../../Examples/reference-data/SeismicStackingType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Seismic Pre-Stack](../../Examples/WorkedExamples/SeismicPreStack/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -113,6 +114,7 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | SeismicStackingTypeID | one |  |
+| Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicStackingTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
