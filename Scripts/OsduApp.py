@@ -101,6 +101,7 @@ class OsduApp(wx.Frame):
         btn = wx.Button(self.panel, label='Compose Schemas')
         btn.Bind(wx.EVT_BUTTON, self.__on_start)
         bs.Add(btn, 0, wx.EXPAND | wx.ALL, 10)
+        self.composer_to_run = self.__create_check_box(bs)
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_schemas(gauge)
         bs.Add(gauge, 1, wx.EXPAND | wx.ALL, 5)
@@ -111,6 +112,7 @@ class OsduApp(wx.Frame):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Examples:", style=wx.ALIGN_RIGHT, size=size)
         bs.Add(label, 0, wx.EXPAND | wx.ALL, 10)
+        self.example_to_run = self.__create_check_box(bs)
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_examples(gauge)
         bs.Add(gauge, 1, wx.EXPAND | wx.ALL, 5)
@@ -120,10 +122,17 @@ class OsduApp(wx.Frame):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Documentation:", style=wx.ALIGN_RIGHT, size=size)
         bs.Add(label, 0, wx.EXPAND | wx.ALL, 10)
+        self.documentation_to_run = self.__create_check_box(bs)
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_documentation(gauge)
         bs.Add(gauge, 1, wx.EXPAND | wx.ALL, 5)
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
+
+    def __create_check_box(self, bs: wx.BoxSizer) -> wx.CheckBox:
+        cb = wx.CheckBox(self.panel)
+        cb.SetValue(True)
+        bs.Add(cb, 0, wx.EXPAND | wx.ALL, 1)
+        return cb
 
     def __log_window(self):
         bs = wx.BoxSizer(wx.HORIZONTAL)
@@ -314,11 +323,14 @@ class OsduApp(wx.Frame):
         args = OsduSchemaComposer.arguments() if self.ARGUMENTS is None else self.ARGUMENTS
         args.speculative = self.speculative.GetValue()
         args.force = self.force.GetValue()
-        OsduSchemaComposer(arguments=args)
-        example_args = ExampleGeneratorArguments()
-        MainExampleGenerator(example_args)
-        er_arguments = ErAnalyzerArguments()
-        ErAnalyzer(er_arguments)
+        if self.composer_to_run.GetValue():
+            OsduSchemaComposer(arguments=args)
+        if self.example_to_run.GetValue():
+            example_args = ExampleGeneratorArguments()
+            MainExampleGenerator(example_args)
+        if self.documentation_to_run.GetValue():
+            er_arguments = ErAnalyzerArguments()
+            ErAnalyzer(er_arguments)
         Logger.WIDGET.AppendText('\n\nFinished {}\n'.format(datetime.datetime.now(tz=get_localzone()).isoformat()))
 
     @staticmethod
