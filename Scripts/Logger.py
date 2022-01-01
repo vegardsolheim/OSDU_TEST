@@ -1,11 +1,13 @@
 import os
+import wx
 
 from Scripts.Constants import Constants
 
 
 class Logger(object):
-    SPELLING = list()
-    ERRORS = list()
+    SPELLING = []
+    ERRORS = []
+    WIDGET = None
 
     def __init__(self):
         """Static class, no init required"""
@@ -26,6 +28,9 @@ class Logger(object):
     def report(report_spelling=True):
         print('\n')
         if len(Logger.SPELLING) > 0:
+            if Logger.WIDGET is not None:
+                Logger.WIDGET.AppendText('\nSpelling mistakes?:\n')
+                Logger.WIDGET.AppendText('\n'.join(Logger.SPELLING))
             print('\nSpelling mistakes?')
             print('\n'.join(Logger.SPELLING))
             path = os.path.join(Constants.SCHEMA_ROOT, Constants.SPELLING_ERROR_REPORT)
@@ -34,10 +39,18 @@ class Logger(object):
         elif report_spelling:
             print('No spelling errors found.')
         if len(Logger.ERRORS) > 0:
-            print('\nErrors and warnings (summary):')
-            print('\n'.join(Logger.ERRORS))
+            if Logger.WIDGET is not None:
+                Logger.WIDGET.AppendText('\nErrors and warnings (summary):\n')
+                Logger.WIDGET.AppendText('\n'.join(Logger.ERRORS))
+                wx.Yield()
+            else:
+                print('\nErrors and warnings (summary):')
+                print('\n'.join(Logger.ERRORS))
         else:
             print('Success: No Errors or Warnings.')
+        # Reset
+        Logger.ERRORS = []
+        Logger.SPELLING = []
 
     @staticmethod
     def error_abort(error_message: str):
