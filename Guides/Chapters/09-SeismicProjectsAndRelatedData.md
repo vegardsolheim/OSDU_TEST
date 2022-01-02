@@ -134,13 +134,13 @@ processing. An extent or bounding box is often sufficient precision.
 The geography for processing is defined by the bin grid. As a work product component, the `SpatialLocation` property in
 the Seismic Bin Grid is available to contain the outline of the bin grid. Since the precise details of the bin grid are
 contained in the bin grid file and the International Association of Oil & Gas Producers (IOGP) P6/11 (
-see [Referenced Documents](../Chapters/02-GroupType.md#referenced-documents)) metadata properties, the `SpatialLocation` should be
-the extent. Since the Seismic Bin Grid serves as the description for any processed trace dataset from a processing job,
-this extent should be the full range of the bin grid as defined for the Processing project. Consequently, the spatial
-coverage provided by an individual seismic trace dataset should not be represented by its bin grid. Instead,
-the `LiveTraceOutline` property of the seismic trace dataset is for the detailed perimeter (including null regions if
-desired). The generic `SpatialLocation` available to all work product components can then be used for a low precision
-perimeter or extent for fast mapping.
+see [99.1 External Document References](../Chapters/99-References.md#991-external-document-references)) metadata properties,
+the `SpatialLocation` should be the extent. Since the Seismic Bin Grid serves as the description for any processed trace
+dataset from a processing job, this extent should be the full range of the bin grid as defined for the Processing
+project. Consequently, the spatial coverage provided by an individual seismic trace dataset should not be represented by
+its bin grid. Instead, the `LiveTraceOutline` property of the seismic trace dataset is for the detailed perimeter (
+including null regions if desired). The generic `SpatialLocation` available to all work product components can then be
+used for a low precision perimeter or extent for fast mapping.
 
 ### 9.6.3 2D Differences
 

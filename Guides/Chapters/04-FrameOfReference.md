@@ -62,12 +62,12 @@ provides examples of how the schema is used with excerpts from sample record JSO
 The `x-osdu-frame-of-reference` tags are added to the property definitions. The tag values describe the meta-context;
 i.e., to which context the property is sensitive. The following contexts are described:
 
-- [4.2.1.1 Unit of Measure](#4211-unit-of-measure)
-- [4.2.1.2 Coordinate Reference System (CRS)](#4212-coordinate-reference-system-crs)
-- [4.2.1.3 DateTime](#4213-datetime)
-- [4.2.1.4 Azimuth Reference](#4214-azimuth-reference)
+- [4.2.1.1 Unit of Measure Schema](#4211-unit-of-measure-schema)
+- [4.2.1.2 Coordinate Reference System (CRS) Schema](#4212-coordinate-reference-system-crs-schema)
+- [4.2.1.3 DateTime Schema](#4213-datetime-schema)
+- [4.2.1.4 Azimuth Reference Schema](#4214-azimuth-reference-schema)
 
-#### 4.2.1.1 Unit of Measure
+#### 4.2.1.1 Unit of Measure Schema
 
 Properties sensitive to a unit of measure context are marked with "`x-osdu-frame-of-reference`": "`UOM`". This indicates
 the sensitivity to the normalizer. A given data record will contain a unit of measure reference to this property name
@@ -114,7 +114,7 @@ context may be shared across multiple properties, which may vary across array el
 The value "`UOM_via_property:DepthUnit`" refers to a sibling property "`DepthUnit`" to "`TopDepth`" and "`BaseDepth`",
 which contains the unit of measure information.
 
-#### 4.2.1.2 Coordinate Reference System (CRS)
+#### 4.2.1.2 Coordinate Reference System (CRS) Schema
 
 Coordinates typically consist of two or three numbers which need to be grouped. The Unit of Measure context is given by
 the CRS itself and is not required. A data record may contain more than a single coordinate tuple, which require
@@ -173,7 +173,7 @@ since GeoJSON is referring to WGS 84 by definition. `AbstractAnyCrsFeatureCollec
 the structure, which is also directly consumed by the OSDU geodetic engine implementation (CRS converter helper service)
 .
 
-#### 4.2.1.3 DateTime
+#### 4.2.1.3 DateTime Schema
 
 As mentioned earlier, JSON Schema only marks properties as date-time by format. Dates and times are marked in the schema
 as "`x-osdu-frame-of-reference`": "`DateTime`";
@@ -198,7 +198,7 @@ The JSON Schema would allow further constraint of the format via the pattern key
 decision and all records would have to follow the same format. Generally, the pattern is not used so as to leave the
 actual description to the record.
 
-#### 4.2.1.4 Azimuth Reference
+#### 4.2.1.4 Azimuth Reference Schema
 
 The Azimuth reference is listed here for completeness and future specification. The goal is to describe the Azimuth
 context completely for magnetic North, map, or grid North *versus* true North/geographic North.
@@ -209,18 +209,19 @@ The system property `meta[]` is part of every OSDU schema and contains the FoR c
 defined in `AbstractMetaItem`. The array members describe one of the four FoR contexts. The discriminator type is
 the `kind` property value.
 
-Currently the properties `kind`, `name`, and `persistableReference` are common for all. `persistableReference` strings
-are serialized JSON structures; their schema is defined in `AbstractPersistableReference`. The optional `name` property
-is acting as a human-readable, natural key, and may help in checking and validating the records. Specialized `meta`
-array items contain additional references to the OSDU reference value types, such as `UnitOfMeasure`
+Currently, the properties `kind`, `name`, and `persistableReference` are common for all. `persistableReference` strings
+are serialized JSON structures; their schema is defined
+in [`AbstractPersistableReference`](../../E-R/abstract/AbstractPersistableReference.1.0.0.md). The optional `name`
+property is acting as a human-readable, natural key, and may help in checking and validating the records.
+Specialized `meta` array items contain additional references to the OSDU reference value types, such as `UnitOfMeasure`
 and `CoordinateReferenceSystem`. The following contexts are described:
 
-- [4.2.1.1 Unit of Measure](#4211-unit-of-measure)
-- [4.2.1.2 Coordinate Reference System (CRS)](#4212-coordinate-reference-system-crs)
-- [4.2.1.3 DateTime](#4213-datetime)
-- [4.2.1.4 Azimuth Reference](#4214-azimuth-reference)
+- [4.2.2.1 Unit of Measure as meta Element](#4221-unit-of-measure-as-meta-element)
+- [4.2.2.2 Coordinate Reference System (CRS) as meta Element](#4222-coordinate-reference-system-crs-as-meta-element)
+- [4.2.2.3 DateTime as meta Element](#4223-datetime-as-meta-element)
+- [4.2.2.4 Azimuth Reference as meta Element](#4224-azimuth-reference-as-meta-element)
 
-#### 4.2.2.1 Unit of Measure
+#### 4.2.2.1 Unit of Measure as meta Element
 
 The `meta` array item `kind` is Unit.
 
@@ -283,7 +284,7 @@ reference data contained in `unitOfMeasureID`. Then there will not be any ambigu
 in `unitOfMeasureID` and the one named in `persistableReference`. Note that the name represented in `name` is immaterial
 – it is simply a label.
 
-#### 4.2.2.2 Coordinate Reference System (CRS)
+#### 4.2.2.2 Coordinate Reference System (CRS) as meta Element
 
 The `meta` array item `kind` is CRS.
 
@@ -326,7 +327,7 @@ present the data in its own context.
 The `coordinateReferenceSystemID` represents the relationship to the CRS catalog item. At the moment, only
 the `persistableReference` is actually used.
 
-#### 4.2.2.3 DateTime
+#### 4.2.2.3 DateTime as meta Element
 
 The `meta` array item `kind` is `DateTime`.
 
@@ -374,7 +375,7 @@ for `DateTimes`. Time zones are encoded as follows:
 
 </details>
 
-#### 4.2.2.4 Azimuth Reference
+#### 4.2.2.4 Azimuth Reference as meta Element
 
 The `meta` array item `kind` is the Azimuth reference. The normalizer does not act on this reference yet. The definition
 follows the same pattern as for the other `meta` specializations.

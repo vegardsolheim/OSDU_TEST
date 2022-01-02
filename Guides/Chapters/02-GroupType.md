@@ -95,8 +95,9 @@ a hash of the file using the MD5 digest expressed in 32 hexadecimal characters. 
 - There are two entities defined in this group type, which is meant to cover all kinds of files, and 
   specialized schemas for specific file types will be developed. For example:
     - File.GeoJSON: a dataset schema for a circular shape position on earth.
-    - FileCollection.SEGY: a dataset schema for seismic files in the SEGY Rev 0 Format (see [Referenced Documents](#referenced-documents)) will be useful to include the specialized
-      properties needed for reading non-standard variants.
+    - FileCollection.SEGY: a dataset schema for seismic files in the SEGY Rev 0 Format (
+      see [99.1 External Document References](99-References.md#991-external-document-references)) will be useful to include the
+      specialized properties needed for reading non-standard variants.
 
 ## 2.4 Work Product Component
 
@@ -271,17 +272,6 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 </details>
 
-## 2.7 Referenced Documents TODO
-
-The following documents are referenced in this Guide.
-(Please note that the links below are good at the time of writing but cannot be guaranteed for the future.)
-
-- IOGP P6/11 Seismic Bin Grid Format; refer
-  to: https://www.iogp.org/bookstore/product/ogp-p611-seismic-bin-grid-data-exchange-format/
-- SEGY Rev 0 Digital Tape Format; refer
-  to: https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_y_rev0.pdf
-
----
 
 ## Links
 
