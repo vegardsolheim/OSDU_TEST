@@ -94,18 +94,18 @@ In a Proposal Excel workbook, select `master-data/Project` in the Group Type pul
       "AuthorizationID": "Example AuthorizationID",
       "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
       "FundsAmount": 12345.6,
-      "CurrencyID": "namespace:reference-data--Currency:AFN:"
+      "CurrencyID": "partition-id:reference-data--Currency:AFN:"
     }
   ],
   "ContractIDs": [
-    "namespace:master-data--Agreement:SomeUniqueAgreementID:"
+    "partition-id:master-data--Agreement:SomeUniqueAgreementID:"
   ],
-  "Operator": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+  "Operator": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
   "Contractors": [
     {
-      "ContractorOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+      "ContractorOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
       "ContractorCrew": "Example ContractorCrew",
-      "ContractorTypeID": "namespace:reference-data--ContractorType:Record:"
+      "ContractorTypeID": "partition-id:reference-data--ContractorType:Record:"
     }
   ]
 }
@@ -159,9 +159,9 @@ master-data Group Type.
   "id": "osdu:master-data--WellPlanningWell:wp_well_920c7e6d-1e9f-496d-ba4f-fe5bf5503d57",
   "kind": "osdu:wks:master-data--WellPlanningWell:1.0.0",
   "data": {
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:planned:",
     "FacilityName": "Jorge_Well-01",
-    "WellID": "namespace:master-data--Well:920c7e6d-1e9f-496d-ba4f-fe5bf5503d57:1635454815323",
+    "WellID": "partition-id:master-data--Well:920c7e6d-1e9f-496d-ba4f-fe5bf5503d57:1635454815323",
     "TimeZone": "+00:00",
     "ExtensionProperties": {
       "Name": "Jorge_Well-01",
@@ -171,10 +171,10 @@ master-data Group Type.
       "Region": "Big Area",
       "TimeZone": "+00:00",
       "Operator": "Big Oil",
-      "StatusWell": "namespace:reference-data--WellStatus:abandoned:",
-      "PurposeWell": "namespace:reference-data--WellPurpose:unknown:",
-      "FluidWell": "namespace:reference-data--WellFluid:oil:",
-      "DirectionWell": "namespace:reference-data--WellDirection:huffnpuff:",
+      "StatusWell": "partition-id:reference-data--WellStatus:abandoned:",
+      "PurposeWell": "partition-id:reference-data--WellPurpose:unknown:",
+      "FluidWell": "partition-id:reference-data--WellFluid:oil:",
+      "DirectionWell": "partition-id:reference-data--WellDirection:huffnpuff:",
       "GroundElevation": 982.98,
       "WellLocation": [
         {
@@ -223,17 +223,17 @@ links to the Definitive Trajectory, SurveyProgram, Targets, WellboreGeometry and
   "id": "osdu:master-data--WellPlanningWellbore:wp_wellbore_bfa6c73d-4b12-4980-be91-80ce7cdb3291",
   "kind": "osdu:wks:master-data--WellPlanningWellbore:1.0.0",
   "data": {
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
-    "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
-    "WellPlanningWellID": "namespace:master-data--WellPlanningWell:wp_well_920c7e6d-1e9f-496d-ba4f-fe5bf5503d57:1635454816060",
-    "DefinitiveTrajectoryID": "namespace:work-product-component--WellboreTrajectory:4b44b41a-6373-5373-8971-e16c99ec34f0:1635454826926",
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:planned:",
+    "WellboreID": "partition-id:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
+    "WellPlanningWellID": "partition-id:master-data--WellPlanningWell:wp_well_920c7e6d-1e9f-496d-ba4f-fe5bf5503d57:1635454816060",
+    "DefinitiveTrajectoryID": "partition-id:work-product-component--WellboreTrajectory:4b44b41a-6373-5373-8971-e16c99ec34f0:1635454826926",
     "SurveyProgramIDs": [
-      "namespace:master-data--SurveyProgram:sp_4b44b41a-6373-5373-8971-e16c99ec34f0:1635454828206"
+      "partition-id:master-data--SurveyProgram:sp_4b44b41a-6373-5373-8971-e16c99ec34f0:1635454828206"
     ],
-    "TargetID": "namespace:master-data--GeometricTargetSet:056af576-8040-4ef9-9c88-f933f02a753a:1635454828841",
-    "WellboreMarkerSetID": "namespace:work-product-component--WellboreMarkerSet:019bf7c3-feb9-49e9-afb5-aa88a7175f3f:1635454827754",
-    "WellboreArchitectureID": "namespace:master-data--WellboreArchitecture:wa_bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454826101",
-    "PPFGDatasetID": "namespace:work-product-component--PPFGDataset:ppfg_bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454829421"
+    "TargetID": "partition-id:master-data--GeometricTargetSet:056af576-8040-4ef9-9c88-f933f02a753a:1635454828841",
+    "WellboreMarkerSetID": "partition-id:work-product-component--WellboreMarkerSet:019bf7c3-feb9-49e9-afb5-aa88a7175f3f:1635454827754",
+    "WellboreArchitectureID": "partition-id:master-data--WellboreArchitecture:wa_bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454826101",
+    "PPFGDatasetID": "partition-id:work-product-component--PPFGDataset:ppfg_bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454829421"
   }
 }
 ```
@@ -361,8 +361,8 @@ In a Proposal Excel workbook, select `work-product-component` in the Group Type 
       ],
       "AsIngestedCoordinates": {
         "type": "AnyCrsFeatureCollection",
-        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::32021079:",
-        "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
+        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
+        "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
         "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"32012079\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32012\"},\"name\":\"NAD_1927_StatePlane_New_Mexico_East_FIPS_3001\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_New_Mexico_East_FIPS_3001\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-104.333333333333],PARAMETER[\\\"Scale_Factor\\\",0.999909090909091],PARAMETER[\\\"Latitude_Of_Origin\\\",31.0],UNIT[\\\"Foot_US\\\",0.304800609601219],AUTHORITY[\\\"EPSG\\\",32012]]\"},\"name\":\"NAD27 * OGP-Usa Conus / New Mexico CS27 East zone [32012,15851]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],AUTHORITY[\\\"EPSG\\\",15851]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
         "persistableReferenceVerticalCrs": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5714\"},\"name\":\"MSL_Height\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"VERTCS[\\\"MSL_Height\\\",VDATUM[\\\"Mean_Sea_Level\\\"],PARAMETER[\\\"Vertical_Shift\\\",0.0],PARAMETER[\\\"Direction\\\",1.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",5714]]\"}",
         "persistableReferenceUnitZ": "{\"abcd\":{\"a\":0.0,\"b\":1200.0,\"c\":3937.0,\"d\":0.0},\"symbol\":\"ft[US]\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
@@ -642,47 +642,47 @@ In a Proposal Excel workbook, select `work-product-component/Activity` in the Gr
 
 ```json
 {
-  "id": "namespace:work-product-component--Activity:SimpleExample-d3ff5ea3-3070-51ec-aba2-d67370b1ed2b",
+  "id": "partition-id:work-product-component--Activity:SimpleExample-d3ff5ea3-3070-51ec-aba2-d67370b1ed2b",
   "kind": "osdu:wks:work-product-component--Activity:1.0.0",
   "data": {
     "Name": "Volume Above Contact Computation Activity",
     "Description": "Example activity record demonstrating the 'compute volume above contact'.",
     "CreationDateTime": "2021-04-04T09:13:15.55Z",
-    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:NonTrivialExample-778a069c-df38-4c48-bc19-304fd50634d4:",
-    "ParentActivityID": "namespace:work-product-component--AnyActivity:AnyActivity-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:NonTrivialExample-778a069c-df38-4c48-bc19-304fd50634d4:",
+    "ParentActivityID": "partition-id:work-product-component--AnyActivity:AnyActivity-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "Parameters": [
       {
         "Title": "Horizon Above Contact",
         "Index": 0,
         "Selection": "Selected by end-user",
-        "DataObjectParameter": "namespace:work-product-component--SeismicHorizon:H1-4ed87e4f-9919-4011-aa39-499953051cce:",
-        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+        "DataObjectParameter": "partition-id:work-product-component--SeismicHorizon:H1-4ed87e4f-9919-4011-aa39-499953051cce:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
       {
         "Title": "Horizon Above Contact",
         "Index": 1,
         "Selection": "Selected by end-user",
-        "DataObjectParameter": "namespace:work-product-component--SeismicHorizon:H2-cf71e25c-2581-4f0f-acfc-06c59b8304c3:",
-        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+        "DataObjectParameter": "partition-id:work-product-component--SeismicHorizon:H2-cf71e25c-2581-4f0f-acfc-06c59b8304c3:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
       {
         "Title": "Horizon Above Contact",
         "Index": 2,
         "Selection": "Selected by end-user",
-        "DataObjectParameter": "namespace:work-product-component--SeismicHorizon:H3-ac47fe1d-c64c-488a-a1ce-051b45666420:",
-        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+        "DataObjectParameter": "partition-id:work-product-component--SeismicHorizon:H3-ac47fe1d-c64c-488a-a1ce-051b45666420:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
       {
         "Title": "Contact Depth",
         "Index": 0,
         "Selection": "Selected by end-user",
         "DataQuantityParameter": 1500.0,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:",
+        "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:m:",
         "Keys": [
           {
             "ParameterKey": "GOC"
@@ -694,9 +694,9 @@ In a Proposal Excel workbook, select `work-product-component/Activity` in the Gr
         "Index": 1,
         "Selection": "Selected by end-user",
         "DataQuantityParameter": 1550.0,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:",
+        "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:m:",
         "Keys": [
           {
             "ParameterKey": "OWC"
@@ -708,9 +708,9 @@ In a Proposal Excel workbook, select `work-product-component/Activity` in the Gr
         "Index": 0,
         "Selection": "Computed by the process",
         "DataQuantityParameter": 8200.0,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:m3:",
         "Keys": [
           {
             "ParameterKey": "Oil"
@@ -722,9 +722,9 @@ In a Proposal Excel workbook, select `work-product-component/Activity` in the Gr
         "Index": 1,
         "Selection": "Computed by the process",
         "DataQuantityParameter": 8180.0,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:m3:",
         "Keys": [
           {
             "ParameterKey": "Oil"
@@ -736,9 +736,9 @@ In a Proposal Excel workbook, select `work-product-component/Activity` in the Gr
         "Index": 2,
         "Selection": "Computed by the process",
         "DataQuantityParameter": 8175.0,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:m3:",
         "Keys": [
           {
             "ParameterKey": "Oil"
@@ -750,9 +750,9 @@ In a Proposal Excel workbook, select `work-product-component/Activity` in the Gr
         "Index": 0,
         "Selection": "Computed by the process",
         "DataQuantityParameter": 320.0,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:m3:",
         "Keys": [
           {
             "ParameterKey": "Gas"
@@ -764,9 +764,9 @@ In a Proposal Excel workbook, select `work-product-component/Activity` in the Gr
         "Index": 1,
         "Selection": "Computed by the process",
         "DataQuantityParameter": 330.0,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:m3:",
         "Keys": [
           {
             "ParameterKey": "Gas"
@@ -778,9 +778,9 @@ In a Proposal Excel workbook, select `work-product-component/Activity` in the Gr
         "Index": 2,
         "Selection": "Computed by the process",
         "DataQuantityParameter": 375.0,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:m3:",
         "Keys": [
           {
             "ParameterKey": "Gas"
@@ -791,10 +791,10 @@ In a Proposal Excel workbook, select `work-product-component/Activity` in the Gr
         "Title": "Fluid Statistics",
         "Index": 0,
         "Selection": "Computed by the process",
-        "DataObjectParameter": "namespace:work-product-component--FluidStatistics:Oil-009ff575-b0fa-482d-95ed-a5580c22795e:",
-        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:",
+        "DataObjectParameter": "partition-id:work-product-component--FluidStatistics:Oil-009ff575-b0fa-482d-95ed-a5580c22795e:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:m3:",
         "Keys": [
           {
             "ParameterKey": "Oil"
@@ -805,10 +805,10 @@ In a Proposal Excel workbook, select `work-product-component/Activity` in the Gr
         "Title": "Fluid Statistics",
         "Index": 1,
         "Selection": "Computed by the process",
-        "DataObjectParameter": "namespace:work-product-component--FluidStatistics:Gas-0b1d8bda-12f3-47ba-86d5-5cb28d43c459:",
-        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:",
+        "DataObjectParameter": "partition-id:work-product-component--FluidStatistics:Gas-0b1d8bda-12f3-47ba-86d5-5cb28d43c459:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:m3:",
         "Keys": [
           {
             "ParameterKey": "Gas"
@@ -817,7 +817,7 @@ In a Proposal Excel workbook, select `work-product-component/Activity` in the Gr
       }
     ],
     "PriorActivityIDs": [
-      "namespace:work-product-component--AnyActivity:AnyActivity-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
+      "partition-id:work-product-component--AnyActivity:AnyActivity-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
     ]
   }
 }
@@ -889,24 +889,24 @@ In a Proposal Excel workbook, select `dataset` in the Group Type pull down menu:
 
 ```json
 {
-  "id": "namespace:dataset--File.Image.PNG:43250e82-9a1a-5f49-87dc-0d0f2c9ac126",
+  "id": "partition-id:dataset--File.Image.PNG:43250e82-9a1a-5f49-87dc-0d0f2c9ac126",
   "kind": "osdu:wks:dataset--File.Image.PNG:1.0.0",
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
+    "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:AWSEastUSA:"
+      "partition-id:reference-data--OSDURegion:AWSEastUSA:"
     ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Prototype:",
+    "TechnicalAssuranceID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
     "Name": "Dataset X221/15",
     "Description": "As originally delivered by ACME.com.",
     "TotalSize": "13245217273",
-    "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:text%2Fcsv:",
-    "SchemaFormatTypeID": "namespace:reference-data--SchemaFormatType:CWLS%20LAS3:",
+    "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:text%2Fcsv:",
+    "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:CWLS%20LAS3:",
     "Endian": "BIG",
     "DatasetProperties": {
       "FileSourceInfo": {
@@ -918,7 +918,7 @@ In a Proposal Excel workbook, select `dataset` in the Group Type pull down menu:
         "PreloadFileModifyDate": "2019-12-20T17:20:05.356Z",
         "Name": "1000.witsml",
         "FileSize": "95463",
-        "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application%2Fgeo%2Bjson:",
+        "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:application%2Fgeo%2Bjson:",
         "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
         "ChecksumAlgorithm": "SHA-256"
       }
@@ -993,24 +993,24 @@ In a Proposal Excel workbook, select `dataset/FileCollection` in the Group Type 
 
 ```json
 {
-  "id": "namespace:dataset--FileCollection.Bluware.OpenVDS:db7e8d3e-4a3f-5007-aa82-a5cf427fb8b4",
+  "id": "partition-id:dataset--FileCollection.Bluware.OpenVDS:db7e8d3e-4a3f-5007-aa82-a5cf427fb8b4",
   "kind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0",
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
+    "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:AWSEastUSA:"
+      "partition-id:reference-data--OSDURegion:AWSEastUSA:"
     ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Prototype:",
+    "TechnicalAssuranceID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
     "Name": "Dataset X221/15",
     "Description": "As originally delivered by ACME.com.",
     "TotalSize": "13245217273",
-    "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:text%2Fcsv:",
-    "SchemaFormatTypeID": "namespace:reference-data--SchemaFormatType:CWLS%20LAS3:",
+    "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:text%2Fcsv:",
+    "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:CWLS%20LAS3:",
     "Endian": "BIG",
     "DatasetProperties": {
       "FileCollectionPath": "s3://default_bucket/opendes/data/vds-dataset/",

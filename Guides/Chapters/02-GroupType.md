@@ -204,11 +204,11 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 ```json
 {
-  "id": "namespace:master-data--Wellbore:c7c421a7-f496-5aef-8093-298c32bfdea9",
+  "id": "partition-id:master-data--Wellbore:c7c421a7-f496-5aef-8093-298c32bfdea9",
   "kind": "osdu:wks:master-data--Wellbore:1.0.0",
   "data": {
     "FacilityID": "Example External Facility Identifier",
-    "FacilityTypeID": "namespace:reference-data--FacilityType:Well:"
+    "FacilityTypeID": "partition-id:reference-data--FacilityType:Well:"
   }
 }
 ```
@@ -220,11 +220,11 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 ```json
 {
-  "id": "namespace:work-product--WorkProduct:43809ad8-f097-58b0-ba61-343d848a6047",
+  "id": "partition-id:work-product--WorkProduct:43809ad8-f097-58b0-ba61-343d848a6047",
   "kind": "osdu:wks:work-product--WorkProduct:1.0.0",
   "data": {
     "Components": [
-      "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414:"
+      "partition-id:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414:"
     ]
   }
 }
@@ -237,18 +237,18 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 ```json
 {
-  "id": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
+  "id": "partition-id:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
   "kind": "osdu:wks:work-product-component--WellLog:1.1.0",
   "data": {
-    "WellboreID": "namespace:master-data--Wellbore:c7c421a7-f496-5aef-8093-298c32bfdea9:",
+    "WellboreID": "partition-id:master-data--Wellbore:c7c421a7-f496-5aef-8093-298c32bfdea9:",
     "LineageAssertions": [
       {
-        "ID": "namespace:work-product-component--WellboreTrajectory:cdbb127d-2864-4913-af98-ac2d5a06d344:1621068020029332",
-        "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Indirect:"
+        "ID": "partition-id:work-product-component--WellboreTrajectory:cdbb127d-2864-4913-af98-ac2d5a06d344:1621068020029332",
+        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Indirect:"
       }
     ],
     "Datasets": [
-        "namespace:dataset--File.Generic.CSV:77a75f58-ea1d-4f90-a4ba-e93004f81e33:"
+        "partition-id:dataset--File.Generic.CSV:77a75f58-ea1d-4f90-a4ba-e93004f81e33:"
     ]
   }
 }
