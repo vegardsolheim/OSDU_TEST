@@ -1,0 +1,159 @@
+<a name="TOC"></a> Previous Chapter: [8 Geographic Entities](08-GeographicEntities.md)
+
+[[_TOC_]]
+
+# 9 Seismic Projects and Related Data
+
+Just as Wells and Wellbores are kinds of facilities, the seismic domain has activities that are kinds of projects. This
+chapter describes the meaning of “project” and how it is used for seismic data.
+
+## 9.1 Abstract Project
+
+It is assumed that the reader is already familiar with the abstraction method used for OSDU schema. The concept of
+“project” is an abstraction that serves the purpose of a virtual entity. It defines a business activity that involves
+people, money, deadlines, contractors, and so on. It is currently realized in four specialized forms: Seismic
+Acquisition project, Seismic Processing project, Seismic 2D Interpretation Survey, and Seismic 3D Interpretation Survey.
+At the time of writing, the concept of “Activity” is undergoing review and will likely affect these entities.
+
+Projects are master data. They describe specific business activities. Digital products (work product components) are
+related to them, usually as the outcome of the activity, and typically by observation or processing.
+
+## 9.2 Seismic Acquisition Survey
+
+The Seismic Acquisition Survey is the activity of fielding personnel and material to record seismic data; that is, to
+observe the elastic response of the earth. The outcome is field seismic data plus a number of ancillary products that
+provide context to the seismic data, such as navigation files and observer logs. Navigation files, it should be noted,
+describe the layout of the surface equipment (energy sources, receivers, and their relationships) not subsurface
+processing coordinates. Similarly, the spatial area that all projects have will then refer to the bounding area of the
+acquisition footprint. Although 2D acquisition has not yet been defined, the intent is that the Acquisition survey for
+2D encompasses all the lines in a single program; that is, the single deployment by an operator to record one area of
+investigation with a consistent set of personnel and parameters.
+
+## 9.3 Seismic Processing Project
+
+The Seismic Processing project is the activity of assembling a team of data processors to carry a discrete set of
+seismic data through a set of workflows with some business objective in mind. The chief outcome is a number of trace
+datasets. Ancillary products appear here, too, such as in velocity models. Processing assigns traces to subsurface bin
+nodes, during which geometrics appear. We call those bin grids in 3D and line geometries in 2D. Bin nodes may also be
+referred to as Common Depth Points (CDPs), Common Midpoints (CMPs), or Common Reflection Points (CRPs). More than one
+Acquisition project may be involved in a single Processing project.
+
+## 9.4 Seismic Interpretation Sets
+
+The Seismic 2D Interpretation Set and Seismic 3D Interpretation Set stretch the business activity meaning of a
+project. They are loosely associated with the activity of assembling a team of interpreters to analyze a set of seismic
+trace datasets. It is a loose association because an additional constraint is placed on this definition to restrict the
+set of datasets to those that have been culled to yield a uniform set. This satisfies the needs of interpretation
+systems to be able to hang interpretations on the binning geometry rather than on the trace datasets. In the case of 3D,
+the Interpretation Set can only have one bin grid. In the case of 2D, it can only have one geometry line per line.
+The Interpretation Set is distinguished from a typical interpretation project because a typical interpretation
+project is merely a collection of datasets that are used together for interpretation. The term “Application project” is
+preferred here. The term “set” is being used to differentiate it from Application project and reflects standard usage
+in interpretation applications. It should not be confused with usage in the technical geophysics community where 
+*survey* refers to the field experiment (i.e., Acquisition project). An Interpretation Set has nothing to do with
+acquisition.
+
+## 9.5 Seismic Project Relationships
+
+The previous discussion hints at some relationships which are more clearly shown in an Entity Relationship diagram; see
+Figure 1.
+
+![Seismic Entity Relationships Simplified](Illustrations/09/SeismicERSimplified.png)
+
+**Figure 1: Seismic Entity Relationship Diagram**
+
+- A Processing project reflects all the Acquisition projects that contribute to it so that merged volumes can maintain
+  their provenance
+- A trace dataset may relate to its Acquisition project if there is only one or a chief one, but a merged dataset needs
+  to rely on its relation to the Processing project
+
+Typically, any trace dataset should be related to its chief Acquisition project and to its generating Processing project
+using the explicit properties. This holds for any trace data, whether field, pre-stack, or stacked.
+
+- A trace dataset can belong to many Interpretation Sets, but there is one preferred that is the “go to” set in an
+  area
+- Although one volume may be selected for a 3D interpretation, the main relationship for interpretations such as Seismic
+  Horizon is through the Interpretation Set
+
+This relationship defines the binning geometry to which the picks are tied. An interpretation is located with
+inline/crossline, or CDP/line name. The relationship to geometry through the Interpretation Set is how the picks can
+be located in the map space. This allows any trace dataset to be used for a pick as long as it maps to the geometry.
+
+- The Notional Seismic Line is not an acquisition line; it is just an optional bundling concept that allows a set of
+  Seismic Line Geometries to be tied together because they relate to the same conceptual line, or transect along the
+  earth’s surface
+
+This is more useful as a data management concept, such as for cleaning up many descriptions of the same line. Figure 2
+explains this further. Each orange and gray segment denotes a separate line geometry. These may have come from different
+suppliers or different national entities, but may refer to the same acquisition event or have some other commonality. It
+would be possible to identify them all as belonging to the same line concept. Some of the geometries may be deemed to be
+more “correct” and identified as preferred by association with a preferred Interpretation Set.
+
+- VelocityModeling does not appear in the diagram as it does not have any explicit relationships to the objects
+  represented
+
+It will usually be related to the appropriate trace datasets through Lineage Assertions. In particular,
+a `VelocityModeling` object that is created by velocity analysis of a set of gathers would show a direct lineage to the
+Gathers object. A migrated volume would show an indirect lineage to the `VelocityModeling` object used for migration.
+
+- Since acquisition has not been fully modeled yet, some acquisition-oriented data objects will have to be stored with
+  work-arounds
+
+Files like 2D or 3D navigation, reports, observer notes, etc. can be loaded as documents and related to the Acquisition
+project using Lineage Assertion.
+
+![Figure2NotionalLine.png](Illustrations/09/Figure2NotionalLine.png)
+
+## 9.6 Seismic Project Locations and Related Objects
+
+There are a number of ways to express the geographic location of seismic objects. Note that for each of the 3D seismic
+outlines, there are several ways to represent it; for example, using this informal nomenclature:
+
+- The “bounding box” is the smallest rectangle containing the object using the axes of the standard coordinate system
+
+This is, for instance, the minimum and maximum latitude and longitude.
+
+- The “extent” uses the corner points for the smallest rectangle enclosing the object using the axes of the object’s
+  local coordinate system
+
+This is, for instance, the box defining the minimum and maximum inline and crossline.
+
+- The “perimeter” is a polygon that outlines the object with more or less precision as dictated by the business
+
+### 9.6.1 Acquisition Footprint
+
+Since seismic acquisition has not been fully modeled it is important to recognize there is more to come. Specifically,
+navigation information, which is contained in a file and will deserve its own work product component, may have a
+mappable metadata component. For now, the outline of the acquisition area should be represented by the `SpatialLocation`
+of the Acquisition project. Although bin information might be used as a proxy to define the outline, bear in mind that
+acquisition geometry refers to the surface positions (sources and receivers) and not subsurface bin positions used in
+processing. An extent or bounding box is often sufficient precision.
+
+### 9.6.2 Processing Footprint
+
+The geography for processing is defined by the bin grid. As a work product component, the `SpatialLocation` property in
+the Seismic Bin Grid is available to contain the outline of the bin grid. Since the precise details of the bin grid are
+contained in the bin grid file and the International Association of Oil & Gas Producers (IOGP) P6/11 (
+see [99.1 External Document References](../Chapters/99-References.md#991-external-document-references)) metadata properties,
+the `SpatialLocation` should be the extent. Since the Seismic Bin Grid serves as the description for any processed trace
+dataset from a processing job, this extent should be the full range of the bin grid as defined for the Processing
+project. Consequently, the spatial coverage provided by an individual seismic trace dataset should not be represented by
+its bin grid. Instead, the `LiveTraceOutline` property of the seismic trace dataset is for the detailed perimeter (
+including null regions if desired). The generic `SpatialLocation` available to all work product components can then be
+used for a low precision perimeter or extent for fast mapping.
+
+### 9.6.3 2D Differences
+
+Instead of a 3D Bin Grid, processed 2D data uses Seismic Line Geometry to express the processing location. That work
+product component’s generic spatial location should be the low precision line position (“ends and bends”), while precise
+bin-by-bin coordinate information should be in the work product component’s file (CDP, X, Y, SP).
+
+---
+
+## Links
+
+1. Return to the [Beginning of the Chapter](#TOC)
+2. Next Chapter: [10 Proposals](10-Proposals.md)
+3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
+
+---

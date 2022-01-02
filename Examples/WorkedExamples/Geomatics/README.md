@@ -129,7 +129,7 @@ strings - today. It is independent of the content delivered by the
 
 The "complete, self-contained, persistable reference strings" 
 contain ESRI WKT. It is independent of the CRS catalog until the
-WKT translation issues are resolved, see [Coupling to Geodetic API](#coupling_to_geodetic_api).
+WKT translation issues are resolved, see [Coupling to Geodetic API](#coupling-to-geodetic-api).
 
 ## Capabilities
 The [CRS Converter](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/transform/openapi_spec.json) API offers
