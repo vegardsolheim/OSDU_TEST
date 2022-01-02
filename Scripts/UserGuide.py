@@ -1,6 +1,7 @@
 import copy
 import os
 import re
+import pathlib
 from typing import Tuple
 from Scripts.Utility import Utility
 from Scripts.Constants import Constants
@@ -106,19 +107,20 @@ class UsageGuide(object):
     def __determine_previous_next_chapter_links(self, md_path: str, headers: list) -> Tuple[str, str, str]:
         base_name = os.path.basename(md_path)
         rel_path = Utility.get_relative_path(self.GUIDE_TOC, os.path.dirname(md_path))
-        link_to_guide_toc = self.MD_LINK.format(self.GUIDE_TOC_TITLE, rel_path)
+        link_to_guide_toc = self.MD_LINK.format(self.GUIDE_TOC_TITLE, pathlib.Path(rel_path).as_posix())
         idx = self.base_names.index(base_name)
         if idx == 0:
             link_to_previous = link_to_guide_toc
             look_for = os.path.basename(self.base_names[idx + 1])
             next_title, next_md = self.__get_title_and_full_path(headers, look_for)
             rel_path = Utility.get_relative_path(next_md, os.path.dirname(md_path))
-            link_to_next = 'Next Chapter: ' + self.MD_LINK.format(next_title, rel_path)
+            link_to_next = 'Next Chapter: ' + self.MD_LINK.format(next_title, pathlib.Path(rel_path).as_posix())
         elif idx == len(self.base_names) - 1:
             look_for = os.path.basename(self.base_names[idx - 1])
             previous_title, previous_md = self.__get_title_and_full_path(headers, look_for)
             rel_path = Utility.get_relative_path(previous_md, os.path.dirname(md_path))
-            link_to_previous = 'Previous Chapter: ' + self.MD_LINK.format(previous_title, rel_path)
+            link_to_previous = 'Previous Chapter: ' + self.MD_LINK.format(previous_title,
+                                                                          pathlib.Path(rel_path).as_posix())
             link_to_next = link_to_guide_toc
         else:
             look_for = os.path.basename(self.base_names[idx - 1])
@@ -126,9 +128,10 @@ class UsageGuide(object):
             look_for = os.path.basename(self.base_names[idx + 1])
             next_title, next_md = self.__get_title_and_full_path(headers, look_for)
             rel_path = Utility.get_relative_path(previous_md, os.path.dirname(md_path))
-            link_to_previous = 'Previous Chapter: ' + self.MD_LINK.format(previous_title, rel_path)
+            link_to_previous = 'Previous Chapter: ' + self.MD_LINK.format(previous_title,
+                                                                          pathlib.Path(rel_path).as_posix())
             rel_path = Utility.get_relative_path(next_md, os.path.dirname(md_path))
-            link_to_next = 'Next Chapter: ' + self.MD_LINK.format(next_title, rel_path)
+            link_to_next = 'Next Chapter: ' + self.MD_LINK.format(next_title, pathlib.Path(rel_path).as_posix())
         return link_to_guide_toc, link_to_next, link_to_previous
 
     @staticmethod
@@ -146,7 +149,7 @@ class UsageGuide(object):
             '## Table of Contents', ''
         ]
         for header in headers:
-            rel_path = Utility.get_relative_path(header.full_path, toc_file_path)
+            rel_path = pathlib.Path(Utility.get_relative_path(header.full_path, toc_file_path)).as_posix()
             toc.append('{}* [{}]({}#{})'.format((header.level - 1) * '  ', header.heading, rel_path, header.anchor))
         toc.extend([
             '',
