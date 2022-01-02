@@ -46,7 +46,7 @@ The usage of explicit schema fragments is motivated by
 ## Usage
 The `SeismicTraceData` entity definition
 ([schema](../../Authoring/work-product-component/SeismicTraceData.1.0.0.json), 
-[markdown](../../E-R/work-product-component/SeismicTraceData.md))
+[markdown](../../E-R/work-product-component/SeismicTraceData.1.0.0.md))
 has been prepared as example:
 
 ```json
