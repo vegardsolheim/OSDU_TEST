@@ -155,7 +155,7 @@ The chapter anchor value is constructed from the chapter paragraph heading, exam
 When setting up the link for the first time, the anchor needs to be formatted correctly. After the initial set-up the 
 `Scripts/UserGuide.py` swaps the anchors accordingly if the chapter numbers change.
 
-## Table of Contents Generation
+### Table of Contents Generation
 
 `Scripts/UserGuide.py` automatically generates the [table of contents](../README.md) from the chapter headers. Do not
 edit the generated README.md file.

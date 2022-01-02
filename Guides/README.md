@@ -14,7 +14,7 @@
       * [Chapter Header](Chapters/00-Preface.md#chapter-header)
       * [Chapter Footers](Chapters/00-Preface.md#chapter-footers)
       * [Chapter References](Chapters/00-Preface.md#chapter-references)
-  * [Table of Contents Generation](Chapters/00-Preface.md#table-of-contents-generation)
+    * [Table of Contents Generation](Chapters/00-Preface.md#table-of-contents-generation)
     * [Internal Chapter Reference Validation](Chapters/00-Preface.md#internal-chapter-reference-validation)
 * [1 Introduction](Chapters/01-Introduction.md#1-introduction)
   * [1.1 Objective](Chapters/01-Introduction.md#11-objective)
