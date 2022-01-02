@@ -2,9 +2,9 @@
 
 [[_TOC_]]
 
-#  Preface
+# Preface
 
-##  Copyright Notice
+## Copyright Notice
 
 Copyright © 2022, The Open Group
 
@@ -46,7 +46,7 @@ to:
 or by electronic mail to:
 > ogspecs@opengroup.org
 
-##  The Open Group
+## The Open Group
 
 The Open Group is a global consortium that enables the achievement of business objectives through technology standards.
 Our diverse membership of more than 700 organizations includes customers, systems and solutions suppliers, tools
@@ -68,7 +68,7 @@ The Open Group publishes a wide range of technical documentation, most of which 
 and Guides, but which also includes white papers, technical studies, certification and testing documentation, and
 business titles. Full details and a catalog are available at www.opengroup.org/library.
 
-##  This Document
+## This Document
 
 This document is _The Open Group Guide to OSDU Schema Usage_. It has been developed by The Open Group. The collocation 
 with the schema repository attempts to create a tight connection to schema resources and examples, which are validated 
@@ -78,7 +78,7 @@ This guide is intended to clarify certain complexities within the OSDU data defi
 modelers, data loaders, and application developers to understand the intention behind some of the schema design choices
 and avoid misusing the schema.
 
-##  Trademarks
+## Trademarks
 
 ArchiMate®, DirecNet®, Making Standards Work®, Open O® logo, Open O and Check® Certification logo, OpenPegasus®,
 Platform 3.0®, The Open Group®, TOGAF®, UNIX®, UNIXWARE®, and the Open Brand X® logo are registered trademarks and Agile
@@ -110,7 +110,38 @@ In the project view, the chapters will appear ordered as in the Usage Guide. The
 override any chapter numbers inside the markdown file. The `Scripts/UserGuide.py` will update the numbers as well as 
 any internal links. 
 
-### Chapter References
+#### Chapter Header
+
+Each chapter should begin with:
+
+> ```markdown
+> <a name="TOC"></a> [Schema Usage Guide Table of Contents](../README.md)
+>
+>[[_TOC_]]
+>
+>### {##} {{Chapter Title}}
+>```
+
+If the anchor `<a name="TOC"></a>` is missing the anchor and the `[[_TOC_]]` will be added. 
+
+**_Important:_** Initially, replace `{##}`with the chapter number from the mark-down file and `{{Chapter Title}}`. The
+latter can differ from the chapter file name. The link after the TOC anchor will be updated by
+the `Scripts/UserGuide.py`, linking to the previous chapter.
+
+#### Chapter Footers
+
+Each chapter should end with a second level header `## Links` and the following lines (if not, the fragment will be
+added):
+
+>```markdown
+>## Links
+>
+>1. Return to the [Beginning of the Chapter](#TOC)
+>2. Next Chapter: [1 Introduction](01-Introduction.md)
+>3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
+>```
+
+#### Chapter References
 
 Markdown hyperlinks are formatted like:
 
@@ -124,10 +155,17 @@ The chapter anchor value is constructed from the chapter paragraph heading, exam
 When setting up the link for the first time, the anchor needs to be formatted correctly. After the initial set-up the 
 `Scripts/UserGuide.py` swaps the anchors accordingly if the chapter numbers change.
 
+## Table of Contents Generation
+
+`Scripts/UserGuide.py` automatically generates the [table of contents](../README.md) from the chapter headers. Do not
+edit the generated README.md file.
+
 ### Internal Chapter Reference Validation
 
 The hybrid manual/automatic chapter referencing is fragile. To avoid broken links from being published, the 
-`Scripts/UserGuide.py` performs a validation and reports broken links.
+`Scripts/UserGuide.py` performs a validation and reports broken links. This validation extends to **_all_** mark-down 
+documents in the entire schema repository. It is strongly recommended checking and correcting the reported
+anomalies.
 
 ---
 
