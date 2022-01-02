@@ -64,10 +64,12 @@ class UsageGuide(object):
         changed = False
         link_to_guide_toc, link_to_next, link_to_previous = self.__determine_previous_next_chapter_links(md_path,
                                                                                                          headers)
+        header_found = False
+        new_toc_anchor = '{} {}'.format(self.TOC_ANCHOR, link_to_previous)
         new_lines = copy.deepcopy(lines)
         for i, line in enumerate(lines):
             if line.startswith(self.TOC_ANCHOR):
-                new_toc_anchor = '{} {}'.format(self.TOC_ANCHOR, link_to_previous)
+                header_found = True
                 if new_toc_anchor != line:
                     new_lines[i] = new_toc_anchor
                     changed = True
@@ -78,16 +80,28 @@ class UsageGuide(object):
                 idx = i + 2
                 break
         if idx == -1:
-            return changed, new_lines
-        new_lines[idx] = '1. Return to the [Beginning of the Chapter](#TOC)'
-        changed = changed or lines[idx] != new_lines[idx]
-        idx += 1
-        new_lines[idx] = '2. {}'.format(link_to_next)
-        changed = changed or lines[idx] != new_lines[idx]
-        idx += 1
-        new_lines[idx] = '3. Browse to the {}'.format(link_to_guide_toc)
-        changed = changed or lines[idx] != new_lines[idx]
+            new_lines.extend(['', '---', '', '## Links', ''])
+            idx = len(new_lines)
+        chg, idx = self.__add_footer_line(new_lines, idx, '1. Return to the [Beginning of the Chapter](#TOC)')
+        changed = changed or chg
+        chg, idx = self.__add_footer_line(new_lines, idx, '2. {}'.format(link_to_next))
+        changed = changed or chg
+        chg, idx = self.__add_footer_line(new_lines, idx, '3. Browse to the {}'.format(link_to_guide_toc))
+        changed = changed or chg
+        if not header_found:
+            new_lines = [new_toc_anchor, '', '[[_TOC_]]', ''] + new_lines
+            changed = True
         return changed, new_lines
+
+    @staticmethod
+    def __add_footer_line(lines: list, idx: int, line_to_add_or_update) -> Tuple[bool, int]:
+        if idx >= len(lines):
+            lines.append(line_to_add_or_update)
+            changed = True
+        else:
+            changed =  line_to_add_or_update != lines[idx]
+            lines[idx] = line_to_add_or_update
+        return changed, idx+1
 
     def __determine_previous_next_chapter_links(self, md_path: str, headers: list) -> Tuple[str, str, str]:
         base_name = os.path.basename(md_path)
@@ -193,12 +207,14 @@ class UsageGuide(object):
                     continue
                 title = UsageGuide.__clean_decorators(title)
                 ch_count = UsageGuide.__increment(level, level_count)
-                anchor = title
-                for decorator in ['(', ')', '{', '}', '[', ')', '/']:
-                    anchor = anchor.replace(decorator, '')
+                anchor = ValidateInternalLinks.clean_anchor(title)
                 parts = [t.lower() for t in anchor.split()]
-                anchor = '{}-{}'.format(ch_count.replace('.', ''), '-'.join(parts))
-                header = '{} {}'.format(ch_count, title)
+                if ch_count != '':
+                    anchor = '{}-{}'.format(ch_count.replace('.', ''), '-'.join(parts))
+                    header = '{} {}'.format(ch_count, title)
+                else:
+                    anchor = '-'.join(parts)
+                    header = title
                 headers.append(Header(anchor, header, level, line, os.path.basename(file), file))
         return headers
 
@@ -226,5 +242,88 @@ class UsageGuide(object):
         return '.'.join(parts)
 
 
+class ValidateInternalLinks(object):
+    def __init__(self):
+        self.outgoings = {}
+        self.anchors = {}
+        files = Utility.find_files([], Constants.SCHEMA_ROOT, '*.md')
+        for md_path in files:
+            with open(md_path, encoding=Constants.UTF8) as f:
+                content = f.read()
+            self.__extract_outgoing_links(md_path, content)
+            self.__extract_anchors(md_path, content)
+
+    def __extract_outgoing_links(self, md_path: str, content: str):
+        links = dict(UsageGuide.INLINE_LINK_RE.findall(content))
+        for key, value in links.items():
+            if not value.startswith('http'):  # internal link
+                link_specs = self.outgoings.get(md_path, [])
+                link_specs.append((key, value))
+                self.outgoings[md_path] = link_specs
+
+    def __extract_anchors(self, md_path: str, content: str):
+        lines = content.split('\n')
+        for line in lines:
+            anchor_str = None
+            if line.startswith('#'):
+                anchor_str = self.clean_anchor(line)
+                parts = [t.lower() for t in anchor_str.split()]
+                anchor_str = '-'.join(parts)
+            elif '<a name="' in line:  # hand-crafted anchors
+                anchor_str = line[line.index('<a name=')+9:].split('"')[0]
+            if anchor_str is not None:
+                anchors = self.anchors.get(md_path, [])
+                anchors.append(anchor_str)
+                self.anchors[md_path] = anchors
+
+    def validate(self):
+        for md_path, out_specs in self.outgoings.items():
+            for text, link in out_specs:
+                if text == 'Text' and link in [
+                    '#chapter-anchor',
+                    'chapter-file-path.md#chapter-anchor',
+                ]:
+                    continue
+                elif link.startswith('#'):
+                    self.__validate_internal_link(md_path, text, link[1:])
+                elif '.md#' in link:
+                    self.__validate_markdown_link(md_path, text, link)
+                else:
+                    self.__validate_file_reference(md_path, text, link.replace('//tree/master', '/'))
+
+    def __validate_internal_link(self, md_path, text, link) -> bool:
+        if link not in self.anchors.get(md_path, []):
+            print('Internal {} Text: "{}" Link:"{}"'.format(md_path, text, link))
+            return False
+        return True
+
+    def __validate_markdown_link(self, md_path, text, link):
+        base_path = os.path.dirname(md_path)
+        path = os.path.join(base_path, link.split('#')[0])
+        if not os.path.exists(path):
+            print('MD file reference {} Text: "{}" Link:"{}"'.format(md_path, text, link))
+            return False
+        anchor = link.split('#')[-1]
+        if anchor not in self.anchors.get(os.path.normpath(path), []):
+            print('MD file anchor    {} Text: "{}" Link:"{}"'.format(md_path, text, link))
+            return False
+        return True
+
+    @staticmethod
+    def __validate_file_reference(md_path, text, link) -> bool:
+        base_path = os.path.dirname(md_path)
+        path = os.path.join(base_path, link.split('#')[0])
+        if not os.path.exists(path):
+            print('File ref {} Text: "{}" Link:"{}"'.format(md_path, text, link))
+            return False
+        return True
+
+    @staticmethod
+    def clean_anchor(anchor: str) -> str:
+        return re.sub('!|@|#|$|\(|\/|\)|\{|\}|\[|\]|,|\.|;|- |:', '', anchor)
+
+
 if __name__ == '__main__':
     UsageGuide()
+    vvv = ValidateInternalLinks()
+    vvv.validate()
