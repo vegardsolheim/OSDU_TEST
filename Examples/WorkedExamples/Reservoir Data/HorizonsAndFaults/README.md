@@ -1,4 +1,4 @@
-# HORIZONS AND FAULT EXAMPLE (example delivered By Emerson)
+# HORIZONS AND FAULT EXAMPLE (data provided by Emerson)
 
 
 **To realize this worked examples, The original V2.0.1 Epc were firstly migrated from RESQML V2.0.1 to V2.2, then by using the RESQML Web Studio some more information was added to populate by values some attributes.**
