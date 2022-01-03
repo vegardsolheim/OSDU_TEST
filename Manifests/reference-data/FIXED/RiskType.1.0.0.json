@@ -50,11 +50,11 @@
       },
       "data": {
         "Name": "Event",
-        "Description": "Use when reporting an actual event occuring on a wellbore",
+        "Description": "Use when reporting an actual event occurring on a wellbore",
         "Code": "EVENT",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Published/RiskType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook Published/RiskType.1.0.0.xlsx; commit SHA 6d56d60b.",
+        "CommitDate": "2022-01-03T15:16:25+01:00"
       }
     },
     {
