@@ -2,7 +2,9 @@ import copy
 import os
 import re
 import pathlib
-from typing import Tuple
+import openpyxl
+import csv
+from typing import Tuple, Union
 from Scripts.Utility import Utility
 from Scripts.Constants import Constants
 
@@ -100,9 +102,9 @@ class UsageGuide(object):
             lines.append(line_to_add_or_update)
             changed = True
         else:
-            changed =  line_to_add_or_update != lines[idx]
+            changed = line_to_add_or_update != lines[idx]
             lines[idx] = line_to_add_or_update
-        return changed, idx+1
+        return changed, idx + 1
 
     def __determine_previous_next_chapter_links(self, md_path: str, headers: list) -> Tuple[str, str, str]:
         base_name = os.path.basename(md_path)
@@ -245,6 +247,161 @@ class UsageGuide(object):
         return '.'.join(parts)
 
 
+class GlossaryItem(object):
+    SYNONYM_KIND = 'Synonym'
+    MAPPING_KIND_CODE = 'Mapping'
+    PRP = {'Term': '__term',
+           'MappingKind': '__mapping_kind',
+           'OSDU-Entities': '__osdu_entities',
+           'Explanation': '__explanation',
+           'SeeAlso': '__see_also',
+           'RelatedObjects': '__related_objects'}
+
+    def __init__(self, properties: dict):
+        for k, v in properties.items():
+            if k in self.PRP:
+                self.__setattr__(self.PRP[k], v)
+
+    def term(self) -> Union[str, None]:
+        try:
+            return self.__getattribute__(self.PRP['Term'])
+        except AttributeError:
+            return None
+
+    def mapping_kind(self) -> Union[str, None]:
+        try:
+            return self.__getattribute__(self.PRP['MappingKind'])
+        except AttributeError:
+            return 'Synonym'
+
+    def osdu_entities(self) -> Union[str, None]:
+        try:
+            return self.__getattribute__(self.PRP['OSDU-Entities'])
+        except AttributeError:
+            return None
+
+    def explanation(self) -> Union[str, None]:
+        try:
+            return self.__getattribute__(self.PRP['Explanation'])
+        except AttributeError:
+            return None
+
+    def see_also(self) -> Union[str, None]:
+        try:
+            return self.__getattribute__(self.PRP['SeeAlso'])
+        except AttributeError:
+            return None
+
+    def related_objects(self) -> Union[str, None]:
+        try:
+            return self.__getattribute__(self.PRP['RelatedObjects'])
+        except AttributeError:
+            return None
+
+    def __str__(self):
+        return '{} -> {}'.format(str(self.term()), str(self.explanation()))
+
+
+class Glossary(object):
+    GLOSSARY_XLSX = ['_doc', 'GlossaryAndIndexResources', 'Glossary.xlsx']
+    MAPPING_CSV = ['_doc', 'GlossaryAndIndexResources', 'EntitySynonymMapping.csv']
+    GLOSSARY_DOC = ['Guides', 'Chapters', '98-Glossary.md']
+    SHEET_NAME = 'Glossary'
+
+    def __init__(self):
+        self.glossary_items = self.__read_glossary_xlsx()
+        self.glossary_items.extend(self.__read_glossary_csv())
+        self.__create_glossary()
+
+    def __create_glossary(self):
+        lines = ['# Glossary of Terms', '']
+        terms = {}
+        for glossary_item in self.glossary_items:
+            if glossary_item.mapping_kind() == GlossaryItem.SYNONYM_KIND and \
+                    glossary_item.explanation() is not None:
+                items = terms.get(glossary_item.term(), [])
+                parts = []
+                if glossary_item.osdu_entities() is not None:
+                    parts.append( '({})'.format(glossary_item.osdu_entities()))
+                parts.append(glossary_item.explanation())
+                explanation = ' '.join(parts)
+                items.append(explanation)
+                terms[glossary_item.term()] = items
+        letter = ''
+        for term in sorted(terms, key=str.casefold):
+            if term.upper()[0] != letter:
+                letter = term.upper()[0]
+                lines.extend(['', '## {}'.format(letter), ''])
+            indent = '  ' if len(terms[term]) > 1 else ''
+            if len(terms[term]) > 1:
+                lines.append('* **{}**'.format(term))
+                for item in terms[term]:
+                    lines.extend(self.__add_a_single_item(term, item, None, indent))
+                    # lines.append('  * {}'.format(item))
+            elif len(terms[term]) == 1:
+                lines.extend(self.__add_a_single_item(term, terms[term][0], None, indent))
+        path = os.path.join(Constants.SCHEMA_ROOT, *self.GLOSSARY_DOC)
+        Utility.save_md(lines, path)
+
+    @staticmethod
+    def __add_a_single_item(term: str, explanation: str, see_also: Union[str, None], indent='') -> list:
+        e_parts = explanation.split('\n')
+        lines = []
+        formatted = any(
+            len(part.strip()) > 0
+            and (part.strip()[0] == '*'
+            or part.strip()[0].isnumeric())
+            for part in e_parts
+        )
+        if formatted:
+            lines.append('* **{}**<br>'.format(term))
+            for part in e_parts:
+                lines.append('{}  {}'.format(indent, part))
+            if see_also is not None:
+                lines.append('{}  * {}'.format(indent, see_also))
+        else:
+            e_parts.insert(0, '{}* **{}**'.format(indent, term))
+            if see_also is not None:
+                e_parts.append(see_also)
+            prefix = '<br>\n  ' + indent
+            lines.append(prefix.join(e_parts))
+        return lines
+
+    def __read_glossary_csv(self) -> list:
+        items = []
+        path = os.path.join(Constants.SCHEMA_ROOT, *self.MAPPING_CSV)
+        with open(path, newline='') as csvfile:
+            csv_reader = csv.reader(csvfile)
+            header = []
+            for row in csv_reader:
+                if not header:
+                    header = row
+                else:
+                    record = {header[i]: v for i, v in enumerate(row)}
+                    items.append(GlossaryItem(record))
+        return items
+
+    def __read_glossary_xlsx(self) -> list:
+        items = []
+        path = os.path.join(Constants.SCHEMA_ROOT, *self.GLOSSARY_XLSX)
+        wb = openpyxl.load_workbook(filename=path, data_only=True)
+        if self.SHEET_NAME in wb.sheetnames:
+            header = {}
+            ws = wb[self.SHEET_NAME]
+            for row in ws.iter_rows():
+                record = {}
+                fill_header = not header
+                for cell in row:
+                    if fill_header:
+                        header[cell.column] = cell.value
+                        header[cell.value] = cell.column
+                    elif cell.value is not None:
+                        record[header[cell.column]] = cell.value
+                if record:
+                    items.append(GlossaryItem(record))
+        return items
+
+
 class ValidateInternalLinks(object):
     def __init__(self):
         self.outgoings = {}
@@ -273,7 +430,7 @@ class ValidateInternalLinks(object):
                 parts = [t.lower() for t in anchor_str.split()]
                 anchor_str = '-'.join(parts)
             elif '<a name="' in line:  # hand-crafted anchors
-                anchor_str = line[line.index('<a name=')+9:].split('"')[0]
+                anchor_str = line[line.index('<a name=') + 9:].split('"')[0]
             if anchor_str is not None:
                 anchors = self.anchors.get(md_path, [])
                 anchors.append(anchor_str)
@@ -327,6 +484,7 @@ class ValidateInternalLinks(object):
 
 
 if __name__ == '__main__':
-    UsageGuide()
-    vvv = ValidateInternalLinks()
-    vvv.validate()
+    gi = Glossary()
+    # UsageGuide()
+    # vvv = ValidateInternalLinks()
+    # vvv.validate()
