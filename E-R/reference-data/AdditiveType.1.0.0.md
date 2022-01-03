@@ -70,6 +70,7 @@ Items added to cement slurry or cement spacers, washes and fluids
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,56 +100,56 @@ Items added to cement slurry or cement spacers, washes and fluids
 * The table below shows all 48 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--AdditiveType:`|Code|Name|Description|AttributionAuthority|ID|Source|
-|-----|-----|-----|-----|-----|-----|-----|
-|Accelerator|Accelerator|Accelerator|Accelerator|SLB|Accelerator|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Anti%20Foam|Anti Foam|Anti Foam|Anti Foam|Shell|Anti%20Foam|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Anti%20Gelation|Anti Gelation|Anti Gelation|Anti Gelation|Shell|Anti%20Gelation|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Anti%20Settling|Anti Settling|Anti Settling|Anti Settling|Shell|Anti%20Settling|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Anti%20Static|Anti Static|Anti Static|Anti Static|Shell|Anti%20Static|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Antifoam|Antifoam |Antifoam |Antifoam |SLB|Antifoam|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Bactericide|Bactericide|Bactericide|Bactericide|Shell|Bactericide|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Bond%20Accelerator|Bond Accelerator|Bond Accelerator|Bond Accelerator|Shell|Bond%20Accelerator|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Bonding%20Agent|Bonding Agent|Bonding Agent|Bonding Agent|Shell|Bonding%20Agent|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Cement|Cement|Cement|Cement|Shell|Cement|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Corrosion%20Inhibitor|Corrosion Inhibitor|Corrosion Inhibitor|Corrosion Inhibitor|Shell|Corrosion%20Inhibitor|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Defoamer|Defoamer|Defoamer|Defoamer|Shell|Defoamer|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Dispenser|Dispenser|Dispenser|Dispenser|Shell|Dispenser|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Dispersant|Dispersant|Dispersant|Dispersant|SLB|Dispersant|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Dye|Dye|Dye|Dye|Shell|Dye|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Emulsifier|Emulsifier|Emulsifier|Emulsifier|Shell|Emulsifier|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Expansion|Expansion|Expansion|Expansion|Shell|Expansion|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Extender|Extender|Extender|Extender|SLB|Extender|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Fe%20sequestering|Fe sequestering|Fe sequestering|Fe sequestering|Shell|Fe%20sequestering|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Fiber|Fiber|Fiber|Fiber|Shell|Fiber|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Flow%20Enhancer|Flow Enhancer|Flow Enhancer|Flow Enhancer|Shell|Flow%20Enhancer|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Fluid%20Loss|Fluid Loss|Fluid Loss|Fluid Loss|SLB|Fluid%20Loss|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Foaming%20Agent|Foaming Agent|Foaming Agent|Foaming Agent|Shell|Foaming%20Agent|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Formation%20Sealer|Formation Sealer|Formation Sealer|Formation Sealer|Shell|Formation%20Sealer|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Free%20Water%20Ctrl|Free Water Ctrl|Free Water Ctrl|Free Water Ctrl|Shell|Free%20Water%20Ctrl|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Free%20Water|Free Water|Free Water|Free Water|Shell|Free%20Water|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Friction%20Reducing|Friction Reducing |Friction Reducing |Friction Reducing |SLB|Friction%20Reducing|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Gas%20Migration|Gas Migration|Gas Migration|Gas Migration|Shell|Gas%20Migration|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Gelling%20Agent|Gelling Agent|Gelling Agent|Gelling Agent|Shell|Gelling%20Agent|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Light%20Weight|Light Weight|Light Weight|Light Weight|Shell|Light%20Weight|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Liquid%20Extender|Liquid Extender|Liquid Extender|Liquid Extender|Shell|Liquid%20Extender|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Lost%20circulation|Lost circulation|Lost circulation|Lost circulation|SLB|Lost%20circulation|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Mixing%20Fluid|Mixing Fluid|Mixing Fluid|Mixing Fluid|Shell|Mixing%20Fluid|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Mutual%20Solvent|Mutual Solvent|Mutual Solvent|Mutual Solvent|Shell|Mutual%20Solvent|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Preflush|Preflush|Preflush|Preflush|Shell|Preflush|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Retarder%20Acc|Retarder Acc|Retarder Acc|Retarder Acc|Shell|Retarder%20Acc|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Retarder|Retarder|Retarder|Retarder|SLB|Retarder|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Scale%20Inhibitor|Scale Inhibitor|Scale Inhibitor|Scale Inhibitor|Shell|Scale%20Inhibitor|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Solvent|Solvent|Solvent|Solvent|Shell|Solvent|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Spacer|Spacer|Spacer|Spacer|Shell|Spacer|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Stabilizer|Stabilizer|Stabilizer|Stabilizer|Shell|Stabilizer|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Strength|Strength|Strength|Strength|Shell|Strength|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Surfactant|Surfactant|Surfactant|Surfactant|Shell|Surfactant|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Suspending%20Agent|Suspending Agent|Suspending Agent|Suspending Agent|Shell|Suspending%20Agent|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Thixotropic|Thixotropic|Thixotropic|Thixotropic|Shell|Thixotropic|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Viscosifier|Viscosifier|Viscosifier|Viscosifier|SLB|Viscosifier|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Water%20sensitive|Water sensitive|Water sensitive|Water sensitive|Shell|Water%20sensitive|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
-|Weighting%20agent|Weighting agent|Weighting agent|Weighting agent|SLB|Weighting%20agent|Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9.|
+|`id` with prefix `namespace:reference-data--AdditiveType:`|Code|Name|Description|AttributionAuthority|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Accelerator|Accelerator|Accelerator|Accelerator|SLB|Accelerator|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Anti%20Foam|Anti Foam|Anti Foam|Anti Foam|Shell|Anti%20Foam|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Anti%20Gelation|Anti Gelation|Anti Gelation|Anti Gelation|Shell|Anti%20Gelation|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Anti%20Settling|Anti Settling|Anti Settling|Anti Settling|Shell|Anti%20Settling|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Anti%20Static|Anti Static|Anti Static|Anti Static|Shell|Anti%20Static|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Antifoam|Antifoam |Antifoam |Antifoam |SLB|Antifoam|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Bactericide|Bactericide|Bactericide|Bactericide|Shell|Bactericide|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Bond%20Accelerator|Bond Accelerator|Bond Accelerator|Bond Accelerator|Shell|Bond%20Accelerator|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Bonding%20Agent|Bonding Agent|Bonding Agent|Bonding Agent|Shell|Bonding%20Agent|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Cement|Cement|Cement|Cement|Shell|Cement|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Corrosion%20Inhibitor|Corrosion Inhibitor|Corrosion Inhibitor|Corrosion Inhibitor|Shell|Corrosion%20Inhibitor|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Defoamer|Defoamer|Defoamer|Defoamer|Shell|Defoamer|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Dispenser|Dispenser|Dispenser|Dispenser|Shell|Dispenser|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Dispersant|Dispersant|Dispersant|Dispersant|SLB|Dispersant|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Dye|Dye|Dye|Dye|Shell|Dye|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Emulsifier|Emulsifier|Emulsifier|Emulsifier|Shell|Emulsifier|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Expansion|Expansion|Expansion|Expansion|Shell|Expansion|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Extender|Extender|Extender|Extender|SLB|Extender|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Fe%20sequestering|Fe sequestering|Fe sequestering|Fe sequestering|Shell|Fe%20sequestering|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Fiber|Fiber|Fiber|Fiber|Shell|Fiber|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Flow%20Enhancer|Flow Enhancer|Flow Enhancer|Flow Enhancer|Shell|Flow%20Enhancer|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Fluid%20Loss|Fluid Loss|Fluid Loss|Fluid Loss|SLB|Fluid%20Loss|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Foaming%20Agent|Foaming Agent|Foaming Agent|Foaming Agent|Shell|Foaming%20Agent|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Formation%20Sealer|Formation Sealer|Formation Sealer|Formation Sealer|Shell|Formation%20Sealer|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Free%20Water%20Ctrl|Free Water Ctrl|Free Water Ctrl|Free Water Ctrl|Shell|Free%20Water%20Ctrl|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Free%20Water|Free Water|Free Water|Free Water|Shell|Free%20Water|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Friction%20Reducing|Friction Reducing |Friction Reducing |Friction Reducing |SLB|Friction%20Reducing|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Gas%20Migration|Gas Migration|Gas Migration|Gas Migration|Shell|Gas%20Migration|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Gelling%20Agent|Gelling Agent|Gelling Agent|Gelling Agent|Shell|Gelling%20Agent|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Light%20Weight|Light Weight|Light Weight|Light Weight|Shell|Light%20Weight|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Liquid%20Extender|Liquid Extender|Liquid Extender|Liquid Extender|Shell|Liquid%20Extender|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Lost%20circulation|Lost circulation|Lost circulation|Lost circulation|SLB|Lost%20circulation|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Mixing%20Fluid|Mixing Fluid|Mixing Fluid|Mixing Fluid|Shell|Mixing%20Fluid|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Mutual%20Solvent|Mutual Solvent|Mutual Solvent|Mutual Solvent|Shell|Mutual%20Solvent|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Preflush|Preflush|Preflush|Preflush|Shell|Preflush|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Retarder%20Acc|Retarder Acc|Retarder Acc|Retarder Acc|Shell|Retarder%20Acc|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Retarder|Retarder|Retarder|Retarder|SLB|Retarder|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Scale%20Inhibitor|Scale Inhibitor|Scale Inhibitor|Scale Inhibitor|Shell|Scale%20Inhibitor|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Solvent|Solvent|Solvent|Solvent|Shell|Solvent|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Spacer|Spacer|Spacer|Spacer|Shell|Spacer|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Stabilizer|Stabilizer|Stabilizer|Stabilizer|Shell|Stabilizer|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Strength|Strength|Strength|Strength|Shell|Strength|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Surfactant|Surfactant|Surfactant|Surfactant|Shell|Surfactant|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Suspending%20Agent|Suspending Agent|Suspending Agent|Suspending Agent|Shell|Suspending%20Agent|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Thixotropic|Thixotropic|Thixotropic|Thixotropic|Shell|Thixotropic|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Viscosifier|Viscosifier|Viscosifier|Viscosifier|SLB|Viscosifier|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Water%20sensitive|Water sensitive|Water sensitive|Water sensitive|Shell|Water%20sensitive|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Weighting%20agent|Weighting agent|Weighting agent|Weighting agent|SLB|Weighting%20agent|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -198,5 +199,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

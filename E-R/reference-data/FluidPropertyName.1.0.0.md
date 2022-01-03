@@ -70,6 +70,7 @@ Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,29 +100,29 @@ Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio
 * The table below shows all 21 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FluidPropertyName:`|Code|Name|Description|ID|Source|
-|-----|-----|-----|-----|-----|-----|
-|6%20rpm|6 rpm|6 rpm|6 rpm|6%20rpm|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|Chlorides|Chlorides|Chlorides|Chlorides|Chlorides|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|Comments|Comments|Comments|Comments|Comments|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|Density|Density|Density|Density|Density|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|ElectStab|ElectStab|ElectStab|ElectStab|ElectStab|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|Filtrate%20API%20FL|Filtrate API FL|Filtrate API FL|Filtrate API FL|Filtrate%20API%20FL|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|FiltrateHthp|FiltrateHthp|FiltrateHthp|FiltrateHthp|FiltrateHthp|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|Gel10Min|Gel10Min|Gel10Min|Gel10Min|Gel10Min|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|Gel10Sec|Gel10Sec|Gel10Sec|Gel10Sec|Gel10Sec|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|Gel30Min|Gel30Min|Gel30Min|Gel30Min|Gel30Min|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|HTHP%20Temp%20%28Deg%20F%29|HTHP Temp (Deg F)|HTHP Temp (Deg F)|HTHP Temp (Deg F)|HTHP%20Temp%20%28Deg%20F%29|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|Lime|Lime|Lime|Lime|Lime|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|Oil%2FWater%20Ratio|Oil/Water Ratio|Oil/Water Ratio|Oil/Water Ratio|Oil%2FWater%20Ratio|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|Ph|Ph|Ph|Ph|Ph|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|Potassium|Potassium|Potassium|Potassium|Potassium|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|Pv|Pv|Pv|Pv|Pv|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|TCT|TCT|TCT|TCT|TCT|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|TSS|TSS|TSS|TSS|TSS|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|Tau0|Tau0|Tau0|Tau0|Tau0|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|Type|Type|Type|Type|Type|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
-|Yp|Yp|Yp|Yp|Yp|Workbook Authoring/FluidPropertyName.1.0.0.xlsx; commit SHA 0445bd22.|
+|`id` with prefix `namespace:reference-data--FluidPropertyName:`|Code|Name|Description|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|6%20rpm|6 rpm|6 rpm|6 rpm|6%20rpm|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Chlorides|Chlorides|Chlorides|Chlorides|Chlorides|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Comments|Comments|Comments|Comments|Comments|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Density|Density|Density|Density|Density|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|ElectStab|ElectStab|ElectStab|ElectStab|ElectStab|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Filtrate%20API%20FL|Filtrate API FL|Filtrate API FL|Filtrate API FL|Filtrate%20API%20FL|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|FiltrateHthp|FiltrateHthp|FiltrateHthp|FiltrateHthp|FiltrateHthp|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Gel10Min|Gel10Min|Gel10Min|Gel10Min|Gel10Min|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Gel10Sec|Gel10Sec|Gel10Sec|Gel10Sec|Gel10Sec|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Gel30Min|Gel30Min|Gel30Min|Gel30Min|Gel30Min|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|HTHP%20Temp%20%28Deg%20F%29|HTHP Temp (Deg F)|HTHP Temp (Deg F)|HTHP Temp (Deg F)|HTHP%20Temp%20%28Deg%20F%29|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Lime|Lime|Lime|Lime|Lime|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Oil%2FWater%20Ratio|Oil/Water Ratio|Oil/Water Ratio|Oil/Water Ratio|Oil%2FWater%20Ratio|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Ph|Ph|Ph|Ph|Ph|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Potassium|Potassium|Potassium|Potassium|Potassium|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Pv|Pv|Pv|Pv|Pv|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|TCT|TCT|TCT|TCT|TCT|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|TSS|TSS|TSS|TSS|TSS|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Tau0|Tau0|Tau0|Tau0|Tau0|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Type|Type|Type|Type|Type|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Yp|Yp|Yp|Yp|Yp|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -171,5 +172,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

@@ -70,6 +70,7 @@ Name of lithostratigraphy, regionally dependent
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,13 +100,13 @@ Name of lithostratigraphy, regionally dependent
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--LithoStratigraphy:`|Code|Name|Description|AttributionAuthority|ID|Source|
-|-----|-----|-----|-----|-----|-----|-----|
-|Bed|Bed|Bed|A bed is a lithologically distinct layer within a member or formation and is the smallest recognisable stratigraphic unit. These are not normally named, but may be in the case of a marker horizon|OSDU|Bed|Workbook Authoring/LithoStratigraphy.1.0.0.xlsx; commit SHA 07ba7f09.|
-|Formation|Formation|Formation|Formations are the primary units used in the subdivision of a sequence and may vary in scale from tens of centimetres to kilometres. They should be distinct lithologically from other formations, although the boundaries do not need to be sharp. To be formally recognised, a formation must have sufficient extent to be useful in mapping an area.|OSDU|Formation|Workbook Authoring/LithoStratigraphy.1.0.0.xlsx; commit SHA 07ba7f09.|
-|Group|Group|Group|A group is a set of two or more formations that share certain lithological characteristics. A group may be made up of different formations in different geographical areas and individual formations may appear in more than one group|OSDU|Group|Workbook Authoring/LithoStratigraphy.1.0.0.xlsx; commit SHA 07ba7f09.|
-|Member|Member|Member|A member is a named lithologically distinct part of a formation. Not all formations are subdivided in this way and even where they are recognized, they may only form part of the formation. A member need not be mappable at the same scale as a formation.|OSDU|Member|Workbook Authoring/LithoStratigraphy.1.0.0.xlsx; commit SHA 07ba7f09.|
-|Supergroup|Supergroup|Supergroup|A supergroup is a set of two or more associated groups and/or formations that share certain lithological characteristics. A supergroup may be made up of different groups in different geographical areas|OSDU|Supergroup|Workbook Authoring/LithoStratigraphy.1.0.0.xlsx; commit SHA 07ba7f09.|
+|`id` with prefix `namespace:reference-data--LithoStratigraphy:`|Code|Name|Description|AttributionAuthority|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Bed|Bed|Bed|A bed is a lithologically distinct layer within a member or formation and is the smallest recognisable stratigraphic unit. These are not normally named, but may be in the case of a marker horizon|OSDU|Bed|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Formation|Formation|Formation|Formations are the primary units used in the subdivision of a sequence and may vary in scale from tens of centimetres to kilometres. They should be distinct lithologically from other formations, although the boundaries do not need to be sharp. To be formally recognised, a formation must have sufficient extent to be useful in mapping an area.|OSDU|Formation|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Group|Group|Group|A group is a set of two or more formations that share certain lithological characteristics. A group may be made up of different formations in different geographical areas and individual formations may appear in more than one group|OSDU|Group|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Member|Member|Member|A member is a named lithologically distinct part of a formation. Not all formations are subdivided in this way and even where they are recognized, they may only form part of the formation. A member need not be mappable at the same scale as a formation.|OSDU|Member|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Supergroup|Supergroup|Supergroup|A supergroup is a set of two or more associated groups and/or formations that share certain lithological characteristics. A supergroup may be made up of different groups in different geographical areas|OSDU|Supergroup|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -155,5 +156,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

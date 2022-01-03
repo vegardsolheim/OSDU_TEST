@@ -15,34 +15,56 @@ from Scripts.SupportedFormatsReport import SupportedFormatsReport
 from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
 from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
+from Scripts.Progress import Progress
+from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
+
+
+class ErAnalyzerArguments(object):
+    SUPPRESS_V = 'AbstractCommonResources,AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem'
+
+    def __init__(self):
+        self.e = None
+        self.priority = 'Published,Authoring'
+        self.g = False
+        self.skip = None
+        self.ref_val_workbooks = False
+        self.review_template = None
+        self.suppress = self.SUPPRESS_V
 
 
 class ErAnalyzer(object):
-    def __init__(self):
-        parser = argparse.ArgumentParser(
-            description="Analyze the entity relationships, create E-R diagrams (PlantUML) and markdown "
-                        "documentation for each entity.")
-        parser.add_argument('-e', type=str,
-                            help='The entity name to analyze (must match a file name with the same name); '
-                                 'no argument: create E-R diagrams for all entities in the Generated folder.',
-                            default=None)
-        parser.add_argument('-priority', type=str,
-                            help='prioritize proposed over published reference values, e.g. "Published,Authoring"',
-                            default='Published,Authoring')
-        parser.add_argument('-g', action='store_true', help='generate png images from PlantUML files', default=False)
-        parser.add_argument('-ref_val_workbooks', action='store_true',
-                            help='Create not yet existing reference value workbooks for reference value types',
-                            default=False)
-        parser.add_argument('-skip', type=str, help='include reference type relationships in E-R diagram',
-                            default=None)
-        parser.add_argument('-review_template', type=str, help='create a property list for review proposal workbooks. '
-                                                               'The value is an entity name.',
-                            default=None)
-        suppress = 'AbstractCommonResources,AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem'
-        parser.add_argument('-suppress', type=str,
-                            help='suppress property expansion for this comma-separated type list. Default: ' + suppress,
-                            default=suppress)
-        arguments = parser.parse_args()
+    def __init__(self, in_app=None):
+        if in_app is None:
+            parser = argparse.ArgumentParser(
+                description="Analyze the entity relationships, create E-R diagrams (PlantUML) and markdown "
+                            "documentation for each entity.")
+            parser.add_argument('-e', type=str,
+                                help='The entity name to analyze (must match a file name with the same name); '
+                                     'no argument: create E-R diagrams for all entities in the Generated folder.',
+                                default=None)
+            parser.add_argument('-priority', type=str,
+                                help='prioritize proposed over published reference values, e.g. "Published,Authoring"',
+                                default='Published,Authoring')
+            parser.add_argument('-g', action='store_true', help='generate png images from PlantUML files',
+                                default=False)
+            parser.add_argument('-ref_val_workbooks', action='store_true',
+                                help='Create not yet existing reference value workbooks for reference value types',
+                                default=False)
+            parser.add_argument('-skip', type=str, help='include reference type relationships in E-R diagram',
+                                default=None)
+            parser.add_argument('-review_template', type=str,
+                                help='create a property list for review proposal workbooks. '
+                                     'The value is an entity name.',
+                                default=None)
+            parser.add_argument('-suppress', type=str,
+                                help='suppress property expansion for this comma-separated type list. Default: ' +
+                                     ErAnalyzerArguments.SUPPRESS_V,
+                                default=ErAnalyzerArguments.SUPPRESS_V)
+            arguments = parser.parse_args()
+        elif isinstance(in_app, ErAnalyzerArguments):
+            arguments = in_app
+        else:
+            arguments = ErAnalyzerArguments()
         self.entity_dependencies = EntityDependencies().ENTITY_DEPENDENCIES
         self.dependency_file = EntityDependencies().ENTITY_DEPENDENCIES_PATH
         self.generate_review_proposal = arguments.review_template
@@ -59,11 +81,13 @@ class ErAnalyzer(object):
             self.skip_filter = re.compile('.+Type')  # drop all entities with Type in the name
         self.do_all = arguments.e is None
         entities = self.__all_entities() if self.do_all else arguments.e.split(',')
+        Progress.DOCUMENTATION_RANGE = 2 * len(entities)
         # round 1, make e-r puml
         for entity in entities:
             print('Working on E-R for {}'.format(entity))
             self.abstract_type = entity.startswith('Abstract')
             self.__create_single_e_r(entity)
+            Progress.increment_documentations()
 
         if arguments.g:
             self.__generate_plant_uml_png()
@@ -76,12 +100,14 @@ class ErAnalyzer(object):
         Logger.report(report_spelling=False)
 
     def __create_reports(self, entities):
+        Report.ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
         workbook_reader = ReferenceValueManifestReader(self.pub_proposed_priority)
         for entity in entities:
             if not Constants.skip_this(entity):
                 print('Working on markdown for {}'.format(entity))
                 dependencies = self.entity_dependencies.get(entity, None)
                 Report(entity, dependencies, workbook_reader, self.generate_review_proposal, self.suppressed_items)
+            Progress.increment_documentations()
         IndexerHintsReport.save(Report.ENTITY_TYPE_TO_MD)
         VirtualPropertiesReport.save(Report.ENTITY_TYPE_TO_MD)
         Report.create_e_r_readme()
@@ -245,9 +271,9 @@ class ErAnalyzer(object):
                 if target_entity is None:
                     continue  # give up
                 if (
-                    self.skip_filter is not None
-                    and not self.__do_expand(target_entity)
-                    and not self.abstract_type
+                        self.skip_filter is not None
+                        and not self.__do_expand(target_entity)
+                        and not self.abstract_type
                 ):
                     continue  # give up
                 name = relationship['name']

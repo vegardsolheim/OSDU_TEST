@@ -69,6 +69,7 @@ Name describing the statistic represented by the velocity model such as RMS, Ave
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -89,17 +90,17 @@ Name describing the statistic represented by the velocity model such as RMS, Ave
 * The table below shows all 9 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--VelocityType:`|Code|Name|Description|Source|
-|-----|-----|-----|-----|-----|
-|Apparent|Apparent|Apparent|Indicates that the Velocity type is an Apparent velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|
-|Average|Average|Average|Indicates that the Velocity type is an Average velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|
-|Dix|Dix|Dix|Indicates that the Velocity has been computed using Dix formula|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|
-|Instantaneous|Instantaneous|Instantaneous|Indicates that the Velocity type is an Instantaneous  velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|
-|Interval|Interval|Interval|Indicates that the Velocity type is an Interval velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|
-|Migration|Migration|Migration|Indicates that the Velocity type is a Migration velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|
-|NMO|NMO|NMO|Indicates that the Velocity type is a Normal Moveout velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|
-|RMS|RMS|RMS|Indicates that the Velocity type is a Root Mean Square velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|
-|Stacking|Stacking|Stacking|Indicates that the Velocity type is a Stacking velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|
+|`id` with prefix `namespace:reference-data--VelocityType:`|Code|Name|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|
+|Apparent|Apparent|Apparent|Indicates that the Velocity type is an Apparent velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Average|Average|Average|Indicates that the Velocity type is an Average velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Dix|Dix|Dix|Indicates that the Velocity has been computed using Dix formula|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Instantaneous|Instantaneous|Instantaneous|Indicates that the Velocity type is an Instantaneous  velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Interval|Interval|Interval|Indicates that the Velocity type is an Interval velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Migration|Migration|Migration|Indicates that the Velocity type is a Migration velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|NMO|NMO|NMO|Indicates that the Velocity type is a Normal Moveout velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|RMS|RMS|RMS|Indicates that the Velocity type is a Root Mean Square velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Stacking|Stacking|Stacking|Indicates that the Velocity type is a Stacking velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  
@@ -149,5 +150,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

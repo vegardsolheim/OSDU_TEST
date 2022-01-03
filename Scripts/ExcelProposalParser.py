@@ -13,7 +13,7 @@ from Scripts.OsduSpellChecker import OsduSpellChecker
 from Scripts.ProposalConstants import ProposalConstants
 from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelationships
 from Scripts.VirtualProperties import VirtualProperties
-
+from Scripts.Progress import Progress
 
 class ExcelProposalParser(object):
 
@@ -36,9 +36,11 @@ class ExcelProposalParser(object):
         else:
             repo = LocalRepo()
             all_files = repo.find_files_to_update('.xlsx')
+        Progress.SCHEMA_RANGE += len(all_files)
         for file in all_files:
             if self.__parse_this_workbook(file):
                 self.__parse_one_proposal_file(file)
+            Progress.increment_schemas()
         self.__fix_un_versioned_references()
         self.spell.export()
 

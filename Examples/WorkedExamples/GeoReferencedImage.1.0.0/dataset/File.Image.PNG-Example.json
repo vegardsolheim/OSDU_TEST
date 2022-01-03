@@ -51,9 +51,9 @@
         "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:image%2Fpng:",
         "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
         "ChecksumAlgorithm": "SHA-256"
-      },
-      "Checksum": "d41d8cd98f00b204e9800998ecf8427e"
+      }
     },
+    "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
     "ExtensionProperties": {}
   }
 }

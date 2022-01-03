@@ -70,6 +70,7 @@ BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Dril
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,28 +100,28 @@ BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Dril
 * The table below shows all 20 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ReasonTripType:`|Code|Name|Description|AttributionAuthority|ID|Source|
-|-----|-----|-----|-----|-----|-----|-----|
-|BHA|BHA|Change Bottomhole Assembly|Change Bottomhole Assembly|IADC|BHA|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|CM|CM|Condition Mud|Condition Mud|IADC|CM|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|CP|CP|Core Point|Core Point|IADC|CP|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|DMF|DMF|Downhole Motor Failure|Downhole Motor Failure|IADC|DMF|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|DP|DP|Drill Plug|Drill Plug|IADC|DP|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|DSF|DSF|Drillstring Fatigue|Drillstring Fatigue|IADC|DSF|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|DST|DST|Drill Stem Failure|Drill Stem Failure|IADC|DST|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|DTF|DTF|Downhole Tool Failure|Downhole Tool Failure|IADC|DTF|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|FM|FM|Formation Change|Formation Change|IADC|FM|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|HP|HP|Hole Problems|Hole Problems|IADC|HP|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|HR|HR|Hours|Hours|IADC|HR|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|LOG|LOG|Run Logs|Run Logs|IADC|LOG|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|PP|PP|Pump Pressure|Pump Pressure|IADC|PP|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|PR|PR|Penetration Rate|Penetration Rate|IADC|PR|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|RIG|RIG|Rig Repair|Rig Repair|IADC|RIG|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|TD|TD|Total Depth/CSG. Depth|Total Depth/CSG. Depth|IADC|TD|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|TQ|TQ|Torque|Torque|IADC|TQ|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|TW|TW|Twist-Off|Twist-Off|IADC|TW|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|WC|WC|Weather Conditions|Weather Conditions|IADC|WC|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
-|WO|WO|Washout-Drillstring|Washout-Drillstring|IADC|WO|Workbook Authoring/ReasonTripType.1.0.0.xlsx; commit SHA b9587d22.|
+|`id` with prefix `namespace:reference-data--ReasonTripType:`|Code|Name|Description|AttributionAuthority|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|BHA|BHA|Change Bottomhole Assembly|Change Bottomhole Assembly|IADC|BHA|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|CM|CM|Condition Mud|Condition Mud|IADC|CM|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|CP|CP|Core Point|Core Point|IADC|CP|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|DMF|DMF|Downhole Motor Failure|Downhole Motor Failure|IADC|DMF|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|DP|DP|Drill Plug|Drill Plug|IADC|DP|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|DSF|DSF|Drillstring Fatigue|Drillstring Fatigue|IADC|DSF|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|DST|DST|Drill Stem Failure|Drill Stem Failure|IADC|DST|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|DTF|DTF|Downhole Tool Failure|Downhole Tool Failure|IADC|DTF|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|FM|FM|Formation Change|Formation Change|IADC|FM|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|HP|HP|Hole Problems|Hole Problems|IADC|HP|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|HR|HR|Hours|Hours|IADC|HR|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|LOG|LOG|Run Logs|Run Logs|IADC|LOG|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|PP|PP|Pump Pressure|Pump Pressure|IADC|PP|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|PR|PR|Penetration Rate|Penetration Rate|IADC|PR|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|RIG|RIG|Rig Repair|Rig Repair|IADC|RIG|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|TD|TD|Total Depth/CSG. Depth|Total Depth/CSG. Depth|IADC|TD|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|TQ|TQ|Torque|Torque|IADC|TQ|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|TW|TW|Twist-Off|Twist-Off|IADC|TW|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|WC|WC|Weather Conditions|Weather Conditions|IADC|WC|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|WO|WO|Washout-Drillstring|Washout-Drillstring|IADC|WO|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -171,5 +172,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

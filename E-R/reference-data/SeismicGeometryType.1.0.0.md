@@ -69,6 +69,7 @@ Standard values for the general geometrical layout of the seismic acquisition su
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,12 +100,12 @@ Standard values for the general geometrical layout of the seismic acquisition su
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicGeometryType:`|Code|Name|Description|Source|
-|-----|-----|-----|-----|-----|
-|2D|2D|2D|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface.|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|
-|3D|3D|3D|Receivers and energy source distributed spatially near Earth&#x27;s surface.|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|
-|4D|4D|4D|Recorded intentionally with time lapse.|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|
-|Borehole|Borehole|Borehole|Receivers and/or energy sources in wellbore(s).|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|
+|`id` with prefix `namespace:reference-data--SeismicGeometryType:`|Code|Name|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|
+|2D|2D|2D|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface.|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|2021-02-08T21:05:43-05:00|
+|3D|3D|3D|Receivers and energy source distributed spatially near Earth&#x27;s surface.|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|2021-02-08T21:05:43-05:00|
+|4D|4D|4D|Recorded intentionally with time lapse.|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|2021-02-08T21:05:43-05:00|
+|Borehole|Borehole|Borehole|Receivers and/or energy sources in wellbore(s).|Workbook Published/SeismicGeometryType.1.0.0.xlsx; commit SHA a5ad04fc.|2021-02-08T21:05:43-05:00|
 
 
  
@@ -119,6 +120,7 @@ Standard values for the general geometrical layout of the seismic acquisition su
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicAcquisitionSurvey.1.0.0](../master-data/SeismicAcquisitionSurvey.1.0.0.md) | SeismicGeometryTypeID | one |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | SeismicGeometryTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -154,5 +156,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

@@ -69,6 +69,7 @@ Name of the empirical calibrated model used for pressure calculation from a petr
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -89,16 +90,16 @@ Name of the empirical calibrated model used for pressure calculation from a petr
 * The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PPFGCurveTransformModelType:`|Code|Name|Description|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|
-|ApparentPoissonsRatio|ApparentPoissonsRatio|Apparent Poisson&#x27;s Ratio|PPFG curve computed based on an apparent Poisson&#x27;s Ratio calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
-|Bowers|Bowers|Bowers|PPFG curve computed based on a Bowers calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
-|Diagenetic|Diagenetic|Diagenetic|PPFG curve computed based on a Diagenetic calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
-|EatonDaines|EatonDaines|Eaton-Daines|PPFG curve computed based on an Eaton-Daines calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
-|Eaton|Eaton|Eaton|PPFG curve computed based on an Eaton calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
-|EquivalentDepth|EquivalentDepth|Equivalent Depth|PPFG curve computed based on an &quot;Equivalent Depth&quot; calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
-|K0|K0|K0|PPFG curve computed based on a K0 calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
-|StressPath|StressPath|Stress Path|PPFG curve computed based on a &quot;Stress Path&quot; calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|
+|`id` with prefix `namespace:reference-data--PPFGCurveTransformModelType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|ApparentPoissonsRatio|ApparentPoissonsRatio|Apparent Poisson&#x27;s Ratio|PPFG curve computed based on an apparent Poisson&#x27;s Ratio calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Bowers|Bowers|Bowers|PPFG curve computed based on a Bowers calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Diagenetic|Diagenetic|Diagenetic|PPFG curve computed based on a Diagenetic calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|EatonDaines|EatonDaines|Eaton-Daines|PPFG curve computed based on an Eaton-Daines calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Eaton|Eaton|Eaton|PPFG curve computed based on an Eaton calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|EquivalentDepth|EquivalentDepth|Equivalent Depth|PPFG curve computed based on an &quot;Equivalent Depth&quot; calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|K0|K0|K0|PPFG curve computed based on a K0 calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|StressPath|StressPath|Stress Path|PPFG curve computed based on a &quot;Stress Path&quot; calibrated model |OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  
@@ -148,5 +149,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

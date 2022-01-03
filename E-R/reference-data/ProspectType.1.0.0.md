@@ -69,6 +69,7 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -89,29 +90,29 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 * The table below shows all 21 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ProspectType:`|Code|Name|Description|AttributionAuthority|Source|AttributionPublication|NameAlias[].AliasName|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Stratigraphic.Backreef|Stratigraphic.Backreef|Backreef|Porous carbonate reservoir behind a reef margin.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
-|Stratigraphic.Beach|Stratigraphic.Beach|Beach|Reservoir is sand beach on a marine margin.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
-|Stratigraphic.Channel|Stratigraphic.Channel|Channel|Reservoir is sand fill in a river channel.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
-|Stratigraphic.DeltaSand|Stratigraphic.DeltaSand|Delta|Reservoir is river deposits at the marine margin.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|Delta Sand|
-|Stratigraphic.Pinchout|Stratigraphic.Pinchout|Pinchout|Reservoir is porous sand tapering up dip into shale.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
-|Stratigraphic.PinnacleReef|Stratigraphic.PinnacleReef|Pinnacle Reef|Isolated carbonate reef in marine shale.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|https://project.geo.msu.edu/geogmich/pinnacle_reefs_II.html|None|
-|Stratigraphic.ReefMargin|Stratigraphic.ReefMargin|Reef Margin|Carbonate reef margin with up dip and top seals of marine shale|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
-|Stratigraphic.Reef|Stratigraphic.Reef|Reef|Porous carbonate reef|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
-|Stratigraphic.SandBar|Stratigraphic.SandBar|Sand Bar|Reservoir is sand bar deposited in a river.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
-|Stratigraphic.StackedPay|Stratigraphic.StackedPay|Stacked Pay|Multiple hydrocarbon reservoir zones in a thick vertical section.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
-|Stratigraphic.TurbiditeSand|Stratigraphic.TurbiditeSand|Turbidite|Reservoir is sand moved by gravity flow down the continental margin and deposited as a sand lens in the basin.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|Turbidite Sand|
-|Stratigraphic.Unconformity|Stratigraphic.Unconformity|Unconformity|Reservoir rock is overlain by non-porous sediments deposited after a major gap in the geological time record.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|https://en.wikipedia.org/wiki/Petroleum_trap#Stratigraphic_trap|None|
-|Structural.Anticline|Structural.Anticline|Anticline|Reservoir is convex-upward sequence of porous rocks capped by a seal (impermeable rock).|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
-|Structural.FaultPlane|Structural.FaultPlane|Fault Plane|Reservoir is porous rock abutting a sealing fault or non-permeable rock across the fault.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
-|Structural.SaltDome|Structural.SaltDome|Salt Dome|Porous rocks deformed and sealed by a salt diapir moving upward through the strata.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|https://en.wikipedia.org/wiki/Petroleum_trap#Salt_dome_trap|None|
-|Structural.Subsalt|Structural.Subsalt|Subsalt|Reservoir is tilted or deformed porous sediments beneath a salt layer.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
-|StructuralStratigraphic.FaultImbricate|StructuralStratigraphic.FaultImbricate|Fault Imbricate|Porous reservoir capped by top seal and laterally truncated by sealing fault.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
-|StructuralStratigraphic.Hybrid|StructuralStratigraphic.Hybrid|Hybrid Trap|Prospect involves more than one trapping constraint.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
-|Unconventional.Hydrodynamic|Unconventional.Hydrodynamic|Hydrodynamic Trap|Hydrocarbons trapped by a flowing aquifer in reservoir.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
-|Unconventional.Shale|Unconventional.Shale|Shale|Hydrocarbon-bearing shale requiring specialized unconventional completion methods.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
-|Unconventional.TightSand|Unconventional.TightSand|Tight Sand|Very low porosity sand requiring specialized unconventional completion methods.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|-|None|
+|`id` with prefix `namespace:reference-data--ProspectType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|NameAlias[].AliasName|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Stratigraphic.Backreef|Stratigraphic.Backreef|Backreef|Porous carbonate reservoir behind a reef margin.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|-|None|
+|Stratigraphic.Beach|Stratigraphic.Beach|Beach|Reservoir is sand beach on a marine margin.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|-|None|
+|Stratigraphic.Channel|Stratigraphic.Channel|Channel|Reservoir is sand fill in a river channel.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|-|None|
+|Stratigraphic.DeltaSand|Stratigraphic.DeltaSand|Delta|Reservoir is river deposits at the marine margin.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|-|Delta Sand|
+|Stratigraphic.Pinchout|Stratigraphic.Pinchout|Pinchout|Reservoir is porous sand tapering up dip into shale.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|-|None|
+|Stratigraphic.PinnacleReef|Stratigraphic.PinnacleReef|Pinnacle Reef|Isolated carbonate reef in marine shale.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|https://project.geo.msu.edu/geogmich/pinnacle_reefs_II.html|None|
+|Stratigraphic.ReefMargin|Stratigraphic.ReefMargin|Reef Margin|Carbonate reef margin with up dip and top seals of marine shale|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|-|None|
+|Stratigraphic.Reef|Stratigraphic.Reef|Reef|Porous carbonate reef|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|-|None|
+|Stratigraphic.SandBar|Stratigraphic.SandBar|Sand Bar|Reservoir is sand bar deposited in a river.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|-|None|
+|Stratigraphic.StackedPay|Stratigraphic.StackedPay|Stacked Pay|Multiple hydrocarbon reservoir zones in a thick vertical section.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|-|None|
+|Stratigraphic.TurbiditeSand|Stratigraphic.TurbiditeSand|Turbidite|Reservoir is sand moved by gravity flow down the continental margin and deposited as a sand lens in the basin.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|-|Turbidite Sand|
+|Stratigraphic.Unconformity|Stratigraphic.Unconformity|Unconformity|Reservoir rock is overlain by non-porous sediments deposited after a major gap in the geological time record.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|https://en.wikipedia.org/wiki/Petroleum_trap#Stratigraphic_trap|None|
+|Structural.Anticline|Structural.Anticline|Anticline|Reservoir is convex-upward sequence of porous rocks capped by a seal (impermeable rock).|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|-|None|
+|Structural.FaultPlane|Structural.FaultPlane|Fault Plane|Reservoir is porous rock abutting a sealing fault or non-permeable rock across the fault.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|-|None|
+|Structural.SaltDome|Structural.SaltDome|Salt Dome|Porous rocks deformed and sealed by a salt diapir moving upward through the strata.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|https://en.wikipedia.org/wiki/Petroleum_trap#Salt_dome_trap|None|
+|Structural.Subsalt|Structural.Subsalt|Subsalt|Reservoir is tilted or deformed porous sediments beneath a salt layer.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|-|None|
+|StructuralStratigraphic.FaultImbricate|StructuralStratigraphic.FaultImbricate|Fault Imbricate|Porous reservoir capped by top seal and laterally truncated by sealing fault.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|-|None|
+|StructuralStratigraphic.Hybrid|StructuralStratigraphic.Hybrid|Hybrid Trap|Prospect involves more than one trapping constraint.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|-|None|
+|Unconventional.Hydrodynamic|Unconventional.Hydrodynamic|Hydrodynamic Trap|Hydrocarbons trapped by a flowing aquifer in reservoir.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|-|None|
+|Unconventional.Shale|Unconventional.Shale|Shale|Hydrocarbon-bearing shale requiring specialized unconventional completion methods.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|-|None|
+|Unconventional.TightSand|Unconventional.TightSand|Tight Sand|Very low porosity sand requiring specialized unconventional completion methods.|PPDM Members|Workbook Published/ProspectType.1.0.0.xlsx; commit SHA f596ae56.|2021-06-17T11:11:56+00:00|-|None|
 
 
  
@@ -162,5 +163,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

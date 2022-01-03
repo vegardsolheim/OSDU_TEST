@@ -11,6 +11,7 @@ Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse
 * Link to &rarr; [Authoring Schema SeismicMigrationType.1.0.0.json](../../Authoring/reference-data/SeismicMigrationType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicMigrationType.1.0.0.json](../../Generated/reference-data/SeismicMigrationType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicMigrationType.1.0.0.json](../../Examples/reference-data/SeismicMigrationType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Seismic Pre-Stack](../../Examples/WorkedExamples/SeismicPreStack/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -69,6 +70,7 @@ Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -89,16 +91,16 @@ Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse
 * The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicMigrationType:`|Code|Name|Description|Source|
-|-----|-----|-----|-----|-----|
-|DepthMig-Kirch|DepthMig-Kirch|Poststack Depth - Kirchhoff|Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
-|DepthMig|DepthMig|Poststack Depth|Imaging with lateral velocity gradients applied to stacked traces|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
-|PSDM-Kirch|PSDM-Kirch|Prestack Depth - Kirchhoff|Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
-|PSDM|PSDM|Prestack Depth|Imaging with lateral velocity gradients applied to gathers|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
-|PSTM-Kirch|PSTM-Kirch|Prestack Time - Kirchhoff|Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
-|PSTM|PSTM|Prestack Time|Imaging with approximately flat earth assumption applied to gathers|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
-|TimeMig-Kirch|TimeMig-Kirch|Poststack Time - Kirchhoff|Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
-|TimeMig|TimeMig|Poststack Time|Imaging with approximately flat earth assumption applied to stacked traces|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|
+|`id` with prefix `namespace:reference-data--SeismicMigrationType:`|Code|Name|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|
+|DepthMig-Kirch|DepthMig-Kirch|Poststack Depth - Kirchhoff|Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|2020-09-30T17:47:12-04:00|
+|DepthMig|DepthMig|Poststack Depth|Imaging with lateral velocity gradients applied to stacked traces|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|2020-09-30T17:47:12-04:00|
+|PSDM-Kirch|PSDM-Kirch|Prestack Depth - Kirchhoff|Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|2020-09-30T17:47:12-04:00|
+|PSDM|PSDM|Prestack Depth|Imaging with lateral velocity gradients applied to gathers|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|2020-09-30T17:47:12-04:00|
+|PSTM-Kirch|PSTM-Kirch|Prestack Time - Kirchhoff|Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|2020-09-30T17:47:12-04:00|
+|PSTM|PSTM|Prestack Time|Imaging with approximately flat earth assumption applied to gathers|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|2020-09-30T17:47:12-04:00|
+|TimeMig-Kirch|TimeMig-Kirch|Poststack Time - Kirchhoff|Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|2020-09-30T17:47:12-04:00|
+|TimeMig|TimeMig|Poststack Time|Imaging with approximately flat earth assumption applied to stacked traces|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|2020-09-30T17:47:12-04:00|
 
 
  
@@ -113,6 +115,7 @@ Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | SeismicMigrationTypeID | one |  |
+| Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicMigrationTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -148,5 +151,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

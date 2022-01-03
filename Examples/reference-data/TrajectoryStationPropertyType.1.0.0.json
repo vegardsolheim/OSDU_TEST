@@ -58,6 +58,7 @@
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
+    "CommitDate": "2021-02-08T21:36:40-05:00",
     "ValueType": "string",
     "ValueCount": 1,
     "UnitQuantityID": "namespace:reference-data--UnitQuantity:plane%20angle:",
