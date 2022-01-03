@@ -269,3 +269,7 @@ GitLab. A reference date is published in the [Manifests/README.md](../../Manifes
 
 The corresponding value for the final M9 snapshot has been determined to be:
 > **Youngest commit date for all manifests: 2021-09-23T10:27:40+00:00 UTC**
+
+## Spelling Mistake Correction
+
+Corrections in the descriptions for `BasinType` and `RiskType`: corrected to "_occurring_" and "_obliquely_".
