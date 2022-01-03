@@ -39,6 +39,7 @@ class UsageGuide(object):
     TOC_ANCHOR = '<a name="TOC"></a>'
     GUIDE_TOC_TITLE = 'Schema Usage Guide Table of Contents'
     MD_LINK = '[{}]({})'
+    LINKS = '## Links'
 
     def __init__(self):
         files = Utility.find_files([], self.USAGE_GUIDE, '*.md')
@@ -79,11 +80,11 @@ class UsageGuide(object):
                 break
         idx = -1
         for i in range(len(lines) - 1, 0, -1):
-            if lines[i].startswith('## Links'):
+            if lines[i].startswith(self.LINKS):
                 idx = i + 2
                 break
         if idx == -1:
-            new_lines.extend(['', '---', '', '## Links', ''])
+            new_lines.extend(['', '---', '', self.LINKS, ''])
             idx = len(new_lines)
         chg, idx = self.__add_footer_line(new_lines, idx, '1. Return to the [Beginning of the Chapter](#TOC)')
         changed = changed or chg
@@ -208,7 +209,7 @@ class UsageGuide(object):
                     title = ' '.join(title_ps[1:])
                 else:
                     title = ' '.join(title_ps)
-                if title == '' or line.startswith('## Links'):
+                if title == '' or line.startswith(UsageGuide.LINKS):
                     continue
                 title = UsageGuide.__clean_decorators(title)
                 ch_count = UsageGuide.__increment(level, level_count)
@@ -298,6 +299,12 @@ class GlossaryItem(object):
         except AttributeError:
             return None
 
+    def get_link(self) -> Union[str, None]:
+        if self.see_also() is None:
+            return None
+        target = '#' + ValidateInternalLinks.clean_anchor(self.see_also())
+        return 'See also ' + UsageGuide.MD_LINK.format(self.see_also(), target) + '.'
+
     def __str__(self):
         return '{} -> {}'.format(str(self.term()), str(self.explanation()))
 
@@ -322,9 +329,12 @@ class Glossary(object):
                 items = terms.get(glossary_item.term(), [])
                 parts = []
                 if glossary_item.osdu_entities() is not None:
-                    parts.append( '({})'.format(glossary_item.osdu_entities()))
+                    parts.append('({})'.format(glossary_item.osdu_entities()))
                 parts.append(glossary_item.explanation())
+                see_also = glossary_item.get_link()
                 explanation = ' '.join(parts)
+                if see_also is not None:
+                    explanation = '\n  '.join([explanation, see_also])
                 items.append(explanation)
                 terms[glossary_item.term()] = items
         letter = ''
@@ -333,36 +343,33 @@ class Glossary(object):
                 letter = term.upper()[0]
                 lines.extend(['', '## {}'.format(letter), ''])
             indent = '  ' if len(terms[term]) > 1 else ''
+            lines.append('<a name="{}"></a>'.format(ValidateInternalLinks.clean_anchor(term)))
             if len(terms[term]) > 1:
                 lines.append('* **{}**'.format(term))
                 for item in terms[term]:
-                    lines.extend(self.__add_a_single_item(term, item, None, indent))
-                    # lines.append('  * {}'.format(item))
+                    lines.extend(self.__add_a_single_item(term, item, indent))
             elif len(terms[term]) == 1:
-                lines.extend(self.__add_a_single_item(term, terms[term][0], None, indent))
+                item = terms[term][0]
+                lines.extend(self.__add_a_single_item(term, item, indent))
         path = os.path.join(Constants.SCHEMA_ROOT, *self.GLOSSARY_DOC)
         Utility.save_md(lines, path)
 
     @staticmethod
-    def __add_a_single_item(term: str, explanation: str, see_also: Union[str, None], indent='') -> list:
+    def __add_a_single_item(term: str, explanation: str, indent: str) -> list:
         e_parts = explanation.split('\n')
         lines = []
         formatted = any(
             len(part.strip()) > 0
             and (part.strip()[0] == '*'
-            or part.strip()[0].isnumeric())
+                 or part.strip()[0].isnumeric())
             for part in e_parts
         )
         if formatted:
             lines.append('* **{}**<br>'.format(term))
             for part in e_parts:
                 lines.append('{}  {}'.format(indent, part))
-            if see_also is not None:
-                lines.append('{}  * {}'.format(indent, see_also))
         else:
             e_parts.insert(0, '{}* **{}**'.format(indent, term))
-            if see_also is not None:
-                e_parts.append(see_also)
             prefix = '<br>\n  ' + indent
             lines.append(prefix.join(e_parts))
         return lines
