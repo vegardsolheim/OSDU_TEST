@@ -2,7 +2,6 @@
 
 [[_TOC_]]
 
-
 # M10 Changes
 
 ## OSDUJsonExtensions
@@ -171,6 +170,26 @@ Additional values have been added to support checkshots and time-depth curves re
 
 [Back to TOC](#TOC)
 
+## New Seismic Reference Data
+
+| kind                                                    | Description                                                                                                        | Number of Records | Governance<br>Model | Workbook                                                                               | Manifest                                                                                                   |
+|---------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|-------------------|---------------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
+| `osdu:wks:reference-data--SeismicAcquisitionType:1.0.0` | The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.                                    | OPEN              | 15                  | [SeismicAcquisitionType.1.0.0.xlsx](../../Published/SeismicAcquisitionType.1.0.0.xlsx) | [SeismicAcquisitionType.1.0.0.json](../../Manifests/reference-data/OPEN/SeismicAcquisitionType.1.0.0.json) |
+| `osdu:wks:reference-data--SeismicGatherType:1.0.0`      | The type of gathers represented in seismic pre-stack datasets.                                                     | OPEN              | 10                  | [SeismicGatherType.1.0.0.xlsx](../../Published/SeismicGatherType.1.0.0.xlsx)           | [SeismicGatherType.1.0.0.json](../../Manifests/reference-data/OPEN/SeismicGatherType.1.0.0.json)           |
+| `osdu:wks:reference-data--SeismicReceiverType:1.0.0`    | A catalog member defining a receiver type in seismic data acquisition.                                             | OPEN              | 6                   | [SeismicReceiverType.1.0.0.xlsx](../../Published/SeismicReceiverType.1.0.0.xlsx)       | [SeismicReceiverType.1.0.0.json](../../Manifests/reference-data/OPEN/SeismicReceiverType.1.0.0.json)       |
+| `osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0`  | The types of sorting orders for pre-stack seismic datasets. It describes the trace order of the persisted dataset. | OPEN              | 8                   | [SeismicTraceSortOrder.1.0.0.xlsx](../../Published/SeismicTraceSortOrder.1.0.0.xlsx)   | [SeismicTraceSortOrder.1.0.0.json](../../Manifests/reference-data/OPEN/SeismicTraceSortOrder.1.0.0.json)   |
+
+In addition, new reference values were added to LOCAL governance 
+[`osdu:wks:reference-data--SeismicAttributeType:1.0.0`](../../Manifests/reference-data/LOCAL/SeismicAttributeType.1.0.0.json): 
+* `AcousticImpedance`,
+* `ElasticImpedance`, 
+* `VpVsRatio`, 
+* `ShearModulus`, 
+* `BulkModulus`, and
+* `PoissonsRatio`
+
+[Back to TOC](#TOC)
+
 ## StandardsOrganisation
 
 Added a value for ICS for "International Commission on Stratigraphy" https://stratigraphy.org.
@@ -254,3 +273,7 @@ GitLab. A reference date is published in the [Manifests/README.md](../../Manifes
 
 The corresponding value for the final M9 snapshot has been determined to be:
 > **Youngest commit date for all manifests: 2021-09-23T10:27:40+00:00 UTC**
+
+## Spelling Mistake Correction
+
+Corrections in the descriptions for `BasinType` and `RiskType`: corrected to "_occurring_" and "_obliquely_".
