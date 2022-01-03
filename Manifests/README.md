@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2021-12-22T08:23:30+00:00 UTC**
+**Youngest commit date for all manifests: 2022-01-03T14:16:25+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -21,7 +21,7 @@ There are some interdependencies between different reference value types, which 
 |ArtefactRole:1.0.0|LOCAL|Published|16|`c1d72417`|Committed|&rarr; [ArtefactRole.1.0.0.xlsx](../Published/ArtefactRole.1.0.0.xlsx)|&rarr; [ArtefactRole.1.0.0.json](reference-data/LOCAL/ArtefactRole.1.0.0.json) [8]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |ArtificialLiftType:1.0.0|LOCAL|Published|6|`a087c15b`|Committed|&rarr; [ArtificialLiftType.1.0.0.xlsx](../Published/ArtificialLiftType.1.0.0.xlsx)|&rarr; [ArtificialLiftType.1.0.0.json](reference-data/LOCAL/ArtificialLiftType.1.0.0.json) [9]|<tt>2021&#8209;05&#8209;21T07:16:42</tt>|
 |AzimuthReferenceType:1.0.0|OPEN|Published|6|`ff228e3a`|Committed|&rarr; [AzimuthReferenceType.1.0.0.xlsx](../Published/AzimuthReferenceType.1.0.0.xlsx)|&rarr; [AzimuthReferenceType.1.0.0.json](reference-data/OPEN/AzimuthReferenceType.1.0.0.json) [10]|<tt>2021&#8209;09&#8209;15T10:10:44</tt>|
-|BasinType:1.0.0|OPEN|Published|30|`c1d72417`|Committed|&rarr; [BasinType.1.0.0.xlsx](../Published/BasinType.1.0.0.xlsx)|&rarr; [BasinType.1.0.0.json](reference-data/OPEN/BasinType.1.0.0.json) [11]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
+|BasinType:1.0.0|OPEN|Published|30|`6d56d60b`|Committed|&rarr; [BasinType.1.0.0.xlsx](../Published/BasinType.1.0.0.xlsx)|&rarr; [BasinType.1.0.0.json](reference-data/OPEN/BasinType.1.0.0.json) [11]|<tt>2022&#8209;01&#8209;03T14:16:25</tt>|
 |BhaStatus:1.0.0|OPEN|Published|2|`951f2a10`|Committed|&rarr; [BhaStatus.1.0.0.xlsx](../Published/BhaStatus.1.0.0.xlsx)|&rarr; [BhaStatus.1.0.0.json](reference-data/OPEN/BhaStatus.1.0.0.json) [12]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |BinGridDefinitionMethodType:1.0.0|FIXED|Published|2|`49916c87`|Committed|&rarr; [BinGridDefinitionMethodType.1.0.0.xlsx](../Published/BinGridDefinitionMethodType.1.0.0.xlsx)|&rarr; [BinGridDefinitionMethodType.1.0.0.json](reference-data/FIXED/BinGridDefinitionMethodType.1.0.0.json) [13]|<tt>2021&#8209;02&#8209;09T02:36:40</tt>|
 |CalculationMethodType:1.0.0|OPEN|Published|6|`c1d72417`|Committed|&rarr; [CalculationMethodType.1.0.0.xlsx](../Published/CalculationMethodType.1.0.0.xlsx)|&rarr; [CalculationMethodType.1.0.0.json](reference-data/OPEN/CalculationMethodType.1.0.0.json) [14]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
@@ -113,7 +113,7 @@ There are some interdependencies between different reference value types, which 
 |RiskHierarchyLevel:1.0.0|FIXED|Published|4|`951f2a10`|Committed|&rarr; [RiskHierarchyLevel.1.0.0.xlsx](../Published/RiskHierarchyLevel.1.0.0.xlsx)|&rarr; [RiskHierarchyLevel.1.0.0.json](reference-data/FIXED/RiskHierarchyLevel.1.0.0.json) [105]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |RiskResponseStatus:1.0.0|OPEN|Published|6|`951f2a10`|Committed|&rarr; [RiskResponseStatus.1.0.0.xlsx](../Published/RiskResponseStatus.1.0.0.xlsx)|&rarr; [RiskResponseStatus.1.0.0.json](reference-data/OPEN/RiskResponseStatus.1.0.0.json) [106]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |RiskSubCategory:1.0.0|FIXED|Published|111|`951f2a10`|Committed|&rarr; [RiskSubCategory.1.0.0.xlsx](../Published/RiskSubCategory.1.0.0.xlsx)|&rarr; [RiskSubCategory.1.0.0.json](reference-data/FIXED/RiskSubCategory.1.0.0.json) [107]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
-|RiskType:1.0.0|FIXED|Published|5|`951f2a10`|Committed|&rarr; [RiskType.1.0.0.xlsx](../Published/RiskType.1.0.0.xlsx)|&rarr; [RiskType.1.0.0.json](reference-data/FIXED/RiskType.1.0.0.json) [108]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
+|RiskType:1.0.0|FIXED|Published|5|`6d56d60b`|Committed|&rarr; [RiskType.1.0.0.xlsx](../Published/RiskType.1.0.0.xlsx)|&rarr; [RiskType.1.0.0.json](reference-data/FIXED/RiskType.1.0.0.json) [108]|<tt>2022&#8209;01&#8209;03T14:16:25</tt>|
 |SchemaFormatType:1.0.0|OPEN|Published|13|`2a4694e4`|Committed|&rarr; [SchemaFormatType.1.0.0.xlsx](../Published/SchemaFormatType.1.0.0.xlsx)|&rarr; [SchemaFormatType.1.0.0.json](reference-data/OPEN/SchemaFormatType.1.0.0.json) [109]|<tt>2021&#8209;08&#8209;16T05:46:09</tt>|
 |SectionType:1.0.0|LOCAL|Published|8|`c1d72417`|Committed|&rarr; [SectionType.1.0.0.xlsx](../Published/SectionType.1.0.0.xlsx)|&rarr; [SectionType.1.0.0.json](reference-data/LOCAL/SectionType.1.0.0.json) [110]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |SeismicAcquisitionType:1.0.0|OPEN|Published|15|`3b2195ed`|Committed|&rarr; [SeismicAcquisitionType.1.0.0.xlsx](../Published/SeismicAcquisitionType.1.0.0.xlsx)|&rarr; [SeismicAcquisitionType.1.0.0.json](reference-data/OPEN/SeismicAcquisitionType.1.0.0.json) [111]|<tt>2021&#8209;12&#8209;08T18:13:29</tt>|
