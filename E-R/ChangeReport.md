@@ -178,7 +178,9 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
    1. [`osdu:wks:AbstractFacility:1.0.0`](../Guides/MigrationGuides/M10/AbstractFacility.1.0.0.md)
    2. [`osdu:wks:AbstractMaster:1.0.0`](../Guides/MigrationGuides/M10/AbstractMaster.1.0.0.md)
    3. [`osdu:wks:AbstractProject:1.0.0`](../Guides/MigrationGuides/M10/AbstractProject.1.0.0.md)
-   4. [`osdu:wks:AbstractReferenceType:1.0.0`](../Guides/MigrationGuides/M10/AbstractReferenceType.1.0.0.md)
+   4. [`osdu:wks:AbstractReferenceType:1.0.0`](../Guides/MigrationGuides/M10/AbstractReferenceType.1.0.0.md) - also 
+      adding a new property `CommitDate`, which does not require any migration effort. The population is taken care of 
+      by the reference-values repository. 
    5. [`osdu:wks:AbstractWorkProductComponent:1.0.0`](../Guides/MigrationGuides/M10/AbstractWorkProductComponent.1.0.0.md)
 4. **LogCurveType** and **LogCurveFamily** augmented with explicit relationships; the associated OSDU reference value 
    manifests for LogCurveType and LogCurveFamily are updated with the new relationships.<br> 
@@ -279,3 +281,34 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
    5. **work-product-component**
       1. [`osdu:wks:work-product-component--GenericImage:1.0.0`](./work-product-component/GenericImage.1.0.0.md)
       2. [`osdu:wks:work-product-component--GeoReferencedImage:1.0.0`](./work-product-component/GeoReferencedImage.1.0.0.md)
+8. **Seismic Model Enhancements**
+   1. **AbstractProjectActivity** <br> 
+      The following types include &rarr; `AbstractProjectActivity` enabling these seismic master-data to behave like 
+      activities:
+      1. [`osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0`](./master-data/Seismic2DInterpretationSet.1.1.0.md)
+      2. [`osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0`](./master-data/Seismic3DInterpretationSet.1.1.0.md)
+      3. [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0`](./master-data/SeismicAcquisitionSurvey.1.1.0.md)
+      4. [`osdu:wks:master-data--SeismicProcessingProject:1.1.0`](./master-data/SeismicProcessingProject.1.1.0.md)
+   2. **Pre-Stack Support** <br>
+      Support pre-stack seismic data in acquisition surveys and trace data with reference values: 
+      1. [`osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0`](./master-data/Seismic3DInterpretationSet.1.1.0.md) 
+         also contains additional properties to support pre-stack. In order to clarify the model, a number of 
+         properties were deprecated in favour of more detailed arrays of objects. This requires some **_attention_** 
+         for upgrades of `SeismicAcquisitionSurvey:1.0.0` records, which are described in a separate migration guide 
+         for [`SeismicAcquisitionSurvey:1.0.0`](../Guides/MigrationGuides/M10/SeismicAcquisitionSurvey.1.0.0.md).  
+      2. [`osdu:wks:work-product-component--SeismicTraceData:1.1.0`](./work-product-component/SeismicTraceData.1.1.0.md)
+         now offers a number of new pre-stack related properties. Assuming no pre-stack data exist in the platform 
+         instances, no migration should be required, see 
+         [`SeismicTraceData:1.0.0` migration](../Guides/MigrationGuides/M10/SeismicTraceData.1.0.0.md).
+      3. Pre-Stack related Reference Value Types/Catalogs<br>
+         Four new reference value types have been introduced, together with  
+         1. [`osdu:wks:reference-data--SeismicAcquisitionType:1.0.0`](./reference-data/SeismicAcquisitionType.1.0.0.md)
+         2. [`osdu:wks:reference-data--SeismicGatherType:1.0.0`](./reference-data/SeismicGatherType.1.0.0.md)
+         3. [`osdu:wks:reference-data--SeismicReceiverType:1.0.0`](./reference-data/SeismicReceiverType.1.0.0.md)
+         4. [`osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0`](./reference-data/SeismicTraceSortOrder.1.0.0.md)
+9. **'Live' Schema Usage Guide**
+   * The PDF version of
+     the [Schema Usage Guide](https://gitlab.opengroup.org/osdu/subcommittees/data-def/docs/-/blob/master/OSDU_Schema_Usage_Guide_V1.0.pdf)
+     has been updated to describe the current schema status. Coverage is not complete but more complete than the
+     original PDF version, which was written long before the March 24th 2021 R3 release materialised. The link to
+     the [Table of Contents of the Schema Usage Guide can be found here](../Guides/README.md).

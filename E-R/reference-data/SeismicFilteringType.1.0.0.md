@@ -69,6 +69,7 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -89,21 +90,21 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 * The table below shows all 13 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicFilteringType:`|Code|Name|Description|Source|
-|-----|-----|-----|-----|-----|
-|Bandpass|Bandpass|Bandpass|Lower and upper frequencies filtered out.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|Decon|Decon|Spiking Deconvolution|Time-domain, least squares prediction of flat spectrum..|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|Demultiple|Demultiple|Multiple Elimination|General class of multiple removal.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|FK|FK|F-K|Signal removal in frequency-wavenumber space.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|HighCut|HighCut|High Cut|Upper frequencies filtered out (aka Low pass)|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|KL|KL|K-L|Karhunen–Loève filter.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|LowCut|LowCut|Low Cut|Lower frequencies filtered out (aka High pass)|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|MaxEntropy|MaxEntropy|Maximum Entropy|Signal prediction with maximum uncertainty using burg method.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|MinEntropy|MinEntropy|Minimum Entropy|Signal prediction maximizing spikiness.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|Notch|Notch|Notch|Specific, narrow band of frequencies filtered out.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|PredDecon|PredDecon|Predictive Deconvolution|Time domain, least squares prediction and removal of time shifted signal.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|TauP|TauP|Tau-P|Signal removal in ray parameter-intercept time space.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
-|Wiener|Wiener|Wiener|General class least-squares filtering using wiener-levinson method.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|
+|`id` with prefix `namespace:reference-data--SeismicFilteringType:`|Code|Name|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|
+|Bandpass|Bandpass|Bandpass|Lower and upper frequencies filtered out.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|Decon|Decon|Spiking Deconvolution|Time-domain, least squares prediction of flat spectrum..|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|Demultiple|Demultiple|Multiple Elimination|General class of multiple removal.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|FK|FK|F-K|Signal removal in frequency-wavenumber space.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|HighCut|HighCut|High Cut|Upper frequencies filtered out (aka Low pass)|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|KL|KL|K-L|Karhunen–Loève filter.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|LowCut|LowCut|Low Cut|Lower frequencies filtered out (aka High pass)|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|MaxEntropy|MaxEntropy|Maximum Entropy|Signal prediction with maximum uncertainty using burg method.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|MinEntropy|MinEntropy|Minimum Entropy|Signal prediction maximizing spikiness.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|Notch|Notch|Notch|Specific, narrow band of frequencies filtered out.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|PredDecon|PredDecon|Predictive Deconvolution|Time domain, least squares prediction and removal of time shifted signal.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|TauP|TauP|Tau-P|Signal removal in ray parameter-intercept time space.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|Wiener|Wiener|Wiener|General class least-squares filtering using wiener-levinson method.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
 
 
  
@@ -118,6 +119,7 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | SeismicFilteringTypeID | one |  |
+| Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicFilteringTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -153,5 +155,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

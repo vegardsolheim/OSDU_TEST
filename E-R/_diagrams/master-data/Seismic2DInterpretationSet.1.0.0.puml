@@ -141,6 +141,27 @@ class "Seismic2DInterpretationSet" <<master-data>>
    "NotionalSeismicLine" *-- "1" "AbstractWorkProductComponent" : "allOf"
    class "Seismic2DInterpretationSet" <<master-data>>
    "SeismicLineGeometry" --> "1" "Seismic2DInterpretationSet" : "Preferred2DInterpretationSetID"
+   abstract class "AbstractProjectActivity" <<abstract>>
+   "Seismic2DInterpretationSet" *-- "1" "AbstractProjectActivity" : "allOf"
+   class "ActivityTemplate" <<master-data>>
+   "AbstractProjectActivity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
+   "ActivityTemplate" *-- "1" "AbstractMaster" : "allOf"
+   class "ParameterKind" <<reference-data>>
+   "ActivityTemplate" --> "*" "ParameterKind" : "Parameters[].AllowedParameterKind"
+   abstract class "AbstractActivityParameter" <<abstract>>
+   "ActivityTemplate" *-- "*" "AbstractActivityParameter" : "Parameters[].DefaultValue"
+   "AbstractActivityParameter" --> "*" "any-group-type/AnyObject" : "Keys[].ObjectParameterKey"
+   "AbstractActivityParameter" --> "1" "any-group-type/AnyObject" : "DataObjectParameter"
+   "AbstractActivityParameter" --> "1" "ParameterKind" : "ParameterKindID"
+   class "ParameterRole" <<reference-data>>
+   "AbstractActivityParameter" --> "1" "ParameterRole" : "ParameterRoleID"
+   "AbstractActivityParameter" --> "1" "UnitOfMeasure" : "DataQuantityParameterUOMID"
+   "ActivityTemplate" --> "*" "UnitQuantity" : "Parameters[].UnitQuantityID"
+   class "*Project*" <<master-data>>
+   "AbstractProjectActivity" --> "1" "*Project*" : "ParentProjectID"
+   class "*Survey*" <<master-data>>
+   "AbstractProjectActivity" --> "1" "*Survey*" : "ParentProjectID"
+   "AbstractProjectActivity" *-- "*" "AbstractActivityParameter" : "Parameters[]"
    "SeismicLineGeometry" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"
    "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "LastLocation"

@@ -69,6 +69,7 @@ The name given to a body of rock having a consistent set of physical (litho-stra
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -89,22 +90,22 @@ The name given to a body of rock having a consistent set of physical (litho-stra
 * The table below shows all 14 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--GeologicalFormation:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|Source|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Bakken|Bakken|Bakken|Bakken Formation|USA|PPDM Members|https://www.dmr.nd.gov/ndgs/documents/Publication_List/pdf/Strat-column-NDGS-(2009).pdf|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|EagleFord|EagleFord|Eagle Ford|Eagle Ford Formation|USA|PPDM Members|https://pubs.usgs.gov/of/1994/0461/report.pdf|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|Ekofisk|Ekofisk|Ekofisk|Ekofisk Formation|North Sea|PPDM Members|https://www.npd.no/en/facts/geology/lithostratigraphy/|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|KingFisher.Shale|KingFisher.Shale|Kingfisher Shale|Kingfisher Shale|Australia|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|KingFisher|KingFisher|Kingfisher|Kingfisher Formation|Australia|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|Kingfisher.HeartMember|Kingfisher.HeartMember|Heart Member|Kingfisher Heart Member|Australia|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|Lodgepole|Lodgepole|Lodgepole|Lodgepole Formation|USA|PPDM Members|https://www.dmr.nd.gov/ndgs/documents/Publication_List/pdf/Strat-column-NDGS-(2009).pdf|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|VikingASand|VikingASand|Viking A|Viking A Sand|Western Canada|PPDM Members|https://ags.aer.ca/publication/alberta-table-formations|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|VikingBSand|VikingBSand|Viking B|Viking B Sand|Western Canada|PPDM Members|https://ags.aer.ca/publication/alberta-table-formations|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|VikingFormation|VikingFormation|Viking Formation|None|Western Canada|PPDM Members|https://ags.aer.ca/publication/alberta-table-formations|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|VikingGroup.Melke|VikingGroup.Melke|Melke|Melke Formation|Norway|PPDM Members|http://nhm2.uio.no/norges/litho.html|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|VikingGroup.Rogn|VikingGroup.Rogn|Rogn|Rogn Formation|Norway|PPDM Members|http://nhm2.uio.no/norges/litho.html|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|VikingGroup.Spekk|VikingGroup.Spekk|Spekk|Spekk Formation|Norway|PPDM Members|http://nhm2.uio.no/norges/litho.html|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
-|VikingGroup|VikingGroup|Viking Group|None|Norway|PPDM Members|http://nhm2.uio.no/norges/litho.html|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|
+|`id` with prefix `namespace:reference-data--GeologicalFormation:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Bakken|Bakken|Bakken|Bakken Formation|USA|PPDM Members|https://www.dmr.nd.gov/ndgs/documents/Publication_List/pdf/Strat-column-NDGS-(2009).pdf|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|EagleFord|EagleFord|Eagle Ford|Eagle Ford Formation|USA|PPDM Members|https://pubs.usgs.gov/of/1994/0461/report.pdf|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Ekofisk|Ekofisk|Ekofisk|Ekofisk Formation|North Sea|PPDM Members|https://www.npd.no/en/facts/geology/lithostratigraphy/|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|KingFisher.Shale|KingFisher.Shale|Kingfisher Shale|Kingfisher Shale|Australia|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|KingFisher|KingFisher|Kingfisher|Kingfisher Formation|Australia|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Kingfisher.HeartMember|Kingfisher.HeartMember|Heart Member|Kingfisher Heart Member|Australia|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Lodgepole|Lodgepole|Lodgepole|Lodgepole Formation|USA|PPDM Members|https://www.dmr.nd.gov/ndgs/documents/Publication_List/pdf/Strat-column-NDGS-(2009).pdf|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|VikingASand|VikingASand|Viking A|Viking A Sand|Western Canada|PPDM Members|https://ags.aer.ca/publication/alberta-table-formations|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|VikingBSand|VikingBSand|Viking B|Viking B Sand|Western Canada|PPDM Members|https://ags.aer.ca/publication/alberta-table-formations|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|VikingFormation|VikingFormation|Viking Formation|None|Western Canada|PPDM Members|https://ags.aer.ca/publication/alberta-table-formations|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|VikingGroup.Melke|VikingGroup.Melke|Melke|Melke Formation|Norway|PPDM Members|http://nhm2.uio.no/norges/litho.html|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|VikingGroup.Rogn|VikingGroup.Rogn|Rogn|Rogn Formation|Norway|PPDM Members|http://nhm2.uio.no/norges/litho.html|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|VikingGroup.Spekk|VikingGroup.Spekk|Spekk|Spekk Formation|Norway|PPDM Members|http://nhm2.uio.no/norges/litho.html|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|VikingGroup|VikingGroup|Viking Group|None|Norway|PPDM Members|http://nhm2.uio.no/norges/litho.html|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  
@@ -154,5 +155,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

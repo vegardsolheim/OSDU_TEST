@@ -69,6 +69,7 @@ A general classification of the functional capability of a constructed object at
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -89,13 +90,13 @@ A general classification of the functional capability of a constructed object at
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FacilityStateType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|
-|-----|-----|-----|-----|-----|-----|-----|
-|Closed|Closed|Closed|The phase of the Life Cycle when the well [or facility] is permanently incapable of performing any Role.|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
-|Closing|Closing|Closing|The set of activities of the Life Cycle to make the well or [other facility] permanently incapable of any Role.|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
-|Constructing|Constructing|Constructing|The approved activities of the Life Cycle prior to operation.|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
-|Operating|Operating|Operating|The activities of the Life Cycle while the well [or facility] is capable of performing its intended Role. It includes periods where it is temporarily shut in [not active.]|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
-|Planning|Planning|Planning|All the activities of the Life Cycle before construction has commenced. It includes designing a well [or other facility] and obtaining management and regulatory approvals.|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|
+|`id` with prefix `namespace:reference-data--FacilityStateType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Closed|Closed|Closed|The phase of the Life Cycle when the well [or facility] is permanently incapable of performing any Role.|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Closing|Closing|Closing|The set of activities of the Life Cycle to make the well or [other facility] permanently incapable of any Role.|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Constructing|Constructing|Constructing|The approved activities of the Life Cycle prior to operation.|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Operating|Operating|Operating|The activities of the Life Cycle while the well [or facility] is capable of performing its intended Role. It includes periods where it is temporarily shut in [not active.]|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Planning|Planning|Planning|All the activities of the Life Cycle before construction has commenced. It includes designing a well [or other facility] and obtaining management and regulatory approvals.|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  
@@ -145,5 +146,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

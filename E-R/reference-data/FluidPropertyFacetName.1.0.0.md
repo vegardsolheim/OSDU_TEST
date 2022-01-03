@@ -70,6 +70,7 @@ Reference list of facet names, includes items such as such as  Minimum, Maximum 
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,13 +100,13 @@ Reference list of facet names, includes items such as such as  Minimum, Maximum 
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FluidPropertyFacetName:`|Code|Name|Description|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|
-|Average|Average|Average|The average value of the property measured over the period of time or depth|OSDU|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c.|
-|Estimated|Estimated|Estimated|The estimated value of the property|OSDU|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c.|
-|Maximum|Maximum|Maximum|The maximum value of the property measured over the period of time or depth|OSDU|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c.|
-|Measured|Measured|Measured|The measured value of the property|OSDU|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c.|
-|Minimum|Minimum|Minimum|The minimum value of the property measured over the period of time or depth|OSDU|Workbook Authoring/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 3ace709c.|
+|`id` with prefix `namespace:reference-data--FluidPropertyFacetName:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Average|Average|Average|The average value of the property measured over the period of time or depth|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Estimated|Estimated|Estimated|The estimated value of the property|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Maximum|Maximum|Maximum|The maximum value of the property measured over the period of time or depth|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Measured|Measured|Measured|The measured value of the property|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Minimum|Minimum|Minimum|The minimum value of the property measured over the period of time or depth|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -155,5 +156,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

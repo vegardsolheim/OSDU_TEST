@@ -70,6 +70,7 @@ A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,12 +100,12 @@ A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--CementJobType:`|Code|Name|Description|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|
-|Plug|Plug|Plug|Cement plugs placed into the casing or the open hole for purposes including, Abandoning depleted zones, Sealing off lost circulation zones, Sidetracking or directional drilling and Abandoning the entire well or wellbore.|WITSML|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3fb455c4.|
-|Primary|Primary|Primary|Cement slurry placed behind the casing. Can be performed using a range of methods, including single stage, multi-stage and inner string cementing.|WITSML|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3fb455c4.|
-|Squeeze|Squeeze|Squeeze|Forcing the cement slurry through perforated casing into the annulus or the formation.|WITSML|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3fb455c4.|
-|Unknown|Unknown|Unknown|Unknown or Other type of cement job.|WITSML|Workbook Authoring/CementJobType.1.0.0.xlsx; commit SHA 3fb455c4.|
+|`id` with prefix `namespace:reference-data--CementJobType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Plug|Plug|Plug|Cement plugs placed into the casing or the open hole for purposes including, Abandoning depleted zones, Sealing off lost circulation zones, Sidetracking or directional drilling and Abandoning the entire well or wellbore.|WITSML|Workbook Published/CementJobType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Primary|Primary|Primary|Cement slurry placed behind the casing. Can be performed using a range of methods, including single stage, multi-stage and inner string cementing.|WITSML|Workbook Published/CementJobType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Squeeze|Squeeze|Squeeze|Forcing the cement slurry through perforated casing into the annulus or the formation.|WITSML|Workbook Published/CementJobType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Unknown|Unknown|Unknown|Unknown or Other type of cement job.|WITSML|Workbook Published/CementJobType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -154,5 +155,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

@@ -69,6 +69,7 @@ Used to describe the type of name aliases.
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -100,24 +101,24 @@ Used to describe the type of name aliases.
 * The table below shows all 16 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--AliasNameType:`|Code|Name|Description|AttributionAuthority|AliasNameUniqueValueIndicator|AliasNameTypeClassID|Source|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Abbreviation|Abbreviation|Abbreviation|A shortened form of a word or phrase.|OSDU|False|{{NAMESPACE}}:reference-data--AliasNameTypeClass:Abbreviation:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
-|Acronym|Acronym|Acronym|An abbreviation formed from the initial letters of the full name and pronounced as a word.|OSDU|False|{{NAMESPACE}}:reference-data--AliasNameTypeClass:Acronym:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
-|CommonName|CommonName|Common Name|A common name by which a person, company, or other entity is known.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
-|DisplayName|DisplayName|DisplayName|A name string alias designed to be used for display purposes. |OSDU|False|{{NAMESPACE}}:reference-data--AliasNameTypeClass:Acronym:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
-|IndustryCode|IndustryCode|Industry Code|Short identifier from industry standard register|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
-|IndustryName|IndustryName|Industry Name|Name from industry standard register. |OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
-|LeaseIdentifier|LeaseIdentifier|Lease Identifier|A name usually associated with the lease or block, the leaseholder, or other entity associated with the lease.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
-|LocalLanguageName|LocalLanguageName|Local Language Name|An alias name in local language.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
-|PreferredName|PreferredName|Preferred Name|Preferred name assigned by the firm. |OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
-|ProjectNumber|ProjectNumber|Project Number|This is the number by which a project is known.|OSDU|True|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
-|RegulatoryIdentifier|RegulatoryIdentifier|Regulatory Identifier|The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).|OSDU|True|{{NAMESPACE}}:reference-data--AliasNameTypeClass:StandardIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
-|RegulatoryName|RegulatoryName|Regulatory Name|The name assigned and used by the regulatory agency that permitted the facility (e.g. well).|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
-|ShortName|ShortName|Short Name|A short name or abbreviated name.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
-|SubscriptionWellName|SubscriptionWellName|Subscription Well Name|Well name supplied by subscription organisation. |OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
-|UniqueIdentifier|UniqueIdentifier|Unique Identifier|Unique company identifier tagged to an object throughout it&#x27;s lifecycle. (e.g. well, wellbore) |OSDU|True|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
-|WellboreNumber|WellboreNumber|Wellbore Number|A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.|OSDU|True|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|
+|`id` with prefix `namespace:reference-data--AliasNameType:`|Code|Name|Description|AttributionAuthority|AliasNameUniqueValueIndicator|AliasNameTypeClassID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Abbreviation|Abbreviation|Abbreviation|A shortened form of a word or phrase.|OSDU|False|{{NAMESPACE}}:reference-data--AliasNameTypeClass:Abbreviation:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|Acronym|Acronym|Acronym|An abbreviation formed from the initial letters of the full name and pronounced as a word.|OSDU|False|{{NAMESPACE}}:reference-data--AliasNameTypeClass:Acronym:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|CommonName|CommonName|Common Name|A common name by which a person, company, or other entity is known.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|DisplayName|DisplayName|DisplayName|A name string alias designed to be used for display purposes. |OSDU|False|{{NAMESPACE}}:reference-data--AliasNameTypeClass:Acronym:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|IndustryCode|IndustryCode|Industry Code|Short identifier from industry standard register|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|IndustryName|IndustryName|Industry Name|Name from industry standard register. |OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|LeaseIdentifier|LeaseIdentifier|Lease Identifier|A name usually associated with the lease or block, the leaseholder, or other entity associated with the lease.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|LocalLanguageName|LocalLanguageName|Local Language Name|An alias name in local language.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|PreferredName|PreferredName|Preferred Name|Preferred name assigned by the firm. |OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|ProjectNumber|ProjectNumber|Project Number|This is the number by which a project is known.|OSDU|True|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|RegulatoryIdentifier|RegulatoryIdentifier|Regulatory Identifier|The identifier assigned and used by the regulatory agency that permitted the facility (e.g. well, wellbore, completion).|OSDU|True|{{NAMESPACE}}:reference-data--AliasNameTypeClass:StandardIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|RegulatoryName|RegulatoryName|Regulatory Name|The name assigned and used by the regulatory agency that permitted the facility (e.g. well).|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|ShortName|ShortName|Short Name|A short name or abbreviated name.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|SubscriptionWellName|SubscriptionWellName|Subscription Well Name|Well name supplied by subscription organisation. |OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|UniqueIdentifier|UniqueIdentifier|Unique Identifier|Unique company identifier tagged to an object throughout it&#x27;s lifecycle. (e.g. well, wellbore) |OSDU|True|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|WellboreNumber|WellboreNumber|Wellbore Number|A wellbore identifier in context of a regulatory agency, e.g. NPD, OGA.|OSDU|True|{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
 
 
  
@@ -167,5 +168,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

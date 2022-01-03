@@ -69,6 +69,7 @@ Reference data for header names of standard fields used in storage file formats,
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -89,32 +90,32 @@ Reference data for header names of standard fields used in storage file formats,
 * The table below shows all 24 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--HeaderKeyName:`|Code|Name|Description|Source|
-|-----|-----|-----|-----|-----|
-|CMPX|CMPX|CMPX|X coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|CMPY|CMPY|CMPY|Y coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|CMP|CMP|CMP|Bin number for 2D|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|Crossline|Crossline|Crossline|Crossline coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|DATUMELEVREC|DATUMELEVREC|Datum Elevation REC|Elevation of vertical datum at receiver, referenced to geodetic datum of CRS|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|DATUMELEVSRC|DATUMELEVSRC|Datum Elevation SRC|Elevation of vertical datum at source, referenced to geodetic datum of CRS|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|Inline|Inline|Inline|Inline coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|NSAMP|NSAMP|NSAMP|Number of samples|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|RECELEV|RECELEV|REC-Elev|Receiver elevation|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|RECWATERZ|RECWATERZ|REC-Water-Z|Receiver water depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|RECX|RECX|RECX|X coordinate of receiver|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|RECY|RECY|RECY|Y coordinate of receiver|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|SAMPINT|SAMPINT|SAMPINT|Sample interval|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|SPSCALAR|SPSCALAR|SP-Scalar|Scalar for Shotpoint number|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|SP|SP|SP|Shotpoint number|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|SRCELEV|SRCELEV|SRC-Elev|Source ground elevation|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|SRCWATERZ|SRCWATERZ|SRC-Water-Z|Source water depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|SRCX|SRCX|SRCX|X coordinate of energy source|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|SRCY|SRCY|SRCY|Y coordinate of energy source|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|SRCZ|SRCZ|SRCZ|Source depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|STARTTIME|STARTTIME|Start Time|The time associated with the first sample, often the delay recording time.|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|TIMEDATUM|TIMEDATUM|Time Datum|Elevation at zero time, usually referenced to MSL.|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|XYSCALAR|XYSCALAR|XY-Scalar|Scalar for position coordinates|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
-|ZSCALAR|ZSCALAR|Z-Scalar|Scalar for elevations|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|
+|`id` with prefix `namespace:reference-data--HeaderKeyName:`|Code|Name|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|
+|CMPX|CMPX|CMPX|X coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|CMPY|CMPY|CMPY|Y coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|CMP|CMP|CMP|Bin number for 2D|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Crossline|Crossline|Crossline|Crossline coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|DATUMELEVREC|DATUMELEVREC|Datum Elevation REC|Elevation of vertical datum at receiver, referenced to geodetic datum of CRS|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|DATUMELEVSRC|DATUMELEVSRC|Datum Elevation SRC|Elevation of vertical datum at source, referenced to geodetic datum of CRS|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Inline|Inline|Inline|Inline coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|NSAMP|NSAMP|NSAMP|Number of samples|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|RECELEV|RECELEV|REC-Elev|Receiver elevation|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|RECWATERZ|RECWATERZ|REC-Water-Z|Receiver water depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|RECX|RECX|RECX|X coordinate of receiver|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|RECY|RECY|RECY|Y coordinate of receiver|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|SAMPINT|SAMPINT|SAMPINT|Sample interval|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|SPSCALAR|SPSCALAR|SP-Scalar|Scalar for Shotpoint number|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|SP|SP|SP|Shotpoint number|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|SRCELEV|SRCELEV|SRC-Elev|Source ground elevation|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|SRCWATERZ|SRCWATERZ|SRC-Water-Z|Source water depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|SRCX|SRCX|SRCX|X coordinate of energy source|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|SRCY|SRCY|SRCY|Y coordinate of energy source|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|SRCZ|SRCZ|SRCZ|Source depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|STARTTIME|STARTTIME|Start Time|The time associated with the first sample, often the delay recording time.|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|TIMEDATUM|TIMEDATUM|Time Datum|Elevation at zero time, usually referenced to MSL.|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|XYSCALAR|XYSCALAR|XY-Scalar|Scalar for position coordinates|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|ZSCALAR|ZSCALAR|Z-Scalar|Scalar for elevations|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  
@@ -164,5 +165,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

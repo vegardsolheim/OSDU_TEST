@@ -13,7 +13,7 @@ from Scripts.SemanticVersionComparison import SemanticVersionComparison
 
 
 class ChangeReport(object):
-    COMMUNITY = ''
+    COMMUNITY = None
     LOAD_PATH = ['SchemaRegistrationResources', 'shared-schemas', 'osdu']
     LOAD_SEQUENCE = 'load_sequence.1.0.0.json'
     AUTHORITY_VARIABLE = '{{schema-authority}}'
@@ -39,6 +39,7 @@ class ChangeReport(object):
         self.last_upd = ''
         self.dependencies = dependencies
         self.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
+        print('ChangeReport.COMMUNITY: {}'.format(str(self.COMMUNITY)))
         self.report_dir = os.path.dirname(self.get_change_report_path())
         self.report_dir_w_date = os.path.dirname(self.__get_change_report_path_with_date())
         self.__count = 0
@@ -268,7 +269,7 @@ class ChangeReport(object):
     @staticmethod
     def __key_in_context(parent_key: str, key: str) -> str:
         parts = []
-        if len(parent_key) > 0:
+        if parent_key != '':
             parts.append(parent_key)
         parts.append(key)
         return '.'.join(parts)

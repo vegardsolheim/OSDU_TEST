@@ -70,6 +70,7 @@ Well Barrier Element test types
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,27 +100,27 @@ Well Barrier Element test types
 * The table below shows all 19 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TestType:`|Code|Name|Description|AttributionAuthority|ID|Source|
-|-----|-----|-----|-----|-----|-----|-----|
-|Annulus%20Access%20Valve|Annulus Access Valve|Annulus Access Valve|Annulus Access Valve|Shell|Annulus%20Access%20Valve|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
-|Annulus|Annulus|Annulus|Annulus|Shell|Annulus|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
-|BOP%20-%20Stump|BOP - Stump|BOP - Stump|BOP (Stump)|IPTGlobal|BOP%20-%20Stump|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
-|BOP%20-%20SubSea|BOP - SubSea|BOP - SubSea|BOP (SubSea)|IPTGlobal|BOP%20-%20SubSea|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
-|Casing|Casing|Casing|Casing|IPTGlobal|Casing|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
-|Coil%20Tubing|Coil Tubing|Coil Tubing|Coil Tubing|IPTGlobal|Coil%20Tubing|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
-|Completion|Completion|Completion|Completion|IPTGlobal|Completion|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
-|Control%20Line|Control Line|Control Line|Control Line|Shell|Control%20Line|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
-|Deck|Deck|Deck|Deck|IPTGlobal|Deck|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
-|Fluid%20Isolation%20Valve|Fluid Isolation Valve|Fluid Isolation Valve|Fluid Isolation Valve|Shell|Fluid%20Isolation%20Valve|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
-|Function|Function|Function|Function|IPTGlobal|Function|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
-|Inflow|Inflow|Inflow|Inflow|IPTGlobal|Inflow|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
-|Liner%20Top|Liner Top|Liner Top|Liner Top|Shell|Liner%20Top|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
-|Lower%20Completions%20Packer|Lower Completions Packer|Lower Completions Packer|Lower Completions Packer|Shell|Lower%20Completions%20Packer|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
-|Pressure%20Record|Pressure Record|Pressure Record|Pressure Record|IPTGlobal|Pressure%20Record|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
-|Production%20Tubing|Production Tubing|Production Tubing|Production Tubing|Shell|Production%20Tubing|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
-|Tubing%20Hanger|Tubing Hanger|Tubing Hanger|Tubing Hanger|Shell|Tubing%20Hanger|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
-|Upper%20Completions%20Packer|Upper Completions Packer|Upper Completions Packer|Upper Completions Packer|Shell|Upper%20Completions%20Packer|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
-|Wellbore%20Component|Wellbore Component|Wellbore Component|Wellbore Component|IPTGlobal|Wellbore%20Component|Workbook Authoring/TestType.1.0.0.xlsx; commit SHA 1e085764.|
+|`id` with prefix `namespace:reference-data--TestType:`|Code|Name|Description|AttributionAuthority|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Annulus%20Access%20Valve|Annulus Access Valve|Annulus Access Valve|Annulus Access Valve|Shell|Annulus%20Access%20Valve|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Annulus|Annulus|Annulus|Annulus|Shell|Annulus|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|BOP%20-%20Stump|BOP - Stump|BOP - Stump|BOP (Stump)|IPTGlobal|BOP%20-%20Stump|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|BOP%20-%20SubSea|BOP - SubSea|BOP - SubSea|BOP (SubSea)|IPTGlobal|BOP%20-%20SubSea|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Casing|Casing|Casing|Casing|IPTGlobal|Casing|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Coil%20Tubing|Coil Tubing|Coil Tubing|Coil Tubing|IPTGlobal|Coil%20Tubing|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Completion|Completion|Completion|Completion|IPTGlobal|Completion|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Control%20Line|Control Line|Control Line|Control Line|Shell|Control%20Line|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Deck|Deck|Deck|Deck|IPTGlobal|Deck|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Fluid%20Isolation%20Valve|Fluid Isolation Valve|Fluid Isolation Valve|Fluid Isolation Valve|Shell|Fluid%20Isolation%20Valve|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Function|Function|Function|Function|IPTGlobal|Function|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Inflow|Inflow|Inflow|Inflow|IPTGlobal|Inflow|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Liner%20Top|Liner Top|Liner Top|Liner Top|Shell|Liner%20Top|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Lower%20Completions%20Packer|Lower Completions Packer|Lower Completions Packer|Lower Completions Packer|Shell|Lower%20Completions%20Packer|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Pressure%20Record|Pressure Record|Pressure Record|Pressure Record|IPTGlobal|Pressure%20Record|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Production%20Tubing|Production Tubing|Production Tubing|Production Tubing|Shell|Production%20Tubing|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Tubing%20Hanger|Tubing Hanger|Tubing Hanger|Tubing Hanger|Shell|Tubing%20Hanger|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Upper%20Completions%20Packer|Upper Completions Packer|Upper Completions Packer|Upper Completions Packer|Shell|Upper%20Completions%20Packer|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Wellbore%20Component|Wellbore Component|Wellbore Component|Wellbore Component|IPTGlobal|Wellbore%20Component|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -169,5 +170,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

@@ -141,8 +141,6 @@
           }
         ],
         "properties": {},
-        "persistableReferenceCrs": null,
-        "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
         "type": "FeatureCollection",
         "bbox": [
           -104.35653033329845,

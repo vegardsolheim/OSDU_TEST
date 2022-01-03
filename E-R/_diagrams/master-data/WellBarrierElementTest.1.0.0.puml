@@ -334,6 +334,7 @@ class "WellBarrierElementTest" <<master-data>>
    "TubularAssembly" --> "1" "TubularAssembly" : "ParentAssemblyID"
    class "StringClass" <<reference-data>>
    "TubularAssembly" --> "1" "StringClass" : "StringClassID"
+   "BHARun" --> "1" "HoleSection" : "HoleSectionID"
    class "BhaStatus" <<reference-data>>
    "BHARun" --> "1" "BhaStatus" : "StatusBhaID"
    "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumTorqueOnBottom.Point[].ValueUnitID"

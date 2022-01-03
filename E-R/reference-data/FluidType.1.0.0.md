@@ -70,6 +70,7 @@ Type of drilling or completions fluid
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,35 +100,35 @@ Type of drilling or completions fluid
 * The table below shows all 27 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FluidType:`|Code|Name|Description|AttributionAuthority|ID|Source|
-|-----|-----|-----|-----|-----|-----|-----|
-|BopFluid|BopFluid|BopFluid|BOP Fluid|IPTGlobal|BopFluid|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|Completion%20Brine%20CaBr2|Completion Brine CaBr2|Completion Brine CaBr2|Completion Brine CaBr2|OSDU|Completion%20Brine%20CaBr2|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|Completion%20Brine%20CaCl2|Completion Brine CaCl2|Completion Brine CaCl2|Completion Brine CaCl2|OSDU|Completion%20Brine%20CaCl2|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|Completion%20Brine%20Cs%20Formate|Completion Brine Cs Formate|Completion Brine Cs Formate|Completion Brine Cs Formate|OSDU|Completion%20Brine%20Cs%20Formate|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|Completion%20Brine%20K%20Formate|Completion Brine K Formate|Completion Brine K Formate|Completion Brine K Formate|OSDU|Completion%20Brine%20K%20Formate|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|Completion%20Brine%20Na%20Formate|Completion Brine Na Formate|Completion Brine Na Formate|Completion Brine Na Formate|OSDU|Completion%20Brine%20Na%20Formate|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|Completion%20Brine%20NaBr|Completion Brine NaBr|Completion Brine NaBr|Completion Brine NaBr|OSDU|Completion%20Brine%20NaBr|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|Completion%20Brine%20NaCl%2C%20KCl|Completion Brine NaCl, KCl|Completion Brine NaCl, KCl|Completion Brine NaCl, KCl|OSDU|Completion%20Brine%20NaCl%2C%20KCl|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|Completion%20Brine%20ZnBr2|Completion Brine ZnBr2|Completion Brine ZnBr2|Completion Brine ZnBr2|OSDU|Completion%20Brine%20ZnBr2|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|Direct%20Emulsion%20Fluid|Direct Emulsion Fluid|Direct Emulsion Fluid|Direct Emulsion Fluid|OSDU|Direct%20Emulsion%20Fluid|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|Foam|Foam|Foam|Foam|OSDU|Foam|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|Fresh%20Water|Fresh Water|Fresh Water|Fresh Water|OSDU|Fresh%20Water|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|HydraulicFluid|HydraulicFluid|HydraulicFluid|Hydraulic Fluid|IPTGlobal|HydraulicFluid|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|Invert%20Emulsion%20-%20Diesel|Invert Emulsion - Diesel|Invert Emulsion - Diesel|Invert Emulsion - Diesel|OSDU|Invert%20Emulsion%20-%20Diesel|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|Invert%20Emulsion%20-%20Mineral%20Oil|Invert Emulsion - Mineral Oil|Invert Emulsion - Mineral Oil|Invert Emulsion - Mineral Oil|OSDU|Invert%20Emulsion%20-%20Mineral%20Oil|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|Invert%20Emulsion%20-%20RDF|Invert Emulsion - RDF|Invert Emulsion - RDF|Invert Emulsion - RDF|OSDU|Invert%20Emulsion%20-%20RDF|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|Invert%20Emulsion%20-%20Synthetic|Invert Emulsion - Synthetic|Invert Emulsion - Synthetic|Invert Emulsion - Synthetic|OSDU|Invert%20Emulsion%20-%20Synthetic|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|MonoethyleneGlycol|MonoethyleneGlycol|MonoethyleneGlycol|MonoethyleneGlycol|IPTGlobal|MonoethyleneGlycol|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|Seawater|Seawater|Seawater|Seawater|OSDU|Seawater|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|WBM%20-%20Flocculated|WBM - Flocculated|WBM - Flocculated|WBM - Flocculated|OSDU|WBM%20-%20Flocculated|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|WBM%20-%20Gel|WBM - Gel|WBM - Gel|WBM - Gel|OSDU|WBM%20-%20Gel|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|WBM%20-%20High%20Performance|WBM - High Performance|WBM - High Performance|WBM - High Performance|OSDU|WBM%20-%20High%20Performance|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|WBM%20-%20KCl%2FPolymer|WBM - KCl/Polymer|WBM - KCl/Polymer|WBM - KCl/Polymer|OSDU|WBM%20-%20KCl%2FPolymer|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|WBM%20-%20PAD%20Mud|WBM - PAD Mud|WBM - PAD Mud|WBM - PAD Mud|OSDU|WBM%20-%20PAD%20Mud|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|WBM%20-%20RDF|WBM - RDF|WBM - RDF|WBM - RDF|OSDU|WBM%20-%20RDF|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|WBM%20-%20Salt%20Saturated|WBM - Salt Saturated|WBM - Salt Saturated|WBM - Salt Saturated|OSDU|WBM%20-%20Salt%20Saturated|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
-|WBM%20-%20Silicate|WBM - Silicate|WBM - Silicate|WBM - Silicate|OSDU|WBM%20-%20Silicate|Workbook Authoring/FluidType.1.0.0.xlsx; commit SHA e8304d60.|
+|`id` with prefix `namespace:reference-data--FluidType:`|Code|Name|Description|AttributionAuthority|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|BopFluid|BopFluid|BopFluid|BOP Fluid|IPTGlobal|BopFluid|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Completion%20Brine%20CaBr2|Completion Brine CaBr2|Completion Brine CaBr2|Completion Brine CaBr2|OSDU|Completion%20Brine%20CaBr2|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Completion%20Brine%20CaCl2|Completion Brine CaCl2|Completion Brine CaCl2|Completion Brine CaCl2|OSDU|Completion%20Brine%20CaCl2|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Completion%20Brine%20Cs%20Formate|Completion Brine Cs Formate|Completion Brine Cs Formate|Completion Brine Cs Formate|OSDU|Completion%20Brine%20Cs%20Formate|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Completion%20Brine%20K%20Formate|Completion Brine K Formate|Completion Brine K Formate|Completion Brine K Formate|OSDU|Completion%20Brine%20K%20Formate|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Completion%20Brine%20Na%20Formate|Completion Brine Na Formate|Completion Brine Na Formate|Completion Brine Na Formate|OSDU|Completion%20Brine%20Na%20Formate|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Completion%20Brine%20NaBr|Completion Brine NaBr|Completion Brine NaBr|Completion Brine NaBr|OSDU|Completion%20Brine%20NaBr|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Completion%20Brine%20NaCl%2C%20KCl|Completion Brine NaCl, KCl|Completion Brine NaCl, KCl|Completion Brine NaCl, KCl|OSDU|Completion%20Brine%20NaCl%2C%20KCl|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Completion%20Brine%20ZnBr2|Completion Brine ZnBr2|Completion Brine ZnBr2|Completion Brine ZnBr2|OSDU|Completion%20Brine%20ZnBr2|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Direct%20Emulsion%20Fluid|Direct Emulsion Fluid|Direct Emulsion Fluid|Direct Emulsion Fluid|OSDU|Direct%20Emulsion%20Fluid|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Foam|Foam|Foam|Foam|OSDU|Foam|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Fresh%20Water|Fresh Water|Fresh Water|Fresh Water|OSDU|Fresh%20Water|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|HydraulicFluid|HydraulicFluid|HydraulicFluid|Hydraulic Fluid|IPTGlobal|HydraulicFluid|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Invert%20Emulsion%20-%20Diesel|Invert Emulsion - Diesel|Invert Emulsion - Diesel|Invert Emulsion - Diesel|OSDU|Invert%20Emulsion%20-%20Diesel|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Invert%20Emulsion%20-%20Mineral%20Oil|Invert Emulsion - Mineral Oil|Invert Emulsion - Mineral Oil|Invert Emulsion - Mineral Oil|OSDU|Invert%20Emulsion%20-%20Mineral%20Oil|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Invert%20Emulsion%20-%20RDF|Invert Emulsion - RDF|Invert Emulsion - RDF|Invert Emulsion - RDF|OSDU|Invert%20Emulsion%20-%20RDF|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Invert%20Emulsion%20-%20Synthetic|Invert Emulsion - Synthetic|Invert Emulsion - Synthetic|Invert Emulsion - Synthetic|OSDU|Invert%20Emulsion%20-%20Synthetic|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|MonoethyleneGlycol|MonoethyleneGlycol|MonoethyleneGlycol|MonoethyleneGlycol|IPTGlobal|MonoethyleneGlycol|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Seawater|Seawater|Seawater|Seawater|OSDU|Seawater|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|WBM%20-%20Flocculated|WBM - Flocculated|WBM - Flocculated|WBM - Flocculated|OSDU|WBM%20-%20Flocculated|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|WBM%20-%20Gel|WBM - Gel|WBM - Gel|WBM - Gel|OSDU|WBM%20-%20Gel|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|WBM%20-%20High%20Performance|WBM - High Performance|WBM - High Performance|WBM - High Performance|OSDU|WBM%20-%20High%20Performance|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|WBM%20-%20KCl%2FPolymer|WBM - KCl/Polymer|WBM - KCl/Polymer|WBM - KCl/Polymer|OSDU|WBM%20-%20KCl%2FPolymer|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|WBM%20-%20PAD%20Mud|WBM - PAD Mud|WBM - PAD Mud|WBM - PAD Mud|OSDU|WBM%20-%20PAD%20Mud|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|WBM%20-%20RDF|WBM - RDF|WBM - RDF|WBM - RDF|OSDU|WBM%20-%20RDF|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|WBM%20-%20Salt%20Saturated|WBM - Salt Saturated|WBM - Salt Saturated|WBM - Salt Saturated|OSDU|WBM%20-%20Salt%20Saturated|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|WBM%20-%20Silicate|WBM - Silicate|WBM - Silicate|WBM - Silicate|OSDU|WBM%20-%20Silicate|Workbook Published/FluidType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
  
@@ -178,5 +179,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

@@ -13,7 +13,7 @@ from Scripts.OsduSpellChecker import OsduSpellChecker
 from Scripts.ProposalConstants import ProposalConstants
 from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelationships
 from Scripts.VirtualProperties import VirtualProperties
-
+from Scripts.Progress import Progress
 
 class ExcelProposalParser(object):
 
@@ -36,9 +36,11 @@ class ExcelProposalParser(object):
         else:
             repo = LocalRepo()
             all_files = repo.find_files_to_update('.xlsx')
+        Progress.SCHEMA_RANGE += len(all_files)
         for file in all_files:
             if self.__parse_this_workbook(file):
                 self.__parse_one_proposal_file(file)
+            Progress.increment_schemas()
         self.__fix_un_versioned_references()
         self.spell.export()
 
@@ -388,7 +390,7 @@ class ExcelProposalParser(object):
     def __find_all_of(self) -> list:
         all_of = []
         to_delete = []
-        for idx, value in enumerate(self.pps.properties):
+        for value in self.pps.properties:
             target = value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_RFO], None)
             g_type = value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_GRP], None)
             is_set, version = ProposalRecord.is_defined(value, ProposalConstants.HDR_PRP_ROV)
@@ -410,7 +412,7 @@ class ExcelProposalParser(object):
     def __find_one_of(self) -> Union[list, None]:
         one_of = []
         to_delete = []
-        for idx, value in enumerate(self.pps.properties):
+        for value in self.pps.properties:
             target = value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_RFO], None)
             g_type = value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_GRP], None)
             is_set, version = ProposalRecord.is_defined(value, ProposalConstants.HDR_PRP_ROV)
@@ -437,6 +439,7 @@ class ExcelProposalParser(object):
 
 class ProposalRecord(object):
     def __init__(self, prp: dict, inclusion_validator, spell: OsduSpellChecker, context: str):
+        self.context = context
         self.spell = spell
         self.default = None
         self.natural_key = None
@@ -483,18 +486,19 @@ class ProposalRecord(object):
         return self.name != end and self.description != end and self.type != end
 
     def __decode_example(self):
-        if self.example is not None and isinstance(self.example, str):
-            try:
-                js = json.loads(self.example)
-                if isinstance(js, dict):
-                    self.pattern = js.get(Constants.PATTERN)
-                    self.default = js.get(Constants.DEFAULT)
-                    if self.pattern is not None or self.default is not None:  # only then change example
-                        self.example = js.get(Constants.EXAMPLE)
-                    elif self.type != Constants.STRING:  # else if target is a string, leave it untouched as string
-                        self.example = js
-            except json.JSONDecodeError:
-                pass
+        if self.example is None or not isinstance(self.example, str):
+            return
+        try:
+            js = json.loads(self.example)
+            if isinstance(js, dict):
+                self.pattern = js.get(Constants.PATTERN)
+                self.default = js.get(Constants.DEFAULT)
+                if self.pattern is not None or self.default is not None:  # only then change example
+                    self.example = js.get(Constants.EXAMPLE)
+                elif self.type != Constants.STRING:  # else if target is a string, leave it untouched as string
+                    self.example = js
+        except json.JSONDecodeError:
+            pass
 
     def __decode_constant(self):
         if self.constant is not None and isinstance(self.constant, str):
@@ -693,6 +697,10 @@ class ProposalRecord(object):
             else:
                 self.__set_item_type_if_unset(schema)
                 schema[Constants.PATTERN] = Constants.create_pattern(ref_gty, ref_obj)
+        elif is_rfo_set or is_gty_set:  # something is incomplete - wildcards are acceptable but not empty cells
+            Logger.log_error_or_warning('Warning for {}: Incomplete relationship, only one of '
+                                        '"Related Object" and "RO Group Type" is populated for '
+                                        '{}'.format(self.context, self.name))
         if prp is not None:
             prp[self.name] = schema
 

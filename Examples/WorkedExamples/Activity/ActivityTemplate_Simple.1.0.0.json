@@ -52,7 +52,10 @@
         "Title": "Contact Depth",
         "MaxOccurs": 1,
         "MinOccurs": 1,
-        "PropertyTypeID": "namespace:reference-data--PropertyType:4364b378-899a-403a-8401-b06abd4fc0cf:"
+        "PropertyType": {
+          "Name": "depth",
+          "PropertyTypeID": "namespace:reference-data--PropertyType:4364b378-899a-403a-8401-b06abd4fc0cf:"
+        }
       },
       {
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
@@ -61,7 +64,10 @@
         "Title": "Volume above Contact",
         "MaxOccurs": 1,
         "MinOccurs": 1,
-        "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:"
+        "PropertyType": {
+          "Name": "Volume",
+          "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:"
+        }
       }
     ],
     "ExtensionProperties": {}
