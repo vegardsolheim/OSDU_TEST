@@ -1,4 +1,8 @@
-# Glossary of Terms
+<a name="TOC"></a> Previous Chapter: [10 Proposals](10-Proposals.md)
+
+[[_TOC_]]
+
+# 98 Glossary of Terms
 
 
 ## A
@@ -12,19 +16,19 @@
   2. A set of calling conventions defining how a service is invoked through a software package.
   
   Schemas and APIs can be related. There is tooling in place to create API specifications using JSON schemas as well as boilerplate class definitions for API clients in various languages, e.g., via https://app.quicktype.io.
-<a name="Arc Wrench Ocean-Continent"></a>
+<a name="Arc-Wrench-Ocean-Continent"></a>
 * **Arc Wrench Ocean-Continent**<br>
   (BasinType) Pullapart (strike slip) basin developed on margin of continental crust that is obliquely overriding subducting oceanic plate. Arc Wrench Ocean-Continent is represented as BasinType in OSDU.
-<a name="Arc Wrench Ocean-Ocean"></a>
+<a name="Arc-Wrench-Ocean-Ocean"></a>
 * **Arc Wrench Ocean-Ocean**<br>
   (BasinType) Pullapart (strike slip) basin developed on oceanic arc that is obliquely overriding another subducting oceanic plate. Arc Wrench Ocean-Ocean is represented as BasinType in OSDU.
 <a name="Area"></a>
 * **Area**<br>
   (GeoPoliticalEntityType) Area is the quantity that expresses the extent of a two-dimensional region. Associated State is represented as generic GeoPoliticalEntityType in OSDU.
-<a name="Associated State"></a>
+<a name="Associated-State"></a>
 * **Associated State**<br>
   (GeoPoliticalEntityType) Area governed by a Associated State-like related system. Associated State is represented as GeoPoliticalEntityType in OSDU.
-<a name="Autonomous Community"></a>
+<a name="Autonomous-Community"></a>
 * **Autonomous Community**<br>
   (GeoPoliticalEntityType) Area governed by a Autonomous Community-like related system. Autonomous Community is represented as GeoPoliticalEntityType in OSDU.
 
@@ -48,16 +52,16 @@
 <a name="Canton"></a>
 * **Canton**<br>
   (GeoPoliticalEntityType) Area governed by a Canton-like related system. Canton is represented as GeoPoliticalEntityType in OSDU.
-<a name="CAP Theorem"></a>
+<a name="CAP-Theorem"></a>
 * **CAP Theorem**<br>
   The CAP theorem states that there are three desirable system requirements for the successful design, implementation and deployment of applications in distributed computing systems. Attaining all three is not however possible. The three are:
   1. Consistency refers to predictability and reliability of data in a database across all nodes. This is the same idea of consistency described in ACID.
   2. Availability means the given system is available when needed.
   3. Partition Tolerance refers to whether a given system continues to operate even when there is partial data loss or temporary system failure or interruption. Ideally a single node failure will not cause the entire system to stop functioning.
-<a name="Capital City"></a>
+<a name="Capital-City"></a>
 * **Capital City**<br>
   (GeoPoliticalEntityType) Area governed by a Capital City-like related system. Capital City is represented as GeoPoliticalEntityType in OSDU.
-<a name="Carbon Capture Storage"></a>
+<a name="Carbon-Capture-Storage"></a>
 * **Carbon Capture Storage**<br>
   (PlayType) An intention or development to sequester and/or store CO2 in the subsurface. Carbon Capture Storage is represented as PlayType in OSDU.
 <a name="Cause"></a>
@@ -75,8 +79,8 @@
   Classes may be further divided into Subclasses as necessary to ensure that concepts are laid out as clearly as necessary. <br>
   Classes and subclasses may be embedded into reference lists to help users understand how reference values fit into the business world. These do not need to be created as separate reference lists unless doing so it considered to be helpful and supportive of interoperability.<br>
   In OSDU a class is identified by a schema `kind`.<br>
-    See also [kind](#kind).
-<a name="Coalbed Methane"></a>
+    &rarr; _See also_ [kind](#kind).
+<a name="Coalbed-Methane"></a>
 * **Coalbed Methane**<br>
   (PlayType) An intention or development to produce hydrocarbons from an impermeable matrix of coal beds. Coalbed Methane is represented as PlayType in OSDU.
 <a name="Community"></a>
@@ -85,13 +89,13 @@
 <a name="Component"></a>
 * **Component**<br>
   (PPDM) Component is a constituent, defined, part of a system or complex object. Example: The PPDM What is a Well standard decomposed well configurations into its constituent components.
-<a name="Condition Legal"></a>
+<a name="Condition-Legal"></a>
 * **Condition (Legal)**<br>
   (PPDM) A Condition (Legal) is a premise upon which the fulfillment of an agreement depends (stipulation); a provision making the effect of a legal instrument contingent upon an uncertain event; something essential to the appearance or occurrence of something else; a restricting or modifying factor (qualification). Example: A condition laid out in a contract or agreement.
-<a name="Condition Physical"></a>
+<a name="Condition-Physical"></a>
 * **Condition (Physical)**<br>
   (PPDM) A Condition (Physical) indicates the state of something with regard to its appearance, quality, or working order. It is used in the context of a document or other media or any physical asset. Example: State of an asset or physical thing.
-<a name="Confederated State"></a>
+<a name="Confederated-State"></a>
 * **Confederated State**<br>
   (GeoPoliticalEntityType) Area governed by a Confederated State-like related system. Confederated State is represented as GeoPoliticalEntityType in OSDU.
 <a name="Constituency"></a>
@@ -109,16 +113,16 @@
 <a name="Criteria"></a>
 * **Criteria**<br>
   (PPDM) Each criterion in a list of criteria is a specific trait or characteristic on which an identifier, judgment, interpretation or decision is based.
-<a name="Crown Dependency"></a>
+<a name="Crown-Dependency"></a>
 * **Crown Dependency**<br>
   (GeoPoliticalEntityType) Area governed by a Crown Dependency-like related system. Crown Dependency is represented as GeoPoliticalEntityType in OSDU.
 
 ## D
 
-<a name="Data Collection"></a>
+<a name="Data-Collection"></a>
 * **Data Collection**<br>
   A set of OSDU Resource items, each identified by an OSDU record `id` (SRN). The osdu:wks:DataCollections:1.0.0 instances are **not** stored but intended for collaboration between client applications. 
-<a name="Data Domain"></a>
+<a name="Data-Domain"></a>
 * **Data Domain**<br>
   One of a small number of business subject areas that partition data (classified by the 'type' in `kind`) for data object handling. Example: seismic related data (surveys, trace data, faults, etc.), wellbore related data (well log, trajectory, etc.).
 <a name="DDMS"></a>
@@ -148,13 +152,13 @@
 <a name="Division"></a>
 * **Division**<br>
   (GeoPoliticalEntityType) Area governed by a Division-like related system. Division is represented as GeoPoliticalEntityType in OSDU.
-<a name="Document Store"></a>
+<a name="Document-Store"></a>
 * **Document Store**<br>
   A Document Store is a document-oriented database is designed for storing, retrieving, and managing semi-structured data.
-<a name="Domain Service"></a>
+<a name="Domain-Service"></a>
 * **Domain Service**<br>
   A service that models a specific domain and implements its business logic. Usually leverages one or more domain data management services. The main difference to domain data management service is that it focuses on rich and elaborate consumption patterns as opposed to domain specific storage.<br>
-    See also [DDMS](#DDMS).
+    &rarr; _See also_ [DDMS](#DDMS).
 <a name="Duchy"></a>
 * **Duchy**<br>
   (GeoPoliticalEntityType) Area governed by a Duchy-like related system. Duchy is represented as GeoPoliticalEntityType in OSDU.
@@ -168,43 +172,43 @@
 * **Entity**
   * **Entity**<br>
     This can refer to an entity type, which is identified by a `kind`. Alternatively, it may refer to a record _instance_ described by a `kind`.<br>
-      See also [kind](#kind).
+      &rarr; _See also_ [kind](#kind).
   * **Entity**<br>
     (GeoPoliticalEntityType) Area governed by a Entity-like related system. Entity is represented as GeoPoliticalEntityType in OSDU.
-<a name="Event Sourcing"></a>
+<a name="Event-Sourcing"></a>
 * **Event Sourcing**<br>
   The Event Sourcing pattern defines an approach to handling operations on data that is driven by a sequence of events, each of which is recorded in an append-only store. Application code sends a series of events that imperatively describe each action that has occurred on the data to the event store, where they are persisted. Each event represents a set of changes to the data. The events are persisted in an event store that acts as the source of truth or system of record (the authoritative data source for a given data element or piece of information) about the current state of the data. The event store typically publishes these events so that consumers can be notified and can handle them if needed. Consumers could, for example, initiate tasks that apply the operations in the events to other systems, or perform any other associated action that is required to complete the operation. (More at http://martinfowler.com/eaaDev/EventSourcing.html)
-<a name="Eventual Consistency"></a>
+<a name="Eventual-Consistency"></a>
 * **Eventual Consistency**<br>
   Eventual consistency is a consistency model used in distributed computing to achieve high availability that informally guarantees that, if no new updates are made to a given data item, eventually all accesses to that item will return the last updated value.<br>
   <br>
   Eventual consistency is widely deployed in distributed systems, often under the moniker of optimistic replication, and has origins in early mobile computing projects. A system that has achieved eventual consistency is often said to have converged, or achieved replica convergence.<br>
-    See also [CAP Theorem](#CAP Theorem).
+    &rarr; _See also_ [CAP Theorem](#CAP-Theorem).
 
 ## F
 
-<a name="Fault Imbricate"></a>
+<a name="Fault-Imbricate"></a>
 * **Fault Imbricate**<br>
   (ProspectType) Porous reservoir capped by top seal and laterally truncated by sealing fault. Fault Imbricate is represented as ProspectType in OSDU.
-<a name="Fault Plane"></a>
+<a name="Fault-Plane"></a>
 * **Fault Plane**<br>
   (ProspectType) Reservoir is porous rock abutting a sealing fault or non-permeable rock across the fault. Fault Plane is represented as ProspectType in OSDU.
-<a name="Federated state"></a>
+<a name="Federated-state"></a>
 * **Federated state**<br>
   (GeoPoliticalEntityType) Area governed by a Federated state-like related system. Federated state is represented as GeoPoliticalEntityType in OSDU.
-<a name="Forearc Ocean-Continent"></a>
+<a name="Forearc-Ocean-Continent"></a>
 * **Forearc Ocean-Continent**<br>
   (BasinType) Structural basin developed on top of accretionary prism in front of oceanic arc developed on leading edge of continental plate that is overriding subducting oceanic plate. Forearc Ocean-Continent is represented as BasinType in OSDU.
-<a name="Forearc Ocean-Ocean"></a>
+<a name="Forearc-Ocean-Ocean"></a>
 * **Forearc Ocean-Ocean**<br>
   (BasinType) Structural basin developed on top of accretionary prism in front of oceanic arc developed on leading edge of oceanic plate that is overriding subducting oceanic plate. Forearc Ocean-Ocean is represented as BasinType in OSDU.
-<a name="Forearc Piggyback Ocean-Continent"></a>
+<a name="Forearc-Piggyback-Ocean-Continent"></a>
 * **Forearc Piggyback Ocean-Continent**<br>
   (BasinType) Fore-arc with basin carried on thrust sheet at continental margin. Forearc Piggyback Ocean-Continent is represented as BasinType in OSDU.
-<a name="Forearc Piggyback Ocean-Ocean"></a>
+<a name="Forearc-Piggyback-Ocean-Ocean"></a>
 * **Forearc Piggyback Ocean-Ocean**<br>
   (BasinType) Fore-arc with basin carried on thrust sheet in front of oceanic arc. Forearc Piggyback Ocean-Ocean is represented as BasinType in OSDU.
-<a name="Foreland Basin"></a>
+<a name="Foreland-Basin"></a>
 * **Foreland Basin**<br>
   (BasinType) Basin developed immediately in front of advancing thrust or transpressional strike slip belt by loading/depression of (continental) crust by overriding crustal material (e.g. thrust sheets). Foreland Basin is represented as BasinType in OSDU.
 <a name="Format"></a>
@@ -216,26 +220,26 @@
 
 ## G
 
-<a name="Gas Hydrate"></a>
+<a name="Gas-Hydrate"></a>
 * **Gas Hydrate**<br>
   (PlayType) An intention or development to produce methane trapped within the molecular structure of solid water (ice.) Gas hydrates occur on some continental margins and polar regions. Gas hydrate is represented as PlayType in OSDU.
 <a name="Governorate"></a>
 * **Governorate**<br>
   (GeoPoliticalEntityType) Area governed by a Governorate-like related system. Governorate is represented as GeoPoliticalEntityType in OSDU.
-<a name="Graph Database"></a>
+<a name="Graph-Database"></a>
 * **Graph Database**<br>
   A graph database, also called a graph-oriented database, is a type of NoSQL database that uses graph theory to store, map and query relationships. The OSDU schemas identify properties representing relationships so that the relationships can be 'indexed' in a graph database.<br>
-    See also [Relationship](#Relationship).
+    &rarr; _See also_ [Relationship](#Relationship).
 
 ## H
 
 <a name="Hundred"></a>
 * **Hundred**<br>
   (GeoPoliticalEntityType) Area governed by a Hundred-like related system. Hundred is represented as GeoPoliticalEntityType in OSDU.
-<a name="Hybrid Trap"></a>
+<a name="Hybrid-Trap"></a>
 * **Hybrid Trap**<br>
   (ProspectType) Prospect involves more than one trapping constraint. Hybrid Trap is represented as ProspectType in OSDU.
-<a name="Hydrodynamic Trap"></a>
+<a name="Hydrodynamic-Trap"></a>
 * **Hydrodynamic Trap**<br>
   (ProspectType) Hydrocarbons trapped by a flowing aquifer in reservoir. Hydrodynamic Trap is represented as ProspectType in OSDU.
 
@@ -250,22 +254,22 @@
   
   The instance version is stored separately in the system property `version`. 
   In references or relationships the four components above are joined by a colon `:`. The data-partition-id, Type and UniqueObjectKey identify an OSDU Resource Object. Adding the Version identifies an OSDU Resource Object Version. When leaving a version unspecified, the latest version is implied.
-<a name="Indian Reservation"></a>
+<a name="Indian-Reservation"></a>
 * **Indian Reservation**<br>
   (GeoPoliticalEntityType) Area governed by a Indian Reservation-like related system. Indian Reservation is represented as GeoPoliticalEntityType in OSDU.
-<a name="Insular Area"></a>
+<a name="Insular-Area"></a>
 * **Insular Area**<br>
   (GeoPoliticalEntityType) Area governed by a Insular Area-like related system. Insular Area is represented as GeoPoliticalEntityType in OSDU.
-<a name="Intracratonic Postwrench Sag"></a>
+<a name="Intracratonic-Postwrench-Sag"></a>
 * **Intracratonic Postwrench Sag**<br>
   (BasinType) A depression entirely within continental crust caused by thermal subsidence following strike-slip pullapart within the continental crust. Intracratonic Postwrench Sag is represented as BasinType in OSDU.
-<a name="Intracratonic Sag"></a>
+<a name="Intracratonic-Sag"></a>
 * **Intracratonic Sag**<br>
   (BasinType) A depression entirely within continental crust caused by thermal subsidence and/or sediment loading in a region of crustal weakness. Intracratonic Sag is represented as BasinType in OSDU.
-<a name="Intracratonic Wrench"></a>
+<a name="Intracratonic-Wrench"></a>
 * **Intracratonic Wrench**<br>
   (BasinType) Pullapart (strike-slip) basin formed at extensional (non-restraining) offset in strike slip fault entirely within continental crust. Intracratonic Wrench is represented as BasinType in OSDU.
-<a name="Intramontane Wrench Continent-Continent"></a>
+<a name="Intramontane-Wrench-Continent-Continent"></a>
 * **Intramontane Wrench Continent-Continent**<br>
   (BasinType) Pullapart (strike slip) basin developed within mountainous collision zone where continental crust is obliquely colliding with another continental plate. Intramontane Wrench Continent-Continent is represented as BasinType in OSDU.
 
@@ -284,19 +288,19 @@
 
 ## L
 
-<a name="Late Postorogenic Extension Continent-Continent"></a>
+<a name="Late-Postorogenic-Extension-Continent-Continent"></a>
 * **Late Postorogenic Extension Continent-Continent**<br>
   (BasinType) Extensional basin formed by crustal delamination and/or crustal relaxation and thermal subsidence following collision between two continental plates. Late Postorogenic Extension Continent-Continent is represented as BasinType in OSDU.
-<a name="Level Hierarchy"></a>
+<a name="Level-Hierarchy"></a>
 * **Level (Hierarchy)**<br>
   (PPDM) Level (hierarchy) indicates the position of an object within a defined hierarchy. In a hierarchy, multiple entries may exist at the same level of a hierarchy. 
-<a name="License Block"></a>
+<a name="License-Block"></a>
 * **License Block**<br>
   (GeoPoliticalEntityType) Area governed by the Licence/Block related terms definition. License Block is represented as GeoPoliticalEntityType in OSDU.
-<a name="Local Council"></a>
+<a name="Local-Council"></a>
 * **Local Council**<br>
   (GeoPoliticalEntityType) Area governed by a Local Council-like related system. Local Council is represented as GeoPoliticalEntityType in OSDU.
-<a name="Local Government Area"></a>
+<a name="Local-Government-Area"></a>
 * **Local Government Area**<br>
   (GeoPoliticalEntityType) Area governed by a Local Government Area-like related system. Local Government Area is represented as GeoPoliticalEntityType in OSDU.
 <a name="Location"></a>
@@ -305,14 +309,14 @@
 
 ## M
 
-<a name="Massive Margin Inversion"></a>
+<a name="Massive-Margin-Inversion"></a>
 * **Massive Margin Inversion**<br>
   (BasinType) Redeposition of passive margin basin sediments on margins of uplift caused by later reverse movement on one or more continental margin extension faults. Massive Margin Inversion is represented as BasinType in OSDU.
-<a name="Master Data"></a>
+<a name="Master-Data"></a>
 * **Master Data**<br>
   Master Data is a single source of basic business data used across multiple systems, applications, and/or processes. Data mastering is the process by which an unmastered data source record is linked or merged with another master data record.<br>
   In terms of OSDU schema, the result of the data mastering process will end in curated data instances for the group-type master-data.<br>
-    See also [master-data](#master-data).
+    &rarr; _See also_ [master-data](#master-data).
 <a name="master-data"></a>
 * **master-data**<br>
   One of the OSDU schema group-types. When applied to OSDU group types, the term “master” must not be confused with conventional uses of the term in the industry. It is not the same as mastering or golden or other such meanings. Here, an entity of the group type “master data” refers to the information about business objects managed in the OSDU Record catalog. These objects tend to be real-world things with natural identifiers. The function of the schema entity is to collect information about these real-world things, so they can be tracked and related to digital objects, and to provide their context. This leads to some characteristics:
@@ -322,13 +326,13 @@
   the object.
   * Business processes operate on the object over time and may change its properties. This means that the object is versioned while its identity remains the same.
   * The objects tend to be physical (e.g., wellbore, oil field) or business activities (e.g., seismic acquisition).
-<a name="Measurement Class"></a>
+<a name="Measurement-Class"></a>
 * **Measurement Class**<br>
   (PPDM) A Measurement Class is a list of the units of measure that are appropriate to use when measuring a particular property.
 <a name="Method"></a>
 * **Method**<br>
   (PPDM) Methods are systematic procedures followed for deriving a specific kind of outcome. For example, methods used by laboratories are specific to obtaining TOC data. 
-<a name="Metropolitan Area"></a>
+<a name="Metropolitan-Area"></a>
 * **Metropolitan Area**<br>
   (GeoPoliticalEntityType) Area governed by a Metropolitan Area-like related system. Metropolitan Area is represented as GeoPoliticalEntityType in OSDU.
 <a name="Municipality"></a>
@@ -337,7 +341,7 @@
 
 ## N
 
-<a name="National Recreation Area"></a>
+<a name="National-Recreation-Area"></a>
 * **National Recreation Area**<br>
   (GeoPoliticalEntityType) Area governed by a National Recreation Area-like related system. National Recreation Area is represented as GeoPoliticalEntityType in OSDU.
 <a name="Non-hydrocarbon"></a>
@@ -352,13 +356,13 @@
 <a name="Oblast"></a>
 * **Oblast**<br>
   (GeoPoliticalEntityType) Area governed by a Oblast-like related system. Oblast is represented as GeoPoliticalEntityType in OSDU.
-<a name="Oil Sands"></a>
+<a name="Oil-Sands"></a>
 * **Oil Sands**<br>
   (PlayType) An intention or development to produce bitumen or very heavy oil from a sand reservoir. Oil Sands is represented as PlayType in OSDU.
-<a name="Operational Data"></a>
+<a name="Operational-Data"></a>
 * **Operational Data**<br>
   Operational data is data that is tied to the specific problem being addressed in the Platform or solution. It’s schema, lifecycle, format and footprint match and evolves with the needs of the platform.
-<a name="OSDU Platform"></a>
+<a name="OSDU-Platform"></a>
 * **OSDU Platform**<br>
   The OSDU Data Platform provides:
   * Universal, typed data repository for all relevant data, including safety through encryption, continuity through versioning and lineage relationships, integrity through quality assertions, and coherence as the single data distribution source.
@@ -372,10 +376,10 @@
 <a name="Parish"></a>
 * **Parish**<br>
   (GeoPoliticalEntityType) Area governed by a Parish-like related system. Parish is represented as GeoPoliticalEntityType in OSDU.
-<a name="Passive Margin"></a>
+<a name="Passive-Margin"></a>
 * **Passive Margin**<br>
   (BasinType) Shallow to deep marine sediments deposited on trailing continental margin, across transition from extended continental to newer oceanic crust. Passive Margin is represented as BasinType in OSDU.
-<a name="Peripheral Foreland Continent-Continent"></a>
+<a name="Peripheral-Foreland-Continent-Continent"></a>
 * **Peripheral Foreland Continent-Continent**<br>
   (BasinType) Basin developed on one or both sides of mountainous collision massif developed in continent-continent collision zone. Peripheral Foreland Continent-Continent is represented as BasinType in OSDU.
 <a name="Piggyback"></a>
@@ -384,16 +388,16 @@
 <a name="Pinchout"></a>
 * **Pinchout**<br>
   (ProspectType) Reservoir is porous sand tapering up dip into shale. Pinchout is represented as ProspectType in OSDU.
-<a name="Pinnacle Reef"></a>
+<a name="Pinnacle-Reef"></a>
 * **Pinnacle Reef**<br>
   (ProspectType) Isolated carbonate reef in marine shale. Pinnacle Reef is represented as ProspectType in OSDU.
-<a name="Position Order"></a>
+<a name="Position-Order"></a>
 * **Position (Order)**<br>
   (PPDM) Position indicates the rank, sequence or order of an entity relative to other entities. 
-<a name="Postrift Sag"></a>
+<a name="Postrift-Sag"></a>
 * **Postrift Sag**<br>
   (BasinType) Basin localized by thermal subsidence of failed or inactive continental rift. Postrift Sag is represented as BasinType in OSDU.
-<a name="Postrift Sag Inversion"></a>
+<a name="Postrift-Sag-Inversion"></a>
 * **Postrift Sag Inversion**<br>
   (BasinType) Redeposition of post-rift sag deposits on margins of uplift caused by later reverse motion on one or more rift-bounding extension faults. Postrift Sag Inversion is represented as BasinType in OSDU.
 <a name="Prefecture"></a>
@@ -414,7 +418,7 @@
 <a name="Qualifier"></a>
 * **Qualifier**<br>
   (PPDM) Qualifiers are word groups that expand on, limit or clarify the meaning of another concept or piece of information. They may also be used to differentiate between meanings that may otherwise be semantically unclear. 
-<a name="Quantity Class"></a>
+<a name="Quantity-Class"></a>
 * **Quantity Class**<br>
   (PPDM) Quantity Class: The kind of units, with the same dimension and same underlying measurement concept, that are used when measuring a property. 
 
@@ -429,16 +433,16 @@
 <a name="Reef"></a>
 * **Reef**<br>
   (ProspectType) Porous carbonate reef. Reef is represented as ProspectType in OSDU.
-<a name="Reef Margin"></a>
+<a name="Reef-Margin"></a>
 * **Reef Margin**<br>
   (ProspectType) Carbonate reef margin with up dip and top seals of marine shale. Reef Margin is represented as ProspectType in OSDU.
-<a name="Reference Context"></a>
+<a name="Reference-Context"></a>
 * **Reference (Context)**<br>
   (PPDM) Reference (Context): A reference list containing terms that are used to provide context to other information in a data object. For examples, depth readings in a storage tank may be based on tank strapping markers installed on the side of the tank. 
 <a name="Region"></a>
 * **Region**<br>
   (GeoPoliticalEntityType) Area governed by a Region-like related system. Region is represented as GeoPoliticalEntityType in OSDU.
-<a name="Regional County"></a>
+<a name="Regional-County"></a>
 * **Regional County**<br>
   (GeoPoliticalEntityType) Area governed by a Regional County-like related system. Regional County is represented as GeoPoliticalEntityType in OSDU.
 <a name="Relationship"></a>
@@ -449,28 +453,28 @@
 <a name="Result"></a>
 * **Result**<br>
   (PPDM) A result is the conclusion or end to which any course or condition of things leads, or which is obtained by any process or operation; consequence or effect.All outcomes are results, but not all results are outcomes. 
-<a name="Retroarc Extensional Ocean-Continent"></a>
+<a name="Retroarc-Extensional-Ocean-Continent"></a>
 * **Retroarc Extensional Ocean-Continent**<br>
   (BasinType) Extensional basin occurring behind arc developed on continental margin above subducting oceanic slab. Retroarc Extensional Ocean-Continent is represented as BasinType in OSDU.
-<a name="Retroarc Extensional Ocean-Continent Inversion"></a>
+<a name="Retroarc-Extensional-Ocean-Continent-Inversion"></a>
 * **Retroarc Extensional Ocean-Continent Inversion**<br>
   (BasinType) Redeposition of retro-arc sediments adjacent to uplift caused by reverse motion on extensional basin occurring behind arc developed on continental margin above subducting oceanic slab. Retroarc Extensional Ocean-Continent Inversion is represented as BasinType in OSDU.
-<a name="Retroarc Extensional Ocean-Ocean"></a>
+<a name="Retroarc-Extensional-Ocean-Ocean"></a>
 * **Retroarc Extensional Ocean-Ocean**<br>
   (BasinType) Extensional basin occurring behind volcanic arc developed on overriding oceanic crust above subducting oceanic slab. Retroarc Extensional Ocean-Ocean is represented as BasinType in OSDU.
-<a name="Retroarc Foreland Ocean-Continent"></a>
+<a name="Retroarc-Foreland-Ocean-Continent"></a>
 * **Retroarc Foreland Ocean-Continent**<br>
   (BasinType) Basin developed behind volcanic arc superimposed on continental crust that is being thrust over itself, loading and depressing the adjacent continental crust. Retroarc Foreland Ocean-Continent is represented as BasinType in OSDU.
-<a name="Retroarc Foreland Ocean-Ocean"></a>
+<a name="Retroarc-Foreland-Ocean-Ocean"></a>
 * **Retroarc Foreland Ocean-Ocean**<br>
   (BasinType) Basin developed behind volcanic arc superimposed on oceanic crust that is being thrust over itself, loading and depressing the adjacent oceanic crust. Retroarc Foreland Ocean-Ocean is represented as BasinType in OSDU.
-<a name="Retroarc Postextensional Sag Ocean-Continent"></a>
+<a name="Retroarc-Postextensional-Sag-Ocean-Continent"></a>
 * **Retroarc Postextensional Sag Ocean-Continent**<br>
   (BasinType) Later thermal subsidence of extensional basin occurring behind arc developed on continental margin above subducting oceanic slab. Retroarc Postextensional Sag Ocean-Continent is represented as BasinType in OSDU.
-<a name="Retroarc Postextensional Sag Ocean-Continent Inversion"></a>
+<a name="Retroarc-Postextensional-Sag-Ocean-Continent-Inversion"></a>
 * **Retroarc Postextensional Sag Ocean-Continent Inversion**<br>
   (BasinType) Redeposition of retro-arc post-extensional sediments adjacent to uplift caused by reverse motion on earlier extension faults near ocean-continent margin. Retroarc Postextensional Sag Ocean-Continent Inversion is represented as BasinType in OSDU.
-<a name="Retroarc Postextensional Sag Ocean-Ocean"></a>
+<a name="Retroarc-Postextensional-Sag-Ocean-Ocean"></a>
 * **Retroarc Postextensional Sag Ocean-Ocean**<br>
   (BasinType) Later thermal subsidence of extensional basin occurring behind volcanic arc developed on overriding oceanic crust above subducting oceanic slab. Retroarc Postextensional Sag Ocean-Ocean is represented as BasinType in OSDU.
 <a name="Rift"></a>
@@ -485,10 +489,10 @@
 
 ## S
 
-<a name="Salt Dome"></a>
+<a name="Salt-Dome"></a>
 * **Salt Dome**<br>
   (ProspectType) Porous rocks deformed and sealed by a salt diapir moving upward through the strata. Salt Dome is represented as ProspectType in OSDU.
-<a name="Sand Bar"></a>
+<a name="Sand-Bar"></a>
 * **Sand Bar**<br>
   (ProspectType) Reservoir is sand bar deposited in a river. Sand Bar is represented as ProspectType in OSDU.
 <a name="Schema"></a>
@@ -505,7 +509,7 @@
   * **Shale**<br>
     (PlayType) An intention or development to produce hydrocarbons from shale, using special methods to release the hydrocarbons from the very low permeability mudrock. Shale is represented as PlayType in OSDU.
   * **Shale**<br>
-    (ProspectType) Hydrocarbon-bearing shale requiring specialized unconventional completion methods. (Shale is represented as ProspectType in OSDU - TBD)
+    (ProspectType) Hydrocarbon-bearing shale requiring specialized unconventional completion methods. Shale is represented as ProspectType in OSDU.
 <a name="Shire"></a>
 * **Shire**<br>
   (GeoPoliticalEntityType) Area governed by a Shire-like related system. Shire is represented as GeoPoliticalEntityType in OSDU.
@@ -514,26 +518,26 @@
   A term no longer in use. Subsurface Master Data Store (or Services). A historical name for the OSDU data platform capabilities related to master data and reference data resource types.
 <a name="Source"></a>
 * **Source**<br>
-  (PPDM) Source: something that refers a reader or consulter to the origin or provider of information. A source may be another organization, a procedure or software system, data store etc.Where I got this from 
-<a name="Sovereign State"></a>
+  (PPDM) Source: something that refers a reader or consulter to the origin or provider of information. A source may be another organization, a procedure or software system, data store etc.Example: Where I got this from 
+<a name="Sovereign-State"></a>
 * **Sovereign State**<br>
   (GeoPoliticalEntityType) Area governed by a Sovereign State-like related system. Sovereign State is represented as GeoPoliticalEntityType in OSDU.
-<a name="Special Administrative Region"></a>
+<a name="Special-Administrative-Region"></a>
 * **Special Administrative Region**<br>
   (GeoPoliticalEntityType) Area governed by a Special Administrative Region-like related system. Special Administrative Region is represented as GeoPoliticalEntityType in OSDU.
 <a name="SRN"></a>
 * **SRN**<br>
   An OSDU formal identifier ("Subsurface Data Universe Resource Name") for an instance of OSDU data. It is stored in the system property `id` and has the form: data-partition-id:group-type--IndividualType:UniqueObjectKey. <br>
-    See also [SRN](#SRN).
-<a name="SRN id"></a>
+    &rarr; _See also_ [SRN](#SRN).
+<a name="SRN-id"></a>
 * **SRN id**<br>
   An SRN can be used to identify OSDU Resources. It consists of data-partition-id:type-identifier-UniqueObjectKey (stored in the system property `id`) and the generated version (stored in the system property `version`). <br>
-    See also [id](#id).
-<a name="SRN Type"></a>
+    &rarr; _See also_ [id](#id).
+<a name="SRN-Type"></a>
 * **SRN Type**<br>
   Better known as `kind`. The kind determines the expected schema of the OSDU resource.<br>
-    See also [kind](#kind).
-<a name="Stacked Pay"></a>
+    &rarr; _See also_ [kind](#kind).
+<a name="Stacked-Pay"></a>
 * **Stacked Pay**<br>
   (ProspectType) Multiple hydrocarbon reservoir zones in a thick vertical section. Stacked Pay is represented as ProspectType in OSDU.
 <a name="State"></a>
@@ -550,17 +554,17 @@
   (PlayType) An intention or development to produce hydrocarbons from beneath a salt layer. Sub-salt is represented as PlayType in OSDU.
 <a name="Subsalt"></a>
 * **Subsalt**<br>
-  (ProspectType) Reservoir is tilted or deformed porous sediments beneath a salt layer. (Subsalt is represented as ProspectType in OSDU - TBD)
+  (ProspectType) Reservoir is tilted or deformed porous sediments beneath a salt layer. Subsalt is represented as ProspectType in OSDU
 <a name="SWPS"></a>
 * **SWPS**<br>
   A term no longer in use. Subsurface Work Product Store (or Services). A historical name for the OSDU data platform capabilities related to work product, work product component, and file resource types.
-<a name="Synorogenic Extensional Continent-Continent"></a>
+<a name="Synorogenic-Extensional-Continent-Continent"></a>
 * **Synorogenic Extensional Continent-Continent**<br>
   (BasinType) Basin developed on extended top of mountainous collision massif developed in continent-continent collision zone. Synorogenic Extensional Continent-Continent is represented as BasinType in OSDU.
-<a name="System of record"></a>
+<a name="System-of-record"></a>
 * **System of record**<br>
   A system of record is an information storage system that is the authoritative data source for a given data element or piece of information.
-<a name="System of Reference"></a>
+<a name="System-of-Reference"></a>
 * **System of Reference**<br>
   A System of Reference may or may not be the System of Record for a transaction, but it is an Operational Data Store or Data Warehouse where other systems are able to get access to that transaction sometime after it has been created.
 
@@ -569,22 +573,22 @@
 <a name="Territory"></a>
 * **Territory**<br>
   (GeoPoliticalEntityType) Area governed by a Territory-like related system. Territory is represented as GeoPoliticalEntityType in OSDU.
-<a name="Tiered Storage"></a>
+<a name="Tiered-Storage"></a>
 * **Tiered Storage**<br>
   Tiered storage is the assignment of different categories of data to different types of storage media in order to reduce total storage cost. Categories may be based on levels of protection needed, performance requirements, frequency of use, and other considerations.
-<a name="Tight Sand"></a>
+<a name="Tight-Sand"></a>
 * **Tight Sand**
   * **Tight Sand**<br>
     (PlayType) An intention or development to produce hydrocarbons from a low-permeability reservoir using special completion techniques. Tight sand is represented as PlayType in OSDU.
   * **Tight Sand**<br>
-    (ProspectType) Very low porosity sand requiring specialized unconventional completion methods. (Tight Sand is represented as ProspectType in OSDU - TBD)
+    (ProspectType) Very low porosity sand requiring specialized unconventional completion methods. Tight Sand is represented as ProspectType in OSDU.
 <a name="Town"></a>
 * **Town**<br>
   (GeoPoliticalEntityType) Area governed by a Town-like related system. Town is represented as GeoPoliticalEntityType in OSDU.
 <a name="Township"></a>
 * **Township**<br>
   (GeoPoliticalEntityType) Area governed by a Township-like related system. Township is represented as GeoPoliticalEntityType in OSDU.
-<a name="Trapped Oceanic Crustal Sag Continent-Continent"></a>
+<a name="Trapped-Oceanic-Crustal-Sag-Continent-Continent"></a>
 * **Trapped Oceanic Crustal Sag Continent-Continent**<br>
   (BasinType) Mechanical and thermal subsidence of (narrow) ocean basin trapped between two convergent continental masses. Trapped Oceanic Crustal Sag Continent-Continent is represented as BasinType in OSDU.
 <a name="Turbidite"></a>
@@ -593,14 +597,14 @@
 <a name="Type"></a>
 * **Type**<br>
   (PPDM) Types are terms used to describe and characterizes a thing or concept. They do not describe methods, procedures or techniques (use METHOD). They may be considered nouns or adjectives.Examples: kind, thing.<br>
-    See also [kind](#kind).
+    &rarr; _See also_ [kind](#kind).
 
 ## U
 
 <a name="Unconformity"></a>
 * **Unconformity**<br>
   (ProspectType) Reservoir rock is overlain by non-porous sediments deposited after a major gap in the geological time record. Unconformity is represented as ProspectType in OSDU.
-<a name="Urban area"></a>
+<a name="Urban-area"></a>
 * **Urban area**<br>
   (GeoPoliticalEntityType) Area governed by a Urban area-like related system. Urban Area is represented as GeoPoliticalEntityType in OSDU.
 
@@ -615,10 +619,10 @@
 
 ## W
 
-<a name="Well-known Schema"></a>
+<a name="Well-known-Schema"></a>
 * **Well-known Schema**<br>
   A standardized schema associated with a 'type' of the data, i.e. `kind` within a data domain. The schema will be most accommodative for that data domain type. It is a schema that is used to understand and/or process data in particular for discovery, exchange and default consumption. Schemas delivered by OSDU Data Definitions all carry the `wks` identifier in the `kind` and are well-known by definition. <br>
-    See also [Well-known Schema](#Well-known Schema).
+    &rarr; _See also_ [Well-known Schema](#Well-known-Schema).
 <a name="WKE"></a>
 * **WKE**<br>
   An entity which **best** represents that entity type. E.g., A Wellbore that is created by merging the most correct information from various sources available for that Wellbore. A log that is tagged as the best log by a SME. WKE has the same schema as the WKS for that domain data type.<br>
@@ -639,10 +643,18 @@
 <a name="work-product-component"></a>
 * **work-product-component**<br>
   A typed, smallest independently usable unit of business data content transferred to OSDU, often as part of a Work Product. Each Work Product Component consists of one or more data content units known as OSDU datasets.
-<a name="work-product-component type"></a>
+<a name="work-product-component-type"></a>
 * **work-product-component type**<br>
   The schema identifier for a work-product-component kind.<br>
-    See also [kind](#kind).
-<a name="Wrench Ocean-Continent"></a>
+    &rarr; _See also_ [kind](#kind).
+<a name="Wrench-Ocean-Continent"></a>
 * **Wrench Ocean-Continent**<br>
   (BasinType) Pullapart (strike-slip) basin formed at extensional (non-restraining) offset in strike slip fault system at margin between continental and oceanic crustal blocks. Wrench Ocean-Continent is represented as BasinType in OSDU.
+
+---
+
+## Links
+
+1. Return to the [Beginning of the Chapter](#TOC)
+2. Next Chapter: [99 References](99-References.md)
+3. Browse to the [Schema Usage Guide Table of Contents](../README.md)

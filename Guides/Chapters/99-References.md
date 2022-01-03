@@ -1,4 +1,4 @@
-<a name="TOC"></a> Previous Chapter: [10 Proposals](10-Proposals.md)
+<a name="TOC"></a> Previous Chapter: [98 Glossary of Terms](98-Glossary.md)
 
 # 99 References
 

@@ -22,7 +22,15 @@ class Header(object):
         return '{} (Level:{})'.format(self.heading, str(self.level))
 
     def match_anchor(self, anchor: str):
-        return self.anchor.endswith(anchor)
+        return self.__strip_leading_digits(self.anchor) == self.__strip_leading_digits(anchor)
+
+    @staticmethod
+    def __strip_leading_digits(anchor: str) -> str:
+        if anchor == '':
+            return anchor
+        while (anchor[0].isnumeric() and len(anchor) > 1):
+            anchor = anchor[1:]
+        return anchor
 
     @staticmethod
     def strip_number(anchor: str) -> str:
@@ -168,9 +176,6 @@ class UsageGuide(object):
         to_swap = []
         for key, value in links.items():
             if '#' in value and value != '#TOC':
-                fn = value.split('#')[0]
-                if fn.endswith('.md'):
-                    fn = os.path.basename(fn)
                 anchor = value.split('#')[-1]
                 anchor_wo = Header.strip_number(anchor)
                 for header in headers:
@@ -199,11 +204,13 @@ class UsageGuide(object):
 
     @staticmethod
     def __extract_headers(lines: list, file: str, c_no: int) -> list:
+        skip_sub_chapter_no = False
         headers = []
         level_count = [c_no]
         for line in lines:
             if isinstance(line, str) and line.startswith('#'):
                 level = line.count('#')
+                skip_sub_chapter_no = skip_sub_chapter_no or (level == 1 and c_no == 98)
                 title_ps = line.replace('#', '').split()
                 if title_ps[0][0].isnumeric() or (title_ps[0][0] == '*' and title_ps[0][1].isnumeric()):
                     title = ' '.join(title_ps[1:])
@@ -212,7 +219,10 @@ class UsageGuide(object):
                 if title == '' or line.startswith(UsageGuide.LINKS):
                     continue
                 title = UsageGuide.__clean_decorators(title)
-                ch_count = UsageGuide.__increment(level, level_count)
+                if skip_sub_chapter_no and level > 1:
+                    ch_count = ''
+                else:
+                    ch_count = UsageGuide.__increment(level, level_count)
                 anchor = ValidateInternalLinks.clean_anchor(title)
                 parts = [t.lower() for t in anchor.split()]
                 if ch_count != '':
@@ -235,8 +245,8 @@ class UsageGuide(object):
     def __increment(level: int, level_count: list) -> str:
         while level > len(level_count):
             level_count.append(0)
-        for l in range(level, len(level_count)):
-            level_count[l] = 0
+        for lvl in range(level, len(level_count)):
+            level_count[lvl] = 0
         if level > 1:
             level_count[level - 1] += 1
         parts = []
@@ -302,8 +312,8 @@ class GlossaryItem(object):
     def get_link(self) -> Union[str, None]:
         if self.see_also() is None:
             return None
-        target = '#' + ValidateInternalLinks.clean_anchor(self.see_also())
-        return 'See also ' + UsageGuide.MD_LINK.format(self.see_also(), target) + '.'
+        target = '#' + '-'.join(ValidateInternalLinks.clean_anchor(self.see_also()).split())
+        return '&rarr; _See also_ ' + UsageGuide.MD_LINK.format(self.see_also(), target) + '.'
 
     def __str__(self):
         return '{} -> {}'.format(str(self.term()), str(self.explanation()))
@@ -343,7 +353,8 @@ class Glossary(object):
                 letter = term.upper()[0]
                 lines.extend(['', '## {}'.format(letter), ''])
             indent = '  ' if len(terms[term]) > 1 else ''
-            lines.append('<a name="{}"></a>'.format(ValidateInternalLinks.clean_anchor(term)))
+            target = '-'.join(ValidateInternalLinks.clean_anchor(term).split())
+            lines.append('<a name="{}"></a>'.format(target))
             if len(terms[term]) > 1:
                 lines.append('* **{}**'.format(term))
                 for item in terms[term]:
@@ -492,6 +503,6 @@ class ValidateInternalLinks(object):
 
 if __name__ == '__main__':
     gi = Glossary()
-    # UsageGuide()
-    # vvv = ValidateInternalLinks()
-    # vvv.validate()
+    UsageGuide()
+    vvv = ValidateInternalLinks()
+    vvv.validate()
